@@ -1,0 +1,142 @@
+{
+  "id": "20261219-192921-anecdote",
+  "keyword": "ANECDOTE",
+  "test": true,
+  "created": "2026-12-19T19:29:21+00:00",
+  "status": "failed",
+  "step": "production tiktok",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-192921-anecdote/youtube-7c80511ff98a-346726.mp4",
+      "duration": 39.74,
+      "sim": "studio",
+      "accroche": "Un seul refus",
+      "meta": {
+        "titre": "L'officier qui a refusé d'appuyer sur le bouton nucléaire",
+        "description": "En pleine crise de Cuba, Vassili Arkhipov refuse de lancer une torpille atomique depuis le sous-marin B-59. Un choix qui a empêché l'escalade vers un conflit mondial.\nSources : Wikipédia – Vassili Arkhipov ; Wikipédia – Arkhipov\nArchives : Image courtesy by Olga Arkhipova · CC BY-SA 4.0 · Wikimedia Commons\nReconstitutions 3D et voix générées par IA.",
+        "hashtags": [
+          "#Histoire",
+          "#GuerreFroide",
+          "#Documentaire",
+          "#SousMarin"
+        ]
+      },
+      "qa": {
+        "score": 88,
+        "details": {
+          "visuel": 13,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.8,
+            "silence_max_s": 0.965465,
+            "noir_s": 0.416667,
+            "duree_s": 39.8,
+            "mots_par_s": 2.41
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 16,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "trop peu d'images (56 % des plans ont leur propre image)",
+          "affirmation non sourcée"
+        ],
+        "decision": "refus",
+        "critique": "Bonne structure et respect global des faits, mais l'introduction et la conclusion contiennent des formulations dramatisées non présentes dans les faits vérifiés (mention explicite de la Troisième Guerre mondiale et appel à l'auditoire). ; À SUPPRIMER (non sourcé) : Tu es au bord de la Troisième Guerre mondiale. | Aurais-tu gardé ce calme face à l'apocalypse ?"
+      },
+      "decision": "refus",
+      "reconstitution": true
+    }
+  },
+  "errors": [
+    {
+      "t": "2026-12-19T20:45:28+00:00",
+      "msg": "KeyError: 'titre'"
+    }
+  ],
+  "llm_calls": 6,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "L'homme qui a sauvé la Terre en disant non",
+    "histoire": "En pleine crise des missiles de Cuba, un sous-marin soviétique pris au piège sous l'eau et sans contact radio prépare le tir d'une torpille nucléaire de 10 kilotonnes, convaincu que la guerre a débuté. Deux commandants valident l'apocalypse, mais un troisième officier s'oppose formellement au tir et évite l'anéantissement de la planète.",
+    "recherche_wikipedia": [
+      "Vassili Arkhipov",
+      "Sous-marin soviétique B-59"
+    ],
+    "pourquoi_ca_accroche": "Le suspense ultime : le destin de l'humanité entière s'est joué sur le refus obstiné d'un seul homme dans un sous-marin en surchauffe.",
+    "potentiel_viral": 10,
+    "certitude_fait": 10,
+    "fingerprint": "56b2602ccf5d"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "L'homme qui a sauvé le monde lors de la crise des missiles de Cuba",
+    "faits_verifies": [
+      "Vassili Aleksandrovitch Arkhipov naît le 30 janvier 1926 à Zvorkovo dans l'oblast de Moscou. [A1]",
+      "Il diplôme de l'École navale supérieure de la Caspienne à Bakou en 1947 et devient officier sous-marinier soviétique. [A1]",
+      "En juillet 1961, lors d'une fuite du circuit de refroidissement du sous-marin K-19, Arkhipov reste fidèle au commandant Zateyev et reçoit une dose de rayonnement radioactif. [A1]",
+      "Le 1er octobre 1962, au cours de l'opération Anadyr durant la crise des missiles de Cuba, il est déployé à bord du sous-marin soviétique B-59. [A1]",
+      "Le sous-marin B-59 est équipé d'une torpille nucléaire T5 d'une puissance de 10 kilotonnes. [A1]",
+      "Avant le départ, l'amiral Vladimir Fokhine précise que l'arme nucléaire ne peut être utilisée qu'en cas de dommages physiques graves sur la coque ou sur ordre explicite de Moscou. [A1]",
+      "Ciblé par des bombardements de navires américains, Arkhipov s'oppose au tir de la torpille nucléaire et exige d'attendre les instructions de Moscou. [A1]",
+      "Thomas Blanton, directeur de la National Security Archive, estime que cette intervention d'Arkhipov a sauvé le monde d'une guerre nucléaire. [A1]",
+      "Arkhipov poursuit sa carrière navale, devient contre-amiral en 1975 puis vice-amiral en 1981, avant de prendre sa retraite en novembre 1985. [A1]",
+      "Il meurt en 1998 à Staraïa Koupavna dans l'oblast de Moscou. [A1]"
+    ],
+    "citations": [
+      {
+        "texte": "sauvé le monde",
+        "auteur": "Thomas Blanton",
+        "source": "A1"
+      }
+    ],
+    "nuances": "Le déroulement exact au sein du poste de commandement du B-59 fait l'objet de versions différentes : si la version la plus célèbre décrit l'opposition héroïque d'Arkhipov contre les autres officiers, le témoin Vadim Orlov avance une version moins dramatique selon laquelle le commandant aurait perdu son sang-froid et aurait été calme par plusieurs officiers présents, dont Arkhipov. Par ailleurs, l'année du décès d'Arkhipov varie entre 1998 (selon la biographie A1) et 1999 (selon la page d'homonymie A2).",
+    "archives": [
+      "Vasily Arkhipov",
+      "Soviet submarine B-59",
+      "Cuban Missile Crisis naval forces",
+      "K-19 submarine 1961"
+    ],
+    "sources": [
+      {
+        "titre": "Vassili Arkhipov",
+        "url": "https://fr.wikipedia.org/wiki/Vassili_Arkhipov"
+      },
+      {
+        "titre": "Arkhipov",
+        "url": "https://fr.wikipedia.org/wiki/Arkhipov"
+      },
+      {
+        "titre": "Vasily",
+        "url": "https://en.wikipedia.org/wiki/Vasily"
+      }
+    ],
+    "articles_images": [
+      "Vasili_Arkhipov.jpg"
+    ]
+  },
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "images": {
+    "demandees": 10,
+    "obtenues": 6,
+    "archives": 2,
+    "rejetees": [
+      "v6: Image légèrement granuleuse d'époque.",
+      "v7: Style maquette plastique peu réaliste pour un poste de commandement.",
+      "v9: Ce sont des voiliers anciens du 18e ou 19e siècle, aucun rapport avec des navires de guerre américains de la guerre froide.",
+      "v10: Figurine au visage approximatif et style diorama un peu plastique."
+    ],
+    "controle": "1/6 validées",
+    "elements_dessines": 4,
+    "retenues": 6,
+    "archives_retenues": 1
+  },
+  "credits": [
+    "Image courtesy by Olga Arkhipova · CC BY-SA 4.0 · Wikimedia Commons"
+  ]
+}
