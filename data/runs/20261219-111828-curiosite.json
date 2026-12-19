@@ -1,0 +1,164 @@
+{
+  "id": "20261219-111828-curiosite",
+  "keyword": "CURIOSITE",
+  "test": true,
+  "created": "2026-12-19T11:18:28+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-111828-curiosite/youtube-d702566021a1-527498.mp4",
+      "duration": 40.9,
+      "sim": "pendules",
+      "accroche": "L'illusion de ton miroir",
+      "meta": {
+        "titre": "Pourquoi tu ne peux pas voir tes yeux bouger",
+        "description": "Découvre le phénomène de la suppression saccadique qui stabilise ta vision au quotidien. Source : Neurosciences cognitives et perception visuelle.",
+        "hashtags": [
+          "#science",
+          "#cerveau",
+          "#corpshumain",
+          "#vision",
+          "#neurologie"
+        ]
+      },
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 8,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.7,
+            "silence_max_s": 1.124671,
+            "noir_s": 0,
+            "duree_s": 40.9,
+            "mots_par_s": 2.65
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 14,
+          "scenario": 15,
+          "originalite": 3
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche écran 'L'illusion de ton miroir' est trop passive. Le script en 9 scènes est un peu tiré en longueur, provoquant des répétitions visuelles évitables (v3 et v5 réutilisés plusieurs fois). Raccourcir pour gagner en dynamisme. ; seulement 4/7 scènes illustrées ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "corriger"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-111828-curiosite/tiktok-ac64a4edca5e-32924.mp4",
+      "duration": 33.72,
+      "sim": "anneaux",
+      "accroche": "Ton cerveau te censure",
+      "meta": {
+        "titre": "L'illusion d'optique cachée dans ton miroir",
+        "description": "Fais le test du miroir pour observer la suppression saccadique en direct. Tu as réussi ?",
+        "hashtags": [
+          "#experience",
+          "#science",
+          "#illusion",
+          "#cerveau",
+          "#astuce"
+        ]
+      },
+      "qa": {
+        "score": 82,
+        "details": {
+          "visuel": 8,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.5,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 33.7,
+            "mots_par_s": 2.64
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 16,
+          "scenario": 14,
+          "originalite": 4
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "Excellente accroche écran ('Ton cerveau te censure') et bon call-to-action final sous forme de défi. Dommage d'utiliser le visuel v6 deux fois d'affilée (scènes 6 et 7), ce qui casse la dynamique visuelle indispensable sur TikTok. ; seulement 4/7 scènes illustrées ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "corriger"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-111828-curiosite/instagram-7568dbfdf3ca-135354.mp4",
+      "duration": 29.09,
+      "sim": "multiplication",
+      "accroche": "L'angle mort du miroir",
+      "meta": {
+        "titre": "Le secret de la suppression saccadique",
+        "description": "Un mécanisme neurologique remarquable qui efface le flou de mouvement à chaque regard. Sauvegarde ce post pour tester devant ton miroir !",
+        "hashtags": [
+          "#sciences",
+          "#savoir",
+          "#curiosité",
+          "#neurologie",
+          "#corpshumain"
+        ]
+      },
+      "qa": {
+        "score": 75,
+        "details": {
+          "visuel": 8,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.5,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 29.1,
+            "mots_par_s": 2.37
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 13,
+          "originalite": 2
+        },
+        "eliminatoire": [],
+        "decision": "refus",
+        "critique": "Début trop académique et interrogatif qui rate le principe de retenir le scroll immédiat. Le format est très classique et manque d'une touche visuelle ou narrative propre aux Reels. ; seulement 3/6 scènes illustrées ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "refus"
+    }
+  },
+  "errors": [],
+  "llm_calls": 8,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Tu ne peux PAS voir tes propres yeux bouger",
+    "fait_central": "Grâce au masquage saccadique, le cerveau désactive temporairement la vision pendant le mouvement des yeux, empêchant de percevoir leur déplacement dans un miroir.",
+    "pourquoi_ca_accroche": "Expérience interactive immédiate : le spectateur essaie tout de suite dans son miroir ou avec la caméra frontale de son téléphone.",
+    "potentiel_viral": 9.5,
+    "certitude_fait": 10,
+    "fingerprint": "f1c8cc06901d"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "La suppression saccadique (ou masquage saccadique) est un phénomène neurologique documenté qui réduit la sensibilité visuelle durant les mouvements oculaires rapides (saccades).",
+      "Ce mécanisme empêche la perception du flou de mouvement généré par le déplacement rapide des yeux.",
+      "L'expérience du miroir est une illustration classique : en déplaçant son regard d'un œil à l'autre dans un miroir, une personne ne voit pas ses propres yeux se mouvoir.",
+      "Le traitement de l'image par le cerveau est inhibé et filtré durant la transition pour assurer une continuité visuelle stable."
+    ],
+    "nuances": "Il ne faut pas affirmer que le cerveau 'désactive' complètement ou éteint la vision comme un interrupteur. Il s'agit d'une suppression/atténuation sélective de la perception visuelle du mouvement et du flou, et non d'un état de cécité totale.",
+    "sources": [
+      "Encyclopædia Britannica",
+      "Nature Reviews Neuroscience",
+      "Neuroscience (Purves et al.)"
+    ]
+  },
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "images": {
+    "demandees": 6,
+    "obtenues": 4
+  }
+}
