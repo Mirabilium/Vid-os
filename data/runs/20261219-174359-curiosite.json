@@ -1,0 +1,149 @@
+{
+  "id": "20261219-174359-curiosite",
+  "keyword": "CURIOSITE",
+  "test": false,
+  "created": "2026-12-19T17:43:59+00:00",
+  "status": "failed",
+  "step": "production tiktok",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-174359-curiosite/youtube-ab99522e7610-337068.mp4",
+      "duration": 39.36,
+      "sim": "photo",
+      "accroche": "LE SOURIRE DE L'INCONNUE",
+      "meta": {
+        "titre": "L'Inconnue de la Seine : le mystère derrière Resusci Anne",
+        "description": "Découvre comment le visage mystérieux d'un masque d'art parisien est devenu le mannequin de secourisme le plus utilisé au monde. Entre légende urbaine de la morgue de Paris et modèles de dessin du dix-neuvième siècle, voici la véritable histoire.\nSources : Wikipédia – Inconnue de la Seine ; Wikipédia – L'Inconnue de la Seine\nArchives : Unknown authorUnknown author · Public domain · Wikimedia Commons",
+        "hashtags": [
+          "#HistoireVraie",
+          "#InconnueDeLaSeine",
+          "#Secourisme",
+          "#Mystere"
+        ]
+      },
+      "qa": {
+        "score": 85,
+        "details": {
+          "visuel": 12,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.3,
+            "silence_max_s": 0.93458,
+            "noir_s": 0,
+            "duree_s": 39.4,
+            "mots_par_s": 2.75
+          },
+          "montage": 15,
+          "sous_titres": 8,
+          "accroche": 15,
+          "scenario": 16,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "trop peu d'images (10 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "Bonne structure et respect des faits vérifiés. La narration est fluide et va droit au but. L'adaptation YouTube est correcte mais aurait pu inclure une citation vérifiée pour appuyer le propos. ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "refus",
+      "reconstitution": false
+    }
+  },
+  "errors": [
+    {
+      "t": "2026-12-19T18:33:01+00:00",
+      "msg": "KeyError: 'titre'"
+    }
+  ],
+  "llm_calls": 6,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Le visage que tout le monde a déjà embrassé appartient à un cadavre",
+    "histoire": "Chaque année, des millions de personnes pratiquent le bouche-à-bouche sur 'Resusci Anne', le mannequin de secourisme le plus répandu sur Terre. Mais son visage figé et serein a été moulé directement sur le masque mortuaire de l'Inconnue de la Seine, une jeune femme noyée repêchée à Paris à la fin du XIXe siècle dont l'identité reste un mystère absolu.",
+    "recherche_wikipedia": [
+      "L'Inconnue de la Seine",
+      "Resusci Anne"
+    ],
+    "pourquoi_ca_accroche": "Transformation brutale d'un objet médical anodin et bienveillant en histoire macabre et mystérieuse que l'auditeur a probablement déjà touchée du doigt.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "706437ad0ecd"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "L'Inconnue de la Seine et le mannequin Resusci Anne",
+    "faits_verifies": [
+      "Dans les années 1860, un masque similaire apparaît dans les cours de dessin de Charles Bargue et Jean-Léon Gérôme, suggérant l'hypothèse d'un moulage réalisé sur un modèle vivant. [A1]",
+      "Selon le dessinateur Georges Villa, le moulage aurait été pris vers 1875 sur le visage d'une jeune modèle morte de tuberculose. [A1]",
+      "Une légende urbaine apparue au tournant du XXe siècle affirme que le corps intact d'une jeune femme sans nom aurait été repêché dans la Seine à Paris. [A1]",
+      "D'après cette légende, le médecin légiste de la morgue de Paris, frappé par la beauté et le sourire serein de la dépouille, aurait fait exécuter un masque mortuaire en plâtre. [A1]",
+      "À la fin du XIXe siècle, Michel Lorenzi l'aîné réalise les premiers tirages en plâtre du masque, dont l'atelier Lorenzi devient l'un des principaux diffuseurs. [A1]",
+      "Dès 1898 et 1900, des traces écrites, notamment de Richard Le Gallienne, mentionnent le masque qui devient un ornement macabre et branché dans les intérieurs bohèmes parisiens. [A1]",
+      "Dans l'entre-deux-guerres, le masque fascine les artistes européens : Louis Aragon le qualifie de « Joconde du suicide » et des jeunes filles allemandes s'en inspirent pour leur style. [A1]",
+      "En 1960, la société norvégienne Laerdal Medical AS adopte le visage de l'Inconnue de la Seine pour concevoir son mannequin d'entraînement aux premiers secours, nommé « Resusci Anne ». [A1]",
+      "Employé massivement dans le monde entier pour enseigner la réanimation cardio-pulmonaire et l'insufflation, ce mannequin fait attribuer à l'Inconnue le surnom de « femme la plus embrassée du monde ». [A1]"
+    ],
+    "citations": [
+      {
+        "texte": "L'on me dit que toute une génération de filles allemandes ont modelé leur apparence sur la sienne.",
+        "auteur": "A. Alvarez",
+        "source": "A1"
+      },
+      {
+        "texte": "une adolescente aux yeux clos, mais vivante par un sourire si délié, si fortuné, […] qu'on eût pu croire qu'elle s'était noyée dans un instant d'extrême bonheur.",
+        "auteur": "Maurice Blanchot",
+        "source": "A1"
+      },
+      {
+        "texte": "Le visage de la jeune qui s'est noyée, que quelqu'un a copié à la morgue parce qu'il était beau, parce qu'il souriait toujours, parce que son sourire était si trompeur ; comme s'il savait.",
+        "auteur": "Rainer Maria Rilke",
+        "source": "A1"
+      }
+    ],
+    "nuances": "L'histoire de la jeune noyée repêchée dans la Seine n'est qu'une légende urbaine romantique. L'identité du modèle, la date et les circonstances de sa mort (ou même s'il s'agissait d'un cadavre) restent sans certitude. L'absence totale de déformations ou de gonflements typiques des noyés pousse plusieurs spécialistes à envisager un moulage effectué sur une personne vivante, sur une victime de la tuberculose, ou sur la fille d'un fabricant de masques allemand.",
+    "archives": [
+      "L'Inconnue de la Seine death mask",
+      "Inconnue de la Seine plaster cast",
+      "Resusci Anne Laerdal CPR mannequin",
+      "Atelier Lorenzi Inconnue de la Seine"
+    ],
+    "sources": [
+      {
+        "titre": "Inconnue de la Seine",
+        "url": "https://fr.wikipedia.org/wiki/Inconnue_de_la_Seine"
+      },
+      {
+        "titre": "L'Inconnue de la Seine",
+        "url": "https://fr.wikipedia.org/wiki/L%27Inconnue_de_la_Seine"
+      },
+      {
+        "titre": "L'Inconnue de la Seine",
+        "url": "https://en.wikipedia.org/wiki/L%27Inconnue_de_la_Seine"
+      }
+    ],
+    "articles_images": [
+      "L'inconnue_de_la_Seine_(masque_mortuaire).jpg",
+      "L'inconnue_de_la_Seine_(masque_mortuaire).jpg"
+    ]
+  },
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "images": {
+    "demandees": 8,
+    "obtenues": 4,
+    "archives": 1,
+    "rejetees": [
+      "v4: Ne montre pas le visage du mannequin Resusci Anne mais le dos nu d'une femme avec un style d'illustration type anime/IA, totalement hors sujet.",
+      "v6: Les visages sculptés ressemblent à un homme barbu aux traits christiques, loin des planches de Charles Bargue représentant l'Inconnue ou des têtes classiques féminines.",
+      "v8: Montre une femme en robe victorienne et non le mannequin de secourisme de 1960 demandé, image générique et anachronique."
+    ],
+    "controle": "1/4 validées",
+    "retenues": 1,
+    "archives_retenues": 1
+  },
+  "credits": [
+    "Unknown authorUnknown author · Public domain · Wikimedia Commons"
+  ]
+}
