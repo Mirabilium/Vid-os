@@ -14,7 +14,7 @@ from .satisfying import SIMS
 from .voice import align, narrate
 
 PLATFORMS = [p for p, c in CFG["plateformes"].items() if c.get("actif")]
-EDITORIAL_FAILS = ("contenu interdit", "information non vérifiée")
+EDITORIAL_FAILS = ("contenu interdit", "information non vérifiée", "affirmation non sourcée")
 
 
 def choose_keyword(keyword: str) -> str:
@@ -46,13 +46,14 @@ def _concept(run: Run, keyword: str):
 
 
 MAX_PLAN_S = 3.4   # au-delà, le plan est coupé en deux (même image, recadrage serré) : rythme sans surcoût
+LABELS = {"archive": "ARCHIVE", "reconstitution": "RECONSTITUTION 3D · IMAGE IA"}
 
 
 def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
     """Cale chaque scène (et son image) sur les mots réellement prononcés.
 
-    - Image manquante -> on reprend l'image voisine en recadrage serré (jamais de trou noir).
-    - Plan trop long -> coupé en deux plans (large puis serré) pour garder le rythme."""
+    images = {id: {"path", "kind", "credit"}}. L'étiquette (ARCHIVE / RECONSTITUTION) suit TOUJOURS l'image
+    réellement affichée. Image manquante -> image voisine en recadrage serré. Plan trop long -> coupé en deux."""
     words = voice["words"]
     starts, pos = [], 0
     for sc in script.get("scenes", []):
@@ -67,67 +68,109 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
         ws = [w for w in words if c0 <= w.get("c", -1) < c1]
         if not ws:
             continue
-        img = images.get(sc.get("visuel"))
-        out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": img, "variant": 0, "own": bool(img)})
+        m = images.get(sc.get("visuel")) or {}
+        out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": m.get("path"), "kind": m.get("kind"),
+                    "credit": m.get("credit", ""), "variant": 0, "own": bool(m.get("path")),
+                    "incrustation": sc.get("incrustation", ""), "temoignage": bool(sc.get("temoignage"))})
     if not out:
         return []
     out[0]["s"] = 0.0
     for a, b in zip(out, out[1:]):
         a["e"] = b["s"]
     out[-1]["e"] = voice["duration"] + 1.2
-    # trous : image voisine (précédente sinon suivante), en recadrage serré
     avail = [i for i, sc in enumerate(out) if sc["img"]]
     if avail:
         for i, sc in enumerate(out):
             if not sc["img"]:
                 j = min(avail, key=lambda a: (abs(a - i), a > i))
-                sc["img"], sc["variant"] = out[j]["img"], 1
-    # même image deux fois d'affilée -> on alterne large / serré
+                sc.update(img=out[j]["img"], kind=out[j]["kind"], credit=out[j]["credit"], variant=1)
     for a, b in zip(out, out[1:]):
         if a["img"] == b["img"] and a["variant"] == b["variant"]:
             b["variant"] = 1 - a["variant"]
-    # plans trop longs -> deux plans
     res = []
     for sc in out:
         if sc["e"] - sc["s"] > MAX_PLAN_S and sc["img"]:
             mid = sc["s"] + (sc["e"] - sc["s"]) * 0.5
             res.append(dict(sc, e=mid))
-            res.append(dict(sc, s=mid, variant=1 - sc["variant"]))
+            res.append(dict(sc, s=mid, variant=1 - sc["variant"], incrustation=""))
         else:
             res.append(sc)
+    for sc in res:
+        sc["label"] = LABELS.get(sc.get("kind"), "")
+        if sc["temoignage"]:
+            sc["label"] = "TÉMOIGNAGE RECONSTITUÉ · VOIX DE SYNTHÈSE"
     return res
 
 
-def get_images(run: Run, scripts: dict) -> dict:
-    """Génère la banque d'images, la fait contrôler par l'IA (pertinence + défauts), régénère les ratées 1 fois."""
-    prompts = scripts.get("visuels", {})
-    direction = scripts.get("direction_artistique", "")
-    images = visuals.fetch_all(prompts, direction)
-    info = {"demandees": len(prompts), "obtenues": len(images), "rejetees": [], "controle": "non fait"}
-    if images and CFG.get("images", {}).get("controle_ia", True):
+def get_images(run: Run, scripts: dict, facts: dict) -> dict:
+    """Banque d'images : vraies archives (Commons) en priorité, reconstitutions 3D sinon.
+    Tout passe par le contrôle visuel de l'IA ; les ratées sont remplacées une fois."""
+    vis = scripts.get("visuels", {})
+    reco_style = CFG.get("images", {}).get("style_reconstitution", "")
+    arch_q = {v: d["recherche"] for v, d in vis.items() if d["type"] == "archive"}
+    reco_p = {v: d["prompt"] for v, d in vis.items() if d["type"] == "reconstitution"}
+    pool = facts.get("articles_images", [])
+    bank = {}
+    for v, m in visuals.fetch_archives(arch_q, pool).items():
+        bank[v] = {**m, "kind": "archive"}
+    # archive introuvable -> reconstitution 3D de ce que la scène doit montrer
+    for v in arch_q:
+        if v not in bank:
+            reco_p[v] = f"3D diorama reconstruction of: {vis[v].get('montre') or arch_q[v]}"
+    for v, path in visuals.fetch_all(reco_p, reco_style).items():
+        bank[v] = {"path": path, "kind": "reconstitution", "credit": "Reconstitution générée par IA"}
+    info = {"demandees": len(vis), "obtenues": len(bank), "archives": sum(1 for m in bank.values()
+                                                                          if m["kind"] == "archive"),
+            "rejetees": [], "controle": "non fait"}
+    if bank and CFG.get("images", {}).get("controle_ia", True):
+        expect = {v: (vis[v].get("montre") or arch_q.get(v) or reco_p.get(v, "")) for v in bank}
         try:
-            rev = writer.review_images(direction, prompts, images, scripts, run)
+            rev = writer.review_images(expect, {v: m["path"] for v, m in bank.items()},
+                                       {v: m["kind"] for v, m in bank.items()}, scripts, run)
             bad = {v: r for v, r in rev.items() if not r["ok"]}
             info["controle"] = f"{len(rev) - len(bad)}/{len(rev)} validées"
             if bad:
-                redo = {v: r["prompt_corrige"] for v, r in bad.items()}
-                new = visuals.fetch_all(redo, direction, seed0=5000)
-                rev2 = writer.review_images(direction, redo, new, scripts, run) if new else {}
+                used = {m.get("page") for m in bank.values()}
+                new = {}
+                arch_redo = {v: r["prompt_corrige"] for v, r in bad.items() if bank[v]["kind"] == "archive"}
+                for v, m in visuals.fetch_archives(arch_redo, pool, avoid=used).items():
+                    new[v] = {**m, "kind": "archive"}
+                reco_redo = {v: r["prompt_corrige"] for v, r in bad.items() if v not in new}
+                for v, path in visuals.fetch_all(reco_redo, reco_style, seed0=5000).items():
+                    new[v] = {"path": path, "kind": "reconstitution", "credit": "Reconstitution générée par IA"}
+                rev2 = writer.review_images({v: bad[v]["prompt_corrige"] for v in new},
+                                            {v: m["path"] for v, m in new.items()},
+                                            {v: m["kind"] for v, m in new.items()}, scripts, run) if new else {}
                 for v, r in bad.items():
                     if rev2.get(v, {}).get("ok"):
-                        images[v] = new[v]
+                        bank[v] = new[v]
                     else:
-                        images.pop(v, None)   # mieux vaut réutiliser une bonne image qu'en montrer une ratée
-                        info["rejetees"].append(f"{v}: {r.get('defauts') or ('cliché IA' if r.get('slop') else 'hors sujet')}")
+                        bank.pop(v, None)   # mieux vaut réutiliser une bonne image qu'en montrer une ratée
+                        info["rejetees"].append(f"{v}: {r.get('defauts') or ('cliché' if r.get('slop') else 'hors sujet')}")
         except LLMError as e:
             info["controle"] = f"impossible ({e})"
             log.warning("Contrôle des images impossible : %s", e)
-    info["retenues"] = len(images)
+    info["retenues"] = len(bank)
+    info["archives_retenues"] = sum(1 for m in bank.values() if m["kind"] == "archive")
     if visuals.provider_problem():
         info["probleme"] = visuals.provider_problem()
     run.d["images"] = info
+    run.d["credits"] = sorted({m["credit"] for m in bank.values() if m["kind"] == "archive"})
     run.save()
-    return images
+    return bank
+
+
+def build_description(meta: dict, facts: dict, credits: list[str], has_reco: bool) -> str:
+    """Description honnête : sources + crédits photo + mention des reconstitutions IA."""
+    parts = [meta.get("description", "").strip()]
+    src = facts.get("sources") or []
+    if src:
+        parts.append("Sources : " + " ; ".join(f"Wikipédia – {s['titre']}" for s in src[:2]))
+    if credits:
+        parts.append("Archives : " + " ; ".join(credits[:4]))
+    if has_reco:
+        parts.append("Reconstitutions 3D et voix générées par IA.")
+    return "\n".join(p for p in parts if p)
 
 
 def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: dict, facts: dict,
@@ -146,6 +189,8 @@ def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: 
                  "scenes": len(scenes), "scenes_illustrees": sum(1 for s in scenes if s.get("img"))}
     # couverture réelle : part des phrases qui ont LEUR propre image (pas une image voisine réutilisée)
     video["couverture_images"] = round(sum(1 for s in scenes if s.get("own")) / max(1, len(scenes)), 2)
+    video["etiquettes_ok"] = all(s.get("label") for s in scenes if s.get("img"))
+    video["reconstitution"] = any(s.get("kind") == "reconstitution" for s in scenes)
     q = evaluate(plat, video, voice, editorial, facts)
     return {"video": video, "qa": q, "voice_offline": voice.get("offline", False)}
 
@@ -167,9 +212,9 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
         for round_ in range(CFG["qualite"]["max_corrections"] + 1):
             run.step(f"scripts (tour {round_ + 1})")
             scripts = writer.write_scripts(concept, facts, run, critique)
-            editorial = writer.judge(scripts, run)
+            editorial = writer.judge(scripts, facts, run)
             run.step("images")
-            images = get_images(run, scripts)
+            images = get_images(run, scripts, facts)
             to_fix = []
             for i, plat in enumerate(PLATFORMS):
                 if run.d["videos"].get(plat, {}).get("decision") == "publier":
@@ -189,9 +234,12 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
                     "path": res["video"]["path"], "duration": res["video"]["duration"], "sim": res["video"]["sim"],
                     "accroche": scripts[plat]["accroche_ecran"], "meta": {k: scripts[plat][k] for k in
                                                                           ("titre", "description", "hashtags")},
-                    "qa": q, "decision": q["decision"]}
+                    "qa": q, "decision": q["decision"], "reconstitution": res["video"]["reconstitution"]}
+                run.d["videos"][plat]["meta"]["description"] = build_description(
+                    scripts[plat], facts, run.d.get("credits", []), res["video"]["reconstitution"])
                 run.save()
-                if q["decision"] == "corriger" or (q["decision"] == "refus" and not q["eliminatoire"]):
+                if q["decision"] == "corriger" or (q["decision"] == "refus"
+                                                    and set(q["eliminatoire"]) <= {"affirmation non sourcée"}):
                     to_fix.append(f"[{plat}] {q['critique']}")
             if not to_fix:
                 break
@@ -205,6 +253,7 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
                     continue
                 meta = dict(v["meta"])
                 meta["hashtags"] = list(dict.fromkeys(meta.get("hashtags", [])[:5] + fixed))
+                meta["contenu_ia"] = bool(v.get("reconstitution"))
                 res = publish(plat, Path(v["path"]), meta)
                 if res["ok"]:
                     v["post_url"], v["media_url"], v["ig_media_id"] = res["url"], res["media_url"], res.get("id")
