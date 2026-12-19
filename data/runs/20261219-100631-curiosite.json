@@ -1,0 +1,20 @@
+{
+  "id": "20261219-100631-curiosite",
+  "keyword": "CURIOSITE",
+  "test": true,
+  "created": "2026-12-19T10:06:31+00:00",
+  "status": "failed",
+  "step": "vérification des faits",
+  "videos": {},
+  "errors": [
+    {
+      "t": "2026-12-19T10:14:13+00:00",
+      "msg": "LLMError: Aucun modèle Gemini n'a répondu: gemini-3.1-flash-lite 429"
+    }
+  ],
+  "llm_calls": 1,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ]
+}
