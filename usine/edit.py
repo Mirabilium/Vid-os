@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 from .core import CFG, ROOT, log
-from .compose import PANEL_H, render_composite
+from .compose import PANEL_H, render_composite, render_fullscreen
 from .satisfying import synth_sfx
 
 FONTS = ROOT / "assets" / "fonts"
@@ -18,6 +18,8 @@ STYLES = {
     "clean": ("Archivo Black", 84, "&H00C8B4FF", 7, 3, 1290, 15),
 }
 SUB_Y_FULLSCREEN = 1390   # position si pas d'image (animation plein écran)
+SUB_Y_PHOTO = 1235        # rendu plein écran photo : sous le centre, au-dessus de l'interface des applis
+HOOK_Y_PHOTO = 760
 
 
 def _ass_time(t: float) -> str:
@@ -31,8 +33,20 @@ def _esc(w: str) -> str:
     return w.replace("{", "(").replace("}", ")").replace("\\", "")
 
 
+# Mots qui ne doivent jamais finir un sous-titre (on les fait passer au bloc suivant).
+WEAK = set("""le la les l' un une des du de d' au aux à a en dans sur sous par pour avec sans chez vers entre
+et ou mais donc car ni que qu' qui dont où ce cet cette ces se s' ne n' me m' te t' son sa ses ton ta tes mon ma
+mes leur leurs notre votre nos vos y est sont plus très si quand comme""".split())
+
+
+def _weak(w) -> bool:
+    t = w["w"].casefold().strip(".,!?;:«»\"()")
+    return t in WEAK or (t.endswith("'") or "'" in t and t.split("'")[0] + "'" in WEAK and t.split("'")[1] == "")
+
+
 def chunk_words(words, max_chars=14, max_words=4):
-    """Blocs courts (≤ 2 lignes de max_chars) qui ne mélangent JAMAIS deux phrases.
+    """Blocs courts (≤ 2 lignes de max_chars) qui ne mélangent JAMAIS deux phrases
+    et ne finissent JAMAIS sur un petit mot (le, une, de, en, dans…).
 
     Coupe après une fin de phrase ('p' == '.'), après une virgule si le bloc a déjà 2 mots,
     et quand le bloc serait trop long. 'p' vient de voice.align (repli : ponctuation dans le mot)."""
@@ -42,16 +56,28 @@ def chunk_words(words, max_chars=14, max_words=4):
             p = "." if w["w"][-1:] in ".!?;:" else ("," if w["w"][-1:] == "," else "")
         return p
 
+    def fits(ws):
+        txt = " ".join(x["w"] for x in ws)
+        l1, l2 = _two_lines([x["w"] for x in ws], max_chars)
+        return len(txt) <= max_chars * 2 and not (l2 and len(" ".join(ws[i]["w"] for i in l2)) > max_chars)
+
     chunks, cur = [], []
     for w in words:
         if cur:
-            txt = " ".join(x["w"] for x in cur + [w])
-            l1, l2 = _two_lines([x["w"] for x in cur + [w]], max_chars)
-            too_long = len(txt) > max_chars * 2 or (l2 and len(" ".join((cur + [w])[i]["w"] for i in l2)) > max_chars)
             last = punct(cur[-1])
-            if too_long or len(cur) >= max_words or last == "." or (last == "," and len(cur) >= 2):
+            if last == "." or (last == "," and len(cur) >= 2):
                 chunks.append(cur)
                 cur = []
+            elif not fits(cur + [w]) or len(cur) >= max_words:
+                # on coupe ; les petits mots en fin de bloc partent avec le mot suivant
+                carry = []
+                while len(cur) > 1 and _weak(cur[-1]) and not punct(cur[-1]):
+                    carry.insert(0, cur.pop())
+                chunks.append(cur)
+                cur = carry
+                if cur and not fits(cur + [w]):  # cas extrême : on garde le petit mot seul plutôt que tout casser
+                    chunks.append(cur)
+                    cur = []
         cur.append(w)
     if cur:
         chunks.append(cur)
@@ -81,9 +107,12 @@ def _wrap_hook(text: str, max_chars: int = 13) -> str:
     return "\\N".join(out[:3])
 
 
-def build_ass(words, hook: str, style: str, W: int, H: int, path: Path, with_images: bool = True):
+def build_ass(words, hook: str, style: str, W: int, H: int, path: Path, with_images: bool = True,
+              layout: str = "split"):
     font, size, hl, outline, shadow, y, max_chars = STYLES[style]
-    if not with_images:
+    if layout == "photo":
+        y = SUB_Y_PHOTO
+    elif not with_images:
         y = SUB_Y_FULLSCREEN
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -95,15 +124,15 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,{outline},{shadow},5,60,60,0,1
-Style: Hook,Anton,138,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,1,11,6,5,60,60,0,1
+Style: Hook,Anton,{215 if layout == "photo" else 138},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,12,7,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = []
     if hook:
-        hook_txt = _wrap_hook(_esc(hook.upper()))
-        hy = PANEL_H // 2 if with_images else int(H * 0.40)
+        hook_txt = _wrap_hook(_esc(hook.upper()), 10 if layout == "photo" else 13)
+        hy = HOOK_Y_PHOTO if layout == "photo" else (PANEL_H // 2 if with_images else int(H * 0.40))
         # énorme, plein centre, 2,3 s : "pop" à l'entrée puis légère respiration
         lines.append(f"Dialogue: 2,{_ass_time(0)},{_ass_time(2.3)},Hook,,0,0,0,,"
                      f"{{\\an5\\pos({W//2},{hy})\\fad(0,200)\\fscx60\\fscy60"
@@ -144,8 +173,10 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     work = out.parent
     scenes = scenes or []
     n_img = sum(1 for sc in scenes if sc.get("img"))
+    photo = (CFG.get("images", {}).get("rendu", "plein_ecran") == "plein_ecran"
+             and scenes and all(sc.get("img") for sc in scenes))
     ass = work / f"{out.stem}.ass"
-    build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0)
+    build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split")
     sfx = work / f"{out.stem}.sfx.wav"
     music = pick_music()
 
@@ -169,9 +200,13 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", str(out)]
 
     log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name, sim, duration, n_img)
-    gen = render_composite(sim, seed, duration, W, H, fps, scenes, work)
-    events = _simulate_events(sim, seed, duration, W, H, fps)
-    synth_sfx(events, duration, str(sfx), seed=seed)
+    if photo:
+        gen = render_fullscreen(duration, W, H, fps, scenes, work)
+        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
+    else:
+        gen = render_composite(sim, seed, duration, W, H, fps, scenes, work)
+        events = _simulate_events(sim, seed, duration, W, H, fps)
+        synth_sfx(events, duration, str(sfx), seed=seed)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
         for fr in gen:
@@ -181,7 +216,7 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
         rc = proc.wait()
     if rc != 0:
         raise RuntimeError(f"ffmpeg a échoué (code {rc})")
-    return {"path": str(out), "duration": duration, "sim": sim, "seed": seed,
+    return {"path": str(out), "duration": duration, "sim": "photo" if photo else sim, "seed": seed,
             "music": music.name if music else None,
             "scenes": len(scenes), "scenes_illustrees": n_img}
 
@@ -194,3 +229,40 @@ def _simulate_events(sim_name, seed, duration, W, H, fps):
     for _ in range(int(round(duration * fps))):
         sim.step(1.0 / fps)
     return sim.events
+
+
+def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 0):
+    """Souffle discret à chaque coupe + petit impact grave au début (synthèse maison, aucun droit)."""
+    import wave
+
+    import numpy as np
+    rng = np.random.default_rng(seed)
+    out = np.zeros(int(duration * sr) + sr, np.float32)
+    L = int(0.42 * sr)
+    tt = np.arange(L) / sr
+    for k, t in enumerate(cuts):
+        noise = rng.standard_normal(L).astype(np.float32)
+        # bruit filtré dont la "couleur" monte puis redescend (passe-bas glissant simple)
+        cutoff = 0.04 + 0.22 * np.sin(np.pi * tt / tt[-1]) ** 2
+        y = np.zeros(L, np.float32)
+        acc = 0.0
+        for i in range(L):
+            acc += cutoff[i] * (noise[i] - acc)
+            y[i] = acc
+        env = np.sin(np.pi * np.clip(tt / (0.42 * 0.9), 0, 1)) ** 2
+        s = max(0, int((t - 0.22) * sr))          # le souffle culmine sur la coupe
+        e = min(len(out), s + L)
+        out[s:e] += (y * env * (0.9 if k % 2 else 0.75))[: e - s]
+    # impact d'ouverture (accompagne l'accroche)
+    Li = int(0.6 * sr)
+    ti = np.arange(Li) / sr
+    boom = np.sin(2 * np.pi * (55 + 40 * np.exp(-ti * 18)) * ti) * np.exp(-ti * 6)
+    out[:Li] += 1.4 * boom.astype(np.float32)
+    out = out[: int(duration * sr)]
+    peak = float(np.max(np.abs(out))) or 1.0
+    out = np.tanh(out / peak * 1.1) * 0.8
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((out * 32767).astype(np.int16).tobytes())

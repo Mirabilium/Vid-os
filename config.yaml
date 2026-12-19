@@ -13,7 +13,7 @@ llm:
   modeles: ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
   recherche_web: false          # true seulement avec facturation activée (pas dispo en gratuit)
   pause_entre_appels_s: 13      # niveau gratuit ≈ 5 requêtes/min
-  max_appels_par_video: 12
+  max_appels_par_video: 18
 
 voix:
   # Voix gratuites edge-tts. Une est tirée au hasard par vidéo pour varier.
@@ -46,13 +46,17 @@ video:
   volume_musique_db: -24        # musique (seulement si assets/music contient des pistes libres de droits)
 
 images:
-  # Une image qui illustre chaque passage (haut de l'écran) + l'animation en signature (bas).
-  fournisseurs: ["pollinations", "gemini"]   # dans l'ordre ; pollinations = gratuit
+  # Rendu plein écran : une image 9:16 par plan, contrôlée par l'IA avant montage.
+  rendu: plein_ecran            # plein_ecran | split (ancien : image en haut + animation en bas)
+  fournisseurs: ["pollinations", "gemini"]   # dans l'ordre ; pollinations = crédit gratuit quotidien
+  # Modèles Pollinations essayés dans l'ordre (le 1er qui répond est facturé en pollen, pas les autres)
+  modeles: "tongyi-mai/z-image-turbo,black-forest-labs/flux.1-schnell"
+  controle_ia: true             # Gemini regarde chaque image : hors sujet / défauts / cliché IA -> régénérée 1 fois
   gemini_payant: false          # true = autorise Gemini Image (~0,04 €/image) si Pollinations échoue
   gemini_modele: "gemini-2.5-flash-image"
   gemini_eur_par_image: 0.04
-  max_par_sujet: 8              # images partagées par les 3 versions
-  style: "cinematic semi-realistic 3D illustration, soft volumetric light, rich saturated colors, dark moody background, sharp focus, single clear subject centered, high detail"
+  max_par_sujet: 12             # images partagées par les 3 versions
+  style: "documentary photography, 35mm film, natural light, shallow depth of field, subtle film grain"
 
 qualite:
   seuil_publication: 90

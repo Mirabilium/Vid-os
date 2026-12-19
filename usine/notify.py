@@ -41,6 +41,14 @@ def report(run):
     lines = [f"{icon} {d['keyword']} — {d['status']} ({d['id']})"]
     if d.get("concept"):
         lines.append(f"Sujet : {d['concept']['titre']}")
+    im = d.get("images")
+    if im:
+        lines.append(f"🖼 Images : {im.get('retenues', im.get('obtenues', '?'))}/{im.get('demandees', '?')} gardées"
+                     f" — contrôle IA : {im.get('controle', '?')}")
+        for r in im.get("rejetees", [])[:4]:
+            lines.append(f"   rejetée {r}")
+        if im.get("probleme"):
+            lines.append(f"   ⚠️ {im['probleme']}")
     for plat, v in d.get("videos", {}).items():
         q = v.get("qa", {})
         status = v.get("post_url") or v.get("publish_error") or q.get("decision")

@@ -184,3 +184,119 @@ def render_composite(sim_name: str, seed: int, duration: float, W: int, H: int, 
         ctx.fill()
         frame.flush()
         yield bytes(frame.get_data())
+
+
+# ---------------------------------------------------------------------------
+#  Rendu plein écran (défaut) : une image 9:16 par plan, mouvement de caméra lent,
+#  coupes franches avec petit "punch", vignette + dégradé bas pour la lisibilité des sous-titres.
+# ---------------------------------------------------------------------------
+FS_OVER = 1.14          # marge pour le zoom/panoramique
+
+
+def _prepare_full(src: str, W: int, H: int, out_dir: Path) -> cairo.ImageSurface | None:
+    tw, th = int(W * FS_OVER), int(H * FS_OVER)
+    png = out_dir / f"{Path(src).stem}_fs{tw}x{th}.png"
+    if not png.exists():
+        # léger étalonnage commun à toutes les images (cohérence) : contraste, saturation contenue, netteté
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf",
+                            f"scale={tw}:{th}:force_original_aspect_ratio=increase:flags=lanczos,crop={tw}:{th},"
+                            f"eq=contrast=1.05:saturation=0.96:gamma=0.98,unsharp=5:5:0.45",
+                            "-frames:v", "1", str(png)])
+        if r.returncode != 0 or not png.exists():
+            return None
+    try:
+        return cairo.ImageSurface.create_from_png(str(png))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _overlay(W: int, H: int) -> cairo.ImageSurface:
+    ov = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    c = cairo.Context(ov)
+    # dégradé bas (zone des sous-titres et de l'interface des applis)
+    g = cairo.LinearGradient(0, H * 0.50, 0, H)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.0)
+    g.add_color_stop_rgba(0.45, 0, 0, 0, 0.38)
+    g.add_color_stop_rgba(1, 0, 0, 0, 0.72)
+    c.rectangle(0, H * 0.50, W, H * 0.50)
+    c.set_source(g)
+    c.fill()
+    # haut légèrement assombri (barre de progression, accroche)
+    g = cairo.LinearGradient(0, 0, 0, 300)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0.35)
+    g.add_color_stop_rgba(1, 0, 0, 0, 0.0)
+    c.rectangle(0, 0, W, 300)
+    c.set_source(g)
+    c.fill()
+    # vignette douce
+    rg = cairo.RadialGradient(W / 2, H * 0.45, H * 0.30, W / 2, H * 0.45, H * 0.78)
+    rg.add_color_stop_rgba(0, 0, 0, 0, 0.0)
+    rg.add_color_stop_rgba(1, 0, 0, 0, 0.42)
+    c.rectangle(0, 0, W, H)
+    c.set_source(rg)
+    c.fill()
+    return ov
+
+
+def render_fullscreen(duration: float, W: int, H: int, fps: int, scenes: list[dict], work: Path,
+                      accent=(1.0, 0.85, 0.1)):
+    """Générateur d'images BGRA. scenes = [{'s','e','img','variant'}] jointives, toutes avec image."""
+    surfaces = {}
+    for sc in scenes:
+        if sc.get("img") and sc["img"] not in surfaces:
+            surfaces[sc["img"]] = _prepare_full(sc["img"], W, H, work)
+    plans = [dict(sc, surf=surfaces.get(sc.get("img"))) for sc in scenes if surfaces.get(sc.get("img"))]
+    if not plans:
+        raise RuntimeError("aucune image exploitable pour le rendu plein écran")
+    ov = _overlay(W, H)
+    frame = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(frame)
+
+    def draw(sc, idx, t):
+        surf = sc["surf"]
+        iw, ih = surf.get_width(), surf.get_height()
+        span = max(0.6, sc["e"] - sc["s"])
+        p = min(1.0, max(0.0, (t - sc["s"]) / span))
+        var = sc.get("variant", 0)
+        base = 1.0 if var == 0 else 1.22                      # variante = recadrage serré (nouveau plan)
+        zoom_in = (idx + var) % 2 == 0
+        z = base * ((1.0 + 0.06 * p) if zoom_in else (1.06 - 0.06 * p))
+        z *= 1.0 + 0.045 * max(0.0, 1 - (t - sc["s"]) / 0.22) ** 2   # "punch" à la coupe
+        # point de cadrage : centre, ou décalé pour la variante
+        fx = [0.0, 0.18, -0.18][(idx + var) % 3] if var else 0.0
+        fy = -0.08 if var else 0.0
+        drift = (1 if idx % 2 else -1) * 0.035 * W * (p - 0.5)
+        s = z * max(W / iw, H / ih) * FS_OVER
+        ctx.save()
+        ctx.translate(W / 2 - fx * W * (z - 0.9) - drift, H / 2 - fy * H * (z - 0.9))
+        ctx.scale(s, s)
+        ctx.set_source_surface(surf, -iw / 2, -ih / 2)
+        ctx.get_source().set_filter(cairo.FILTER_GOOD)
+        ctx.paint()
+        ctx.restore()
+
+    n = int(round(duration * fps))
+    cur = 0
+    for i in range(n):
+        t = i / fps
+        while cur + 1 < len(plans) and t >= plans[cur + 1]["s"]:
+            cur += 1
+        ctx.set_source_rgb(0, 0, 0)
+        ctx.paint()
+        draw(plans[cur], cur, t)
+        ctx.set_source_surface(ov)
+        ctx.paint()
+        # flash très bref à chaque coupe (dynamise sans agresser)
+        since = t - plans[cur]["s"]
+        if cur > 0 and since < 0.08:
+            ctx.set_source_rgba(1, 1, 1, 0.10 * (1 - since / 0.08))
+            ctx.paint()
+        # barre de progression fine
+        ctx.set_source_rgba(1, 1, 1, 0.16)
+        ctx.rectangle(0, 0, W, 8)
+        ctx.fill()
+        ctx.set_source_rgba(*accent, 0.95)
+        ctx.rectangle(0, 0, W * (i + 1) / n, 8)
+        ctx.fill()
+        frame.flush()
+        yield bytes(frame.get_data())

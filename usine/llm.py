@@ -1,6 +1,7 @@
 """Appels Gemini (niveau gratuit) avec cache disque, réponse JSON, quotas et repli entre modèles."""
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import re
@@ -31,12 +32,29 @@ def _extract_json(text: str):
     return json.loads(text[start:])
 
 
-def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True) -> dict:
-    """Envoie un prompt, renvoie un objet JSON. grounded=True active la recherche Google (vérif des faits)."""
+def _thumb(path: str) -> bytes:
+    """Miniature JPEG (512 px de large) pour l'envoyer à Gemini sans gaspiller de quota."""
+    import subprocess
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=512:-2", "-frames:v", "1",
+                        "-q:v", "4", "-f", "image2pipe", "-vcodec", "mjpeg", "-"], capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        raise LLMError(f"miniature impossible : {path}")
+    return r.stdout
+
+
+def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
+        images: list[str] | None = None) -> dict:
+    """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
+    grounded=True active la recherche Google (vérif des faits)."""
     key = secret("GEMINI_API_KEY")
     if not key:
         raise LLMError("GEMINI_API_KEY manquante (voir docs/API_CONFIGURATION.md)")
-    h = hashlib.sha1(f"{grounded}|{temperature}|{prompt}".encode()).hexdigest()
+    img_parts = []
+    for ip in images or []:
+        b = _thumb(ip)
+        img_parts.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(b).decode()}})
+    ih = hashlib.sha1("".join(p["inlineData"]["data"] for p in img_parts).encode()).hexdigest()
+    h = hashlib.sha1(f"{grounded}|{temperature}|{prompt}|{ih}".encode()).hexdigest()
     cpath = CACHE / f"{h}.json"
     if use_cache and cpath.exists():
         return read_json(cpath, {})
@@ -44,7 +62,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
         if run.d["llm_calls"] >= CFG["llm"]["max_appels_par_video"]:
             raise LLMError("Plafond d'appels IA atteint pour cette vidéo (protection quota).")
     def build_body(with_search: bool) -> dict:
-        b = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        b = {"contents": [{"role": "user", "parts": [{"text": prompt}] + img_parts}],
              "generationConfig": {"temperature": temperature}}
         if with_search:
             b["tools"] = [{"google_search": {}}]

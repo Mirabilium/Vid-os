@@ -1,11 +1,10 @@
-"""Images d'illustration : chaque passage de la narration montre ce qui est dit.
+"""Images d'illustration plein écran (9:16) : chaque passage de la narration montre ce qui est dit.
 
-Fournisseurs (dans l'ordre de config.yaml > images.fournisseurs) :
-- pollinations : gratuit. Avec POLLINATIONS_KEY (compte gratuit) = pas de filigrane + limites plus larges.
-                 Sans clé : 1 image / 15 s et filigrane possible -> on recadre fort, mais mieux vaut la clé.
-- gemini       : payant (~0,04 $/image), seulement si images.gemini_payant: true (facturation Google activée).
-Images en cache (même prompt = jamais régénérée). Si tout échoue, la vidéo garde l'animation seule
-et la QA retire des points (la vidéo ne sera alors pas publiée).
+Fournisseurs (config.yaml > images.fournisseurs) :
+- pollinations : API gen.pollinations.ai avec POLLINATIONS_KEY (crédit "pollen" gratuit quotidien).
+                 Modèles essayés dans l'ordre de images.modeles (z-image-turbo = photoréaliste, peu cher).
+- gemini       : payant (~0,04 $/image), seulement si images.gemini_payant: true.
+Images en cache (même prompt + modèle = jamais régénérée).
 """
 from __future__ import annotations
 
@@ -22,57 +21,66 @@ from .core import CFG, WORK, can_spend, log, secret, spend
 CACHE = WORK / "img_cache"
 CACHE.mkdir(parents=True, exist_ok=True)
 _last = [0.0]
+_blocked = {"pollinations": None}   # raison si le fournisseur est hors service pour ce run (crédit épuisé…)
+GEN_W, GEN_H = 1088, 1920           # vertical natif (multiples de 16, < 2,36 Mpx)
 
-NEGATIVE = ("text, letters, words, caption, watermark, logo, signature, subtitles, blurry, deformed, "
-            "extra fingers, low quality, gore, blood")
+# Ajouté à chaque prompt : vise la photo "réelle", pas le rendu IA lisse et générique.
+ANTI_SLOP = ("natural imperfections, realistic textures, true-to-life proportions, no text, no letters, "
+             "no watermark, no logo, no frame, no border")
 
 
-def _style() -> str:
-    return CFG.get("images", {}).get(
-        "style", "cinematic semi-realistic 3D illustration, soft volumetric light, rich colors, "
-                 "dark moody background, sharp focus, subject centered, high detail")
+def _cfg():
+    return CFG.get("images", {})
 
 
 def _pollinations(prompt: str, seed: int, out: Path) -> bool:
+    if _blocked["pollinations"]:
+        return False
     key = secret("POLLINATIONS_KEY")
-    W, H = 1024, 1120
-    q = urllib.parse.quote(prompt[:900])
-    params = {"model": "flux", "width": W, "height": H, "seed": seed, "nologo": "true",
-              "private": "true", "enhance": "false", "negative_prompt": NEGATIVE}
+    q = urllib.parse.quote(prompt[:1500], safe="")
     if key:
-        url, headers = f"https://gen.pollinations.ai/image/{q}", {"Authorization": f"Bearer {key}"}
-        pause = 3
-    else:
-        url, headers = f"https://image.pollinations.ai/prompt/{q}", {}
-        pause = 16  # niveau anonyme : 1 requête / 15 s
-    for attempt in range(3):
+        url, headers, pause = f"https://gen.pollinations.ai/image/{q}", {"Authorization": f"Bearer {key}"}, 2
+        params = {"model": _cfg().get("modeles", "tongyi-mai/z-image-turbo,black-forest-labs/flux.1-schnell"),
+                  "width": GEN_W, "height": GEN_H, "seed": seed}
+    else:  # ancien accès anonyme (lent, filigrane possible) : dépannage seulement
+        url, headers, pause = f"https://image.pollinations.ai/prompt/{q}", {}, 16
+        params = {"model": "flux", "width": 768, "height": 1344, "seed": seed, "nologo": "true", "private": "true"}
+    for attempt in range(4):
         wait = pause - (time.time() - _last[0])
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
         try:
-            r = requests.get(url, params=params, headers=headers, timeout=180)
+            r = requests.get(url, params=params, headers=headers, timeout=240)
         except requests.RequestException as e:
             log.warning("pollinations: %s", e)
+            time.sleep(5 * (attempt + 1))
             continue
-        if r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 20000:
+        ctype = r.headers.get("content-type", "")
+        if r.status_code == 200 and ctype.startswith("image") and len(r.content) > 30000:
             out.write_bytes(r.content)
             spend("pollinations", 0.0)
             return True
-        log.warning("pollinations %s: %s", r.status_code, r.text[:200] if not r.headers.get(
-            "content-type", "").startswith("image") else "image trop petite")
-        time.sleep(10 * (attempt + 1))
+        detail = r.text[:300] if not ctype.startswith("image") else "image trop petite"
+        log.warning("pollinations %s: %s", r.status_code, detail)
+        if r.status_code in (401, 402, 403):
+            _blocked["pollinations"] = (f"Pollinations {r.status_code} : "
+                                        + ("crédit pollen épuisé" if r.status_code == 402 else "clé refusée")
+                                        + f" ({detail[:120]})")
+            return False
+        ra = r.headers.get("Retry-After")
+        time.sleep(float(ra) if ra and ra.replace(".", "").isdigit() else 8 * (attempt + 1))
     return False
 
 
 def _gemini(prompt: str, out: Path) -> bool:
-    ic = CFG.get("images", {})
+    ic = _cfg()
     key = secret("GEMINI_API_KEY")
     cost = ic.get("gemini_eur_par_image", 0.04)
     if not (ic.get("gemini_payant") and key and can_spend(cost)):
         return False
-    body = {"contents": [{"role": "user", "parts": [{"text": f"{prompt}. Vertical 4:5 image. Absolutely no text."}]}],
-            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "4:5"}}}
+    body = {"contents": [{"role": "user", "parts": [{"text": f"{prompt}. Vertical 9:16 photo. Absolutely no text."}]}],
+            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16"}}}
     try:
         r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/"
                           f"{ic.get('gemini_modele', 'gemini-2.5-flash-image')}:generateContent",
@@ -90,27 +98,30 @@ def _gemini(prompt: str, out: Path) -> bool:
 PROVIDERS = {"pollinations": lambda p, s, o: _pollinations(p, s, o), "gemini": lambda p, s, o: _gemini(p, o)}
 
 
-def image_for(prompt: str, seed: int = 7) -> Path | None:
-    """Renvoie le chemin d'une image (PNG/JPG) pour ce prompt, ou None."""
-    full = f"{prompt}, {_style()}, no text"
-    h = hashlib.sha1(full.encode()).hexdigest()[:16]
-    for ext in (".img",):
-        p = CACHE / f"{h}{ext}"
-        if p.exists() and p.stat().st_size > 20000:
-            return p
+def full_prompt(prompt: str, direction: str = "") -> str:
+    style = direction or _cfg().get("style", "")
+    return f"{prompt}. {style}. {ANTI_SLOP}"
+
+
+def image_for(prompt: str, seed: int = 7, direction: str = "") -> Path | None:
+    """Renvoie le chemin d'une image pour ce prompt, ou None."""
+    full = full_prompt(prompt, direction)
+    h = hashlib.sha1(f"{full}|{seed}|{_cfg().get('modeles', '')}|{GEN_W}x{GEN_H}".encode()).hexdigest()[:16]
     out = CACHE / f"{h}.img"
-    for name in CFG.get("images", {}).get("fournisseurs", ["pollinations", "gemini"]):
+    if out.exists() and out.stat().st_size > 30000:
+        return out
+    for name in _cfg().get("fournisseurs", ["pollinations", "gemini"]):
         fn = PROVIDERS.get(name)
         if fn and fn(full, seed, out):
             return out
     return None
 
 
-def fetch_all(visuals: dict[str, str]) -> dict[str, str]:
-    """{id: prompt} -> {id: chemin}. Les images manquantes sont simplement absentes du résultat."""
+def fetch_all(visuals: dict[str, str], direction: str = "", seed0: int = 1000) -> dict[str, str]:
+    """{id: prompt} -> {id: chemin}. Les images manquantes sont absentes du résultat."""
     res = {}
     for i, (vid, prompt) in enumerate(visuals.items()):
-        p = image_for(prompt, seed=1000 + i)
+        p = image_for(prompt, seed=seed0 + i, direction=direction)
         if p:
             res[vid] = str(p)
         else:
@@ -118,6 +129,10 @@ def fetch_all(visuals: dict[str, str]) -> dict[str, str]:
     return res
 
 
+def provider_problem() -> str | None:
+    return _blocked["pollinations"]
+
+
 def watermark_risk() -> bool:
     """Vrai si les images viennent de Pollinations anonyme (filigrane possible)."""
-    return not secret("POLLINATIONS_KEY") and "pollinations" in CFG.get("images", {}).get("fournisseurs", [])
+    return not secret("POLLINATIONS_KEY") and "pollinations" in _cfg().get("fournisseurs", [])

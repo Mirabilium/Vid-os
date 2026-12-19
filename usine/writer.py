@@ -52,23 +52,33 @@ Réponds UNIQUEMENT en JSON :
     return ask(prompt, run=run, grounded=True, temperature=0.2)
 
 
-VISUAL_GUIDE = """Visuels (TRÈS important, c'est ce qui arrête le scroll) :
-- La narration est découpée en "scenes" : 1 phrase courte chacune (6 à 14 mots, 2 à 5 secondes).
-- Chaque scène pointe vers une image ("visuel") qui MONTRE LITTÉRALEMENT ce qui est dit à ce moment
-  (si on parle du nez bouché -> gros plan d'un nez pincé par des doigts ; des cordes vocales -> vue
-  en coupe stylisée de la gorge avec les cordes vocales qui vibrent ; de l'air bloqué -> flux d'air lumineux
-  qui bute contre une paroi). Jamais d'image décorative ou vague.
-- La 1re image est la plus frappante (elle accompagne l'accroche).
-- Prompts d'image en ANGLAIS, concrets : sujet + action + cadrage (close-up, cross-section, wide shot…)
-  + ambiance. Un seul sujet clair par image, centré. AUCUN texte, chiffre, logo ou lettre dans l'image.
-- Pas de personne réelle ni de marque, rien de gore (anatomie = schéma stylisé éducatif).
-- Une image peut servir dans plusieurs scènes et sur plusieurs plateformes (économie) ;
-  idéalement une image différente toutes les 1 à 2 scènes."""
+VISUAL_GUIDE = """Visuels plein écran (c'est ce qui arrête le scroll — ZÉRO image "IA générique") :
+- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes).
+- Chaque scène a SA propre image, qui MONTRE LITTÉRALEMENT ce qui est dit à ce moment.
+  Deux scènes qui se suivent n'ont jamais la même image.
+- Choisis UNE direction artistique pour toute la vidéo ("direction_artistique", en anglais), cohérente et
+  réaliste, par exemple : "documentary photography, 35mm film, natural light, shallow depth of field",
+  "macro photography, studio lighting, black background", "clean scientific illustration, cross-section,
+  muted palette, editorial magazine style", "archival-looking photograph, film grain". Pas de "cinematic 3D".
+- Prompts d'image en ANGLAIS, très concrets : sujet précis + action/état + cadrage (extreme close-up,
+  macro, overhead shot, cross-section, wide shot…) + lumière. Un seul sujet clair. Décris l'objet réel dont
+  on parle (l'œil dans un miroir de salle de bain, la pupille en macro, un pendule de laiton…).
+- INTERDIT (c'est ça, le "slop" IA) : portrait générique d'une personne qui fixe la caméra, femme/homme
+  "mystérieux", cerveau lumineux, galaxie/particules décoratives, néons sans raison, visages en gros plan
+  inventés, mains visibles en détail, scènes fantasy, texte/chiffres/logos dans l'image.
+  Une personne seulement si l'action l'exige : de dos, en silhouette, ou partie du corps (sans mains en gros plan).
+- Pas de personne réelle ni de marque, rien de gore (anatomie = schéma éducatif ou macro propre).
+- La 1re image est la plus frappante (elle porte l'accroche).
+- Les 3 versions partagent la même banque d'images (économie) mais pas forcément dans le même ordre."""
+
+HOOK_GUIDE = """Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION
+ou une promesse (affirmation choc, contradiction, défi) — jamais un titre descriptif ou passif.
+Bon : "Ton cerveau te ment", "Tu ne l'as jamais vu", "Ce miroir triche". Mauvais : "L'illusion du miroir"."""
 
 
 def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     p = CFG["plateformes"]
-    max_vis = CFG.get("images", {}).get("max_par_sujet", 8)
+    max_vis = CFG.get("images", {}).get("max_par_sujet", 12)
     def words(rng):
         return f"{int(rng[0]*WPS)}-{int(rng[1]*WPS)} mots"
     fix = f"\nCorrige impérativement ces défauts relevés par le contrôle qualité :\n{critique}\n" if critique else ""
@@ -77,15 +87,16 @@ Faits vérifiés (seule matière autorisée) : {json.dumps(facts.get('faits_veri
 À ne pas affirmer : {facts.get('nuances', '')}
 {STYLE_GUIDE}
 {VISUAL_GUIDE}
+{HOOK_GUIDE}
 {fix}
 - youtube : narration claire, construite, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])} au total.
 - tiktok : accroche brutale dès le 1er mot, rythme rapide, ton complice, petite tension au milieu ; {words(p['tiktok']['duree_cible_s'])} au total.
 - instagram : version la plus courte et la plus "à sauvegarder/partager", formulation élégante ; {words(p['instagram']['duree_cible_s'])} au total.
 Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
-JSON attendu ("visuels" : {max_vis} images MAX, partagées par les 3 versions) :
-{{"visuels":{{"v1":"english image prompt…","v2":"…"}},
-"youtube":{{"accroche_ecran":"3 à 5 mots percutants (affichés en énorme)","scenes":[{{"texte":"1re phrase","visuel":"v1"}},{{"texte":"…","visuel":"v2"}}],"titre":"titre ≤ 70 caractères, sans clickbait mensonger","description":"2 phrases + source principale","hashtags":["#..."]}},
+JSON attendu ("visuels" : entre 8 et {max_vis} images, partagées par les 3 versions) :
+{{"direction_artistique":"english style line for ALL images","visuels":{{"v1":"english image prompt…","v2":"…"}},
+"youtube":{{"accroche_ecran":"2 à 5 mots qui créent une tension","scenes":[{{"texte":"1re phrase","visuel":"v1"}},{{"texte":"…","visuel":"v2"}}],"titre":"titre ≤ 70 caractères, sans clickbait mensonger","description":"2 phrases + source principale","hashtags":["#..."]}},
 "tiktok":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende courte + question","hashtags":["#..."]}},
 "instagram":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende soignée + appel à sauvegarder","hashtags":["#..."]}}}}"""
     data = ask(prompt, run=run, temperature=0.85)
@@ -123,3 +134,39 @@ orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, trompeur, m�
 visuels_coherents (bool : chaque image décrite montre vraiment ce que dit sa scène), critique (défauts précis à corriger).
 JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"orthographe_ok":true,"contenu_interdit":false,"visuels_coherents":true,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
     return ask(prompt, run=run, temperature=0.2, use_cache=False)
+
+
+def review_images(direction: str, prompts: dict[str, str], paths: dict[str, str], scripts: dict, run) -> dict:
+    """Contrôle visuel par Gemini (1 seul appel pour toutes les images) : pertinence + défauts "IA".
+
+    Renvoie {id: {"ok": bool, "pertinence": 0-10, "defauts": "...", "prompt_corrige": "..."}}."""
+    ids = [v for v in prompts if v in paths]
+    if not ids:
+        return {}
+    usage = {}
+    for plat in ("youtube", "tiktok", "instagram"):
+        for sc in (scripts.get(plat) or {}).get("scenes", []):
+            if sc.get("visuel") in paths:
+                usage.setdefault(sc["visuel"], sc["texte"])
+    lines = "\n".join(f"Image {k + 1} = {v} : doit montrer « {usage.get(v, '')} » (prompt : {prompts[v]})"
+                      for k, v in enumerate(ids))
+    prompt = f"""Tu es directeur artistique d'une chaîne de vidéos courtes haut de gamme. Voici {len(ids)} images
+générées par IA, dans l'ordre. Direction artistique voulue : {direction}
+{lines}
+
+Sois impitoyable. Pour chaque image, note :
+- pertinence (0-10) : montre-t-elle clairement ce que dit la phrase ? (un portrait générique = 2 max)
+- defauts : artefacts IA visibles (mains/doigts ratés, visage déformé, yeux bizarres, objets fondus,
+  texte ou pseudo-lettres, filigrane, flou, rendu plastique "IA", incohérence physique) — "" si aucun
+- slop (bool) : image décorative, générique ou cliché IA (personne qui fixe l'objectif, cerveau lumineux…)
+- prompt_corrige : si pertinence < 7, défaut ou slop, un NOUVEAU prompt anglais concret qui corrige le problème
+JSON : {{"v1":{{"pertinence":8,"defauts":"","slop":false,"prompt_corrige":""}}, ...}} (clés = identifiants v…)"""
+    data = ask(prompt, run=run, temperature=0.2, images=[paths[v] for v in ids])
+    out = {}
+    for v in ids:
+        r = data.get(v) or {}
+        pert = int(r.get("pertinence", 0) or 0)
+        out[v] = {"ok": pert >= 7 and not r.get("defauts") and not r.get("slop"), "pertinence": pert,
+                  "defauts": r.get("defauts", ""), "slop": bool(r.get("slop")),
+                  "prompt_corrige": r.get("prompt_corrige") or prompts[v]}
+    return out

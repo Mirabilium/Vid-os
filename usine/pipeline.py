@@ -45,8 +45,14 @@ def _concept(run: Run, keyword: str):
     raise LLMError("Aucun concept n'a passé la vérification des faits.")
 
 
+MAX_PLAN_S = 3.4   # au-delà, le plan est coupé en deux (même image, recadrage serré) : rythme sans surcoût
+
+
 def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
-    """Cale chaque scène (et son image) sur les mots réellement prononcés."""
+    """Cale chaque scène (et son image) sur les mots réellement prononcés.
+
+    - Image manquante -> on reprend l'image voisine en recadrage serré (jamais de trou noir).
+    - Plan trop long -> coupé en deux plans (large puis serré) pour garder le rythme."""
     words = voice["words"]
     starts, pos = [], 0
     for sc in script.get("scenes", []):
@@ -61,22 +67,67 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
         ws = [w for w in words if c0 <= w.get("c", -1) < c1]
         if not ws:
             continue
-        out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": images.get(sc.get("visuel"))})
+        img = images.get(sc.get("visuel"))
+        out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": img, "variant": 0, "own": bool(img)})
     if not out:
         return []
-    # scènes jointives : chaque image reste jusqu'au début de la suivante ; la 1re démarre à 0
     out[0]["s"] = 0.0
     for a, b in zip(out, out[1:]):
         a["e"] = b["s"]
     out[-1]["e"] = voice["duration"] + 1.2
-    # une même image sur 2 scènes d'affilée = une seule scène (pas de "saut" de zoom)
-    merged = [out[0]]
-    for sc in out[1:]:
-        if sc["img"] == merged[-1]["img"]:
-            merged[-1]["e"] = sc["e"]
+    # trous : image voisine (précédente sinon suivante), en recadrage serré
+    avail = [i for i, sc in enumerate(out) if sc["img"]]
+    if avail:
+        for i, sc in enumerate(out):
+            if not sc["img"]:
+                j = min(avail, key=lambda a: (abs(a - i), a > i))
+                sc["img"], sc["variant"] = out[j]["img"], 1
+    # même image deux fois d'affilée -> on alterne large / serré
+    for a, b in zip(out, out[1:]):
+        if a["img"] == b["img"] and a["variant"] == b["variant"]:
+            b["variant"] = 1 - a["variant"]
+    # plans trop longs -> deux plans
+    res = []
+    for sc in out:
+        if sc["e"] - sc["s"] > MAX_PLAN_S and sc["img"]:
+            mid = sc["s"] + (sc["e"] - sc["s"]) * 0.5
+            res.append(dict(sc, e=mid))
+            res.append(dict(sc, s=mid, variant=1 - sc["variant"]))
         else:
-            merged.append(sc)
-    return merged
+            res.append(sc)
+    return res
+
+
+def get_images(run: Run, scripts: dict) -> dict:
+    """Génère la banque d'images, la fait contrôler par l'IA (pertinence + défauts), régénère les ratées 1 fois."""
+    prompts = scripts.get("visuels", {})
+    direction = scripts.get("direction_artistique", "")
+    images = visuals.fetch_all(prompts, direction)
+    info = {"demandees": len(prompts), "obtenues": len(images), "rejetees": [], "controle": "non fait"}
+    if images and CFG.get("images", {}).get("controle_ia", True):
+        try:
+            rev = writer.review_images(direction, prompts, images, scripts, run)
+            bad = {v: r for v, r in rev.items() if not r["ok"]}
+            info["controle"] = f"{len(rev) - len(bad)}/{len(rev)} validées"
+            if bad:
+                redo = {v: r["prompt_corrige"] for v, r in bad.items()}
+                new = visuals.fetch_all(redo, direction, seed0=5000)
+                rev2 = writer.review_images(direction, redo, new, scripts, run) if new else {}
+                for v, r in bad.items():
+                    if rev2.get(v, {}).get("ok"):
+                        images[v] = new[v]
+                    else:
+                        images.pop(v, None)   # mieux vaut réutiliser une bonne image qu'en montrer une ratée
+                        info["rejetees"].append(f"{v}: {r.get('defauts') or ('cliché IA' if r.get('slop') else 'hors sujet')}")
+        except LLMError as e:
+            info["controle"] = f"impossible ({e})"
+            log.warning("Contrôle des images impossible : %s", e)
+    info["retenues"] = len(images)
+    if visuals.provider_problem():
+        info["probleme"] = visuals.provider_problem()
+    run.d["images"] = info
+    run.save()
+    return images
 
 
 def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: dict, facts: dict,
@@ -93,6 +144,8 @@ def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: 
     else:
         video = {"path": str(out), "duration": voice["duration"] + 1.2, "sim": sim, "seed": seed,
                  "scenes": len(scenes), "scenes_illustrees": sum(1 for s in scenes if s.get("img"))}
+    # couverture réelle : part des phrases qui ont LEUR propre image (pas une image voisine réutilisée)
+    video["couverture_images"] = round(sum(1 for s in scenes if s.get("own")) / max(1, len(scenes)), 2)
     q = evaluate(plat, video, voice, editorial, facts)
     return {"video": video, "qa": q, "voice_offline": voice.get("offline", False)}
 
@@ -116,8 +169,7 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
             scripts = writer.write_scripts(concept, facts, run, critique)
             editorial = writer.judge(scripts, run)
             run.step("images")
-            images = visuals.fetch_all(scripts.get("visuels", {}))
-            run.d["images"] = {"demandees": len(scripts.get("visuels", {})), "obtenues": len(images)}
+            images = get_images(run, scripts)
             to_fix = []
             for i, plat in enumerate(PLATFORMS):
                 if run.d["videos"].get(plat, {}).get("decision") == "publier":

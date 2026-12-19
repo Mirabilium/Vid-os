@@ -13,14 +13,15 @@ S = {"accroche_ecran": "Ta langue te trahit", "titre": "Ta langue est unique",
      "scenes": [{"texte": t, "visuel": f"v{1 + i % 4}"} for i, t in enumerate(phr)],
      "description": "Un fait étonnant sur ton corps.", "hashtags": ["#corps", "#science"]}
 VIS = {f"v{i}": f"test {i}" for i in range(1, 5)}
-SRC = ["mandelbrot=s=1024x1120", "testsrc2=s=1024x1120", "cellauto=s=1024x1120:rule=110", "life=s=1024x1120:mold=10"]
-def fake_image(prompt, seed=0):
+SRC = ["mandelbrot=s=1088x1920", "testsrc2=s=1088x1920", "cellauto=s=1088x1920:rule=110", "life=s=1088x1920:mold=10"]
+def fake_image(prompt, seed=0, direction=""):
     k = int(prompt.split()[-1]) - 1
-    out = visuals.CACHE / f"test{k}.png"
+    out = visuals.CACHE / f"testfs{k}.png"
     if not out.exists():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", SRC[k], "-frames:v", "1", str(out)], check=True)
     return out
 visuals.image_for = fake_image
+writer.review_images = lambda d, p, paths, s, r: {v: {"ok": True, "pertinence": 9, "defauts": "", "slop": False, "prompt_corrige": p[v]} for v in paths}
 trends.collect = lambda s: {"wikipedia": [], "limites": ["test"]}
 writer.plan_concepts = lambda *a: [{"titre": "Empreinte de la langue", "fait_central": "x",
                                     "potentiel_viral": 8, "certitude_fait": 8}]

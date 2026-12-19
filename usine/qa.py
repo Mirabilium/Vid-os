@@ -60,13 +60,16 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
     if blk > 2:
         elim.append(f"écran noir {blk:.1f}s")
     n_sc, n_img = video.get("scenes", 0), video.get("scenes_illustrees", 0)
+    cov = video.get("couverture_images", n_img / n_sc if n_sc else 0)
     notes = []
     if n_img == 0:
         v -= 9
-        notes.append("aucune image d'illustration (fournisseur d'images indisponible)")
-    elif n_sc and n_img / n_sc < 0.7:
-        v -= 4
-        notes.append(f"seulement {n_img}/{n_sc} scènes illustrées")
+        elim.append("aucune image d'illustration")
+    elif cov < 0.6:
+        elim.append(f"trop peu d'images ({int(cov * 100)} % des plans ont leur propre image)")
+    elif cov < 0.85:
+        v -= 3
+        notes.append(f"{int(cov * 100)} % des plans ont leur propre image (images voisines réutilisées)")
     if n_img and watermark_risk():
         v -= 3
         notes.append("images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)")
