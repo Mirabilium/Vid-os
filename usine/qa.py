@@ -125,8 +125,12 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
         det["scenario"] = max(0, det["scenario"] - 4)
     if e.get("contenu_interdit"):
         elim.append("contenu interdit")
-    if facts.get("verdict") in ("faux", "incertain"):
+    if facts.get("verdict") in ("faux", "incertain") or not facts.get("sources"):
         elim.append("information non vérifiée")
+    if e.get("affirmations_non_sourcees"):
+        elim.append("affirmation non sourcée")
+    if video.get("etiquettes_ok") is False:
+        elim.append("image sans étiquette archive/reconstitution")
 
     score = sum(det[k] for k in ("accroche", "scenario", "visuel", "audio", "montage", "sous_titres", "originalite"))
     q = CFG["qualite"]
