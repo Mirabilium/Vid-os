@@ -1,4 +1,4 @@
-# Usine à vidéos — « Le Saviez-Tu »
+# Usine à vidéos — « Mirabilium »
 
 Un mot-clé sur Telegram → 3 vidéos (YouTube Shorts, TikTok, Reels) → contrôle qualité /100 → publication automatique → stats.
 
