@@ -1,0 +1,155 @@
+{
+  "id": "20261219-102640-curiosite",
+  "keyword": "CURIOSITE",
+  "test": true,
+  "created": "2026-12-19T10:26:40+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-102640-curiosite/youtube-a97f7515ce95-832354.mp4",
+      "duration": 47.4,
+      "sim": "pendules",
+      "accroche": "Chante sans ton nez",
+      "meta": {
+        "titre": "Pourquoi est-il impossible de chanter le nez bouché ?",
+        "description": "Découvre la mécanique physique qui empêche ta voix de fonctionner quand l'air ne peut plus sortir. Le blocage des voies respiratoires annule immédiatement la vibration des cordes vocales. Source : physiologie de la phonation.",
+        "hashtags": [
+          "#science",
+          "#voix",
+          "#corpshumain",
+          "#physique"
+        ]
+      },
+      "qa": {
+        "score": 83,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.0,
+            "silence_max_s": 0.936508,
+            "noir_s": 0,
+            "duree_s": 47.4,
+            "mots_par_s": 2.79
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 14,
+          "originalite": 2
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche écran 'Chante sans ton nez' manque d'impact et de mystère. La narration scientifique est exacte et bien articulée, mais le texte est un peu trop dense et didactique pour du contenu Short grand public, ce qui peut freiner la rétention avant la fin."
+      },
+      "decision": "corriger"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-102640-curiosite/tiktok-1ca8abbdc58f-22607.mp4",
+      "duration": 60.36,
+      "sim": "multiplication",
+      "accroche": "Bloque tout et chante",
+      "meta": {
+        "titre": "Le test impossible du fredonnement",
+        "description": "Fais le test en direct et dis-moi si tu as réussi ! Tu as tenu combien de temps ?",
+        "hashtags": [
+          "#experience",
+          "#humour",
+          "#voix",
+          "#science"
+        ]
+      },
+      "qa": {
+        "score": 84,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.0,
+            "silence_max_s": 0.886848,
+            "noir_s": 0,
+            "duree_s": 60.4,
+            "mots_par_s": 2.99
+          },
+          "montage": 13,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 13,
+          "originalite": 3
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "Bonne amorce immersive et participative, mais le script est nettement trop long et verbeux (plus de 140 mots). Le rythme chute au milieu avec une explication physique trop détaillée pour le format TikTok, au risque de perdre l'attention de l'utilisateur."
+      },
+      "decision": "corriger"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-102640-curiosite/instagram-46e79a23049b-998064.mp4",
+      "duration": 33.82,
+      "sim": "anneaux",
+      "accroche": "Fredonner le nez bouché",
+      "meta": {
+        "titre": "Le mystère du fredonnement impossible",
+        "description": "Une démonstration simple de la mécanique de la phonation humaine. Enregistre ce post pour t'en souvenir et teste tes amis !",
+        "hashtags": [
+          "#anatomie",
+          "#curiosité",
+          "#physiologie",
+          "#reelsfrance"
+        ]
+      },
+      "qa": {
+        "score": 82,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.9,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 33.8,
+            "mots_par_s": 2.61
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 10,
+          "scenario": 15,
+          "originalite": 2
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche texte est trop banale et manque de dynamisme pour captiver dès les 2 premières secondes du scroll. Le déroulé est concis et l'appel à l'action d'enregistrement est pertinent pour la plateforme, mais l'ensemble reste très académique et manque de relief visuel."
+      },
+      "decision": "corriger"
+    }
+  },
+  "errors": [],
+  "llm_calls": 7,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Ferme les narines et essaye de chanter...",
+    "fait_central": "Il est physiquement impossible de fredonner (chantonner la bouche fermée) en se bouchant totalement le nez, car l'air doit impérativement s'échapper par les narines pour créer la vibration des cordes vocales.",
+    "pourquoi_ca_accroche": "Provoque un test d'interaction immédiat chez le spectateur : 90% des gens arrêtent le scroll pour essayer sur le champ.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "bce258bd892c"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "La phonation (production de son vocal) nécessite impérativement un flux d'air en mouvement à travers le larynx pour faire vibrer les cordes vocales.",
+      "Lorsque la bouche est fermée, le seul chemin de sortie pour l'air expiré passe par les cavités nasales (le nez).",
+      "En bloquant totalement les narines et la bouche, l'air ne peut plus circuler, la pression au-dessus des cordes vocales s'égalise avec la pression sous-glottique et les vibrations s'arrêtent."
+    ],
+    "nuances": "Il ne faut pas affirmer qu'absolument aucune vibration ne peut se produire : un micro-son d'une fraction de seconde est possible le temps que l'air se comprime très légèrement dans la cavité buccale et le pharynx, mais un fredonnement continu est impossible.",
+    "sources": [
+      "Encyclopaedia Britannica",
+      "Manuel d'anatomie et de physiologie (Gray's Anatomy)"
+    ]
+  },
+  "voice": "fr-FR-DeniseNeural"
+}
