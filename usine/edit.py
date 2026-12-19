@@ -107,8 +107,43 @@ def _wrap_hook(text: str, max_chars: int = 13) -> str:
     return "\\N".join(out[:3])
 
 
+LABEL_COLORS = {"ARCHIVE": "&H00FFFFFF"}      # reconstitution / témoignage = ambre (bien visible)
+AMBER = "&H0030C8FF"
+
+
+def _overlays(scenes, W: int, H: int) -> list[str]:
+    """Étiquettes honnêtes (ARCHIVE / RECONSTITUTION 3D / TÉMOIGNAGE RECONSTITUÉ), crédits photo,
+    incrustations lieu/date. Les étiquettes restent affichées tant que l'image est à l'écran."""
+    out = []
+    merged = []
+    for sc in scenes or []:
+        key = (sc.get("label", ""), sc.get("credit", "") if sc.get("kind") == "archive" else "")
+        if merged and merged[-1][0] == key and abs(merged[-1][2] - sc["s"]) < 0.05:
+            merged[-1][2] = sc["e"]
+        else:
+            merged.append([key, sc["s"], sc["e"]])
+    for (label, cred), s, e in merged:
+        s = max(s, 2.3) if s < 2.3 else s          # rien au-dessus de l'accroche géante
+        if not label or e - s < 0.3:
+            continue
+        col = LABEL_COLORS.get(label, AMBER)
+        out.append(f"Dialogue: 3,{_ass_time(s)},{_ass_time(e)},Label,,0,0,0,,"
+                   f"{{\\an7\\pos(58,150)\\c{col}\\fad(150,0)}}{_esc(label)}")
+        if cred:
+            out.append(f"Dialogue: 3,{_ass_time(s)},{_ass_time(e)},Credit,,0,0,0,,"
+                       f"{{\\an7\\pos(62,214)\\fad(150,0)}}{_esc(cred[:70])}")
+    for sc in scenes or []:
+        txt = sc.get("incrustation")
+        if not txt or sc["s"] < 2.3:
+            continue
+        e = min(sc["e"], sc["s"] + 3.2)
+        out.append(f"Dialogue: 3,{_ass_time(sc['s'] + 0.15)},{_ass_time(e)},Lieu,,0,0,0,,"
+                   f"{{\\an1\\move(40,1075,70,1075,0,300)\\fad(200,250)}}{{\\c{AMBER}}}— {{\\c&H00FFFFFF}}{_esc(txt)}")
+    return out
+
+
 def build_ass(words, hook: str, style: str, W: int, H: int, path: Path, with_images: bool = True,
-              layout: str = "split"):
+              layout: str = "split", scenes=None):
     font, size, hl, outline, shadow, y, max_chars = STYLES[style]
     if layout == "photo":
         y = SUB_Y_PHOTO
@@ -124,6 +159,9 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,{outline},{shadow},5,60,60,0,1
+Style: Label,Archivo Black,34,&H00FFFFFF,&H00FFFFFF,&H8C000000,&H00000000,0,0,0,0,100,100,2,0,3,12,0,7,0,0,0,1
+Style: Credit,DejaVu Sans,23,&H30FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
+Style: Lieu,Anton,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,4,0,1,0,0,0,1
 Style: Hook,Anton,{215 if layout == "photo" else 138},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,12,7,5,60,60,0,1
 
 [Events]
@@ -155,6 +193,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             pop = "\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)" if wi == 0 else ""
             lines.append(f"Dialogue: 1,{_ass_time(s)},{_ass_time(e)},Sub,,0,0,0,,"
                          f"{{\\an5\\pos({W//2},{y}){pop}}}{txt}")
+    lines += _overlays(scenes, W, H)
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
     return chunks
 
@@ -176,7 +215,8 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     photo = (CFG.get("images", {}).get("rendu", "plein_ecran") == "plein_ecran"
              and scenes and all(sc.get("img") for sc in scenes))
     ass = work / f"{out.stem}.ass"
-    build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split")
+    build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split",
+              scenes=scenes if photo else None)
     sfx = work / f"{out.stem}.sfx.wav"
     music = pick_music()
 
