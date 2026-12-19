@@ -7,6 +7,7 @@ import subprocess
 
 from .core import CFG
 from .edit import STYLES, chunk_words
+from .visuals import watermark_risk
 
 
 def _run(args):
@@ -53,11 +54,26 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
         elim.append("son absent")
     dur = float(info["format"]["duration"])
 
-    # Qualité visuelle /15
+    # Qualité visuelle /15 (pas d'écran noir + images qui illustrent le propos)
     blk = black_seconds(video["path"])
-    det["visuel"] = 15 if blk < 0.3 else max(0, 15 - int(blk * 5))
+    v = 15 if blk < 0.3 else max(0, 15 - int(blk * 5))
     if blk > 2:
         elim.append(f"écran noir {blk:.1f}s")
+    n_sc, n_img = video.get("scenes", 0), video.get("scenes_illustrees", 0)
+    notes = []
+    if n_img == 0:
+        v -= 9
+        notes.append("aucune image d'illustration (fournisseur d'images indisponible)")
+    elif n_sc and n_img / n_sc < 0.7:
+        v -= 4
+        notes.append(f"seulement {n_img}/{n_sc} scènes illustrées")
+    if n_img and watermark_risk():
+        v -= 3
+        notes.append("images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)")
+    if editorial and editorial.get("visuels_coherents") is False:
+        v -= 4
+        notes.append("images décrites sans rapport avec la narration")
+    det["visuel"] = max(0, v)
 
     # Qualité audio /15
     lufs, sil = loudness(video["path"])
@@ -86,9 +102,10 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
     det["mesures"]["mots_par_s"] = round(wps, 2)
 
     # Sous-titres /10 (≤ 2 lignes, largeur dans la zone sûre)
-    font_size = STYLES[pc["style_sous_titres"]][1]
+    st = STYLES[pc["style_sous_titres"]]
+    font_size, max_chars = st[1], st[6]
     s = 10
-    for ch in chunk_words(voice["words"]):
+    for ch in chunk_words(voice["words"], max_chars):
         longest = max(len(w["w"]) for w in ch)
         if longest * font_size * 0.62 > vc["largeur"] - 160:
             s -= 2
@@ -116,5 +133,6 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
         decision = "corriger"
     else:
         decision = "publier"
+    critique = " ; ".join([e.get("critique", "")] + notes).strip(" ;")
     return {"score": score, "details": det, "eliminatoire": elim, "decision": decision,
-            "critique": e.get("critique", "")}
+            "critique": critique}

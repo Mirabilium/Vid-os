@@ -69,3 +69,52 @@ def narrate(text: str, voice: str, rate: str, out_dir: Path, name: str) -> dict:
     res = {"audio": str(mp3), "words": words, "duration": _probe_duration(mp3), "offline": offline}
     cache.write_text(json.dumps(res, ensure_ascii=False))
     return res
+
+
+def _norm(s: str) -> str:
+    return "".join(ch for ch in s.casefold() if ch.isalnum())
+
+
+def align(words: list[dict], text: str) -> list[dict]:
+    """Recolle la ponctuation du texte sur les mots horodatés (edge-tts la supprime).
+
+    Ajoute à chaque mot : 'c' = position (caractère) dans le texte, 'p' = '.' (fin de phrase),
+    ',' (pause courte) ou ''. Sert à couper les sous-titres et à caler les images.
+    """
+    low = text.casefold()
+    i, n = 0, len(text)
+    for w in words:
+        target = _norm(w["w"])
+        if not target:
+            w["c"], w["p"] = i, ""
+            continue
+        # resynchronisation : chercher le début du mot dans les 60 caractères suivants
+        j, start = i, None
+        probe = i
+        while probe < min(n, i + 60) and start is None:
+            jj, kk = probe, 0
+            while jj < n and kk < len(target):
+                ch = low[jj]
+                if ch.isalnum():
+                    if ch != target[kk]:
+                        break
+                    kk += 1
+                jj += 1
+            if kk == len(target):
+                start, j = probe, jj
+            else:
+                probe += 1
+                while probe < n and not low[probe].isalnum():
+                    probe += 1
+        if start is None:  # mot introuvable (nombre lu autrement…) : on avance sans ponctuation
+            w["c"], w["p"] = i, ""
+            continue
+        # ponctuation entre la fin de ce mot et le prochain caractère alphanumérique
+        q = j
+        while q < n and not text[q].isalnum():
+            q += 1
+        gap = text[j:q]
+        w["c"] = start
+        w["p"] = "." if any(ch in gap for ch in ".!?;:…") else ("," if any(ch in gap for ch in ",—–") else "")
+        i = j
+    return words

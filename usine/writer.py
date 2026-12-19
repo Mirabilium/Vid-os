@@ -52,8 +52,23 @@ Réponds UNIQUEMENT en JSON :
     return ask(prompt, run=run, grounded=True, temperature=0.2)
 
 
+VISUAL_GUIDE = """Visuels (TRÈS important, c'est ce qui arrête le scroll) :
+- La narration est découpée en "scenes" : 1 phrase courte chacune (6 à 14 mots, 2 à 5 secondes).
+- Chaque scène pointe vers une image ("visuel") qui MONTRE LITTÉRALEMENT ce qui est dit à ce moment
+  (si on parle du nez bouché -> gros plan d'un nez pincé par des doigts ; des cordes vocales -> vue
+  en coupe stylisée de la gorge avec les cordes vocales qui vibrent ; de l'air bloqué -> flux d'air lumineux
+  qui bute contre une paroi). Jamais d'image décorative ou vague.
+- La 1re image est la plus frappante (elle accompagne l'accroche).
+- Prompts d'image en ANGLAIS, concrets : sujet + action + cadrage (close-up, cross-section, wide shot…)
+  + ambiance. Un seul sujet clair par image, centré. AUCUN texte, chiffre, logo ou lettre dans l'image.
+- Pas de personne réelle ni de marque, rien de gore (anatomie = schéma stylisé éducatif).
+- Une image peut servir dans plusieurs scènes et sur plusieurs plateformes (économie) ;
+  idéalement une image différente toutes les 1 à 2 scènes."""
+
+
 def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     p = CFG["plateformes"]
+    max_vis = CFG.get("images", {}).get("max_par_sujet", 8)
     def words(rng):
         return f"{int(rng[0]*WPS)}-{int(rng[1]*WPS)} mots"
     fix = f"\nCorrige impérativement ces défauts relevés par le contrôle qualité :\n{critique}\n" if critique else ""
@@ -61,17 +76,40 @@ def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) 
 Faits vérifiés (seule matière autorisée) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}
 À ne pas affirmer : {facts.get('nuances', '')}
 {STYLE_GUIDE}
+{VISUAL_GUIDE}
 {fix}
-- youtube : narration claire, construite, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])}.
-- tiktok : accroche brutale dès le 1er mot, rythme rapide, ton complice, petite tension en milieu de vidéo, plus d'1 minute ; {words(p['tiktok']['duree_cible_s'])}.
-- instagram : version la plus courte et la plus "à sauvegarder/partager", formulation élégante ; {words(p['instagram']['duree_cible_s'])}.
-Chaque version a sa propre accroche, sa propre structure et sa propre fin.
+- youtube : narration claire, construite, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])} au total.
+- tiktok : accroche brutale dès le 1er mot, rythme rapide, ton complice, petite tension au milieu ; {words(p['tiktok']['duree_cible_s'])} au total.
+- instagram : version la plus courte et la plus "à sauvegarder/partager", formulation élégante ; {words(p['instagram']['duree_cible_s'])} au total.
+Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
-JSON attendu :
-{{"youtube":{{"accroche_ecran":"3 à 5 mots en gros à l'écran","narration":"...","titre":"titre ≤ 70 caractères, sans clickbait mensonger","description":"2 phrases + source principale","hashtags":["#..."]}},
-"tiktok":{{"accroche_ecran":"...","narration":"...","titre":"...","description":"légende courte + question","hashtags":["#..."]}},
-"instagram":{{"accroche_ecran":"...","narration":"...","titre":"...","description":"légende soignée + appel à sauvegarder","hashtags":["#..."]}}}}"""
-    return ask(prompt, run=run, temperature=0.85)
+JSON attendu ("visuels" : {max_vis} images MAX, partagées par les 3 versions) :
+{{"visuels":{{"v1":"english image prompt…","v2":"…"}},
+"youtube":{{"accroche_ecran":"3 à 5 mots percutants (affichés en énorme)","scenes":[{{"texte":"1re phrase","visuel":"v1"}},{{"texte":"…","visuel":"v2"}}],"titre":"titre ≤ 70 caractères, sans clickbait mensonger","description":"2 phrases + source principale","hashtags":["#..."]}},
+"tiktok":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende courte + question","hashtags":["#..."]}},
+"instagram":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende soignée + appel à sauvegarder","hashtags":["#..."]}}}}"""
+    data = ask(prompt, run=run, temperature=0.85)
+    return normalize_scripts(data)
+
+
+def normalize_scripts(data: dict) -> dict:
+    """Ajoute 'narration' (texte complet) et vérifie que chaque scène pointe vers un visuel existant."""
+    vis = data.get("visuels") or {}
+    for plat in ("youtube", "tiktok", "instagram"):
+        sc = data.get(plat)
+        if not sc:
+            continue
+        scenes = [s for s in sc.get("scenes", []) if str(s.get("texte", "")).strip()]
+        if not scenes and sc.get("narration"):
+            scenes = [{"texte": sc["narration"], "visuel": next(iter(vis), None)}]
+        for s in scenes:
+            s["texte"] = " ".join(str(s["texte"]).split())
+            if s.get("visuel") not in vis:
+                s["visuel"] = None
+        sc["scenes"] = scenes
+        sc["narration"] = " ".join(s["texte"] for s in scenes)
+    data["visuels"] = vis
+    return data
 
 
 def judge(scripts: dict, run) -> dict:
@@ -81,6 +119,7 @@ def judge(scripts: dict, run) -> dict:
 {json.dumps(scripts, ensure_ascii=False)}
 Critères : accroche (0-20 : force des 2 premières secondes), scenario (0-20 : clarté, fluidité, zéro remplissage,
 fin satisfaisante, aucun fait douteux), originalite (0-5 : vraie adaptation à la plateforme, pas générique),
-orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, trompeur, médical), critique (défauts précis à corriger).
-JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"orthographe_ok":true,"contenu_interdit":false,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
+orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, trompeur, médical),
+visuels_coherents (bool : chaque image décrite montre vraiment ce que dit sa scène), critique (défauts précis à corriger).
+JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"orthographe_ok":true,"contenu_interdit":false,"visuels_coherents":true,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
     return ask(prompt, run=run, temperature=0.2, use_cache=False)

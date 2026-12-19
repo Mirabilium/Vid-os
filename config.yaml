@@ -23,17 +23,17 @@ voix:
 plateformes:
   youtube:
     actif: true
-    duree_cible_s: [35, 55]     # rétention avant tout
+    duree_cible_s: [30, 50]     # rétention avant tout
     debit_voix: "+6%"
     style_sous_titres: punchy
   tiktok:
     actif: true
-    duree_cible_s: [62, 80]     # > 1 min = éligible au programme de rémunération TikTok
+    duree_cible_s: [30, 45]     # 1er test à 60 s = trop long pour une curiosité ; on vise la rétention
     debit_voix: "+10%"
     style_sous_titres: punchy
   instagram:
     actif: true
-    duree_cible_s: [25, 40]     # court, esthétique, fait pour être sauvegardé/partagé
+    duree_cible_s: [22, 38]     # court, esthétique, fait pour être sauvegardé/partagé
     debit_voix: "+4%"
     style_sous_titres: clean
 
@@ -44,6 +44,15 @@ video:
   crf: 20
   volume_sfx_db: -19            # sons "satisfaisants" sous la voix
   volume_musique_db: -24        # musique (seulement si assets/music contient des pistes libres de droits)
+
+images:
+  # Une image qui illustre chaque passage (haut de l'écran) + l'animation en signature (bas).
+  fournisseurs: ["pollinations", "gemini"]   # dans l'ordre ; pollinations = gratuit
+  gemini_payant: false          # true = autorise Gemini Image (~0,04 €/image) si Pollinations échoue
+  gemini_modele: "gemini-2.5-flash-image"
+  gemini_eur_par_image: 0.04
+  max_par_sujet: 8              # images partagées par les 3 versions
+  style: "cinematic semi-realistic 3D illustration, soft volumetric light, rich saturated colors, dark moody background, sharp focus, single clear subject centered, high detail"
 
 qualite:
   seuil_publication: 90

@@ -4,14 +4,14 @@ from __future__ import annotations
 import random
 from pathlib import Path
 
-from . import notify, stats, trends, writer
+from . import notify, stats, trends, visuals, writer
 from .core import CFG, THEMES, Run, Stopped, can_spend, fingerprint, log
 from .edit import render_video
 from .llm import LLMError
 from .publish import publish
 from .qa import evaluate
 from .satisfying import SIMS
-from .voice import narrate
+from .voice import align, narrate
 
 PLATFORMS = [p for p, c in CFG["plateformes"].items() if c.get("actif")]
 EDITORIAL_FAILS = ("contenu interdit", "information non vérifiée")
@@ -45,16 +45,54 @@ def _concept(run: Run, keyword: str):
     raise LLMError("Aucun concept n'a passé la vérification des faits.")
 
 
-def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: dict, facts: dict) -> dict:
+def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
+    """Cale chaque scène (et son image) sur les mots réellement prononcés."""
+    words = voice["words"]
+    starts, pos = [], 0
+    for sc in script.get("scenes", []):
+        starts.append(pos)
+        pos += len(sc["texte"]) + 1
+    if not starts or not words:
+        return []
+    out = []
+    for k, sc in enumerate(script["scenes"]):
+        c0 = starts[k]
+        c1 = starts[k + 1] if k + 1 < len(starts) else 10**9
+        ws = [w for w in words if c0 <= w.get("c", -1) < c1]
+        if not ws:
+            continue
+        out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": images.get(sc.get("visuel"))})
+    if not out:
+        return []
+    # scènes jointives : chaque image reste jusqu'au début de la suivante ; la 1re démarre à 0
+    out[0]["s"] = 0.0
+    for a, b in zip(out, out[1:]):
+        a["e"] = b["s"]
+    out[-1]["e"] = voice["duration"] + 1.2
+    # une même image sur 2 scènes d'affilée = une seule scène (pas de "saut" de zoom)
+    merged = [out[0]]
+    for sc in out[1:]:
+        if sc["img"] == merged[-1]["img"]:
+            merged[-1]["e"] = sc["e"]
+        else:
+            merged.append(sc)
+    return merged
+
+
+def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: dict, facts: dict,
+             images: dict) -> dict:
     pc = CFG["plateformes"][plat]
     tag = f"{plat}-{fingerprint(script['narration'])}"
     voice = narrate(script["narration"], run.d["voice"], pc["debit_voix"], run.dir, tag)
+    align(voice["words"], script["narration"])
+    scenes = scene_timeline(voice, script, images)
     out = run.dir / f"{tag}-{seed}.mp4"
     if not out.exists():
         video = render_video(out=out, voice=voice, hook=script["accroche_ecran"],
-                             style=pc["style_sous_titres"], sim=sim, seed=seed)
+                             style=pc["style_sous_titres"], sim=sim, seed=seed, scenes=scenes)
     else:
-        video = {"path": str(out), "duration": voice["duration"] + 1.2, "sim": sim, "seed": seed}
+        video = {"path": str(out), "duration": voice["duration"] + 1.2, "sim": sim, "seed": seed,
+                 "scenes": len(scenes), "scenes_illustrees": sum(1 for s in scenes if s.get("img"))}
     q = evaluate(plat, video, voice, editorial, facts)
     return {"video": video, "qa": q, "voice_offline": voice.get("offline", False)}
 
@@ -77,19 +115,23 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
             run.step(f"scripts (tour {round_ + 1})")
             scripts = writer.write_scripts(concept, facts, run, critique)
             editorial = writer.judge(scripts, run)
+            run.step("images")
+            images = visuals.fetch_all(scripts.get("visuels", {}))
+            run.d["images"] = {"demandees": len(scripts.get("visuels", {})), "obtenues": len(images)}
             to_fix = []
             for i, plat in enumerate(PLATFORMS):
                 if run.d["videos"].get(plat, {}).get("decision") == "publier":
                     continue
                 run.step(f"production {plat}")
                 seed = random.randint(1, 10**6)
-                res = _produce(run, plat, scripts[plat], sims[i % len(sims)], seed, editorial.get(plat, {}), facts)
+                res = _produce(run, plat, scripts[plat], sims[i % len(sims)], seed, editorial.get(plat, {}), facts,
+                               images)
                 q = res["qa"]
                 tech_elim = [e for e in q["eliminatoire"] if e not in EDITORIAL_FAILS]
                 if tech_elim and not res["voice_offline"] and "son absent" not in tech_elim:
                     log.info("Erreur technique %s -> nouveau rendu", tech_elim)
                     res = _produce(run, plat, scripts[plat], sims[(i + 1) % len(sims)], seed + 1,
-                                   editorial.get(plat, {}), facts)
+                                   editorial.get(plat, {}), facts, images)
                     q = res["qa"]
                 run.d["videos"][plat] = {
                     "path": res["video"]["path"], "duration": res["video"]["duration"], "sim": res["video"]["sim"],

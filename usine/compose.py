@@ -1,0 +1,186 @@
+"""Composition image par image (cairo) :
+
+  ┌──────────────┐  0
+  │  IMAGE de la │  illustre la phrase en cours (zoom lent + fondu, change toutes les 2-5 s)
+  │  scène       │
+  ├──── fondu ───┤  ~1180
+  │ sous-titres  │  (dessinés ensuite par FFmpeg/ASS)
+  │  animation   │  animation "satisfaisante" réduite = signature visuelle + sons
+  └──────────────┘  1920   (bas couvert par l'interface des applis -> rien d'important)
+
+Sans aucune image : retombe sur l'animation plein écran (ancien rendu).
+"""
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+
+import cairocffi as cairo
+import numpy as np
+
+from .satisfying import SIMS, hsv
+
+PANEL_H = 1180          # hauteur de la zone image
+SIM_SCALE = 0.60        # taille de l'animation sous l'image
+SIM_CY = 1590           # centre vertical de l'animation réduite
+OVER = 1.10             # l'image déborde de 10 % : marge pour le zoom/panoramique et coupe les bords
+XFADE = 0.28            # fondu entre deux images (s)
+
+
+def prepare_image(src: str, W: int, out_dir: Path) -> cairo.ImageSurface | None:
+    """Recadre l'image (format 'cover') à la taille du panneau + marge, en PNG pour cairo."""
+    tw, th = int(W * OVER), int(PANEL_H * OVER)
+    png = out_dir / f"{Path(src).stem}_{tw}x{th}.png"
+    if not png.exists():
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf",
+                            f"scale={tw}:{th}:force_original_aspect_ratio=increase:flags=lanczos,"
+                            f"crop={tw}:{th},eq=contrast=1.06:saturation=1.12", "-frames:v", "1", str(png)])
+        if r.returncode != 0 or not png.exists():
+            return None
+    try:
+        return cairo.ImageSurface.create_from_png(str(png))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _ease(x: float) -> float:
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def render_composite(sim_name: str, seed: int, duration: float, W: int, H: int, fps: int,
+                     scenes: list[dict], work: Path):
+    """Générateur d'images BGRA. scenes = [{'s','e','img'}] (img = chemin ou None)."""
+    rng = np.random.default_rng(seed)
+    sim = SIMS[sim_name](W, H, rng)
+    surfaces = {}
+    for sc in scenes:
+        if sc.get("img") and sc["img"] not in surfaces:
+            surfaces[sc["img"]] = prepare_image(sc["img"], W, work)
+    scenes = [dict(sc, surf=surfaces.get(sc.get("img"))) for sc in scenes]
+    has_img = any(sc["surf"] for sc in scenes)
+
+    # fond
+    lum = sim.pal[3]
+    top_c = hsv(sim.pal[0], 0.5, lum * 2.2)[:3]
+    bot_c = hsv(sim.pal[0] + 0.1, 0.6, lum)[:3]
+    bg = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    g = cairo.Context(bg)
+    grad = cairo.LinearGradient(0, 0, 0, H)
+    grad.add_color_stop_rgb(0, *top_c)
+    grad.add_color_stop_rgb(1, *bot_c)
+    g.set_source(grad)
+    g.paint()
+    panel_bg = hsv(sim.pal[0] + 0.05, 0.55, lum * 1.4)[:3]  # couleur du fond au niveau du bas du panneau
+
+    # couche animation (transparente) + traînées
+    layer = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    lctx = cairo.Context(layer)
+    lctx.set_antialias(cairo.ANTIALIAS_GOOD)
+    trail = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    tctx = cairo.Context(trail)
+
+    frame = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(frame)
+    ctx.set_antialias(cairo.ANTIALIAS_GOOD)
+
+    def draw_scene(sc, idx, t, alpha):
+        surf = sc["surf"]
+        if surf is None:
+            return
+        span = max(0.5, sc["e"] - sc["s"])
+        p = _ease((t - sc["s"]) / span)
+        zoom_in = idx % 2 == 0
+        z = (1.0 + 0.075 * p) if zoom_in else (1.075 - 0.075 * p)
+        z += 0.035 * max(0.0, 1 - (t - sc["s"]) / 0.3)        # petit "punch" à l'apparition
+        dx = (1 if idx % 3 else -1) * 22 * (p - 0.5)
+        iw, ih = surf.get_width(), surf.get_height()
+        # image préparée à (W, PANEL_H) x OVER : à z=1 elle déborde déjà de 5 % de chaque côté
+        s = z * max(W * OVER / iw, PANEL_H * OVER / ih)
+        ctx.save()
+        ctx.rectangle(0, 0, W, PANEL_H)
+        ctx.clip()
+        ctx.translate(W / 2 + dx, PANEL_H / 2)
+        ctx.scale(s, s)
+        ctx.set_source_surface(surf, -iw / 2, -ih / 2)
+        ctx.get_source().set_filter(cairo.FILTER_GOOD)
+        ctx.paint_with_alpha(alpha)
+        ctx.restore()
+
+    n = int(round(duration * fps))
+    dt = 1.0 / fps
+    cur = 0
+    for i in range(n):
+        t = i * dt
+        sim.step(dt)
+        tctx.set_operator(cairo.OPERATOR_DEST_OUT)
+        tctx.set_source_rgba(0, 0, 0, 0.10)
+        tctx.paint()
+        tctx.set_operator(cairo.OPERATOR_OVER)
+        sim.draw_trail(tctx)
+
+        ctx.set_source_surface(bg)
+        ctx.paint()
+
+        if has_img:
+            while cur + 1 < len(scenes) and t >= scenes[cur + 1]["s"]:
+                cur += 1
+            sc = scenes[cur]
+            since = t - sc["s"]
+            if since < XFADE and cur > 0 and scenes[cur - 1]["surf"] is not None:
+                draw_scene(scenes[cur - 1], cur - 1, t, 1.0)
+                draw_scene(sc, cur, t, _ease(since / XFADE))
+            else:
+                draw_scene(sc, cur, t, 1.0)
+            # fondu bas du panneau vers le fond + léger assombrissement en haut (barre, accroche)
+            fb = cairo.LinearGradient(0, PANEL_H - 420, 0, PANEL_H)
+            fb.add_color_stop_rgba(0, *panel_bg, 0.0)
+            fb.add_color_stop_rgba(0.6, *panel_bg, 0.55)
+            fb.add_color_stop_rgba(1, *panel_bg, 1.0)
+            ctx.rectangle(0, PANEL_H - 420, W, 420)
+            ctx.set_source(fb)
+            ctx.fill()
+            ft = cairo.LinearGradient(0, 0, 0, 240)
+            ft.add_color_stop_rgba(0, 0, 0, 0, 0.45)
+            ft.add_color_stop_rgba(1, 0, 0, 0, 0.0)
+            ctx.rectangle(0, 0, W, 240)
+            ctx.set_source(ft)
+            ctx.fill()
+            # sous le panneau : fond uni jusqu'au dégradé du bas
+            sb = cairo.LinearGradient(0, PANEL_H, 0, H)
+            sb.add_color_stop_rgb(0, *panel_bg)
+            sb.add_color_stop_rgb(1, *bot_c)
+            ctx.rectangle(0, PANEL_H, W, H - PANEL_H)
+            ctx.set_source(sb)
+            ctx.fill()
+
+        # animation : réduite sous l'image, ou plein écran si aucune image
+        lctx.set_operator(cairo.OPERATOR_CLEAR)
+        lctx.paint()
+        lctx.set_operator(cairo.OPERATOR_OVER)
+        lctx.set_source_surface(trail)
+        lctx.paint()
+        sim.draw(lctx)
+        layer.flush()
+        if has_img:
+            ctx.save()
+            ctx.rectangle(0, PANEL_H - 40, W, H)
+            ctx.clip()
+            ctx.translate(W / 2 - sim.cx * SIM_SCALE, SIM_CY - sim.cy * SIM_SCALE)
+            ctx.scale(SIM_SCALE, SIM_SCALE)
+            ctx.set_source_surface(layer)
+            ctx.paint_with_alpha(0.9)
+            ctx.restore()
+        else:
+            ctx.set_source_surface(layer)
+            ctx.paint()
+
+        # barre de progression
+        ctx.set_source_rgba(1, 1, 1, 0.18)
+        ctx.rectangle(0, 0, W, 10)
+        ctx.fill()
+        ctx.set_source_rgba(*sim.color(0.1, 1.0, 0.95))
+        ctx.rectangle(0, 0, W * (i + 1) / n, 10)
+        ctx.fill()
+        frame.flush()
+        yield bytes(frame.get_data())
