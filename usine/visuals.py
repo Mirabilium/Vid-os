@@ -17,6 +17,7 @@ from pathlib import Path
 
 import requests
 
+from . import sources
 from .core import CFG, WORK, can_spend, log, secret, spend
 
 CACHE = WORK / "img_cache"
@@ -148,3 +149,32 @@ def provider_problem() -> str | None:
 def watermark_risk() -> bool:
     """Vrai si les images viennent de Pollinations anonyme (filigrane possible)."""
     return not secret("POLLINATIONS_KEY") and "pollinations" in _cfg().get("fournisseurs", [])
+
+
+# ------------------------------------------------------------------ archives réelles (Wikimedia Commons)
+def fetch_archives(wanted: dict[str, str], pool_files: list[str] | None = None,
+                   avoid: set[str] | None = None) -> dict[str, dict]:
+    """{id: recherche Commons} -> {id: {"path", "credit", "page", "fichier"}}.
+
+    Chaque id reçoit une photo différente (jamais deux fois la même). Les images principales des articles
+    Wikipédia du sujet (pool_files) servent de candidates en plus de la recherche."""
+    avoid = set(avoid or ())
+    pool = []
+    for f in pool_files or []:
+        pool += sources.commons_file(f)
+    out = {}
+    for vid, query in wanted.items():
+        cands = sources.commons_search(query, 8)
+        # la recherche d'abord (plus précise), puis les images des articles
+        for info in cands + pool:
+            if info["url"] in avoid or info["page"] in avoid:
+                continue
+            path = sources.download(info)
+            if path:
+                avoid.update((info["url"], info["page"]))
+                out[vid] = {"path": str(path), "credit": sources.credit(info), "page": info["page"],
+                            "fichier": info["fichier"]}
+                break
+        else:
+            log.warning("Aucune archive libre pour %s (%s)", vid, query)
+    return out
