@@ -6,6 +6,7 @@ import subprocess
 from pathlib import Path
 
 from .core import CFG, ROOT, log
+from . import studio
 from .compose import PANEL_H, render_composite, render_fullscreen
 from .satisfying import synth_sfx
 
@@ -211,21 +212,28 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     duration = round(voice["duration"] + 1.2, 2)
     work = out.parent
     scenes = scenes or []
-    n_img = sum(1 for sc in scenes if sc.get("img"))
-    photo = (CFG.get("images", {}).get("rendu", "plein_ecran") == "plein_ecran"
-             and scenes and all(sc.get("img") for sc in scenes))
+    n_img = sum(1 for sc in scenes if sc.get("img") or sc.get("vid"))
+    mode = CFG.get("images", {}).get("rendu", "studio")
+    use_studio = mode == "studio" and bool(scenes) and all(sc.get("vid") for sc in scenes) and studio.available()
+    if use_studio:
+        fps = vc.get("fps_studio", 24)
+    photo = use_studio or (mode in ("plein_ecran", "studio") and scenes and all(sc.get("img") for sc in scenes))
     ass = work / f"{out.stem}.ass"
     build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split",
               scenes=scenes if photo else None)
     sfx = work / f"{out.stem}.sfx.wav"
     music = pick_music()
 
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
-           "-i", voice["audio"], "-i", str(sfx)]
+    if use_studio:   # images JPEG du plateau 3D
+        vin = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-"]
+        grade = ",noise=alls=5:allf=t,vignette=angle=PI/4.6"     # grain pellicule + vignette légère
+    else:
+        vin = ["-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+        grade = ""
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *vin, "-i", voice["audio"], "-i", str(sfx)]
     if music:
         cmd += ["-stream_loop", "-1", "-i", str(music)]
-    fa = (f"[0:v]ass={ass.as_posix()}:fontsdir={FONTS.as_posix()},format=yuv420p[v];"
+    fa = (f"[0:v]scale={W}:{H}{grade},ass={ass.as_posix()}:fontsdir={FONTS.as_posix()},format=yuv420p[v];"
           f"[1:a]aresample=44100,apad,atrim=0:{duration},asplit=2[vo][vsc];"
           f"[2:a]aresample=44100,volume={vc['volume_sfx_db']}dB[sf];"
           f"[sf][vsc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350[sfd];")
@@ -239,8 +247,12 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
             "-c:v", "libx264", "-preset", "veryfast", "-crf", str(vc["crf"]), "-r", str(fps),
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", str(out)]
 
-    log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name, sim, duration, n_img)
-    if photo:
+    log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name, "studio 3D" if use_studio else sim,
+             duration, n_img)
+    if use_studio:
+        gen = studio.render_frames(studio.build_plan(scenes, seed), duration, W, H, fps)
+        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
+    elif photo:
         gen = render_fullscreen(duration, W, H, fps, scenes, work)
         synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
     else:
@@ -256,7 +268,8 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
         rc = proc.wait()
     if rc != 0:
         raise RuntimeError(f"ffmpeg a échoué (code {rc})")
-    return {"path": str(out), "duration": duration, "sim": "photo" if photo else sim, "seed": seed,
+    return {"path": str(out), "duration": duration, "sim": "studio" if use_studio else ("photo" if photo else sim),
+            "seed": seed,
             "music": music.name if music else None,
             "scenes": len(scenes), "scenes_illustrees": n_img}
 
