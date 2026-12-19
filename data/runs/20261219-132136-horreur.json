@@ -1,0 +1,173 @@
+{
+  "id": "20261219-132136-horreur",
+  "keyword": "HORREUR",
+  "test": true,
+  "created": "2026-12-19T13:21:36+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-132136-horreur/youtube-b95dc065c39a-674302.mp4",
+      "duration": 42.62,
+      "sim": "multiplication",
+      "accroche": "Le sommeil t'est interdit",
+      "meta": {
+        "titre": "L'insomnie fatale : la maladie qui détruit le sommeil",
+        "description": "L'insomnie fatale familiale est une maladie à prion qui détruit le thalamus et supprime le sommeil profond. Source : Littérature neurologique sur le gène PRNP et l'agrypnie excitata.",
+        "hashtags": [
+          "#science",
+          "#neurologie",
+          "#sommeil",
+          "#genetique"
+        ]
+      },
+      "qa": {
+        "score": 67,
+        "details": {
+          "visuel": 2,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.5,
+            "silence_max_s": 0.859546,
+            "noir_s": 0,
+            "duree_s": 42.6,
+            "mots_par_s": 2.39
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 11,
+          "originalite": 2
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche commence par le cliché éculé 'Imagine que', affaiblissant l'impact des deux premières secondes. Il y a un contresens majeur d'association visuelle : associer un tracé EEG plat (v5) à des mouvements moteurs et des sueurs, alors que les ondes lentes (scène 4) auraient dû recevoir l'EEG plutôt que des draps de lit (v4). La boucle de fin sur l'horloge (v1) manque d'intérêt narratif et la question finale reste très générique. ; images décrites sans rapport avec la narration"
+      },
+      "decision": "refus"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-132136-horreur/tiktok-c3e3f889f06e-228221.mp4",
+      "duration": 32.09,
+      "sim": "galton",
+      "accroche": "Dormir devient impossible",
+      "meta": {
+        "titre": "La maladie génétique qui supprime le sommeil",
+        "description": "L'insomnie fatale familiale efface la frontière entre le rêve et l'éveil. Tu connaissais ce dérèglement ?",
+        "hashtags": [
+          "#insomnie",
+          "#cerveau",
+          "#medecine",
+          "#faitscientifique"
+        ]
+      },
+      "qa": {
+        "score": 78,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 32.1,
+            "mots_par_s": 2.65
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 14,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "L'entrée en matière est bien plus percutante avec la mention immédiate du gène PRNP. Le montage visuel est bien plus cohérent que sur YouTube (l'EEG est placé sur les fuseaux de sommeil et les draps sur l'agitation onirique). Néanmoins, la formule 'Mais attention' casse la fluidité du récit documentaire et la question de fin est un appel à commentaire convenu."
+      },
+      "decision": "refus"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-132136-horreur/instagram-aa49b554bee6-274532.mp4",
+      "duration": 28.18,
+      "sim": "pendules",
+      "accroche": "Piégé sans sommeil",
+      "meta": {
+        "titre": "L'insomnie fatale familiale : quand la nuit disparaît",
+        "description": "Une atteinte progressive du thalamus transforme l'existence en un état crépusculaire irréversible. Sauvegarde cette publication pour explorer d'autres mystères médicaux.",
+        "hashtags": [
+          "#neurologie",
+          "#sante",
+          "#sciencegram",
+          "#decouverte"
+        ]
+      },
+      "qa": {
+        "score": 73,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.1,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 28.2,
+            "mots_par_s": 2.34
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 11,
+          "scenario": 13,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "Le ton clinique et la précision neuroanatomique (noyaux antérieur et dorsomédian) s'adaptent bien au format carrousel/Reels éducatif. Cependant, l'accroche verbale est trop neutre et descriptive pour capter l'attention dans un flux rapide. Le rythme est un peu monocorde et le texte de fin 'Connaissais-tu cette pathologie' est fade."
+      },
+      "decision": "refus"
+    }
+  },
+  "errors": [],
+  "llm_calls": 4,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "La maladie qui t'interdit de dormir pour toujours",
+    "fait_central": "L'insomnie fatale familiale est une maladie génétique à prion rarissime qui détruit le thalamus : le cerveau perd irréversiblement la capacité physique de s'endormir, maintenant le patient en état de veille forcée et d'hallucinations jusqu'à la mort.",
+    "pourquoi_ca_accroche": "Le sommeil est un besoin vital et rassurant ; l'idée de perdre la capacité neurologique de dormir touche à une terreur existentielle immédiate et viscérale.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "1d781ee80e06"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "L'insomnie fatale familiale (IFF) est une maladie à prion héréditaire autosomique dominante rarissime, associée à une mutation du gène PRNP.",
+      "La maladie se caractérise par une dégénérescence progressive et sévère du thalamus (en particulier des noyaux antérieur et dorsomédian).",
+      "Elle entraîne une insomnie progressive et intraitable, marquée par la perte des fuseaux de sommeil et du sommeil profond à ondes lentes.",
+      "L'état clinique qui en résulte est décrit médicalement sous le terme d'« agrypnie excitata », associant insomnie sévère, hyperactivation végétative et stupeur onirique (hallucinations, mouvements mimant des rêves).",
+      "L'issue est systématiquement fatale, survenant généralement entre 7 et 36 mois après les premiers symptômes."
+    ],
+    "nuances": "Il ne faut pas affirmer que le patient reste simplement en « état de veille forcée » au sens de la veille consciente normale. Le dérèglement thalamique détruit l'architecture même du cycle veille-sommeil : le patient ne dort pas normalement mais ne vit pas non plus une veille ordinaire ; il oscille dans un état crépusculaire de stupeur onirique et de confusion mentale où la frontière entre veille et rêve disparaît. Par ailleurs, les somnifères et sédatifs usuels sont inefficaces et peuvent même aggraver les symptômes.",
+    "sources": [
+      "Encyclopaedia Britannica",
+      "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "Orphanet",
+      "Inserm"
+    ]
+  },
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "images": {
+    "demandees": 8,
+    "obtenues": 0,
+    "rejetees": [],
+    "controle": "non fait",
+    "retenues": 0,
+    "probleme": "Pollinations 402 : crédit pollen épuisé ({\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n)"
+  }
+}
