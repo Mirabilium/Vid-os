@@ -10,10 +10,13 @@ NAR = ("Ta langue a une empreinte aussi unique que tes doigts. Personne au monde
        "humide, mobile et cachée. Bref, pas idéal pour déverrouiller un téléphone. Et toi, tu savais ça ?")
 phr = [x.strip() + "." for x in NAR.replace("?", ".").split(".") if x.strip()]
 S = {"accroche_ecran": "Ta langue te trahit", "titre": "Ta langue est unique",
-     "scenes": [{"texte": t, "visuel": f"v{1 + i % 4}"} for i, t in enumerate(phr)],
+     "scenes": [{"texte": t, "visuel": f"v{1 + i % 6}"} for i, t in enumerate(phr)],
      "description": "Un fait étonnant sur ton corps.", "hashtags": ["#corps", "#science"]}
-VIS = {"v1": {"type": "archive", "recherche": "test 1", "montre": "x"}, "v2": {"type": "reconstitution", "prompt": "test 2"},
-       "v3": {"type": "archive", "recherche": "test 3"}, "v4": {"type": "reconstitution", "prompt": "test 4"}}
+VIS = {"v1": {"type": "archive", "recherche": "test 1", "montre": "x", "legende": "Paris, 1911"},
+       "v2": {"type": "carte", "lieu": "Paris", "lat": 48.85, "lon": 2.35, "vers": {"lieu": "Lyon", "lat": 45.76, "lon": 4.84}},
+       "v3": {"type": "document", "entete": "Rapport", "titre": "Empreinte unique", "texte": "Aucune langue n'est identique.", "date": "2014"},
+       "v4": {"type": "chiffre", "valeur": "8 milliards", "legende": "de langues toutes différentes"},
+       "v5": {"type": "reconstitution", "prompt": "test 2"}, "v6": {"type": "archive", "recherche": "test 3"}}
 S["scenes"][1]["incrustation"] = "NEW YORK · 1912"
 S["scenes"][2]["temoignage"] = True
 SRC = ["mandelbrot=s=1088x1920", "testsrc2=s=1088x1920", "cellauto=s=1088x1920:rule=110", "life=s=1088x1920:mold=10"]
