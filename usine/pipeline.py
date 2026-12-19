@@ -47,6 +47,7 @@ def _concept(run: Run, keyword: str):
 
 MAX_PLAN_S = 3.4   # au-delà, le plan est coupé en deux (même image, recadrage serré) : rythme sans surcoût
 LABELS = {}   # pas d'étiquette sur les images : seulement « TÉMOIGNAGE RECONSTITUÉ » sur les témoignages
+CODED = ("document", "carte", "chiffre")   # éléments dessinés par le plateau 3D (pas d'image à générer)
 
 
 def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
@@ -69,8 +70,10 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
         if not ws:
             continue
         m = images.get(sc.get("visuel")) or {}
+        ok = bool(m.get("path")) or m.get("kind") in CODED
         out.append({"s": ws[0]["s"], "e": ws[-1]["e"], "img": m.get("path"), "kind": m.get("kind"),
-                    "credit": m.get("credit", ""), "variant": 0, "own": bool(m.get("path")),
+                    "vid": sc.get("visuel") if ok else None, "spec": m.get("spec", {}),
+                    "credit": m.get("credit", ""), "variant": 0, "own": ok,
                     "incrustation": sc.get("incrustation", ""), "temoignage": bool(sc.get("temoignage"))})
     if not out:
         return []
@@ -78,18 +81,19 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
     for a, b in zip(out, out[1:]):
         a["e"] = b["s"]
     out[-1]["e"] = voice["duration"] + 1.2
-    avail = [i for i, sc in enumerate(out) if sc["img"]]
+    avail = [i for i, sc in enumerate(out) if sc["own"]]
     if avail:
         for i, sc in enumerate(out):
-            if not sc["img"]:
+            if not sc["own"]:
                 j = min(avail, key=lambda a: (abs(a - i), a > i))
-                sc.update(img=out[j]["img"], kind=out[j]["kind"], credit=out[j]["credit"], variant=1)
+                sc.update(img=out[j]["img"], kind=out[j]["kind"], vid=out[j]["vid"], spec=out[j]["spec"],
+                          credit=out[j]["credit"], variant=1)
     for a, b in zip(out, out[1:]):
-        if a["img"] == b["img"] and a["variant"] == b["variant"]:
+        if (a["img"], a["vid"]) == (b["img"], b["vid"]) and a["variant"] == b["variant"]:
             b["variant"] = 1 - a["variant"]
     res = []
     for sc in out:
-        if sc["e"] - sc["s"] > MAX_PLAN_S and sc["img"]:
+        if sc["e"] - sc["s"] > MAX_PLAN_S and (sc["img"] or sc["vid"]) and sc.get("kind") != "chiffre":
             mid = sc["s"] + (sc["e"] - sc["s"]) * 0.5
             res.append(dict(sc, e=mid))
             res.append(dict(sc, s=mid, variant=1 - sc["variant"], incrustation=""))
@@ -108,12 +112,20 @@ def get_images(run: Run, scripts: dict, facts: dict) -> dict:
     vis = scripts.get("visuels", {})
     reco_style = CFG.get("images", {}).get("style_reconstitution", "")
     arch_q = {v: d["recherche"] for v, d in vis.items() if d["type"] == "archive"}
+    coded = {v: d for v, d in vis.items() if d["type"] in CODED}
     reco_p = {v: d["prompt"] for v, d in vis.items() if d["type"] == "reconstitution"}
     pool = facts.get("articles_images", [])
     bank = {}
     for v, m in visuals.fetch_archives(arch_q, pool).items():
-        bank[v] = {**m, "kind": "archive"}
-    # archive introuvable -> reconstitution 3D de ce que la scène doit montrer
+        bank[v] = {**m, "kind": "archive", "spec": {"legende": vis[v].get("legende", "")}}
+    # archive introuvable -> autre archive du sujet (pistes trouvées pendant la vérification), sinon reconstitution
+    missing = [v for v in arch_q if v not in bank]
+    extra_q = [q for q in facts.get("archives", []) if q]
+    if missing and extra_q:
+        used = {m.get("page") for m in bank.values()}
+        got = visuals.fetch_archives({v: extra_q[i % len(extra_q)] for i, v in enumerate(missing)}, pool, avoid=used)
+        for v, m in got.items():
+            bank[v] = {**m, "kind": "archive", "spec": {"legende": vis[v].get("legende", "")}}
     for v in arch_q:
         if v not in bank:
             reco_p[v] = f"3D diorama reconstruction of: {vis[v].get('montre') or arch_q[v]}"
@@ -143,19 +155,22 @@ def get_images(run: Run, scripts: dict, facts: dict) -> dict:
                                             {v: m["kind"] for v, m in new.items()}, scripts, run) if new else {}
                 for v, r in bad.items():
                     if rev2.get(v, {}).get("ok"):
-                        bank[v] = new[v]
+                        bank[v] = {**new[v], "spec": bank[v].get("spec", {})}
                     else:
                         bank.pop(v, None)   # mieux vaut réutiliser une bonne image qu'en montrer une ratée
                         info["rejetees"].append(f"{v}: {r.get('defauts') or ('cliché' if r.get('slop') else 'hors sujet')}")
         except LLMError as e:
             info["controle"] = f"impossible ({e})"
             log.warning("Contrôle des images impossible : %s", e)
+    for v, d in coded.items():   # documents, cartes, chiffres : dessinés par le plateau, toujours disponibles
+        bank[v] = {"kind": d["type"], "spec": {k: x for k, x in d.items() if k != "type"}, "credit": ""}
+    info["elements_dessines"] = len(coded)
     info["retenues"] = len(bank)
-    info["archives_retenues"] = sum(1 for m in bank.values() if m["kind"] == "archive")
+    info["archives_retenues"] = sum(1 for m in bank.values() if m.get("kind") == "archive")
     if visuals.provider_problem():
         info["probleme"] = visuals.provider_problem()
     run.d["images"] = info
-    run.d["credits"] = sorted({m["credit"] for m in bank.values() if m["kind"] == "archive"})
+    run.d["credits"] = sorted({m["credit"] for m in bank.values() if m.get("kind") == "archive"})
     run.save()
     return bank
 
