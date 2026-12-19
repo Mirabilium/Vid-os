@@ -1,0 +1,171 @@
+{
+  "id": "20261219-123447-curiosite",
+  "keyword": "CURIOSITE",
+  "test": true,
+  "created": "2026-12-19T12:34:47+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-123447-curiosite/youtube-eee5cde852ea-165781.mp4",
+      "duration": 40.7,
+      "sim": "pendules",
+      "accroche": "Il t'attaque en retour",
+      "meta": {
+        "titre": "Pourquoi l'ananas te pique la langue ?",
+        "description": "Explication biologique de la réaction provoquée par la bromélaïne de l'ananas au contact de ta bouche. Analyse biochimique basée sur l'action enzymatique digestive.",
+        "hashtags": [
+          "#science",
+          "#alimentation",
+          "#corpshumain"
+        ]
+      },
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.8,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 40.7,
+            "mots_par_s": 2.43
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 16,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche écran est intrigante mais la narration démarre par une question un peu convenue. L'explication scientifique est fluide et exacte, avec un bon découpage. Le final avec la question d'engagement relance bien l'interaction. Visuel v7 légèrement hors-sujet par rapport au texte de la scène 7."
+      },
+      "decision": "refus"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-123447-curiosite/tiktok-a8d47d75a5a8-478545.mp4",
+      "duration": 37.1,
+      "sim": "anneaux",
+      "accroche": "L'ananas te digère ?",
+      "meta": {
+        "titre": "La vérité sur l'ananas qui pique",
+        "description": "Non, l'ananas ne te mange pas vivant ! Tu as déjà eu cette sensation de brûlure ?",
+        "hashtags": [
+          "#ananas",
+          "#curiosité",
+          "#apprendresurtiktok"
+        ]
+      },
+      "qa": {
+        "score": 83,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 0.890703,
+            "noir_s": 0,
+            "duree_s": 37.1,
+            "mots_par_s": 2.67
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 17,
+          "scenario": 16,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "Excellente accroche très pertinente pour TikTok ('L'ananas te digère ?'). Le ton est dynamique avec du storytelling ('le combat s'arrête net'). La question de fin sur l'allergie fonctionne très bien pour susciter des commentaires."
+      },
+      "decision": "refus"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-123447-curiosite/instagram-48fa9cf2b551-120253.mp4",
+      "duration": 31.61,
+      "sim": "galton",
+      "accroche": "Cette brûlure est normale",
+      "meta": {
+        "titre": "Le secret derrière la brûlure de l'ananas",
+        "description": "La bromélaïne dégrade simplement les protéines superficielles de ta langue de façon temporaire. Sauvegarde ce post pour t'en souvenir !",
+        "hashtags": [
+          "#vulgarisation",
+          "#bienmanger",
+          "#faitsreels"
+        ]
+      },
+      "qa": {
+        "score": 76,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.7,
+            "silence_max_s": 1.389365,
+            "noir_s": 0,
+            "duree_s": 31.6,
+            "mots_par_s": 2.33
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 15,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "Accroche trop passive ('Cette brûlure est normale') qui manque d'impact pour stopper le scroll. Le contenu est synthétique et pédagogique (7 scènes), mais la fin manque de call-to-action vers le partage ou l'enregistrement malgré la description."
+      },
+      "decision": "refus"
+    }
+  },
+  "errors": [],
+  "llm_calls": 5,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Le fruit qui te mange pendant que tu le manges",
+    "fait_central": "L'ananas contient de la bromélaïne, une enzyme qui décompose les protéines. Quand tu en manges, le fruit digère littéralement les cellules de ta langue.",
+    "pourquoi_ca_accroche": "Transforme une habitude alimentaire banale en une expérience d'horreur fascinante et immédiate.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "267054ead982"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "L'ananas contient naturellement de la bromélaïne, un ensemble d'enzymes protéolytiques (qui hydrolysent les protéines).",
+      "Lors de la mastication, la bromélaïne entre en contact avec la muqueuse buccale et dégrade la couche de mucus protectrice ainsi que certaines protéines de surface.",
+      "Cette dégradation enzymatique superficielle provoque une sensation de picotement, d'irritation ou de brûlure sur la langue.",
+      "Une fois l'ananas avalé, la bromélaïne est rapidement dénaturée par l'acidité du jus gastrique dans l'estomac.",
+      "La muqueuse buccale se régénère rapidement, ce qui rend cet effet totalement temporaire et inoffensif."
+    ],
+    "nuances": "Il ne faut pas affirmer au sens propre que l'ananas 'digère les cellules' de la langue ou 'mange' la personne. Il s'agit d'une métaphore vulgarisée : la bromélaïne dégrade principalement les mucines protectrices et les protéines superficielles de la muqueuse, entraînant une irritation passagère et non une destruction cellulaire massive ou profonde.",
+    "sources": [
+      "Encyclopædia Britannica",
+      "PubChem (National Center for Biotechnology Information)",
+      "McGill University Office for Science and Society"
+    ]
+  },
+  "voice": "fr-FR-DeniseNeural",
+  "images": {
+    "demandees": 9,
+    "obtenues": 1,
+    "rejetees": [
+      "v1: Filigrane présent en bas à droite, texture plastique, rendu éloigné d'une vraie macro de chair coupée."
+    ],
+    "controle": "0/1 validées",
+    "retenues": 0,
+    "probleme": "Pollinations 402 : crédit pollen épuisé ({\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n)"
+  }
+}
