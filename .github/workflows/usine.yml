@@ -25,6 +25,10 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
       - run: pip install -q -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Plateau 3D (Three.js + Chrome headless déjà présent sur le runner)
+        run: cd render3d && npm install --no-audit --no-fund --silent && which google-chrome
       - name: Lancer
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -36,6 +40,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
         run: |
           CMD="${{ github.event.inputs.commande }}"
           [ -z "$CMD" ] && CMD="SCHEDULED"
