@@ -1,39 +1,79 @@
-"""Le cerveau éditorial : concepts -> vérification des faits -> 3 scripts adaptés -> auto-évaluation."""
+"""Le cerveau éditorial : histoire vraie -> vérification sur Wikipédia -> storyboard -> 3 scripts -> évaluation.
+
+Principe : l'IA ne raconte QUE ce que disent les articles lus par le code. Chaque image est soit une vraie
+archive (Wikimedia Commons, créditée), soit une reconstitution 3D étiquetée comme telle à l'écran.
+"""
 from __future__ import annotations
 
 import json
 
-from .core import CFG, THEMES, fingerprint, recent_titles, used_topics
+from . import sources
+from .core import CFG, THEMES, fingerprint, log, recent_titles, used_topics
 from .llm import ask
 
 WPS = 2.75  # mots prononcés par seconde (voix FR edge-tts légèrement accélérée)
 
 STYLE_GUIDE = """Règles d'écriture (obligatoires) :
-- Français oral, phrases courtes, tutoiement, zéro remplissage, aucune intro du type "Saviez-vous que".
-- La 1re phrase doit créer une question dans la tête du spectateur en moins de 2 secondes.
-- Uniquement des faits vérifiés fournis ci-dessous ; si un détail n'est pas sûr, ne le dis pas.
-- Pas de conseil médical, financier ou juridique ; pas de contenu choquant ou gore.
-- Chiffres écrits en toutes lettres quand c'est court (la voix les lit mieux).
-- Fin : un retournement ou une question qui donne envie de commenter, jamais "abonne-toi" en boucle."""
+- C'est un DOCUMENTAIRE court : une histoire vraie racontée comme un thriller, pas une liste de "fun facts".
+- Structure : 1) accroche = le moment le plus fort ou la question que pose l'histoire (jamais "Saviez-vous que")
+  2) le contexte en une phrase (date + lieu + qui) 3) la montée (les faits, dans l'ordre, concrets)
+  4) le retournement 5) une chute qui laisse une image en tête ou une vraie question.
+- Français oral, phrases courtes, tutoiement, zéro remplissage, zéro superlatif creux ("incroyable", "fou").
+- UNIQUEMENT les faits vérifiés fournis. Pas de chiffre, de date, de nom ou de détail qui n'y figure pas.
+  Si un point est débattu, dis-le ("selon les témoins", "on pense que"). Jamais d'hypothèse présentée comme un fait.
+- Citations : seulement celles de la liste "citations vérifiées", mot pour mot, avec qui l'a dite.
+  Jamais de citation inventée, jamais de dialogue imaginé.
+- Respect des personnes réelles et des victimes : pas de gore, pas de sensationnalisme sur la souffrance.
+- Pas de conseil médical, financier ou juridique.
+- Chiffres courts écrits en lettres (la voix les lit mieux).
+- Fin : jamais "abonne-toi" ; une question ou une image forte."""
+
+VISUAL_GUIDE = """STORYBOARD (c'est ce qui fait la différence entre un documentaire et du "slop" IA) :
+- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes).
+- Chaque scène pointe vers UN visuel de la banque "visuels". Deux scènes qui se suivent n'ont jamais le même visuel.
+- Deux types de visuels :
+  * "archive" (TOUJOURS en priorité) : une vraie photo, gravure, carte, document ou lieu, cherchée sur
+    Wikimedia Commons. "recherche" = 2 à 5 mots-clés précis en anglais (nom propre + objet + année si utile),
+    ex. "Titanic Southampton 1912", "Mary Celeste ship painting", "Alcatraz cell block". "montre" = ce que
+    l'image doit montrer (en français). Les personnes, lieux, objets et documents RÉELS = archive.
+  * "reconstitution" : UNIQUEMENT pour un moment dont il n'existe aucune photo (une scène de nuit, un intérieur,
+    un geste précis). "prompt" en anglais, très concret (sujet + action + cadrage + lumière), qui décrit une
+    MAQUETTE 3D du moment, pas une fausse photo. Personnages : silhouettes, de dos, ou à distance, jamais de
+    visage réaliste en gros plan, jamais le visage d'une vraie personne, pas de mains en gros plan, pas de texte.
+    Elle sera étiquetée "RECONSTITUTION 3D" à l'écran.
+- Au moins la moitié des visuels sont des archives quand le sujet est historique ou réel.
+- "incrustation" (facultatif, 1 scène sur 3 max) : lieu et/ou date en majuscules affichés en bas, style
+  documentaire, ex. "NEW YORK · 1912", "ÎLE D'ALCATRAZ". Seulement s'ils sont dans les faits vérifiés.
+- "temoignage": true quand la scène cite une parole réelle (citation vérifiée) : l'écran affichera
+  "TÉMOIGNAGE RECONSTITUÉ · voix de synthèse" pour que personne ne croie que c'est la vraie voix.
+- La 1re image est la plus frappante (elle porte l'accroche)."""
+
+HOOK_GUIDE = """Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION
+(affirmation choc, contradiction, mystère) — jamais un titre descriptif. Elle doit être vraie.
+Bon : "Personne n'est revenu", "Il avait tout prévu", "Le bateau était vide". Mauvais : "L'histoire du Titanic"."""
 
 
 def plan_concepts(keyword: str, trends: dict, learnings: dict, run) -> list[dict]:
     theme = THEMES.get(keyword, {"angle": keyword.lower()})
-    prompt = f"""Tu es le rédacteur en chef d'une chaîne francophone de vidéos verticales courtes
+    prompt = f"""Tu es le rédacteur en chef d'une chaîne francophone de mini-documentaires verticaux
 (niche : {CFG['identite']['niche']}). Thème demandé : {keyword} — {theme['angle']}.
 
 Signaux de tendance réels du jour (peuvent inspirer un angle, à ignorer s'ils ne collent pas au thème ;
-jamais d'actualité politique, de drame ou de personne privée) :
-{json.dumps(trends, ensure_ascii=False)[:3500]}
+jamais d'actualité politique, de drame récent ou de personne privée) :
+{json.dumps(trends, ensure_ascii=False)[:3000]}
 
 Ce qui marche le mieux sur NOS comptes (à exploiter si pertinent) :
-{json.dumps(learnings, ensure_ascii=False)[:1500]}
+{json.dumps(learnings, ensure_ascii=False)[:1200]}
 
 Sujets déjà publiés (à NE PAS refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 
-Propose 6 concepts de vidéo, chacun bâti sur UN fait vrai, vérifiable et réellement surprenant.
-Réponds en JSON : {{"concepts":[{{"titre":"...","fait_central":"...","pourquoi_ca_accroche":"...",
-"potentiel_viral":0-10,"certitude_fait":0-10}}]}}"""
+Propose 6 HISTOIRES VRAIES, documentées par un article Wikipédia détaillé (personnages, lieu, date, événements),
+avec un retournement réel. Peu connues du grand public francophone, mais vérifiables. Pas de légende urbaine
+présentée comme vraie, pas d'affaire criminelle non résolue où un innocent pourrait être accusé, pas de
+personne vivante non publique.
+"recherche_wikipedia" = 1 à 2 intitulés probables d'articles (fr ou en), ex. "Mary Celeste".
+Réponds en JSON : {{"concepts":[{{"titre":"...","histoire":"résumé en 2 phrases","recherche_wikipedia":["..."],
+"pourquoi_ca_accroche":"...","potentiel_viral":0-10,"certitude_fait":0-10}}]}}"""
     data = ask(prompt, run=run)
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if fingerprint(c["titre"]) not in used]
@@ -42,104 +82,144 @@ Réponds en JSON : {{"concepts":[{{"titre":"...","fait_central":"...","pourquoi_
 
 
 def fact_check(concept: dict, run) -> dict:
-    prompt = f"""Vérifie ce fait destiné à une vidéo grand public :
-"{concept['fait_central']}" (sujet : {concept['titre']}).
-Sois très exigeant : ne garde que ce qui est largement établi et documenté (encyclopédies, institutions
-scientifiques, manuels). Au moindre doute, verdict "incertain". N'invente jamais de chiffre ni de source.
-Réponds UNIQUEMENT en JSON :
-{{"verdict":"vrai|partiellement_vrai|faux|incertain","faits_verifies":["formulation exacte et prudente", "...4 à 8 faits utiles max"],
-"nuances":"ce qu'il ne faut surtout pas affirmer","sources":["nom de source reconnue (ex : NASA, Britannica)"]}}"""
-    return ask(prompt, run=run, grounded=True, temperature=0.2)
+    """Lit les articles Wikipédia du sujet et n'en garde que les faits qui y sont écrits."""
+    queries = [q for q in (concept.get("recherche_wikipedia") or []) if q] + [concept["titre"]]
+    arts = sources.gather(queries[:3], max_articles=3)
+    if not arts:
+        log.info("Aucun article Wikipédia trouvé pour %s", concept["titre"])
+        return {"verdict": "incertain", "faits_verifies": [], "sources": [], "raison": "aucune source trouvée"}
+    docs = "\n\n".join(f"[A{i + 1}] {a['titre']} ({a['url']})\n{a['texte']}" for i, a in enumerate(arts))
+    prompt = f"""Voici des articles Wikipédia (seules sources autorisées). Sujet visé : {concept['titre']}
+({concept.get('histoire', '')}).
 
+{docs}
 
-VISUAL_GUIDE = """Visuels plein écran (c'est ce qui arrête le scroll — ZÉRO image "IA générique") :
-- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes).
-- Chaque scène a SA propre image, qui MONTRE LITTÉRALEMENT ce qui est dit à ce moment.
-  Deux scènes qui se suivent n'ont jamais la même image.
-- Choisis UNE direction artistique pour toute la vidéo ("direction_artistique", en anglais), cohérente et
-  réaliste, par exemple : "documentary photography, 35mm film, natural light, shallow depth of field",
-  "macro photography, studio lighting, black background", "clean scientific illustration, cross-section,
-  muted palette, editorial magazine style", "archival-looking photograph, film grain". Pas de "cinematic 3D".
-- Prompts d'image en ANGLAIS, très concrets : sujet précis + action/état + cadrage (extreme close-up,
-  macro, overhead shot, cross-section, wide shot…) + lumière. Un seul sujet clair. Décris l'objet réel dont
-  on parle (l'œil dans un miroir de salle de bain, la pupille en macro, un pendule de laiton…).
-- INTERDIT (c'est ça, le "slop" IA) : portrait générique d'une personne qui fixe la caméra, femme/homme
-  "mystérieux", cerveau lumineux, galaxie/particules décoratives, néons sans raison, visages en gros plan
-  inventés, mains visibles en détail, scènes fantasy, texte/chiffres/logos dans l'image.
-  Une personne seulement si l'action l'exige : de dos, en silhouette, ou partie du corps (sans mains en gros plan).
-- Pas de personne réelle ni de marque, rien de gore (anatomie = schéma éducatif ou macro propre).
-- La 1re image est la plus frappante (elle porte l'accroche).
-- Les 3 versions partagent la même banque d'images (économie) mais pas forcément dans le même ordre."""
-
-HOOK_GUIDE = """Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION
-ou une promesse (affirmation choc, contradiction, défi) — jamais un titre descriptif ou passif.
-Bon : "Ton cerveau te ment", "Tu ne l'as jamais vu", "Ce miroir triche". Mauvais : "L'illusion du miroir"."""
+Ta mission : extraire l'histoire vraie TELLE QU'ELLE EST ÉCRITE dans ces articles.
+- verdict : "vrai" si le cœur de l'histoire visée est clairement raconté par les articles ; "partiellement_vrai"
+  si une partie seulement est confirmée (alors l'histoire se limitera à cette partie) ; "faux" si les articles
+  contredisent le sujet ; "incertain" s'ils n'en parlent pas assez.
+- faits_verifies : 8 à 14 faits concrets, dans l'ordre chronologique, formulés prudemment, chacun présent
+  dans un article (dates, lieux, noms, chiffres, actions, retournement). Indique la source (A1, A2…).
+- citations : paroles réelles rapportées MOT POUR MOT dans les articles, avec leur auteur (traduites en
+  français si besoin). [] s'il n'y en a pas. N'invente rien.
+- nuances : ce qui est débattu, incertain ou légendaire, à ne surtout pas affirmer.
+- archives : 3 à 6 recherches Wikimedia Commons (anglais) pour trouver de vraies images du sujet.
+JSON : {{"verdict":"…","titre_histoire":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],
+"citations":[{{"texte":"…","auteur":"…","source":"A1"}}],"nuances":"…","archives":["…"]}}"""
+    data = ask(prompt, run=run, temperature=0.1)
+    facts = data.get("faits_verifies") or []
+    data["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) else str(f) for f in facts]
+    data["sources"] = [{"titre": a["titre"], "url": a["url"]} for a in arts]
+    data["articles_images"] = [a["image"] for a in arts if a.get("image")]
+    data.setdefault("citations", [])
+    return data
 
 
 def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     p = CFG["plateformes"]
     max_vis = CFG.get("images", {}).get("max_par_sujet", 12)
+
     def words(rng):
-        return f"{int(rng[0]*WPS)}-{int(rng[1]*WPS)} mots"
+        return f"{int(rng[0] * WPS)}-{int(rng[1] * WPS)} mots"
     fix = f"\nCorrige impérativement ces défauts relevés par le contrôle qualité :\n{critique}\n" if critique else ""
-    prompt = f"""Écris 3 versions DIFFÉRENTES d'une vidéo verticale sur : {concept['titre']}.
-Faits vérifiés (seule matière autorisée) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}
+    src = facts.get("sources") or []
+    prompt = f"""Écris 3 versions DIFFÉRENTES d'un mini-documentaire vertical sur : {facts.get('titre_histoire') or concept['titre']}.
+Faits vérifiés (seule matière autorisée, [Ax] = source) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}
+Citations vérifiées (les seules autorisées) : {json.dumps(facts.get('citations', []), ensure_ascii=False)}
 À ne pas affirmer : {facts.get('nuances', '')}
+Pistes d'archives trouvées : {json.dumps(facts.get('archives', []), ensure_ascii=False)}
+Source principale : {src[0]['titre'] if src else 'Wikipédia'}
 {STYLE_GUIDE}
 {VISUAL_GUIDE}
 {HOOK_GUIDE}
 {fix}
-- youtube : narration claire, construite, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])} au total.
-- tiktok : accroche brutale dès le 1er mot, rythme rapide, ton complice, petite tension au milieu ; {words(p['tiktok']['duree_cible_s'])} au total.
-- instagram : version la plus courte et la plus "à sauvegarder/partager", formulation élégante ; {words(p['instagram']['duree_cible_s'])} au total.
+- youtube : récit le plus complet et construit, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])}.
+- tiktok : on ouvre sur le moment le plus fort, rythme rapide, ton complice ; {words(p['tiktok']['duree_cible_s'])}.
+- instagram : la version la plus courte et la plus élégante, à sauvegarder ; {words(p['instagram']['duree_cible_s'])}.
 Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
-JSON attendu ("visuels" : entre 8 et {max_vis} images, partagées par les 3 versions) :
-{{"direction_artistique":"english style line for ALL images","visuels":{{"v1":"english image prompt…","v2":"…"}},
-"youtube":{{"accroche_ecran":"2 à 5 mots qui créent une tension","scenes":[{{"texte":"1re phrase","visuel":"v1"}},{{"texte":"…","visuel":"v2"}}],"titre":"titre ≤ 70 caractères, sans clickbait mensonger","description":"2 phrases + source principale","hashtags":["#..."]}},
-"tiktok":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende courte + question","hashtags":["#..."]}},
-"instagram":{{"accroche_ecran":"...","scenes":[...],"titre":"...","description":"légende soignée + appel à sauvegarder","hashtags":["#..."]}}}}"""
-    data = ask(prompt, run=run, temperature=0.85)
+JSON attendu ("visuels" : entre 8 et {max_vis}, partagés par les 3 versions) :
+{{"visuels":{{"v1":{{"type":"archive","recherche":"english keywords","montre":"…"}},
+             "v2":{{"type":"reconstitution","prompt":"english prompt of a 3D diorama of the moment","montre":"…"}}}},
+"youtube":{{"accroche_ecran":"2 à 5 mots","scenes":[{{"texte":"1re phrase","visuel":"v1","incrustation":"","temoignage":false}}],
+  "titre":"≤ 70 caractères, sans clickbait mensonger","description":"2 phrases","hashtags":["#..."]}},
+"tiktok":{{…même forme…, "description":"légende courte + question"}},
+"instagram":{{…même forme…, "description":"légende soignée + appel à sauvegarder"}}}}"""
+    data = ask(prompt, run=run, temperature=0.8)
     return normalize_scripts(data)
 
 
 def normalize_scripts(data: dict) -> dict:
-    """Ajoute 'narration' (texte complet) et vérifie que chaque scène pointe vers un visuel existant."""
-    vis = data.get("visuels") or {}
+    """Banque de visuels typée + chaque scène pointe vers un visuel existant + 'narration' (texte complet)."""
+    raw = data.get("visuels") or {}
+    vis = {}
+    for k, v in raw.items():
+        if isinstance(v, str):
+            v = {"type": "reconstitution", "prompt": v}
+        if not isinstance(v, dict):
+            continue
+        t = "archive" if v.get("type") == "archive" and v.get("recherche") else "reconstitution"
+        if t == "reconstitution" and not v.get("prompt"):
+            if not v.get("montre") and not v.get("recherche"):
+                continue
+            v["prompt"] = v.get("montre") or v.get("recherche")
+        vis[k] = {**v, "type": t}
     for plat in ("youtube", "tiktok", "instagram"):
         sc = data.get(plat)
         if not sc:
             continue
-        scenes = [s for s in sc.get("scenes", []) if str(s.get("texte", "")).strip()]
+        scenes = [s for s in sc.get("scenes", []) if isinstance(s, dict) and str(s.get("texte", "")).strip()]
         if not scenes and sc.get("narration"):
             scenes = [{"texte": sc["narration"], "visuel": next(iter(vis), None)}]
         for s in scenes:
             s["texte"] = " ".join(str(s["texte"]).split())
             if s.get("visuel") not in vis:
                 s["visuel"] = None
+            s["incrustation"] = str(s.get("incrustation") or "").upper()[:34]
+            s["temoignage"] = bool(s.get("temoignage"))
         sc["scenes"] = scenes
         sc["narration"] = " ".join(s["texte"] for s in scenes)
     data["visuels"] = vis
     return data
 
 
-def judge(scripts: dict, run) -> dict:
-    """Note éditoriale (accroche /20, scénario /20, originalité+adaptation /5) par plateforme."""
-    prompt = f"""Tu es un contrôleur qualité exigeant pour des vidéos courtes francophones.
-Évalue chaque version SANS indulgence (un 18/20 doit être rare).
-{json.dumps(scripts, ensure_ascii=False)}
-Critères : accroche (0-20 : force des 2 premières secondes), scenario (0-20 : clarté, fluidité, zéro remplissage,
-fin satisfaisante, aucun fait douteux), originalite (0-5 : vraie adaptation à la plateforme, pas générique),
-orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, trompeur, médical),
-visuels_coherents (bool : chaque image décrite montre vraiment ce que dit sa scène), critique (défauts précis à corriger).
-JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"orthographe_ok":true,"contenu_interdit":false,"visuels_coherents":true,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
-    return ask(prompt, run=run, temperature=0.2, use_cache=False)
+def judge(scripts: dict, facts: dict, run) -> dict:
+    """Note éditoriale + contrôle de fidélité aux sources, par plateforme."""
+    light = {p: {k: scripts[p].get(k) for k in ("accroche_ecran", "narration", "titre", "description")}
+             for p in ("youtube", "tiktok", "instagram") if scripts.get(p)}
+    for p in light:
+        light[p]["temoignages"] = [s["texte"] for s in scripts[p]["scenes"] if s.get("temoignage")]
+    prompt = f"""Tu es le contrôleur qualité ET le vérificateur de faits d'une chaîne de mini-documentaires.
+Faits vérifiés (seule vérité admise) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}
+Citations vérifiées : {json.dumps(facts.get('citations', []), ensure_ascii=False)}
+À ne pas affirmer : {facts.get('nuances', '')}
+
+Scripts : {json.dumps(light, ensure_ascii=False)}
+
+Évalue chaque version SANS indulgence (18/20 doit être rare) :
+- accroche (0-20) : force des 2 premières secondes, tension réelle, pas de formule creuse.
+- scenario (0-20) : vraie histoire (contexte, montée, retournement, chute), clarté, zéro remplissage.
+- originalite (0-5) : vraie adaptation à la plateforme.
+- affirmations_non_sourcees : liste des phrases qui affirment quelque chose ABSENT des faits vérifiés
+  (chiffre, date, nom, détail, citation). [] si tout est sourcé. Sois strict.
+- orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, gore, manque de respect envers des victimes).
+- critique : défauts précis à corriger (dont les phrases non sourcées à supprimer).
+JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"affirmations_non_sourcees":[],"orthographe_ok":true,
+"contenu_interdit":false,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
+    data = ask(prompt, run=run, temperature=0.2, use_cache=False)
+    for p, e in data.items():
+        if isinstance(e, dict):
+            bad = e.get("affirmations_non_sourcees") or []
+            e["visuels_coherents"] = True
+            if bad:
+                e["critique"] = (e.get("critique", "") + " ; À SUPPRIMER (non sourcé) : " + " | ".join(bad))[:1500]
+    return data
 
 
-def review_images(direction: str, prompts: dict[str, str], paths: dict[str, str], scripts: dict, run) -> dict:
-    """Contrôle visuel par Gemini (1 seul appel pour toutes les images) : pertinence + défauts "IA".
+def review_images(prompts: dict[str, str], paths: dict[str, str], kinds: dict[str, str], scripts: dict, run) -> dict:
+    """Contrôle visuel (1 seul appel pour toutes les images) : pertinence + défauts.
 
-    Renvoie {id: {"ok": bool, "pertinence": 0-10, "defauts": "...", "prompt_corrige": "..."}}."""
+    Renvoie {id: {"ok", "pertinence", "defauts", "slop", "prompt_corrige"}}."""
     ids = [v for v in prompts if v in paths]
     if not ids:
         return {}
@@ -148,18 +228,21 @@ def review_images(direction: str, prompts: dict[str, str], paths: dict[str, str]
         for sc in (scripts.get(plat) or {}).get("scenes", []):
             if sc.get("visuel") in paths:
                 usage.setdefault(sc["visuel"], sc["texte"])
-    lines = "\n".join(f"Image {k + 1} = {v} : doit montrer « {usage.get(v, '')} » (prompt : {prompts[v]})"
-                      for k, v in enumerate(ids))
-    prompt = f"""Tu es directeur artistique d'une chaîne de vidéos courtes haut de gamme. Voici {len(ids)} images
-générées par IA, dans l'ordre. Direction artistique voulue : {direction}
+    lines = "\n".join(
+        f"Image {k + 1} = {v} ({'VRAIE ARCHIVE' if kinds.get(v) == 'archive' else 'RECONSTITUTION 3D'}) : doit montrer "
+        f"« {usage.get(v, '')} » (attendu : {prompts[v]})" for k, v in enumerate(ids))
+    prompt = f"""Tu es directeur artistique d'une chaîne de mini-documentaires haut de gamme. Voici {len(ids)} images,
+dans l'ordre. Les archives viennent de Wikimedia Commons ; les reconstitutions sont des rendus 3D générés.
 {lines}
 
-Sois impitoyable. Pour chaque image, note :
-- pertinence (0-10) : montre-t-elle clairement ce que dit la phrase ? (un portrait générique = 2 max)
-- defauts : artefacts IA visibles (mains/doigts ratés, visage déformé, yeux bizarres, objets fondus,
-  texte ou pseudo-lettres, filigrane, flou, rendu plastique "IA", incohérence physique) — "" si aucun
-- slop (bool) : image décorative, générique ou cliché IA (personne qui fixe l'objectif, cerveau lumineux…)
-- prompt_corrige : si pertinence < 7, défaut ou slop, un NOUVEAU prompt anglais concret qui corrige le problème
+Sois impitoyable. Pour chaque image :
+- pertinence (0-10) : montre-t-elle vraiment ce que dit la phrase ? Une archive d'un AUTRE sujet (autre bateau,
+  autre personne, autre lieu) = 0. Un logo, un schéma illisible, une page de texte = 2 max.
+- defauts : pour les reconstitutions, artefacts IA (mains/visages ratés, objets fondus, pseudo-texte, rendu
+  plastique, incohérence) ; pour les archives, image trop abîmée, minuscule ou illisible. "" si aucun.
+- slop (bool) : image décorative, générique ou cliché (portrait qui fixe l'objectif, néons, fantasy…).
+- prompt_corrige : pour une reconstitution ratée, un NOUVEAU prompt anglais concret (maquette 3D, pas de visage) ;
+  pour une archive hors sujet, de meilleurs mots-clés Commons en anglais.
 JSON : {{"v1":{{"pertinence":8,"defauts":"","slop":false,"prompt_corrige":""}}, ...}} (clés = identifiants v…)"""
     data = ask(prompt, run=run, temperature=0.2, images=[paths[v] for v in ids])
     out = {}
