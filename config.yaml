@@ -41,13 +41,14 @@ video:
   largeur: 1080
   hauteur: 1920
   fps: 30
+  fps_studio: 24                # plateau 3D : 24 i/s (cinéma), rendu ~0,6 s par image sans GPU
   crf: 20
   volume_sfx_db: -19            # sons "satisfaisants" sous la voix
   volume_musique_db: -24        # musique (seulement si assets/music contient des pistes libres de droits)
 
 images:
-  # Rendu plein écran : une image 9:16 par plan, contrôlée par l'IA avant montage.
-  rendu: plein_ecran            # plein_ecran | split (ancien : image en haut + animation en bas)
+  # studio = plateau 3D (bureau d'enquête, caméra continue, cartes, documents, chiffres 2D) — voir render3d/
+  rendu: studio                 # studio | plein_ecran (images en plein écran) | split (ancien rendu)
   fournisseurs: ["pollinations", "gemini"]   # dans l'ordre ; pollinations = crédit gratuit quotidien
   # Modèles Pollinations essayés dans l'ordre (le 1er qui répond est facturé en pollen, pas les autres)
   modeles: "tongyi-mai/z-image-turbo,black-forest-labs/flux.1-schnell"
