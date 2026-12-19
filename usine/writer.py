@@ -28,25 +28,33 @@ STYLE_GUIDE = """Règles d'écriture (obligatoires) :
 - Chiffres courts écrits en lettres (la voix les lit mieux).
 - Fin : jamais "abonne-toi" ; une question ou une image forte."""
 
-VISUAL_GUIDE = """STORYBOARD (c'est ce qui fait la différence entre un documentaire et du "slop" IA) :
-- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes).
-- Chaque scène pointe vers UN visuel de la banque "visuels". Deux scènes qui se suivent n'ont jamais le même visuel.
-- Deux types de visuels :
-  * "archive" (TOUJOURS en priorité) : une vraie photo, gravure, carte, document ou lieu, cherchée sur
-    Wikimedia Commons. "recherche" = 2 à 5 mots-clés précis en anglais (nom propre + objet + année si utile),
-    ex. "Titanic Southampton 1912", "Mary Celeste ship painting", "Alcatraz cell block". "montre" = ce que
-    l'image doit montrer (en français). Les personnes, lieux, objets et documents RÉELS = archive.
-  * "reconstitution" : UNIQUEMENT pour un moment dont il n'existe aucune photo (une scène de nuit, un intérieur,
-    un geste précis). "prompt" en anglais, très concret (sujet + action + cadrage + lumière), qui décrit une
-    MAQUETTE 3D du moment, pas une fausse photo. Personnages : silhouettes, de dos, ou à distance, jamais de
-    visage réaliste en gros plan, jamais le visage d'une vraie personne, pas de mains en gros plan, pas de texte.
-    Elle sera étiquetée "RECONSTITUTION 3D" à l'écran.
-- Au moins la moitié des visuels sont des archives quand le sujet est historique ou réel.
+VISUAL_GUIDE = """STORYBOARD = la mise en scène. La vidéo est tournée sur un PLATEAU 3D : un bureau d'enquête (bois, lampe,
+dossiers) où la caméra glisse d'un élément à l'autre, plus des passages 2D plein écran pour les chiffres.
+- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes). Chaque scène pointe
+  vers UN élément de la banque "visuels" ; la caméra va sur cet élément pendant la phrase. Deux scènes qui se suivent
+  ne montrent jamais le même élément, sauf pour un gros plan voulu sur un détail.
+- Types d'éléments (varie-les, c'est ce qui rend la vidéo vivante) :
+  * "archive" (PRIORITAIRE pour tout ce qui est réel : personnes, lieux, objets, journaux d'époque) : vraie photo
+    cherchée sur Wikimedia Commons. "recherche" = 2 à 5 mots-clés précis en anglais (nom propre + objet + année),
+    ex. "Elmer McCurdy 1911", "Long Beach Pike amusement park". "legende" = 2 à 4 mots écrits sous le tirage
+    (ex. "Okesa, 1911"). Au moins 3 archives si le sujet est historique.
+  * "document" : une feuille dactylographiée posée sur le bureau. "entete" (ex. "RAPPORT DU LÉGISTE"), "titre"
+    (2 à 4 mots choc), "texte" (1 phrase factuelle courte), "date" (tampon rouge, facultatif). Pour un fait clé,
+    un nom, une citation vérifiée.
+  * "carte" : carte ancienne avec épingle(s) et fil rouge. "lieu", "lat", "lon" (coordonnées réelles, décimales),
+    et "vers" {"lieu","lat","lon"} pour un trajet. Dès qu'un lieu ou un déplacement compte dans l'histoire.
+  * "chiffre" : passage 2D plein écran, un nombre qui défile. "valeur" (ex. "66 ans", "10 000"), "legende"
+    (une ligne). Seulement pour un chiffre marquant des faits vérifiés.
+  * "reconstitution" : UNIQUEMENT pour un moment dont il n'existe aucune photo. "prompt" en anglais, très concret,
+    style maquette 3D, pas de visage réaliste, pas de texte. Elle apparaît comme une photo posée sur le bureau.
+    2 maximum par vidéo.
+- Rythme : alterne les types (jamais 3 photos de suite), place la carte tôt pour situer l'histoire, garde le chiffre
+  pour un moment fort. 8 à 12 éléments au total.
 - "incrustation" (facultatif, 1 scène sur 3 max) : lieu et/ou date en majuscules affichés en bas, style
-  documentaire, ex. "NEW YORK · 1912", "ÎLE D'ALCATRAZ". Seulement s'ils sont dans les faits vérifiés.
+  documentaire, ex. "NEW YORK · 1912". Seulement s'ils sont dans les faits vérifiés.
 - "temoignage": true quand la scène cite une parole réelle (citation vérifiée) : l'écran affichera
-  "TÉMOIGNAGE RECONSTITUÉ · voix de synthèse" pour que personne ne croie que c'est la vraie voix.
-- La 1re image est la plus frappante (elle porte l'accroche)."""
+  "TÉMOIGNAGE RECONSTITUÉ · voix de synthèse".
+- La 1re scène montre l'élément le plus frappant (elle porte l'accroche)."""
 
 HOOK_GUIDE = """Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION
 (affirmation choc, contradiction, mystère) — jamais un titre descriptif. Elle doit être vraie.
@@ -139,8 +147,11 @@ Source principale : {src[0]['titre'] if src else 'Wikipédia'}
 Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
 JSON attendu ("visuels" : entre 8 et {max_vis}, partagés par les 3 versions) :
-{{"visuels":{{"v1":{{"type":"archive","recherche":"english keywords","montre":"…"}},
-             "v2":{{"type":"reconstitution","prompt":"english prompt of a 3D diorama of the moment","montre":"…"}}}},
+{{"visuels":{{"v1":{{"type":"archive","recherche":"english keywords","legende":"Lieu, année","montre":"…"}},
+             "v2":{{"type":"carte","lieu":"Ville, Pays","lat":0.0,"lon":0.0,"vers":{{"lieu":"…","lat":0.0,"lon":0.0}}}},
+             "v3":{{"type":"document","entete":"…","titre":"…","texte":"…","date":"…"}},
+             "v4":{{"type":"chiffre","valeur":"…","legende":"…"}},
+             "v5":{{"type":"reconstitution","prompt":"english prompt of a 3D diorama of the moment","montre":"…"}}}},
 "youtube":{{"accroche_ecran":"2 à 5 mots","scenes":[{{"texte":"1re phrase","visuel":"v1","incrustation":"","temoignage":false}}],
   "titre":"≤ 70 caractères, sans clickbait mensonger","description":"2 phrases","hashtags":["#..."]}},
 "tiktok":{{…même forme…, "description":"légende courte + question"}},
@@ -158,7 +169,26 @@ def normalize_scripts(data: dict) -> dict:
             v = {"type": "reconstitution", "prompt": v}
         if not isinstance(v, dict):
             continue
-        t = "archive" if v.get("type") == "archive" and v.get("recherche") else "reconstitution"
+        t = v.get("type")
+        if t == "carte":
+            try:
+                v["lat"], v["lon"] = float(v["lat"]), float(v["lon"])
+                if isinstance(v.get("vers"), dict):
+                    v["vers"] = {"lieu": v["vers"].get("lieu", ""), "lat": float(v["vers"]["lat"]),
+                                 "lon": float(v["vers"]["lon"])}
+                else:
+                    v.pop("vers", None)
+            except (KeyError, TypeError, ValueError):
+                continue
+            vis[k] = v
+            continue
+        if t == "document" and (v.get("titre") or v.get("texte")):
+            vis[k] = v
+            continue
+        if t == "chiffre" and v.get("valeur"):
+            vis[k] = v
+            continue
+        t = "archive" if t == "archive" and v.get("recherche") else "reconstitution"
         if t == "reconstitution" and not v.get("prompt"):
             if not v.get("montre") and not v.get("recherche"):
                 continue
