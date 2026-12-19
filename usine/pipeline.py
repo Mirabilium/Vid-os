@@ -46,7 +46,7 @@ def _concept(run: Run, keyword: str):
 
 
 MAX_PLAN_S = 3.4   # au-delà, le plan est coupé en deux (même image, recadrage serré) : rythme sans surcoût
-LABELS = {"archive": "ARCHIVE", "reconstitution": "RECONSTITUTION 3D · IMAGE IA"}
+LABELS = {}   # pas d'étiquette sur les images : seulement « TÉMOIGNAGE RECONSTITUÉ » sur les témoignages
 
 
 def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
@@ -189,7 +189,7 @@ def _produce(run: Run, plat: str, script: dict, sim: str, seed: int, editorial: 
                  "scenes": len(scenes), "scenes_illustrees": sum(1 for s in scenes if s.get("img"))}
     # couverture réelle : part des phrases qui ont LEUR propre image (pas une image voisine réutilisée)
     video["couverture_images"] = round(sum(1 for s in scenes if s.get("own")) / max(1, len(scenes)), 2)
-    video["etiquettes_ok"] = all(s.get("label") for s in scenes if s.get("img"))
+    video["etiquettes_ok"] = all(s.get("label") for s in scenes if s.get("temoignage"))
     video["reconstitution"] = any(s.get("kind") == "reconstitution" for s in scenes)
     q = evaluate(plat, video, voice, editorial, facts)
     return {"video": video, "qa": q, "voice_offline": voice.get("offline", False)}
