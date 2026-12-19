@@ -1,0 +1,174 @@
+{
+  "id": "20261219-144705-horreur",
+  "keyword": "HORREUR",
+  "test": true,
+  "created": "2026-12-19T14:47:05+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-144705-horreur/youtube-fb3424b1dda8-731439.mp4",
+      "duration": 47.02,
+      "sim": "pendules",
+      "accroche": "Ce miroir triche",
+      "meta": {
+        "titre": "Pourquoi ton visage change quand tu fixes un miroir",
+        "description": "En fixant son reflet sous une lumière tamisée, le cerveau efface et réinvente l'image perçue. Une illusion d'optique décortiquée par le chercheur Giovanni Caputo dans la revue Perception (2010).",
+        "hashtags": [
+          "#science",
+          "#illusion",
+          "#cerveau",
+          "#psychologie"
+        ]
+      },
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 1.041859,
+            "noir_s": 0,
+            "duree_s": 47.0,
+            "mots_par_s": 2.49
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 16,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche est percutante et pose immédiatement un mystère visuel fort. Le scénario est bien rythmé, fluide et s'appuie sur une étude précise (effet Troxler). Cependant, le visuel v9 pour 'système visuel s'adapte' est un peu trop abstrait (couloir)."
+      },
+      "decision": "refus"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-144705-horreur/tiktok-0a24a3fed5c2-509765.mp4",
+      "duration": 38.78,
+      "sim": "anneaux",
+      "accroche": "Ton cerveau te ment",
+      "meta": {
+        "titre": "L'illusion du miroir expliquée par la science",
+        "description": "Fixer son miroir dans le noir crée une illusion visuelle fascinante. Tu savais que ton cerveau effaçait les images immobiles ?",
+        "hashtags": [
+          "#science",
+          "#illusionoptique",
+          "#cerveau",
+          "#psychologie"
+        ]
+      },
+      "qa": {
+        "score": 76,
+        "details": {
+          "visuel": 6,
+          "audio": 10,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 1.586485,
+            "noir_s": 0,
+            "duree_s": 38.8,
+            "mots_par_s": 2.71
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 16,
+          "scenario": 15,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "Bonne adaptation au format court avec un rythme dynamique et des pourcentages précis qui captent l'attention. La structure s'enchaîne logiquement vers une conclusion engageante. Le visuel v1 surexploité nuit un peu à la diversité visuelle."
+      },
+      "decision": "refus"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-144705-horreur/instagram-b260f9ebaa19-551446.mp4",
+      "duration": 34.75,
+      "sim": "multiplication",
+      "accroche": "Regarde dans le noir",
+      "meta": {
+        "titre": "Le mystère du miroir dans la pénombre",
+        "description": "L'illusion du visage étrange dans le miroir révèle comment notre cerveau interprète l'absence de mouvement. Enregistre ce post pour t'en souvenir avant ta prochaine expérience.",
+        "hashtags": [
+          "#neuroscience",
+          "#effetroxler",
+          "#perception",
+          "#scienceactu"
+        ]
+      },
+      "qa": {
+        "score": 78,
+        "details": {
+          "visuel": 6,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.9,
+            "silence_max_s": 1.161814,
+            "noir_s": 0,
+            "duree_s": 34.8,
+            "mots_par_s": 2.38
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 14,
+          "scenario": 15,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "aucune image d'illustration"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche textuelle fonctionne bien pour un feed Instagram. Le scénario va droit au but, mais la fin est un peu abrupte par rapport aux versions YouTube et TikTok. Les transitions visuelles restent globalement solides et ancrées dans la direction artistique."
+      },
+      "decision": "refus"
+    }
+  },
+  "errors": [],
+  "llm_calls": 5,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Ne regarde JAMAIS ton miroir dans le noir",
+    "fait_central": "L'effet Caputo prouve que fixer son propre visage dans un miroir sous un éclairage tamisé pendant seulement 60 secondes pousse le cerveau à halluciner des visages monstrueux ou des déformations terrifiantes.",
+    "pourquoi_ca_accroche": "Une expérience immédiate, testable chez soi sans danger mais profondément troublante, qui transforme notre propre reflet en source de terreur.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "3c1edcfe02a9"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "En 2010, le chercheur Giovanni B. Caputo a décrit dans la revue scientifique 'Perception' le phénomène dit de 'l'illusion du visage étrange dans le miroir'.",
+      "L'expérience de Caputo invitait 50 volontaires à fixer leur visage dans un miroir sous une lumière tamisée pendant une durée de 10 minutes.",
+      "Une grande partie des participants a rapporté voir des distorsions perceptuelles apparaissant en moyenne après environ une minute de fixation continue.",
+      "Les déformations perçues incluaient des visages déformés (66 %), des inconnus (28 %) et des figures monstrueuses ou archétypales (48 %).",
+      "Ce phénomène est généralement attribué à l'effet Troxler (l'adaptation visuelle efface les stimuli immobiles) combiné aux mécanismes d'interprétation et de complétion du cerveau sur les visages."
+    ],
+    "nuances": "Il ne faut pas affirmer que l'expérience 'prouve' que le cerveau hallucine systématiquement des monstres terrifiants en 60 secondes : seuls certains participants ont vu des traits monstrueux, et il s'agit d'une illusion d'optique neuro-perceptive (adaptation sensorielle) et non d'une hallucination pathologique. Le ton alarmiste ('ne regarde jamais') ne repose sur aucun danger scientifique documenté.",
+    "sources": [
+      "Perception (revue à comité de lecture, Caputo 2010)",
+      "British Psychological Society (BPS Research Digest)",
+      "Encyclopaedia Britannica"
+    ]
+  },
+  "voice": "fr-FR-DeniseNeural",
+  "images": {
+    "demandees": 9,
+    "obtenues": 1,
+    "rejetees": [
+      "v1: Watermark visible in bottom right corner, plastic AI rendering, overly smooth skin texture lacking realistic 35mm grain."
+    ],
+    "controle": "0/1 validées",
+    "retenues": 0,
+    "probleme": "Pollinations 402 : crédit pollen épuisé ({\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n)"
+  }
+}
