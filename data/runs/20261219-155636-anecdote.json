@@ -1,0 +1,220 @@
+{
+  "id": "20261219-155636-anecdote",
+  "keyword": "ANECDOTE",
+  "test": true,
+  "created": "2026-12-19T15:56:36+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-155636-anecdote/youtube-01a9f12b2b63-348167.mp4",
+      "duration": 42.41,
+      "sim": "photo",
+      "accroche": "Ce n'était pas un mannequin",
+      "meta": {
+        "titre": "Le macabre secret du train fantôme de Long Beach",
+        "description": "En 1976, une équipe de tournage découvre un véritable os humain dans un mannequin de train fantôme. Voici la longue dérive du cadavre d'Elmer McCurdy.\nSources : Wikipédia – Elmer McCurdy ; Wikipédia – McCurdy\nReconstitutions 3D et voix générées par IA.",
+        "hashtags": [
+          "#histoire",
+          "#mystere",
+          "#documentaire"
+        ]
+      },
+      "qa": {
+        "score": 87,
+        "details": {
+          "visuel": 12,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 0.92678,
+            "noir_s": 0,
+            "duree_s": 42.4,
+            "mots_par_s": 2.5
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 15,
+          "scenario": 16,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "trop peu d'images (30 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "Bonne structure narrative. La citation « Vous ne m'aurez jamais vivant ! » est bien sourcée. Le récit respecte les faits vérifiés et les interdictions. ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "refus",
+      "reconstitution": true
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-155636-anecdote/tiktok-3e0b5a1540bb-232068.mp4",
+      "duration": 37.1,
+      "sim": "photo",
+      "accroche": "Un cadavre dans le manège",
+      "meta": {
+        "titre": "L'os découvert dans le train fantôme",
+        "description": "L'attraction cachait un véritable corps depuis des décennies. Connaissais-tu l'histoire d'Elmer McCurdy ?\nSources : Wikipédia – Elmer McCurdy ; Wikipédia – McCurdy\nReconstitutions 3D et voix générées par IA.",
+        "hashtags": [
+          "#faitreels",
+          "#histoirevraie",
+          "#californie"
+        ]
+      },
+      "qa": {
+        "score": 88,
+        "details": {
+          "visuel": 12,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.3,
+            "silence_max_s": 0.8961,
+            "noir_s": 0,
+            "duree_s": 37.1,
+            "mots_par_s": 2.48
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 16,
+          "scenario": 15,
+          "originalite": 5
+        },
+        "eliminatoire": [
+          "trop peu d'images (44 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "Format dynamique bien adapté à TikTok. Les faits sont correctement résumés et aucune affirmation non sourcée n'est détectée. ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "refus",
+      "reconstitution": true
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261219-155636-anecdote/instagram-081b9ba2b8e6-726202.mp4",
+      "duration": 33.22,
+      "sim": "photo",
+      "accroche": "Pendu depuis des décennies",
+      "meta": {
+        "titre": "La momie d'Elmer McCurdy",
+        "description": "Soixante-cinq ans d'errance posthume d'une foire à un parc d'attractions. Enregistre cette publication pour retrouver les récits historiques méconnus.\nSources : Wikipédia – Elmer McCurdy ; Wikipédia – McCurdy\nReconstitutions 3D et voix générées par IA.",
+        "hashtags": [
+          "#archives",
+          "#histoireamericaine",
+          "#documentairehistorique"
+        ]
+      },
+      "qa": {
+        "score": 84,
+        "details": {
+          "visuel": 12,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.1,
+            "silence_max_s": 0.919252,
+            "noir_s": 0,
+            "duree_s": 33.2,
+            "mots_par_s": 2.22
+          },
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 14,
+          "scenario": 14,
+          "originalite": 4
+        },
+        "eliminatoire": [
+          "trop peu d'images (28 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "Le texte est correct et fidèle aux faits vérifiés. Cependant, l'accroche et le rythme peuvent être améliorés pour capter davantage l'attention sur Instagram. ; images Pollinations sans clé : filigrane possible (ajouter POLLINATIONS_KEY)"
+      },
+      "decision": "refus",
+      "reconstitution": true
+    }
+  },
+  "errors": [],
+  "llm_calls": 6,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Le faux mannequin d'un train fantôme était un vrai cadavre",
+    "histoire": "En 1976, une équipe de tournage déplace un mannequin de cire suspendu dans un parc d'attractions californien et lui arrache accidentellement le bras, révélant un os humain. Il s'agissait de la dépouille momifiée d'Elmer McCurdy, un braqueur de train abattu en 1911 qui avait circulé dans des foires pendant six décennies à l'insu de tous.",
+    "recherche_wikipedia": [
+      "Elmer McCurdy"
+    ],
+    "pourquoi_ca_accroche": "Le basculement glaçant entre décor kitsch de fête foraine et scène de crime historique bien réelle.",
+    "potentiel_viral": 10,
+    "certitude_fait": 10,
+    "fingerprint": "fb01ab70c188"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "La découverte de la momie d'Elmer McCurdy dans un train fantôme",
+    "faits_verifies": [
+      "Elmer McCurdy naît le 1er janvier 1880 dans le Maine et s'engage brièvement dans l'armée américaine où il reçoit une formation à l'usage de la nitroglycérine. [A1, A3]",
+      "Devenu braqueur de banques et de trains, il attaque par erreur un train en octobre 1911 en Oklahoma, ne récoltant que 46 dollars, deux bonbonnes de whisky et quelques effets personnels au lieu d'une importante paie destinée aux Osages. [A1, A3]",
+      "Le 7 octobre 1911, McCurdy est abattu d'une balle dans la poitrine par des hommes de loi alors qu'il se cachait dans une grange près de Bartlesville. [A1, A3]",
+      "Son corps n'étant pas réclamé par des proches, un croque-mort de Pawhuska l'embaume avec une préparation à base d'arsenic et l'expose dans son établissement en faisant payer les curieux. [A1, A3]",
+      "En 1916, deux forains se faisant passer pour ses frères obtiennent la dépouille et l'intègrent au spectacle itinérant Great Patterson Shows. [A1, A3]",
+      "Au cours des décennies suivantes, le corps momifié est vendu, loué pour la promotion de films, exposé dans des musées du crime ou des foires, avant de finir entreposé puis revendu comme simple mannequin. [A1, A3]",
+      "Le cadavre momifié est finalement suspendu à une potence dans l'attraction d'un train fantôme du parc The Pike à Long Beach, en Californie. [A1, A3]",
+      "En décembre 1976, lors du tournage d'un épisode de la série télévisée L'Homme qui valait trois milliards, un technicien déplace le prétendu mannequin et lui détache accidentellement un bras, révélant un os humain. [A1]",
+      "L'autopsie et les investigations révèlent la présence d'un penny de 1924 et d'un ticket de musée dans sa bouche, permettant aux autorités de l'identifier formellement comme étant Elmer McCurdy. [A1]",
+      "Le 22 avril 1977, la dépouille d'Elmer McCurdy est finalement inhumée dans le cimetière de Summit View à Guthrie en Oklahoma, plus de 65 ans après sa mort. [A1, A3]"
+    ],
+    "citations": [
+      {
+        "texte": "Vous ne m'aurez jamais vivant !",
+        "auteur": "Elmer McCurdy",
+        "source": "A1"
+      },
+      {
+        "texte": "It began just about 7 o'clock. We were standing around waiting for him to come out when the first shot was fired at me.",
+        "auteur": "Bob Fenton",
+        "source": "A3"
+      }
+    ],
+    "nuances": "L'identité exacte de son père biologique demeure incertaine. De même, les détails des dialogues lors de la fusillade finale varient légèrement selon les récits de l'époque (notamment l'attribution exacte du tir mortel reste indéterminée).",
+    "archives": [
+      "Elmer McCurdy",
+      "The Pike Long Beach",
+      "Summit View Cemetery Guthrie Oklahoma"
+    ],
+    "sources": [
+      {
+        "titre": "Elmer McCurdy",
+        "url": "https://fr.wikipedia.org/wiki/Elmer_McCurdy"
+      },
+      {
+        "titre": "McCurdy",
+        "url": "https://fr.wikipedia.org/wiki/McCurdy"
+      },
+      {
+        "titre": "Elmer McCurdy",
+        "url": "https://en.wikipedia.org/wiki/Elmer_McCurdy"
+      }
+    ],
+    "articles_images": [
+      "Elmer_McCurdy.jpg",
+      "Elmer_McCurdy.jpg"
+    ]
+  },
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "images": {
+    "demandees": 8,
+    "obtenues": 8,
+    "archives": 0,
+    "rejetees": [
+      "v2: Génère une cabane isolée sur l'eau et non une grange cernée au petit matin dans une ferme.",
+      "v4: Représente une cathédrale gothique et une place de ville européenne moderne au lieu d'un parc d'attractions en Californie en 1976.",
+      "v3: Montre des cahiers ou des livres empilés sur une table, sans rapport avec la description d'une table d'examen médico-légal avec un os.",
+      "v5: Montre un homme en manteau et chapeau melon de type détective au lieu d'une reconstitution du corps du braqueur.",
+      "v6: Figure un personnage stylisé en cape et chapeau haut de forme dans un style fantastique, sans rapport avec un embaumeur ou une ville de l'Oklahoma.",
+      "v8: Montre un grand mausolée pyramidal ou une tour commémorative plutôt qu'un cimetière classique."
+    ],
+    "controle": "1/8 validées",
+    "retenues": 2,
+    "archives_retenues": 0
+  },
+  "credits": []
+}
