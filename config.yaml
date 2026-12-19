@@ -10,7 +10,8 @@ identite:
 
 # Modèles texte (Gemini, niveau gratuit). Le premier qui répond est utilisé.
 llm:
-  modeles: ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  modeles: ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  recherche_web: false          # true seulement avec facturation activée (pas dispo en gratuit)
   pause_entre_appels_s: 13      # niveau gratuit ≈ 5 requêtes/min
   max_appels_par_video: 12
 
