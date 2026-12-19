@@ -12,6 +12,7 @@ Sans aucune image : retombe sur l'animation plein écran (ancien rendu).
 """
 from __future__ import annotations
 
+import math
 import subprocess
 from pathlib import Path
 
@@ -210,6 +211,33 @@ def _prepare_full(src: str, W: int, H: int, out_dir: Path) -> cairo.ImageSurface
         return None
 
 
+PRINT_BOX = (940, 900)   # taille max du "tirage" d'archive
+PRINT_CY = 0.40          # centre vertical du tirage (au-dessus des sous-titres)
+
+
+def _prepare_archive(src: str, W: int, H: int, out_dir: Path):
+    """Archive -> (fond flouté plein écran, tirage photo à bord clair). Une archive n'est jamais
+    déformée ni recadrée brutalement : on la montre entière, comme un document posé devant la caméra."""
+    tw, th = int(W * FS_OVER), int(H * FS_OVER)
+    bg = out_dir / f"{Path(src).stem}_abg.png"
+    pr = out_dir / f"{Path(src).stem}_apr.png"
+    if not bg.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf",
+                        f"scale={tw // 4}:{th // 4}:force_original_aspect_ratio=increase,crop={tw // 4}:{th // 4},"
+                        f"boxblur=12:3,eq=brightness=-0.20:saturation=0.55,scale={tw}:{th}",
+                        "-frames:v", "1", str(bg)])
+    if not pr.exists():
+        bw, bh = PRINT_BOX
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf",
+                        f"scale={bw - 44}:{bh - 44}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                        f"eq=contrast=1.06:gamma=0.98,unsharp=5:5:0.4,"
+                        f"pad=iw+44:ih+44:22:22:color=0xEFE9DC", "-frames:v", "1", str(pr)])
+    try:
+        return cairo.ImageSurface.create_from_png(str(bg)), cairo.ImageSurface.create_from_png(str(pr))
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def _overlay(W: int, H: int) -> cairo.ImageSurface:
     ov = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(ov)
@@ -244,8 +272,14 @@ def render_fullscreen(duration: float, W: int, H: int, fps: int, scenes: list[di
     surfaces = {}
     for sc in scenes:
         if sc.get("img") and sc["img"] not in surfaces:
-            surfaces[sc["img"]] = _prepare_full(sc["img"], W, H, work)
-    plans = [dict(sc, surf=surfaces.get(sc.get("img"))) for sc in scenes if surfaces.get(sc.get("img"))]
+            if sc.get("kind") == "archive":
+                pair = _prepare_archive(sc["img"], W, H, work)
+                surfaces[sc["img"]] = pair[0] if pair else None
+                surfaces[sc["img"] + "#print"] = pair[1] if pair else None
+            else:
+                surfaces[sc["img"]] = _prepare_full(sc["img"], W, H, work)
+    plans = [dict(sc, surf=surfaces.get(sc.get("img")), prn=surfaces.get(f"{sc.get('img')}#print"))
+             for sc in scenes if surfaces.get(sc.get("img"))]
     if not plans:
         raise RuntimeError("aucune image exploitable pour le rendu plein écran")
     ov = _overlay(W, H)
@@ -271,6 +305,32 @@ def render_fullscreen(duration: float, W: int, H: int, fps: int, scenes: list[di
         ctx.translate(W / 2 - fx * W * (z - 0.9) - drift, H / 2 - fy * H * (z - 0.9))
         ctx.scale(s, s)
         ctx.set_source_surface(surf, -iw / 2, -ih / 2)
+        ctx.get_source().set_filter(cairo.FILTER_GOOD)
+        ctx.paint()
+        ctx.restore()
+        if sc.get("prn") is not None:
+            draw_print(sc, idx, p, var, t)
+
+    def draw_print(sc, idx, p, var, t):
+        """Tirage d'archive posé de travers, ombre douce, lente poussée ; variante = détail en gros plan."""
+        prn = sc["prn"]
+        pw, ph = prn.get_width(), prn.get_height()
+        ang = (-1.6, 1.1, -0.7, 1.5)[idx % 4] * math.pi / 180
+        z = (1.0 + 0.05 * p) * (1.0 + 0.03 * max(0.0, 1 - (t - sc["s"]) / 0.25) ** 2)
+        cx, cy = W / 2, H * PRINT_CY
+        if var:                       # plan serré sur un détail de l'archive
+            z *= 1.28
+            cx += (0.07 if idx % 2 else -0.07) * pw * (1 - p * 0.3)
+            cy += 0.03 * ph
+        ctx.save()
+        ctx.translate(cx, cy)
+        ctx.rotate(ang)
+        ctx.scale(z, z)
+        for k, a in ((26, 0.10), (16, 0.14), (8, 0.20)):   # ombre portée diffuse (sans flou coûteux)
+            ctx.set_source_rgba(0, 0, 0, a)
+            ctx.rectangle(-pw / 2 - k + 14, -ph / 2 - k + 22, pw + 2 * k, ph + 2 * k)
+            ctx.fill()
+        ctx.set_source_surface(prn, -pw / 2, -ph / 2)
         ctx.get_source().set_filter(cairo.FILTER_GOOD)
         ctx.paint()
         ctx.restore()
