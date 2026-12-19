@@ -6,14 +6,14 @@
 identite:
   nom: "Le Saviez-Tu"          # nom de créateur affiché (modifiable)
   langue: fr
-  niche: "curiosités / fun facts sur fond satisfaisant"
+  niche: "mini-documentaires : histoires vraies, sourcées, racontées comme des thrillers"
 
 # Modèles texte (Gemini, niveau gratuit). Le premier qui répond est utilisé.
 llm:
   modeles: ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
   recherche_web: false          # true seulement avec facturation activée (pas dispo en gratuit)
   pause_entre_appels_s: 13      # niveau gratuit ≈ 5 requêtes/min
-  max_appels_par_video: 18
+  max_appels_par_video: 22      # histoire + vérif Wikipédia + 3 tours (script, juge, contrôle images)
 
 voix:
   # Voix gratuites edge-tts. Une est tirée au hasard par vidéo pour varier.
@@ -55,8 +55,11 @@ images:
   gemini_payant: false          # true = autorise Gemini Image (~0,04 €/image) si Pollinations échoue
   gemini_modele: "gemini-2.5-flash-image"
   gemini_eur_par_image: 0.04
-  max_par_sujet: 12             # images partagées par les 3 versions
+  max_par_sujet: 12             # images partagées par les 3 versions (archives + reconstitutions)
   style: "documentary photography, 35mm film, natural light, shallow depth of field, subtle film grain"
+  # Reconstitutions : volontairement "maquette 3D" (honnête, cohérent, jamais une fausse photo)
+  style_reconstitution: "stylized 3D documentary reconstruction, detailed miniature diorama, cinematic low-key lighting, volumetric light, muted desaturated palette, matte materials, tilt-shift depth of field, figures seen from behind or far away, no faces"
+  pause_s: 46                   # palier gratuit Pollinations : 1 image / 45 s
 
 qualite:
   seuil_publication: 90
@@ -71,4 +74,4 @@ budget:
 publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
   auto_par_jour: 2
-  hashtags_fixes: ["#lesaviezvous", "#culturegenerale", "#apprendresurtiktok"]
+  hashtags_fixes: ["#histoirevraie", "#culturegenerale", "#documentaire"]
