@@ -42,11 +42,13 @@ Réponds en JSON : {{"concepts":[{{"titre":"...","fait_central":"...","pourquoi_
 
 
 def fact_check(concept: dict, run) -> dict:
-    prompt = f"""Vérifie avec des sources fiables (recherche web) ce fait destiné à une vidéo grand public :
+    prompt = f"""Vérifie ce fait destiné à une vidéo grand public :
 "{concept['fait_central']}" (sujet : {concept['titre']}).
+Sois très exigeant : ne garde que ce qui est largement établi et documenté (encyclopédies, institutions
+scientifiques, manuels). Au moindre doute, verdict "incertain". N'invente jamais de chiffre ni de source.
 Réponds UNIQUEMENT en JSON :
 {{"verdict":"vrai|partiellement_vrai|faux|incertain","faits_verifies":["formulation exacte et prudente", "...4 à 8 faits utiles max"],
-"nuances":"ce qu'il ne faut surtout pas affirmer","sources":["url ou nom de source"]}}"""
+"nuances":"ce qu'il ne faut surtout pas affirmer","sources":["nom de source reconnue (ex : NASA, Britannica)"]}}"""
     return ask(prompt, run=run, grounded=True, temperature=0.2)
 
 

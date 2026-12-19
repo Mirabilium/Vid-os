@@ -13,6 +13,9 @@ from .core import CFG, DATA, log, read_json, secret, spend, write_json
 CACHE = DATA / "llm_cache"
 CACHE.mkdir(exist_ok=True)
 _last_call = [0.0]
+# La recherche Google (grounding) n'existe pas sur le niveau gratuit de Gemini :
+# si elle est refusée une fois, on la coupe pour tout le run et on vérifie sans.
+_grounding_ok = [True]
 
 
 class LLMError(Exception):
@@ -40,15 +43,22 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
     if run is not None:
         if run.d["llm_calls"] >= CFG["llm"]["max_appels_par_video"]:
             raise LLMError("Plafond d'appels IA atteint pour cette vidéo (protection quota).")
-    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": temperature}}
-    if grounded:
-        body["tools"] = [{"google_search": {}}]
-    else:
-        body["generationConfig"]["responseMimeType"] = "application/json"
+    def build_body(with_search: bool) -> dict:
+        b = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+             "generationConfig": {"temperature": temperature}}
+        if with_search:
+            b["tools"] = [{"google_search": {}}]
+        else:
+            b["generationConfig"]["responseMimeType"] = "application/json"
+        return b
+
+    use_search = grounded and _grounding_ok[0] and CFG["llm"].get("recherche_web", False)
+    body = build_body(use_search)
     last_err = None
     for model in CFG["llm"]["modeles"]:
-        for attempt in range(3):
+        attempt = 0
+        while attempt < 3:
+            attempt += 1
             wait = CFG["llm"]["pause_entre_appels_s"] - (time.time() - _last_call[0])
             if wait > 0:
                 time.sleep(wait)
@@ -61,9 +71,25 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
             except requests.RequestException as e:
                 last_err = str(e)
                 continue
-            if r.status_code == 429 or r.status_code >= 500:
+            if r.status_code != 200 and use_search:
+                # recherche refusée (niveau gratuit) -> on la coupe et on réessaie tout de suite sans
+                log.warning("Recherche Google refusée (%s) -> vérification sans recherche", r.status_code)
+                _grounding_ok[0] = False
+                use_search = False
+                body = build_body(False)
+                attempt -= 1
+                continue
+            if r.status_code == 429:
+                detail = r.text[:400]
+                last_err = f"{model} 429: {detail}"
+                log.warning("Quota Gemini %s: %s", model, detail)
+                if "limit: 0" in detail or "PerDay" in detail:
+                    break  # pas de quota sur ce modèle aujourd'hui -> modèle suivant
+                time.sleep(20 * attempt)
+                continue
+            if r.status_code >= 500:
                 last_err = f"{model} {r.status_code}"
-                time.sleep(20 * (attempt + 1))
+                time.sleep(10 * attempt)
                 continue
             if r.status_code != 200:
                 last_err = f"{model} {r.status_code}: {r.text[:300]}"
