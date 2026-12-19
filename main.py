@@ -1,0 +1,164 @@
+"""Point d'entrée unique.
+
+  python main.py SCIENCE        -> crée + publie 3 vidéos sur le thème
+  python main.py AUTO           -> le système choisit le thème
+  python main.py TEST SCIENCE   -> crée sans publier (vidéos envoyées sur Telegram)
+  python main.py STATUS | STATS | BUDGET | STOP | START | RETRY
+  python main.py poll           -> lit les commandes Telegram (utilisé par GitHub Actions)
+"""
+from __future__ import annotations
+
+import datetime as dt
+import os
+import subprocess
+import sys
+
+import requests
+
+from usine import notify, stats
+from usine.core import DATA, STOP_FILE, THEMES, Run, all_runs, budget_state, read_json, secret, write_json
+
+HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, STATUS, STATS, BUDGET, "
+        "STOP, START, RETRY")
+
+
+def cmd_status() -> str:
+    runs = all_runs()
+    paused = "⏸ EN PAUSE (STOP)" if STOP_FILE.exists() else "🟢 actif"
+    if not runs:
+        return f"{paused}\nAucune exécution pour l'instant."
+    last = runs[-1]
+    return (f"{paused}\nDernière : {last['keyword']} — {last['status']} (étape {last.get('step')})\n"
+            f"Total : {len(runs)} exécutions, "
+            f"{sum(1 for r in runs for v in r.get('videos', {}).values() if v.get('post_url'))} vidéos publiées")
+
+
+def cmd_stats() -> str:
+    n = stats.refresh()
+    L = stats.learnings()
+    out = [f"Stats mises à jour ({n} vidéos)."]
+    for plat, d in L.items():
+        best = sorted(d.get("meilleurs", {}).items(), key=lambda x: -x[1])[:4]
+        out.append(f"{plat} ({d['nb_videos']} vidéos) : " + (", ".join(f"{k}={v} vues" for k, v in best)
+                                                              or "pas encore assez de données (min 3)"))
+    return "\n".join(out)
+
+
+def cmd_budget() -> str:
+    m = dt.date.today().strftime("%Y-%m")
+    b = budget_state()["mois"].get(m, {"eur": 0, "par_service": {}})
+    serv = ", ".join(f"{k}: {v['appels']} appels / {v['eur']} €" for k, v in b["par_service"].items())
+    return f"Budget {m} : {b['eur']} € dépensés. {serv or 'aucun appel'}"
+
+
+def cmd_retry():
+    failed = [r for r in all_runs() if r["status"] in ("failed", "stopped")]
+    if not failed:
+        return None
+    return Run(failed[-1])
+
+
+def dispatch_github(keyword: str, test: bool):
+    """Depuis le poller : lance le workflow de production (le poller reste léger)."""
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/usine.yml/dispatches",
+                      headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"},
+                      json={"ref": os.environ.get("GITHUB_REF_NAME", "main"),
+                            "inputs": {"commande": f"{'TEST ' if test else ''}{keyword}"}}, timeout=30)
+    return r.status_code == 204
+
+
+def cancel_github_runs():
+    subprocess.run("gh run list --workflow usine.yml --status in_progress --json databaseId -q '.[].databaseId' "
+                   "| xargs -r -n1 gh run cancel", shell=True)
+
+
+def handle(text: str, from_poller: bool = False) -> str | None:
+    parts = text.strip().upper().split()
+    if not parts:
+        return HELP
+    c = parts[0].lstrip("/")
+    if c == "SCHEDULED":  # créneau automatique : respecte la pause
+        if STOP_FILE.exists():
+            return "En pause : créneau automatique ignoré."
+        c, parts = "AUTO", ["AUTO"]
+    if c in ("STATUS",):
+        return cmd_status()
+    if c == "STATS":
+        return cmd_stats()
+    if c == "BUDGET":
+        return cmd_budget()
+    if c == "STOP":
+        STOP_FILE.write_text(dt.datetime.now().isoformat())
+        if from_poller:
+            cancel_github_runs()
+        return "⏹ Arrêt : tâches en cours annulées, publications auto en pause. Tape START pour reprendre."
+    if c == "START":
+        STOP_FILE.unlink(missing_ok=True)
+        return "🟢 Reprise : le système tourne de nouveau."
+    if c in ("HELP", "AIDE", "START@"):
+        return HELP
+    test = c == "TEST"
+    kw = (parts[1] if test and len(parts) > 1 else ("CURIOSITE" if test else c))
+    if c == "RETRY":
+        kw = "RETRY"
+    elif kw not in THEMES and kw != "AUTO":
+        return f"Mot-clé inconnu : {kw}\n{HELP}\n(Ajoute-le dans themes.yaml)"
+    if STOP_FILE.exists():
+        STOP_FILE.unlink()
+    if from_poller:
+        ok = dispatch_github(kw, test)
+        return f"🚀 {'TEST ' if test else ''}{kw} : production lancée." if ok else "❌ Impossible de lancer le workflow."
+    from usine.pipeline import run_pipeline
+    if kw == "RETRY":
+        r = cmd_retry()
+        if not r:
+            return "Rien à relancer."
+        run_pipeline(r.d["keyword"], r.d["test"], resume=r)
+    else:
+        run_pipeline(kw, test)
+    return None
+
+
+def poll():
+    tok, chat = secret("TELEGRAM_BOT_TOKEN"), secret("TELEGRAM_CHAT_ID")
+    if not tok:
+        print("TELEGRAM_BOT_TOKEN absent")
+        return
+    st_path = DATA / "telegram.json"
+    st = read_json(st_path, {"offset": 0})
+    r = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates",
+                     params={"offset": st["offset"], "timeout": 0}, timeout=30).json()
+    for u in r.get("result", []):
+        st["offset"] = u["update_id"] + 1
+        msg = u.get("message") or {}
+        if str(msg.get("chat", {}).get("id")) != str(chat):
+            continue  # seuls TES messages sont acceptés
+        reply = handle(msg.get("text", ""), from_poller=True)
+        if reply:
+            notify.send(reply)
+    write_json(st_path, st)
+
+
+def main(argv):
+    if not argv:
+        print(HELP)
+        return
+    if argv[0] == "poll":
+        poll()
+    elif argv[0] == "refresh-ig-token":
+        from usine.publish import refresh_instagram_token
+        t = refresh_instagram_token()
+        if t:
+            subprocess.run(["gh", "secret", "set", "IG_ACCESS_TOKEN", "--body", t], check=True)
+            print("Jeton Instagram renouvelé")
+    else:
+        out = handle(" ".join(argv))
+        if out:
+            print(out)
+            if argv[0].upper() in ("STATUS", "STATS", "BUDGET", "STOP", "START"):
+                notify.send(out)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

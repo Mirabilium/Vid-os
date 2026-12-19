@@ -1,0 +1,28 @@
+# Ajouter un mot-clé = ajouter un bloc ici. Rien d'autre à modifier.
+# "angle" guide l'IA ; "sources" dit quelles tendances regarder.
+
+CURIOSITE:
+  angle: "faits surprenants et vérifiables du quotidien qui font dire 'attends… quoi ?'"
+  sources: [wikipedia, google_trends, youtube]
+SCIENCE:
+  angle: "phénomènes scientifiques étonnants expliqués simplement, physique, chimie, biologie"
+  sources: [wikipedia, youtube]
+HISTOIRE:
+  angle: "anecdotes historiques vraies, peu connues, avec un retournement final"
+  sources: [wikipedia, google_trends]
+ESPACE:
+  angle: "faits vertigineux sur l'univers, les planètes, les étoiles, l'échelle des choses"
+  sources: [wikipedia, youtube]
+ANIMAUX:
+  angle: "capacités incroyables et comportements bizarres d'animaux réels"
+  sources: [wikipedia, youtube]
+CORPS:
+  angle: "ce que fait ton corps et ton cerveau sans que tu le saches (pas de conseil médical)"
+  sources: [wikipedia]
+MYSTERE:
+  angle: "énigmes réelles et documentées, en séparant clairement faits établis et hypothèses"
+  sources: [wikipedia, google_trends]
+HORREUR:
+  angle: "faits réels glaçants mais non gores (lieux, phénomènes, histoires documentées), ton angoissant, rien d'inventé présenté comme vrai"
+  sources: [wikipedia, google_trends]
+# AUTO = le système choisit lui-même le thème selon les tendances et tes stats.
