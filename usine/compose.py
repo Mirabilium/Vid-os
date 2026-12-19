@@ -346,11 +346,6 @@ def render_fullscreen(duration: float, W: int, H: int, fps: int, scenes: list[di
         draw(plans[cur], cur, t)
         ctx.set_source_surface(ov)
         ctx.paint()
-        # flash très bref à chaque coupe (dynamise sans agresser)
-        since = t - plans[cur]["s"]
-        if cur > 0 and since < 0.08:
-            ctx.set_source_rgba(1, 1, 1, 0.10 * (1 - since / 0.08))
-            ctx.paint()
         # barre de progression fine
         ctx.set_source_rgba(1, 1, 1, 0.16)
         ctx.rectangle(0, 0, W, 8)
