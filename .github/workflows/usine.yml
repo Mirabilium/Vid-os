@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       commande:
-        description: "Ex : SCIENCE, AUTO, TEST HISTOIRE, RETRY"
+        description: "Ex : SCIENCE, AUTO, TEST HISTOIRE, LONG SCIENCE, TEST LONG SOMMEIL, RETRY"
         required: true
         default: "TEST CURIOSITE"
   schedule:
@@ -18,13 +18,16 @@ permissions:
 jobs:
   produire:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340   # vidéo longue : ~1 h 30 à 3 h (rendu 3D parallèle) ; shorts ≈ 40 min
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
       - run: pip install -q -r requirements.txt
+      - name: Cache du modèle d'horodatage de la voix (faster-whisper)
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-base-v1 }
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
       - name: Plateau 3D (Three.js + Chrome headless déjà présent sur le runner)
@@ -48,7 +51,27 @@ jobs:
       - name: Garder les vidéos 7 jours (téléchargeables depuis GitHub)
         if: always()
         uses: actions/upload-artifact@v4
-        with: { name: videos, path: "work/**/*.mp4", retention-days: 7, if-no-files-found: ignore }
+        with:
+          name: videos
+          path: |
+            work/**/*.mp4
+            !work/**/long-*-s*.mp4
+            !work/**/long-*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Vidéo longue (vidéo + miniature + sous-titres + texte YouTube)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-longue
+          path: |
+            work/**/long-*.mp4
+            !work/**/long-*-s*.mp4
+            work/**/long-*.miniature.jpg
+            work/**/long-*.srt
+            work/**/long-*.youtube.txt
+          retention-days: 14
+          if-no-files-found: ignore
       - name: Sauvegarder l'état
         if: always()
         run: |
