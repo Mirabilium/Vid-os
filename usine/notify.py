@@ -83,6 +83,10 @@ def report(run):
             lines.append(f"   bloquant : {', '.join(q['eliminatoire'])}")
     if d.get("errors"):
         lines.append(f"Erreur : {d['errors'][-1]['msg']}")
+    if d.get("test") and d["status"] == "done" and d.get("videos"):
+        ok = any(v.get("decision") == "publier" for v in d["videos"].values())
+        lines.append("👉 Elles te plaisent ? Envoie PUBLIER pour les poster partout"
+                     + ("" if ok else " (refusées par la QA : PUBLIER FORCE pour poster quand même)") + ".")
     send("\n".join(lines))
     if d.get("test"):
         sent = set()

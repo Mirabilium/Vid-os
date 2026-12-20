@@ -22,7 +22,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 
 HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, LONG <THÈME ou sujet>, "
         "TEST LONG <...>, CONVERSATION [sujet], LONG CONVERSATION [sujet], STATUS, STATS, BUDGET, STOP, START, "
-        "RETRY, PUBLIER [id], ETUDE")
+        "RETRY, PUBLIER [id] [FORCE], ETUDE")
 
 
 def cmd_status() -> str:
@@ -125,12 +125,14 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     if c in ("HELP", "AIDE", "START@"):
         return HELP
     if c in ("PUBLIER", "PUBLISH"):                       # poste une vidéo restée en kit manuel / échec
-        rid = parts[1].lower() if len(parts) > 1 else ""
+        args = [p.lower() for p in parts[1:]]
+        force = any(a in ("force", "forcer") for a in args)
+        rid = next((a for a in args if a not in ("force", "forcer")), "")
         if from_poller:
-            ok = dispatch_github(f"PUBLIER {rid}".strip(), False, raw=True)
+            ok = dispatch_github(f"PUBLIER {rid}{' FORCE' if force else ''}".strip(), False, raw=True)
             return "📤 Publication lancée." if ok else "❌ Impossible de lancer le workflow."
         from usine.later import publish_later
-        out = publish_later(rid or None)
+        out = publish_later(rid or None, force)
         notify.send(out)
         return None
     test = c == "TEST"
