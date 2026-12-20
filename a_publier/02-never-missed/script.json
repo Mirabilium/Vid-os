@@ -1,0 +1,247 @@
+{
+ "titre": "The striker who never misses",
+ "accroche": {
+  "petit": "two strikers.",
+  "grand": "same talent"
+ },
+ "plans": [
+  {
+   "texte": "Two strikers. Same talent. Same team.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.28,
+     "pose": "debout",
+     "label": "waits"
+    },
+    {
+     "x": 0.72,
+     "pose": "debout",
+     "label": "shoots"
+    }
+   ]
+  },
+  {
+   "texte": "The first one waits for the perfect chance.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.4,
+     "pose": "debout",
+     "puis": "doute"
+    }
+   ],
+   "objets": [
+    {
+     "type": "ballon",
+     "x": 0.62
+    }
+   ]
+  },
+  {
+   "texte": "The second one shoots. And misses.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.3,
+     "pose": "frappe"
+    }
+   ],
+   "objets": [
+    {
+     "type": "but",
+     "x": 0.78
+    },
+    {
+     "type": "ballon",
+     "x": 0.38,
+     "vers": [
+      1.05,
+      0.5
+     ],
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "texte": "Shoots again. Misses again.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.3,
+     "pose": "frappe"
+    }
+   ],
+   "objets": [
+    {
+     "type": "but",
+     "x": 0.78
+    },
+    {
+     "type": "ballon",
+     "x": 0.38,
+     "vers": [
+      1.05,
+      0.42
+     ],
+     "t": 0.05
+    }
+   ],
+   "effet": "zoom"
+  },
+  {
+   "texte": "Everyone laughs at him.",
+   "type": "scene",
+   "foule": {
+    "n": 20,
+    "rouges": [
+     7,
+     12
+    ]
+   }
+  },
+  {
+   "texte": "The first one never misses. Because he never shoots.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.5,
+     "pose": "tete_basse",
+     "couleur": "gris"
+    }
+   ],
+   "accent": true
+  },
+  {
+   "texte": "Zero shots. Zero misses.",
+   "type": "texte",
+   "lignes": [
+    "*ZERO* SHOTS.",
+    "*ZERO* MISSES."
+   ]
+  },
+  {
+   "texte": "Ten years later.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.24,
+     "pose": "pointe"
+    }
+   ],
+   "objets": [
+    {
+     "type": "cercle",
+     "x": 0.62,
+     "de": 0,
+     "a": 1,
+     "texte": "2036"
+    }
+   ]
+  },
+  {
+   "texte": "One built a wall of goals.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.27,
+     "pose": "tete_basse",
+     "couleur": "gris",
+     "label": "waited"
+    },
+    {
+     "x": 0.64,
+     "pose": "pose_brique",
+     "puis": "pousse",
+     "label": "shot"
+    }
+   ],
+   "objets": [
+    {
+     "type": "mur",
+     "x": 0.2,
+     "de": 0.05,
+     "a": 0.08,
+     "largeur": 2,
+     "gris": true
+    },
+    {
+     "type": "mur",
+     "x": 0.8,
+     "de": 0.2,
+     "a": 0.95,
+     "largeur": 2
+    }
+   ]
+  },
+  {
+   "texte": "The other has a perfect record. Of nothing.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.5,
+     "pose": "assis",
+     "couleur": "gris"
+    }
+   ],
+   "objets": [
+    {
+     "type": "canape",
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "texte": "Misses are not the opposite of goals.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.35,
+     "pose": "debout"
+    }
+   ],
+   "objets": [
+    {
+     "type": "but",
+     "x": 0.72
+    }
+   ]
+  },
+  {
+   "texte": "They are the price of them.",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.32,
+     "pose": "celebre"
+    }
+   ],
+   "objets": [
+    {
+     "type": "trophee",
+     "x": 0.7
+    }
+   ],
+   "effet": "impact",
+   "accent": true
+  },
+  {
+   "texte": "So be honest. Which one are you?",
+   "type": "scene",
+   "figures": [
+    {
+     "x": 0.28,
+     "pose": "tete_basse",
+     "couleur": "gris",
+     "label": "waits"
+    },
+    {
+     "x": 0.72,
+     "pose": "bras_leves",
+     "label": "shoots"
+    }
+   ]
+  }
+ ],
+ "format": "REMISE"
+}

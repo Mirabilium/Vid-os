@@ -7,7 +7,7 @@ identite:
   nom: "Mirabilium"            # nom de la chaîne (YouTube, TikTok, Instagram)
   langue: en                    # en = vidéos en anglais (voix, sous-titres, textes, sources) ; fr = en français
                                 # (les rapports Telegram restent en français)
-  niche: "mini-documentaires en anglais : histoires vraies, sourcées, racontées comme des thrillers"
+  niche: "foot en anglais : tactique en pions, vrais moments décortiqués, motivation, remise en question, petites histoires et humour (animé par le code)"
 
 # Modèles texte (Gemini, niveau gratuit). Le premier qui répond est utilisé.
 llm:
@@ -99,6 +99,13 @@ budget:
   max_eur_par_video: 0.50
   max_eur_par_mois: 10.00
 
+# Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
+foot:
+  fps: 30
+  duree: [30, 62]               # secondes acceptées par la QA
+  debit: {tableau: "+6%", neon: "-4%", pixel: "+4%"}
+  voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
+
 conversation:
   # Format messagerie (CONVERSATION / LONG CONVERSATION) : deux époques ou deux objets qui s'écrivent.
   messages_short: [16, 26]
@@ -122,7 +129,7 @@ apprentissage:
 publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
   auto_par_jour: 2
-  hashtags_fixes: ["#truestory", "#history", "#documentary"]   # en français : #histoirevraie #culturegenerale #documentaire
+  hashtags_fixes: ["#football", "#soccer"]   # + les hashtags propres à chaque vidéo
   fuseau: Europe/Paris
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).
   # "zernio" = Instagram aussi via Zernio (3e compte = 6 $/mois).

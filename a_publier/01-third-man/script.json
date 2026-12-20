@@ -1,0 +1,305 @@
+{
+ "titre": "The third man run, explained",
+ "accroche": {
+  "petit": "the third man",
+  "grand": "explained"
+ },
+ "plans": [
+  {
+   "texte": "Why do the best teams pass backwards to go forwards?",
+   "type": "terrain",
+   "ballon": "cb",
+   "pions": [
+    {
+     "id": "gk",
+     "equipe": "A",
+     "n": 1,
+     "x": 34,
+     "y": 100
+    },
+    {
+     "id": "cb",
+     "equipe": "A",
+     "n": 4,
+     "x": 24,
+     "y": 82
+    },
+    {
+     "id": "cb2",
+     "equipe": "A",
+     "n": 5,
+     "x": 44,
+     "y": 82
+    },
+    {
+     "id": "rb",
+     "equipe": "A",
+     "n": 2,
+     "x": 60,
+     "y": 70
+    },
+    {
+     "id": "lb",
+     "equipe": "A",
+     "n": 3,
+     "x": 7,
+     "y": 72
+    },
+    {
+     "id": "cm",
+     "equipe": "A",
+     "n": 6,
+     "x": 30,
+     "y": 64
+    },
+    {
+     "id": "am",
+     "equipe": "A",
+     "n": 10,
+     "x": 40,
+     "y": 46
+    },
+    {
+     "id": "lw",
+     "equipe": "A",
+     "n": 11,
+     "x": 9,
+     "y": 42
+    },
+    {
+     "id": "st",
+     "equipe": "A",
+     "n": 9,
+     "x": 34,
+     "y": 30
+    },
+    {
+     "id": "o9",
+     "equipe": "B",
+     "n": 9,
+     "x": 28,
+     "y": 72
+    },
+    {
+     "id": "o8",
+     "equipe": "B",
+     "n": 8,
+     "x": 33,
+     "y": 55
+    },
+    {
+     "id": "o6",
+     "equipe": "B",
+     "n": 6,
+     "x": 42,
+     "y": 40
+    },
+    {
+     "id": "o4",
+     "equipe": "B",
+     "n": 4,
+     "x": 28,
+     "y": 24
+    },
+    {
+     "id": "o5",
+     "equipe": "B",
+     "n": 5,
+     "x": 42,
+     "y": 24
+    },
+    {
+     "id": "o2",
+     "equipe": "B",
+     "n": 2,
+     "x": 15,
+     "y": 30
+    },
+    {
+     "id": "o3",
+     "equipe": "B",
+     "n": 3,
+     "x": 55,
+     "y": 30
+    },
+    {
+     "id": "o7",
+     "equipe": "B",
+     "n": 7,
+     "x": 14,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "texte": "It's called the third man run.",
+   "type": "terrain",
+   "titre": "Third man",
+   "camera": {
+    "x": 30,
+    "y": 58,
+    "zoom": 1.25
+   }
+  },
+  {
+   "texte": "Your centre back has the ball. The forward pass is blocked.",
+   "type": "terrain",
+   "focus": "cb",
+   "fleches": [
+    {
+     "de": "cb",
+     "a": "am",
+     "style": "danger"
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "blocked",
+     "sur": "o8"
+    }
+   ]
+  },
+  {
+   "texte": "So he plays it short, into the six.",
+   "type": "terrain",
+   "focus": "cm",
+   "fleches": [
+    {
+     "de": "cb",
+     "a": "cm",
+     "style": "passe"
+    }
+   ],
+   "ballon": "cm"
+  },
+  {
+   "texte": "Their midfielder jumps on him. Perfect.",
+   "type": "terrain",
+   "focus": "o8",
+   "mouvements": [
+    {
+     "id": "o8",
+     "a": [
+      31,
+      60
+     ]
+    }
+   ],
+   "fleches": [
+    {
+     "de": "o8",
+     "a": "o8",
+     "style": "adverse"
+    }
+   ],
+   "etiquettes": [
+    {
+     "texte": "the bait",
+     "sur": "cm"
+    }
+   ]
+  },
+  {
+   "texte": "One touch. Into the space he just left.",
+   "type": "terrain",
+   "focus": "am",
+   "fleches": [
+    {
+     "de": "cm",
+     "a": "am",
+     "style": "passe"
+    }
+   ],
+   "ballon": "am",
+   "zones": [
+    {
+     "x": 33,
+     "y": 40,
+     "w": 16,
+     "h": 14,
+     "couleur": "vert",
+     "label": "free"
+    }
+   ]
+  },
+  {
+   "texte": "Now the ten is facing forward. Nobody on him.",
+   "type": "terrain",
+   "focus": "am",
+   "camera": {
+    "x": 36,
+    "y": 42,
+    "zoom": 1.7
+   }
+  },
+  {
+   "texte": "And the winger? He started running before the first pass.",
+   "type": "terrain",
+   "focus": "lw",
+   "mouvements": [
+    {
+     "id": "lw",
+     "a": [
+      15,
+      20
+     ]
+    }
+   ],
+   "fleches": [
+    {
+     "de": "lw",
+     "a": "lw",
+     "style": "course"
+    }
+   ],
+   "zones": [
+    {
+     "x": 4,
+     "y": 14,
+     "w": 20,
+     "h": 16,
+     "couleur": "rouge",
+     "label": "behind"
+    }
+   ]
+  },
+  {
+   "texte": "Three passes. Two seconds. Line broken.",
+   "type": "terrain",
+   "titre": "Line broken",
+   "fleches": [
+    {
+     "de": "am",
+     "a": "lw",
+     "style": "tir"
+    }
+   ],
+   "ballon": "lw",
+   "effet": "impact",
+   "camera": {
+    "x": 28,
+    "y": 32,
+    "zoom": 1.3
+   }
+  },
+  {
+   "texte": "Draw the presser. Bounce it. Run before the pass.",
+   "type": "liste",
+   "items": [
+    "Draw the presser.",
+    "Bounce it.",
+    "Run before the pass."
+   ]
+  },
+  {
+   "texte": "Next time you see a backwards pass, watch who is already running.",
+   "type": "terrain",
+   "camera": {
+    "x": 34,
+    "y": 52,
+    "zoom": 1.0
+   }
+  }
+ ],
+ "format": "TACTIQUE"
+}

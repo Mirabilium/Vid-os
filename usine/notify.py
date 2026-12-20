@@ -27,6 +27,17 @@ def send(text: str):
     _api("sendMessage", text=text[:4000], disable_web_page_preview="true")
 
 
+MENU = [["TACTIQUE", "MOMENT", "MOTIVATION"], ["REMISE", "FICTION", "DELIRE"], ["AUTO", "TEST AUTO", "STATUS"]]
+
+
+def send_menu(text: str):
+    """Clavier permanent en bas de Telegram : un bouton = une vidéo lancée (sujet choisi par le système)."""
+    import json
+    kb = {"keyboard": [[{"text": b} for b in row] for row in MENU], "resize_keyboard": True, "is_persistent": True,
+          "input_field_placeholder": "TACTIQUE ton sujet… / IDEE ton idée…"}
+    _api("sendMessage", text=text[:4000], reply_markup=json.dumps(kb), disable_web_page_preview="true")
+
+
 def send_video(path: str, caption: str):
     p = Path(path)
     if not p.exists() or p.stat().st_size > 49 * 1024 * 1024:

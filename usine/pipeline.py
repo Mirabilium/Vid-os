@@ -284,6 +284,9 @@ def run_pipeline(keyword: str, test: bool = False, resume: Run | None = None) ->
         else:
             pre_idee = None
     keyword = choose_keyword(keyword)
+    if THEMES.get(keyword, {}).get("format") == "foot":                 # ligne foot / motivation / histoires
+        from .foot import run_foot
+        return run_foot(keyword, test, resume)
     if THEMES.get(keyword, {}).get("direction") == "conversation":       # format messagerie : son propre pipeline
         from .conversation import run_conversation
         return run_conversation(keyword, test, "short", resume)

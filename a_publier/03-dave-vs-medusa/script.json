@@ -1,0 +1,248 @@
+{
+ "titre": "Sunday league striker vs Medusa",
+ "accroche": {
+  "petit": "could a sunday league striker",
+  "grand": "beat medusa?"
+ },
+ "plans": [
+  {
+   "texte": "Medusa turned every hero who looked at her into stone.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.22,
+     "prof": 0.4,
+     "peau": "pierre",
+     "cheveux": "gris",
+     "maillot": "#9a9a96",
+     "short": "#83837e",
+     "action": "garde"
+    },
+    {
+     "x": 0.72,
+     "prof": 0.6,
+     "peau": "pierre",
+     "cheveux": "gris",
+     "maillot": "#9a9a96",
+     "short": "#83837e",
+     "action": "tombe"
+    },
+    {
+     "x": 0.5,
+     "prof": 0.15,
+     "peau": "verte",
+     "cheveux": "serpents",
+     "maillot": "#2f7a3a",
+     "short": "#2f7a3a"
+    }
+   ]
+  },
+  {
+   "texte": "Then Big Dave walks into her temple.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.05,
+     "vers": 0.42,
+     "prof": 0.7,
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "numero": true
+    }
+   ]
+  },
+  {
+   "texte": "Sunday league striker. Forty one goals. Zero assists.",
+   "type": "pixel",
+   "decor": "temple",
+   "gros_plan": {
+    "perso": {
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "barbe": true
+    },
+    "expression": "sourire"
+   }
+  },
+  {
+   "texte": "Medusa charges straight at him.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.4,
+     "prof": 0.7,
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "numero": true
+    },
+    {
+     "x": 0.95,
+     "vers": 0.66,
+     "prof": 0.55,
+     "peau": "verte",
+     "cheveux": "serpents",
+     "maillot": "#2f7a3a",
+     "short": "#2f7a3a"
+    }
+   ],
+   "effet": "zoom"
+  },
+  {
+   "texte": "Every hero before him looked up. And froze.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.3,
+     "prof": 0.5,
+     "peau": "pierre",
+     "cheveux": "gris",
+     "maillot": "#9a9a96",
+     "short": "#83837e",
+     "action": "garde"
+    },
+    {
+     "x": 0.6,
+     "prof": 0.4,
+     "peau": "pierre",
+     "cheveux": "gris",
+     "maillot": "#9a9a96",
+     "short": "#83837e"
+    }
+   ]
+  },
+  {
+   "texte": "But Dave has never looked up in his entire life.",
+   "type": "pixel",
+   "decor": "temple",
+   "gros_plan": {
+    "perso": {
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "barbe": true
+    },
+    "expression": "determine"
+   }
+  },
+  {
+   "texte": "Not to pass. Not to find a teammate. Never.",
+   "type": "cartes",
+   "cartes": [
+    {
+     "haut": "Week 1",
+     "grand": "Didn't look up",
+     "coin": "scored"
+    },
+    {
+     "haut": "Week 2",
+     "grand": "Didn't look up",
+     "coin": "scored"
+    },
+    {
+     "haut": "Week 3",
+     "grand": "Didn't look up",
+     "coin": "hat-trick"
+    }
+   ]
+  },
+  {
+   "texte": "Head down. He drops the ball. And shoots.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.35,
+     "prof": 0.7,
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "numero": true,
+     "action": "tir"
+    },
+    {
+     "x": 0.68,
+     "prof": 0.5,
+     "peau": "verte",
+     "cheveux": "serpents",
+     "maillot": "#2f7a3a",
+     "short": "#2f7a3a"
+    }
+   ],
+   "ballon": {
+    "de": [
+     0.38,
+     0.72
+    ],
+    "a": [
+     0.68,
+     0.4
+    ],
+    "t": 0.25,
+    "duree": 0.35
+   }
+  },
+  {
+   "texte": "Straight into Medusa's face.",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.62,
+     "prof": 0.5,
+     "peau": "verte",
+     "cheveux": "serpents",
+     "maillot": "#2f7a3a",
+     "short": "#2f7a3a",
+     "action": "tombe"
+    }
+   ],
+   "effet": "impact"
+  },
+  {
+   "texte": "The Greeks wrote poems about their heroes for a thousand years.",
+   "type": "texte",
+   "lignes": [
+    "*1000* YEARS",
+    "OF POEMS."
+   ]
+  },
+  {
+   "texte": "Dave just asked where the pub was.",
+   "type": "pixel",
+   "decor": "temple",
+   "gros_plan": {
+    "perso": {
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "barbe": true
+    },
+    "expression": "sourire"
+   }
+  },
+  {
+   "texte": "Be honest. Would you pass to Dave?",
+   "type": "pixel",
+   "decor": "temple",
+   "personnages": [
+    {
+     "x": 0.5,
+     "prof": 0.6,
+     "peau": "claire",
+     "cheveux": "roux",
+     "maillot": "#d93b30",
+     "numero": true,
+     "action": "celebre"
+    }
+   ]
+  }
+ ],
+ "format": "DELIRE"
+}

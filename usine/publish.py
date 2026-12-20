@@ -199,9 +199,11 @@ def instagram_post(video_url: str, meta: dict) -> dict:
     token, uid = secret("IG_ACCESS_TOKEN"), secret("IG_USER_ID")
     if not token or not uid:
         raise NotConnected("IG_ACCESS_TOKEN / IG_USER_ID manquants")
-    r = requests.post(f"{IG}/{uid}/media", timeout=60, data={
-        "media_type": "REELS", "video_url": video_url, "caption": _caption(meta)[:2200],
-        "share_to_feed": "true", "access_token": token})
+    data = {"media_type": "REELS", "video_url": video_url, "caption": _caption(meta)[:2200],
+            "share_to_feed": "true", "access_token": token}
+    if meta.get("couverture_url"):
+        data["cover_url"] = meta["couverture_url"]             # image de couverture du Reel (grille du profil)
+    r = requests.post(f"{IG}/{uid}/media", timeout=60, data=data)
     if r.status_code != 200:
         raise PublishError(f"Instagram création {r.status_code}: {r.text[:300]}")
     cid = r.json()["id"]
@@ -261,6 +263,11 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
                     m["miniature_url"] = upload_media(Path(m["miniature"]), "image/jpeg")
                 except (PublishError, requests.RequestException, OSError) as e:
                     log.warning("Miniature non envoyée : %s", e)
+            if m.get("couverture") and platform == "instagram" and not m.get("couverture_url"):
+                try:
+                    m["couverture_url"] = upload_media(Path(m["couverture"]), "image/jpeg")
+                except (PublishError, requests.RequestException, OSError) as e:
+                    log.warning("Couverture non envoyée : %s", e)
             url = upload_media(path)
             res = instagram_post(url, m) if via_meta else zernio_post(platform, url, m, key)
             return {"ok": True, **res}

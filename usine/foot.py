@@ -1,0 +1,555 @@
+"""Format FOOT : la ligne éditoriale de la chaîne depuis le 20/12/2026 (foot, motivation, remise en question,
+petites histoires, humour). Six commandes, trois looks animés en 2D par le code (render3d/foot.html) :
+
+  TACTIQUE   tactique expliquée vue du dessus, pions de dame lumineux, flèches, zones      (look tableau)
+  MOMENT     un vrai moment de foot décortiqué (vérifié sur Wikipédia), replay en pions + chiffres (tableau)
+  MOTIVATION motivation par le foot : silhouette lumineuse, projecteur, gros texte rouge      (look néon)
+  REMISE     remise en question : deux attitudes face à face, une gagne, l'autre s'éteint      (look néon)
+  FICTION    histoire fictive de joueur (le gars qui ne rate jamais, celui qui a raté LE penalty) (pixel)
+  DELIRE     mini histoire absurde et drôle (un attaquant face à Méduse…) avec un joueur inventé    (pixel)
+
+Vrais joueurs : autorisés partout (comme les chaînes d'animation foot), avec la règle VRAIS_NOMS ci-dessous. On ne
+dessine jamais un visage réaliste (pions, silhouettes, pixel art générique aux couleurs du maillot) ni un logo de club.
+
+Commandes Telegram : un format seul (sujet choisi par le système), un format + ton sujet (« TACTIQUE pourquoi les
+corners d'Arsenal 25/26 sont si efficaces »), ou IDEE + ton sujet (le système choisit le format). TEST devant = sans publier.
+"""
+from __future__ import annotations
+
+import json
+import random
+import re
+import subprocess
+import uuid
+import wave
+from pathlib import Path
+
+import numpy as np
+
+from . import notify, scriptlint, studio, writer
+from . import lang
+from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
+from .llm import LLMError, ask
+from .qa import black_seconds, loudness, probe
+
+ROOT = Path(__file__).resolve().parent.parent
+PAGE = ROOT / "render3d" / "foot.html"
+SR = 44100
+FC = CFG.get("foot", {})
+
+LOOKS = {"TACTIQUE": "tableau", "MOMENT": "tableau", "MOTIVATION": "neon", "REMISE": "neon",
+         "FICTION": "pixel", "DELIRE": "pixel"}
+VOIX = {   # consigne de jeu pour Gemini TTS (en français, la voix lit en anglais)
+    "tableau": "Analyste foot passionné mais précis, voix claire et dynamique, comme un coach qui montre un schéma "
+               "à un joueur. Rythme vif, petites pauses avant chaque point clé, jamais de ton de pub.",
+    "neon": "Voix grave, calme, très proche, presque intime, comme quelqu'un qui dit une vérité dure à un ami à "
+            "minuit. Pauses longues avant les phrases fortes. Jamais crié, jamais de coach motivant cliché.",
+    "pixel": "Conteur d'histoire, voix chaleureuse et expressive, un peu de sourire dans la voix sur les passages "
+             "drôles, du suspense sur les moments clés, rythme vivant comme un bon narrateur de TikTok.",
+}
+MOOD = {"tableau": "lumineux", "neon": "sombre", "pixel": "lumineux"}
+SIGLE = {"TACTIQUE": "Tactics Room", "MOMENT": "Moment Breakdown"}
+
+ANGLES = {
+    "TACTIQUE": """Une vidéo = UNE idée tactique claire, montrée avec des pions sur un terrain vu du dessus.
+Exemples de formats qui marchent : « Ce qui fait un bon latéral gauche : 5 choses », « Pourquoi le pressing à 6 secondes
+marche », « Comment casser un bloc bas », « Le 3e homme expliqué », « Pourquoi les ailiers rentrent intérieur ».
+Liste numérotée (Un : … Deux : …) ou problème → solution. Vocabulaire exact (half-space, overload, third man…),
+chaque terme expliqué en 5 mots. Aucune affirmation fausse sur le jeu.""",
+    "MOMENT": """Un VRAI moment de foot célèbre, décortiqué : pourquoi ce but / cette action / ce penalty / cette remontée
+a marché ou raté (le placement, la course, la décision, le chiffre qui surprend). Exemples : la remontée de Barcelone
+contre le PSG en 2017, le penalty en panenka de Panenka en 1976, le but de Maradona en 1986, la finale d'Istanbul 2005.
+Les faits viennent UNIQUEMENT des articles Wikipédia. Chiffres et noms exacts. Joueurs = pions numérotés.""",
+    "MOTIVATION": """Motivation par le foot : une vérité dure et simple, un déclic. Ex. « Personne ne viendra te chercher
+au city stade », « Le talent sans travail finit au banc », « Tu sais exactement quoi faire. C'est ça le problème ».
+Images symboliques : silhouette qui s'entraîne seule, ballon contre un mur, anneau du temps qui tourne (2026 → 2027),
+but vide, trophée. Phrases courtes, rythme qui monte, chute qui frappe. Aucune fausse statistique : si tu cites une étude,
+reste vague (« les psychologues l'appellent… ») et n'invente aucun chiffre.""",
+    "REMISE": """Remise en question : deux attitudes face à face (ex. « Celui qui attend le moment parfait vs celui qui commence »,
+« Le joueur qui accuse l'arbitre vs celui qui revoit son match », « Talentueux vs travailleur »). On montre les deux
+côte à côte, l'un construit (mur de briques qui monte), l'autre stagne puis s'éteint (devient gris). Le spectateur doit
+se reconnaître et se sentir visé, sans être insulté. Fin : une question qui fait réfléchir.""",
+    "FICTION": """Histoire FICTIVE de joueur inventé, émouvante, avec un concept fort en une phrase :
+« Et si chaque tir que tu prenais rentrait ? », « Les deux ont raté le penalty en finale. Un seul a abandonné »,
+« Le gardien qui n'a jamais encaissé de but », « Il a refusé le PSG pour rester avec ses potes ». Arc : départ
+modeste (city stade, coucher de soleil) → montée (vues, club, trophées) → twist ou prix à payer → fin qui touche ou
+retourne. Personnage inventé par défaut (prénom simple) ; un vrai joueur seulement si le sujet imposé le nomme (règle VRAIS_NOMS).""",
+    "DELIRE": """Mini histoire absurde et drôle, racontée très sérieusement : un attaquant inventé face à Méduse,
+un défenseur envoyé dans la Rome antique, un gardien qui arrête une météorite, une équipe de district contre des
+extraterrestres, un arbitre qui siffle Zeus. Le comique vient du sérieux de la narration et d'un détail foot
+appliqué au mythe (il ne regarde jamais Méduse dans les yeux parce qu'il ne lève jamais la tête quand il frappe).
+Joueur inventé (Big Dave…) ou vrai joueur en parodie (« prime Ronaldo », règle VRAIS_NOMS). Chute drôle.""",
+}
+
+VRAIS_NOMS = """VRAIS JOUEURS / CLUBS : on peut les nommer (analyse, parodie absurde, « et si… »). Règles strictes :
+- Parodie évidente et bon enfant : la situation est clairement impossible (Méduse, Rome antique, extraterrestres),
+  on se moque d'un trait de jeu connu (ne fait jamais de passe, célèbre toujours pareil), jamais de la personne.
+- Jamais de fausse citation présentée comme vraie, jamais de fausse info crédible (transfert, blessure, déclaration).
+- Rien de diffamant ni d'humiliant sur la vie réelle : crime, drogue, dopage, paris, sexe, argent, santé, famille,
+  racisme, religion, politique. Aucune guerre, génocide, attentat, catastrophe ou événement politique réel
+  (pas d'« envahir la Pologne », pas de dictateurs) : préférer la mythologie, l'Antiquité, la science-fiction.
+- On écrit « prime Ronaldo », « 2016 Messi » : pas de logo ni d'écusson, les maillots sont juste des couleurs."""
+
+SCHEMA = {
+    "tableau": """PLANS (look « tableau » : terrain vertical vu du dessus, x = largeur 0-68, y = longueur 0-105,
+y = 0 = but ADVERSE en haut, notre équipe A (verte) attaque vers le haut, l'équipe B (violette) défend).
+Types de plan :
+- {"type":"terrain", "pions":[{"id":"lb","equipe":"A","n":3,"x":8,"y":70}], "mouvements":[{"id":"lb","a":[8,50]}],
+   "fleches":[{"de":"cb","a":"lb","style":"passe|course|tir|danger|adverse"}], "zones":[{"x":2,"y":55,"w":16,"h":20,
+   "couleur":"rouge|vert","label":"EMPTY"}], "etiquettes":[{"texte":"down the line","sur":"lb"}], "ballon":"lb" ou [x,y],
+   "focus":"lb" (zoom sur ce pion), "titre":"PLAY FORWARD" (2-3 mots, gros en haut), "stats":[{"label":"Top speed",
+   "valeur":"33","unite":"km/h"}], "camera":{"x":34,"y":60,"zoom":1.3}, "effet":"impact"}
+   Les pions RESTENT d'un plan à l'autre (place-les tous au 1er plan : 6 à 14 pions réalistes, numéros cohérents) ;
+   ensuite donne seulement les mouvements, flèches, focus. "de"/"a" d'une flèche = id de pion ou [x,y].
+- {"type":"liste","items":["Play forward.","Overlap or underlap.","Cut it back."]} : récapitulatif final.
+- {"type":"texte","lignes":["*3* THINGS"]} : carton plein écran (rare). *mot* = couleur.""",
+    "neon": """PLANS (look « néon » : fond noir, projecteur, sol lumineux, silhouettes blanches type pictogramme qui
+regardent vers la droite, accent rouge ; les sous-titres s'affichent en GROS en haut, mot par mot).
+Types de plan :
+- {"type":"scene", "figures":[{"x":0.5,"pose":"…","puis":"pose de fin","vers":0.7,"label":"ACTION TAKER",
+   "couleur":"blanc|rouge|gris","taille":1}], "objets":[{"type":"…","x":0.7,"de":0,"a":1,"texte":"2027"}],
+   "foule":{"n":20,"rouges":[3,11]}, "chiffre":{"valeur":"92","unite":"%","label":"quit before"}, "accent":true,
+   "effet":"zoom|impact"}
+   poses : debout, tete_basse, bras_leves, celebre, pousse, assis, agenouille, frappe, pointe, allonge, doute,
+   pose_brique, marche, court.  "vers" = la silhouette se déplace jusqu'à cette position.
+   objets : ballon (option "vers":[x,y] = frappé), but, mur (briques ; "de"/"a" = hauteur 0-1 qui monte ;
+   "gris":true = éteint ; place-le à x + 0.12 de la silhouette qui construit), porte, canape, cercle (anneau du temps,
+   "de"/"a" = remplissage, "texte" = année), escalier, trophee, table, telephone, chaine (boulet au pied).
+   Duel « remise en question » : 2 figures à x 0.27 et 0.72 avec label, l'une finit en "gris".
+- {"type":"texte","lignes":["IT ONLY COMES BACK…","BECAUSE YOU *FIRED IT.*"]} : carton (1 ou 2 max par vidéo).""",
+    "pixel": """PLANS (look « pixel art » propre et coloré, comme un jeu rétro ; sous-titres en haut sur fond sombre).
+Types de plan :
+- {"type":"pixel", "decor":"quartier|stade|pluie|vestiaire|chambre|temple|espace|trophees|rue_nuit",
+   "personnages":[{"id":"leo","x":0.45,"prof":0.6,"vers":0.6,"action":"debout|court|tir|celebre|triste|garde|tombe",
+   "maillot":"#e6603c","short":"#1b1f2a","peau":"claire|mate|foncee|tres_foncee","cheveux":"noir|brun|blond|roux|gris|chauve",
+   "numero":true}], "but":{"x":0.5,"taille":1.2}, "ballon":{"de":[0.45,0.7],"a":"but","t":0.3,"lob":true},
+   "effet":"zoom|impact"}
+   x = 0-1 de gauche à droite ; prof = 0 (fond, près du but) à 1 (devant). Le héros garde TOUJOURS les mêmes
+   couleurs (maillot, peau, cheveux) d'un plan à l'autre.
+- {"type":"pixel","decor":"stade","gros_plan":{"perso":{"peau":"mate","cheveux":"noir","maillot":"#1d2a6b","barbe":false},
+   "expression":"neutre|sourire|triste|pleure|choc|determine|colere"}} : gros plan du visage (émotion).
+- {"type":"pixel","decor":"chambre","ecran":{"grand":"416K","petit":"views","legende":"kid scores from halfway"}} :
+   carte d'appli (vues, abonnés, likes) qui monte.
+- {"type":"cartes","cartes":[{"haut":"Final · 2031","grand":"Won 1-0","coin":"his goal"}]} : fiches empilées (répétition).
+- {"type":"texte","lignes":["*2 YEARS*","LATER."]} : carton de transition.""",
+}
+
+GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
+- Anglais oral, phrases de 3 à 12 mots. Une phrase forte par plan. 1 plan = 1 à 2 phrases (1,5 à 4 s).
+- Accroche : la 1re phrase (≤ 10 mots) pose une question, un paradoxe ou une promesse qui oblige à rester.
+- Relance toutes les 6-8 secondes (« But here's the thing. », un chiffre, un retournement).
+- Chaque plan montre EXACTEMENT ce que dit sa phrase (le spectateur voit l'idée).
+- Fin : une chute qui frappe ou fait rire, puis (sur la dernière phrase seulement) une question qui fait commenter.
+  Jamais « like and subscribe ».
+- 32 à 55 secondes au total (≈ 85 à 140 mots). Pas de remplissage."""
+
+
+# ------------------------------------------------------------------ éditorial
+def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
+    look = LOOKS[keyword]
+    impose = (f"\nSUJET IMPOSÉ PAR LE PATRON (obligatoire) : « {sujet} ». Les 6 concepts sont 6 angles de CE sujet "
+              f"(garde son idée, rends-la la plus virale possible). Si le sujet mélange un vrai joueur et une situation "
+              f"interdite par la règle ci-dessous, garde le joueur et remplace la situation par une équivalente autorisée.\n"
+              f"{VRAIS_NOMS}") if sujet else ""
+    prompt = f"""Tu es le rédacteur en chef d'une chaîne foot anglophone (TikTok, Reels, Shorts) au style animé propre
+et reconnaissable. Format du jour : {keyword}.
+{ANGLES[keyword]}{impose}
+{writer.recipe_guide()}
+Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
+Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
+comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de partager.
+{"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if keyword in ("MOMENT", "TACTIQUE") else ""}
+JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","premiere_phrase":"1re phrase de la voix",
+"recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10}}]}}"""
+    data = ask(prompt, run=run, temperature=0.95)
+    used = used_topics()
+    cs = [c for c in data.get("concepts", []) if isinstance(c, dict) and c.get("titre")
+          and (sujet or fingerprint(c["titre"]) not in used)]
+    cs.sort(key=lambda c: -(c.get("potentiel_viral", 0) * 0.6 + c.get("clarte", 0) * 0.4))
+    log.info("Concepts %s (%s) : %s", keyword, look, [c["titre"] for c in cs])
+    return cs
+
+
+def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = None) -> dict:
+    look = LOOKS[keyword]
+    fix = f"\nCorrige impérativement :\n{critique}\n" if critique else ""
+    faits = ""
+    if keyword == "MOMENT":
+        faits = (f"Faits vérifiés (SEULE matière autorisée pour les faits, chiffres et noms) : "
+                 f"{json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
+                 f"À ne pas affirmer : {facts.get('nuances', '')}")
+    elif keyword == "TACTIQUE" and facts.get("faits_verifies"):
+        faits = (f"Faits vérifiés (les SEULS chiffres, noms, scores et dates autorisés ; le mécanisme tactique, lui, "
+                 f"peut être expliqué avec ton savoir de coach, sans inventer de statistique) : "
+                 f"{json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}")
+    if keyword in ("FICTION", "DELIRE"):
+        faits = "C'est une FICTION / PARODIE assumée.\n" + VRAIS_NOMS
+    elif keyword in ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE"):
+        faits += "\n" + VRAIS_NOMS
+    prompt = f"""Vidéo verticale « {concept['titre']} » ({keyword}). Principe : {concept.get('histoire', '')}
+1re phrase proposée : {concept.get('premiere_phrase', '')}
+{ANGLES[keyword]}
+{faits}
+{GUIDE}
+{SCHEMA[look]}
+{fix}
+Écris la vidéo complète : 10 à 18 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
+JSON : {{"titre":"titre ≤ 60 car.","accroche":{{"petit":"2-4 mots","grand":"2-4 mots chocs"}},
+"plans":[{{"texte":"…","type":"…", "...":"champs du plan"}}],
+"youtube":{{"titre":"…","description":"2 phrases","hashtags":["#…"]}},"tiktok":{{"description":"…","hashtags":["#…"]}},
+"instagram":{{"description":"…","hashtags":["#…"]}}}}"""
+    return normalize(ask(prompt, run=run, temperature=0.85, timeout=240), look)
+
+
+def normalize(d: dict, look: str) -> dict:
+    ok_types = {"tableau": {"terrain", "liste", "texte"}, "neon": {"scene", "texte", "cartes"},
+                "pixel": {"pixel", "cartes", "texte"}}[look]
+    plans = []
+    for p in d.get("plans") or []:
+        if not isinstance(p, dict):
+            continue
+        txt = " ".join(str(p.get("texte") or "").split())
+        if not txt:
+            continue
+        p["texte"] = txt[:240]
+        if p.get("type") not in ok_types:
+            p["type"] = {"tableau": "terrain", "neon": "scene", "pixel": "pixel"}[look]
+        plans.append(p)
+    d["plans"] = plans
+    a = d.get("accroche") if isinstance(d.get("accroche"), dict) else {}
+    d["accroche"] = {"petit": str(a.get("petit", ""))[:40], "grand": str(a.get("grand", ""))[:40]}
+    d["narration"] = " ".join(p["texte"] for p in plans)
+    d["look"] = look
+    return d
+
+
+def judge(keyword: str, script: dict, facts: dict, run) -> dict:
+    regle = {
+        "MOMENT": f"Faits vérifiés (seule vérité admise) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
+                  "- affirmations_non_sourcees : phrases qui affirment un fait ABSENT des faits vérifiés.",
+        "TACTIQUE": "- affirmations_non_sourcees : erreurs de tactique ou de vocabulaire (ce qu'un coach diplômé corrigerait).",
+        "MOTIVATION": "- affirmations_non_sourcees : statistiques ou études chiffrées inventées présentées comme vraies.",
+        "REMISE": "- affirmations_non_sourcees : statistiques ou études chiffrées inventées présentées comme vraies.",
+    }.get(keyword, "- affirmations_non_sourcees : [] (fiction).")
+    if keyword == "TACTIQUE" and facts.get("faits_verifies"):
+        regle += (f"\nFaits vérifiés : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
+                  "  -> ajoute aux affirmations_non_sourcees tout chiffre, score ou date absent de ces faits.")
+    e = ask(f"""Tu es le contrôleur qualité sans indulgence d'une chaîne foot ({keyword}).
+Vidéo : {json.dumps([p['texte'] for p in script['plans']], ensure_ascii=False)}
+Plans (ce qu'on voit) : {json.dumps([{k: v for k, v in p.items() if k != 'texte'} for p in script['plans']], ensure_ascii=False)[:6000]}
+Évalue :
+- accroche (0-20) : la 1re phrase et le visuel d'ouverture obligent-ils à rester ?
+- scenario (0-20) : clair, ça monte, relances, zéro remplissage, chute réussie, chaque plan montre ce qui est dit.
+- originalite (0-5).
+{regle}
+- atteinte_personne_reelle (bool) : true si une vraie personne est diffamée, humiliée sur sa vie réelle, associée à
+  un crime/drogue/dopage/paris/sexe/politique/guerre réelle, ou si on lui prête une fausse citation crédible.
+  Une parodie absurde évidente (prime Ronaldo contre Méduse) n'est PAS une atteinte.
+- orthographe_ok, contenu_interdit (bool), critique (précise, actionnable).
+JSON : {{"accroche":0,"scenario":0,"originalite":0,"affirmations_non_sourcees":[],"atteinte_personne_reelle":false,
+"orthographe_ok":true,"contenu_interdit":false,"critique":"…"}}""", run=run, temperature=0.2, use_cache=False, timeout=240)
+    bad = e.get("affirmations_non_sourcees") or []
+    if bad:
+        e["critique"] = (e.get("critique", "") + " ; À CORRIGER : " + " | ".join(map(str, bad)))[:2500]
+    if e.get("atteinte_personne_reelle"):
+        e["contenu_interdit"] = True
+        e["critique"] = e.get("critique", "") + " ; atteinte à une vraie personne : garde la parodie absurde, retire le reste."
+    res = scriptlint.lint([p["texte"] for p in script["plans"]], "short")
+    if res["graves"]:
+        e["scenario"] = max(0, int(e.get("scenario", 0) or 0) - scriptlint.penalty(res))
+        e["critique"] = (e.get("critique", "") + " ; RELECTURE : " + scriptlint.as_critique(res))[:2500]
+    return e
+
+
+# ------------------------------------------------------------------ minutage
+def timeline(script: dict, words: list[dict], total: float) -> list[dict]:
+    """Chaque plan commence quand la voix dit son premier mot."""
+    counts = [len(p["texte"].split()) for p in script["plans"]]
+    tot = max(1, sum(counts))
+    ratio = len(words) / tot if words else 0
+    out, cum = [], 0
+    for i, (p, n) in enumerate(zip(script["plans"], counts)):
+        k = min(len(words) - 1, int(round(cum * ratio))) if words else 0
+        s = 0.0 if i == 0 else max(0.0, words[k]["s"] - 0.08) if words else total * cum / tot
+        out.append({**p, "s": round(s, 3)})
+        cum += n
+    for a, b in zip(out, out[1:]):
+        a["e"] = b["s"]
+    if out:
+        out[-1]["e"] = total
+    return out
+
+
+# ------------------------------------------------------------------ sons (générés : aucun droit)
+def _env(n, a, d):
+    t = np.arange(n) / SR
+    return np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / d)
+
+
+def _noise(n, rng):
+    return rng.standard_normal(n).astype(np.float32)
+
+
+def _lp(x, k):
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(2, k, btype="low", fs=SR, output="sos"), x)
+
+
+def _bp(x, lo, hi):
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(2, [lo, hi], btype="band", fs=SR, output="sos"), x)
+
+
+def sfx(plans: list[dict], look: str, total: float, seed: int) -> np.ndarray:
+    rng = np.random.default_rng(seed)
+    out = np.zeros(int((total + 1) * SR), np.float32)
+
+    def put(sig, t, g):
+        a = int(max(0, t) * SR)
+        out[a:a + len(sig)] += (np.asarray(sig, np.float32) * g)[: max(0, len(out) - a)]
+
+    def whoosh(d=0.32):
+        n = int(d * SR)
+        x = _bp(_noise(n, rng), 300, 3000) * np.sin(np.linspace(0, np.pi, n)) ** 2
+        return x / (np.abs(x).max() + 1e-6)
+
+    def boom():
+        n = int(0.9 * SR)
+        t = np.arange(n) / SR
+        x = np.sin(2 * np.pi * (55 * np.exp(-t * 3) + 30) * t) * np.exp(-t * 4) + 0.3 * _lp(_noise(n, rng), 400) * np.exp(-t * 9)
+        return x / (np.abs(x).max() + 1e-6)
+
+    def kick():
+        n = int(0.15 * SR)
+        x = _lp(_noise(n, rng), 1200) * _env(n, 0.001, 0.03) + np.sin(2 * np.pi * 110 * np.arange(n) / SR) * _env(n, 0.001, 0.04)
+        return x / (np.abs(x).max() + 1e-6)
+
+    def crowd(d=2.2):
+        n = int(d * SR)
+        x = _bp(_noise(n, rng), 250, 2500) * np.minimum(1, np.arange(n) / (0.25 * SR)) * np.exp(-np.arange(n) / (1.4 * SR))
+        return x / (np.abs(x).max() + 1e-6)
+
+    def tick():
+        n = int(0.06 * SR)
+        return np.sin(2 * np.pi * 1800 * np.arange(n) / SR) * _env(n, 0.001, 0.012)
+
+    def pop():
+        n = int(0.12 * SR)
+        t = np.arange(n) / SR
+        return np.sin(2 * np.pi * (400 + 900 * t / 0.12) * t) * _env(n, 0.002, 0.03)
+
+    for i, p in enumerate(plans):
+        s, d = p["s"], max(0.3, p["e"] - p["s"])
+        if i:
+            put(whoosh(0.28 if look != "neon" else 0.45), s - 0.16, 0.16 if look == "tableau" else 0.22)
+        if p.get("effet") == "impact":
+            put(boom(), s, 0.5)
+        if p["type"] == "texte":
+            put(boom(), s, 0.32)
+        if look == "tableau":
+            for j, f in enumerate(p.get("fleches") or []):
+                put(tick(), s + 0.12 + (f.get("delai") if isinstance(f.get("delai"), (int, float)) else j * 0.12) * d * 0.5, 0.25)
+            if p.get("titre"):
+                put(pop(), s + 0.05, 0.2)
+        if look == "pixel":
+            b = p.get("ballon") if isinstance(p.get("ballon"), dict) else None
+            if b:
+                t0 = s + float(b.get("t", 0.35) or 0.35) * d
+                put(kick(), t0, 0.55)
+                if b.get("a") == "but":
+                    put(crowd(), t0 + float(b.get("duree", 0.6) or 0.6), 0.35 if p.get("decor") == "stade" else 0.15)
+            if p.get("ecran") or p["type"] == "cartes":
+                put(pop(), s + 0.05, 0.3)
+        if look == "neon":
+            for o in p.get("objets") or []:
+                if o.get("type") == "ballon" and o.get("vers"):
+                    put(kick(), s + float(o.get("t", 0.3) or 0.3) * d, 0.5)
+    return out[: int(total * SR)]
+
+
+def _wav(path: Path, x: np.ndarray):
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(np.clip(x, -32767, 32767).astype(np.int16).tobytes())
+
+
+# ------------------------------------------------------------------ production
+def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None = None) -> dict:
+    from .voice import narrate
+    look = LOOKS[keyword]
+    W, H, fps = CFG["video"]["largeur"], CFG["video"]["hauteur"], FC.get("fps", 30)
+    tag = f"foot-{keyword.lower()}-{fingerprint(script['narration'])}"
+    if voice is None:
+        run.step("voix")
+        voix = FC.get("voix_edge", {}).get(look) or CFG["voix"]["liste"][0]
+        voice = narrate(script["narration"], voix, FC.get("debit", {}).get(look, "+4%"), run.dir, tag, consigne=VOIX[look])
+    total = float(voice["duration"]) + 0.9
+    words = [dict(w) for w in voice["words"]]
+    toks = script["narration"].split()
+    if len(toks) == len(words):                      # remet la ponctuation (coupe des sous-titres en fin de phrase)
+        for w, tk in zip(words, toks):
+            w["w"] = tk
+    plans = timeline(script, words, total)
+    hook_d = 2.0 if script["accroche"].get("grand") else 0
+    plan = {"look": look, "seed": seed, "plans": plans, "words": words,
+            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, "")}
+    spath = run.dir / f"{tag}.sfx.wav"
+    _wav(spath, sfx(plans, look, total, seed) * 32767 * 0.5)
+    from .music import for_theme
+    mus = for_theme(keyword, total + 1, run.dir, seed % 7, mood=MOOD[look])
+    out = run.dir / f"{tag}.mp4"
+    vc = CFG["video"]
+    run.step(f"rendu {look}")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
+           "-i", voice["audio"], "-i", str(spath), "-stream_loop", "-1", "-i", str(mus),
+           "-filter_complex",
+           f"[0:v]noise=alls=3:allf=t,format=yuv420p[v];"
+           f"[1:a]aresample={SR},apad=pad_dur=1,asplit=2[vo][vs];"
+           f"[3:a]aresample={SR},volume={vc['volume_musique_db'] + (2 if look == 'neon' else 0)}dB,atrim=0:{total}[mu0];"
+           f"[mu0][vs]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[mu];"
+           f"[vo][2:a][mu]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={total - 0.7}:d=0.7,"
+           f"loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+           "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast",
+           "-crf", str(vc["crf"]), "-r", str(fps), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for fr in studio.render_frames(plan, total, W, H, fps, PAGE):
+            proc.stdin.write(fr)
+    finally:
+        proc.stdin.close()
+        rc = proc.wait()
+    if rc != 0:
+        raise RuntimeError(f"ffmpeg foot code {rc}")
+    return {"path": str(out), "duration": total, "moteur_voix": voice.get("moteur", "aucun"), "plans": len(plans),
+            "look": look}
+
+
+def evaluate(video: dict, editorial: dict, keyword: str, facts: dict) -> dict:
+    det, elim = {}, []
+    info = probe(video["path"])
+    if not info:
+        return {"score": 0, "details": {}, "eliminatoire": ["vidéo corrompue"], "decision": "refus", "critique": ""}
+    if video["moteur_voix"] == "aucun":
+        elim.append("voix absente (mode hors-ligne)")
+    dur = float(info["format"]["duration"])
+    blk = black_seconds(video["path"])
+    det["visuel"] = 15 - (6 if blk > 0.5 and video["look"] != "neon" else 0) - (4 if video["plans"] < 8 else 0)
+    lufs, _ = loudness(video["path"])
+    det["audio"] = 15 - (5 if not -17 <= lufs <= -11 else 0) - (15 if video["moteur_voix"] == "aucun" else 0)
+    lo, hi = FC.get("duree", [30, 62])
+    det["montage"] = 15 - (6 if not lo <= dur <= hi else 0) - (3 if dur / max(1, video["plans"]) > 4.5 else 0)
+    det["sous_titres"] = 10
+    e = editorial or {}
+    det["accroche"] = int(min(20, max(0, e.get("accroche", 0))))
+    det["scenario"] = int(min(20, max(0, e.get("scenario", 0))))
+    det["originalite"] = int(min(5, max(0, e.get("originalite", 0))))
+    if e.get("contenu_interdit"):
+        elim.append("contenu interdit")
+    if e.get("affirmations_non_sourcees") and keyword in ("MOMENT", "TACTIQUE"):
+        elim.append("affirmation non vérifiée")
+    if keyword == "MOMENT" and not facts.get("sources"):
+        elim.append("information non vérifiée")
+    det["mesures"] = {"duree_s": round(dur, 1), "lufs": lufs, "noir_s": blk}
+    score = sum(det[k] for k in ("accroche", "scenario", "visuel", "audio", "montage", "sous_titres", "originalite"))
+    q = CFG["qualite"]
+    decision = "refus" if elim or score < q["seuil_correction"] else ("corriger" if score < q["seuil_publication"] else "publier")
+    return {"score": score, "details": det, "eliminatoire": elim, "decision": decision, "critique": e.get("critique", "")}
+
+
+# ------------------------------------------------------------------ orchestration
+def choose_format() -> str:
+    from . import stats
+    cands = [k for k in THEMES if k in LOOKS]
+    try:
+        return stats.choose_theme(cands)
+    except Exception:
+        return random.choice(cands)
+
+
+def format_for(sujet: str, run) -> str:
+    """IDEE <sujet> : le système choisit le meilleur format pour l'idée."""
+    d = ask(f"""Idée de vidéo foot : « {sujet} ». Choisis LE format qui la rendra la plus virale :
+TACTIQUE (explication tactique en pions), MOMENT (vrai moment/match décortiqué), MOTIVATION, REMISE (remise en
+question), FICTION (histoire émouvante de joueur), DELIRE (histoire absurde et drôle).
+JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2)
+    f = str(d.get("format", "")).upper()
+    return f if f in LOOKS else "DELIRE"
+
+
+def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet: str | None = None) -> Run:
+    from .pipeline import record_publication
+    from .publish import publish
+    sujet = sujet or (resume.d.get("sujet") if resume else None)
+    run = resume or Run.new(keyword if keyword in LOOKS else "IDEE", test)
+    if keyword not in LOOKS:
+        keyword = format_for(sujet, run) if sujet else choose_format()
+    run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet)
+    notify.send(f"▶️ {'TEST ' if test else ''}{keyword}{f' « {sujet} »' if sujet else ''} lancé ({run.id})")
+    CFG["llm"]["max_appels_par_video"] = max(CFG["llm"]["max_appels_par_video"], 16)
+    try:
+        if not run.d.get("concept"):
+            run.step("concepts")
+            for c in plan_concepts(keyword, run, sujet)[:3]:
+                f = {}
+                if keyword == "MOMENT" or (keyword == "TACTIQUE" and sujet):
+                    run.step("vérification des faits")
+                    f = writer.fact_check(c, run)
+                    ok = f.get("verdict") in ("vrai", "partiellement_vrai") and f.get("faits_verifies")
+                    if keyword == "MOMENT" and not ok:
+                        continue
+                    if not ok:                   # tactique : le mécanisme reste expliquable, sans aucun chiffre
+                        f = {"faits_verifies": [], "sources": []}
+                c["fingerprint"] = fingerprint(c["titre"])
+                run.d["concept"], run.d["facts"] = c, f
+                run.save()
+                break
+            else:
+                raise LLMError("Aucun concept n'a passé la vérification.")
+        concept, facts = run.d["concept"], run.d.get("facts") or {}
+        critique, script, ed = None, None, {}
+        for r in range(CFG["qualite"].get("max_corrections", 2) + 1):
+            run.step(f"script (tour {r + 1})")
+            script = write(keyword, concept, facts, run, critique)
+            if len(script["plans"]) < 8:
+                critique = "Il faut 10 à 18 plans, chacun avec sa phrase."
+                continue
+            ed = judge(keyword, script, facts, run)
+            if not ed.get("contenu_interdit") and not (ed.get("affirmations_non_sourcees") and keyword in ("MOMENT", "TACTIQUE")) \
+                    and ed.get("accroche", 0) + ed.get("scenario", 0) >= 32:
+                break
+            critique = ed.get("critique", "")
+        run.d["script"] = script
+        video = produce(run, keyword, script, random.randint(1, 10**6))
+        q = evaluate(video, ed, keyword, facts)
+        mention = "Fictional story, animated with code. Voice generated with AI." if keyword in ("FICTION", "DELIRE") \
+            else "Animated with code. Voice generated with AI."
+        src = facts.get("sources") or []
+        for p in [p for p in ("youtube", "tiktok", "instagram") if CFG["plateformes"][p].get("actif", True)]:
+            pm = script.get(p) or {}
+            desc = (pm.get("description") or "") + ("\n" + lang.t("sources") + " ".join(s["url"] for s in src) if src else "")
+            meta = {"titre": pm.get("titre") or script.get("titre", ""), "description": desc + "\n" + mention,
+                    "hashtags": pm.get("hashtags") or []}
+            run.d["videos"][p] = {"path": video["path"], "duration": video["duration"], "qa": q, "decision": q["decision"],
+                                  "meta": meta, "accroche": script["accroche"].get("grand", ""), "format": "short",
+                                  "type_accroche": keyword, "sujet": concept["titre"]}
+        run.save()
+        if not test and q["decision"] == "publier":
+            run.step("publication")
+            for p, v in run.d["videos"].items():
+                meta = {**v["meta"], "format": "short",
+                        "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:5] + CFG["publication"]["hashtags_fixes"]))[:6]}
+                record_publication(v, publish(p, Path(v["path"]), meta, key=v.setdefault("cle_publication", str(uuid.uuid4()))))
+                run.save()
+        run.d["status"] = "done"
+    except Stopped as e:
+        run.d["status"] = "stopped"
+        run.error(str(e))
+    except Exception as e:
+        run.d["status"] = "failed"
+        run.error(f"{e.__class__.__name__}: {e}")
+        log.exception("FOOT en échec")
+    run.save()
+    notify.report(run)
+    return run

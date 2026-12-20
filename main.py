@@ -1,8 +1,8 @@
 """Point d'entrée unique.
 
-  python main.py SCIENCE        -> crée + publie 3 vidéos sur le thème
+  python main.py MOTIVATION     -> crée + publie la vidéo (TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE)
   python main.py AUTO           -> le système choisit le thème
-  python main.py TEST SCIENCE   -> crée sans publier (vidéos envoyées sur Telegram)
+  python main.py TEST DELIRE    -> crée sans publier (vidéo envoyée sur Telegram)
   python main.py LONG SCIENCE   -> vidéo longue YouTube 16:9 (10 à 20 min) ; sujet libre accepté : LONG SOMMEIL
   python main.py TEST LONG ...  -> vidéo longue sans publication
   python main.py STATUS | STATS | BUDGET | STOP | START | RETRY
@@ -20,9 +20,10 @@ import requests
 from usine import notify, stats
 from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state, read_json, secret, write_json
 
-HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, LONG <THÈME ou sujet>, "
-        "TEST LONG <...>, CONVERSATION [sujet], LONG CONVERSATION [sujet], STATUS, STATS, BUDGET, STOP, START, "
-        "RETRY, PUBLIER [id] [FORCE], ETUDE")
+HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
+        "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
+        "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
+        "PUBLIER [id] [FORCE], ETUDE")
 
 
 def cmd_status() -> str:
@@ -73,11 +74,49 @@ def cancel_github_runs():
                    "| xargs -r -n1 gh run cancel", shell=True)
 
 
+MENU_TXT = ("⚽ Choisis une vidéo avec les boutons (le système trouve le sujet),\n"
+            "ou écris un format + ton idée :\n"
+            "  TACTIQUE pourquoi les corners d'Arsenal 25/26 sont si efficaces\n"
+            "  DELIRE prime Ronaldo contre l'Empire romain\n"
+            "  IDEE <ton idée> (le système choisit le format)\n"
+            "Ajoute TEST devant pour recevoir la vidéo sans la publier.\n"
+            "Formats : TACTIQUE (pions), MOMENT (vrai moment décortiqué), MOTIVATION, REMISE (remise en question), "
+            "FICTION (histoire de joueur), DELIRE (histoire absurde).")
+FOOT = ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE", "FICTION", "DELIRE")
+
+
+def handle_foot(raw: str, from_poller: bool) -> str | None:
+    """Commandes foot : FORMAT [sujet], IDEE <sujet>, avec TEST devant si besoin. Le sujet garde sa casse."""
+    toks = raw.split()
+    test = toks[0].upper().lstrip("/") == "TEST"
+    if test:
+        toks = toks[1:]
+    fmt = toks[0].upper().lstrip("/").replace("É", "E")
+    sujet = " ".join(toks[1:]).strip() or None
+    if fmt == "IDEE" and not sujet:
+        return "Écris ton idée après IDEE, ex. : IDEE le gardien qui avait peur du ballon"
+    if STOP_FILE.exists():
+        STOP_FILE.unlink()
+    if from_poller:
+        ok = dispatch_github(raw.strip(), False, raw=True)
+        quoi = f"{fmt}{f' « {sujet} »' if sujet else ''}"
+        return f"🚀 {'TEST ' if test else ''}{quoi} : production lancée." if ok else "❌ Impossible de lancer le workflow."
+    from usine.foot import run_foot
+    run_foot(fmt if fmt in FOOT else "IDEE", test, sujet=sujet)
+    return None
+
+
 def handle(text: str, from_poller: bool = False) -> str | None:
     parts = text.strip().upper().split()
     if not parts:
         return HELP
     c = parts[0].lstrip("/")
+    if c in ("MENU", "START", "AIDE", "HELP") and len(parts) == 1:
+        notify.send_menu(MENU_TXT)
+        return None
+    rest0 = parts[1:] if c == "TEST" else parts
+    if rest0 and (rest0[0].lstrip("/").replace("É", "E") == "IDEE" or (rest0[0].lstrip("/") in FOOT and len(rest0) > 1)):
+        return handle_foot(text, from_poller)                 # format + sujet libre, ou IDEE <sujet>
     if c == "SCHEDULED":  # créneau automatique : respecte la pause
         if STOP_FILE.exists():
             return "En pause : créneau automatique ignoré."
@@ -122,8 +161,15 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     if c == "START":
         STOP_FILE.unlink(missing_ok=True)
         return "🟢 Reprise : le système tourne de nouveau."
-    if c in ("HELP", "AIDE", "START@"):
+    if c in ("START@",):
         return HELP
+    if c == "POSTER":                                    # publie les vidéos prêtes de a_publier/
+        if from_poller:
+            ok = dispatch_github(" ".join(parts), False, raw=True)
+            return "📤 Publication des vidéos prêtes lancée." if ok else "❌ Impossible de lancer le workflow."
+        from usine.poster import run as poster_run
+        poster_run(parts[1] if len(parts) > 1 else None)
+        return None
     if c in ("PUBLIER", "PUBLISH"):                       # poste une vidéo restée en kit manuel / échec
         args = [p.lower() for p in parts[1:]]
         force = any(a in ("force", "forcer") for a in args)
@@ -176,7 +222,10 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         r = cmd_retry()
         if not r:
             return "Rien à relancer."
-        if r.d.get("conversation"):
+        if r.d.get("foot"):
+            from usine.foot import run_foot
+            run_foot(r.d["keyword"], r.d["test"], resume=r)
+        elif r.d.get("conversation"):
             from usine.conversation import run_conversation
             run_conversation(r.d["keyword"], r.d["test"], r.d["conversation"], resume=r)
         elif r.d.get("long"):
@@ -223,7 +272,7 @@ def _watchdog(argv):
     import time as _t
     faulthandler.dump_traceback_later(int(CFG.get("garde_fou", {}).get("pile_toutes_les_s", 900)), repeat=True)
     g = CFG.get("garde_fou", {})
-    limite = g.get("long_min", 330) if "LONG" in [a.upper() for a in argv] else g.get("court_min", 95)
+    limite = g.get("long_min", 330) if "LONG" in [a.upper() for a in argv[:2]] else g.get("court_min", 95)
     debut = _t.time()
 
     def stop():
@@ -258,6 +307,7 @@ def main(argv):
             subprocess.run(["gh", "secret", "set", "IG_ACCESS_TOKEN", "--body", t], check=True)
             print("Jeton Instagram renouvelé")
     else:
+        argv = " ".join(argv).split()
         if argv[0].upper() not in ("STATUS", "STATS", "BUDGET", "STOP", "START"):
             _watchdog(argv)
         out = handle(" ".join(argv))
