@@ -1,17 +1,38 @@
-"""Récupère les stats des vidéos publiées et en tire des leçons (jamais sur une seule vidéo)."""
+"""Ce qui marche sur TES comptes, et ce qu'on en fait.
+
+1. refresh() : récupère les stats de chaque vidéo publiée (Zernio pour TikTok et YouTube : vues, likes,
+   commentaires, partages ; Instagram via l'API Meta : vues, temps de visionnage, partages, enregistrements).
+2. learn() : chaque vidéo de plus de 48 h reçoit une NOTE DE PERFORMANCE relative à ton compte sur sa plateforme
+   (vues comparées à la médiane de tes vidéos + bonus d'engagement : partages, enregistrements, commentaires).
+   On agrège par thème, direction (horreur, enquête…), format, durée et type d'accroche.
+   Jamais de conclusion sur moins de 3 vidéos : en dessous, la moyenne est « rétrécie » vers zéro.
+3. choose_theme() (AUTO) : tirage de Thompson. Un thème qui performe sort plus souvent, un thème peu testé garde
+   sa chance (exploration), un thème qui déçoit sort de moins en moins sans jamais disparaître.
+4. winner() : un thème nettement au-dessus de ta moyenne (≥ 3 vidéos) → créneau BONUS quotidien sur ce thème.
+La qualité (note QA) et la performance (vues) sont mesurées séparément : une bonne vidéo peut ne pas marcher.
+"""
 from __future__ import annotations
 
+import json
+import math
+import random
 import re
+import statistics as st
 from collections import defaultdict
+from datetime import datetime, timezone
 
 import requests
 
-from .core import RUNS, all_runs, log, now, read_json, secret, write_json, DATA
+from .core import CFG, DATA, RUNS, THEMES, all_runs, log, now, read_json, secret, write_json
 
 LEARN = DATA / "learnings.json"
+RECETTE = DATA / "recette.json"        # ce que les gagnantes ont en commun (accroche, look, rythme, sujets)
 MIN_VIDEOS = 3
+MIN_AGE_H = 30        # les shorts font l'essentiel de leurs vues en 24-48 h
+PRIOR_N = 3          # rétrécissement : une moyenne sur n vidéos pèse n / (n + 3)
 
 
+# ------------------------------------------------------------------ collecte
 def _yt_id(url: str):
     m = re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{11})", url or "")
     return m.group(1) if m else None
@@ -28,7 +49,7 @@ def youtube_stats(url):
             "commentaires": int(it.get("commentCount", 0))}
 
 
-def instagram_stats(media_url, media_id=None):
+def instagram_stats(media_id=None):
     token = secret("IG_ACCESS_TOKEN")
     if not token or not media_id:
         return None
@@ -38,20 +59,31 @@ def instagram_stats(media_url, media_id=None):
     out = {}
     for m in r.get("data", []):
         out[m["name"]] = m["values"][0]["value"] if m.get("values") else m.get("total_value", {}).get("value")
-    return out or None
+    if not out:
+        return None
+    return {"vues": out.get("views", 0), "likes": out.get("likes", 0), "commentaires": out.get("comments", 0),
+            "partages": out.get("shares", 0), "enregistrements": out.get("saved", 0),
+            "temps_moyen_ms": out.get("ig_reels_avg_watch_time")}
 
 
-def zernio_stats(post_url):
-    """Statistiques TikTok via Zernio (endpoint analytics ; format à confirmer au 1er usage)."""
+def zernio_stats(post_id):
+    """GET /v1/analytics?postId=… (id Zernio du post). Sync Zernio ~ toutes les 90 min ; 202 = pas encore prêt."""
     k = secret("ZERNIO_API_KEY")
-    if not k:
+    if not k or not post_id:
         return None
     try:
         r = requests.get("https://zernio.com/api/v1/analytics", headers={"Authorization": f"Bearer {k}"},
-                         params={"platformPostUrl": post_url}, timeout=20)
-        return r.json() if r.status_code == 200 else None
+                         params={"postId": post_id}, timeout=20)
     except requests.RequestException:
         return None
+    if r.status_code != 200:
+        return None
+    posts = r.json().get("posts") or []
+    a = (posts[0] if posts else {}).get("analytics") or {}
+    if not a:
+        return None
+    return {"vues": a.get("views", 0), "likes": a.get("likes", 0), "commentaires": a.get("comments", 0),
+            "partages": a.get("shares", 0), "enregistrements": a.get("saves", 0)}
 
 
 def refresh():
@@ -64,9 +96,10 @@ def refresh():
             if not url:
                 continue
             try:
-                s = {"youtube": lambda: youtube_stats(url),
-                     "instagram": lambda: instagram_stats(url, v.get("ig_media_id")),
-                     "tiktok": lambda: zernio_stats(url)}[plat]()
+                if plat == "instagram" and v.get("ig_media_id"):
+                    s = instagram_stats(v["ig_media_id"])
+                else:
+                    s = zernio_stats(v.get("post_id")) or (youtube_stats(url) if "youtu" in url else None)
             except Exception as e:
                 log.warning("stats %s: %s", plat, e)
                 s = None
@@ -81,31 +114,87 @@ def refresh():
     return n
 
 
+# ------------------------------------------------------------------ apprentissage
 def _views(v):
     s = v.get("stats") or {}
     return s.get("vues") or s.get("views") or s.get("plays") or 0
 
 
-def learn() -> dict:
-    """Moyennes par thème / animation / durée, par plateforme. Qualité et performance séparées."""
-    agg = defaultdict(lambda: defaultdict(list))
+def _age_h(r: dict) -> float:
+    try:
+        t = datetime.fromisoformat(r["created"])
+        return (datetime.now(timezone.utc) - t).total_seconds() / 3600
+    except Exception:
+        return 0.0
+
+
+def _platform(plat: str) -> str:
+    return "youtube" if plat.startswith("youtube") else plat
+
+
+def _samples() -> list[dict]:
+    rows = []
     for r in all_runs():
+        if r.get("test") or _age_h(r) < MIN_AGE_H:
+            continue
+        theme = r.get("keyword", "?")
+        direction = (THEMES.get(theme) or {}).get("direction", "documentaire")
         for plat, v in r.get("videos", {}).items():
             if not v.get("post_url") or not v.get("stats"):
                 continue
+            s = v["stats"]
             vu = _views(v)
-            agg[plat]["theme:" + r["keyword"]].append(vu)
-            agg[plat]["anim:" + v.get("sim", "?")].append(vu)
-            agg[plat]["duree:" + str(int(v.get("duration", 0) // 15 * 15)) + "s"].append(vu)
-            agg[plat]["_hooks"].append((vu, v.get("accroche", ""), v.get("qa", {}).get("score")))
+            inter = (s.get("partages", 0) * 3 + s.get("enregistrements", 0) * 3 + s.get("commentaires", 0) * 2
+                     + s.get("likes", 0))
+            rows.append({"plat": _platform(plat), "format": "long" if plat == "youtube_long" else "short",
+                         "theme": theme, "direction": direction, "vues": vu, "engagement": inter / max(vu, 1),
+                         "look": v.get("format_video") or r.get("format_video") or ("conversation" if r.get("conversation") else "studio"),
+                         "type_accroche": v.get("type_accroche", ""), "rythme": v.get("rythme"),
+                         "sujet": v.get("sujet") or (r.get("concept") or {}).get("titre", ""),
+                         "date": r.get("created", "")[:10], "stats": v.get("stats"),
+                         "duree": int(v.get("duration", 0) // 15 * 15), "accroche": v.get("accroche", ""),
+                         "titre": (v.get("meta") or {}).get("titre", ""), "qa": (v.get("qa") or {}).get("score")})
+    # note relative au compte : log des vues vs médiane de la plateforme, + engagement relatif
+    by = defaultdict(list)
+    for x in rows:
+        by[(x["plat"], x["format"])].append(x)
+    for grp in by.values():
+        med = st.median(math.log1p(x["vues"]) for x in grp)
+        emed = st.median(x["engagement"] for x in grp) or 1e-6
+        for x in grp:
+            x["note"] = (math.log1p(x["vues"]) - med) + 0.4 * math.tanh(math.log((x["engagement"] + 1e-6) / emed))
+    return rows
+
+
+def _agg(rows: list[dict], key: str) -> dict:
+    d = defaultdict(list)
+    for x in rows:
+        d[x[key]].append(x["note"])
     out = {}
-    for plat, d in agg.items():
-        hooks = sorted(d.pop("_hooks"), reverse=True)
-        out[plat] = {
-            "meilleurs": {k: round(sum(x) / len(x)) for k, x in d.items() if len(x) >= MIN_VIDEOS},
-            "accroches_top": [h[1] for h in hooks[:5]] if len(hooks) >= MIN_VIDEOS else [],
-            "nb_videos": len(hooks),
-        }
+    for k, xs in d.items():
+        n = len(xs)
+        mean = sum(xs) / n
+        out[k] = {"n": n, "note": round(mean * n / (n + PRIOR_N), 3),
+                  "ecart": round(st.pstdev(xs) if n > 1 else 1.0, 3), "fiable": n >= MIN_VIDEOS}
+    return out
+
+
+def learn() -> dict:
+    rows = _samples()
+    out = {"maj": now(), "nb_videos": len(rows)}
+    for key in ("theme", "direction", "plat", "format", "duree", "look", "type_accroche"):
+        out[key] = _agg(rows, key)
+    top = sorted(rows, key=lambda x: -x["note"])
+    out["accroches_top"] = [x["accroche"] for x in top[:6] if x["accroche"]] if len(rows) >= MIN_VIDEOS else []
+    out["titres_top"] = [x["titre"] for x in top[:6] if x["titre"]] if len(rows) >= MIN_VIDEOS else []
+    out["accroches_flop"] = [x["accroche"] for x in top[-4:] if x["accroche"]] if len(rows) >= 8 else []
+    # qualité ≠ performance : corrélation note QA / note de perf (info, pas une règle)
+    q = [(x["qa"], x["note"]) for x in rows if x.get("qa") is not None]
+    if len(q) >= 6:
+        mq, mn = st.mean(a for a, _ in q), st.mean(b for _, b in q)
+        cov = sum((a - mq) * (b - mn) for a, b in q)
+        den = math.sqrt(sum((a - mq) ** 2 for a, _ in q) * sum((b - mn) ** 2 for _, b in q)) or 1
+        out["correlation_qualite_perf"] = round(cov / den, 2)
     write_json(LEARN, out)
     return out
 
@@ -114,15 +203,139 @@ def learnings() -> dict:
     return read_json(LEARN, {})
 
 
-def best_theme(candidates: list[str]) -> str:
-    """Pour AUTO : 70 % exploitation du meilleur thème mesuré, 30 % exploration."""
-    import random
+def for_writer() -> dict:
+    """Ce que l'IA rédactrice doit savoir (court, pour ne pas gaspiller de contexte)."""
     L = learnings()
-    scores = defaultdict(list)
-    for plat in L.values():
-        for k, v in plat.get("meilleurs", {}).items():
-            if k.startswith("theme:") and k[6:] in candidates:
-                scores[k[6:]].append(v)
-    if scores and random.random() < 0.7:
-        return max(scores, key=lambda t: sum(scores[t]) / len(scores[t]))
-    return random.choice(candidates)
+    if not L.get("nb_videos"):
+        return {}
+    themes = {k: v["note"] for k, v in (L.get("theme") or {}).items() if v["fiable"]}
+    r = recipe()
+    return {"themes_qui_marchent": sorted(themes, key=lambda k: -themes[k])[:3],
+            "familles_de_sujets_gagnantes": r.get("sujets", []), "a_eviter": r.get("a_eviter", []),
+            "accroches_qui_ont_marche": L.get("accroches_top", [])[:4],
+            "accroches_qui_ont_echoue": L.get("accroches_flop", [])[:3],
+            "titres_qui_ont_marche": L.get("titres_top", [])[:3]}
+
+
+# ------------------------------------------------------------------ décisions
+def choose_theme(candidates: list[str], rng: random.Random | None = None) -> str:
+    """Tirage de Thompson sur la note moyenne de chaque thème (thème jamais testé = a priori neutre, incertain)."""
+    rng = rng or random.Random()
+    T = learnings().get("theme") or {}
+    expl = CFG.get("apprentissage", {}).get("exploration", 1.0)      # < 1 : on exploite davantage ce qui marche
+    best, best_v = None, -1e9
+    for t in candidates:
+        s = T.get(t, {"n": 0, "note": -0.05, "ecart": 0.45})          # jamais testé : un peu sous la moyenne, incertain
+        sd = expl * max(0.25, s["ecart"]) / math.sqrt(s["n"] + 1)
+        v = rng.gauss(s["note"], sd)
+        if v > best_v:
+            best, best_v = t, v
+    return best or rng.choice(candidates)
+
+
+def best_theme(candidates: list[str]) -> str:          # compatibilité
+    return choose_theme(candidates)
+
+
+# ------------------------------------------------------------------ étude des gagnantes (chaque jour)
+def study_winners(force: bool = False) -> str | None:
+    """Comme un monteur qui revoit ses vidéos du matin : on prend les vidéos des 7 derniers jours qui ont assez de
+    recul, on sépare le haut (25 % meilleures notes) et le bas (25 % moins bonnes), et l'IA en tire une RECETTE :
+    type d'accroche, look, rythme, durée, familles de sujets, ce qu'il faut éviter, et 8 idées de vidéos « comme
+    les gagnantes ». La recette est donnée au rédacteur et au choix du thème / du look jusqu'à la suivante.
+    Renvoie un résumé pour Telegram (None si rien de nouveau)."""
+    from .llm import ask
+    from datetime import timedelta
+    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=7)).isoformat()
+    rows = [x for x in _samples() if x["date"] >= cutoff]
+    old = read_json(RECETTE, {})
+    if len(rows) < CFG.get("apprentissage", {}).get("min_videos_etude", 6):
+        return None
+    sig = f"{len(rows)}-{max(x['date'] for x in rows)}"
+    if old.get("signature") == sig and not force:
+        return None
+    rows.sort(key=lambda x: -x["note"])
+    q = max(2, len(rows) // 4)
+    top, bottom = rows[:q], rows[-q:]
+    keep = ("plat", "theme", "look", "type_accroche", "accroche", "titre", "sujet", "duree", "rythme", "vues", "note")
+    fmt = lambda xs: [{k: x.get(k) for k in keep} for x in xs]   # noqa: E731
+    try:
+        rec = ask(f"""Tu es l'analyste d'une chaîne de vidéos courtes (YouTube Shorts, TikTok, Reels) et de vidéos longues.
+Voici les vidéos des 7 derniers jours, notées par rapport à la moyenne du compte (note > 0 = mieux que d'habitude).
+GAGNANTES : {json.dumps(fmt(top), ensure_ascii=False)}
+PERDANTES : {json.dumps(fmt(bottom), ensure_ascii=False)}
+Trouve ce que les gagnantes ont EN COMMUN et que les perdantes n'ont pas. Ne conclus que ce que les données
+montrent ; si c'est flou, dis-le. Pas de règle sur 1 seule vidéo.
+JSON : {{"ce_qui_marche":["liste concrète de 4 à 8 points observés chez les gagnantes (sujet, angle, accroche, durée, rythme, plateforme…), chacun avec la preuve (titres, vues)"],
+"accroche":"le type d'accroche qui marche + 2 exemples tirés des gagnantes","look":"format qui marche (studio, conversation, long…) ou « pas de différence nette »",
+"rythme":"ce qui marche en durée et en vitesse de montage","duree_plan_s":3.5,"duree_s":[35,50],
+"sujets":["familles de sujets à creuser (3 à 5)"],"a_eviter":["…"],
+"idees":[{{"theme":"un thème parmi {list(THEMES)}","sujet":"histoire vraie précise à raconter, dans la même veine que les gagnantes","pourquoi":"…"}}],
+"resume":"2 phrases pour le créateur"}} (8 idées)""", temperature=0.4, use_cache=False, timeout=180)
+    except Exception as e:
+        log.warning("Étude des gagnantes impossible : %s", e)
+        return None
+    rec.update(signature=sig, date=now(), nb=len(rows),
+               gagnantes=[x["titre"] or x["accroche"] for x in top][:6])
+    write_json(RECETTE, rec)
+    ideas = read_json(DATA / "idees.json", [])
+    ideas = [i for i in ideas if not i.get("fait")][-12:] + [dict(i, fait=False) for i in rec.get("idees", [])
+                                                             if isinstance(i, dict) and i.get("sujet")]
+    write_json(DATA / "idees.json", ideas[-20:])
+    top_txt = "\n".join(f"  {i + 1}. {x['titre'] or x['accroche']} ({x['plat']}, {x['vues']} vues, {x['look']})"
+                        for i, x in enumerate(top[:3]))
+    liste = "\n".join(f"  • {x}" for x in (rec.get("ce_qui_marche") or [])[:8])
+    return (f"🔎 Étude des gagnantes ({len(rows)} vidéos sur 7 jours)\nTop :\n{top_txt}\n"
+            f"Ce qui marche :\n{liste}\n"
+            f"Accroche : {rec.get('accroche', '?')}\nLook : {rec.get('look', '?')}\nRythme : {rec.get('rythme', '?')}\n"
+            f"→ {len(rec.get('idees', []))} nouvelles vidéos « comme les gagnantes » en file d'attente.\n{rec.get('resume', '')}")
+
+
+def recipe() -> dict:
+    """Recette en cours (si elle a moins de 10 jours)."""
+    r = read_json(RECETTE, {})
+    try:
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(r["date"])).days
+    except Exception:
+        return {}
+    return r if age <= 10 else {}
+
+
+def next_idea(theme: str | None = None) -> dict | None:
+    """Prochaine idée « comme les gagnantes » (pour ce thème si donné), marquée comme faite."""
+    ideas = read_json(DATA / "idees.json", [])
+    for i in ideas:
+        if not i.get("fait") and (theme is None or i.get("theme") == theme) and i.get("theme") in THEMES:
+            i["fait"] = True
+            write_json(DATA / "idees.json", ideas)
+            return i
+    return None
+
+
+def winner() -> str | None:
+    """Thème nettement au-dessus de la moyenne du compte (≥ 3 vidéos, note ≥ seuil) → créneau bonus."""
+    seuil = CFG.get("apprentissage", {}).get("seuil_gagnant", 0.35)
+    T = learnings().get("theme") or {}
+    ok = [(v["note"], t) for t, v in T.items() if v["fiable"] and v["note"] >= seuil and t in THEMES]
+    return max(ok)[1] if ok else None
+
+
+def report() -> str:
+    L = learn()
+    if not L.get("nb_videos"):
+        return "Pas encore de stats exploitables (il faut des vidéos publiées depuis plus de 48 h)."
+    lines = [f"📊 {L['nb_videos']} vidéos analysées (note relative à ton compte : 0 = ta moyenne)"]
+    for key, lab in (("theme", "Thèmes"), ("direction", "Styles"), ("format", "Formats"), ("duree", "Durées (s)")):
+        d = L.get(key) or {}
+        if d:
+            items = sorted(d.items(), key=lambda kv: -kv[1]["note"])
+            lines.append(f"{lab} : " + ", ".join(f"{k} {v['note']:+.2f} ({v['n']}{'' if v['fiable'] else ', peu de données'})"
+                                               for k, v in items[:6]))
+    w = winner()
+    lines.append(f"🏆 Thème gagnant : {w} → 1 vidéo bonus par jour sur ce thème." if w
+                 else "Pas encore de thème clairement gagnant (il faut ≥ 3 vidéos nettement au-dessus de ta moyenne).")
+    if L.get("accroches_top"):
+        lines.append("Accroches qui marchent : " + " | ".join(L["accroches_top"][:3]))
+    if "correlation_qualite_perf" in L:
+        lines.append(f"Lien note qualité ↔ vues : {L['correlation_qualite_perf']:+.2f}")
+    return "\n".join(lines)

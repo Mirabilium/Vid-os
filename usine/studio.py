@@ -13,9 +13,10 @@ import subprocess
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from .core import ROOT, log
+from .core import CFG, ROOT, log
 
 ENGINE = ROOT / "render3d" / "engine.html"
+CHAT = ROOT / "render3d" / "chat.html"          # format conversation (messagerie animée en 2D)
 CHROME_ARGS = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist",
                "--allow-file-access-from-files", "--disable-web-security"]
 
@@ -32,8 +33,9 @@ def _chrome() -> str | None:
     return None
 
 
-def build_plan(scenes: list[dict], seed: int) -> dict:
-    """Scènes calées sur la voix -> objets du plateau + plans de caméra."""
+def build_plan(scenes: list[dict], seed: int, direction: dict | None = None) -> dict:
+    """Scènes calées sur la voix -> objets du plateau + plans de caméra. direction = usine.direction (décor,
+    rythme des raccords) ; chaque plan garde son effet (« choc ») et chaque objet son fil rouge (« lien »)."""
     items, shots = {}, []
     for k, sc in enumerate(scenes):
         vid = sc.get("vid") or f"img{k}"
@@ -41,30 +43,34 @@ def build_plan(scenes: list[dict], seed: int) -> dict:
         if vid not in items:
             if kind in ("archive", "reconstitution") and sc.get("img"):
                 items[vid] = {"type": "photo", "src": Path(sc["img"]).resolve().as_uri(),
-                              "archive": kind == "archive", "legende": (sc.get("spec") or {}).get("legende", "")}
+                              "archive": kind == "archive", "legende": (sc.get("spec") or {}).get("legende", ""),
+                              "lien": (sc.get("spec") or {}).get("lien")}
             elif kind in ("document", "carte", "chiffre"):
                 items[vid] = {"type": kind, **(sc.get("spec") or {})}
             else:
                 continue
-        shots.append({"s": round(sc["s"], 3), "e": round(sc["e"], 3), "item": vid, "variant": sc.get("variant", 0)})
-    return {"items": items, "shots": shots, "seed": seed}
+        shots.append({"s": round(sc["s"], 3), "e": round(sc["e"], 3), "item": vid, "variant": sc.get("variant", 0),
+                      "fx": sc.get("effet") or ""})
+    d = direction or {}
+    return {"items": items, "shots": shots, "seed": seed, "decor": d.get("decor", "bureau"), "trans": d.get("trans", 0.6),
+            "motionBlur": CFG["video"].get("flou_mouvement", True)}
 
 
-def render_frames(plan: dict, duration: float, W: int, H: int, fps: int):
-    """Générateur d'images JPEG (bytes)."""
+def render_frames(plan: dict, duration: float, W: int, H: int, fps: int, page: Path | None = None):
+    """Générateur d'images JPEG (bytes). page = engine.html (plateau 3D) ou chat.html (conversation)."""
     from playwright.sync_api import sync_playwright
 
     n = int(round(duration * fps))
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=_chrome(), args=CHROME_ARGS)
+        page_path = page
         page = browser.new_page(viewport={"width": 400, "height": 400})
         page.on("console", lambda m: m.type == "error" and log.warning("studio3d: %s", m.text))
         page.on("pageerror", lambda e: log.warning("studio3d (page): %s", e))
-        page.goto(ENGINE.resolve().as_uri())
+        page.goto((page_path or ENGINE).resolve().as_uri())
         page.wait_for_function("typeof window.init === 'function'", timeout=60000)
         page.evaluate("cfg => window.init(cfg)", {**plan, "W": W, "H": H, "fps": fps})
-        log.info("Plateau 3D prêt : %d objets, %d plans, %d images à rendre", len(plan["items"]),
-                 len(plan["shots"]), n)
+        log.info("Rendu prêt (%s) : %d images à rendre", (page_path or ENGINE).stem, n)
         try:
             for i in range(n):
                 url = page.evaluate(f"window.frame({i / fps:.4f})")
@@ -83,8 +89,11 @@ def _render_job(job: dict) -> str:
     if out.exists() and out.stat().st_size > 1000:
         return str(out)                                   # déjà rendu (reprise après interruption)
     tmp = out.with_suffix(".part.mp4")
-    grade = GRADE.replace("alls=5", f"alls={job.get('grain', 5)}")
-    vf = f"scale={job.get('outW', W)}:{job.get('outH', H)}:flags=lanczos,{grade}"
+    grade = GRADE.replace("alls=5", f"alls={job.get('grain', 5)}").replace("PI/4.6", job.get("vignette", "PI/4.6"))
+    if job.get("grade"):
+        grade = f"{job['grade']},{grade}"
+    cine = f"{job['cine']},format=yuv420p," if job.get("cine") else ""
+    vf = f"scale={job.get('outW', W)}:{job.get('outH', H)}:flags=lanczos,{cine}{grade}"
     if job.get("ass"):
         vf += f",ass={Path(job['ass']).as_posix()}:fontsdir={(ROOT / 'assets' / 'fonts').as_posix()}"
     if job.get("fade_in"):

@@ -17,6 +17,9 @@ STYLES = {
     #        police, taille, couleur mot actif (BGR), contour, ombre, y (centre), car./ligne
     "punchy": ("Archivo Black", 92, "&H0000E5FF", 9, 0, 1290, 14),
     "clean": ("Archivo Black", 84, "&H00C8B4FF", 7, 3, 1290, 15),
+    # série documentaire : sans-serif fine, pas de couleur criarde ; le mot prononcé s'éclaire, les autres
+    # restent légèrement voilés ; ombre douce au lieu d'un gros contour
+    "cinema": ("Inter SemiBold", 76, "&H00FFFFFF", 3, 2, 1290, 18),
 }
 SUB_Y_FULLSCREEN = 1390   # position si pas d'image (animation plein écran)
 SUB_Y_PHOTO = 1235        # rendu plein écran photo : sous le centre, au-dessus de l'interface des applis
@@ -146,6 +149,7 @@ def _overlays(scenes, W: int, H: int) -> list[str]:
 def build_ass(words, hook: str, style: str, W: int, H: int, path: Path, with_images: bool = True,
               layout: str = "split", scenes=None):
     font, size, hl, outline, shadow, y, max_chars = STYLES[style]
+    cine = style == "cinema"
     if layout == "photo":
         y = SUB_Y_PHOTO
     elif not with_images:
@@ -159,17 +163,31 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,{outline},{shadow},5,60,60,0,1
+Style: Sub,{font},{size},&H00FFFFFF,&H00FFFFFF,{"&H50000000" if cine else "&H00000000"},{"&H78000000" if cine else "&H64000000"},0,0,0,0,100,100,1,0,1,{outline},{shadow},5,60,60,0,1
 Style: Label,Archivo Black,34,&H00FFFFFF,&H00FFFFFF,&H8C000000,&H00000000,0,0,0,0,100,100,2,0,3,12,0,7,0,0,0,1
 Style: Credit,DejaVu Sans,23,&H30FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0,0,0,1
-Style: Lieu,Anton,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,4,0,1,0,0,0,1
+Style: Lieu,{"Inter SemiBold" if cine else "Anton"},{44 if cine else 74},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,{8 if cine else 3},0,1,{0 if cine else 4},{2 if cine else 0},1,0,0,0,1
 Style: Hook,Anton,{215 if layout == "photo" else 138},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,12,7,5,60,60,0,1
+Style: HookCine,Cormorant Garamond SemiBold,{158 if layout == "photo" else 112},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,5,70,70,0,1
+Style: Voile,Inter SemiBold,10,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = []
-    if hook:
+    if hook and cine:
+        # carton-titre de série : l'image s'assombrit, le titre serif apparaît et ses lettres se resserrent lentement
+        hook_txt = _wrap_hook(_esc(hook[:1].upper() + hook[1:]), 12 if layout == "photo" else 16)
+        hy = HOOK_Y_PHOTO if layout == "photo" else (PANEL_H // 2 if with_images else int(H * 0.40))
+        lines.append(f"Dialogue: 1,{_ass_time(0)},{_ass_time(2.5)},Voile,,0,0,0,,"
+                     f"{{\\an7\\pos(0,0)\\alpha&H60&\\fad(0,400)\\p1}}m 0 0 l {W} 0 {W} {H} 0 {H}{{\\p0}}")
+        lines.append(f"Dialogue: 2,{_ass_time(0.05)},{_ass_time(2.5)},HookCine,,0,0,0,,"
+                     f"{{\\an5\\pos({W//2},{hy})\\fad(260,380)\\blur0.6\\fsp16\\t(0,2400,\\fsp4)}}{hook_txt}")
+        lines.append(f"Dialogue: 2,{_ass_time(0.35)},{_ass_time(2.5)},Voile,,0,0,0,,"   # filet ambre sous le titre
+                     f"{{\\an7\\pos({W//2 - 90},{hy + (hook_txt.count(chr(92) + 'N') + 1) * (82 if layout == 'photo' else 60) + 24})"
+                     f"\\c{AMBER}\\alpha&H20&\\fad(300,380)"
+                     f"\\p1}}m 0 0 l 180 0 180 4 0 4{{\\p0}}")
+    elif hook:
         hook_txt = _wrap_hook(_esc(hook.upper()), 10 if layout == "photo" else 13)
         hy = HOOK_Y_PHOTO if layout == "photo" else (PANEL_H // 2 if with_images else int(H * 0.40))
         # énorme, plein centre, 2,3 s : "pop" à l'entrée puis légère respiration
@@ -186,12 +204,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             parts = []
             for k, x in enumerate(ch):
                 t = _esc(x["w"])
-                parts.append(f"{{\\c{hl}}}{t}{{\\c&H00FFFFFF}}" if k == wi else t)
+                if cine:                               # mot prononcé net, les autres voilés
+                    parts.append(f"{{\\alpha&H00&}}{t}" if k <= wi else f"{{\\alpha&H66&}}{t}")
+                else:
+                    parts.append(f"{{\\c{hl}}}{t}{{\\c&H00FFFFFF}}" if k == wi else t)
             l1, l2 = _two_lines([x["w"] for x in ch], max_chars)
             txt = " ".join(parts[i] for i in l1)
             if l2:
                 txt += "\\N" + " ".join(parts[i] for i in l2)
-            pop = "\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)" if wi == 0 else ""
+            pop = ("\\fad(90,0)" if cine else "\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)") if wi == 0 else ""
+            if cine:                                   # halo sombre doux : lisible même sur un document blanc
+                pop += "\\blur3"
             lines.append(f"Dialogue: 1,{_ass_time(s)},{_ass_time(e)},Sub,,0,0,0,,"
                          f"{{\\an5\\pos({W//2},{y}){pop}}}{txt}")
     lines += _overlays(scenes, W, H)
@@ -210,12 +233,12 @@ def first_appearances(scenes) -> list[float]:
     return out
 
 
-def _generated_music(duration: float, work: Path, seed: int):
+def _generated_music(duration: float, work: Path, seed: int, mood: str | None = None):
     if not CFG["video"].get("musique_generee", True):
         return None
     try:
         from .music import for_theme
-        return for_theme(work.name.split("-")[-1].upper(), duration + 1, work, seed % 7)
+        return for_theme(work.name.split("-")[-1].upper(), duration + 1, work, seed % 7, mood=mood)
     except Exception as e:   # la musique est un plus : jamais bloquante
         log.warning("Musique générée indisponible : %s", e)
         return None
@@ -227,9 +250,10 @@ def pick_music():
 
 
 def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, seed: int,
-                 scenes: list[dict] | None = None) -> dict:
-    """scenes = [{'s': début, 'e': fin, 'img': chemin|None}] calées sur la voix."""
+                 scenes: list[dict] | None = None, direction: dict | None = None) -> dict:
+    """scenes = [{'s': début, 'e': fin, 'img': chemin|None}] calées sur la voix. direction = usine.direction."""
     vc = CFG["video"]
+    dr = direction or {}
     W, H, fps = vc["largeur"], vc["hauteur"], vc["fps"]
     duration = round(voice["duration"] + 1.2, 2)
     work = out.parent
@@ -244,11 +268,14 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split",
               scenes=scenes if photo else None)
     sfx = work / f"{out.stem}.sfx.wav"
-    music = pick_music() or _generated_music(duration, work, seed)
+    music = pick_music() or _generated_music(duration, work, seed, dr.get("musique"))
 
     if use_studio:   # images JPEG du plateau 3D
         vin = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-"]
-        grade = ",noise=alls=5:allf=t,vignette=angle=PI/4.6"     # grain pellicule + vignette légère
+        from .direction import cine_filter
+        grade = (f",{cine_filter(dr.get('nom', 'documentaire'), W, H)},format=yuv420p"     # look cinéma (halo, étalonnage)
+                 + (f",{dr['grade']}" if dr.get("grade") else "")
+                 + f",noise=alls={dr.get('grain', 5)}:allf=t,vignette=angle={dr.get('vignette', 'PI/4.6')}")
     else:
         vin = ["-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
         grade = ""
@@ -260,7 +287,7 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
           f"[2:a]aresample=44100,volume={vc['volume_sfx_db']}dB[sf];"
           f"[sf][vsc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350[sfd];")
     if music:
-        fa += (f"[3:a]aresample=44100,volume={vc['volume_musique_db']}dB,atrim=0:{duration}[mu0];"
+        fa += (f"[3:a]aresample=44100,volume={vc['volume_musique_db']}dB,atrim=0:{duration}{duck_expr(duck_windows(scenes))}[mu0];"
                f"[mu0][vsm]sidechaincompress=threshold=0.02:ratio=4:attack=40:release=600[mu];"
                f"[vo][sfd][mu]amix=inputs=3:duration=first:normalize=0")
     else:
@@ -273,8 +300,10 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name, "studio 3D" if use_studio else sim,
              duration, n_img)
     if use_studio:
-        gen = studio.render_frames(studio.build_plan(scenes, seed), duration, W, H, fps)
-        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed, drops=first_appearances(scenes))
+        gen = studio.render_frames(studio.build_plan(scenes, seed, dr), duration, W, H, fps)
+        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed, drops=first_appearances(scenes),
+                     style=dr.get("sfx", "papier"), chocs=[sc["s"] for sc in scenes if sc.get("effet") == "choc"],
+                     whoosh_gain=0.55 if dr.get("sfx") == "horreur" else 1.0)
     elif photo:
         gen = render_fullscreen(duration, W, H, fps, scenes, work)
         synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
@@ -322,8 +351,72 @@ def paper_drop(rng, sr: int = 44100):
     return (y / (np.abs(y).max() or 1)).astype(np.float32)
 
 
+def _stinger(rng, sr, style):
+    """Coup de théâtre (synthèse) : horreur = grappe dissonante + souffle inversé avant ; enquête = impact sourd ;
+    fun facts = « pop » brillant qui monte."""
+    import numpy as np
+    if style == "horreur":
+        L = int(2.6 * sr); t = np.arange(L) / sr
+        hit = sum(np.sin(2 * np.pi * f * t + rng.uniform(0, 6)) for f in (61.7, 65.4, 92.5, 138.6, 196.0, 277.2))
+        hit = hit * np.exp(-t * 1.4) * np.clip(t / 0.006, 0, 1)
+        hit += rng.standard_normal(L) * np.exp(-t * 18) * 0.8
+        pre = int(1.1 * sr); tr = np.arange(pre) / sr                       # souffle inversé qui monte vers le choc
+        rise = rng.standard_normal(pre) * (tr / tr[-1]) ** 3
+        return np.concatenate([rise * 0.5, hit / 3.2]).astype(np.float32), pre / sr
+    if style == "pop":
+        L = int(0.5 * sr); t = np.arange(L) / sr
+        y = np.sin(2 * np.pi * (520 + 900 * np.clip(t / 0.12, 0, 1)) * t) * np.exp(-t * 9)
+        return (y * 0.8).astype(np.float32), 0.0
+    L = int(1.4 * sr); t = np.arange(L) / sr                                # enquête / documentaire : impact grave
+    y = np.sin(2 * np.pi * (46 + 50 * np.exp(-t * 14)) * t) * np.exp(-t * 3.2)
+    y += rng.standard_normal(L) * np.exp(-t * 40) * 0.25
+    return y.astype(np.float32), 0.0
+
+
+def _pin_click(rng, sr):
+    import numpy as np
+    L = int(0.06 * sr); t = np.arange(L) / sr
+    return (rng.standard_normal(L) * np.exp(-t * 220) + np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 120) * 0.4).astype(np.float32)
+
+
+def _pop(rng, sr):
+    import numpy as np
+    L = int(0.12 * sr); t = np.arange(L) / sr
+    return (np.sin(2 * np.pi * (900 - 2600 * t) * t) * np.exp(-t * 38)).astype(np.float32)
+
+
+def _thread_zip(rng, sr):
+    """Fil tendu : frottement qui monte (le fil rouge se tend entre deux punaises)."""
+    import numpy as np
+    from scipy.signal import butter, sosfilt
+    L = int(0.7 * sr); t = np.arange(L) / sr
+    y = sosfilt(butter(2, [1800, 6500], btype="band", fs=sr, output="sos"), rng.standard_normal(L))
+    return (y * np.sin(np.pi * t / t[-1]) ** 2 * (0.4 + 0.6 * t / t[-1]) * 0.5).astype(np.float32)
+
+
+def duck_windows(scenes) -> list[tuple[float, float]]:
+    """Fenêtres où la musique se coupe presque : la phrase « silence » jusqu'au choc qui suit, et 0,6 s avant
+    chaque choc. Le silence avant la révélation, c'est ce qui la fait tomber."""
+    out = []
+    sc = list(scenes or [])
+    for i, x in enumerate(sc):
+        if x.get("effet") == "silence":
+            nxt = next((y for y in sc[i + 1:] if y.get("effet") == "choc"), None)
+            out.append((x["s"] + 0.2, (nxt["s"] + 0.15) if nxt else x["e"]))
+        elif x.get("effet") == "choc":
+            out.append((max(0.0, x["s"] - 0.6), x["s"] + 0.15))
+    return out
+
+
+def duck_expr(windows) -> str:
+    if not windows:
+        return ""
+    cond = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in windows)
+    return f",volume='if({cond},0.1,1)':eval=frame"
+
+
 def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 0, drops=(), impact: bool = True,
-                 whoosh_gain: float = 1.0):
+                 whoosh_gain: float = 1.0, style: str = "papier", chocs=()):
     """Souffle discret à chaque coupe + bruit de papier quand un objet tombe sur le bureau + impact grave au début
     (synthèse maison, aucun droit). Les souffles sont mis en cache (calcul lent en Python pur)."""
     import wave
@@ -336,7 +429,7 @@ def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 
     for k, t in enumerate(cuts):
         noise = rng.standard_normal(L).astype(np.float32)
         # bruit filtré dont la "couleur" monte puis redescend (passe-bas glissant simple)
-        cutoff = 0.04 + 0.22 * np.sin(np.pi * tt / tt[-1]) ** 2
+        cutoff = (0.04 + 0.22 * np.sin(np.pi * tt / tt[-1]) ** 2) * (0.45 if style == "horreur" else 1.0)
         y = np.zeros(L, np.float32)
         acc = 0.0
         for i in range(L):
@@ -346,13 +439,35 @@ def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 
         s = max(0, int((t - 0.22) * sr))          # le souffle culmine sur la coupe
         e = min(len(out), s + L)
         out[s:e] += (y * env * (0.9 if k % 2 else 0.75) * whoosh_gain)[: e - s]
-    for t in drops:                               # l'objet touche le bureau ~0,38 s après son apparition
+    def put(sig, t, g=1.0):
+        s0 = int(max(0.0, t) * sr)
+        e0 = min(len(out), s0 + len(sig))
+        if e0 > s0:
+            out[s0:e0] += sig[: e0 - s0] * g
+    for k, t in enumerate(drops):                 # l'objet touche le bureau ~0,38 s après son apparition
+        if style == "pop":
+            put(_pop(rng, sr), t + 0.30, 0.9)
+            continue
         d = paper_drop(rng, sr) * (0.8 + 0.3 * rng.random())
-        s = int(max(0.0, t + 0.30) * sr)
-        e = min(len(out), s + len(d))
-        if e > s:
-            out[s:e] += d[: e - s] * 0.9
-    if impact:                                    # impact d'ouverture (accompagne l'accroche)
+        put(d, t + 0.30, 0.45 if style == "horreur" else 0.9)
+        if style == "enquete":                    # punaise enfoncée, puis le fil rouge qui se tend
+            put(_pin_click(rng, sr), t + 0.62, 0.8)
+            if k > 0:
+                put(_thread_zip(rng, sr), t + 0.75, 0.6)
+    for t in chocs:
+        y, lead = _stinger(rng, sr, style)
+        put(y, t - lead, 1.6)
+    if impact and style != "pop":                 # « braaam » de bande-annonce sous le carton-titre
+        from scipy.signal import butter, sosfilt
+        Li = int(2.6 * sr)
+        ti = np.arange(Li) / sr
+        base = 41.2 if style == "horreur" else 55.0
+        saw = sum(((ti * f * d) % 1.0 - 0.5) for f in (base, base * 1.5, base * 2) for d in (0.997, 1.0, 1.004))
+        env = np.clip(ti / 0.05, 0, 1) * np.exp(-ti * 1.15)
+        braam = sosfilt(butter(2, 420 if style == "horreur" else 650, fs=sr, output="sos"), saw * env)
+        sub = np.sin(2 * np.pi * (base * 0.75 + 30 * np.exp(-ti * 10)) * ti) * np.exp(-ti * 2.2)
+        out[:Li] += (0.55 * braam / (np.max(np.abs(braam)) or 1) + 0.9 * sub).astype(np.float32)
+    elif impact:                                  # impact d'ouverture (accompagne l'accroche)
         Li = int(0.6 * sr)
         ti = np.arange(Li) / sr
         boom = np.sin(2 * np.pi * (55 + 40 * np.exp(-ti * 18)) * ti) * np.exp(-ti * 6)

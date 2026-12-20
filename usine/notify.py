@@ -63,9 +63,21 @@ def report(run):
             lines.append(f"   rejetée {r}")
         if im.get("probleme"):
             lines.append(f"   ⚠️ {im['probleme']}")
+    manual = []
     for plat, v in d.get("videos", {}).items():
         q = v.get("qa", {})
-        status = v.get("post_url") or v.get("publish_error") or q.get("decision")
+        st = v.get("statut")
+        if v.get("post_url"):
+            status = v["post_url"]
+        elif st == "programmée":
+            status = f"programmée ({v.get('programmee_pour', '?')})"
+        elif st == "en cours":
+            status = "envoyée, en traitement (le lien arrivera ici)"
+        elif st == "kit manuel":
+            status = "compte non connecté → kit à poster ci-dessous"
+            manual.append((plat, v))
+        else:
+            status = v.get("publish_error") or q.get("decision")
         lines.append(f"• {plat} : {q.get('score', '?')}/100 → {status}")
         if q.get("eliminatoire"):
             lines.append(f"   bloquant : {', '.join(q['eliminatoire'])}")
@@ -73,5 +85,14 @@ def report(run):
         lines.append(f"Erreur : {d['errors'][-1]['msg']}")
     send("\n".join(lines))
     if d.get("test"):
+        sent = set()
         for plat, v in d.get("videos", {}).items():
+            if v["path"] in sent:                      # conversation : une même vidéo pour les 3 plateformes
+                continue
+            sent.add(v["path"])
             send_video(v["path"], f"TEST {plat} — {v.get('qa', {}).get('score', '?')}/100")
+    for plat, v in manual:                         # kit prêt à poster : vidéo + texte à copier
+        m = v.get("meta", {})
+        send_video(v["path"], f"À poster sur {plat}")
+        send(f"📋 {plat} — à copier\n\n{m.get('titre', '')}\n\n{m.get('description', '')}\n\n"
+             f"{' '.join(m.get('hashtags') or [])}")

@@ -23,6 +23,11 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 log = logging.getLogger("usine")
 
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+# TikTok Creator Rewards (≥ 10 000 abonnés, ≥ 100 000 vues / 30 j) ne paie que les vidéos d'au moins 1 minute :
+# une fois le compte éligible, `plateformes.tiktok.remuneration: true` fait passer les versions TikTok au-delà de 60 s.
+_tt = (CFG.get("plateformes") or {}).get("tiktok") or {}
+if _tt.get("remuneration") and _tt.get("duree_remuneration_s"):
+    _tt["duree_cible_s"] = _tt["duree_remuneration_s"]
 THEMES = yaml.safe_load((ROOT / "themes.yaml").read_text(encoding="utf-8"))
 
 
@@ -70,7 +75,8 @@ class Run:
     def new(cls, keyword: str, test: bool) -> "Run":
         rid = dt.datetime.now().strftime("%Y%m%d-%H%M%S") + "-" + slug(keyword)
         r = cls({"id": rid, "keyword": keyword, "test": test, "created": now(),
-                 "status": "running", "step": "start", "videos": {}, "errors": [], "llm_calls": 0})
+                 "status": "running", "step": "start", "videos": {}, "errors": [], "llm_calls": 0,
+                 "gh_run_id": os.environ.get("GITHUB_RUN_ID")})
         r.save()
         return r
 

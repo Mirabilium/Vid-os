@@ -7,18 +7,49 @@ from __future__ import annotations
 
 import json
 
-from . import sources
+from . import direction, scriptlint, sources
 from .core import CFG, THEMES, fingerprint, log, recent_titles, used_topics
 from .llm import ask
 
 WPS = 2.75  # mots prononcés par seconde (voix FR edge-tts légèrement accélérée)
 
 STYLE_GUIDE = """Règles d'écriture (obligatoires) :
-- C'est un DOCUMENTAIRE court : une histoire vraie racontée comme un thriller, pas une liste de "fun facts".
+- C'est un DOCUMENTAIRE court : une histoire vraie racontée comme un thriller, pas une liste de faits en vrac.
 - Structure : 1) accroche = le moment le plus fort ou la question que pose l'histoire (jamais "Saviez-vous que")
   2) le contexte en une phrase (date + lieu + qui) 3) la montée (les faits, dans l'ordre, concrets)
   4) le retournement 5) une chute qui laisse une image en tête ou une vraie question.
-- Français oral, phrases courtes, tutoiement, zéro remplissage, zéro superlatif creux ("incroyable", "fou").
+- BOUCLE OUVERTE : l'accroche pose une question (dite ou implicite) dont la réponse n'arrive qu'à la fin.
+  Le spectateur reste pour la réponse : ne la donne jamais avant le dernier quart.
+- RELANCES : toutes les 6 à 8 secondes, une information nouvelle ou un mini-retournement (« sauf que… »,
+  un chiffre, un détail qui cloche). Jamais deux phrases de contexte d'affilée. Chaque phrase doit donner envie
+  d'entendre la suivante ; une phrase qu'on peut enlever sans rien perdre doit être enlevée.
+- LE DÉTAIL PLUTÔT QUE L'ADJECTIF : un chiffre, un objet, un geste, un son précis tirés des faits valent mieux
+  que « terrible » ou « mystérieux ». Montre, ne qualifie pas.
+ÉCRITURE DE SÉRIE DOCUMENTAIRE (le niveau visé : un épisode de série Netflix condensé) :
+- Cold open : on ouvre AU PRÉSENT sur le moment le plus fort, sans contexte (« La porte est fermée de l'intérieur. »).
+  Puis retour en arrière daté (« Trois semaines plus tôt, … ») : le spectateur sait où l'histoire va, il veut savoir comment.
+- Le titre à l'écran ("accroche_ecran") est un TITRE D'ÉPISODE : 2 à 5 mots, mystérieux, élégant, jamais un résumé
+  (« Le dernier passager », « Ce que la neige cachait »).
+- Phrases d'images : chaque phrase doit pouvoir être filmée (un lieu, un objet, un geste). Un rythme de monteur :
+  phrases courtes pendant la tension, une phrase plus longue pour respirer.
+- Épilogue : une dernière phrase qui résonne (ce que l'histoire dit des gens, un détail qui change tout), pas un résumé.
+STORYTELLING (ce qui fait qu'une histoire se suit avec plaisir et se comprend du premier coup) :
+- UN héros, présenté par une étiquette qui donne envie : « Elmer McCurdy, un braqueur tellement raté que… ».
+  2 à 3 personnages nommés maximum ; chaque nom est présenté AVANT d'être utilisé ; ensuite on garde le même nom.
+- Ce que le héros VEUT, ce qui l'en empêche, ce qu'il risque : sans enjeu, pas d'histoire.
+- Enchaînement par cause et conséquence (« mais », « alors », « sauf que », « du coup »), jamais « et puis… et
+  puis… » : chaque fait découle du précédent ou le contredit.
+- Repères clairs : où on est, quand on est (« trois jours plus tard », « au même moment, à Paris… »), qui parle.
+  Une idée par phrase. Un nombre difficile → une comparaison concrète (« la taille de deux terrains de foot »),
+  seulement si elle est exacte.
+- Planter puis récolter : un détail glissé au début revient à la fin et prend tout son sens.
+- FUN FACTS : 1 ou 2 anecdotes surprenantes tirées des faits vérifiés (« petit détail : … »), placées comme une
+  respiration au milieu de la montée, jamais au moment du retournement. Elles relancent l'attention et donnent
+  envie de partager la vidéo.
+- Le spectateur doit pouvoir résumer l'histoire en une phrase à la fin. S'il faut réfléchir pour suivre, simplifie.
+- Français ORAL : comme on raconte à un pote, phrases de 4 à 18 mots, rythme qui alterne court et plus long,
+  tutoiement partout, verbes au présent de narration, zéro remplissage, zéro superlatif creux
+  ("incroyable", "fou", "fascinant"), zéro formule de youtubeur ("dans cette vidéo", "sans plus attendre").
 - UNIQUEMENT les faits vérifiés fournis. Pas de chiffre, de date, de nom ou de détail qui n'y figure pas.
   Si un point est débattu, dis-le ("selon les témoins", "on pense que"). Jamais d'hypothèse présentée comme un fait.
 - Citations : seulement celles de la liste "citations vérifiées", mot pour mot, avec qui l'a dite.
@@ -56,9 +87,39 @@ dossiers) où la caméra glisse d'un élément à l'autre, plus des passages 2D 
   "TÉMOIGNAGE RECONSTITUÉ · voix de synthèse".
 - La 1re scène montre l'élément le plus frappant (elle porte l'accroche)."""
 
-HOOK_GUIDE = """Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION
-(affirmation choc, contradiction, mystère) — jamais un titre descriptif. Elle doit être vraie.
-Bon : "Personne n'est revenu", "Il avait tout prévu", "Le bateau était vide". Mauvais : "L'histoire du Titanic"."""
+HOOK_GUIDE = """ACCROCHE = 80 % du résultat d'un short. Avant d'écrire chaque version, imagine 3 premières phrases
+différentes (une contradiction, un moment figé au pire instant, une question impossible), garde la plus forte et
+mets les 3 dans "accroches_testees" (la retenue en premier).
+- 1re phrase (scène 1) : 6 à 12 mots, compréhensible sans contexte, tension immédiate, VRAIE.
+  Bon : « Cet homme a voyagé soixante ans après sa mort. » Mauvais : « En 1911, dans l'Oklahoma, un homme… »
+- Accroche écran ("accroche_ecran", affichée en énorme 2 s) : 2 à 5 mots qui créent une TENSION (affirmation choc,
+  contradiction, mystère), complémentaire de la 1re phrase (pas la même chose répétée). Jamais un titre descriptif.
+  Bon : "Personne n'est revenu", "Il avait tout prévu", "Le bateau était vide". Mauvais : "L'histoire du Titanic".
+  Il s'affiche comme un carton-titre de série (serif élégant) : en histoire, horreur et enquête, préfère un titre
+  d'épisode mystérieux ; en fun facts, l'affirmation choc."""
+
+META_GUIDE = """Textes de publication (le titre et la légende décident du clic et de la recherche) :
+- youtube "titre" : ≤ 60 caractères, curiosité + mot-clé que les gens tapent (nom propre, lieu, objet), vrai.
+  Pas de MAJUSCULES partout, pas d'emoji, pas de « (incroyable) ».
+- tiktok "description" : 1re ligne = phrase-mystère avec le mot-clé principal (TikTok est un moteur de recherche),
+  puis une question qui appelle un avis en commentaire.
+- instagram "description" : 1re ligne qui donne envie d'ouvrir, 2 à 3 lignes qui prolongent l'histoire,
+  puis une invitation naturelle à sauvegarder ou envoyer à quelqu'un.
+- hashtags : 3 à 5 précis (sujet, lieu, époque, thème), jamais #fyp #viral #pourtoi."""
+
+
+def recipe_guide() -> str:
+    """Recette tirée des vidéos gagnantes du compte (stats.study_winners) : appliquée sans la recopier."""
+    from .stats import recipe
+    r = recipe()
+    if not r:
+        return ""
+    parts = [f"- {x}" for x in (r.get("ce_qui_marche") or [])[:8]] + [
+             f"- Accroche : {r.get('accroche')}" if r.get("accroche") else "",
+             f"- Rythme : {r.get('rythme')}" if r.get("rythme") else "",
+             f"- À éviter : {', '.join(r.get('a_eviter') or [])}" if r.get("a_eviter") else ""]
+    body = "\n".join(p for p in parts if p)
+    return f"CE QUI MARCHE SUR NOS COMPTES (étude des vidéos gagnantes, à appliquer sans recopier) :\n{body}" if body else ""
 
 
 def plan_concepts(keyword: str, trends: dict, learnings: dict, run) -> list[dict]:
@@ -70,18 +131,22 @@ Signaux de tendance réels du jour (peuvent inspirer un angle, à ignorer s'ils 
 jamais d'actualité politique, de drame récent ou de personne privée) :
 {json.dumps(trends, ensure_ascii=False)[:3000]}
 
-Ce qui marche le mieux sur NOS comptes (à exploiter si pertinent) :
+Ce qui marche (et ce qui a échoué) sur NOS comptes, mesuré sur les vues et l'engagement — inspire-toi des
+mécanismes (type d'accroche, angle), ne recopie jamais :
 {json.dumps(learnings, ensure_ascii=False)[:1200]}
 
 Sujets déjà publiés (à NE PAS refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
+{f"SUJET IMPOSÉ (idée tirée des vidéos gagnantes) : {run.d['idee']['sujet']} — {run.d['idee'].get('pourquoi', '')}. Le 1er concept doit être celui-ci s'il est vérifiable." if run and run.d.get('idee') else ""}
 
 Propose 6 HISTOIRES VRAIES, documentées par un article Wikipédia détaillé (personnages, lieu, date, événements),
 avec un retournement réel. Peu connues du grand public francophone, mais vérifiables. Pas de légende urbaine
 présentée comme vraie, pas d'affaire criminelle non résolue où un innocent pourrait être accusé, pas de
 personne vivante non publique.
 "recherche_wikipedia" = 1 à 2 intitulés probables d'articles (fr ou en), ex. "Mary Celeste".
+Test décisif : écris la 1re phrase de la vidéo (6 à 12 mots, vraie, compréhensible sans contexte). Si elle ne donne
+pas immédiatement envie de connaître la suite, l'histoire ne vaut pas un short : note-la bas.
 Réponds en JSON : {{"concepts":[{{"titre":"...","histoire":"résumé en 2 phrases","recherche_wikipedia":["..."],
-"pourquoi_ca_accroche":"...","potentiel_viral":0-10,"certitude_fait":0-10}}]}}"""
+"premiere_phrase":"...","pourquoi_ca_accroche":"...","potentiel_viral":0-10,"certitude_fait":0-10}}]}}"""
     data = ask(prompt, run=run)
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if fingerprint(c["titre"]) not in used]
@@ -112,11 +177,18 @@ Ta mission : extraire l'histoire vraie TELLE QU'ELLE EST ÉCRITE dans ces articl
   français si besoin). [] s'il n'y en a pas. N'invente rien.
 - nuances : ce qui est débattu, incertain ou légendaire, à ne surtout pas affirmer.
 - archives : 3 à 6 recherches Wikimedia Commons (anglais) pour trouver de vraies images du sujet.
+- anecdotes : 2 à 4 détails surprenants, drôles ou étranges, liés à l'histoire mais à côté de l'intrigue
+  (« fun facts »), écrits dans les articles. [] s'il n'y en a pas.
+- personnages : les 1 à 3 personnes clés, chacune avec une étiquette courte et vraie (« braqueur raté »).
 JSON : {{"verdict":"…","titre_histoire":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],
+"anecdotes":[{{"fait":"…","source":"A1"}}],"personnages":[{{"nom":"…","etiquette":"…"}}],
 "citations":[{{"texte":"…","auteur":"…","source":"A1"}}],"nuances":"…","archives":["…"]}}"""
     data = ask(prompt, run=run, temperature=0.1)
     facts = data.get("faits_verifies") or []
     data["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) else str(f) for f in facts]
+    anec = [f"{a['fait']} [{a.get('source', '')}]" if isinstance(a, dict) else str(a) for a in data.get("anecdotes") or []]
+    data["anecdotes"] = anec
+    data["faits_verifies"] += [f"(anecdote) {a}" for a in anec]     # le juge les accepte comme sourcées
     data["sources"] = [{"titre": a["titre"], "url": a["url"]} for a in arts]
     data["articles_images"] = [a["image"] for a in arts if a.get("image")]
     data.setdefault("citations", [])
@@ -134,25 +206,34 @@ def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) 
     prompt = f"""Écris 3 versions DIFFÉRENTES d'un mini-documentaire vertical sur : {facts.get('titre_histoire') or concept['titre']}.
 Faits vérifiés (seule matière autorisée, [Ax] = source) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}
 Citations vérifiées (les seules autorisées) : {json.dumps(facts.get('citations', []), ensure_ascii=False)}
+Personnages (étiquettes vraies) : {json.dumps(facts.get('personnages', []), ensure_ascii=False)}
+Fun facts vérifiés à placer (1 ou 2 par version) : {json.dumps(facts.get('anecdotes', []), ensure_ascii=False)}
 À ne pas affirmer : {facts.get('nuances', '')}
 Pistes d'archives trouvées : {json.dumps(facts.get('archives', []), ensure_ascii=False)}
 Source principale : {src[0]['titre'] if src else 'Wikipédia'}
+Piste d'accroche du rédacteur en chef (à battre, pas à recopier ; à jeter si elle contredit les faits) : {concept.get('premiere_phrase', '')}
 {STYLE_GUIDE}
+{direction.writing_guide(run.d.get("keyword") if run else None)}
+{recipe_guide()}
 {VISUAL_GUIDE}
 {HOOK_GUIDE}
+{META_GUIDE}
 {fix}
 - youtube : récit le plus complet et construit, qui donne envie d'aller jusqu'au bout ; {words(p['youtube']['duree_cible_s'])}.
+  La dernière phrase peut faire écho à la première pour qu'on relance la vidéo sans s'en rendre compte (boucle).
 - tiktok : on ouvre sur le moment le plus fort, rythme rapide, ton complice ; {words(p['tiktok']['duree_cible_s'])}.
+  Fin sur une question qui divise ou un détail qui fait réagir (les commentaires font la portée sur TikTok).
 - instagram : la version la plus courte et la plus élégante, à sauvegarder ; {words(p['instagram']['duree_cible_s'])}.
+  Phrases plus posées, une image finale forte : on doit avoir envie de l'envoyer à quelqu'un.
 Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
 JSON attendu ("visuels" : entre 8 et {max_vis}, partagés par les 3 versions) :
 {{"visuels":{{"v1":{{"type":"archive","recherche":"english keywords","legende":"Lieu, année","montre":"…"}},
              "v2":{{"type":"carte","lieu":"Ville, Pays","lat":0.0,"lon":0.0,"vers":{{"lieu":"…","lat":0.0,"lon":0.0}}}},
-             "v3":{{"type":"document","entete":"…","titre":"…","texte":"…","date":"…"}},
+             "v3":{{"type":"document","entete":"…","titre":"…","texte":"…","date":"…","lien":"v1"}},
              "v4":{{"type":"chiffre","valeur":"…","legende":"…"}},
              "v5":{{"type":"reconstitution","prompt":"english prompt of a 3D diorama of the moment","montre":"…"}}}},
-"youtube":{{"accroche_ecran":"2 à 5 mots","scenes":[{{"texte":"1re phrase","visuel":"v1","incrustation":"","temoignage":false}}],
+"youtube":{{"type_accroche":"question|contradiction|chiffre|moment_fige|mystere|defi","accroches_testees":["1re phrase retenue","variante 2","variante 3"],"accroche_ecran":"2 à 5 mots","scenes":[{{"texte":"1re phrase","visuel":"v1","incrustation":"","temoignage":false,"effet":""}}],
   "titre":"≤ 70 caractères, sans clickbait mensonger","description":"2 phrases","hashtags":["#..."]}},
 "tiktok":{{…même forme…, "description":"légende courte + question"}},
 "instagram":{{…même forme…, "description":"légende soignée + appel à sauvegarder"}}}}"""
@@ -207,8 +288,12 @@ def normalize_scripts(data: dict) -> dict:
                 s["visuel"] = None
             s["incrustation"] = str(s.get("incrustation") or "").upper()[:34]
             s["temoignage"] = bool(s.get("temoignage"))
+            s["effet"] = s.get("effet") if s.get("effet") in ("choc", "silence") else ""
         sc["scenes"] = scenes
         sc["narration"] = " ".join(s["texte"] for s in scenes)
+    for k, v in vis.items():                       # fil rouge : seulement vers un visuel qui existe
+        if v.get("lien") not in vis or v.get("lien") == k:
+            v.pop("lien", None)
     data["visuels"] = vis
     return data
 
@@ -227,8 +312,13 @@ Citations vérifiées : {json.dumps(facts.get('citations', []), ensure_ascii=Fal
 Scripts : {json.dumps(light, ensure_ascii=False)}
 
 Évalue chaque version SANS indulgence (18/20 doit être rare) :
-- accroche (0-20) : force des 2 premières secondes, tension réelle, pas de formule creuse.
-- scenario (0-20) : vraie histoire (contexte, montée, retournement, chute), clarté, zéro remplissage.
+- accroche (0-20) : la 1re phrase seule donne-t-elle envie de rester ? Tension réelle, compréhensible sans
+  contexte, vraie. Commencer par une date ou un lieu = 10 max. Formule creuse = 8 max.
+- scenario (0-20) : vraie histoire (héros présenté, enjeu, montée par causes et conséquences, retournement,
+  chute), boucle ouverte tenue jusqu'au bout, une relance toutes les 6-8 s, au moins un fun fact bien placé,
+  zéro remplissage. CLARTÉ : un spectateur qui ne connaît rien au sujet comprend-il tout du premier coup (qui,
+  où, quand, pourquoi) ? Nom utilisé sans être présenté, saut dans le temps non signalé ou histoire difficile
+  à résumer = 13 max. Fin plate = 14 max.
 - originalite (0-5) : vraie adaptation à la plateforme.
 - affirmations_non_sourcees : liste des phrases qui affirment quelque chose ABSENT des faits vérifiés
   (chiffre, date, nom, détail, citation). [] si tout est sourcé. Sois strict.
@@ -243,7 +333,18 @@ JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"affirmations_non
             e["visuels_coherents"] = True
             if bad:
                 e["critique"] = (e.get("critique", "") + " ; À SUPPRIMER (non sourcé) : " + " | ".join(bad))[:1500]
+            if scripts.get(p):
+                apply_lint(e, [s["texte"] for s in scripts[p]["scenes"]], "short")
     return data
+
+
+def apply_lint(e: dict, scenes: list[str], kind: str):
+    """Relecture sans IA : retire des points au scénario pour les défauts graves et complète la critique."""
+    res = scriptlint.lint(scenes, kind)
+    e["relecture"] = res
+    if res["graves"] or res["conseils"]:
+        e["scenario"] = max(0, int(e.get("scenario", 0) or 0) - scriptlint.penalty(res))
+        e["critique"] = (e.get("critique", "") + " ; RELECTURE : " + scriptlint.as_critique(res))[:2500]
 
 
 def review_images(prompts: dict[str, str], paths: dict[str, str], kinds: dict[str, str], scripts: dict, run) -> dict:

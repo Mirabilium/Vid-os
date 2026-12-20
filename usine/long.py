@@ -12,14 +12,15 @@ import os
 import random
 import re
 import subprocess
+import uuid
 import wave
 from pathlib import Path
 
 import numpy as np
 
-from . import longwriter, notify, studio, trends
+from . import direction, longwriter, notify, studio, trends
 from .core import CFG, THEMES, Run, Stopped, can_spend, fingerprint, log
-from .edit import FONTS, _ass_time, _esc, chunk_words, first_appearances, synth_whoosh
+from .edit import FONTS, _ass_time, _esc, chunk_words, duck_expr, duck_windows, first_appearances, synth_whoosh
 from .llm import LLMError
 from .music import for_theme
 from .pipeline import CODED, build_description, get_images, scene_timeline
@@ -27,6 +28,7 @@ from .qa import black_seconds, loudness, probe
 from .voice import align, narrate
 
 L = CFG.get("longue", {})
+DR: dict = {}
 SR = 44100
 
 
@@ -116,7 +118,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Lieu,Anton,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,3,0,1,0,0,0,1
+Style: Lieu,Inter SemiBold,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,7,0,1,0,2,1,0,0,0,1
 Style: Label,Archivo Black,26,&H00FFFFFF,&H00FFFFFF,&H8C000000,&H00000000,0,0,0,0,100,100,2,0,3,10,0,7,0,0,0,1
 
 [Events]
@@ -224,7 +226,7 @@ def evaluate(video: dict, voices: list[dict], editorial: dict, facts: dict) -> d
     if sil > 4.5:      # les fiches de segment laissent volontairement ~2,5 s sans voix (musique + bruitages)
         a -= 4
     det["audio"] = max(0, a)
-    lo, hi = L.get("duree_min", [9, 14])
+    lo, hi = L.get("duree_min", [10, 20])
     m = 15
     if dur < lo * 60 * 0.6 or dur > hi * 60 * 1.3:
         m -= 6
@@ -265,18 +267,25 @@ def _fmt_ts(t: float) -> str:
 
 
 def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
+    global DR
+    DR = direction.for_theme(run.d.get("keyword"))
     W, H, fps = L.get("largeur", 1920), L.get("hauteur", 1080), L.get("fps", 24)
     rh = L.get("rendu_hauteur", H)
+    # au-delà de N minutes, rendu 1600x900 agrandi (~30 % plus rapide) pour tenir dans la limite de 6 h de GitHub
+    if longwriter.minutes(script) > L.get("rendu_reduit_au_dela_min", 17):
+        rh = min(rh, 900)
+        log.info("Épisode long (%.1f min) : rendu en %dp puis agrandi", longwriter.minutes(script), rh)
     rW, rH = (W * rh // H) // 2 * 2, rh // 2 * 2
     fiche = L.get("fiche_s", 2.6)
     tag = f"long-{fingerprint(script['narration'])}"
     jobs, segs, t0 = [], [], 0.0
     for k, sg in enumerate(script["segments"]):
         run.step(f"voix segment {k + 1}/{len(script['segments'])}")
-        voice = narrate(sg["narration"], run.d["voice"], "+0%", run.dir, f"{tag}-s{k}")
+        voice = narrate(sg["narration"], run.d["voice"], "+0%", run.dir, f"{tag}-s{k}", consigne=DR.get("voix"))
         align(voice["words"], sg["narration"])
         last = k == len(script["segments"]) - 1
-        scenes = scene_timeline(voice, sg, images, max_plan=L.get("max_plan_s", 5.5), tail=2.2 if last else 0.7)
+        scenes = scene_timeline(voice, sg, images, max_plan=min(L.get("max_plan_s", 5.5), DR.get("max_plan", 5.5)),
+                                tail=2.2 if last else 0.7)
         if not scenes:
             raise RuntimeError(f"segment {k} sans scène illustrable")
         off = 0.35 if sg.get("intro") or not sg["label"] else fiche
@@ -285,7 +294,9 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
             sc["e"] += off
         scenes[0]["s"] = off
         dur = round(scenes[-1]["e"], 3)
-        plan = studio.build_plan(scenes, seed + k)
+        plan = studio.build_plan(scenes, seed + k, DR)
+        # flou de mouvement (+40 % de calcul) : seulement si l'épisode tient largement dans les 6 h de GitHub
+        plan["motionBlur"] = plan["motionBlur"] and longwriter.minutes(script) <= L.get("flou_jusqu_a_min", 14)
         if off > 1:
             plan["items"]["fiche"] = {"type": "chapitre", "label": sg["label"], "numero": sg["numero"],
                                       "titre": sg["titre"], "entete": (script.get("titre") or "")[:22]}
@@ -296,7 +307,9 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
         ass = run.dir / f"{tag}-s{k}.ass"
         segment_ass(scenes, W, H, ass, sg, off)
         jobs.append({"plan": plan, "duration": dur, "W": rW, "H": rH, "outW": W, "outH": H, "fps": fps,
-                     "crf": L.get("crf", 21), "grain": 3, "out": str(run.dir / f"{tag}-s{k}.mp4"), "ass": str(ass),
+                     "crf": L.get("crf", 21), "grain": max(2, DR.get("grain", 5) - 2), "grade": DR.get("grade", ""),
+                     "cine": __import__("usine.direction", fromlist=["x"]).cine_filter(DR.get("nom", "documentaire"), W, H),
+                     "vignette": DR.get("vignette", "PI/4.6"), "out": str(run.dir / f"{tag}-s{k}.mp4"), "ass": str(ass),
                      "fade_in": 0.0 if k == 0 else 0.25, "fade_out": 1.2 if last else 0.25})
         segs.append({"t0": t0, "dur": dur, "off": off, "voice": voice, "scenes": scenes, "seg": sg})
         t0 += dur
@@ -309,7 +322,7 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
 
     run.step("son")
     voice_track = np.zeros(int(total * SR) + SR, np.int32)
-    cues, cuts, drops = [], [], []
+    cues, cuts, drops, chocs, ducks = [], [], [], [], []
     for sgd in segs:
         pcm = _pcm(sgd["voice"]["audio"])
         a = int((sgd["t0"] + sgd["off"]) * SR)
@@ -318,13 +331,17 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
             cues.append((sgd["t0"] + sgd["off"] + s, sgd["t0"] + sgd["off"] + e, txt))
         cuts += [sgd["t0"] + sc["s"] for sc in sgd["scenes"][1:]] + ([sgd["t0"]] if sgd["t0"] > 0 else [])
         drops += [sgd["t0"] + t for t in first_appearances(sgd["scenes"])]
+        chocs += [sgd["t0"] + sc["s"] for sc in sgd["scenes"] if sc.get("effet") == "choc"]
+        ducks += [(sgd["t0"] + a, sgd["t0"] + b) for a, b in duck_windows(sgd["scenes"])]
         if sgd["off"] > 1:
             drops.append(sgd["t0"])                       # la fiche du segment tombe sur le bureau
     vpath = run.dir / f"{tag}.voix.wav"
     _write(vpath, np.clip(voice_track[: int(total * SR)], -32767, 32767))
     sfx = run.dir / f"{tag}.sfx.wav"
-    synth_whoosh(sorted(cuts), total, str(sfx), seed=seed, drops=sorted(drops), impact=True, whoosh_gain=0.55)
-    mus = for_theme(run.d["keyword"], total + 1, run.dir, seed % 7) if CFG["video"].get("musique_generee", True) else None
+    synth_whoosh(sorted(cuts), total, str(sfx), seed=seed, drops=sorted(drops), impact=True, whoosh_gain=0.55,
+                 style=DR.get("sfx", "papier"), chocs=sorted(chocs))
+    mus = (for_theme(run.d["keyword"], total + 1, run.dir, seed % 7, mood=DR.get("musique"))
+           if CFG["video"].get("musique_generee", True) else None)
     srt = run.dir / f"{tag}.srt"
     write_srt(cues, srt)
 
@@ -340,7 +357,7 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
           f"[sf][vs1]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=350[sfd];")
     if mus:
         cmd += ["-i", str(mus)]
-        fa += (f"[3:a]aresample={SR},volume={vc['volume_musique_db'] + 2}dB,atrim=0:{total}[mu0];"
+        fa += (f"[3:a]aresample={SR},volume={vc['volume_musique_db'] + 2}dB,atrim=0:{total}{duck_expr(ducks)}[mu0];"
                f"[mu0][vs2]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700[mu];"
                f"[vo][sfd][mu]amix=inputs=3:duration=first:normalize=0")
     else:
@@ -386,14 +403,36 @@ def _youtube_text(script: dict, facts: dict, credits: list[str], video: dict) ->
     if len(src) > 2:
         desc += "\n\nToutes les sources : " + " ; ".join(f"Wikipédia – {s['titre']}" for s in src)
     return {"titre": script.get("titre", "")[:100], "description": desc[:4900],
-            "tags": [t.lstrip("#") for t in script.get("tags", [])][:15]}
+            "tags": [t.lstrip("#") for t in script.get("tags", [])][:15],
+            "titres_possibles": script.get("titres") or [], "premier_commentaire": script.get("premier_commentaire", "")}
+
+
+def publish_long(v: dict) -> None:
+    """YouTube via Zernio si le compte est connecté ; sinon (ou si la chaîne ne peut pas encore accepter la vidéo)
+    kit manuel. Programmée au prochain créneau `publication.heure_long` (heure de Paris), si réglé."""
+    from .pipeline import record_publication
+    from .publish import available, next_slot, publish
+    pub = CFG.get("publication", {})
+    yt = pub.get("youtube", {})
+    if not available("youtube"):
+        v.update(statut="kit manuel", publish_error="compte YouTube non connecté dans Zernio")
+        return
+    if v["duration"] > 15 * 60 and not yt.get("chaine_verifiee", False):
+        v.update(statut="kit manuel", publish_error="vidéo de plus de 15 min : la chaîne doit être vérifiée par "
+                 "téléphone (youtube.com/verify), puis mettre publication.youtube.chaine_verifiee: true")
+        return
+    meta = {**v["meta"], "hashtags": [], "format": "long", "miniature": v["miniature"],
+            "programmer": next_slot(pub.get("heure_long", ""), pub.get("fuseau", "Europe/Paris"))}
+    res = publish("youtube", Path(v["path"]), meta, key=v.setdefault("cle_publication", str(uuid.uuid4())))
+    record_publication(v, res)
 
 
 def run_long(keyword: str, test: bool = False, resume: Run | None = None) -> Run:
     keyword = keyword.upper().strip()
     run = resume or Run.new(f"LONG {keyword}", test)
     run.d.update(status="running", long=True, keyword=keyword)
-    notify.send(f"▶️ {'TEST ' if test else ''}LONG {keyword} lancé ({run.id}) — compte 1 h 30 à 3 h")
+    notify.send(f"▶️ {'TEST ' if test else ''}LONG {keyword} lancé ({run.id}) — compte 2 h à 4 h")
+    CFG["llm"]["max_appels_par_video"] = max(CFG["llm"]["max_appels_par_video"], L.get("max_appels", 40))
     try:
         if not can_spend(0.0):
             raise RuntimeError("Budget mensuel atteint : générations payantes stoppées.")
@@ -408,7 +447,13 @@ def run_long(keyword: str, test: bool = False, resume: Run | None = None) -> Run
                 continue
             editorial = longwriter.judge(script, facts, run)
             longwriter.log_summary(script)
-            if not editorial.get("affirmations_non_sourcees") and editorial.get("accroche", 0) + editorial.get("scenario", 0) >= 30:
+            mn, lo = longwriter.minutes(script), L.get("duree_min", [10, 20])[0]
+            court = mn < lo * 0.92
+            if court:
+                editorial["critique"] = (editorial.get("critique", "") + f" ; TROP COURT : {mn:.1f} min pour {lo} min "
+                                         "minimum. Développe chaque segment avec les faits non utilisés (comparaisons, "
+                                         "détails, conséquences), jamais par répétition.")
+            if not court and not editorial.get("affirmations_non_sourcees") and editorial.get("accroche", 0) + editorial.get("scenario", 0) >= 30:
                 break
             critique = editorial.get("critique", "")
         _cap_reconstitutions(script)
@@ -430,10 +475,10 @@ def run_long(keyword: str, test: bool = False, resume: Run | None = None) -> Run
             "srt": video["srt"], "texte": str(txt), "chapitres": video["chapitres"], "meta": yt, "qa": q,
             "decision": q["decision"], "reconstitution": video["reconstitution"]}
         run.save()
-        if not test and q["decision"] == "publier" and L.get("publier_auto"):
-            from .publish import publish
-            res = publish("youtube", Path(video["path"]), {**yt, "hashtags": [], "contenu_ia": video["reconstitution"]})
-            run.d["videos"]["youtube_long"].update(post_url=res.get("url"), publish_error=res.get("error"))
+        if not test and q["decision"] == "publier" and L.get("publier_auto", True):
+            run.step("publication YouTube")
+            publish_long(run.d["videos"]["youtube_long"])
+            run.save()
         run.d["status"] = "done"
     except Stopped as e:
         run.d["status"] = "stopped"
@@ -460,10 +505,18 @@ def report(run: Run):
                      f"{im.get('archives_retenues', 0)} — contrôle IA : {im.get('controle', '?')}")
     if v:
         q = v["qa"]
-        lines.append(f"🎬 {v['duration'] / 60:.1f} min — {q['score']}/100 → {v.get('post_url') or q['decision']}")
+        st = v.get("statut")
+        etat = (v.get("post_url") or (f"programmée pour {v.get('programmee_pour')}" if st == "programmée" else None)
+                or ("envoyée à YouTube, en traitement (le lien arrivera ici)" if st == "en cours" else None)
+                or (f"à poster à la main ({v.get('publish_error')})" if st == "kit manuel" else None)
+                or (f"échec publication : {v.get('publish_error')}" if st == "échec" else None) or q["decision"])
+        lines.append(f"🎬 {v['duration'] / 60:.1f} min — {q['score']}/100 → {etat}")
         if q.get("eliminatoire"):
             lines.append(f"   bloquant : {', '.join(q['eliminatoire'])}")
         lines.append(f"Titre : {v['meta']['titre']}")
+        alt = [t for t in v["meta"].get("titres_possibles", [])[1:3] if t]
+        if alt:
+            lines.append("Autres titres possibles : " + " / ".join(alt))
         lines += ["Chapitres :"] + v["chapitres"][:14]
         repo, rid = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_RUN_ID")
         if repo and rid:

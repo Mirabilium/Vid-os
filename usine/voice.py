@@ -78,7 +78,7 @@ def _sentences(text: str) -> list[str]:
 
 
 # ------------------------------------------------------------------ 1. Gemini TTS
-def _gemini_tts(text: str, out_wav: Path, seed_key: str) -> bool:
+def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = None) -> bool:
     g = _vcfg().get("gemini", {})
     key = secret("GEMINI_API_KEY")
     if not key or not g:
@@ -89,7 +89,11 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str) -> bool:
         return False
     voices = g.get("voix") or ["Charon"]
     voice = voices[int(hashlib.sha1(seed_key.encode()).hexdigest(), 16) % len(voices)]
-    prompt = f"{g.get('consigne', '').strip()}\n\n{text}"
+    jeu = (consigne or "").strip()
+    base = g.get("consigne", "").strip()
+    if jeu:   # consigne de la catégorie (horreur, enquête…) + la règle « lis exactement le texte »
+        base = f"{jeu} Lis exactement le texte suivant, sans rien ajouter ni retirer :"
+    prompt = f"{base}\n\n{text}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
@@ -268,7 +272,7 @@ def _offline_fallback(text: str, wav: Path):
 
 
 # ------------------------------------------------------------------ point d'entrée
-def narrate(text: str, voice: str, rate: str, out_dir: Path, name: str) -> dict:
+def narrate(text: str, voice: str, rate: str, out_dir: Path, name: str, consigne: str | None = None) -> dict:
     """Renvoie {'audio', 'words', 'duration', 'offline', 'moteur'}. Mis en cache."""
     cache = out_dir / f"{name}.voice.json"
     if cache.exists():
@@ -278,7 +282,7 @@ def narrate(text: str, voice: str, rate: str, out_dir: Path, name: str) -> dict:
         try:
             if engine == "gemini":
                 raw = out_dir / f"{name}.gemini.wav"
-                if not _gemini_tts(text, raw, out_dir.name):
+                if not _gemini_tts(text, raw, out_dir.name, consigne):
                     continue
                 dur = _probe_duration(raw)
                 try:

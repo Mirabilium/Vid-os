@@ -74,9 +74,29 @@ function woodTexture() {
   const t = canvasTex(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(cfg.deskBig[0] / 7, cfg.deskBig[1] / 7);
   return t;
 }
+// Tableau en liège (décor « enquête ») : granulés, nuances, cadre bois sombre hors champ.
+function corkTexture() {
+  const cv = document.createElement("canvas"); cv.width = 2048; cv.height = 2048;
+  const c = cv.getContext("2d");
+  c.fillStyle = "#9a6b3f"; c.fillRect(0, 0, 2048, 2048);
+  for (let i = 0; i < 60000; i++) {                    // granulés de liège
+    const l = rnd();
+    c.fillStyle = l < 0.45 ? `rgba(70,40,18,${0.25 + rnd() * 0.35})` : l < 0.8 ? `rgba(190,140,90,${0.2 + rnd() * 0.3})` : `rgba(40,22,10,${0.3 + rnd() * 0.3})`;
+    const r = 1 + rnd() * 3.2; c.beginPath(); c.ellipse(rnd() * 2048, rnd() * 2048, r, r * (0.6 + rnd() * 0.6), rnd() * 3, 0, 7); c.fill();
+  }
+  for (let i = 0; i < 40; i++) {                        // traces de vieilles punaises
+    c.fillStyle = "rgba(30,15,5,0.55)"; c.beginPath(); c.arc(rnd() * 2048, rnd() * 2048, 2.5, 0, 7); c.fill();
+  }
+  noiseFill(c, 2048, 2048, 10);
+  const t = canvasTex(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(cfg.deskBig[0] / 5, cfg.deskBig[1] / 5);
+  return t;
+}
+function surfaceTexture() { return cfg.decor === "enquete" ? corkTexture() : woodTexture(); }
+
 function paperCanvas(w, h, tint = "#efe7d4") {
   const cv = document.createElement("canvas"); cv.width = w; cv.height = h;
   const c = cv.getContext("2d");
+  if (cfg.decor === "horreur" && tint === "#efe7d4") tint = "#b9b2a2";      // papier jauni, sale
   c.fillStyle = tint; c.fillRect(0, 0, w, h);
   const g = c.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.2, w / 2, h / 2, Math.max(w, h) * 0.75);
   g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(120,90,40,0.28)");
@@ -85,7 +105,13 @@ function paperCanvas(w, h, tint = "#efe7d4") {
     c.fillStyle = `rgba(140,100,50,${0.03 + rnd() * 0.04})`;
     c.beginPath(); c.arc(rnd() * w, rnd() * h, 20 + rnd() * 120, 0, 7); c.fill();
   }
-  noiseFill(c, w, h, 18);
+  if (cfg.decor === "horreur") {                      // taches d'humidité et bords brûlés par le temps
+    for (let i = 0; i < 5; i++) { c.fillStyle = `rgba(40,30,20,${0.08 + rnd() * 0.1})`; c.beginPath();
+      c.ellipse(rnd() * w, rnd() * h, 60 + rnd() * 200, 40 + rnd() * 140, rnd() * 3, 0, 7); c.fill(); }
+    const e = c.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.35, w / 2, h / 2, Math.max(w, h) * 0.72);
+    e.addColorStop(0, "rgba(0,0,0,0)"); e.addColorStop(1, "rgba(25,15,8,0.55)"); c.fillStyle = e; c.fillRect(0, 0, w, h);
+  }
+  noiseFill(c, w, h, cfg.decor === "horreur" ? 28 : 18);
   return { cv, c };
 }
 
@@ -154,7 +180,9 @@ async function makePhoto(it) {
     const s = Math.max(px / im.width, py / im.height);
     const dw = im.width * s, dh = im.height * s;
     c.save(); c.beginPath(); c.rect(b, b, px, py); c.clip();
-    c.filter = it.archive ? "contrast(1.05) sepia(0.15)" : "contrast(1.04) saturate(0.92)";
+    c.filter = cfg.decor === "horreur" ? "grayscale(0.65) contrast(1.28) brightness(0.86)"
+      : cfg.decor === "clair" ? "contrast(1.06) saturate(1.1) brightness(1.04)"
+      : it.archive ? "contrast(1.05) sepia(0.15)" : "contrast(1.04) saturate(0.92)";
     c.drawImage(im, b + (px - dw) / 2, b + (py - dh) / 2, dw, dh); c.restore();
   }
   if (it.legende) {
@@ -286,7 +314,31 @@ function pin(color) {
 }
 
 // ------------------------------------------------------------------ accessoires (ambiance)
+function stickyNote(color) {                        // post-it griffonné (tableau d'enquête)
+  const cv = document.createElement("canvas"); cv.width = cv.height = 256;
+  const c = cv.getContext("2d"); c.fillStyle = color; c.fillRect(0, 0, 256, 256);
+  c.strokeStyle = "rgba(20,20,60,0.55)"; c.lineWidth = 3;
+  for (let i = 0; i < 4; i++) { c.beginPath(); let x = 30, y = 60 + i * 42; c.moveTo(x, y);
+    while (x < 200 - rnd() * 60) { x += 10; c.lineTo(x, y + (rnd() - 0.5) * 7); } c.stroke(); }
+  noiseFill(c, 256, 256, 10);
+  const g = sheet(0.55, 0.55, canvasTex(cv), { lift: 0.04, bow: 0.004, backColor: 0xd8c860 });
+  g.userData.size = [0.55, 0.55];
+  return g;
+}
+function boardProps() {
+  const g = new THREE.Group();
+  const [dw, dd] = cfg.desk;
+  const cols = ["#f3dd6b", "#f6c35a", "#9fd3e6", "#f29ab0"];
+  for (let i = 0; i < 9; i++) {
+    const n = stickyNote(cols[i % cols.length]);
+    const x = (rnd() - 0.5) * dw * 1.3, z = (rnd() - 0.5) * dd * 1.3;
+    n.position.set(x, 0.005, z); n.rotation.y = (rnd() - 0.5) * 0.4; g.add(n);
+    const p = pin([0xc0261f, 0x1e5bc6, 0x2a9d4b][i % 3]); p.visible = true; p.position.set(x, 0.01, z - 0.18); g.add(p);
+  }
+  return g;
+}
 function props() {
+  if (cfg.decor === "enquete") return boardProps();
   const g = new THREE.Group();
   const metal = new THREE.MeshStandardMaterial({ color: 0x2b2b2b, metalness: 0.8, roughness: 0.35 });
   const brass = new THREE.MeshStandardMaterial({ color: 0xb08d57, metalness: 0.9, roughness: 0.3 });
@@ -301,12 +353,17 @@ function props() {
   bulb.position.set(0.68, 1.38, 0);
   [base, arm, head].forEach(m => { m.receiveShadow = true; });
   lamp.add(base, arm, head, bulb);
-  lamp.position.set(-8.2, 0, -6.4); lamp.rotation.y = -0.6; g.add(lamp);
+  lamp.position.set(-8.2, 0, -6.4); lamp.rotation.y = -0.6; if (cfg.decor !== "horreur") g.add(lamp);
   // tasse
   const mug = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.18, 0.42, 32), new THREE.MeshStandardMaterial({ color: 0x7a1f1a, roughness: 0.4 }));
-  mug.position.set(6.6, 0.21, -4.6); mug.castShadow = true; g.add(mug);
+  mug.position.set(6.6, 0.21, -4.6); mug.castShadow = true;
   const coffee = new THREE.Mesh(new THREE.CircleGeometry(0.17, 32), new THREE.MeshStandardMaterial({ color: 0x1a0d06, roughness: 0.1 }));
-  coffee.rotation.x = -Math.PI / 2; coffee.position.set(mug.position.x, 0.4, mug.position.z); g.add(coffee);
+  coffee.rotation.x = -Math.PI / 2; coffee.position.set(mug.position.x, 0.4, mug.position.z);
+  if (cfg.decor !== "horreur") g.add(mug, coffee);
+  else {                                               // bougie éteinte, fumée absente : juste la cire et la mèche
+    const candle = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.13, 0.55, 24), new THREE.MeshStandardMaterial({ color: 0xd9d2c0, roughness: 0.7 }));
+    candle.position.set(6.6, 0.27, -4.6); candle.castShadow = true; g.add(candle);
+  }
   // stylo
   const pen = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.0, 16), new THREE.MeshStandardMaterial({ color: 0x111111, metalness: 0.6, roughness: 0.3 }));
   pen.rotation.z = Math.PI / 2; pen.rotation.y = 0.5; pen.position.set(6.0, 0.03, 3.9); pen.castShadow = true; g.add(pen);
@@ -401,22 +458,29 @@ function moveDust(pts, t) {
 // ------------------------------------------------------------------ mise en place
 function layout(list) {
   // Disposition en serpentin : chaque nouvel objet est voisin du précédent -> trajets caméra courts.
-  const cols = 3, dx = 3.1, dz = 2.6;
+  const cols = 3, dx = cfg.decor === "enquete" ? 3.4 : 3.1, dz = cfg.decor === "enquete" ? 2.9 : 2.6;
+  const jit = cfg.decor === "enquete" ? 1.0 : 0.5, rot = cfg.decor === "enquete" ? 0.22 : 0.35;
   return list.map((id, i) => {
     const r = Math.floor(i / cols), cIdx = r % 2 ? cols - 1 - (i % cols) : i % cols;
-    return [(cIdx - (cols - 1) / 2) * dx + (rnd() - 0.5) * 0.5, (r - 1) * dz + (rnd() - 0.5) * 0.4, (rnd() - 0.5) * 0.35];
+    return [(cIdx - (cols - 1) / 2) * dx + (rnd() - 0.5) * jit, (r - 1) * dz + (rnd() - 0.5) * jit * 0.8, (rnd() - 0.5) * rot];
   });
 }
 
 window.init = async (c) => {
   cfg = c; W = c.W; H = c.H; rnd = mulberry(c.seed || 7);
-  cfg.palette = Object.assign({ bois: "#4a2f1c", fond: 0x1a120c }, c.palette || {});
+  cfg.decor = c.decor || "bureau";
+  const PAL = { bureau: { bois: "#4a2f1c", fond: 0x1a120c }, clair: { bois: "#9b6b43", fond: 0x2b2118 },
+    horreur: { bois: "#1d1b18", fond: 0x040405 }, enquete: { bois: "#4a2f1c", fond: 0x120d09 } };
+  cfg.palette = Object.assign({}, PAL[cfg.decor] || PAL.bureau, c.palette || {});
+  TRANS = c.trans || 0.6;
   await document.fonts.load("100px Anton"); await document.fonts.load("40px 'Special Elite'");
   canvas.width = W; canvas.height = H;
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.VSMShadowMap; renderer.shadowMap.autoUpdate = false;  // recalculée seulement quand un objet bouge
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = { clair: 1.28, horreur: 0.8, enquete: 1.05 }[cfg.decor] || 1.0;
+  cfg.exposure = renderer.toneMappingExposure;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   scene = new THREE.Scene();
   scene.background = new THREE.Color(cfg.palette.fond); scene.fog = new THREE.Fog(cfg.palette.fond, 10, 26);
@@ -430,21 +494,28 @@ window.init = async (c) => {
   const pos = layout(order);
   const rows = Math.ceil(order.length / 3);
   cfg.desk = [3 * 3.1 + 7, rows * 2.6 + 9]; cfg.deskBig = [cfg.desk[0] + 30, cfg.desk[1] + 30];            // marges larges : jamais de vide noir dans le cadre
-  const desk = new THREE.Mesh(new THREE.BoxGeometry(cfg.deskBig[0], 0.3, cfg.deskBig[1]), new THREE.MeshStandardMaterial({ map: woodTexture(), roughness: 0.55, metalness: 0.05 }));
+  const desk = new THREE.Mesh(new THREE.BoxGeometry(cfg.deskBig[0], 0.3, cfg.deskBig[1]), new THREE.MeshStandardMaterial({ map: surfaceTexture(), roughness: cfg.decor === "enquete" ? 0.95 : 0.55, metalness: 0.05 }));
   desk.position.y = -0.15; desk.receiveShadow = true; scene.add(desk);
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: 0x0a0807, roughness: 1 }));
   floor.rotation.x = -Math.PI / 2; floor.position.y = -3; scene.add(floor);
   scene.add(props());
 
   // lumières : lampe chaude (ombres douces) + contre-jour froid + ambiance
-  const key = new THREE.SpotLight(0xffd7a0, 230, 0, 0.85, 1.0, 1.6);
+  const keyCol = { clair: 0xfff0d8, horreur: 0x9fb4d8, enquete: 0xffeacc }[cfg.decor] || 0xffd7a0;
+  const key = new THREE.SpotLight(keyCol, { clair: 300, horreur: 9, enquete: 240 }[cfg.decor] || 230, 0, 0.85, 1.0, 1.6);
   const zc = (rows - 2) * 1.3; key.position.set(-3.0, 8.0, zc - 3.0); key.target.position.set(0.4, 0, zc + 0.6);
   key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 14; key.shadow.blurSamples = 16;
   key.shadow.bias = -0.0002; key.shadow.normalBias = 0.01; key.shadow.camera.near = 2; key.shadow.camera.far = 30;
   scene.add(key, key.target);
-  const rim = new THREE.DirectionalLight(0x8fb4ff, 0.6); rim.position.set(6, 5, 8); scene.add(rim);
-  const fill = new THREE.PointLight(0xffc890, 10, 14, 1.6); fill.position.set(2.5, 3.2, 1.5); scene.add(fill);  // débouche le bureau
-  scene.add(new THREE.HemisphereLight(0x9aa6b8, 0x2a1a0c, 0.28));
+  const H_ = cfg.decor === "horreur";
+  const rim = new THREE.DirectionalLight(H_ ? 0x5a78b0 : 0x8fb4ff, H_ ? 0.35 : 0.6); rim.position.set(6, 5, 8); scene.add(rim);
+  const fill = new THREE.PointLight(0xffc890, H_ ? 0 : cfg.decor === "clair" ? 16 : 10, 14, 1.6); fill.position.set(2.5, 3.2, 1.5); scene.add(fill);  // débouche le bureau
+  scene.add(new THREE.HemisphereLight(0x9aa6b8, 0x2a1a0c, H_ ? 0.05 : cfg.decor === "clair" ? 0.45 : 0.28));
+  if (H_) {                                            // lampe torche tenue par la caméra : elle balaie ce qu'on regarde
+    cfg.torch = new THREE.SpotLight(0xcfdcff, 60, 0, 0.24, 0.55, 1.6);
+    scene.add(cfg.torch, cfg.torch.target);
+    scene.fog = new THREE.Fog(cfg.palette.fond, 6, 15);
+  }
   cfg.dust = dust(); scene.add(cfg.dust);
 
   // objets
@@ -455,7 +526,29 @@ window.init = async (c) => {
     const [x, z, ry] = pos[i];
     g.position.set(x, 0.01 + i * 0.002, z); g.rotation.y = ry; g.visible = false;
     g.userData.home = g.position.clone(); g.userData.rot = ry;
+    if (cfg.decor === "enquete" && g.userData.size && it.type !== "carte") {   // punaise en haut de chaque pièce
+      const tack = pin(0xc0261f); tack.position.set(0, 0.012, -g.userData.size[1] / 2 + 0.14); g.add(tack);
+      g.userData.pins = (g.userData.pins || []).concat([tack]); g.userData.tack = tack;
+    }
     scene.add(g); items[order[i]] = g;
+  }
+  // fils rouges entre pièces liées (décor enquête) ; sans lien explicite : chaque pièce est reliée à la précédente
+  cfg.threads = [];
+  if (cfg.decor === "enquete") {
+    const anyLink = order.some((id) => c.items[id].lien && items[c.items[id].lien]);
+    order.forEach((id, i) => {
+      const to = anyLink ? c.items[id].lien : (i > 0 ? order[i - 1] : null);
+      if (!to || !items[to] || to === id) return;
+      const A = items[to], B = items[id];
+      const pa = (g) => { const tk = g.userData.tack || (g.userData.pins || [])[0];
+        const v = tk ? tk.position.clone() : new THREE.Vector3(); v.applyAxisAngle(new THREE.Vector3(0, 1, 0), g.userData.rot);
+        return v.add(g.userData.home).setY(0.17); };
+      const a = pa(A), b2 = pa(B), mid = a.clone().lerp(b2, 0.5); mid.z += a.distanceTo(b2) * 0.08;   // le fil pend un peu
+      const curve = new THREE.QuadraticBezierCurve3(a, mid, b2);
+      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 60, 0.011, 6), new THREE.MeshStandardMaterial({ color: 0xb3141b, roughness: 0.55 }));
+      tube.castShadow = true; tube.geometry.setDrawRange(0, 0); scene.add(tube);
+      cfg.threads.push({ tube, item: id });
+    });
   }
   // passages 2D
 
@@ -518,7 +611,12 @@ function shotPoses(s, i) {
   // plus de plongée pure à 90° (c'est elle qui faisait « scan 2D ») : toujours un peu d'angle et de profondeur
   const seq = kind === "carte" ? [0, 3, 2] : kind === "document" ? [0, 2, 1] : kind === "chiffre" ? [1, 4]
     : kind === "chapitre" ? [0, 4] : [4, 1, 2];
-  const style = seq[(seen + (s.variant || 0) + (kind === "photo" ? i : 0)) % seq.length];
+  let style = seq[(seen + (s.variant || 0) + (kind === "photo" ? i : 0)) % seq.length];
+  if (cfg.decor === "enquete" && kind !== "chapitre") {
+    // le tableau doit se lire comme un tableau : plans larges réguliers (fils visibles) et révélation finale
+    if (i === shots.length - 1 && shots.length > 3) style = 5;
+    else if (seen > 0 || (i % 4 === 3)) style = 3;
+  }
   const side = (i % 2 ? 1 : -1);
   const at = (dx, dy, dz) => new THREE.Vector3(p.x + dx, p.y + dy, p.z + dz);
   let a, b, la, lb;
@@ -531,6 +629,13 @@ function shotPoses(s, i) {
     la = at(-side * w * 0.12, 0, h * 0.02); lb = at(side * w * 0.12, 0, -h * 0.02);
   } else if (style === 3) {     // plan large qui révèle le bureau
     a = at(side * 1.0, d * 1.45, d * 1.05); b = at(side * 0.7, d * 1.30, d * 0.92); la = at(0, 0, 0); lb = at(0, 0, 0);
+  } else if (style === 5) {     // révélation : tout le tableau d'enquête, la caméra recule lentement
+    const C = new THREE.Vector3(); let n = 0;
+    for (const g of Object.values(items)) { if (g.userData && g.userData.home) { C.add(g.userData.home); n++; } }
+    C.multiplyScalar(1 / Math.max(1, n));
+    const R = Math.max(cfg.desk[0], cfg.desk[1]) * 0.44;
+    a = new THREE.Vector3(C.x + side * 0.6, R * 0.95, C.z + R * 0.55); b = new THREE.Vector3(C.x + side * 0.3, R * 1.25, C.z + R * 0.75);
+    la = C.clone(); lb = C.clone();
   } else {                      // orbite lente autour de l'objet (parallaxe avec le décor)
     const r = d * 0.78, a0 = side * 0.42, a1 = side * 0.12;
     a = at(Math.sin(a0) * r, d * 0.66, Math.cos(a0) * r); b = at(Math.sin(a1) * r, d * 0.62, Math.cos(a1) * r);
@@ -542,7 +647,7 @@ function shotPoses(s, i) {
   return { a, b, la, lb, d };
 }
 
-const TRANS = 0.6;    // durée du mouvement de caméra entre deux plans (s)
+let TRANS = 0.6;      // durée du mouvement de caméra entre deux plans (s) : réglée par la direction artistique
 function camAt(t) {
   let i = shots.findIndex((s) => t >= s.s && t < s.e); if (i < 0) i = t < shots[0].s ? 0 : shots.length - 1;
   const s = shots[i], P = poses[i];
@@ -550,20 +655,56 @@ function camAt(t) {
   const hold = smooth(k);
   let pos = P.a.clone().lerp(P.b, hold), look = P.la.clone().lerp(P.lb, hold);
   // raccord : on part de la fin du plan précédent et on y arrive en ~0,6 s, avec un léger arc
-  if (i > 0 && poses[i - 1] && t - s.s < TRANS) {
-    const q = smooth((t - s.s) / TRANS), Pp = poses[i - 1];
+  const TR = s.fx === "choc" ? 0.12 : TRANS;
+  if (i > 0 && poses[i - 1] && t - s.s < TR) {
+    const q = smooth((t - s.s) / TR), Pp = poses[i - 1];
     pos = Pp.b.clone().lerp(pos, q); pos.y += Math.sin(q * Math.PI) * 0.35;
     look = Pp.lb.clone().lerp(look, q);
   }
-  // caméra « tenue à la main » : micro-dérive lente, jamais de tremblement
-  const amp = P.d * 0.006;
+  // CHOC : la caméra se jette sur l'objet (0,22 s) puis se pose ; en horreur, petite secousse qui s'éteint
+  if (s.fx === "choc") {
+    const kc = (t - s.s);
+    if (kc < 0.5) {
+      const back = P.a.clone().sub(P.la).multiplyScalar(0.55 * (1 - easeOut(kc / 0.22)));
+      pos.add(back);
+      if (cfg.decor === "horreur") { const j = Math.exp(-kc * 9) * P.d * 0.02; pos.x += Math.sin(kc * 80) * j; pos.y += Math.cos(kc * 67) * j; }
+    }
+  }
+  // caméra « tenue à la main » : micro-dérive lente, jamais de tremblement (plus nerveuse en horreur)
+  const amp = P.d * (cfg.decor === "horreur" ? 0.011 : 0.006);
   pos.x += (Math.sin(t * 0.9) + 0.5 * Math.sin(t * 2.3 + 1)) * amp;
   pos.y += (Math.sin(t * 0.7 + 2) + 0.5 * Math.sin(t * 1.9)) * amp * 0.6;
   pos.z += Math.sin(t * 0.6 + 4) * amp;
   return { i, pos, look, d: P.d };
 }
 
+// Flou de mouvement façon caméra de cinéma (obturateur à 180°) : quand la caméra bouge vite, on moyenne
+// 3 sous-images prises pendant la moitié de la durée d'une image. Plans fixes : une seule image (pas de surcoût).
+let accCv = null;
 window.frame = (t) => {
+  const dt = 1 / (cfg.fps || 24);
+  if (cfg.motionBlur !== false) {
+    const a = camAt(t - dt * 0.25), b = camAt(t + dt * 0.25);
+    const d = Math.max(0.05, a.pos.distanceTo(a.look));
+    const speed = (a.pos.distanceTo(b.pos) + a.look.distanceTo(b.look)) / d;
+    if (speed > 0.012) {
+      if (!accCv) { accCv = document.createElement("canvas"); accCv.width = canvas.width; accCv.height = canvas.height; }
+      const g = accCv.getContext("2d");
+      const N = speed > 0.05 ? 4 : 3;
+      for (let k = 0; k < N; k++) {
+        renderAt(t + (k / (N - 1) - 0.5) * dt * 0.5);
+        g.globalAlpha = 1 / (k + 1);
+        g.drawImage(canvas, 0, 0);
+      }
+      g.globalAlpha = 1;
+      return accCv.toDataURL("image/jpeg", 0.93);
+    }
+  }
+  renderAt(t);
+  return canvas.toDataURL("image/jpeg", 0.93);
+};
+
+function renderAt(t) {
   const c = camAt(t);
   const s = shots[c.i];
   // apparition des objets : ils tombent en place quand on en parle pour la 1re fois (l'ombre se resserre à l'atterrissage)
@@ -577,6 +718,10 @@ window.frame = (t) => {
     const k = easeOut((t - t0) / 0.42), up = (1 - k) * 0.7;
     g.position.set(g.userData.home.x, g.userData.home.y + up, g.userData.home.z - (1 - k) * 0.25);
     g.rotation.set((1 - k) * 0.25, g.userData.rot + (1 - k) * 0.3, 0);
+    if (cfg.decor === "clair") {                       // « pop » : léger rebond à l'atterrissage
+      const kp = (t - t0 - 0.3) / 0.35;
+      g.scale.setScalar(kp > 0 && kp < 1 ? 1 + Math.sin(kp * Math.PI) * 0.06 : 1);
+    }
     const sh = g.userData.shadow;
     if (sh) {
       sh.position.y = 0.0012 - up; sh.position.z = 0.08 + up * 0.35;
@@ -593,12 +738,34 @@ window.frame = (t) => {
       g.userData.thread.geometry.setDrawRange(0, Math.floor(n * easeOut((t - t0 - 0.8) / 0.9)));
     }
   }
+  for (const th of cfg.threads || []) {               // le fil se tend après que la pièce a été punaisée
+    const first = shots.find((x) => x.item === th.item);
+    const t0 = first ? first.s : 1e9, n = th.tube.geometry.index ? th.tube.geometry.index.count : 0;
+    const kd = easeOut((t - t0 - 0.75) / 0.8);
+    th.tube.geometry.setDrawRange(0, Math.floor(n * clamp(kd, 0, 1)));
+    if (kd > 0 && kd < 1) moving = true;
+  }
+  // flash du choc + scintillement (horreur) : l'image « saute »
+  const kc = s.fx === "choc" ? t - s.s : 9;
+  let expo = cfg.exposure;
+  if (kc < 0.35) expo *= cfg.decor === "horreur" ? 1 + 1.6 * Math.exp(-kc * 14) : 1 + 0.35 * Math.exp(-kc * 12);
+  if (cfg.torch) {
+    cfg.torch.position.copy(c.pos).add(new THREE.Vector3(0.35, 0.25, 0.1));
+    cfg.torch.target.position.copy(c.look);
+    // panne de lampe : rafales de scintillement rares (déterministes), et toujours juste avant un choc
+    const nextChoc = shots.find((x) => x.fx === "choc" && x.s > t);
+    const near = nextChoc && nextChoc.s - t < 0.9;
+    const burst = near || (Math.sin(t * 0.37 + 1.3) > 0.985);
+    const fl = burst ? 0.25 + 0.75 * (Math.sin(t * 61) * Math.sin(t * 23.7) > 0 ? 1 : 0.15) : 1 - 0.06 * Math.sin(t * 7.3);
+    cfg.torch.intensity = 60 * fl;
+  }
+  renderer.toneMappingExposure = expo;
   if (cfg.dust) moveDust(cfg.dust, t);
   if (moving) { renderer.shadowMap.needsUpdate = true; cfg.shadowDone = true; }
   camera.position.copy(c.pos); camera.lookAt(c.look);
   const dist = camera.position.distanceTo(c.look);
-  scene.fog.near = dist * 1.6; scene.fog.far = dist * 4.5;      // le brouillard suit la caméra : plus d'image noire en plan large
+  const fz = cfg.decor === "horreur" ? [1.05, 2.6] : [1.6, 4.5];
+  scene.fog.near = dist * fz[0]; scene.fog.far = dist * fz[1];   // le brouillard suit la caméra (plus dense en horreur)
   bokeh.uniforms.focus.value = dist;
   composer.render();
-  return canvas.toDataURL("image/jpeg", 0.93);
-};
+}

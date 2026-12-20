@@ -1,90 +1,206 @@
-"""Publication : TikTok + YouTube via Zernio (app déjà auditée), Instagram via l'API officielle Meta.
+"""Publication : TikTok + YouTube via Zernio (apps déjà auditées par les plateformes), Instagram via l'API officielle
+Meta (gratuite, hors quota Zernio) ou via Zernio (`publication.instagram_via`).
 
-Rien n'est déclaré "publié" sans URL renvoyée par la plateforme.
+Règles :
+- rien n'est déclaré « publié » sans URL renvoyée par la plateforme ;
+- un compte non connecté n'est pas une erreur : la vidéo part en « kit manuel » (Telegram) ;
+- une nouvelle tentative réutilise la même clé d'idempotence → jamais de doublon côté Zernio ;
+- un upload YouTube long peut prendre plusieurs minutes : on suit le post (GET /posts/{id}) ; s'il n'est pas fini,
+  il est noté « en cours » et le poller Telegram le termine plus tard (check_pending).
 """
 from __future__ import annotations
 
+import datetime as dt
 import time
+import uuid
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
-from .core import log, secret
+from .core import CFG, log, secret
 
 ZERNIO = "https://zernio.com/api/v1"
 IG = "https://graph.instagram.com/v23.0"
+P = CFG.get("publication", {})
+YT = P.get("youtube", {})
 
 
 class PublishError(Exception):
     pass
 
 
-# ------------------------------------------------------------------ Zernio
+class NotConnected(PublishError):
+    """Compte absent / clé absente : pas la peine de réessayer, on passe en kit manuel."""
+
+
+# ------------------------------------------------------------------ Zernio : comptes et médias
 def _zh():
     k = secret("ZERNIO_API_KEY")
     if not k:
-        raise PublishError("ZERNIO_API_KEY manquante")
+        raise NotConnected("ZERNIO_API_KEY manquante")
     return {"Authorization": f"Bearer {k}"}
 
 
+_ACCOUNTS: dict | None = None
+
+
 def zernio_accounts() -> dict:
-    r = requests.get(f"{ZERNIO}/accounts", headers=_zh(), timeout=30)
-    r.raise_for_status()
-    data = r.json()
-    items = data.get("accounts", data if isinstance(data, list) else [])
-    return {a.get("platform"): a.get("_id") or a.get("id") for a in items if a.get("isActive", True)}
+    global _ACCOUNTS
+    if _ACCOUNTS is None:
+        r = requests.get(f"{ZERNIO}/accounts", headers=_zh(), timeout=30)
+        r.raise_for_status()
+        data = r.json()
+        items = data.get("accounts", data if isinstance(data, list) else [])
+        _ACCOUNTS = {a.get("platform"): a.get("_id") or a.get("id") for a in items
+                     if a.get("isActive", True) and a.get("enabled", a.get("isEnabled", True))}
+    return _ACCOUNTS
 
 
-def upload_media(path: Path) -> str:
-    """Envoie la vidéo sur le stockage Zernio et renvoie une URL publique HTTPS (réutilisée pour Instagram)."""
+def account_id(platform: str) -> str:
+    env = {"tiktok": "ZERNIO_TIKTOK_ACCOUNT_ID", "youtube": "ZERNIO_YOUTUBE_ACCOUNT_ID",
+           "instagram": "ZERNIO_INSTAGRAM_ACCOUNT_ID"}[platform]
+    acc = secret(env) or zernio_accounts().get(platform)
+    if not acc:
+        raise NotConnected(f"Compte {platform} non connecté dans Zernio")
+    return acc
+
+
+def available(platform: str) -> bool:
+    """Le compte est-il prêt à publier ? (sert à choisir entre publication auto et kit manuel)"""
+    try:
+        if platform == "instagram" and P.get("instagram_via", "meta") == "meta":
+            return bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID"))
+        account_id(platform)
+        return True
+    except (PublishError, requests.RequestException):
+        return False
+
+
+def upload_media(path: Path, content_type: str = "video/mp4") -> str:
+    """Envoie un fichier sur le stockage Zernio (5 Go max, URL valable 1 h pour l'envoi) → URL publique HTTPS.
+    Un upload ne sert qu'à UN post (Zernio le supprime ensuite, ou après 1 jour s'il n'est pas utilisé)."""
+    size = path.stat().st_size
     r = requests.post(f"{ZERNIO}/media/presign", headers=_zh(), timeout=30,
-                      json={"filename": path.name, "contentType": "video/mp4"})
-    r.raise_for_status()
+                      json={"filename": path.name, "contentType": content_type, "size": size})
+    if r.status_code != 200:
+        raise PublishError(f"Zernio presign {r.status_code}: {r.text[:200]}")
     d = r.json()
-    with open(path, "rb") as f:
-        up = requests.put(d["uploadUrl"], data=f, headers={"Content-Type": "video/mp4"}, timeout=600)
-    up.raise_for_status()
+    with open(path, "rb") as f:                       # flux : un fichier de 1 Go n'est jamais chargé en mémoire
+        up = requests.put(d["uploadUrl"], data=f, timeout=max(600, size // 400_000),
+                          headers={"Content-Type": content_type, "Content-Length": str(size)})
+    if up.status_code not in (200, 201):
+        raise PublishError(f"Envoi du fichier refusé ({up.status_code})")
     return d["publicUrl"]
 
 
-def zernio_post(platform: str, video_url: str, meta: dict) -> str:
-    acc_env = {"tiktok": "ZERNIO_TIKTOK_ACCOUNT_ID", "youtube": "ZERNIO_YOUTUBE_ACCOUNT_ID"}[platform]
-    account = secret(acc_env) or zernio_accounts().get(platform)
-    if not account:
-        raise PublishError(f"Compte {platform} non connecté dans Zernio")
-    caption = f"{meta['description']}\n\n{' '.join(meta['hashtags'])}".strip()
-    entry = {"platform": platform, "accountId": account}
-    body = {"content": caption, "mediaItems": [{"type": "video", "url": video_url}],
-            "platforms": [entry], "publishNow": True}
-    if platform == "youtube":
-        entry["platformSpecificData"] = {"title": meta["titre"][:100], "visibility": "public",
-                                         "madeForKids": False}
+def next_slot(hhmm: str, tz: str) -> str | None:
+    """Prochain créneau « HH:MM » (heure locale) au moins 20 min dans le futur, en ISO local (sans décalage)."""
+    if not hhmm:
+        return None
+    h, m = (int(x) for x in hhmm.split(":"))
+    now = dt.datetime.now(ZoneInfo(tz))
+    slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    if slot < now + dt.timedelta(minutes=20):
+        slot += dt.timedelta(days=1)
+    return slot.strftime("%Y-%m-%dT%H:%M:%S")
+
+
+# ------------------------------------------------------------------ Zernio : posts
+def _caption(meta: dict) -> str:
+    tags = " ".join(meta.get("hashtags") or [])
+    return f"{meta.get('description', '')}\n\n{tags}".strip()
+
+
+def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
+    """Crée le post. Renvoie {"url"} si publié, {"post_id", "statut"} s'il est programmé ou encore en traitement."""
+    entry: dict = {"platform": platform, "accountId": account_id(platform)}
+    media: dict = {"type": "video", "url": video_url}
+    body: dict = {"content": _caption(meta)[:5000], "mediaItems": [media], "platforms": [entry]}
+    if meta.get("programmer"):
+        body["scheduledFor"] = meta["programmer"]
+        body["timezone"] = P.get("fuseau", "Europe/Paris")
     else:
-        body["tiktokSettings"] = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
-                                  "allow_duet": True, "allow_stitch": True,
+        body["publishNow"] = True
+    if platform == "youtube":
+        long = meta.get("format") == "long"
+        psd = {"title": meta["titre"][:100], "visibility": YT.get("visibilite", "public"), "madeForKids": False,
+               "categoryId": str(YT.get("categorie_long" if long else "categorie_short", "27")),
+               # YouTube impose de signaler le contenu réaliste modifié/synthétique (voix IA, reconstitutions)
+               "containsSyntheticMedia": bool(YT.get("divulgation_ia", True))}
+        if long and YT.get("playlist_long"):
+            psd["playlistId"] = YT["playlist_long"]
+        if meta.get("premier_commentaire") and YT.get("premier_commentaire", True):
+            psd["firstComment"] = meta["premier_commentaire"][:10000]
+        entry["platformSpecificData"] = psd
+        if meta.get("tags"):
+            body["tags"] = [t.lstrip("#")[:30] for t in meta["tags"]][:15]
+        if meta.get("miniature_url"):
+            media["thumbnail"] = meta["miniature_url"]   # ignorée par YouTube tant que la chaîne n'est pas vérifiée
+    elif platform == "tiktok":
+        body["tiktokSettings"] = {"privacy_level": P.get("tiktok_confidentialite", "PUBLIC_TO_EVERYONE"),
+                                  "allow_comment": True, "allow_duet": True, "allow_stitch": True,
                                   "content_preview_confirmed": True, "express_consent_given": True}
-    r = requests.post(f"{ZERNIO}/posts", headers=_zh(), json=body, timeout=300)
-    if r.status_code not in (200, 201, 207):
+    elif platform == "instagram":
+        if meta.get("premier_commentaire"):
+            entry["platformSpecificData"] = {"firstComment": meta["premier_commentaire"][:2000]}
+    r = requests.post(f"{ZERNIO}/posts", headers={**_zh(), "Idempotency-Key": key}, json=body, timeout=600)
+    if r.status_code not in (200, 201, 202, 207):
         raise PublishError(f"Zernio {platform} {r.status_code}: {r.text[:300]}")
     d = r.json()
     for res in d.get("platformResults", []):
         if res.get("status") == "failed":
             raise PublishError(f"Zernio {platform}: {res.get('error')}")
     post = d.get("post", {})
+    url = _post_url(post)
+    if url:
+        return {"url": url, "post_id": post.get("_id") or post.get("id")}
+    pid = post.get("_id") or post.get("id")
+    if not pid:
+        raise PublishError(f"Zernio {platform}: réponse sans identifiant de post")
+    if post.get("status") == "scheduled":
+        return {"post_id": pid, "statut": "programmée", "pour": meta.get("programmer")}
+    return wait_post(pid, platform, minutes=8 if meta.get("format") != "long" else 25)
+
+
+def _post_url(post: dict) -> str | None:
     for p in post.get("platforms", []):
         if p.get("platformPostUrl"):
             return p["platformPostUrl"]
-    raise PublishError(f"Zernio {platform}: pas d'URL confirmée (statut {post.get('status')})")
+    return None
 
 
-# ------------------------------------------------------------------ Instagram
-def instagram_post(video_url: str, meta: dict) -> str:
+def post_status(pid: str) -> dict:
+    r = requests.get(f"{ZERNIO}/posts/{pid}", headers=_zh(), timeout=30)
+    r.raise_for_status()
+    return r.json().get("post", {})
+
+
+def wait_post(pid: str, platform: str, minutes: int) -> dict:
+    """Suit un post en cours de traitement (upload YouTube d'une vidéo longue : plusieurs minutes)."""
+    end = time.time() + minutes * 60
+    while time.time() < end:
+        time.sleep(20)
+        try:
+            post = post_status(pid)
+        except requests.RequestException:
+            continue
+        url = _post_url(post)
+        if url:
+            return {"url": url, "post_id": pid}
+        errs = [p.get("errorMessage") for p in post.get("platforms", []) if p.get("status") == "failed"]
+        if post.get("status") in ("failed", "cancelled") or errs:
+            raise PublishError(f"Zernio {platform}: {', '.join(e for e in errs if e) or post.get('status')}")
+    return {"post_id": pid, "statut": "en cours"}
+
+
+# ------------------------------------------------------------------ Instagram (API Meta officielle)
+def instagram_post(video_url: str, meta: dict) -> dict:
     token, uid = secret("IG_ACCESS_TOKEN"), secret("IG_USER_ID")
     if not token or not uid:
-        raise PublishError("IG_ACCESS_TOKEN / IG_USER_ID manquants")
-    caption = f"{meta['description']}\n\n{' '.join(meta['hashtags'])}".strip()[:2200]
+        raise NotConnected("IG_ACCESS_TOKEN / IG_USER_ID manquants")
     r = requests.post(f"{IG}/{uid}/media", timeout=60, data={
-        "media_type": "REELS", "video_url": video_url, "caption": caption,
+        "media_type": "REELS", "video_url": video_url, "caption": _caption(meta)[:2200],
         "share_to_feed": "true", "access_token": token})
     if r.status_code != 200:
         raise PublishError(f"Instagram création {r.status_code}: {r.text[:300]}")
@@ -107,7 +223,10 @@ def instagram_post(video_url: str, meta: dict) -> str:
     link = requests.get(f"{IG}/{mid}", params={"fields": "permalink", "access_token": token}, timeout=30).json()
     if not link.get("permalink"):
         raise PublishError("Instagram: publication non confirmée")
-    return link["permalink"], mid
+    if meta.get("premier_commentaire"):
+        requests.post(f"{IG}/{mid}/comments", timeout=30,
+                      data={"message": meta["premier_commentaire"][:2000], "access_token": token})
+    return {"url": link["permalink"], "id": mid}
 
 
 def refresh_instagram_token() -> str | None:
@@ -122,21 +241,65 @@ def refresh_instagram_token() -> str | None:
 
 
 # ------------------------------------------------------------------ orchestration
-def publish(platform: str, path: Path, meta: dict, public_url: str | None = None, retries: int = 2) -> dict:
+def publish(platform: str, path: Path, meta: dict, key: str | None = None, retries: int = 2) -> dict:
+    """Publie une vidéo. Renvoie toujours un dict :
+    {"ok": True, "url"} | {"ok": True, "post_id", "statut"} (programmée / en cours) |
+    {"ok": False, "manuel": True, "error"} (compte absent → kit manuel) | {"ok": False, "error"}."""
+    key = key or str(uuid.uuid4())
     last = None
     for attempt in range(retries + 1):
         try:
-            url = public_url or upload_media(path)
-            pid = None
-            if platform == "instagram":
-                post_url, pid = instagram_post(url, meta)
+            via_meta = platform == "instagram" and P.get("instagram_via", "meta") == "meta"
+            if via_meta:
+                if not (secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")):
+                    raise NotConnected("Instagram non connecté (IG_ACCESS_TOKEN / IG_USER_ID)")
             else:
-                post_url = zernio_post(platform, url, meta)
-            return {"ok": True, "url": post_url, "media_url": url, "id": pid}
-        except (PublishError, requests.RequestException) as e:
+                account_id(platform)                       # vérifie le compte AVANT d'envoyer 1 Go
+            m = dict(meta)
+            if m.get("miniature") and platform == "youtube" and not m.get("miniature_url"):
+                try:
+                    m["miniature_url"] = upload_media(Path(m["miniature"]), "image/jpeg")
+                except (PublishError, requests.RequestException, OSError) as e:
+                    log.warning("Miniature non envoyée : %s", e)
+            url = upload_media(path)
+            res = instagram_post(url, m) if via_meta else zernio_post(platform, url, m, key)
+            return {"ok": True, **res}
+        except NotConnected as e:
+            log.info("Publication %s : %s → kit manuel", platform, e)
+            return {"ok": False, "manuel": True, "error": str(e)}
+        except (PublishError, requests.RequestException, OSError) as e:
             last = str(e)
             log.warning("Publication %s échec %s/%s: %s", platform, attempt + 1, retries + 1, last)
-            if "manquant" in last or "non connecté" in last:
-                break  # inutile de réessayer
+            if "15 minutes" in last or "verif" in last.lower():
+                break                                       # limite de chaîne non vérifiée : réessayer ne sert à rien
             time.sleep(30 * (attempt + 1))
     return {"ok": False, "error": last}
+
+
+def check_pending(runs: list[dict]) -> list[str]:
+    """Appelé par le poller : complète les posts programmés / en cours dont l'URL n'est pas encore connue."""
+    out = []
+    if not secret("ZERNIO_API_KEY"):
+        return out
+    for d in runs:
+        changed = False
+        for plat, v in (d.get("videos") or {}).items():
+            pid = v.get("post_id")
+            if not pid or v.get("post_url") or v.get("statut") not in ("programmée", "en cours"):
+                continue
+            try:
+                post = post_status(pid)
+            except requests.RequestException:
+                continue
+            url = _post_url(post)
+            if url:
+                v["post_url"], v["statut"] = url, "publiée"
+                out.append(f"✅ En ligne ({plat}) : {url}")
+                changed = True
+            elif post.get("status") in ("failed", "cancelled"):
+                errs = ", ".join(p.get("errorMessage") or "" for p in post.get("platforms", []))
+                v["statut"], v["publish_error"] = "échec", errs or post.get("status")
+                out.append(f"❌ Publication {plat} échouée : {v['publish_error']}")
+                changed = True
+        d["_changed"] = changed
+    return out
