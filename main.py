@@ -214,6 +214,37 @@ def poll():
         print(f"suivi des publications : {e}")
 
 
+def _watchdog(argv):
+    """Garde-fou : un run ne peut plus rester figé des heures.
+    - toutes les 15 min, la pile Python est écrite dans le log GitHub (on voit où ça bloque) ;
+    - au-delà de la limite (shorts 95 min, long 330 min), message Telegram puis arrêt propre du run."""
+    import faulthandler
+    import threading
+    import time as _t
+    faulthandler.dump_traceback_later(int(CFG.get("garde_fou", {}).get("pile_toutes_les_s", 900)), repeat=True)
+    g = CFG.get("garde_fou", {})
+    limite = g.get("long_min", 330) if "LONG" in [a.upper() for a in argv] else g.get("court_min", 95)
+    debut = _t.time()
+
+    def stop():
+        etape = "?"
+        try:
+            last = all_runs()[-1]
+            etape = f"{last['keyword']} — étape {last.get('step')}"
+        except Exception:
+            pass
+        try:
+            notify.send(f"⛔ {' '.join(argv)} arrêté après {int((_t.time() - debut) / 60)} min ({etape}). "
+                        "Rien n'a été publié par ce run. Renvoie la commande pour réessayer.")
+        finally:
+            faulthandler.dump_traceback(all_threads=True)
+            os._exit(3)
+
+    t = threading.Timer(limite * 60, stop)
+    t.daemon = True
+    t.start()
+
+
 def main(argv):
     if not argv:
         print(HELP)
@@ -227,6 +258,8 @@ def main(argv):
             subprocess.run(["gh", "secret", "set", "IG_ACCESS_TOKEN", "--body", t], check=True)
             print("Jeton Instagram renouvelé")
     else:
+        if argv[0].upper() not in ("STATUS", "STATS", "BUDGET", "STOP", "START"):
+            _watchdog(argv)
         out = handle(" ".join(argv))
         if out:
             print(out)

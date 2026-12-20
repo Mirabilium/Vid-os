@@ -21,9 +21,10 @@ voix:
   # edge = secours gratuit, lu phrase par phrase avec pauses. Si Gemini refuse (quota), edge prend le relais.
   moteurs: ["gemini", "edge"]
   mastering: true               # EQ chaleur + de-esser + compresseur + petite pièce (les deux moteurs)
+  edge_timeout_s: 45            # une phrase edge-tts qui ne répond pas en 45 s = nouvel essai (avant : blocage infini)
   whisper_modele: "base"        # horodatage des mots pour la voix Gemini (gratuit, CPU)
   gemini:
-    modeles: ["gemini-3.8-flash-tts-preview", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    modeles: ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]   # 3.8-tts n'existe pas (404)
     voix: ["Charon", "Algenib", "Iapetus"]   # graves et posées ; même voix pour les 3 versions d'une vidéo
     consigne: >-
       Narrateur de mini-documentaire, en français. Voix grave, posée, intime, comme quelqu'un qui raconte une
@@ -166,3 +167,9 @@ longue:
   max_corrections: 1
   relecture_ensemble: true      # relecture complète de l'épisode après la rédaction par blocs (1 appel)
   publier_auto: true            # publie si le compte YouTube est connecté dans Zernio, sinon kit manuel
+
+# Garde-fou anti-blocage (main.py) : arrêt + message Telegram au-delà de ces durées
+garde_fou:
+  court_min: 95                 # shorts (3 versions)
+  long_min: 330                 # vidéo longue
+  pile_toutes_les_s: 900        # toutes les 15 min, la pile Python est écrite dans le log GitHub
