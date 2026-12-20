@@ -42,8 +42,11 @@ def _thumb(path: str) -> bytes:
     return r.stdout
 
 
+_ko: dict[str, int] = {}   # échecs (délai dépassé / 5xx) par modèle pendant ce run
+
+
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
-        images: list[str] | None = None, timeout: int = 120) -> dict:
+        images: list[str] | None = None, timeout: int = 90) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits)."""
     from .lang import directive
@@ -76,6 +79,8 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
     body = build_body(use_search)
     last_err = None
     for model in CFG["llm"]["modeles"]:
+        if _ko.get(model, 0) >= 2:
+            continue   # modèle en panne (2 échecs d'affilée dans ce run) : on passe directement au suivant
         attempt = 0
         while attempt < 3:
             attempt += 1
@@ -90,7 +95,8 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
                     json=body, timeout=timeout)
             except requests.RequestException as e:
                 last_err = str(e)
-                continue
+                _ko[model] = _ko.get(model, 0) + 1
+                break    # délai dépassé : inutile de réattendre 2 min sur le même modèle
             if r.status_code != 200 and use_search:
                 # recherche refusée (niveau gratuit) -> on la coupe et on réessaie tout de suite sans
                 log.warning("Recherche Google refusée (%s) -> vérification sans recherche", r.status_code)
@@ -109,7 +115,10 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
                 continue
             if r.status_code >= 500:
                 last_err = f"{model} {r.status_code}"
-                time.sleep(10 * attempt)
+                if attempt >= 2:
+                    _ko[model] = _ko.get(model, 0) + 1
+                    break
+                time.sleep(8)
                 continue
             if r.status_code != 200:
                 last_err = f"{model} {r.status_code}: {r.text[:300]}"
@@ -121,6 +130,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
             except Exception as e:
                 last_err = f"réponse illisible: {e}"
                 continue
+            _ko[model] = 0
             spend("gemini", 0.0)
             if run is not None:
                 run.d["llm_calls"] += 1

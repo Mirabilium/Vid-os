@@ -79,6 +79,9 @@ def _sentences(text: str) -> list[str]:
 
 
 # ------------------------------------------------------------------ 1. Gemini TTS
+_TTS_KO: set[str] = set()   # modèles TTS en échec pendant ce run
+
+
 def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = None) -> bool:
     g = _vcfg().get("gemini", {})
     key = secret("GEMINI_API_KEY")
@@ -100,6 +103,8 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     for model in g.get("modeles", []):
+        if model in _TTS_KO:
+            continue                       # modèle déjà en échec dans ce run : on ne reperd pas de temps
         for attempt in range(2):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -107,7 +112,8 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
                                   json=body, timeout=180)
             except requests.RequestException as e:
                 log.warning("Gemini TTS %s : %s", model, e)
-                continue
+                _TTS_KO.add(model)
+                break
             if r.status_code == 429:
                 log.warning("Gemini TTS %s : quota (%s)", model, r.text[:200])
                 if "limit: 0" in r.text or "PerDay" in r.text:
@@ -119,6 +125,7 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
                 continue
             if r.status_code != 200:
                 log.warning("Gemini TTS %s : %s %s", model, r.status_code, r.text[:200])
+                _TTS_KO.add(model)
                 break
             try:
                 part = next(p for p in r.json()["candidates"][0]["content"]["parts"] if "inlineData" in p)
@@ -126,8 +133,13 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
                 m = re.search(r"rate=(\d+)", part["inlineData"].get("mimeType", ""))
                 _write_wav(out_wav, pcm, int(m.group(1)) if m else SR)
             except Exception as e:
-                log.warning("Gemini TTS %s : réponse illisible (%s)", model, e)
-                continue
+                try:
+                    fin = r.json()["candidates"][0].get("finishReason")
+                except Exception:
+                    fin = r.text[:200]
+                log.warning("Gemini TTS %s : réponse sans audio (%s, fin=%s)", model, e, fin)
+                _TTS_KO.add(model)
+                break
             if _probe_duration(out_wav) < 1.0:
                 continue
             spend("gemini-tts", eur)
@@ -244,7 +256,8 @@ def _edge(text: str, voice: str, rate: str, out_dir: Path, name: str) -> tuple[P
         ws = None
         for attempt in range(3):
             try:
-                ws = asyncio.run(_edge_chunk(sent, voice, f"{r:+d}%", pitch, mp3))
+                ws = asyncio.run(asyncio.wait_for(_edge_chunk(sent, voice, f"{r:+d}%", pitch, mp3),
+                                                  timeout=_vcfg().get("edge_timeout_s", 45)))
                 if ws and mp3.stat().st_size > 500:
                     break
             except Exception as e:
