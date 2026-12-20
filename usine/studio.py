@@ -47,11 +47,31 @@ def build_plan(scenes: list[dict], seed: int, direction: dict | None = None) -> 
                               "lien": (sc.get("spec") or {}).get("lien")}
             elif kind in ("document", "carte", "chiffre"):
                 items[vid] = {"type": kind, **(sc.get("spec") or {})}
+            elif kind == "tableau":
+                # relier les preuves : les images déjà montrées tombent sur le bureau une à une, reliées par un fil rouge
+                pieces, prev = [], None
+                for j, pc in enumerate((sc.get("spec") or {}).get("pieces", [])):
+                    pid = f"piece:{pc['id']}"
+                    if pid not in items:
+                        items[pid] = {"type": "photo", "src": Path(pc["src"]).resolve().as_uri(),
+                                      "archive": bool(pc.get("archive")), "legende": pc.get("legende", ""),
+                                      "t0": round(sc["s"] + 0.1 + j * 0.45, 3), "lien": prev}
+                    pieces.append(pid)
+                    prev = pid
+                if len(pieces) < 2:
+                    continue
+                items[vid] = {"group": pieces}
             else:
                 continue
+        if kind == "tableau" or "group" in items.get(vid, {}):
+            grp = items[vid]["group"]
+            shots.append({"s": round(sc["s"], 3), "e": round(sc["e"], 3), "item": grp[0], "group": grp,
+                          "variant": sc.get("variant", 0), "fx": sc.get("effet") or ""})
+            continue
         shots.append({"s": round(sc["s"], 3), "e": round(sc["e"], 3), "item": vid, "variant": sc.get("variant", 0),
                       "fx": sc.get("effet") or ""})
     d = direction or {}
+    items = {k: v for k, v in items.items() if "group" not in v}        # un tableau n'est pas un objet du plateau
     return {"items": items, "shots": shots, "seed": seed, "decor": d.get("decor", "bureau"), "trans": d.get("trans", 0.6),
             "motionBlur": CFG["video"].get("flou_mouvement", True)}
 
@@ -77,6 +97,35 @@ def render_frames(plan: dict, duration: float, W: int, H: int, fps: int, page: P
                 yield base64.b64decode(url.split(",", 1)[1])
         finally:
             browser.close()
+
+
+class DeskSession:
+    """Bureau 3D piloté image par image, à la demande (montage hybride : seuls les passages au bureau sont rendus)."""
+
+    def __init__(self, plan: dict, W: int, H: int, fps: int):
+        from playwright.sync_api import sync_playwright
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch(executable_path=_chrome(), args=CHROME_ARGS)
+        self.page = self._browser.new_page(viewport={"width": 400, "height": 400})
+        self.page.on("pageerror", lambda e: log.warning("studio3d (page): %s", e))
+        self.page.goto(ENGINE.resolve().as_uri())
+        self.page.wait_for_function("typeof window.init === 'function'", timeout=60000)
+        self.page.evaluate("cfg => window.init(cfg)", {**plan, "W": W, "H": H, "fps": fps})
+        self.n = 0
+
+    def frame(self, t: float):
+        import cv2
+        import numpy as np
+        url = self.page.evaluate(f"window.frame({t:.4f})")
+        self.n += 1
+        return cv2.imdecode(np.frombuffer(base64.b64decode(url.split(",", 1)[1]), np.uint8), cv2.IMREAD_COLOR)
+
+    def close(self):
+        try:
+            self._browser.close()
+        finally:
+            self._pw.stop()
+        log.info("Bureau 3D : %d images rendues", self.n)
 
 
 GRADE = "noise=alls=5:allf=t,vignette=angle=PI/4.6"   # grain pellicule + vignette légère

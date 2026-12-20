@@ -13,16 +13,18 @@ import xml.etree.ElementTree as ET
 
 import requests
 
+from .lang import LANG
 from .core import DATA, log, read_json, secret, write_json
 
 UA = {"User-Agent": "usine-videos/1.0 (outil perso de veille ; contact via le repo GitHub)"}
 CACHE = DATA / "trends_cache.json"
-SKIP = ("Wikipédia:", "Spécial:", "Fichier:", "Portail:", "Accueil", "Modèle:", "Catégorie:")
+SKIP = ("Wikipédia:", "Spécial:", "Fichier:", "Portail:", "Accueil", "Modèle:", "Catégorie:", "Wikipedia:", "Special:",
+        "File:", "Portal:", "Main_Page", "Main Page", "Template:", "Category:", "Help:")
 
 
 def wikipedia_top(n=40):
     d = dt.date.today() - dt.timedelta(days=1)
-    url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/fr.wikipedia/all-access/"
+    url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{LANG}.wikipedia/all-access/"
            f"{d:%Y/%m/%d}")
     r = requests.get(url, headers=UA, timeout=20)
     r.raise_for_status()
@@ -31,7 +33,7 @@ def wikipedia_top(n=40):
 
 
 def google_trends(n=20):
-    r = requests.get("https://trends.google.com/trending/rss?geo=FR", headers=UA, timeout=20)
+    r = requests.get(f"https://trends.google.com/trending/rss?geo={'US' if LANG == 'en' else 'FR'}", headers=UA, timeout=20)
     r.raise_for_status()
     root = ET.fromstring(r.content)
     return [i.findtext("title") for i in root.iter("item")][:n]
@@ -42,7 +44,7 @@ def youtube_popular(n=25):
     if not key:
         return []
     r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=20, params={
-        "part": "snippet,statistics,contentDetails", "chart": "mostPopular", "regionCode": "FR",
+        "part": "snippet,statistics,contentDetails", "chart": "mostPopular", "regionCode": "US" if LANG == "en" else "FR",
         "maxResults": 50, "key": key})
     r.raise_for_status()
     out = []

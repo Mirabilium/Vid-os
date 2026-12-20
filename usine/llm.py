@@ -46,6 +46,8 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
         images: list[str] | None = None, timeout: int = 120) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits)."""
+    from .lang import directive
+    prompt = prompt + directive()          # langue des vidéos (anglais) : règle ajoutée à chaque appel
     key = secret("GEMINI_API_KEY")
     if not key:
         raise LLMError("GEMINI_API_KEY manquante (voir docs/API_CONFIGURATION.md)")

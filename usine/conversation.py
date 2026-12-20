@@ -18,6 +18,7 @@ from pathlib import Path
 import numpy as np
 
 from . import direction, notify, scriptlint, studio, writer
+from . import lang
 from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -204,8 +205,13 @@ def _gemini_dialogue(lines: list[tuple[str, str]], out: Path, voix=None, consign
     names = {"A": "Alex", "B": "Sam"}
     va, vb = voix or C.get("voix_gemini", ["Puck", "Charon"])
     text = "\n".join(f"{names[s]}: {t}" for s, t in lines)
-    prompt = (f"{consigne or DR['voix']} Alex et Sam lisent exactement les messages suivants, sans rien ajouter ni retirer, "
-              f"avec de courtes pauses entre les messages :\n\n{text}")
+    if lang.en():
+        prompt = (f"Alex and Sam read the following messages in ENGLISH with natural American accents, exactly as "
+                  f"written, adding and removing nothing, with short pauses between messages. Performance direction "
+                  f"(in French): {consigne or DR['voix']}\n\n{text}")
+    else:
+        prompt = (f"{consigne or DR['voix']} Alex et Sam lisent exactement les messages suivants, sans rien ajouter ni retirer, "
+                  f"avec de courtes pauses entre les messages :\n\n{text}")
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {
                 "speakerVoiceConfigs": [
@@ -293,7 +299,7 @@ def voices(script: dict, out_dir: Path, tag: str, voix_gemini=None, voix_edge=No
         if ok and idx:
             engine = "gemini"
     if engine != "gemini":
-        va, vb = voix_edge or C.get("voix_edge", ["fr-FR-RemyMultilingualNeural", "fr-FR-HenriNeural"])
+        va, vb = voix_edge or C.get("voix_edge", ["en-US-AndrewMultilingualNeural", "en-US-BrianMultilingualNeural"])
         for i in idx:
             m = script["messages"][i]
             got = _edge(m["texte"], va if m["de"] == "A" else vb, "+4%", out_dir, f"{tag}-m{i}")
@@ -391,7 +397,8 @@ def produce(run: Run, script: dict, images: dict, fmt: str, seed: int) -> dict:
         if src.get("image"):
             m["legende"] = script["visuels"].get(src["image"], {}).get("legende", "")
     plan = {"titre": script.get("titre", ""), "accroche": "" if land else script.get("accroche_ecran", ""),
-            "participants": {"A": script["A"], "B": script["B"]}, "messages": msgs, "seed": seed}
+            "participants": {"A": script["A"], "B": script["B"]}, "messages": msgs, "seed": seed,
+            "txt_ecrit": lang.t("ecrit"), "txt_en_ligne": lang.t("en_ligne")}
     vpath, spath = run.dir / f"{tag}.voix.wav", run.dir / f"{tag}.sfx.wav"
     _wav(vpath, voice)
     _wav(spath, sfx(events, msgs, total) * 32767 * 0.5)
@@ -514,7 +521,7 @@ def run_conversation(keyword: str, test: bool = False, fmt: str = "short", resum
             meta = {"titre": pm.get("titre") or script.get("titre", ""),
                     "description": build_description({"description": pm.get("description") or script.get("description", "")},
                                                       facts, credits, False)
-                    + "\nConversation imaginaire entre deux époques : les faits sont réels, le dialogue est fictif.",
+                    + "\n" + lang.t("fictif"),
                     "hashtags": pm.get("hashtags") or [], "tags": script.get("tags", []),
                     "premier_commentaire": script.get("premier_commentaire", ""),
                     "titres_possibles": script.get("titres", [])}

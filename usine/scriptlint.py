@@ -20,9 +20,18 @@ CREUX = [
     r"dans les méandres", r"au cœur de", r"un voyage (fascinant|incroyable)",
 ]
 FIN_INTERDITE = [r"abonne", r"\blike\b", r"cloche", r"commentaire.{0,20}(dis|écris)", r"partage (cette|la) vid"]
+# équivalents anglais (identite.langue: en)
+CREUX_EN = [r"did you know", r"in this video", r"today we", r"today i", r"subscribe", r"don't forget to",
+            r"smash (that|the) like", r"hit the bell", r"stay (until|till) the end", r"you won'?t believe",
+            r"without further ado", r"once upon a time", r"buckle up", r"\bincredible\b", r"\bmind[- ]?blowing",
+            r"\bliterally\b", r"\bfascinating\b", r"\bjaw[- ]dropping", r"let'?s dive", r"let'?s get started",
+            r"\bdelve\b", r"journey through"]
+FIN_INTERDITE_EN = [r"subscribe", r"\blike\b.{0,20}(video|button)", r"\bbell\b", r"comment below", r"share this video"]
 NOTATIONS = [r"\^", r"≈", r"~", r"\d\s*[x×]\s*10", r"\be\d+\b"]
 DEBUTS = ("et là", "mais", "imagine", "en fait", "du coup", "alors", "sauf que", "et pourtant", "or")
-MOTS_OUTILS = set("""alors aussi autre avant avec avoir cette celle celui comme comment dans depuis devant
+MOTS_OUTILS = set("""about after again against because before being between could didn't doesn't during
+everyone everything nobody nothing people should something themselves there these thing things those through
+would which while years without""".split()) | set("""alors aussi autre avant avec avoir cette celle celui comme comment dans depuis devant
 donc elle elles encore entre était étaient être faire fait leur leurs mais même moins notre nous parce
 pendant peut plus pour pourquoi quand quelque sans selon sont sous tous tout toute toutes très vers voilà
 votre vous avait avaient aurait après encore entre jamais toujours personne quelqu chose choses""".split())
@@ -44,19 +53,23 @@ def lint(scenes: list[str], kind: str = "short") -> dict:
     sents = _sentences(text)
     max_w = 24 if kind == "short" else 30
 
-    for pat in CREUX:
+    from .lang import en
+    for pat in (CREUX_EN if en() else CREUX):
         m = re.search(pat, low)
         if m:
             graves.append(f"formule creuse à supprimer : « {m.group(0)} »")
     if scenes:
         last = scenes[-1].lower()
-        if any(re.search(p, last) for p in FIN_INTERDITE):
+        if any(re.search(p, last) for p in (FIN_INTERDITE_EN if en() else FIN_INTERDITE)):
             graves.append("la fin demande d'interagir (abonnement, like, partage) : finir sur une image ou une vraie question")
         first = scenes[0]
         nw = len(_words(first))
         if kind == "short" and nw > 14:
             graves.append(f"accroche trop lente ({nw} mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension")
-        if re.match(r"^(en|au|le|la|dans les?)\s+(\d{3,4}|janvier|février|mars|avril|mai|juin|juillet|août|"
+        if en() and re.match(r"^(in|on|back in|during)\s+(the\s+)?(\d{3,4}|january|february|march|april|may|june|"
+                             r"july|august|september|october|november|december|\w+ century)", first.lower()):
+            graves.append("ça commence par le contexte (date/lieu) : ouvrir sur le moment fort, le contexte vient après")
+        elif re.match(r"^(en|au|le|la|dans les?)\s+(\d{3,4}|janvier|février|mars|avril|mai|juin|juillet|août|"
                     r"septembre|octobre|novembre|décembre|\w+ siècle)", first.lower()):
             graves.append("ça commence par le contexte (date/lieu) : ouvrir sur le moment fort, le contexte vient après")
     long_s = [s for s in sents if len(_words(s)) > max_w]
@@ -69,10 +82,11 @@ def lint(scenes: list[str], kind: str = "short") -> dict:
     # tutoiement / vouvoiement mélangés
     tu = len(re.findall(r"\b(tu|toi|ton|ta|tes|t')\b", low))
     vous = len(re.findall(r"\b(vous|votre|vos)\b", low))
-    if tu >= 2 and vous >= 2:
+    if tu >= 2 and vous >= 2 and not en():
         conseils.append(f"tutoiement et vouvoiement mélangés ({tu} « tu » / {vous} « vous ») : tutoyer partout")
     # tics de début de phrase
-    starts = Counter(next((d for d in DEBUTS if s.lower().startswith(d + " ") or s.lower().startswith(d + ",")), None)
+    debuts = ("and then", "but", "imagine", "actually", "so", "except", "and yet", "now") if en() else DEBUTS
+    starts = Counter(next((d for d in debuts if s.lower().startswith(d + " ") or s.lower().startswith(d + ",")), None)
                      for s in sents)
     starts.pop(None, None)
     lim = 2 if kind == "short" else max(4, len(sents) // 25)

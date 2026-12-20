@@ -5,8 +5,9 @@
 
 identite:
   nom: "Le Saviez-Tu"          # nom de créateur affiché (modifiable)
-  langue: fr
-  niche: "mini-documentaires : histoires vraies, sourcées, racontées comme des thrillers"
+  langue: en                    # en = vidéos en anglais (voix, sous-titres, textes, sources) ; fr = en français
+                                # (les rapports Telegram restent en français)
+  niche: "mini-documentaires en anglais : histoires vraies, sourcées, racontées comme des thrillers"
 
 # Modèles texte (Gemini, niveau gratuit). Le premier qui répond est utilisé.
 llm:
@@ -32,25 +33,26 @@ voix:
     payant: false               # true si la clé a la facturation activée (≈ 0,02 € par narration de 40 s)
     eur_par_minute: 0.03
   # Voix de secours edge-tts (les « Multilingual » sont les plus naturelles)
-  liste: ["fr-FR-RemyMultilingualNeural", "fr-FR-VivienneMultilingualNeural"]
+  liste: ["en-US-AndrewMultilingualNeural", "en-US-BrianMultilingualNeural", "en-US-AvaMultilingualNeural"]
+  # en français : ["fr-FR-RemyMultilingualNeural", "fr-FR-VivienneMultilingualNeural"]
 
 # Une vidéo différente par plateforme
 plateformes:
   youtube:
     actif: true
-    duree_cible_s: [30, 50]     # rétention avant tout
+    duree_cible_s: [40, 60]     # histoire racontée en entier (dénouement compris), sans remplissage
     debit_voix: "+2%"
     style_sous_titres: punchy
   tiktok:
     actif: true
-    duree_cible_s: [30, 45]     # 1er test à 60 s = trop long pour une curiosité ; on vise la rétention
+    duree_cible_s: [38, 58]     # rythme rapide, mais l'histoire va jusqu'au bout
     remuneration: false         # true quand le compte est éligible au Creator Rewards (10k abonnés, 100k vues/30 j)
     duree_remuneration_s: [62, 85]   # alors : versions TikTok de plus d'1 min (seules payées), sans remplissage
     debit_voix: "+4%"
     style_sous_titres: punchy
   instagram:
     actif: true
-    duree_cible_s: [22, 38]     # court, esthétique, fait pour être sauvegardé/partagé
+    duree_cible_s: [32, 50]     # le plus court et le plus soigné, dénouement compris
     debit_voix: "+0%"
     style_sous_titres: clean
 
@@ -66,7 +68,9 @@ video:
 
 images:
   # studio = plateau 3D (bureau d'enquête, caméra continue, cartes, documents, chiffres 2D) — voir render3d/
-  rendu: studio                 # studio | plein_ecran (images en plein écran) | split (ancien rendu)
+  # hybride = documentaire illustré : images plein écran (archives / illustrations) avec mouvements et fondus,
+  #           bureau 3D seulement pour cartes, documents, chiffres et tableaux qui relient les preuves (usine/montage.py)
+  rendu: hybride                # hybride | studio (tout sur le bureau 3D) | plein_ecran | split (ancien rendu)
   fournisseurs: ["pollinations", "gemini"]   # dans l'ordre ; pollinations = crédit gratuit quotidien
   # Modèles Pollinations essayés dans l'ordre (le 1er qui répond est facturé en pollen, pas les autres)
   modeles: "tongyi-mai/z-image-turbo,black-forest-labs/flux.1-schnell"
@@ -74,10 +78,14 @@ images:
   gemini_payant: false          # true = autorise Gemini Image (~0,04 €/image) si Pollinations échoue
   gemini_modele: "gemini-2.5-flash-image"
   gemini_eur_par_image: 0.04
-  max_par_sujet: 12             # images partagées par les 3 versions (archives + reconstitutions)
+  max_par_sujet: 20             # visuels partagés par les 3 versions (1 plan ≈ 2,5-3,5 s)
+  max_illustrations: 8          # images générées par vidéo (Pollinations gratuit 1 / 46 s → ~6 min)
+  banque_archives: 24           # images libres des articles Wikipédia du sujet, proposées au rédacteur
   style: "documentary photography, 35mm film, natural light, shallow depth of field, subtle film grain"
   # Reconstitutions : volontairement "maquette 3D" (honnête, cohérent, jamais une fausse photo)
   style_reconstitution: "cinematic documentary reconstruction, detailed miniature diorama shot like a 35mm anamorphic film still, chiaroscuro low-key lighting, volumetric haze, muted teal and amber palette, matte materials, shallow depth of field, figures seen from behind or far away, no faces, no text"
+  # Illustrations plein écran (nouveau montage) : image d'époque cinématographique, jamais de visage en gros plan
+  style_illustration: "cinematic historical documentary still, 35mm film photograph, natural period-accurate details, soft directional light, atmospheric haze, muted colors, shallow depth of field, people seen from behind or at a distance, no close-up faces, no text, no letters"
   pause_s: 46                   # palier gratuit Pollinations : 1 image / 45 s
 
 qualite:
@@ -96,7 +104,7 @@ conversation:
   messages_long: [170, 280]
   duree_short: [40, 75]         # secondes
   voix_gemini: ["Puck", "Charon"]          # A (gauche) / B (droite), en un seul appel Gemini TTS multi-voix
-  voix_edge: ["fr-FR-RemyMultilingualNeural", "fr-FR-HenriNeural"]   # secours, message par message
+  voix_edge: ["en-US-AndrewMultilingualNeural", "en-US-BrianMultilingualNeural"]   # secours, message par message
   repliques_par_appel: 24
   dans_auto: true               # AUTO peut choisir ce format (selon tes stats)
 
@@ -113,7 +121,7 @@ apprentissage:
 publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
   auto_par_jour: 2
-  hashtags_fixes: ["#histoirevraie", "#culturegenerale", "#documentaire"]
+  hashtags_fixes: ["#truestory", "#history", "#documentary"]   # en français : #histoirevraie #culturegenerale #documentaire
   fuseau: Europe/Paris
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).
   # "zernio" = Instagram aussi via Zernio (3e compte = 6 $/mois).

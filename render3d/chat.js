@@ -134,7 +134,7 @@ function header(t) {
   ctx.fillText(String(A.nom || "").slice(0, 26), chat.x + 222 * k, chat.y + h * 0.53);
   const typingA = cfg.messages.some((m) => m.de === "A" && t >= m.s - m.tape && t < m.s);
   ctx.font = `400 ${32 * k}px ${FONT}`; ctx.fillStyle = typingA ? "#4f8cff" : "rgba(255,255,255,0.55)";
-  ctx.fillText(typingA ? "écrit…" : (A.statut || "en ligne"), chat.x + 222 * k, chat.y + h * 0.78);
+  ctx.fillText(typingA ? (cfg.txt_ecrit || "écrit…") : (A.statut || cfg.txt_en_ligne || "en ligne"), chat.x + 222 * k, chat.y + h * 0.78);
   // l'autre participant en petit à droite (on sait qui écrit à qui)
   avatar(B, chat.x + chat.w - 80 * k, chat.y + h * 0.56, 34 * k);
 }

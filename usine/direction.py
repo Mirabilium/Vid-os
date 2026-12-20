@@ -20,6 +20,7 @@ D = {
     "documentaire": {
         "decor": "bureau", "trans": 0.6, "sous_titres": "cinema", "max_plan": 5.5, "grain": 5, "vignette": "PI/4.6", "grade": "",
         "musique": "sombre", "sfx": "papier",
+        "transitions": ["fondu", "zoom", "lumiere", "fondu", "glisse"], "trans_s": 0.6,
         "voix": ("Narrateur de mini-documentaire, en français. Voix grave, posée, intime, comme quelqu'un qui "
                  "raconte une histoire vraie étonnante à un ami. Rythme naturel, vraies respirations, silences "
                  "avant les révélations, jamais théâtral, jamais publicitaire."),
@@ -29,7 +30,8 @@ D = {
         # décor sombre, lampe torche qui balaie, scintillement, caméra qui s'approche lentement, étalonnage froid
         "decor": "horreur", "trans": 0.95, "max_plan": 4.6, "grain": 11, "vignette": "PI/3.4",
         "grade": "eq=saturation=0.55:contrast=1.12:brightness=-0.03,colorbalance=bs=0.07:bm=0.03:rh=-0.03",
-        "musique": "horreur", "sfx": "horreur", "sous_titres": "cinema",   # sobre, inquiétant : pas de mot surligné en couleur
+        "musique": "horreur", "sfx": "horreur", "sous_titres": "cinema",
+        "transitions": ["noir", "fondu", "flou", "noir"], "trans_s": 0.85,   # sobre, inquiétant : pas de mot surligné en couleur
         "voix": ("Narrateur d'histoires vraies qui font peur, en français. Voix basse, lente, presque murmurée par "
                  "moments, très calme, comme quelqu'un qui raconte tard le soir quelque chose qu'il n'arrive pas à "
                  "expliquer. Longs silences avant les détails glaçants. Jamais de cri, jamais de ton exagéré : "
@@ -49,6 +51,7 @@ D = {
         "decor": "enquete", "trans": 0.7, "sous_titres": "cinema", "max_plan": 4.8, "grain": 6, "vignette": "PI/4.2",
         "grade": "eq=saturation=0.85:contrast=1.06,colorbalance=bs=0.03:hs=0.02",
         "musique": "enquete", "sfx": "enquete",
+        "transitions": ["fondu", "glisse", "zoom", "flou"], "trans_s": 0.55,
         "voix": ("Narrateur de true crime, en français. Voix posée, grave, méthodique, comme un enquêteur qui "
                  "reprend le dossier pièce par pièce. Calme et précis, un peu de tension contenue sur les "
                  "découvertes, respectueux envers les victimes, jamais sensationnaliste."),
@@ -57,10 +60,10 @@ D = {
   2) les indices un par un, dans l'ordre où les enquêteurs les ont trouvés 3) la piste fausse ou l'impasse
   4) le détail qui fait tout basculer 5) la résolution, et ce qu'elle dit des gens.
 - Le spectateur enquête avec toi : « premier indice… », « ce que les enquêteurs ne savent pas encore… ».
-- Visuels : chaque indice a SA fiche ou SA photo sur le tableau (documents type « PIÈCE N°3 », « PROCÈS-VERBAL »,
-  « TÉMOIN », lieux en carte). Champ "lien" sur un visuel = l'identifiant d'un visuel déjà montré auquel il se
-  rattache : un fil rouge sera tendu entre les deux sur le tableau. Relie ce qui est vraiment lié (même personne,
-  même lieu, même objet), pas tout avec tout.
+- Visuels : chaque indice est montré en plein écran (archive ou illustration) au moment où on en parle ;
+  documents type « PIÈCE N°3 », « PROCÈS-VERBAL », « TÉMOIN » sur le bureau pour les écrits clés ; lieux en carte.
+  Quand les indices se rejoignent, une scène "tableau" pose les pièces concernées sur le bureau, reliées par un
+  fil rouge (2 au maximum par short). Relie ce qui est vraiment lié, pas tout avec tout.
 - Uniquement des affaires RÉSOLUES. Jamais de nom d'une personne non condamnée présentée comme coupable.
 - "effet": "choc" sur la phrase où l'affaire bascule (1 par short).""",
     },
@@ -69,6 +72,7 @@ D = {
         "decor": "clair", "trans": 0.42, "max_plan": 3.2, "grain": 3, "vignette": "PI/5.5",
         "grade": "eq=saturation=1.12:contrast=1.04:brightness=0.02",
         "musique": "lumineux", "sfx": "pop",
+        "transitions": ["glisse", "zoom", "fondu", "lumiere"], "trans_s": 0.38,
         "voix": ("Narrateur de vidéos de culture générale, en français. Voix chaleureuse, vive et souriante, "
                  "rythme soutenu mais clair, comme un ami passionné qui a hâte de te raconter le truc suivant. "
                  "Un sourire dans la voix sur les détails drôles, jamais criard, jamais publicitaire."),

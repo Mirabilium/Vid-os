@@ -99,10 +99,20 @@ def evaluate(platform: str, video: dict, voice: dict, editorial: dict, facts: di
     elif dur < lo or dur > hi:
         m -= 2
     wps = len(voice["words"]) / max(1.0, voice["duration"])
-    if not 2.2 <= wps <= 3.6:
+    if not 1.9 <= wps <= 3.6:                 # voix posée de documentaire (respirations comprises)
         m -= 4
+    plan = video.get("duree_moy_plan")
+    if plan and plan > 4.2:                   # montage monotone : un plan qui dure trop
+        m -= 3
+    pe = video.get("part_plein_ecran")
+    if pe is not None and video.get("sim") == "hybride" and pe < 0.55:
+        m -= 3                                # le bureau doit rester un appui, pas le décor principal
     det["montage"] = max(0, m)
     det["mesures"]["mots_par_s"] = round(wps, 2)
+    if plan:
+        det["mesures"]["plan_moyen_s"] = round(plan, 2)
+    if pe is not None:
+        det["mesures"]["plein_ecran"] = round(pe, 2)
 
     # Sous-titres /10 (≤ 2 lignes, largeur dans la zone sûre)
     st = STYLES[pc["style_sous_titres"]]

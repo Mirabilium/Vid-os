@@ -56,36 +56,55 @@ STORYTELLING (ce qui fait qu'une histoire se suit avec plaisir et se comprend du
   Jamais de citation inventée, jamais de dialogue imaginé.
 - Respect des personnes réelles et des victimes : pas de gore, pas de sensationnalisme sur la souffrance.
 - Pas de conseil médical, financier ou juridique.
-- Chiffres courts écrits en lettres (la voix les lit mieux).
-- Fin : jamais "abonne-toi" ; une question ou une image forte."""
+- Fin : jamais "abonne-toi" ; une question ou une image forte.
+HISTOIRE ENTIÈRE ET CLAIRE (obligatoire, même pour la version la plus courte) :
+- L'histoire est racontée EN ENTIER : début, milieu ET dénouement. Le dernier quart dit comment ça s'est
+  TERMINÉ (le résultat concret, ce qu'il est advenu du héros, ce que ça a changé), puis une phrase d'épilogue.
+  Ne jamais s'arrêter sur une étape intermédiaire (« … et les Allemands déplacent leurs troupes » sans dire ce
+  que ça a donné = histoire coupée = refusée). Pour tenir la durée, on raccourcit le milieu, jamais la fin.
+- Explique comme à quelqu'un qui ne connaît RIEN au sujet : avant le « comment », dis le « pourquoi » (l'enjeu,
+  en une phrase simple). Chaque nom d'organisation, opération ou terme technique est expliqué en trois mots la
+  première fois (« l'Abwehr, les services secrets allemands ») ou remplacé par sa définition.
+- Une étape logique par phrase, dans l'ordre : le spectateur ne doit jamais se demander « attends, pourquoi ? ».
+- Citation en langue étrangère : traduite en français (« Churchill l'écrit lui-même : n'importe qui verrait que
+  c'est la Sicile »).
+- Années en chiffres (1943) ; les autres nombres courts en lettres."""
 
-VISUAL_GUIDE = """STORYBOARD = la mise en scène. La vidéo est tournée sur un PLATEAU 3D : un bureau d'enquête (bois, lampe,
-dossiers) où la caméra glisse d'un élément à l'autre, plus des passages 2D plein écran pour les chiffres.
-- La narration est découpée en "scenes" : 1 phrase courte chacune (5 à 12 mots, 2 à 4 secondes). Chaque scène pointe
-  vers UN élément de la banque "visuels" ; la caméra va sur cet élément pendant la phrase. Deux scènes qui se suivent
-  ne montrent jamais le même élément, sauf pour un gros plan voulu sur un détail.
-- Types d'éléments (varie-les, c'est ce qui rend la vidéo vivante) :
-  * "archive" (PRIORITAIRE pour tout ce qui est réel : personnes, lieux, objets, journaux d'époque) : vraie photo
-    cherchée sur Wikimedia Commons. "recherche" = 2 à 5 mots-clés précis en anglais (nom propre + objet + année),
-    ex. "Elmer McCurdy 1911", "Long Beach Pike amusement park". "legende" = 2 à 4 mots écrits sous le tirage
-    (ex. "Okesa, 1911"). Au moins 3 archives si le sujet est historique.
-  * "document" : une feuille dactylographiée posée sur le bureau. "entete" (ex. "RAPPORT DU LÉGISTE"), "titre"
-    (2 à 4 mots choc), "texte" (1 phrase factuelle courte), "date" (tampon rouge, facultatif). Pour un fait clé,
-    un nom, une citation vérifiée.
-  * "carte" : carte ancienne avec épingle(s) et fil rouge. "lieu", "lat", "lon" (coordonnées réelles, décimales),
-    et "vers" {"lieu","lat","lon"} pour un trajet. Dès qu'un lieu ou un déplacement compte dans l'histoire.
-  * "chiffre" : passage 2D plein écran, un nombre qui défile. "valeur" (ex. "66 ans", "10 000"), "legende"
-    (une ligne). Seulement pour un chiffre marquant des faits vérifiés.
-  * "reconstitution" : UNIQUEMENT pour un moment dont il n'existe aucune photo. "prompt" en anglais, très concret,
-    style maquette 3D, pas de visage réaliste, pas de texte. Elle apparaît comme une photo posée sur le bureau.
-    2 maximum par vidéo.
-- Rythme : alterne les types (jamais 3 photos de suite), place la carte tôt pour situer l'histoire, garde le chiffre
-  pour un moment fort. 8 à 12 éléments au total.
-- "incrustation" (facultatif, 1 scène sur 3 max) : lieu et/ou date en majuscules affichés en bas, style
-  documentaire, ex. "NEW YORK · 1912". Seulement s'ils sont dans les faits vérifiés.
+VISUAL_GUIDE = """STORYBOARD = la mise en scène d'un DOCUMENTAIRE ILLUSTRÉ. Pendant la plus grande partie de la vidéo,
+l'écran montre EN PLEIN ÉCRAN une image qui illustre EXACTEMENT ce que dit la phrase (on entend « un pêcheur trouve
+le corps » -> on voit la plage, la barque, le pêcheur). Les images s'enchaînent en fondus et mouvements doux.
+Le BUREAU (plateau 3D : cartes, documents, fils rouges) n'apparaît QUE quand il sert à quelque chose : situer un
+lieu ou un trajet sur la carte, montrer un document ou une citation clé, un chiffre marquant, ou RELIER des pièces.
+- La narration est découpée en "scenes" : 1 scène = 1 plan = 1 phrase courte (6 à 14 mots, 2 à 3,5 secondes).
+  Une phrase longue = 2 scènes. Chaque scène a SON visuel, choisi pour ce qu'elle dit. Jamais le même visuel deux
+  scènes de suite (un visuel peut revenir plus tard comme rappel).
+- Types de visuels :
+  * "archive" (PRIORITÉ ABSOLUE, tout ce qui est réel) : une vraie photo de la « BANQUE D'ARCHIVES » donnée plus haut,
+    désignée par son identifiant : "archive":"a3". Lis les descriptions : prends celle qui montre ce que dit la
+    phrase (la personne dont on parle, le lieu, l'objet, le document d'époque). Utilise le plus d'archives
+    pertinentes possible. Si rien ne convient dans la banque : "recherche" = 2 à 5 mots-clés anglais pour
+    Wikimedia Commons (nom propre + objet + année). "montre" = ce que l'image doit montrer (français).
+  * "illustration" : image générée quand aucune archive ne montre le moment (une scène d'action, un lieu
+    disparu, un objet). "prompt" en anglais, TRÈS concret et simple (sujet + action + lieu + époque + lumière),
+    plan cinématographique d'époque, personnages de dos, de loin ou en silhouette, jamais de visage en gros plan,
+    jamais de texte ni d'écriture. Ex. "a fisherman pulling a body in a life jacket onto a beach at dawn, Spain
+    1943, wide shot, misty". "montre" = ce qu'elle montre (français). {max_illu} maximum.
+  * "carte" (bureau) : "lieu", "lat", "lon" (coordonnées réelles), "vers" {"lieu","lat","lon"} pour un trajet.
+    Dès qu'un lieu ou un déplacement compte : on comprend où on est.
+  * "document" (bureau) : feuille dactylographiée. "entete", "titre" (2 à 4 mots), "texte" (1 phrase factuelle ou
+    une citation vérifiée), "date" (tampon, facultatif). Pour un écrit qui compte dans l'histoire.
+  * "chiffre" (bureau) : "valeur", "legende". Seulement pour un nombre marquant.
+  * "tableau" (bureau) : RELIER LES PREUVES. "pieces" = 2 à 4 identifiants de visuels archive/illustration déjà
+    montrés, posés sur le bureau et reliés par un fil rouge ; "titre" court. Pour le moment où l'on comprend le
+    lien entre les éléments (le plan, la ruse, la solution d'une enquête).
+- Proportions : au moins 70 % des scènes en plein écran (archive / illustration). Bureau : 30 % maximum, jamais
+  plus de 2 scènes de bureau à la suite, et chaque passage au bureau doit être justifié par la phrase.
+- 12 à 20 visuels au total, partagés par les 3 versions.
+- "incrustation" (facultatif, 1 scène sur 3 max) : lieu et/ou date en majuscules, style documentaire,
+  ex. "NEW YORK · 1912". Seulement s'ils sont dans les faits vérifiés.
 - "temoignage": true quand la scène cite une parole réelle (citation vérifiée) : l'écran affichera
   "TÉMOIGNAGE RECONSTITUÉ · voix de synthèse".
-- La 1re scène montre l'élément le plus frappant (elle porte l'accroche)."""
+- La 1re scène montre l'image la plus frappante (elle porte l'accroche) ; la dernière, une image qui résonne."""
 
 HOOK_GUIDE = """ACCROCHE = 80 % du résultat d'un short. Avant d'écrire chaque version, imagine 3 premières phrases
 différentes (une contradiction, un moment figé au pire instant, une question impossible), garde la plus forte et
@@ -195,9 +214,12 @@ JSON : {{"verdict":"…","titre_histoire":"…","faits_verifies":[{{"fait":"…"
     return data
 
 
-def write_scripts(concept: dict, facts: dict, run, critique: str | None = None) -> dict:
+def write_scripts(concept: dict, facts: dict, run, critique: str | None = None, pool: list | None = None) -> dict:
     p = CFG["plateformes"]
-    max_vis = CFG.get("images", {}).get("max_par_sujet", 12)
+    max_vis = CFG.get("images", {}).get("max_par_sujet", 20)
+    max_illu = CFG.get("images", {}).get("max_illustrations", 8)
+    vguide = VISUAL_GUIDE.replace("{max_illu}", str(max_illu))
+    banque = sources.pool_for_prompt(pool or []) or "(vide : utilise \"recherche\" et des illustrations)"
 
     def words(rng):
         return f"{int(rng[0] * WPS)}-{int(rng[1] * WPS)} mots"
@@ -209,13 +231,14 @@ Citations vérifiées (les seules autorisées) : {json.dumps(facts.get('citation
 Personnages (étiquettes vraies) : {json.dumps(facts.get('personnages', []), ensure_ascii=False)}
 Fun facts vérifiés à placer (1 ou 2 par version) : {json.dumps(facts.get('anecdotes', []), ensure_ascii=False)}
 À ne pas affirmer : {facts.get('nuances', '')}
-Pistes d'archives trouvées : {json.dumps(facts.get('archives', []), ensure_ascii=False)}
+BANQUE D'ARCHIVES (vraies photos libres, trouvées dans les articles du sujet ; à utiliser en priorité) :
+{banque}
 Source principale : {src[0]['titre'] if src else 'Wikipédia'}
 Piste d'accroche du rédacteur en chef (à battre, pas à recopier ; à jeter si elle contredit les faits) : {concept.get('premiere_phrase', '')}
 {STYLE_GUIDE}
 {direction.writing_guide(run.d.get("keyword") if run else None)}
 {recipe_guide()}
-{VISUAL_GUIDE}
+{vguide}
 {HOOK_GUIDE}
 {META_GUIDE}
 {fix}
@@ -227,12 +250,14 @@ Piste d'accroche du rédacteur en chef (à battre, pas à recopier ; à jeter si
   Phrases plus posées, une image finale forte : on doit avoir envie de l'envoyer à quelqu'un.
 Chaque version a sa propre accroche, sa propre structure et sa propre fin. Pas de remplissage pour atteindre une durée.
 
-JSON attendu ("visuels" : entre 8 et {max_vis}, partagés par les 3 versions) :
-{{"visuels":{{"v1":{{"type":"archive","recherche":"english keywords","legende":"Lieu, année","montre":"…"}},
-             "v2":{{"type":"carte","lieu":"Ville, Pays","lat":0.0,"lon":0.0,"vers":{{"lieu":"…","lat":0.0,"lon":0.0}}}},
-             "v3":{{"type":"document","entete":"…","titre":"…","texte":"…","date":"…","lien":"v1"}},
-             "v4":{{"type":"chiffre","valeur":"…","legende":"…"}},
-             "v5":{{"type":"reconstitution","prompt":"english prompt of a 3D diorama of the moment","montre":"…"}}}},
+JSON attendu ("visuels" : entre 12 et {max_vis}, partagés par les 3 versions) :
+{{"visuels":{{"v1":{{"type":"archive","archive":"a3","legende":"Lieu, année","montre":"…"}},
+             "v2":{{"type":"archive","recherche":"english keywords","legende":"Lieu, année","montre":"…"}},
+             "v3":{{"type":"illustration","prompt":"concrete english prompt: subject, action, place, era, light","montre":"…"}},
+             "v4":{{"type":"carte","lieu":"Ville, Pays","lat":0.0,"lon":0.0,"vers":{{"lieu":"…","lat":0.0,"lon":0.0}}}},
+             "v5":{{"type":"document","entete":"…","titre":"…","texte":"…","date":"…"}},
+             "v6":{{"type":"chiffre","valeur":"…","legende":"…"}},
+             "v7":{{"type":"tableau","pieces":["v1","v3"],"titre":"…"}}}},
 "youtube":{{"type_accroche":"question|contradiction|chiffre|moment_fige|mystere|defi","accroches_testees":["1re phrase retenue","variante 2","variante 3"],"accroche_ecran":"2 à 5 mots","scenes":[{{"texte":"1re phrase","visuel":"v1","incrustation":"","temoignage":false,"effet":""}}],
   "titre":"≤ 70 caractères, sans clickbait mensonger","description":"2 phrases","hashtags":["#..."]}},
 "tiktok":{{…même forme…, "description":"légende courte + question"}},
@@ -269,7 +294,14 @@ def normalize_scripts(data: dict) -> dict:
         if t == "chiffre" and v.get("valeur"):
             vis[k] = v
             continue
-        t = "archive" if t == "archive" and v.get("recherche") else "reconstitution"
+        if t == "tableau":
+            if isinstance(v.get("pieces"), list) and len(v["pieces"]) >= 2:
+                vis[k] = v
+            continue
+        if t == "archive" and (v.get("archive") or v.get("recherche")):
+            vis[k] = v
+            continue
+        t = "reconstitution"        # illustration générée (« reconstitution » = ancien nom, même traitement)
         if t == "reconstitution" and not v.get("prompt"):
             if not v.get("montre") and not v.get("recherche"):
                 continue
@@ -294,6 +326,14 @@ def normalize_scripts(data: dict) -> dict:
     for k, v in vis.items():                       # fil rouge : seulement vers un visuel qui existe
         if v.get("lien") not in vis or v.get("lien") == k:
             v.pop("lien", None)
+        if v["type"] == "tableau":                 # pièces du tableau : des images (archive / illustration) existantes
+            v["pieces"] = [x for x in v["pieces"] if vis.get(x, {}).get("type") in ("archive", "reconstitution")][:4]
+    for k in [k for k, v in vis.items() if v["type"] == "tableau" and len(v["pieces"]) < 2]:
+        vis.pop(k)
+    for plat in ("youtube", "tiktok", "instagram"):
+        for sc_ in (data.get(plat) or {}).get("scenes", []):
+            if sc_.get("visuel") not in vis:
+                sc_["visuel"] = None
     data["visuels"] = vis
     return data
 
@@ -319,18 +359,29 @@ Scripts : {json.dumps(light, ensure_ascii=False)}
   zéro remplissage. CLARTÉ : un spectateur qui ne connaît rien au sujet comprend-il tout du premier coup (qui,
   où, quand, pourquoi) ? Nom utilisé sans être présenté, saut dans le temps non signalé ou histoire difficile
   à résumer = 13 max. Fin plate = 14 max.
+- fin_complete (bool) : l'histoire est-elle racontée JUSQU'AU BOUT (on sait comment ça s'est terminé, ce que
+  c'est devenu) ? Une version qui s'arrête sur une étape intermédiaire = false = scenario 12 max.
+- jargon (liste) : noms d'organisations, d'opérations ou termes techniques utilisés sans être expliqués.
 - originalite (0-5) : vraie adaptation à la plateforme.
 - affirmations_non_sourcees : liste des phrases qui affirment quelque chose ABSENT des faits vérifiés
   (chiffre, date, nom, détail, citation). [] si tout est sourcé. Sois strict.
 - orthographe_ok (bool), contenu_interdit (bool : dangereux, haineux, gore, manque de respect envers des victimes).
 - critique : défauts précis à corriger (dont les phrases non sourcées à supprimer).
 JSON : {{"youtube":{{"accroche":0,"scenario":0,"originalite":0,"affirmations_non_sourcees":[],"orthographe_ok":true,
-"contenu_interdit":false,"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
+"contenu_interdit":false,"fin_complete":true,"jargon":[],"critique":"..."}},"tiktok":{{...}},"instagram":{{...}}}}"""
     data = ask(prompt, run=run, temperature=0.2, use_cache=False)
     for p, e in data.items():
         if isinstance(e, dict):
             bad = e.get("affirmations_non_sourcees") or []
             e["visuels_coherents"] = True
+            if e.get("fin_complete") is False:
+                e["scenario"] = min(int(e.get("scenario", 0) or 0), 12)
+                e["critique"] = (e.get("critique", "") + " ; HISTOIRE COUPÉE : raconte le dénouement (comment ça "
+                                 "s'est terminé, ce que c'est devenu) puis l'épilogue ; raccourcis le milieu.")
+            if e.get("jargon"):
+                e["scenario"] = max(0, int(e.get("scenario", 0) or 0) - 2)
+                e["critique"] = (e.get("critique", "") + " ; À EXPLIQUER en 3 mots ou remplacer : "
+                                 + ", ".join(map(str, e["jargon"][:6])))
             if bad:
                 e["critique"] = (e.get("critique", "") + " ; À SUPPRIMER (non sourcé) : " + " | ".join(bad))[:1500]
             if scripts.get(p):
@@ -360,19 +411,22 @@ def review_images(prompts: dict[str, str], paths: dict[str, str], kinds: dict[st
             if sc.get("visuel") in paths:
                 usage.setdefault(sc["visuel"], sc["texte"])
     lines = "\n".join(
-        f"Image {k + 1} = {v} ({'VRAIE ARCHIVE' if kinds.get(v) == 'archive' else 'RECONSTITUTION 3D'}) : doit montrer "
+        f"Image {k + 1} = {v} ({'VRAIE ARCHIVE' if kinds.get(v) == 'archive' else 'ILLUSTRATION GÉNÉRÉE'}) : doit montrer "
         f"« {usage.get(v, '')} » (attendu : {prompts[v]})" for k, v in enumerate(ids))
     prompt = f"""Tu es directeur artistique d'une chaîne de mini-documentaires haut de gamme. Voici {len(ids)} images,
-dans l'ordre. Les archives viennent de Wikimedia Commons ; les reconstitutions sont des rendus 3D générés.
+dans l'ordre. Les archives viennent de Wikimedia Commons ; les illustrations sont des images générées, montrées
+en plein écran pendant la phrase.
 {lines}
 
 Sois impitoyable. Pour chaque image :
 - pertinence (0-10) : montre-t-elle vraiment ce que dit la phrase ? Une archive d'un AUTRE sujet (autre bateau,
-  autre personne, autre lieu) = 0. Un logo, un schéma illisible, une page de texte = 2 max.
-- defauts : pour les reconstitutions, artefacts IA (mains/visages ratés, objets fondus, pseudo-texte, rendu
+  autre personne, autre lieu) = 0. Un logo ou un schéma illisible = 2 max. Un document d'époque de l'affaire
+  elle-même (pièce d'identité, lettre, journal) EST pertinent s'il correspond à la phrase.
+- defauts : pour les illustrations, artefacts IA (mains/visages ratés, objets fondus, pseudo-texte, rendu
   plastique, incohérence) ; pour les archives, image trop abîmée, minuscule ou illisible. "" si aucun.
 - slop (bool) : image décorative, générique ou cliché (portrait qui fixe l'objectif, néons, fantasy…).
-- prompt_corrige : pour une reconstitution ratée, un NOUVEAU prompt anglais concret (maquette 3D, pas de visage) ;
+- prompt_corrige : pour une illustration ratée, un NOUVEAU prompt anglais concret et simple (pas de visage
+  en gros plan, pas de texte) ;
   pour une archive hors sujet, de meilleurs mots-clés Commons en anglais.
 JSON : {{"v1":{{"pertinence":8,"defauts":"","slop":false,"prompt_corrige":""}}, ...}} (clés = identifiants v…)"""
     data = ask(prompt, run=run, temperature=0.2, images=[paths[v] for v in ids])

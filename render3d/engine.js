@@ -229,7 +229,7 @@ function makeChapter(it) {
   const label = String(it.label || "CHAPITRE").toUpperCase().slice(0, 24);
   c.font = "64px 'Special Elite'"; c.fillText(label, PW / 2, 360);
   // numéro : chiffres romains pour un chapitre, sinon tel quel (« 7 », « DIAMANT », « 10^100 »)
-  const num = label === "CHAPITRE" && ROMAN[it.numero] ? ROMAN[it.numero] : String(it.numero ?? "").toUpperCase().slice(0, 14);
+  const num = (label === "CHAPITRE" || label === "CHAPTER") && ROMAN[it.numero] ? ROMAN[it.numero] : String(it.numero ?? "").toUpperCase().slice(0, 14);
   let fs = 260; c.font = `${fs}px Anton`;
   while (c.measureText(num).width > PW * 0.8 && fs > 110) { fs -= 10; c.font = `${fs}px Anton`; }
   c.fillText(num, PW / 2, 640);
@@ -491,6 +491,7 @@ window.init = async (c) => {
 
   // plateau
   const order = []; for (const s of c.shots) if (s.item && !order.includes(s.item)) order.push(s.item);
+  for (const id of Object.keys(c.items)) if (!order.includes(id)) order.push(id);   // pièces de tableau (montage hybride)
   const pos = layout(order);
   const rows = Math.ceil(order.length / 3);
   cfg.desk = [3 * 3.1 + 7, rows * 2.6 + 9]; cfg.deskBig = [cfg.desk[0] + 30, cfg.desk[1] + 30];            // marges larges : jamais de vide noir dans le cadre
@@ -526,7 +527,7 @@ window.init = async (c) => {
     const [x, z, ry] = pos[i];
     g.position.set(x, 0.01 + i * 0.002, z); g.rotation.y = ry; g.visible = false;
     g.userData.home = g.position.clone(); g.userData.rot = ry;
-    if (cfg.decor === "enquete" && g.userData.size && it.type !== "carte") {   // punaise en haut de chaque pièce
+    if ((cfg.decor === "enquete" || it.t0 != null) && g.userData.size && it.type !== "carte") {   // punaise en haut de chaque pièce
       const tack = pin(0xc0261f); tack.position.set(0, 0.012, -g.userData.size[1] / 2 + 0.14); g.add(tack);
       g.userData.pins = (g.userData.pins || []).concat([tack]); g.userData.tack = tack;
     }
@@ -534,7 +535,7 @@ window.init = async (c) => {
   }
   // fils rouges entre pièces liées (décor enquête) ; sans lien explicite : chaque pièce est reliée à la précédente
   cfg.threads = [];
-  if (cfg.decor === "enquete") {
+  if (cfg.decor === "enquete" || order.some((id) => c.items[id].lien && c.items[id].t0 != null)) {
     const anyLink = order.some((id) => c.items[id].lien && items[c.items[id].lien]);
     order.forEach((id, i) => {
       const to = anyLink ? c.items[id].lien : (i > 0 ? order[i - 1] : null);
@@ -599,6 +600,19 @@ const DOF = {
 
 // ------------------------------------------------------------------ caméra
 function shotPoses(s, i) {
+  if (s.group && s.group.length > 1) {              // tableau : toutes les pièces reliées dans le cadre, léger recul
+    const gs = s.group.map((id) => items[id]).filter((g) => g && g.userData.home);
+    if (gs.length) {
+      const C = new THREE.Vector3(); let R = 0;
+      gs.forEach((g) => C.add(g.userData.home)); C.multiplyScalar(1 / gs.length);
+      gs.forEach((g) => { R = Math.max(R, g.userData.home.distanceTo(C) + Math.max(...g.userData.size) * 0.6); });
+      const fovH = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect);
+      const d = Math.max(2.2, (R * 1.85) / (2 * Math.tan(Math.min(fovH, THREE.MathUtils.degToRad(camera.fov)) / 2)));
+      const side = i % 2 ? 1 : -1;
+      return { a: new THREE.Vector3(C.x + side * 0.4, d * 0.80, C.z + d * 0.42), b: new THREE.Vector3(C.x + side * 0.15, d * 0.92, C.z + d * 0.50),
+        la: C.clone(), lb: C.clone(), d };
+    }
+  }
   const g = items[s.item];
   if (!g || !g.isObject3D) return null;
   const p = g.userData.home, [w, h] = g.userData.size;
@@ -711,7 +725,7 @@ function renderAt(t) {
   let moving = !cfg.shadowDone;
   for (const [id, g] of Object.entries(items)) {
     const first = shots.find((x) => x.item === id);
-    const t0 = first ? first.s - 0.05 : 1e9;
+    const t0 = cfg.items[id].t0 != null ? cfg.items[id].t0 : first ? first.s - 0.05 : 1e9;
     if (t < t0) { if (g.visible) moving = true; g.visible = false; continue; }
     if (!g.visible || t - t0 < (g.userData.pins ? 1.7 : 0.6)) moving = true;   // ombres recalculées seulement pendant la chute
     g.visible = true;
@@ -740,7 +754,7 @@ function renderAt(t) {
   }
   for (const th of cfg.threads || []) {               // le fil se tend après que la pièce a été punaisée
     const first = shots.find((x) => x.item === th.item);
-    const t0 = first ? first.s : 1e9, n = th.tube.geometry.index ? th.tube.geometry.index.count : 0;
+    const t0 = cfg.items[th.item].t0 != null ? cfg.items[th.item].t0 + 0.2 : first ? first.s : 1e9, n = th.tube.geometry.index ? th.tube.geometry.index.count : 0;
     const kd = easeOut((t - t0 - 0.75) / 0.8);
     th.tube.geometry.setDrawRange(0, Math.floor(n * clamp(kd, 0, 1)));
     if (kd > 0 && kd < 1) moving = true;

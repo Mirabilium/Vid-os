@@ -19,6 +19,7 @@ from pathlib import Path
 import numpy as np
 
 from . import direction, longwriter, notify, studio, trends
+from . import lang
 from .core import CFG, THEMES, Run, Stopped, can_spend, fingerprint, log
 from .edit import FONTS, _ass_time, _esc, chunk_words, duck_expr, duck_windows, first_appearances, synth_whoosh
 from .llm import LLMError
@@ -133,7 +134,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                       f"{{\\c&H00FFFFFF}}{_esc(sc['incrustation'])}")
         if sc.get("temoignage"):
             ev.append(f"Dialogue: 2,{_ass_time(sc['s'])},{_ass_time(sc['e'])},Label,,0,0,0,,"
-                      f"{{\\an7\\pos(70,64)\\c&H0030C8FF\\fad(150,150)}}TÉMOIGNAGE RECONSTITUÉ · VOIX DE SYNTHÈSE")
+                      f"{{\\an7\\pos(70,64)\\c&H0030C8FF\\fad(150,150)}}{lang.t('temoignage')}")
     path.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
@@ -398,10 +399,10 @@ def produce(run: Run, script: dict, images: dict, seed: int) -> dict:
 def _youtube_text(script: dict, facts: dict, credits: list[str], video: dict) -> dict:
     desc = build_description({"description": script.get("description", "")}, facts, credits, video["reconstitution"])
     if len(video["chapitres"]) >= 3:
-        desc += "\n\nChapitres :\n" + "\n".join(video["chapitres"])
+        desc += "\n\n" + lang.t("chapitres") + "\n" + "\n".join(video["chapitres"])
     src = facts.get("sources") or []
     if len(src) > 2:
-        desc += "\n\nToutes les sources : " + " ; ".join(f"Wikipédia – {s['titre']}" for s in src)
+        desc += "\n\n" + lang.t("toutes_sources") + " ; ".join(lang.t("wiki") + s["titre"] for s in src)
     return {"titre": script.get("titre", "")[:100], "description": desc[:4900],
             "tags": [t.lstrip("#") for t in script.get("tags", [])][:15],
             "titres_possibles": script.get("titres") or [], "premier_commentaire": script.get("premier_commentaire", "")}
@@ -462,7 +463,7 @@ def run_long(keyword: str, test: bool = False, resume: Run | None = None) -> Run
         run.step("images")
         images = get_images(run, {"visuels": script["visuels"],
                                   "youtube": {"scenes": [sc for sg in script["segments"] for sc in sg["scenes"]]}},
-                            facts)
+                            facts, max_illu=L.get("max_reconstitutions", 14))
         seed = random.randint(1, 10**6)
         video = produce(run, script, images, seed)
         q = evaluate(video, video["voices"], editorial, facts)

@@ -24,6 +24,7 @@ from pathlib import Path
 
 import requests
 
+from .lang import LANG
 from .core import CFG, can_spend, log, secret, spend
 
 SR = 24000
@@ -93,7 +94,8 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
     base = g.get("consigne", "").strip()
     if jeu:   # consigne de la catégorie (horreur, enquête…) + la règle « lis exactement le texte »
         base = f"{jeu} Lis exactement le texte suivant, sans rien ajouter ni retirer :"
-    prompt = f"{base}\n\n{text}"
+    from .lang import tts
+    prompt = f"{tts(base)}\n\n{text}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
@@ -142,7 +144,7 @@ def _whisper_words(wav: Path) -> list[dict]:
 
     if _WHISPER[0] is None:
         _WHISPER[0] = WhisperModel(_vcfg().get("whisper_modele", "base"), device="cpu", compute_type="int8")
-    segs, _ = _WHISPER[0].transcribe(str(wav), language="fr", word_timestamps=True, beam_size=1,
+    segs, _ = _WHISPER[0].transcribe(str(wav), language=LANG, word_timestamps=True, beam_size=1,
                                      vad_filter=False, condition_on_previous_text=False)
     return [{"w": w.word.strip(), "s": w.start, "e": w.end} for sg in segs for w in (sg.words or [])]
 

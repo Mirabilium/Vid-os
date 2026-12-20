@@ -10,13 +10,14 @@ NAR = ("Ta langue a une empreinte aussi unique que tes doigts. Personne au monde
        "humide, mobile et cachée. Bref, pas idéal pour déverrouiller un téléphone. Et toi, tu savais ça ?")
 phr = [x.strip() + "." for x in NAR.replace("?", ".").split(".") if x.strip()]
 S = {"accroche_ecran": "Ta langue te trahit", "titre": "Ta langue est unique",
-     "scenes": [{"texte": t, "visuel": f"v{1 + i % 6}"} for i, t in enumerate(phr)],
+     "scenes": [{"texte": t, "visuel": ["v1", "v5", "v2", "v6", "v3", "v7", "v4"][i % 7]} for i, t in enumerate(phr)],
      "description": "Un fait étonnant sur ton corps.", "hashtags": ["#corps", "#science"]}
 VIS = {"v1": {"type": "archive", "recherche": "test 1", "montre": "x", "legende": "Paris, 1911"},
        "v2": {"type": "carte", "lieu": "Paris", "lat": 48.85, "lon": 2.35, "vers": {"lieu": "Lyon", "lat": 45.76, "lon": 4.84}},
        "v3": {"type": "document", "entete": "Rapport", "titre": "Empreinte unique", "texte": "Aucune langue n'est identique.", "date": "2014"},
        "v4": {"type": "chiffre", "valeur": "8 milliards", "legende": "de langues toutes différentes"},
-       "v5": {"type": "reconstitution", "prompt": "test 2"}, "v6": {"type": "archive", "recherche": "test 3"}}
+       "v5": {"type": "illustration", "prompt": "test 2"}, "v6": {"type": "archive", "recherche": "test 3"},
+       "v7": {"type": "tableau", "pieces": ["v1", "v5"], "titre": "Le lien"}}
 S["scenes"][1]["incrustation"] = "NEW YORK · 1912"
 S["scenes"][2]["temoignage"] = True
 SRC = ["mandelbrot=s=1088x1920", "testsrc2=s=1088x1920", "cellauto=s=1088x1920:rule=110", "life=s=1088x1920:mold=10"]
@@ -41,7 +42,12 @@ trends.collect = lambda s: {"wikipedia": [], "limites": ["test"]}
 writer.plan_concepts = lambda *a: [{"titre": "Empreinte de la langue", "fait_central": "x",
                                     "potentiel_viral": 8, "certitude_fait": 8}]
 writer.fact_check = lambda c, r: {"verdict": "vrai", "faits_verifies": ["..."], "sources": [{"titre": "Test", "url": "https://fr.wikipedia.org/wiki/Test"}], "citations": []}
-writer.write_scripts = lambda *a: writer.normalize_scripts({"visuels": VIS, "youtube": dict(S), "tiktok": dict(S), "instagram": dict(S)})
+import os
+from usine import sources
+sources.archive_pool = lambda facts, n=24: []
+if os.environ.get("TEST_PLAT"):
+    pipeline.PLATFORMS[:] = os.environ["TEST_PLAT"].split(",")
+writer.write_scripts = lambda *a, **k: writer.normalize_scripts({"visuels": VIS, "youtube": dict(S), "tiktok": dict(S), "instagram": dict(S)})
 writer.judge = lambda *a: {p: {"accroche": 18, "scenario": 18, "originalite": 4, "orthographe_ok": True,
                                "contenu_interdit": False, "affirmations_non_sourcees": [], "critique": ""} for p in ("youtube", "tiktok", "instagram")}
 t = time.time()

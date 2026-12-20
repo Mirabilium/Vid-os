@@ -14,6 +14,7 @@ from pathlib import Path
 import requests
 
 from .core import WORK, log
+from .lang import wiki_langs
 
 UA = {"User-Agent": "LeSaviezTuBot/1.0 (videos educatives; contact via GitHub Mirabilium/Vid-os)"}
 CACHE = WORK / "archives"
@@ -58,7 +59,7 @@ def gather(queries: list[str], max_articles: int = 3, max_chars: int = 9000, per
     """Articles Wikipédia (fr puis en) pour un sujet. Dédoublonnés, les plus longs d'abord."""
     seen, out = set(), []
     for q in queries:
-        for lang in ("fr", "en"):
+        for lang in wiki_langs():
             for t in wiki_search(q, lang, per_query):
                 if (lang, t) in seen:
                     continue
@@ -83,10 +84,9 @@ def _license_ok(lic: str) -> bool:
     return any(k in low for k in OK_LICENSES) and not any(re.search(rf"\b{k}\b", low) for k in NO_LICENSES)
 
 
-def _infos(params: dict) -> list[dict]:
-    d = _get("https://commons.wikimedia.org/w/api.php",
-             {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
-              "iiurlwidth": 1600, **params})
+def _infos(params: dict, api: str = "https://commons.wikimedia.org/w/api.php") -> list[dict]:
+    d = _get(api, {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
+                   "iiurlwidth": 1600, **params})
     out = []
     for p in d.get("query", {}).get("pages", []):
         ii = (p.get("imageinfo") or [{}])[0]
@@ -114,6 +114,70 @@ def commons_search(query: str, n: int = 8) -> list[dict]:
 def commons_file(name: str) -> list[dict]:
     name = name if name.startswith("File:") else f"File:{name}"
     return _infos({"titles": name})
+
+
+# fichiers d'interface présents dans presque tous les articles (icônes, logos, drapeaux, cartes de situation)
+JUNK = re.compile(r"(icon|logo|flag|drapeau|blason|coat.of.arms|symbol|pictogram|commons-|wiki|question.book|"
+                  r"edit-|nuvola|crystal|ambox|padlock|location.map|locator|map.of|carte.de.localisation|"
+                  r"signature|stub|portal|disambig|button|arrow|red.pog|blank)", re.I)
+
+
+def article_images(title: str, lang: str = "fr", n: int = 40) -> list[dict]:
+    """Toutes les images libres d'un article Wikipédia (portraits, lieux, documents d'époque…), avec leur
+    description Commons. C'est la meilleure source d'archives : elles parlent forcément du sujet."""
+    out = _infos({"generator": "images", "titles": title, "gimlimit": n, "redirects": 1},
+                 api=f"https://{lang}.wikipedia.org/w/api.php")
+    return [i for i in out if not JUNK.search(i["fichier"])]
+
+
+def title_from_url(url: str) -> tuple[str, str] | None:
+    """https://fr.wikipedia.org/wiki/Op%C3%A9ration_Mincemeat -> ('Opération Mincemeat', 'fr')."""
+    from urllib.parse import unquote
+    m = re.match(r"https?://(\w+)\.wikipedia\.org/wiki/(.+)", url or "")
+    return (unquote(m.group(2)).replace("_", " "), m.group(1)) if m else None
+
+
+def archive_pool(facts: dict, max_items: int = 24) -> list[dict]:
+    """Banque d'archives d'un sujet, AVANT l'écriture : images des articles lus pour les faits (fr + en),
+    puis recherches Commons de la vérification. Le rédacteur choisit dedans plan par plan (« a3 »)."""
+    seen, pool = set(), []
+
+    def add(infos, k=99):
+        for i in infos[:k]:
+            key = i["fichier"].split(":", 1)[-1].casefold()
+            if key in seen or i["url"] in seen:
+                continue
+            seen.update((key, i["url"]))
+            pool.append(i)
+    titles = [t for t in (title_from_url(s.get("url", "")) for s in facts.get("sources") or []) if t]
+    for t, lang in titles:
+        add(article_images(t, lang))
+        other = "en" if lang == "fr" else "fr"     # l'article dans l'autre langue a souvent d'autres images
+        ll_ = _get(f"https://{lang}.wikipedia.org/w/api.php", {"action": "query", "prop": "langlinks", "titles": t,
+                                                                "lllang": other, "redirects": 1})
+        ll = ((ll_.get("query", {}).get("pages") or [{}])[0].get("langlinks") or [{}])[0].get("title")
+        if ll and (other, ll) not in {(lg, x) for x, lg in titles}:
+            add(article_images(ll, other))
+        if len(pool) >= max_items:
+            break
+    for q in facts.get("archives") or []:
+        if len(pool) >= max_items:
+            break
+        add(commons_search(q, 6), 4)
+    for i, info in enumerate(pool[:max_items]):
+        info["id"] = f"a{i + 1}"
+    return pool[:max_items]
+
+
+def pool_for_prompt(pool: list[dict]) -> str:
+    """Résumé court de la banque pour le rédacteur (nom de fichier + description + orientation)."""
+    lines = []
+    for i in pool:
+        name = re.sub(r"\.(jpe?g|png|tiff?|webp)$", "", i["fichier"].split(":", 1)[-1], flags=re.I)
+        ori = "paysage" if (i.get("w") or 1) > (i.get("h") or 1) * 1.15 else "portrait"
+        desc = i.get("description") or ""
+        lines.append(f"{i['id']} : {name[:70]}" + (f" — {desc[:110]}" if desc else "") + f" ({ori})")
+    return "\n".join(lines)
 
 
 def download(info: dict) -> Path | None:

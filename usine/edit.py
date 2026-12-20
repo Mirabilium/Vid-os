@@ -43,6 +43,11 @@ et ou mais donc car ni que qu' qui dont où ce cet cette ces se s' ne n' me m' t
 mes leur leurs notre votre nos vos y est sont plus très si quand comme""".split())
 
 
+from .lang import WEAK_EN, en as _en
+if _en():
+    WEAK |= WEAK_EN
+
+
 def _weak(w) -> bool:
     t = w["w"].casefold().strip(".,!?;:«»\"()")
     return t in WEAK or (t.endswith("'") or "'" in t and t.split("'")[0] + "'" in WEAK and t.split("'")[1] == "")
@@ -260,18 +265,24 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     scenes = scenes or []
     n_img = sum(1 for sc in scenes if sc.get("img") or sc.get("vid"))
     mode = CFG.get("images", {}).get("rendu", "studio")
-    use_studio = mode == "studio" and bool(scenes) and all(sc.get("vid") for sc in scenes) and studio.available()
-    if use_studio:
+    # hybride : plein écran + bureau 3D seulement quand il sert (sans Chrome : le bureau ne peut pas être rendu)
+    needs_desk = any(sc.get("kind") in ("document", "carte", "chiffre", "tableau") for sc in scenes)
+    use_hybrid = (mode == "hybride" and bool(scenes) and all(sc.get("vid") or sc.get("img") for sc in scenes)
+                  and any(sc.get("img") for sc in scenes) and (studio.available() or not needs_desk))
+    use_studio = (mode in ("studio", "hybride") and not use_hybrid and bool(scenes)
+                  and all(sc.get("vid") for sc in scenes) and studio.available())
+    if use_studio or use_hybrid:
         fps = vc.get("fps_studio", 24)
-    photo = use_studio or (mode in ("plein_ecran", "studio") and scenes and all(sc.get("img") for sc in scenes))
+    photo = use_studio or use_hybrid or (mode in ("plein_ecran", "studio") and scenes and all(sc.get("img") for sc in scenes))
     ass = work / f"{out.stem}.ass"
     build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split",
               scenes=scenes if photo else None)
     sfx = work / f"{out.stem}.sfx.wav"
     music = pick_music() or _generated_music(duration, work, seed, dr.get("musique"))
 
-    if use_studio:   # images JPEG du plateau 3D
-        vin = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-"]
+    if use_studio or use_hybrid:   # images JPEG du plateau 3D / images BGR du montage hybride
+        vin = (["-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"] if use_hybrid
+               else ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-"])
         from .direction import cine_filter
         grade = (f",{cine_filter(dr.get('nom', 'documentaire'), W, H)},format=yuv420p"     # look cinéma (halo, étalonnage)
                  + (f",{dr['grade']}" if dr.get("grade") else "")
@@ -297,9 +308,19 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
             "-c:v", "libx264", "-preset", "veryfast", "-crf", str(vc["crf"]), "-r", str(fps),
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", str(out)]
 
-    log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name, "studio 3D" if use_studio else sim,
-             duration, n_img)
-    if use_studio:
+    log.info("Rendu %s (%s, %.1fs, %d scènes illustrées)", out.name,
+             "hybride" if use_hybrid else "studio 3D" if use_studio else sim, duration, n_img)
+    if use_hybrid:
+        from . import montage
+        gen = montage.render(scenes, duration, W, H, fps, seed, dr)
+        blocks = montage.blocks_from_scenes(scenes)
+        desk = [sc for sc in scenes if sc.get("kind") in montage.TABLE]
+        drops = first_appearances(desk) + [sc["s"] + 0.1 + 0.45 * j for sc in desk if sc.get("kind") == "tableau"
+                                           for j in range(1, len((sc.get("spec") or {}).get("pieces", [])))]
+        synth_whoosh([b["s"] for b in blocks[1:]], duration, str(sfx), seed=seed, drops=sorted(set(drops)),
+                     style=dr.get("sfx", "papier"), chocs=[sc["s"] for sc in scenes if sc.get("effet") == "choc"],
+                     whoosh_gain=0.4 if dr.get("sfx") == "horreur" else 0.6)
+    elif use_studio:
         gen = studio.render_frames(studio.build_plan(scenes, seed, dr), duration, W, H, fps)
         synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed, drops=first_appearances(scenes),
                      style=dr.get("sfx", "papier"), chocs=[sc["s"] for sc in scenes if sc.get("effet") == "choc"],
@@ -320,7 +341,8 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
         rc = proc.wait()
     if rc != 0:
         raise RuntimeError(f"ffmpeg a échoué (code {rc})")
-    return {"path": str(out), "duration": duration, "sim": "studio" if use_studio else ("photo" if photo else sim),
+    return {"path": str(out), "duration": duration,
+            "sim": "hybride" if use_hybrid else "studio" if use_studio else ("photo" if photo else sim),
             "seed": seed,
             "music": music.name if music else None,
             "scenes": len(scenes), "scenes_illustrees": n_img}
