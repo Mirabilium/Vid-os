@@ -12,7 +12,9 @@ on:
     - cron: "17 17 * * *"   # ~18h17 Paris (hiver)
     - cron: "17 19 * * *"   # ~20h17 Paris : créneau BONUS, seulement si un thème gagne nettement (stats)
 concurrency:
-  group: production
+  # Chaque commande Telegram a son propre groupe : elles tournent en parallèle et ne s'annulent plus entre elles.
+  # Seuls les créneaux automatiques restent en file (un à la fois).
+  group: production-${{ github.event_name == 'schedule' && 'auto' || github.run_id }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -20,7 +22,8 @@ permissions:
 jobs:
   produire:
     runs-on: ubuntu-latest
-    timeout-minutes: 355   # vidéo longue 10-20 min : 2 h à 4 h (limite GitHub : 360) ; shorts ≈ 40 min
+    # vidéo longue : 355 min max (limite GitHub 360) ; shorts : 110 min max (le garde-fou Python coupe à 95)
+    timeout-minutes: ${{ contains(github.event.inputs.commande, 'LONG') && 355 || 110 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -89,4 +92,5 @@ jobs:
           git add data/
           git diff --cached --quiet && exit 0
           git commit -qm "état: $(date -u +%F_%H%M)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          # plusieurs runs en parallèle : en cas de conflit sur un fichier d'état, la version de CE run l'emporte
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null; sleep $((RANDOM % 10 + 3)); done
