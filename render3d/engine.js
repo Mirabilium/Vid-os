@@ -1,17 +1,18 @@
 // Plateau 3D "bureau d'enquête" : photos d'archives, documents, carte à épingles, accessoires,
-// lumière de lampe, caméra en mouvement continu. Passages 2D (chiffres) en plein écran.
+// lumière de lampe, caméra en mouvement continu. Chiffres sur fiches posées (2.5D), papier gondolé, ombres douces, poussière en avant-plan.
 // Piloté depuis Python : await init(cfg) puis frame(t) -> JPEG (dataURL), image par image.
 import * as THREE from "three";
 import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
-import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
+import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import * as topojson from "topojson-client";
 
 const canvas = document.getElementById("c");
 let W = 1080, H = 1920;
 let renderer, scene, camera, composer, bokeh, cfg, rnd;
-let items = {}, shots = [], poses = [], flat = null;
+let items = {}, shots = [], poses = [];
 
 // ------------------------------------------------------------------ utilitaires
 function mulberry(a) { return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a);
@@ -58,6 +59,7 @@ function woodTexture() {
   for (let p = 0; p < 9; p++) {                       // lames de parquet / plateau
     const y0 = p * 228;
     c.fillStyle = `rgba(0,0,0,${0.05 + rnd() * 0.10})`; c.fillRect(0, y0, 2048, 228);
+    c.filter = "blur(1.6px)";
     for (let i = 0; i < 70; i++) {                    // veines
       c.strokeStyle = `rgba(${rnd() < 0.5 ? "20,10,4" : "255,220,180"},${0.03 + rnd() * 0.07})`;
       c.lineWidth = 1 + rnd() * 3; c.beginPath();
@@ -65,10 +67,11 @@ function woodTexture() {
       for (let x = 0; x <= 2048; x += 64) { y += (rnd() - 0.5) * 6; c.lineTo(x, y); }
       c.stroke();
     }
+    c.filter = "none";
     c.fillStyle = "rgba(0,0,0,0.35)"; c.fillRect(0, y0, 2048, 3);
   }
-  noiseFill(c, 2048, 2048, 14);
-  const t = canvasTex(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1.6, 1.6);
+  noiseFill(c, 2048, 2048, 6);
+  const t = canvasTex(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(cfg.deskBig[0] / 7, cfg.deskBig[1] / 7);
   return t;
 }
 function paperCanvas(w, h, tint = "#efe7d4") {
@@ -87,12 +90,54 @@ function paperCanvas(w, h, tint = "#efe7d4") {
 }
 
 // ------------------------------------------------------------------ objets du plateau
-function sheet(w, h, tex, thick = 0.006) {
+// Feuille "2.5D" : papier légèrement gondolé (coin soulevé, bombé), relief de fibre, verso, ombre de contact douce.
+let FIBER = null, SOFT = null;
+function fiberTex() {
+  if (FIBER) return FIBER;
+  const cv = document.createElement("canvas"); cv.width = cv.height = 512;
+  const c = cv.getContext("2d"); c.fillStyle = "#808080"; c.fillRect(0, 0, 512, 512);
+  noiseFill(c, 512, 512, 60);
+  for (let i = 0; i < 900; i++) {                      // fibres
+    c.strokeStyle = `rgba(${rnd() < 0.5 ? "255,255,255" : "0,0,0"},0.10)`; c.lineWidth = 1;
+    const x = rnd() * 512, y = rnd() * 512, a = rnd() * 7, l = 4 + rnd() * 14;
+    c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); c.stroke();
+  }
+  FIBER = canvasTex(cv, false); FIBER.wrapS = FIBER.wrapT = THREE.RepeatWrapping; FIBER.repeat.set(3, 3);
+  return FIBER;
+}
+function softShadowTex() {
+  if (SOFT) return SOFT;
+  const cv = document.createElement("canvas"); cv.width = cv.height = 256;
+  const c = cv.getContext("2d"); c.filter = "blur(22px)"; c.fillStyle = "#000";
+  c.fillRect(44, 44, 168, 168);
+  SOFT = canvasTex(cv, false);
+  return SOFT;
+}
+function sheet(w, h, tex, opts = {}) {
   const g = new THREE.Group();
-  const mat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.92, metalness: 0 });
-  const side = new THREE.MeshStandardMaterial({ color: 0xd9d1bf, roughness: 0.95 });
-  const m = new THREE.Mesh(new THREE.BoxGeometry(w, thick, h), [side, side, mat, side, side, side]);
-  m.castShadow = true; m.receiveShadow = true; g.add(m);
+  const geo = new THREE.PlaneGeometry(w, h, 36, 44); geo.rotateX(-Math.PI / 2);
+  // déformation : bombé doux + un coin qui se soulève (jamais sous la table)
+  const lift = opts.lift ?? (0.035 + rnd() * 0.05), bow = opts.bow ?? (0.006 + rnd() * 0.012);
+  const cx = rnd() < 0.5 ? 1 : -1, cz = rnd() < 0.5 ? 1 : -1, ph = rnd() * 6;
+  const P = geo.attributes.position;
+  for (let i = 0; i < P.count; i++) {
+    const u = P.getX(i) / (w / 2), v = P.getZ(i) / (h / 2);
+    const corner = Math.max(0, (u * cx + v * cz - 1.05) / 0.95);
+    const y = bow * (1 - u * u) * (1 - 0.4 * v * v) + lift * corner * corner + 0.002 * Math.sin(u * 3 + v * 2 + ph);
+    P.setY(i, Math.max(0, y));
+  }
+  geo.computeVertexNormals();
+  const front = new THREE.MeshPhysicalMaterial(Object.assign({
+    map: tex, roughness: 0.88, metalness: 0, bumpMap: fiberTex(), bumpScale: 0.6,
+  }, opts.glossy ? { roughness: 0.42, clearcoat: 0.55, clearcoatRoughness: 0.28, bumpScale: 0.25 } : {}));
+  const m = new THREE.Mesh(geo, front); m.castShadow = true; m.receiveShadow = true; m.position.y = 0.004;
+  const back = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: opts.backColor ?? 0xd8cfbb, roughness: 0.95, side: THREE.BackSide }));
+  back.position.y = 0.0035; back.castShadow = true;
+  const sh = new THREE.Mesh(new THREE.PlaneGeometry(w * 1.62, h * 1.5), new THREE.MeshBasicMaterial({
+    map: softShadowTex(), transparent: true, opacity: 0.7, depthWrite: false, color: 0x000000 }));
+  sh.rotation.x = -Math.PI / 2; sh.position.set(0.06, 0.0012, 0.08); sh.renderOrder = -1;
+  g.add(sh, back, m);
+  g.userData.shadow = sh; g.userData.front = m;
   return g;
 }
 
@@ -118,7 +163,7 @@ async function makePhoto(it) {
   }
   noiseFill(c, cv.width, cv.height, 10);
   const SW = ar > 1.15 ? maxH / ar : maxW, SH = SW * cv.height / cv.width;
-  const g = sheet(SW, SH, canvasTex(cv), 0.008);
+  const g = sheet(SW, SH, canvasTex(cv), { glossy: true, backColor: 0xeeeadf });
   g.userData.size = [SW, SH];
   return g;
 }
@@ -140,6 +185,35 @@ function makeDocument(it) {
   }
   const g = sheet(1.45, 1.98, canvasTex(cv));
   g.userData.size = [1.45, 1.98];
+  return g;
+}
+
+// Fiche « chapitre » (vidéos longues) : chemise cartonnée kraft, onglet, numéro romain, titre du chapitre.
+const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+function makeChapter(it) {
+  const PW = 1700, PH = 1200;
+  const { cv, c } = paperCanvas(PW, PH, "#c8a66d");
+  c.fillStyle = "rgba(90,60,25,0.16)"; c.fillRect(0, 0, PW, 150);                 // bande de l'onglet
+  c.fillStyle = "#b8935a"; c.fillRect(90, 40, 520, 110);
+  c.fillStyle = "rgba(40,25,10,0.75)"; c.font = "46px 'Special Elite'"; c.textAlign = "left";
+  c.fillText(String(it.entete || "DOSSIER").toUpperCase().slice(0, 22), 120, 112);
+  c.textAlign = "center"; c.fillStyle = "rgba(45,28,12,0.9)";
+  const label = String(it.label || "CHAPITRE").toUpperCase().slice(0, 24);
+  c.font = "64px 'Special Elite'"; c.fillText(label, PW / 2, 360);
+  // numéro : chiffres romains pour un chapitre, sinon tel quel (« 7 », « DIAMANT », « 10^100 »)
+  const num = label === "CHAPITRE" && ROMAN[it.numero] ? ROMAN[it.numero] : String(it.numero ?? "").toUpperCase().slice(0, 14);
+  let fs = 260; c.font = `${fs}px Anton`;
+  while (c.measureText(num).width > PW * 0.8 && fs > 110) { fs -= 10; c.font = `${fs}px Anton`; }
+  c.fillText(num, PW / 2, 640);
+  c.fillRect(PW / 2 - 260, 700, 520, 6);
+  c.font = "104px Anton"; c.fillStyle = "#1d140b";
+  wrapText(c, String(it.titre || "").toUpperCase(), PW / 2, 840, PW * 0.84, 112, 2);
+  c.save(); c.translate(PW - 300, PH - 150); c.rotate(-0.12);                   // tampon
+  c.strokeStyle = "rgba(160,30,25,0.8)"; c.lineWidth = 8; c.strokeRect(-190, -60, 380, 110);
+  c.fillStyle = "rgba(160,30,25,0.8)"; c.font = "60px Anton"; c.fillText("CLASSÉ", 0, 22); c.restore();
+  const w = 2.6, h = w * PH / PW;
+  const g = sheet(w, h, canvasTex(cv), { backColor: 0xa8874f, lift: 0.02, bow: 0.006 });
+  g.userData.size = [w, h];
   return g;
 }
 
@@ -184,7 +258,7 @@ async function makeMap(it) {
   lab([it.lon, it.lat], it.lieu); if (it.vers) lab([it.vers.lon, it.vers.lat], it.vers.lieu);
   noiseFill(c, PW, PH, 12);
   const w = 2.9, h = w * PH / PW;
-  const g = sheet(w, h, canvasTex(cv), 0.004);
+  const g = sheet(w, h, canvasTex(cv), { lift: 0.025, bow: 0.008 });
   g.userData.size = [w, h];
   const toLocal = (p) => { const [x, y] = proj(p); return new THREE.Vector3((x / PW - 0.5) * w, 0.01, (y / PH - 0.5) * h); };
   const pinA = pin(0xc0261f); pinA.position.copy(toLocal([it.lon, it.lat])); g.add(pinA);
@@ -225,17 +299,17 @@ function props() {
   head.position.set(0.55, 1.5, 0); head.rotation.z = 2.3;
   const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), new THREE.MeshBasicMaterial({ color: 0xffe6b0 }));
   bulb.position.set(0.68, 1.38, 0);
-  [base, arm, head].forEach(m => { m.castShadow = true; m.receiveShadow = true; });
+  [base, arm, head].forEach(m => { m.receiveShadow = true; });
   lamp.add(base, arm, head, bulb);
-  lamp.position.set(-4.9, 0, -3.6); lamp.rotation.y = -0.6; g.add(lamp);
+  lamp.position.set(-8.2, 0, -6.4); lamp.rotation.y = -0.6; g.add(lamp);
   // tasse
   const mug = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.18, 0.42, 32), new THREE.MeshStandardMaterial({ color: 0x7a1f1a, roughness: 0.4 }));
-  mug.position.set(5.3, 0.21, -2.9); mug.castShadow = true; g.add(mug);
+  mug.position.set(6.6, 0.21, -4.6); mug.castShadow = true; g.add(mug);
   const coffee = new THREE.Mesh(new THREE.CircleGeometry(0.17, 32), new THREE.MeshStandardMaterial({ color: 0x1a0d06, roughness: 0.1 }));
   coffee.rotation.x = -Math.PI / 2; coffee.position.set(mug.position.x, 0.4, mug.position.z); g.add(coffee);
   // stylo
   const pen = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.0, 16), new THREE.MeshStandardMaterial({ color: 0x111111, metalness: 0.6, roughness: 0.3 }));
-  pen.rotation.z = Math.PI / 2; pen.rotation.y = 0.5; pen.position.set(4.6, 0.03, 2.6); pen.castShadow = true; g.add(pen);
+  pen.rotation.z = Math.PI / 2; pen.rotation.y = 0.5; pen.position.set(6.0, 0.03, 3.9); pen.castShadow = true; g.add(pen);
   // loupe
   const mag = new THREE.Group();
   const ring = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.03, 16, 48), brass);
@@ -243,49 +317,85 @@ function props() {
   const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 0.6, 16), new THREE.MeshStandardMaterial({ color: 0x3b2414, roughness: 0.6 }));
   handle.rotation.z = Math.PI / 2; handle.position.x = 0.58;
   [ring, glass, handle].forEach(m => { m.castShadow = true; }); mag.add(ring, glass, handle);
-  mag.rotation.x = -Math.PI / 2; mag.position.set(-5.2, 0.04, 2.4); g.add(mag);
+  mag.rotation.x = -Math.PI / 2; mag.position.set(-6.6, 0.04, 3.6); g.add(mag);
   // pile de dossiers
   for (let i = 0; i < 5; i++) {
     const f = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.03, 2.0), new THREE.MeshStandardMaterial({ color: i % 2 ? 0xc9a96e : 0xb8955a, roughness: 0.9 }));
-    f.position.set(6.4, 0.02 + i * 0.032, 0.2 + (rnd() - 0.5) * 0.1); f.rotation.y = (rnd() - 0.5) * 0.15;
+    f.position.set(7.8, 0.02 + i * 0.032, 0.2 + (rnd() - 0.5) * 0.1); f.rotation.y = (rnd() - 0.5) * 0.15;
     f.castShadow = true; f.receiveShadow = true; g.add(f);
   }
   return g;
 }
 
-// ------------------------------------------------------------------ passages 2D (chiffres, dates)
-function makeFlat(it) {
-  const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+// ------------------------------------------------------------------ fiches "chiffre" (2.5D : posées sur le bureau)
+// Avant : écran noir plat. Maintenant : fiche cartonnée sombre posée sur le plateau, le chiffre défile dessus,
+// caméra en 3/4 avec profondeur de champ -> même univers que le reste, plus d'aplat 2D.
+const FW = 1100, FH = 1500;
+function makeFigure(it) {
+  const cv = document.createElement("canvas"); cv.width = FW; cv.height = FH;
+  const base = document.createElement("canvas"); base.width = FW; base.height = FH;
+  const b = base.getContext("2d");
+  const g = b.createLinearGradient(0, 0, FW, FH); g.addColorStop(0, "#26211b"); g.addColorStop(1, "#15120f");
+  b.fillStyle = g; b.fillRect(0, 0, FW, FH);
+  noiseFill(b, FW, FH, 16);
+  b.strokeStyle = "rgba(230,215,180,0.18)"; b.lineWidth = 4; b.strokeRect(46, 46, FW - 92, FH - 92);
+  b.fillStyle = "rgba(230,215,180,0.55)"; b.font = "36px 'Special Elite'"; b.textAlign = "left";
+  b.fillText(String(it.entete || "FICHE").toUpperCase().slice(0, 36), 96, 130);
   const tex = canvasTex(cv);
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
-  const sc = new THREE.Scene(); sc.add(m);
+  const grp = sheet(1.5, 1.5 * FH / FW, tex, { backColor: 0x1c1814, lift: 0.03 });
+  grp.userData.size = [1.5, 1.5 * FH / FW];
   const target = parseFloat(String(it.valeur).replace(/\s/g, "").replace(",", ".").match(/-?\d+(\.\d+)?/)?.[0] ?? "NaN");
   const suffix = String(it.valeur).replace(/^[\s\d.,-]+/, "");
-  return { sc, cv, tex, it, target, suffix, cam: new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1) };
+  grp.userData.fig = { cv, base, tex, it, target, suffix, last: -1 };
+  drawFigure(grp.userData.fig, 1);
+  return grp;
 }
-function drawFlat(f, k, t) {
-  const c = f.cv.getContext("2d");
-  const g = c.createLinearGradient(0, 0, W, H);
-  g.addColorStop(0, "#14110d"); g.addColorStop(1, "#060505"); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  c.strokeStyle = "rgba(255,255,255,0.035)"; c.lineWidth = 2;                // trame discrète qui glisse
-  const off = (t * 40) % 120;
-  for (let x = -H; x < W + H; x += 120) { c.beginPath(); c.moveTo(x + off, 0); c.lineTo(x + off - H * 0.5, H); c.stroke(); }
-  const a = easeOut(k / 0.35);
+function drawFigure(f, k) {
+  const q = Math.round(clamp(k, 0, 1) * 60) / 60;          // 60 pas suffisent : on évite de réenvoyer la texture
+  if (q === f.last) return; f.last = q;
+  const c = f.cv.getContext("2d"); c.drawImage(f.base, 0, 0);
   let txt = String(f.it.valeur);
   if (!isNaN(f.target)) {
-    const v = f.target * easeOut(k / 0.5);
-    const dec = Number.isInteger(f.target) ? 0 : 1;
-    txt = v.toLocaleString("fr-FR", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + (f.suffix ? " " + f.suffix.trim() : "");
+    const v = f.target * easeOut(q / 0.55), dec = Number.isInteger(f.target) ? 0 : 1;
+    txt = v.toLocaleString("fr-FR", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
-  c.save(); c.globalAlpha = a; c.textAlign = "center"; c.fillStyle = "#f4efe6";
+  const sfx = isNaN(f.target) ? "" : f.suffix.trim();
+  c.textAlign = "center"; c.fillStyle = "#f3ead8";
   let size = 330; c.font = `${size}px Anton`;
-  while (c.measureText(txt).width > W * 0.86 && size > 90) { size -= 10; c.font = `${size}px Anton`; }
-  c.translate(W / 2, H * 0.43 + (1 - a) * 60); c.fillText(txt, 0, 0); c.restore();
-  const lw = W * 0.5 * easeOut((k - 0.15) / 0.4);                             // trait ambre qui se dessine
-  c.fillStyle = "#ffc830"; c.fillRect(W / 2 - lw / 2, H * 0.43 + 50, lw, 10);
-  c.save(); c.globalAlpha = easeOut((k - 0.25) / 0.4); c.fillStyle = "#d9d2c5"; c.textAlign = "center";
-  c.font = "64px 'Special Elite'"; wrapText(c, f.it.legende || "", W / 2, H * 0.43 + 160, W * 0.8, 78, 3); c.restore();
+  while (c.measureText(txt).width > FW * 0.8 && size > 90) { size -= 10; c.font = `${size}px Anton`; }
+  c.fillText(txt, FW / 2, FH * 0.44);
+  if (sfx) { c.font = "110px Anton"; c.fillStyle = "#e8dcc2"; c.fillText(sfx.slice(0, 18), FW / 2, FH * 0.44 + 140); }
+  const lw = FW * 0.5 * easeOut((q - 0.15) / 0.4);
+  c.fillStyle = "#ffc830"; c.fillRect(FW / 2 - lw / 2, FH * 0.44 + (sfx ? 190 : 60), lw, 12);
+  c.globalAlpha = easeOut((q - 0.25) / 0.4); c.fillStyle = "#d9d0bd"; c.font = "60px 'Special Elite'";
+  wrapText(c, f.it.legende || "", FW / 2, FH * 0.44 + (sfx ? 320 : 190), FW * 0.78, 76, 4); c.globalAlpha = 1;
   f.tex.needsUpdate = true;
+}
+
+// ------------------------------------------------------------------ poussière dans le faisceau (avant-plan -> parallaxe)
+function dust() {
+  const n = 1300, pos = new Float32Array(n * 3), seed = new Float32Array(n);
+  const [dw, dd] = cfg.desk;
+  for (let i = 0; i < n; i++) {
+    pos[i * 3] = (rnd() - 0.5) * dw; pos[i * 3 + 1] = 0.3 + rnd() * 5; pos[i * 3 + 2] = (rnd() - 0.5) * dd; seed[i] = rnd() * 100;
+  }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  const cv = document.createElement("canvas"); cv.width = cv.height = 64;
+  const c = cv.getContext("2d"); const rg = c.createRadialGradient(32, 32, 0, 32, 32, 32);
+  rg.addColorStop(0, "rgba(255,240,210,1)"); rg.addColorStop(1, "rgba(255,240,210,0)"); c.fillStyle = rg; c.fillRect(0, 0, 64, 64);
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.017, map: canvasTex(cv), transparent: true, opacity: 0.55,
+    depthWrite: false, blending: THREE.AdditiveBlending, color: 0xffe2b0 }));
+  pts.userData = { base: pos.slice(), seed };
+  return pts;
+}
+function moveDust(pts, t) {
+  const P = pts.geometry.attributes.position, b = pts.userData.base, s = pts.userData.seed;
+  for (let i = 0; i < s.length; i++) {
+    P.array[i * 3] = b[i * 3] + Math.sin(t * 0.21 + s[i]) * 0.25;
+    P.array[i * 3 + 1] = b[i * 3 + 1] + Math.sin(t * 0.13 + s[i] * 1.7) * 0.18;
+    P.array[i * 3 + 2] = b[i * 3 + 2] + Math.cos(t * 0.17 + s[i] * 0.6) * 0.25;
+  }
+  P.needsUpdate = true;
 }
 
 // ------------------------------------------------------------------ mise en place
@@ -305,54 +415,93 @@ window.init = async (c) => {
   canvas.width = W; canvas.height = H;
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.VSMShadowMap; renderer.shadowMap.autoUpdate = false;  // recalculée seulement quand un objet bouge
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   scene = new THREE.Scene();
   scene.background = new THREE.Color(cfg.palette.fond); scene.fog = new THREE.Fog(cfg.palette.fond, 10, 26);
-  camera = new THREE.PerspectiveCamera(32, W / H, 0.05, 60);
+  camera = new THREE.PerspectiveCamera(38, W / H, 0.05, 80);   // focale plus courte = plus de perspective (2.5D)
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;   // reflets doux sur photos/métal
+  scene.environmentIntensity = 0.16;
 
   // plateau
-  const order = []; for (const s of c.shots) if (s.item && !order.includes(s.item) && c.items[s.item]?.type !== "chiffre") order.push(s.item);
+  const order = []; for (const s of c.shots) if (s.item && !order.includes(s.item)) order.push(s.item);
   const pos = layout(order);
   const rows = Math.ceil(order.length / 3);
-  cfg.desk = [3 * 3.1 + 7, rows * 2.6 + 9];            // marges larges : jamais de vide noir dans le cadre
-  const desk = new THREE.Mesh(new THREE.BoxGeometry(cfg.desk[0], 0.3, cfg.desk[1]), new THREE.MeshStandardMaterial({ map: woodTexture(), roughness: 0.55, metalness: 0.05 }));
+  cfg.desk = [3 * 3.1 + 7, rows * 2.6 + 9]; cfg.deskBig = [cfg.desk[0] + 30, cfg.desk[1] + 30];            // marges larges : jamais de vide noir dans le cadre
+  const desk = new THREE.Mesh(new THREE.BoxGeometry(cfg.deskBig[0], 0.3, cfg.deskBig[1]), new THREE.MeshStandardMaterial({ map: woodTexture(), roughness: 0.55, metalness: 0.05 }));
   desk.position.y = -0.15; desk.receiveShadow = true; scene.add(desk);
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: 0x0a0807, roughness: 1 }));
   floor.rotation.x = -Math.PI / 2; floor.position.y = -3; scene.add(floor);
   scene.add(props());
 
   // lumières : lampe chaude (ombres douces) + contre-jour froid + ambiance
-  const key = new THREE.SpotLight(0xffd7a0, 140, 0, 0.75, 0.65, 1.6);
-  key.position.set(-4.2, 5.2, -3.2); key.target.position.set(0.5, 0, 0.8);
-  key.castShadow = true; key.shadow.mapSize.set(1536, 1536); key.shadow.radius = 6; key.shadow.bias = -0.0004;
+  const key = new THREE.SpotLight(0xffd7a0, 230, 0, 0.85, 1.0, 1.6);
+  const zc = (rows - 2) * 1.3; key.position.set(-3.0, 8.0, zc - 3.0); key.target.position.set(0.4, 0, zc + 0.6);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 14; key.shadow.blurSamples = 16;
+  key.shadow.bias = -0.0002; key.shadow.normalBias = 0.01; key.shadow.camera.near = 2; key.shadow.camera.far = 30;
   scene.add(key, key.target);
   const rim = new THREE.DirectionalLight(0x8fb4ff, 0.6); rim.position.set(6, 5, 8); scene.add(rim);
-  const fill = new THREE.PointLight(0xffc890, 18, 18, 1.4); fill.position.set(2.5, 3.2, 1.5); scene.add(fill);  // débouche le bureau
-  scene.add(new THREE.HemisphereLight(0x9aa6b8, 0x2a1a0c, 0.55));
+  const fill = new THREE.PointLight(0xffc890, 10, 14, 1.6); fill.position.set(2.5, 3.2, 1.5); scene.add(fill);  // débouche le bureau
+  scene.add(new THREE.HemisphereLight(0x9aa6b8, 0x2a1a0c, 0.28));
+  cfg.dust = dust(); scene.add(cfg.dust);
 
   // objets
   for (let i = 0; i < order.length; i++) {
     const it = c.items[order[i]];
-    let g = it.type === "photo" ? await makePhoto(it) : it.type === "carte" ? await makeMap(it) : makeDocument(it);
+    let g = it.type === "photo" ? await makePhoto(it) : it.type === "carte" ? await makeMap(it)
+      : it.type === "chiffre" ? makeFigure(it) : it.type === "chapitre" ? makeChapter(it) : makeDocument(it);
     const [x, z, ry] = pos[i];
     g.position.set(x, 0.01 + i * 0.002, z); g.rotation.y = ry; g.visible = false;
     g.userData.home = g.position.clone(); g.userData.rot = ry;
     scene.add(g); items[order[i]] = g;
   }
   // passages 2D
-  for (const [id, it] of Object.entries(c.items)) if (it.type === "chiffre") items[id] = makeFlat(it);
 
-  composer = new EffectComposer(renderer);
+  // profondeur de champ maison : relit la profondeur du rendu principal (le BokehPass de three re-rendait toute la
+  // scène une 2e fois pour la profondeur -> 2x plus lent sans GPU)
+  const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType });
+  rt.depthTexture = new THREE.DepthTexture(W, H); rt.depthTexture.type = THREE.UnsignedIntType;
+  composer = new EffectComposer(renderer, rt);
+  composer.renderTarget2.depthTexture = new THREE.DepthTexture(W, H);   // chaque tampon a SA profondeur (sinon boucle)
+  composer.renderTarget2.depthTexture.type = THREE.UnsignedIntType;
   composer.addPass(new RenderPass(scene, camera));
-  bokeh = new BokehPass(scene, camera, { focus: 4, aperture: 0.0016, maxblur: 0.006 });
+  bokeh = new ShaderPass(DOF); bokeh.uniforms.aspect.value = W / H;
+  const dofRender = bokeh.render.bind(bokeh);   // la profondeur lue est TOUJOURS celle du tampon d'entrée (pas de boucle)
+  bokeh.render = (r, w, rd, dt, m) => { bokeh.uniforms.tDepth.value = rd.depthTexture; dofRender(r, w, rd, dt, m); };
+  bokeh.uniforms.near.value = camera.near; bokeh.uniforms.far.value = camera.far;
   composer.addPass(bokeh); composer.addPass(new OutputPass());
 
   shots = c.shots;
   poses = shots.map((s, i) => shotPoses(s, i));
+  window.__dbg = { renderer, composer, bokeh, scene, camera };   // diagnostic des temps de rendu
   window.ready = true;
   return true;
+};
+
+// ------------------------------------------------------------------ profondeur de champ (16 échantillons, disque de Poisson)
+const DOF = {
+  uniforms: { tDiffuse: { value: null }, tDepth: { value: null }, focus: { value: 4 }, aperture: { value: 0.0026 },
+    maxblur: { value: 0.009 }, near: { value: 0.05 }, far: { value: 80 }, aspect: { value: 1 },
+    P: { value: [[-0.94,-0.40],[0.95,-0.77],[-0.09,-0.93],[0.34,0.29],[-0.92,0.46],[-0.38,-0.12],[0.29,-0.40],[0.53,0.84],
+      [-0.25,0.85],[0.82,0.06],[-0.56,-0.75],[0.60,-0.19],[-0.66,0.12],[0.05,0.55],[0.17,-0.75],[0.98,0.58]].map(([x, y]) => new THREE.Vector2(x, y)) } },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+  fragmentShader: `uniform sampler2D tDiffuse; uniform sampler2D tDepth; uniform float focus, aperture, maxblur, near, far, aspect;
+    varying vec2 vUv;
+    float lin(float d){ float z = d * 2.0 - 1.0; return 2.0 * near * far / (far + near - z * (far - near)); }
+    uniform vec2 P[16];
+    void main(){
+      float coc = clamp(abs(lin(texture2D(tDepth, vUv).x) - focus) * aperture, 0.0, maxblur);
+      vec4 c = texture2D(tDiffuse, vUv);
+      if (coc < 0.0004) { gl_FragColor = c; return; }
+      vec2 s = vec2(1.0, aspect) * coc; float w = 1.0;
+      for (int i = 0; i < 12; i++) {                   // 12 échantillons : flou doux, coût divisé par ~2.5
+        vec2 uv = vUv + P[i] * s;
+        c += texture2D(tDiffuse, uv); w += 1.0;
+      }
+      gl_FragColor = c / w;
+    }`,
 };
 
 // ------------------------------------------------------------------ caméra
@@ -361,64 +510,80 @@ function shotPoses(s, i) {
   if (!g || !g.isObject3D) return null;
   const p = g.userData.home, [w, h] = g.userData.size;
   const fovH = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect);
-  const d = (w / 0.86) / (2 * Math.tan(fovH / 2));
+  const fovV = THREE.MathUtils.degToRad(camera.fov);
+  // l'objet tient dans le cadre en largeur ET en hauteur (indispensable en 16:9 pour les vidéos longues)
+  const d = Math.max((w / 0.86) / (2 * Math.tan(fovH / 2)), (h / (W > H ? 0.64 : 0.78)) / (2 * Math.tan(fovV / 2)));
   const seen = shots.slice(0, i).filter((x) => x.item === s.item).length;
   const kind = cfg.items[s.item].type;
-  const seq = kind === "carte" ? [0, 3, 2] : kind === "document" ? [0, 2, 1] : [0, 1, 2];
+  // plus de plongée pure à 90° (c'est elle qui faisait « scan 2D ») : toujours un peu d'angle et de profondeur
+  const seq = kind === "carte" ? [0, 3, 2] : kind === "document" ? [0, 2, 1] : kind === "chiffre" ? [1, 4]
+    : kind === "chapitre" ? [0, 4] : [4, 1, 2];
   const style = seq[(seen + (s.variant || 0) + (kind === "photo" ? i : 0)) % seq.length];
   const side = (i % 2 ? 1 : -1);
   const at = (dx, dy, dz) => new THREE.Vector3(p.x + dx, p.y + dy, p.z + dz);
   let a, b, la, lb;
-  if (style === 0) {            // plongée qui descend lentement
-    a = at(0, d * 1.02, d * 0.22); b = at(0, d * 0.90, d * 0.18); la = at(0, 0, 0); lb = at(0, 0, 0);
+  if (style === 0) {            // plongée inclinée qui descend lentement
+    a = at(side * d * 0.10, d * 0.95, d * 0.42); b = at(side * d * 0.04, d * 0.84, d * 0.36); la = at(0, 0, -h * 0.04); lb = at(0, 0, -h * 0.02);
   } else if (style === 1) {     // 3/4 rasant, travelling latéral
-    a = at(side * d * 0.42, d * 0.82, d * 0.62); b = at(side * d * 0.18, d * 0.80, d * 0.64); la = at(0, 0, -h * 0.08); lb = at(0, 0, -h * 0.08);
+    a = at(side * d * 0.48, d * 0.62, d * 0.70); b = at(side * d * 0.22, d * 0.60, d * 0.72); la = at(0, 0.02, -h * 0.10); lb = at(0, 0.02, -h * 0.08);
   } else if (style === 2) {     // détail : très près, glisse sur l'objet
-    a = at(-side * w * 0.12, d * 0.66, d * 0.16 + h * 0.10); b = at(side * w * 0.12, d * 0.62, d * 0.14 + h * 0.06);
+    a = at(-side * w * 0.14, d * 0.52, d * 0.34 + h * 0.10); b = at(side * w * 0.14, d * 0.48, d * 0.30 + h * 0.06);
     la = at(-side * w * 0.12, 0, h * 0.02); lb = at(side * w * 0.12, 0, -h * 0.02);
-  } else {                      // plan large qui révèle le bureau
-    a = at(side * 1.2, d * 2.3, d * 0.95); b = at(side * 0.9, d * 2.05, d * 0.80); la = at(0, 0, 0); lb = at(0, 0, 0);
+  } else if (style === 3) {     // plan large qui révèle le bureau
+    a = at(side * 1.0, d * 1.45, d * 1.05); b = at(side * 0.7, d * 1.30, d * 0.92); la = at(0, 0, 0); lb = at(0, 0, 0);
+  } else {                      // orbite lente autour de l'objet (parallaxe avec le décor)
+    const r = d * 0.78, a0 = side * 0.42, a1 = side * 0.12;
+    a = at(Math.sin(a0) * r, d * 0.66, Math.cos(a0) * r); b = at(Math.sin(a1) * r, d * 0.62, Math.cos(a1) * r);
+    la = at(0, 0.02, -h * 0.06); lb = at(0, 0.02, -h * 0.06);
+  }
+  if (kind === "chiffre" && cfg.subs !== false) {     // fiche remontée dans le cadre : les sous-titres (bas-centre) ne la recouvrent pas
+    la.z += h * 0.32; lb.z += h * 0.32;
   }
   return { a, b, la, lb, d };
 }
 
-const TRANS = 0.55;   // durée du mouvement de caméra entre deux plans (s)
+const TRANS = 0.6;    // durée du mouvement de caméra entre deux plans (s)
 function camAt(t) {
   let i = shots.findIndex((s) => t >= s.s && t < s.e); if (i < 0) i = t < shots[0].s ? 0 : shots.length - 1;
   const s = shots[i], P = poses[i];
-  if (!P) return { i, flat: true };
   const k = clamp((t - s.s) / Math.max(0.6, s.e - s.s), 0, 1);
   const hold = smooth(k);
   let pos = P.a.clone().lerp(P.b, hold), look = P.la.clone().lerp(P.lb, hold);
-  // raccord : on part de la fin du plan précédent (si 3D) et on y arrive en ~0,55 s, avec un léger arc
-  let prev = i - 1; while (prev >= 0 && !poses[prev]) prev--;
-  if (prev >= 0 && prev === i - 1 && t - s.s < TRANS) {
-    const q = smooth((t - s.s) / TRANS), Pp = poses[prev];
+  // raccord : on part de la fin du plan précédent et on y arrive en ~0,6 s, avec un léger arc
+  if (i > 0 && poses[i - 1] && t - s.s < TRANS) {
+    const q = smooth((t - s.s) / TRANS), Pp = poses[i - 1];
     pos = Pp.b.clone().lerp(pos, q); pos.y += Math.sin(q * Math.PI) * 0.35;
     look = Pp.lb.clone().lerp(look, q);
   }
+  // caméra « tenue à la main » : micro-dérive lente, jamais de tremblement
+  const amp = P.d * 0.006;
+  pos.x += (Math.sin(t * 0.9) + 0.5 * Math.sin(t * 2.3 + 1)) * amp;
+  pos.y += (Math.sin(t * 0.7 + 2) + 0.5 * Math.sin(t * 1.9)) * amp * 0.6;
+  pos.z += Math.sin(t * 0.6 + 4) * amp;
   return { i, pos, look, d: P.d };
 }
 
 window.frame = (t) => {
   const c = camAt(t);
   const s = shots[c.i];
-  if (c.flat) {
-    const f = items[s.item];
-    drawFlat(f, (t - s.s) / Math.max(0.8, s.e - s.s), t);
-    renderer.render(f.sc, f.cam);
-    return canvas.toDataURL("image/jpeg", 0.93);
-  }
-  // apparition des objets : ils tombent en place quand on en parle pour la 1re fois
+  // apparition des objets : ils tombent en place quand on en parle pour la 1re fois (l'ombre se resserre à l'atterrissage)
+  let moving = !cfg.shadowDone;
   for (const [id, g] of Object.entries(items)) {
-    if (!g.isObject3D) continue;
     const first = shots.find((x) => x.item === id);
     const t0 = first ? first.s - 0.05 : 1e9;
-    if (t < t0) { g.visible = false; continue; }
+    if (t < t0) { if (g.visible) moving = true; g.visible = false; continue; }
+    if (!g.visible || t - t0 < (g.userData.pins ? 1.7 : 0.6)) moving = true;   // ombres recalculées seulement pendant la chute
     g.visible = true;
-    const k = easeOut((t - t0) / 0.42);
-    g.position.set(g.userData.home.x, g.userData.home.y + (1 - k) * 0.7, g.userData.home.z - (1 - k) * 0.25);
+    const k = easeOut((t - t0) / 0.42), up = (1 - k) * 0.7;
+    g.position.set(g.userData.home.x, g.userData.home.y + up, g.userData.home.z - (1 - k) * 0.25);
     g.rotation.set((1 - k) * 0.25, g.userData.rot + (1 - k) * 0.3, 0);
+    const sh = g.userData.shadow;
+    if (sh) {
+      sh.position.y = 0.0012 - up; sh.position.z = 0.08 + up * 0.35;
+      sh.scale.setScalar(1 + up * 0.9); sh.material.opacity = 0.7 * (0.35 + 0.65 * k);
+      sh.rotation.x = -Math.PI / 2 - (1 - k) * 0.25;
+    }
+    if (g.userData.fig) drawFigure(g.userData.fig, s.item === id ? (t - s.s) / Math.max(0.8, s.e - s.s) : 1);
     (g.userData.pins || []).forEach((p, j) => {
       const kp = easeOut((t - t0 - 0.35 - j * 0.45) / 0.3);
       p.visible = kp > 0; p.position.y = 0.01 + (1 - kp) * 0.5;
@@ -428,8 +593,12 @@ window.frame = (t) => {
       g.userData.thread.geometry.setDrawRange(0, Math.floor(n * easeOut((t - t0 - 0.8) / 0.9)));
     }
   }
+  if (cfg.dust) moveDust(cfg.dust, t);
+  if (moving) { renderer.shadowMap.needsUpdate = true; cfg.shadowDone = true; }
   camera.position.copy(c.pos); camera.lookAt(c.look);
-  bokeh.uniforms.focus.value = camera.position.distanceTo(c.look);
+  const dist = camera.position.distanceTo(c.look);
+  scene.fog.near = dist * 1.6; scene.fog.far = dist * 4.5;      // le brouillard suit la caméra : plus d'image noire en plan large
+  bokeh.uniforms.focus.value = dist;
   composer.render();
   return canvas.toDataURL("image/jpeg", 0.93);
 };
