@@ -7,7 +7,10 @@ document, carte à épingles) ou passe en 2D plein écran pour un chiffre. Pas d
 from __future__ import annotations
 
 import base64
+import os
 import shutil
+import subprocess
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from .core import ROOT, log
@@ -68,3 +71,51 @@ def render_frames(plan: dict, duration: float, W: int, H: int, fps: int):
                 yield base64.b64decode(url.split(",", 1)[1])
         finally:
             browser.close()
+
+
+GRADE = "noise=alls=5:allf=t,vignette=angle=PI/4.6"   # grain pellicule + vignette légère
+
+
+def _render_job(job: dict) -> str:
+    """Un plateau (ex. un chapitre) -> une vidéo muette. Exécuté dans un processus à part (son propre Chrome)."""
+    W, H, fps = job["W"], job["H"], job["fps"]
+    out = Path(job["out"])
+    if out.exists() and out.stat().st_size > 1000:
+        return str(out)                                   # déjà rendu (reprise après interruption)
+    tmp = out.with_suffix(".part.mp4")
+    grade = GRADE.replace("alls=5", f"alls={job.get('grain', 5)}")
+    vf = f"scale={job.get('outW', W)}:{job.get('outH', H)}:flags=lanczos,{grade}"
+    if job.get("ass"):
+        vf += f",ass={Path(job['ass']).as_posix()}:fontsdir={(ROOT / 'assets' / 'fonts').as_posix()}"
+    if job.get("fade_in"):
+        vf += f",fade=t=in:st=0:d={job['fade_in']}"
+    if job.get("fade_out"):
+        vf += f",fade=t=out:st={max(0.0, job['duration'] - job['fade_out']):.3f}:d={job['fade_out']}"
+    vf += ",format=yuv420p"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg",
+           "-i", "-", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", str(job.get("crf", 18)),
+           "-r", str(fps), "-an", str(tmp)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for fr in render_frames(job["plan"], job["duration"], W, H, fps):
+            proc.stdin.write(fr)
+    finally:
+        proc.stdin.close()
+        rc = proc.wait()
+    if rc != 0:
+        raise RuntimeError(f"ffmpeg (segment {out.name}) code {rc}")
+    tmp.replace(out)
+    return str(out)
+
+
+def render_segments(jobs: list[dict], workers: int | None = None) -> list[str]:
+    """Rend plusieurs plateaux EN PARALLÈLE (un Chrome par processus). Les runners GitHub des repos publics ont
+    4 cœurs : 3 rendus simultanés ≈ 2,5x plus rapide qu'un seul. Renvoie les chemins dans l'ordre des jobs."""
+    workers = max(1, min(len(jobs), workers or max(1, (os.cpu_count() or 2) - 1)))
+    log.info("Rendu 3D de %d segments sur %d processus", len(jobs), workers)
+    if workers == 1:
+        return [_render_job(j) for j in jobs]
+    order = sorted(range(len(jobs)), key=lambda i: -jobs[i]["duration"])   # les plus longs d'abord
+    with ProcessPoolExecutor(max_workers=workers) as ex:
+        futs = {i: ex.submit(_render_job, jobs[i]) for i in order}
+        return [futs[i].result() for i in range(len(jobs))]

@@ -50,7 +50,7 @@ LABELS = {}   # pas d'étiquette sur les images : seulement « TÉMOIGNAGE RECON
 CODED = ("document", "carte", "chiffre")   # éléments dessinés par le plateau 3D (pas d'image à générer)
 
 
-def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
+def scene_timeline(voice: dict, script: dict, images: dict, max_plan: float = MAX_PLAN_S, tail: float = 1.2) -> list[dict]:
     """Cale chaque scène (et son image) sur les mots réellement prononcés.
 
     images = {id: {"path", "kind", "credit"}}. L'étiquette (ARCHIVE / RECONSTITUTION) suit TOUJOURS l'image
@@ -80,7 +80,7 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
     out[0]["s"] = 0.0
     for a, b in zip(out, out[1:]):
         a["e"] = b["s"]
-    out[-1]["e"] = voice["duration"] + 1.2
+    out[-1]["e"] = voice["duration"] + tail
     avail = [i for i, sc in enumerate(out) if sc["own"]]
     if avail:
         for i, sc in enumerate(out):
@@ -93,7 +93,7 @@ def scene_timeline(voice: dict, script: dict, images: dict) -> list[dict]:
             b["variant"] = 1 - a["variant"]
     res = []
     for sc in out:
-        if sc["e"] - sc["s"] > MAX_PLAN_S and (sc["img"] or sc["vid"]) and sc.get("kind") != "chiffre":
+        if sc["e"] - sc["s"] > max_plan and (sc["img"] or sc["vid"]) and sc.get("kind") != "chiffre":
             mid = sc["s"] + (sc["e"] - sc["s"]) * 0.5
             res.append(dict(sc, e=mid))
             res.append(dict(sc, s=mid, variant=1 - sc["variant"], incrustation=""))

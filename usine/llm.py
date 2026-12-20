@@ -43,7 +43,7 @@ def _thumb(path: str) -> bytes:
 
 
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
-        images: list[str] | None = None) -> dict:
+        images: list[str] | None = None, timeout: int = 120) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits)."""
     key = secret("GEMINI_API_KEY")
@@ -85,7 +85,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                    json=body, timeout=120)
+                    json=body, timeout=timeout)
             except requests.RequestException as e:
                 last_err = str(e)
                 continue

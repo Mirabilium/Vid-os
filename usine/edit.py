@@ -199,6 +199,28 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return chunks
 
 
+def first_appearances(scenes) -> list[float]:
+    """Instants où un objet apparaît pour la 1re fois sur le plateau (il tombe -> bruit de papier)."""
+    seen, out = set(), []
+    for sc in scenes or []:
+        v = sc.get("vid")
+        if v and v not in seen:
+            seen.add(v)
+            out.append(sc["s"])
+    return out
+
+
+def _generated_music(duration: float, work: Path, seed: int):
+    if not CFG["video"].get("musique_generee", True):
+        return None
+    try:
+        from .music import for_theme
+        return for_theme(work.name.split("-")[-1].upper(), duration + 1, work, seed % 7)
+    except Exception as e:   # la musique est un plus : jamais bloquante
+        log.warning("Musique générée indisponible : %s", e)
+        return None
+
+
 def pick_music():
     tracks = [p for p in MUSIC.glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")]
     return random.choice(tracks) if tracks else None
@@ -222,7 +244,7 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     build_ass(voice["words"], hook, style, W, H, ass, with_images=n_img > 0, layout="photo" if photo else "split",
               scenes=scenes if photo else None)
     sfx = work / f"{out.stem}.sfx.wav"
-    music = pick_music()
+    music = pick_music() or _generated_music(duration, work, seed)
 
     if use_studio:   # images JPEG du plateau 3D
         vin = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-"]
@@ -234,14 +256,15 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
     if music:
         cmd += ["-stream_loop", "-1", "-i", str(music)]
     fa = (f"[0:v]scale={W}:{H}{grade},ass={ass.as_posix()}:fontsdir={FONTS.as_posix()},format=yuv420p[v];"
-          f"[1:a]aresample=44100,apad,atrim=0:{duration},asplit=2[vo][vsc];"
+          f"[1:a]aresample=44100,apad,atrim=0:{duration},asplit=3[vo][vsc][vsm];"
           f"[2:a]aresample=44100,volume={vc['volume_sfx_db']}dB[sf];"
           f"[sf][vsc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350[sfd];")
     if music:
-        fa += (f"[3:a]aresample=44100,volume={vc['volume_musique_db']}dB,atrim=0:{duration}[mu];"
+        fa += (f"[3:a]aresample=44100,volume={vc['volume_musique_db']}dB,atrim=0:{duration}[mu0];"
+               f"[mu0][vsm]sidechaincompress=threshold=0.02:ratio=4:attack=40:release=600[mu];"
                f"[vo][sfd][mu]amix=inputs=3:duration=first:normalize=0")
     else:
-        fa += "[vo][sfd]amix=inputs=2:duration=first:normalize=0"
+        fa += "[vsm]anullsink;[vo][sfd]amix=inputs=2:duration=first:normalize=0"
     fa += f",afade=t=out:st={duration-0.6}:d=0.6,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
     cmd += ["-filter_complex", fa, "-map", "[v]", "-map", "[a]", "-t", str(duration),
             "-c:v", "libx264", "-preset", "veryfast", "-crf", str(vc["crf"]), "-r", str(fps),
@@ -251,7 +274,7 @@ def render_video(*, out: Path, voice: dict, hook: str, style: str, sim: str, see
              duration, n_img)
     if use_studio:
         gen = studio.render_frames(studio.build_plan(scenes, seed), duration, W, H, fps)
-        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
+        synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed, drops=first_appearances(scenes))
     elif photo:
         gen = render_fullscreen(duration, W, H, fps, scenes, work)
         synth_whoosh([sc["s"] for sc in scenes[1:]], duration, str(sfx), seed=seed)
@@ -284,8 +307,25 @@ def _simulate_events(sim_name, seed, duration, W, H, fps):
     return sim.events
 
 
-def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 0):
-    """Souffle discret à chaque coupe + petit impact grave au début (synthèse maison, aucun droit)."""
+def paper_drop(rng, sr: int = 44100):
+    """Feuille / photo qui tombe sur le bois : froissement aigu bref + petit choc sourd (synthèse, aucun droit)."""
+    import numpy as np
+    from scipy.signal import butter, sosfilt
+    L = int(0.32 * sr)
+    t = np.arange(L) / sr
+    sos = butter(2, [1400, 7000], btype="band", fs=sr, output="sos")
+    swish = sosfilt(sos, rng.standard_normal(L)) * np.clip(t / 0.012, 0, 1) * np.exp(-t * 26)
+    tap = sosfilt(butter(2, [2500, 9000], btype="band", fs=sr, output="sos"), rng.standard_normal(L))
+    tap *= np.exp(-np.maximum(0, t - 0.035) * 90) * (t > 0.035)
+    thud = np.sin(2 * np.pi * (95 + 40 * np.exp(-t * 30)) * t) * np.exp(-t * 32) * (t > 0.03)
+    y = 0.55 * swish + 0.35 * tap + 0.5 * thud
+    return (y / (np.abs(y).max() or 1)).astype(np.float32)
+
+
+def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 0, drops=(), impact: bool = True,
+                 whoosh_gain: float = 1.0):
+    """Souffle discret à chaque coupe + bruit de papier quand un objet tombe sur le bureau + impact grave au début
+    (synthèse maison, aucun droit). Les souffles sont mis en cache (calcul lent en Python pur)."""
     import wave
 
     import numpy as np
@@ -305,12 +345,18 @@ def synth_whoosh(cuts, duration: float, path: str, sr: int = 44100, seed: int = 
         env = np.sin(np.pi * np.clip(tt / (0.42 * 0.9), 0, 1)) ** 2
         s = max(0, int((t - 0.22) * sr))          # le souffle culmine sur la coupe
         e = min(len(out), s + L)
-        out[s:e] += (y * env * (0.9 if k % 2 else 0.75))[: e - s]
-    # impact d'ouverture (accompagne l'accroche)
-    Li = int(0.6 * sr)
-    ti = np.arange(Li) / sr
-    boom = np.sin(2 * np.pi * (55 + 40 * np.exp(-ti * 18)) * ti) * np.exp(-ti * 6)
-    out[:Li] += 1.4 * boom.astype(np.float32)
+        out[s:e] += (y * env * (0.9 if k % 2 else 0.75) * whoosh_gain)[: e - s]
+    for t in drops:                               # l'objet touche le bureau ~0,38 s après son apparition
+        d = paper_drop(rng, sr) * (0.8 + 0.3 * rng.random())
+        s = int(max(0.0, t + 0.30) * sr)
+        e = min(len(out), s + len(d))
+        if e > s:
+            out[s:e] += d[: e - s] * 0.9
+    if impact:                                    # impact d'ouverture (accompagne l'accroche)
+        Li = int(0.6 * sr)
+        ti = np.arange(Li) / sr
+        boom = np.sin(2 * np.pi * (55 + 40 * np.exp(-ti * 18)) * ti) * np.exp(-ti * 6)
+        out[:Li] += 1.4 * boom.astype(np.float32)
     out = out[: int(duration * sr)]
     peak = float(np.max(np.abs(out))) or 1.0
     out = np.tanh(out / peak * 1.1) * 0.8

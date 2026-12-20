@@ -35,6 +35,20 @@ def send_video(path: str, caption: str):
         _api("sendVideo", caption=caption[:1000], supports_streaming="true", files={"video": f})
 
 
+def send_photo(path: str, caption: str = ""):
+    p = Path(path)
+    if p.exists() and p.stat().st_size < 9 * 1024 * 1024:
+        with open(p, "rb") as f:
+            _api("sendPhoto", caption=caption[:1000], files={"photo": f})
+
+
+def send_document(path: str, caption: str = ""):
+    p = Path(path)
+    if p.exists() and p.stat().st_size < 49 * 1024 * 1024:
+        with open(p, "rb") as f:
+            _api("sendDocument", caption=caption[:1000], files={"document": f})
+
+
 def report(run):
     d = run.d
     icon = {"done": "✅", "failed": "❌", "stopped": "⏹"}.get(d["status"], "•")

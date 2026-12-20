@@ -54,16 +54,16 @@ def wiki_article(title: str, lang: str = "fr", max_chars: int = 9000) -> dict | 
             "texte": txt[:max_chars], "image": p.get("pageimage"), "lang": lang}
 
 
-def gather(queries: list[str], max_articles: int = 3) -> list[dict]:
+def gather(queries: list[str], max_articles: int = 3, max_chars: int = 9000, per_query: int = 2) -> list[dict]:
     """Articles Wikipédia (fr puis en) pour un sujet. Dédoublonnés, les plus longs d'abord."""
     seen, out = set(), []
     for q in queries:
         for lang in ("fr", "en"):
-            for t in wiki_search(q, lang, 2):
+            for t in wiki_search(q, lang, per_query):
                 if (lang, t) in seen:
                     continue
                 seen.add((lang, t))
-                a = wiki_article(t, lang)
+                a = wiki_article(t, lang, max_chars)
                 if a and len(a["texte"]) > 600:
                     out.append(a)
             if len(out) >= max_articles:
