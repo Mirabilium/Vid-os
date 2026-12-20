@@ -1,0 +1,353 @@
+{
+  "visuels": {
+    "v1": {
+      "type": "archive",
+      "archive": "a3",
+      "legende": "Nagasaki Dockyard, 1945",
+      "montre": "The ruined Mitsubishi dockyard facility in Nagasaki"
+    },
+    "v2": {
+      "type": "archive",
+      "archive": "a2",
+      "legende": "Nikko Maru steamship, 1945",
+      "montre": "Japanese passenger steamship of the era"
+    },
+    "v3": {
+      "type": "archive",
+      "recherche": "Enola Gay B29 bomber 1945",
+      "legende": "Hiroshima bombing mission, 1945",
+      "montre": "The B-29 bomber Enola Gay on the airfield"
+    },
+    "v4": {
+      "type": "carte",
+      "lieu": "Hiroshima, Japan",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "vers": {
+        "lieu": "Nagasaki, Japan",
+        "lat": 32.7503,
+        "lon": 129.8779
+      }
+    },
+    "v5": {
+      "type": "illustration",
+      "prompt": "a Japanese man turning around on a dusty street to look for a personal item, wide cinematic shot, sunrise light, 1945",
+      "montre": "Yamaguchi turning back to get his forgotten personal stamp"
+    },
+    "v6": {
+      "type": "illustration",
+      "prompt": "blinding white flash overhead exploding over a city street, vintage 1940s film grain, silhouette of a man",
+      "montre": "The atomic explosion light blinding Yamaguchi"
+    },
+    "v7": {
+      "type": "illustration",
+      "prompt": "a steam train moving through night countryside carrying wounded passengers, dark moody lighting, 1945",
+      "montre": "The train carrying survivors from Hiroshima to Nagasaki"
+    },
+    "v8": {
+      "type": "document",
+      "entete": "MITSUBISHI HEAVY INDUSTRIES",
+      "titre": "ATTENDANCE RECORD",
+      "texte": "Engineer Tsutomu Yamaguchi reported for duty in Nagasaki.",
+      "date": "AUGUST 9, 1945"
+    },
+    "v9": {
+      "type": "illustration",
+      "prompt": "a bandaged man standing in an office talking to a man behind a desk, retro cinematic style, 1945",
+      "montre": "Yamaguchi recounting the Hiroshima explosion to his boss"
+    },
+    "v10": {
+      "type": "archive",
+      "recherche": "Bockscar bomber Nagasaki 1945",
+      "legende": "Nagasaki raid aircraft, 1945",
+      "montre": "The B-29 bomber Bockscar in flight"
+    },
+    "v11": {
+      "type": "chiffre",
+      "valeur": "3 km",
+      "legende": "Distance to both atomic detonations"
+    },
+    "v12": {
+      "type": "document",
+      "entete": "GOVERNMENT OF JAPAN",
+      "titre": "OFFICIAL CERTIFICATION",
+      "texte": "My double radiation exposure is now an official government record.",
+      "date": "MARCH 24, 2009"
+    },
+    "v13": {
+      "type": "archive",
+      "recherche": "Tsutomu Yamaguchi atomic bomb survivor",
+      "legende": "Tsutomu Yamaguchi",
+      "montre": "Tsutomu Yamaguchi speaking in his later years"
+    },
+    "v14": {
+      "type": "tableau",
+      "pieces": [
+        "v1",
+        "v12"
+      ],
+      "titre": "DOUBLE SURVIVOR CERTIFICATION"
+    },
+    "v15": {
+      "type": "document",
+      "entete": "EMBASSY OF JAPAN",
+      "titre": "DIPLOMATIC PROTEST",
+      "texte": "Official protest regarding BBC broadcast comedy commentary.",
+      "date": "DECEMBER 2010"
+    }
+  },
+  "youtube": {
+    "type_accroche": "moment_fige",
+    "accroches_testees": [
+      "On August 6, 1945, Tsutomu Yamaguchi turned back to fetch a forgotten stamp.",
+      "What are the odds of standing near two atomic blasts in three days?",
+      "His boss told him one bomb couldn't destroy a city, right before the sky turned white."
+    ],
+    "accroche_ecran": "TWICE STRUCK",
+    "scenes": [
+      {
+        "texte": "On August 6, 1945, Tsutomu Yamaguchi turned back to fetch a forgotten stamp.",
+        "visuel": "v5",
+        "incrustation": "HIROSHIMA · 1945",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Because of that delay, the draftsman for Mitsubishi Heavy Industries was still outdoors at 8:15 AM.",
+        "visuel": "v2",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Three kilometers away, the bomber Enola Gay dropped the Little Boy atomic bomb.",
+        "visuel": "v3",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "The blast ruptured his eardrums, blinded him temporarily, and severely burned his upper body.",
+        "visuel": "v6",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "After spending the night in a shelter, Yamaguchi took a train home to Nagasaki.",
+        "visuel": "v4",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Little detail: during the post-war occupation, he actually worked as an English translator.",
+        "visuel": "v7",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Despite heavy bandages, he reported to work in Nagasaki on August 9.",
+        "visuel": "v8",
+        "incrustation": "NAGASAKI · AUG 9",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Around 11:00 AM, his supervisor called him crazy for describing a single city-destroying bomb.",
+        "visuel": "v9",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "At that exact second, the bomber Bockscar dropped Fat Man three kilometers away.",
+        "visuel": "v10",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "He survived again, though severe radiation sickness and vomiting followed.",
+        "visuel": "v11",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "On March 24, 2009, Japan officially certified him as the sole double survivor.",
+        "visuel": "v12",
+        "incrustation": "",
+        "temoignage": true,
+        "effet": ""
+      },
+      {
+        "texte": "Yamaguchi campaigned against nuclear weapons until his death at age ninety-three.",
+        "visuel": "v13",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      }
+    ],
+    "titre": "The Man Who Survived Two Atomic Bombs in 3 Days",
+    "description": "Tsutomu Yamaguchi was present at both Hiroshima and Nagasaki in August 1945. Discover the true story of history's only officially certified double survivor.",
+    "hashtags": [
+      "#History",
+      "#WW2",
+      "#Documentary",
+      "#Hiroshima",
+      "#Nagasaki"
+    ]
+  },
+  "tiktok": {
+    "type_accroche": "contradiction",
+    "accroches_testees": [
+      "His boss called him crazy for believing one bomb could destroy Hiroshima.",
+      "He walked into his office bandaged, right before the second bomb fell.",
+      "He missed his train because of a forgotten stamp, saving his life twice."
+    ],
+    "accroche_ecran": "IMPOSSIBLE SURVIVAL",
+    "scenes": [
+      {
+        "texte": "His boss called him crazy for believing one bomb destroyed Hiroshima.",
+        "visuel": "v9",
+        "incrustation": "NAGASAKI · AUG 9",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Three days earlier, marine engineer Tsutomu Yamaguchi stood three kilometers from the Hiroshima atomic explosion.",
+        "visuel": "v3",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Severe burns covered his body, but he survived and rode a train back to Nagasaki.",
+        "visuel": "v4",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "He was only in Hiroshima because he had forgotten his personal stamp and turned back to fetch it.",
+        "visuel": "v5",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "At 11:00 AM on August 9, as he argued with his boss, the bomb Fat Man hit Nagasaki.",
+        "visuel": "v10",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Again, he was just three kilometers from ground zero.",
+        "visuel": "v11",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "In 2010, the BBC show QI drew diplomatic protests from Japan after jokes labeled him unluckiest man.",
+        "visuel": "v15",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Certified as the only double survivor in 2009, he died at ninety-three.",
+        "visuel": "v14",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "Was Tsutomu Yamaguchi the unluckiest man, or the luckiest survivor in history?",
+        "visuel": "v13",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      }
+    ],
+    "titre": "He Survived Two Atomic Bombs",
+    "description": "Tsutomu Yamaguchi was in Hiroshima on August 6 and Nagasaki on August 9. Is this terrible luck or a miracle? Drop your thoughts in the comments.",
+    "hashtags": [
+      "#HistoryTok",
+      "#TrueStory",
+      "#Japan History",
+      "#WW2History"
+    ]
+  },
+  "instagram": {
+    "type_accroche": "mystere",
+    "accroches_testees": [
+      "He was three kilometers from the first atomic blast, then three kilometers from the second.",
+      "The Japanese government officially certified only one man for both blasts.",
+      "He went to work on August 9 covered in bandages from Hiroshima."
+    ],
+    "accroche_ecran": "SOLE SURVIVOR",
+    "scenes": [
+      {
+        "texte": "He was three kilometers from the first atomic blast, then three kilometers from the second.",
+        "visuel": "v11",
+        "incrustation": "AUGUST 1945",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "On August 6, 1945, draftsman Tsutomu Yamaguchi suffered severe burns in Hiroshima.",
+        "visuel": "v6",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "He spent the night in a shelter before taking a train home to Nagasaki.",
+        "visuel": "v4",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "He reported for duty at Mitsubishi on August 9 while heavily bandaged.",
+        "visuel": "v8",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "At 11:00 AM, the second atomic detonation shook his workplace.",
+        "visuel": "v1",
+        "incrustation": "",
+        "temoignage": false,
+        "effet": ""
+      },
+      {
+        "texte": "On March 24, 2009, Japan officially certified him as the sole recognized double survivor.",
+        "visuel": "v12",
+        "incrustation": "",
+        "temoignage": true,
+        "effet": ""
+      },
+      {
+        "texte": "Yamaguchi stated: \"The reason that I hate the atomic bomb is because of what it does to the dignity of human beings.\"",
+        "visuel": "v13",
+        "incrustation": "",
+        "temoignage": true,
+        "effet": ""
+      }
+    ],
+    "titre": "The Only Recognized Double Atomic Bomb Survivor",
+    "description": "Tsutomu Yamaguchi survived both Hiroshima and Nagasaki. Save this post to remember one of history's most extraordinary real accounts of survival.",
+    "hashtags": [
+      "#HistoryDocumentary",
+      "#TsutomuYamaguchi",
+      "#WorldWar2",
+      "#TrueHistory"
+    ]
+  }
+}

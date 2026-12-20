@@ -1,0 +1,243 @@
+{
+  "id": "20261220-193846-anecdote",
+  "keyword": "ANECDOTE",
+  "test": true,
+  "created": "2026-12-20T19:38:46+00:00",
+  "status": "running",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261220-193846-anecdote/youtube-24150983e7bb-426421.mp4",
+      "duration": 80.24,
+      "sim": "hybride",
+      "accroche": "TWICE STRUCK",
+      "meta": {
+        "titre": "The Man Who Survived Two Atomic Bombs in 3 Days",
+        "description": "Tsutomu Yamaguchi was present at both Hiroshima and Nagasaki in August 1945. Discover the true story of history's only officially certified double survivor.\nSources: Wikipedia – Tsutomu Yamaguchi ; Wikipedia – The Last Train from Hiroshima\nArchive photos: Photo taken by 509th photographer Pfc. Armen Shamlian. · Public domain · Wikimedia Commons ; Unknown authorUnknown author · Public domain · Wikimedia Commons\nIllustrations and voice generated with AI.",
+        "hashtags": [
+          "#History",
+          "#WW2",
+          "#Documentary",
+          "#Hiroshima",
+          "#Nagasaki"
+        ]
+      },
+      "qa": {
+        "score": 68,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -15.0,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 80.2,
+            "mots_par_s": 1.97,
+            "plan_moyen_s": 7.29,
+            "plein_ecran": 0.69
+          },
+          "montage": 6,
+          "sous_titres": 10,
+          "accroche": 10,
+          "scenario": 9,
+          "originalite": 3
+        },
+        "eliminatoire": [],
+        "decision": "refus",
+        "critique": "L'accroche commence par une date ('On August 6, 1945'), ce qui plafonne la note à 10/20. Dans le scénario, l'anecdote sur son travail de traducteur ('during the post-war occupation, he actually worked as an English translator') est insérée en pleine chronologie du 6 au 9 août 1945, créant une confusion temporelle majeure qui gâche la clarté du récit. ; À EXPLIQUER en 3 mots ou remplacer : Mitsubishi Heavy Industries, B-29 bomber, Enola Gay, Bockscar ; RELECTURE : ça commence par le contexte (date/lieu) : ouvrir sur le moment fort, le contexte vient après"
+      },
+      "decision": "refus",
+      "reconstitution": true,
+      "format_video": "studio",
+      "type_accroche": "moment_fige",
+      "rythme": 2.9,
+      "sujet": "The Man Who Survived Two Atomic Bombs"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261220-193846-anecdote/tiktok-789aceba2d4e-291687.mp4",
+      "duration": 64.88,
+      "sim": "hybride",
+      "accroche": "IMPOSSIBLE SURVIVAL",
+      "meta": {
+        "titre": "He Survived Two Atomic Bombs",
+        "description": "Tsutomu Yamaguchi was in Hiroshima on August 6 and Nagasaki on August 9. Is this terrible luck or a miracle? Drop your thoughts in the comments.\nSources: Wikipedia – Tsutomu Yamaguchi ; Wikipedia – The Last Train from Hiroshima\nArchive photos: Photo taken by 509th photographer Pfc. Armen Shamlian. · Public domain · Wikimedia Commons ; Unknown authorUnknown author · Public domain · Wikimedia Commons\nIllustrations and voice generated with AI.",
+        "hashtags": [
+          "#HistoryTok",
+          "#TrueStory",
+          "#Japan History",
+          "#WW2History"
+        ]
+      },
+      "qa": {
+        "score": 86,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 0.916893,
+            "noir_s": 0,
+            "duree_s": 64.9,
+            "mots_par_s": 1.99,
+            "plan_moyen_s": 9.27,
+            "plein_ecran": 0.61
+          },
+          "montage": 10,
+          "sous_titres": 10,
+          "accroche": 16,
+          "scenario": 16,
+          "originalite": 4
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "Excellente accroche narrative centrée sur la confrontation avec le superviseur. L'anecdote de l'émission de la BBC est très bien amenée et la question finale engage efficacement la communauté TikTok. Le rythme est soutenu et fluide."
+      },
+      "decision": "corriger",
+      "reconstitution": true,
+      "format_video": "studio",
+      "type_accroche": "contradiction",
+      "rythme": 2.6,
+      "sujet": "The Man Who Survived Two Atomic Bombs"
+    }
+  },
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "50667668847",
+  "format_video": "studio",
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "The Man Who Survived Two Atomic Bombs",
+    "histoire": "In August 1945, Tsutomu Yamaguchi was in Hiroshima on a business trip when the first atomic bomb detonated, leaving him severely burned but alive. Three days later in Nagasaki, while recounting the terrifying blast to his disbelieving boss, the second atomic bomb exploded outside his office window.",
+    "recherche_wikipedia": [
+      "Tsutomu Yamaguchi"
+    ],
+    "premiere_phrase": "In 1945, one man survived an atomic bomb, then went to work.",
+    "pourquoi_ca_accroche": "It introduces an impossible statistical anomaly and immediately builds dark curiosity about how anyone could face two nuclear blasts in three days.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "5316d0672a67"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "The Man Who Survived Two Atomic Bombs",
+    "faits_verifies": [
+      "Tsutomu Yamaguchi was a marine engineer and draftsman designing oil tankers for Mitsubishi Heavy Industries. [A1]",
+      "In the summer of 1945, Yamaguchi completed a three-month business trip to Hiroshima for Mitsubishi Heavy Industries. [A1]",
+      "On August 6, 1945, at 8:15 AM, the American B-29 bomber Enola Gay dropped the Little Boy atomic bomb roughly three kilometers from where Yamaguchi stood. [A1]",
+      "The blast ruptured Yamaguchi's eardrums, blinded him temporarily, and left him with severe burns across the upper left side of his body. [A1]",
+      "After spending the night in an air-raid shelter with two surviving colleagues, Yamaguchi returned to his home city of Nagasaki by train. [A1]",
+      "Despite being heavily bandaged and severely injured, Yamaguchi reported for duty at the Mitsubishi office in Nagasaki on August 9, 1945. [A1]",
+      "Around 11:00 AM on August 9, while Yamaguchi was recounting the Hiroshima blast to a supervisor who called him crazy, the B-29 bomber Bockscar dropped the Fat Man atomic bomb over Nagasaki. [A1]",
+      "The second detonation occurred about three kilometers from Yamaguchi's workplace, leaving him physically unhurt by the shockwave but suffering radiation sickness, including severe fever and vomiting. [A1]",
+      "In 1957, the Japanese government officially recognized Yamaguchi as a survivor of the Nagasaki blast, but not Hiroshima. [A1]",
+      "On March 24, 2009, the Japanese government formally certified Yamaguchi as a survivor of both atomic bombings, making him the only officially recognized double survivor. [A1]",
+      "Yamaguchi spent his final years actively campaigning against nuclear weapons before dying of stomach cancer on January 4, 2010, at the age of ninety-three. [A1]",
+      "(anecdote) Yamaguchi was only in the blast zone in Hiroshima because he had forgotten his personal stamp (hanko) on the way to the train station and turned back to fetch it. [A1]",
+      "(anecdote) In December 2010, the BBC comedy show QI drew official diplomatic protests from the Japanese Embassy after host Stephen Fry and panelists made dark jokes labeling Yamaguchi the unluckiest man in the world. [A1]",
+      "(anecdote) During the post-war Allied occupation of Japan, Yamaguchi worked as an English translator for occupation forces before returning to ship drafting. [A1]"
+    ],
+    "anecdotes": [
+      "Yamaguchi was only in the blast zone in Hiroshima because he had forgotten his personal stamp (hanko) on the way to the train station and turned back to fetch it. [A1]",
+      "In December 2010, the BBC comedy show QI drew official diplomatic protests from the Japanese Embassy after host Stephen Fry and panelists made dark jokes labeling Yamaguchi the unluckiest man in the world. [A1]",
+      "During the post-war Allied occupation of Japan, Yamaguchi worked as an English translator for occupation forces before returning to ship drafting. [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Tsutomu Yamaguchi",
+        "etiquette": "Sole recognized double atomic bomb survivor"
+      },
+      {
+        "nom": "Hisako Yamaguchi",
+        "etiquette": "Nagasaki atomic bomb survivor and wife"
+      }
+    ],
+    "citations": [
+      {
+        "texte": "The reason that I hate the atomic bomb is because of what it does to the dignity of human beings.",
+        "auteur": "Tsutomu Yamaguchi",
+        "source": "A1"
+      },
+      {
+        "texte": "My double radiation exposure is now an official government record. It can tell the younger generation the horrifying history of the atomic bombings even after I die.",
+        "auteur": "Tsutomu Yamaguchi",
+        "source": "A1"
+      }
+    ],
+    "nuances": "While around 160 to 165 people are documented to have been present at both explosions (known in Japan as nijū hibakusha), Yamaguchi is the only individual formally certified and registered by the Japanese government as a survivor of both attacks. Additionally, Charles Pellegrino's 2010 book detailing Yamaguchi's ordeal was briefly withdrawn from publication after an American source falsely claimed to have flown on the Hiroshima mission.",
+    "archives": [
+      "Tsutomu Yamaguchi portrait",
+      "Hiroshima atomic bomb mushroom cloud",
+      "Nagasaki atomic bomb mushroom cloud Bockscar",
+      "Mitsubishi Heavy Industries Nagasaki shipyard 1945"
+    ],
+    "sources": [
+      {
+        "titre": "Tsutomu Yamaguchi",
+        "url": "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+      },
+      {
+        "titre": "The Last Train from Hiroshima",
+        "url": "https://en.wikipedia.org/wiki/The_Last_Train_from_Hiroshima"
+      },
+      {
+        "titre": "Tsutomu Yamaguchi",
+        "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+      }
+    ],
+    "articles_images": []
+  },
+  "voice": "en-US-BrianMultilingualNeural",
+  "archives_pool": [
+    {
+      "fichier": "Fichier:Heinkel He 111 during the Battle of Britain.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Heinkel_He_111_during_the_Battle_of_Britain.jpg/1920px-Heinkel_He_111_during_the_Battle_of_Britain.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_during_the_Battle_of_Britain.jpg",
+      "licence": "Public domain",
+      "auteur": "Auteur inconnuUnknown author",
+      "description": "German Heinkel He 111s which went into service in 1937. Some 6000 Heinkel He 111s were built but were found to be a poor match for Hurricanes and Spitfires during the Battle of Britain.",
+      "w": 5055,
+      "h": 4158,
+      "id": "a1"
+    },
+    {
+      "fichier": "File:StateLibQld 1 184859 Nikko Maru (ship).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/StateLibQld_1_184859_Nikko_Maru_%28ship%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_184859_Nikko_Maru_(ship).jpg",
+      "licence": "Public domain",
+      "auteur": "Hooper, David Willmott",
+      "description": "Passenger steamship Nikko Maru",
+      "w": 1000,
+      "h": 583,
+      "id": "a2"
+    },
+    {
+      "fichier": "File:Wreck of Mitsubishi Nagasaki dockyard.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wreck_of_Mitsubishi_Nagasaki_dockyard.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Wreck_of_Mitsubishi_Nagasaki_dockyard.JPG",
+      "licence": "Public domain",
+      "auteur": "Unknown authorUnknown author",
+      "description": "三菱長崎造船所船型試験場の残骸",
+      "w": 1128,
+      "h": 774,
+      "id": "a3"
+    }
+  ],
+  "images": {
+    "demandees": 14,
+    "obtenues": 9,
+    "archives": 2,
+    "banque_sujet": 3,
+    "rejetees": [],
+    "controle": "3/9 validées",
+    "elements_dessines": 5,
+    "retenues": 14,
+    "archives_retenues": 2
+  },
+  "credits": [
+    "Photo taken by 509th photographer Pfc. Armen Shamlian. · Public domain · Wikimedia Commons",
+    "Unknown authorUnknown author · Public domain · Wikimedia Commons"
+  ]
+}
