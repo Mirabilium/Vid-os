@@ -4,26 +4,28 @@ on:
   workflow_dispatch:
     inputs:
       commande:
-        description: "Ex : SCIENCE, AUTO, TEST HISTOIRE, LONG SCIENCE, TEST LONG SOMMEIL, RETRY"
+        description: "Ex : SCIENCE, AUTO, TEST HISTOIRE, LONG SCIENCE, TEST LONG SOMMEIL, RETRY, PUBLIER"
         required: true
         default: "TEST CURIOSITE"
   schedule:
     - cron: "17 10 * * *"   # ~11h17 Paris (hiver)
     - cron: "17 17 * * *"   # ~18h17 Paris (hiver)
+    - cron: "17 19 * * *"   # ~20h17 Paris : créneau BONUS, seulement si un thème gagne nettement (stats)
 concurrency:
   group: production
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: read          # PUBLIER : récupère les vidéos dans les artefacts d'un run précédent
 jobs:
   produire:
     runs-on: ubuntu-latest
-    timeout-minutes: 340   # vidéo longue : ~1 h 30 à 3 h (rendu 3D parallèle) ; shorts ≈ 40 min
+    timeout-minutes: 355   # vidéo longue 10-20 min : 2 h à 4 h (limite GitHub : 360) ; shorts ≈ 40 min
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-noto-color-emoji > /dev/null
       - run: pip install -q -r requirements.txt
       - name: Cache du modèle d'horodatage de la voix (faster-whisper)
         uses: actions/cache@v4
@@ -32,6 +34,11 @@ jobs:
         with: { node-version: "20" }
       - name: Plateau 3D (Three.js + Chrome headless déjà présent sur le runner)
         run: cd render3d && npm install --no-audit --no-fund --silent && which google-chrome
+      - name: Polices cinéma (Inter, Cormorant Garamond — licence OFL)
+        run: |
+          mkdir -p /tmp/polices assets/fonts && (cd /tmp/polices && npm install --no-audit --no-fund --silent @expo-google-fonts/inter@0.4.3 @expo-google-fonts/cormorant-garamond@0.4.1)
+          for f in inter/600SemiBold/Inter_600SemiBold inter/800ExtraBold/Inter_800ExtraBold cormorant-garamond/600SemiBold/CormorantGaramond_600SemiBold cormorant-garamond/700Bold/CormorantGaramond_700Bold; do cp -n /tmp/polices/node_modules/@expo-google-fonts/$f.ttf assets/fonts/; done
+          ls assets/fonts
       - name: Lancer
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -39,6 +46,8 @@ jobs:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_TIKTOK_ACCOUNT_ID: ${{ secrets.ZERNIO_TIKTOK_ACCOUNT_ID }}
           ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ secrets.ZERNIO_YOUTUBE_ACCOUNT_ID }}
+          ZERNIO_INSTAGRAM_ACCOUNT_ID: ${{ secrets.ZERNIO_INSTAGRAM_ACCOUNT_ID }}
+          GH_TOKEN: ${{ github.token }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -47,6 +56,7 @@ jobs:
         run: |
           CMD="${{ github.event.inputs.commande }}"
           [ -z "$CMD" ] && CMD="SCHEDULED"
+          [ "${{ github.event.schedule }}" = "17 19 * * *" ] && CMD="BONUS"
           python main.py $CMD
       - name: Garder les vidéos 7 jours (téléchargeables depuis GitHub)
         if: always()
