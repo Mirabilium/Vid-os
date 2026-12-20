@@ -3,6 +3,8 @@
   python main.py SCIENCE        -> crée + publie 3 vidéos sur le thème
   python main.py AUTO           -> le système choisit le thème
   python main.py TEST SCIENCE   -> crée sans publier (vidéos envoyées sur Telegram)
+  python main.py LONG SCIENCE   -> vidéo longue YouTube 16:9 (~10 min) ; sujet libre accepté : LONG SOMMEIL
+  python main.py TEST LONG ...  -> vidéo longue sans publication
   python main.py STATUS | STATS | BUDGET | STOP | START | RETRY
   python main.py poll           -> lit les commandes Telegram (utilisé par GitHub Actions)
 """
@@ -18,8 +20,8 @@ import requests
 from usine import notify, stats
 from usine.core import DATA, STOP_FILE, THEMES, Run, all_runs, budget_state, read_json, secret, write_json
 
-HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, STATUS, STATS, BUDGET, "
-        "STOP, START, RETRY")
+HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, LONG <THÈME ou sujet>, "
+        "TEST LONG <...>, STATUS, STATS, BUDGET, STOP, START, RETRY")
 
 
 def cmd_status() -> str:
@@ -58,13 +60,14 @@ def cmd_retry():
     return Run(failed[-1])
 
 
-def dispatch_github(keyword: str, test: bool):
+def dispatch_github(keyword: str, test: bool, long: bool = False):
     """Depuis le poller : lance le workflow de production (le poller reste léger)."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/usine.yml/dispatches",
                       headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"},
                       json={"ref": os.environ.get("GITHUB_REF_NAME", "main"),
-                            "inputs": {"commande": f"{'TEST ' if test else ''}{keyword}"}}, timeout=30)
+                            "inputs": {"commande": f"{'TEST ' if test else ''}{'LONG ' if long else ''}{keyword}"}},
+                      timeout=30)
     return r.status_code == 204
 
 
@@ -99,6 +102,18 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     if c in ("HELP", "AIDE", "START@"):
         return HELP
     test = c == "TEST"
+    rest = parts[1:] if test else parts
+    if rest and rest[0] in ("LONG", "LONGUE"):           # vidéo longue : thème connu OU sujet libre
+        kw = " ".join(rest[1:]) or "CURIOSITE"
+        if STOP_FILE.exists():
+            STOP_FILE.unlink()
+        if from_poller:
+            ok = dispatch_github(kw, test, long=True)
+            return (f"🚀 {'TEST ' if test else ''}LONG {kw} : production lancée (1 h 30 à 3 h)." if ok
+                    else "❌ Impossible de lancer le workflow.")
+        from usine.long import run_long
+        run_long(kw, test)
+        return None
     kw = (parts[1] if test and len(parts) > 1 else ("CURIOSITE" if test else c))
     if c == "RETRY":
         kw = "RETRY"
@@ -114,7 +129,11 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         r = cmd_retry()
         if not r:
             return "Rien à relancer."
-        run_pipeline(r.d["keyword"], r.d["test"], resume=r)
+        if r.d.get("long"):
+            from usine.long import run_long
+            run_long(r.d["keyword"], r.d["test"], resume=r)
+        else:
+            run_pipeline(r.d["keyword"], r.d["test"], resume=r)
     else:
         run_pipeline(kw, test)
     return None

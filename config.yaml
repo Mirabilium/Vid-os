@@ -16,25 +16,40 @@ llm:
   max_appels_par_video: 22      # histoire + vérif Wikipédia + 3 tours (script, juge, contrôle images)
 
 voix:
-  # Voix gratuites edge-tts. Une est tirée au hasard par vidéo pour varier.
-  liste: ["fr-FR-HenriNeural", "fr-FR-RemyMultilingualNeural", "fr-FR-DeniseNeural", "fr-FR-VivienneMultilingualNeural"]
+  # Moteurs essayés dans l'ordre. gemini = voix naturelle (clé GEMINI_API_KEY déjà en place) ;
+  # edge = secours gratuit, lu phrase par phrase avec pauses. Si Gemini refuse (quota), edge prend le relais.
+  moteurs: ["gemini", "edge"]
+  mastering: true               # EQ chaleur + de-esser + compresseur + petite pièce (les deux moteurs)
+  whisper_modele: "base"        # horodatage des mots pour la voix Gemini (gratuit, CPU)
+  gemini:
+    modeles: ["gemini-3.8-flash-tts-preview", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    voix: ["Charon", "Algenib", "Iapetus"]   # graves et posées ; même voix pour les 3 versions d'une vidéo
+    consigne: >-
+      Narrateur de mini-documentaire, en français. Voix grave, posée, intime, comme quelqu'un qui raconte une
+      histoire vraie incroyable à un ami. Rythme naturel avec de vraies respirations et des silences avant les
+      révélations, un peu plus bas et plus lent sur les phrases graves, jamais théâtral, jamais publicitaire.
+      Lis exactement le texte suivant, sans rien ajouter ni retirer :
+    payant: false               # true si la clé a la facturation activée (≈ 0,02 € par narration de 40 s)
+    eur_par_minute: 0.03
+  # Voix de secours edge-tts (les « Multilingual » sont les plus naturelles)
+  liste: ["fr-FR-RemyMultilingualNeural", "fr-FR-VivienneMultilingualNeural"]
 
 # Une vidéo différente par plateforme
 plateformes:
   youtube:
     actif: true
     duree_cible_s: [30, 50]     # rétention avant tout
-    debit_voix: "+6%"
+    debit_voix: "+2%"
     style_sous_titres: punchy
   tiktok:
     actif: true
     duree_cible_s: [30, 45]     # 1er test à 60 s = trop long pour une curiosité ; on vise la rétention
-    debit_voix: "+10%"
+    debit_voix: "+4%"
     style_sous_titres: punchy
   instagram:
     actif: true
     duree_cible_s: [22, 38]     # court, esthétique, fait pour être sauvegardé/partagé
-    debit_voix: "+4%"
+    debit_voix: "+0%"
     style_sous_titres: clean
 
 video:
@@ -44,7 +59,8 @@ video:
   fps_studio: 24                # plateau 3D : 24 i/s (cinéma), rendu ~0,6 s par image sans GPU
   crf: 20
   volume_sfx_db: -19            # sons "satisfaisants" sous la voix
-  volume_musique_db: -24        # musique (seulement si assets/music contient des pistes libres de droits)
+  volume_musique_db: -21        # nappe sous la voix (baissée automatiquement quand la voix parle)
+  musique_generee: true         # assets/music vide -> nappe composée par le code (aucun droit), selon le thème
 
 images:
   # studio = plateau 3D (bureau d'enquête, caméra continue, cartes, documents, chiffres 2D) — voir render3d/
@@ -76,3 +92,26 @@ publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
   auto_par_jour: 2
   hashtags_fixes: ["#histoirevraie", "#culturegenerale", "#documentaire"]
+
+# ============================================================
+#  VIDÉOS LONGUES (YouTube 16:9) — commande : LONG <THÈME ou sujet> / TEST LONG <...>
+#  Formats inspirés des longs formats qui marchent : liste qui monte en intensité (« toutes les couches de… »,
+#  « chaque rang de… », « N choses de plus en plus… »), phénomènes étranges, « et si… », histoire vraie.
+# ============================================================
+longue:
+  duree_min: [9, 14]            # minutes visées (jamais de remplissage : le script s'arrête quand le sujet est épuisé)
+  mots_par_s: 2.55              # débit de narration d'un long format (plus posé qu'un short)
+  segments: [7, 12]             # éléments de la liste / chapitres
+  largeur: 1920
+  hauteur: 1080
+  fps: 24
+  rendu_hauteur: 1080           # 900 = rendu 1600x900 agrandi (≈30 % plus rapide, un peu moins net)
+  processus: 3                  # Chrome en parallèle (runner GitHub public = 4 cœurs)
+  max_plan_s: 5.5               # au-delà, la caméra change d'angle sur le même objet
+  fiche_s: 2.6                  # durée de la fiche de segment (NIVEAU 3, RANG DIAMANT…) avant la voix
+  max_visuels: 40
+  max_reconstitutions: 10       # images IA (Pollinations : 1 / 46 s en gratuit)
+  articles_max: 6               # articles Wikipédia lus (un par élément de liste si possible)
+  crf: 21                       # grain plus léger + crf 21 : fichier ~2x plus petit
+  max_corrections: 1
+  publier_auto: false           # YouTube = publication manuelle pour l'instant : vidéo + miniature + texte prêts
