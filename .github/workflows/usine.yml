@@ -4,13 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       commande:
-        description: "Ex : SCIENCE, AUTO, TEST HISTOIRE, LONG SCIENCE, TEST LONG SOMMEIL, RETRY, PUBLIER"
+        description: "Ex : DELIRE, TEST TACTIQUE, IDEE ton idée, AUTOFOOT, POSTER, RETRY, PUBLIER"
         required: true
-        default: "TEST CURIOSITE"
+        default: "TEST DELIRE"
   schedule:
-    - cron: "17 10 * * *"   # ~11h17 Paris (hiver)
-    - cron: "17 17 * * *"   # ~18h17 Paris (hiver)
-    - cron: "17 19 * * *"   # ~20h17 Paris : créneau BONUS, seulement si un thème gagne nettement (stats)
+    # Les 5 vidéos auto par jour sont lancées par le poller (config foot.creneaux) : ces crons ne font plus rien
+    # tant que foot.creneaux est rempli (ils servent de secours si on revient à l'ancien système).
+    - cron: "17 10 * * *"
+    - cron: "17 17 * * *"
+    - cron: "17 19 * * *"
 concurrency:
   # Chaque commande Telegram a son propre groupe : elles tournent en parallèle et ne s'annulent plus entre elles.
   # Seuls les créneaux automatiques restent en file (un à la fois).
@@ -56,11 +58,13 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+          COMMANDE: ${{ github.event.inputs.commande }}
         run: |
-          CMD="${{ github.event.inputs.commande }}"
+          # le sujet libre (apostrophes, ?, guillemets) passe par une variable : jamais interprété par le shell
+          CMD="$COMMANDE"
           [ -z "$CMD" ] && CMD="SCHEDULED"
           [ "${{ github.event.schedule }}" = "17 19 * * *" ] && CMD="BONUS"
-          python main.py $CMD
+          python main.py "$CMD"
       - name: Garder les vidéos 7 jours (téléchargeables depuis GitHub)
         if: always()
         uses: actions/upload-artifact@v4
