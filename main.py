@@ -117,10 +117,18 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     rest0 = parts[1:] if c == "TEST" else parts
     if rest0 and (rest0[0].lstrip("/").replace("É", "E") == "IDEE" or (rest0[0].lstrip("/") in FOOT and len(rest0) > 1)):
         return handle_foot(text, from_poller)                 # format + sujet libre, ou IDEE <sujet>
-    if c == "SCHEDULED":  # créneau automatique : respecte la pause
+    if c == "SCHEDULED":  # anciens crons de usine.yml : remplacés par les 5 créneaux foot du poller
+        if CFG.get("foot", {}).get("creneaux"):
+            return None
         if STOP_FILE.exists():
             return "En pause : créneau automatique ignoré."
         c, parts = "AUTO", ["AUTO"]
+    if c == "AUTOFOOT":   # créneau automatique foot (lancé par le poller) : rotation + apprentissage, publication
+        if STOP_FILE.exists():
+            return None
+        from usine.foot import rotation_pick, run_foot
+        run_foot(rotation_pick(), False, auto=True)
+        return None
     if c in ("STATUS",):
         return cmd_status()
     if c == "STATS":
@@ -256,11 +264,42 @@ def poll():
         if reply:
             notify.send(reply)
     write_json(st_path, st)
+    try:
+        auto_slots()
+    except Exception as e:                                # jamais bloquant pour le poller
+        print(f"créneaux auto : {e}")
     try:                                                  # liens des posts programmés / en traitement
         from usine.later import pending_check
         pending_check()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"suivi des publications : {e}")
+
+
+def auto_slots():
+    """5 vidéos par jour sans rien envoyer : à chaque passage (~10 min), lance le créneau échu du jour s'il n'a
+    pas encore été lancé. Un créneau raté depuis plus de 2 h est abandonné (pas de rafale après une panne)."""
+    from zoneinfo import ZoneInfo
+    slots = CFG.get("foot", {}).get("creneaux") or []
+    if not slots or STOP_FILE.exists():
+        return
+    now = dt.datetime.now(ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris")))
+    path = DATA / "creneaux.json"
+    st = read_json(path, {})
+    day = now.strftime("%Y-%m-%d")
+    if st.get("jour") != day:
+        st = {"jour": day, "faits": []}
+    for hm in slots:
+        h, m = (int(x) for x in hm.split(":"))
+        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if hm in st["faits"] or now < t:
+            continue
+        st["faits"].append(hm)
+        if now - t > dt.timedelta(hours=2):
+            continue
+        ok = dispatch_github("AUTOFOOT", False, raw=True)
+        print(f"créneau {hm} : {'lancé' if ok else 'échec du lancement'}")
+        break                                             # un créneau à la fois
+    write_json(path, st)
 
 
 def _watchdog(argv):

@@ -105,6 +105,10 @@ foot:
   duree: [30, 62]               # secondes acceptées par la QA
   debit: {tableau: "+6%", neon: "-4%", pixel: "+4%"}
   voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
+  # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
+  # Une idée envoyée au bot (FORMAT sujet / IDEE sujet) est EN PLUS : 6 ce jour-là.
+  creneaux: ["09:47", "12:47", "16:17", "18:47", "21:17"]
+  rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 
 conversation:
   # Format messagerie (CONVERSATION / LONG CONVERSATION) : deux époques ou deux objets qui s'écrivent.
@@ -124,11 +128,11 @@ apprentissage:
   min_videos_etude: 6           # étude des gagnantes : au moins 6 vidéos publiées sur 7 jours
   part_idees: 0.6               # en AUTO, 60 % des vidéos reprennent une idée « comme les gagnantes »
   idees_sur_commande: true      # une commande de thème (HORREUR…) prend aussi l'idée gagnante de ce thème s'il y en a
-  bonus: true                   # thème gagnant → 1 vidéo bonus par jour (créneau de ~20h17) sur ce thème
+  bonus: false                  # remplacé par la rotation foot (5/jour) ; thème gagnant → 1 vidéo bonus par jour (créneau de ~20h17) sur ce thème
 
 publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
-  auto_par_jour: 2
+  auto_par_jour: 5             # voir foot.creneaux (les crons de usine.yml ne lancent plus rien)
   hashtags_fixes: ["#football", "#soccer"]   # + les hashtags propres à chaque vidéo
   fuseau: Europe/Paris
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).

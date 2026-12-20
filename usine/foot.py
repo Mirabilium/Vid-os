@@ -478,14 +478,33 @@ JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2)
     return f if f in LOOKS else "DELIRE"
 
 
-def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet: str | None = None) -> Run:
+def rotation_pick() -> str:
+    """Créneau automatique. Sur une fenêtre glissante de 10 vidéos auto (2 jours), chaque format passe au moins une
+    fois : un format absent des 9 dernières est prioritaire (le plus ancien d'abord). Sinon, tirage de Thompson sur
+    les notes réelles (vues relatives + partages/enregistrements/commentaires) : ce qui marche revient plus souvent,
+    le reste continue d'être testé (personne n'est perdu, on peut gagner un nouveau public)."""
+    from .core import all_runs
+    from . import stats
+    fen = int(FC.get("rotation_fenetre", 10))
+    auto = [r for r in all_runs() if r.get("foot") and r.get("auto") and r.get("keyword") in LOOKS]
+    recent = [r["keyword"] for r in auto[-(fen - 1):]]
+    cands = [k for k in THEMES if k in LOOKS]
+    missing = [k for k in cands if k not in recent]
+    if missing:
+        last = {k: max([i for i, r in enumerate(auto) if r["keyword"] == k], default=-1) for k in missing}
+        return min(missing, key=lambda k: last[k])
+    return stats.choose_theme(cands)
+
+
+def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet: str | None = None,
+             auto: bool = False) -> Run:
     from .pipeline import record_publication
     from .publish import publish
     sujet = sujet or (resume.d.get("sujet") if resume else None)
     run = resume or Run.new(keyword if keyword in LOOKS else "IDEE", test)
     if keyword not in LOOKS:
         keyword = format_for(sujet, run) if sujet else choose_format()
-    run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet)
+    run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet, auto=auto or run.d.get("auto", False))
     notify.send(f"▶️ {'TEST ' if test else ''}{keyword}{f' « {sujet} »' if sujet else ''} lancé ({run.id})")
     CFG["llm"]["max_appels_par_video"] = max(CFG["llm"]["max_appels_par_video"], 16)
     try:
