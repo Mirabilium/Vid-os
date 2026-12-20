@@ -191,6 +191,9 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {ANGLES[keyword]}
 {faits}
 {GUIDE}
+{lessons()[0]}
+{chr(10).join("- " + x for x in lessons()[1].get(keyword, []))}
+{writer.recipe_guide()}
 {SCHEMA[look]}
 {fix}
 Écris la vidéo complète : 10 à 18 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
@@ -221,6 +224,60 @@ def normalize(d: dict, look: str) -> dict:
     d["narration"] = " ".join(p["texte"] for p in plans)
     d["look"] = look
     return d
+
+
+# ------------------------------------------------------------------ amélioration continue (sans intervention)
+
+
+def _crit_path():
+    from .core import DATA
+    return DATA / "critiques_foot.json", DATA / "lecons_foot.json"
+
+
+def remember_critique(keyword: str, script: dict, ed: dict, q: dict | None):
+    """Chaque vidéo laisse une trace : critiques du juge, défauts de la QA. Sert aux leçons du lendemain."""
+    from .core import read_json, write_json
+    p, _ = _crit_path()
+    L = read_json(p, [])
+    L.append({"format": keyword, "titre": script.get("titre", ""), "accroche": (script.get("plans") or [{}])[0].get("texte", ""),
+              "critique": (ed or {}).get("critique", "")[:600], "score": (q or {}).get("score"),
+              "eliminatoire": (q or {}).get("eliminatoire", [])})
+    write_json(p, L[-80:])
+
+
+def lessons() -> str:
+    from .core import read_json
+    _, lp = _crit_path()
+    d = read_json(lp, {})
+    out = []
+    if d.get("lecons"):
+        out.append("LEÇONS APPRISES DES VIDÉOS PRÉCÉDENTES (à appliquer) :\n- " + "\n- ".join(d["lecons"][:12]))
+    fmt = d.get("par_format") or {}
+    return "\n".join(out), fmt
+
+
+def lessons_update() -> str | None:
+    """Chaque matin : 1 appel Gemini relit les critiques récentes + ce qui a marché (vues) et réécrit 8 à 12 règles
+    concrètes d'écriture et de mise en scène, données ensuite au rédacteur. Les vidéos s'améliorent seules."""
+    from .core import read_json, write_json
+    from . import stats
+    cp, lp = _crit_path()
+    crit = read_json(cp, [])
+    if len(crit) < 3:
+        return None
+    rec = stats.recipe() or {}
+    d = ask(f"""Tu es le directeur artistique d'une chaîne foot animée (formats : {', '.join(LOOKS)}).
+Critiques du contrôle qualité sur les dernières vidéos : {json.dumps(crit[-40:], ensure_ascii=False)[:9000]}
+Ce qui marche sur NOS comptes (vues, partages, commentaires) : {json.dumps(rec, ensure_ascii=False)[:3000]}
+Écris 8 à 12 règles COURTES, concrètes et vérifiables pour que les prochaines vidéos soient meilleures (accroche,
+rythme, clarté, chute, mise en scène des plans, choix de sujets). Garde ce qui marche, corrige ce qui revient
+dans les critiques. Ajoute 1 à 3 conseils précis par format si utile.
+JSON : {{"lecons":["…"],"par_format":{{"DELIRE":["…"]}}}}""", temperature=0.3, use_cache=False)
+    if d.get("lecons"):
+        write_json(lp, {"lecons": [str(x) for x in d["lecons"]][:12],
+                        "par_format": {k: v for k, v in (d.get("par_format") or {}).items() if k in LOOKS}})
+        return "ok"
+    return None
 
 
 def judge(keyword: str, script: dict, facts: dict, run) -> dict:
@@ -542,6 +599,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         run.d["script"] = script
         video = produce(run, keyword, script, random.randint(1, 10**6))
         q = evaluate(video, ed, keyword, facts)
+        try:
+            remember_critique(keyword, script, ed, q)
+        except Exception as e:
+            log.warning("critique non enregistrée : %s", e)
         mention = "Fictional story, animated with code. Voice generated with AI." if keyword in ("FICTION", "DELIRE") \
             else "Animated with code. Voice generated with AI."
         src = facts.get("sources") or []

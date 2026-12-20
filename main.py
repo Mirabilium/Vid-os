@@ -40,7 +40,14 @@ def cmd_status() -> str:
 def cmd_stats() -> str:
     n = stats.refresh()
     etude = stats.study_winners()
-    return f"Stats mises à jour ({n} vidéos).\n" + stats.report() + (f"\n\n{etude}" if etude else "")
+    try:                                                   # leçons d'écriture tirées des critiques + des gagnantes
+        from usine.foot import lessons_update
+        lessons_update()
+    except Exception as e:
+        print(f"leçons : {e}")
+    from usine.bilan import rapport
+    return (rapport() + "\n\n" + f"Stats mises à jour ({n} vidéos).\n" + stats.report()
+            + (f"\n\n{etude}" if etude else ""))
 
 
 def cmd_budget() -> str:
@@ -138,6 +145,11 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         etude = stats.study_winners()
         if etude:
             notify.send(etude)
+        try:
+            from usine.foot import lessons_update
+            lessons_update()
+        except Exception as e:
+            print(f"leçons : {e}")
         return None
     if c in ("ETUDE", "GAGNANTES"):                        # forcer l'étude des gagnantes maintenant
         if from_poller:
@@ -171,6 +183,15 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return "🟢 Reprise : le système tourne de nouveau."
     if c in ("START@",):
         return HELP
+    if c in ("BILAN", "REVENUS"):                          # bilan vues / abonnés / revenus ; saisie des revenus
+        from usine import bilan
+        if c == "REVENUS":
+            return bilan.note_revenus(text)
+        if from_poller:
+            ok = dispatch_github("BILAN", False, raw=True)
+            return "📅 Bilan en préparation." if ok else "❌ Impossible de lancer le workflow."
+        notify.send(bilan.rapport())
+        return None
     if c == "POSTER":                                    # publie les vidéos prêtes de a_publier/
         if from_poller:
             ok = dispatch_github(" ".join(parts), False, raw=True)
