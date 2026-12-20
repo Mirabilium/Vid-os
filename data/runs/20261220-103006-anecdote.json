@@ -1,0 +1,218 @@
+{
+  "id": "20261220-103006-anecdote",
+  "keyword": "ANECDOTE",
+  "test": true,
+  "created": "2026-12-20T10:30:06+00:00",
+  "status": "done",
+  "step": "production instagram",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261220-103006-anecdote/youtube-94def47ed270-672372.mp4",
+      "duration": 61.76,
+      "sim": "studio",
+      "accroche": "Un cadavre pour tromper l'ennemi",
+      "meta": {
+        "titre": "Opération Mincemeat : le cadavre qui a trompé l'état-major allemand",
+        "description": "Retour sur l'histoire vraie de l'opération Mincemeat en 1943. Comment la fausse identité du major William Martin a permis aux Alliés de libérer la Sicile plus rapidement.\nSources : Wikipédia – Opération Mincemeat ; Wikipédia – La Ruse",
+        "hashtags": [
+          "#Histoire",
+          "#SecondeGuerreMondiale",
+          "#OperationMincemeat",
+          "#Documentaire"
+        ]
+      },
+      "qa": {
+        "score": 76,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.8,
+            "silence_max_s": 1.180839,
+            "noir_s": 0,
+            "duree_s": 61.8,
+            "mots_par_s": 2.15
+          },
+          "montage": 5,
+          "sous_titres": 10,
+          "accroche": 13,
+          "scenario": 15,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "trop peu d'images (56 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche visuelle manque un peu de punch dramatique pour lancer une vidéo YouTube. La narration déroule les faits historiques avec précision et clarté, mais l'impact final sur la libération de la Sicile (moins de pertes/plus rapide) est omis en conclusion de la narration."
+      },
+      "decision": "refus",
+      "reconstitution": false
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261220-103006-anecdote/tiktok-e4c460aa7f63-365828.mp4",
+      "duration": 50.4,
+      "sim": "studio",
+      "accroche": "Le faux major de 1943",
+      "meta": {
+        "titre": "Opération Mincemeat et la fausse identité du major Martin",
+        "description": "Comment un corps jeté en mer a trompé le haut commandement allemand en 1943. Connaissais-tu cette ruse ?\nSources : Wikipédia – Opération Mincemeat ; Wikipédia – La Ruse",
+        "hashtags": [
+          "#Histoire",
+          "#Secret",
+          "#Mincemeat",
+          "#WW2"
+        ]
+      },
+      "qa": {
+        "score": 78,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.6,
+            "silence_max_s": 0.931565,
+            "noir_s": 0,
+            "duree_s": 50.4,
+            "mots_par_s": 2.13
+          },
+          "montage": 9,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 14,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "trop peu d'images (50 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "Démarrer directement par la citation de Churchill surprend mais manque de contexte visuel accrocheur pour le format TikTok. L'histoire est bien synthétisée, même s'il manque la conclusion sur les bénéfices concrets pour l'invasion de la Sicile."
+      },
+      "decision": "refus",
+      "reconstitution": false
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261220-103006-anecdote/instagram-97fa662be310-426118.mp4",
+      "duration": 46.2,
+      "sim": "studio",
+      "accroche": "L'homme qui n'existait pas",
+      "meta": {
+        "titre": "L'opération Mincemeat et la fausse identité du major Martin",
+        "description": "L'histoire de l'opération de désinformation qui a changé le cours de la campagne de Sicile en 1943. Pense à sauvegarder ce post !\nSources : Wikipédia – Opération Mincemeat ; Wikipédia – La Ruse",
+        "hashtags": [
+          "#Histoire",
+          "#SecondeGuerreMondiale",
+          "#OpérationMincemeat",
+          "#Archive"
+        ]
+      },
+      "qa": {
+        "score": 77,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "mesures": {
+            "lufs": -14.9,
+            "silence_max_s": 0.0,
+            "noir_s": 0,
+            "duree_s": 46.2,
+            "mots_par_s": 2.09
+          },
+          "montage": 5,
+          "sous_titres": 10,
+          "accroche": 14,
+          "scenario": 15,
+          "originalite": 3
+        },
+        "eliminatoire": [
+          "trop peu d'images (43 % des plans ont leur propre image)"
+        ],
+        "decision": "refus",
+        "critique": "L'accroche « L'homme qui n'existait pas » fonctionne bien sur Instagram. Le récit est fluide et respecte scrupuleusement les faits. Il serait pertinent de mentionner l'accord initial de Churchill et Eisenhower pour renforcer la portée stratégique du projet."
+      },
+      "decision": "refus",
+      "reconstitution": false
+    }
+  },
+  "errors": [],
+  "llm_calls": 6,
+  "trend_limits": [
+    "youtube: aucune donnée (clé absente ?)",
+    "tiktok/instagram: pas d'API publique de tendances -> remplacé par tes propres stats"
+  ],
+  "concept": {
+    "titre": "Le cadavre qui a trompé Adolf Hitler",
+    "histoire": "En 1943, les Alliés veulent faire croire aux nazis que le débarquement aura lieu en Grèce et non en Sicile. Ils relâchent en mer le corps d'un sans-abri habillé en officier britannique, portant des documents secrets factices qui arriveront sur le bureau d'Hitler.",
+    "recherche_wikipedia": [
+      "Opération Mincemeat",
+      "Glyndwr Michael"
+    ],
+    "pourquoi_ca_accroche": "Le contraste entre un clochard anonyme et le destin de la Seconde Guerre mondiale crée un suspense digne d'un film d'espionnage.",
+    "potentiel_viral": 9,
+    "certitude_fait": 10,
+    "fingerprint": "195ab4ef9687"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "L'opération Mincemeat et le fausse identité du major William Martin",
+    "faits_verifies": [
+      "En septembre 1939, le mémorandum dit « mémo de la truite », diffusé sous le nom de John Godfrey, propose l'idée d'abandonner en mer un cadavre muni de fausses dépêches pour tromper l'ennemi. [A1]",
+      "Au début de l'année 1943, les Alliés préparent l'invasion de la Sicile mais cherchent à convaincre le haut commandement allemand (OKW) que le débarquement aura lieu en Grèce et en Sardaigne. [A1]",
+      "Les officiers du renseignement Charles Cholmondeley et Ewen Montagu élaborent l'opération de désinformation baptisée « opération Mincemeat ». [A1]",
+      "Avec l'approbation de Winston Churchill et du général Eisenhower, l'équipe obtient le corps de Glyndwr Michael, un sans-abri mort empoisonné par de la mort-aux-rats. [A1]",
+      "Les agents créent au mort la fausse identité du major William Martin des Royal Marines et garnissent ses poches d'effets personnels crédibles (lettres d'amour, photo de fiancée, factures impayées). [A1]",
+      "Des correspondances secrètes factices suggérant un projet d'invasion alliée de la Grèce et de la Sardaigne sont placées dans les affaires du corps. [A3]",
+      "Le cadavre est transporté par sous-marin et relâché au large des côtes du sud de l'Espagne au printemps 1943. [A3]",
+      "Un pêcheur espagnol découvre le corps et les autorités espagnoles transmettent des copies des documents secrets à l'Abwehr (le service de renseignement allemand). [A3]",
+      "Les messages allemands interceptés et déchiffrés par le système Ultra prouvent que la Wehrmacht a cru au subterfuge et a transféré des troupes vers la Grèce et la Sardaigne. [A3]",
+      "Ce transfert de divisions allemandes permet aux Alliés d'envahir et de libérer la Sicile plus rapidement que prévu et avec des pertes réduites. [A1]"
+    ],
+    "citations": [
+      {
+        "texte": "Everyone but a bloody fool would know that it's Sicily",
+        "auteur": "Winston Churchill",
+        "source": "A3"
+      }
+    ],
+    "nuances": "L'impact exact de l'opération sur l'ensemble de la stratégie allemande demeure difficile à quantifier avec précision, même si le transfert de troupes allemandes vers la Grèce est historiquement avéré. Par ailleurs, l'idée présentée dans le film La Ruse selon laquelle le chef des services secrets allemands aurait sciemment fait semblant de croire au leurre par opposition à Hitler relève d'une licence dramatique.",
+    "archives": [
+      "Operation Mincemeat",
+      "Major William Martin",
+      "Glyndwr Michael",
+      "Ewen Montagu"
+    ],
+    "sources": [
+      {
+        "titre": "Opération Mincemeat",
+        "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Mincemeat"
+      },
+      {
+        "titre": "La Ruse",
+        "url": "https://fr.wikipedia.org/wiki/La_Ruse"
+      },
+      {
+        "titre": "Operation Mincemeat",
+        "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat"
+      }
+    ],
+    "articles_images": [
+      "Major_Martin.jpg"
+    ]
+  },
+  "voice": "fr-FR-VivienneMultilingualNeural",
+  "images": {
+    "demandees": 8,
+    "obtenues": 4,
+    "archives": 3,
+    "rejetees": [
+      "v2: Document d'identité textuel au lieu des officiers.",
+      "v3: Statue médiévale d'Owain Glyndŵr, hors-sujet total.",
+      "v8: Affiche moderne de comédie musicale, anachronisme complet.",
+      "v4: Rendu 3D lissé style figurine, photo de portrait trop moderne."
+    ],
+    "controle": "0/4 validées",
+    "elements_dessines": 4,
+    "retenues": 4,
+    "archives_retenues": 0
+  },
+  "credits": []
+}
