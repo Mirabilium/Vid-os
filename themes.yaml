@@ -1,35 +1,54 @@
 # Ajouter un mot-clé = ajouter un bloc ici. Rien d'autre à modifier.
-# "angle" guide l'IA ; "sources" dit quelles tendances regarder.
+# "angle" guide l'IA ; "sources" dit quelles tendances regarder ; "direction" choisit écriture + montage + son.
 # Toutes les catégories racontent des HISTOIRES VRAIES, vérifiées sur Wikipédia (voir usine/writer.py).
 
 ANECDOTE:
+  direction: documentaire
   angle: "histoires vraies et peu connues avec un retournement final (un objet, un lieu, une personne, une décision qui a tout changé)"
   sources: [wikipedia, google_trends]
 HISTOIRE:
+  direction: documentaire
   angle: "moments d'histoire vrais racontés comme un thriller : contexte, tension, retournement"
   sources: [wikipedia, google_trends]
 TRUECRIME:
+  direction: enquete
   angle: "affaires criminelles RÉSOLUES et documentées (escroqueries, évasions, casses, enquêtes), racontées sans gore, avec respect pour les victimes, jamais d'accusation non prouvée"
   sources: [wikipedia, google_trends]
 MYSTERE:
+  direction: enquete
   angle: "énigmes réelles et documentées, en séparant clairement faits établis et hypothèses"
   sources: [wikipedia, google_trends]
 HORREUR:
+  direction: horreur
   angle: "histoires vraies glaçantes mais non gores (lieux, disparitions, catastrophes, expériences), ton angoissant, rien d'inventé présenté comme vrai"
   sources: [wikipedia, google_trends]
 SCIENCE:
+  direction: funfacts
   angle: "histoires vraies de découvertes, d'expériences et de scientifiques (l'erreur, le hasard, le pari risqué)"
   sources: [wikipedia, youtube]
 ESPACE:
+  direction: funfacts
   angle: "histoires vraies de l'exploration spatiale et de l'astronomie (missions, accidents évités, découvertes)"
   sources: [wikipedia, youtube]
 ANIMAUX:
+  direction: funfacts
   angle: "histoires vraies d'animaux célèbres ou de découvertes sur des animaux réels"
   sources: [wikipedia, youtube]
 CURIOSITE:
+  direction: funfacts
   angle: "histoires vraies derrière des objets, des mots ou des lieux du quotidien"
   sources: [wikipedia, google_trends, youtube]
 CORPS:
+  direction: funfacts
   angle: "histoires vraies de la médecine et du corps humain (cas célèbres, découvertes), sans conseil médical"
   sources: [wikipedia]
+FUNFACTS:
+  direction: funfacts
+  angle: "chaînes de faits vrais et vérifiés sur un même sujet, du plus étonnant au plus fou, avec le pourquoi de chacun"
+  sources: [wikipedia, google_trends, youtube]
+CONVERSATION:
+  direction: conversation
+  angle: "deux époques, deux objets ou deux mondes qui s'écrivent (ex. « le foot en 2010 reçoit un message du foot de 2026 ») : comparaison drôle et documentée, hypothèse clairement assumée"
+  sources: [wikipedia, google_trends, youtube]
+# direction = style complet de la vidéo (usine/direction.py) : documentaire, horreur, enquete, funfacts, conversation.
 # AUTO = le système choisit lui-même le thème selon les tendances et tes stats.

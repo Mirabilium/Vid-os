@@ -44,6 +44,8 @@ plateformes:
   tiktok:
     actif: true
     duree_cible_s: [30, 45]     # 1er test à 60 s = trop long pour une curiosité ; on vise la rétention
+    remuneration: false         # true quand le compte est éligible au Creator Rewards (10k abonnés, 100k vues/30 j)
+    duree_remuneration_s: [62, 85]   # alors : versions TikTok de plus d'1 min (seules payées), sans remplissage
     debit_voix: "+4%"
     style_sous_titres: punchy
   instagram:
@@ -75,7 +77,7 @@ images:
   max_par_sujet: 12             # images partagées par les 3 versions (archives + reconstitutions)
   style: "documentary photography, 35mm film, natural light, shallow depth of field, subtle film grain"
   # Reconstitutions : volontairement "maquette 3D" (honnête, cohérent, jamais une fausse photo)
-  style_reconstitution: "stylized 3D documentary reconstruction, detailed miniature diorama, cinematic low-key lighting, volumetric light, muted desaturated palette, matte materials, tilt-shift depth of field, figures seen from behind or far away, no faces"
+  style_reconstitution: "cinematic documentary reconstruction, detailed miniature diorama shot like a 35mm anamorphic film still, chiaroscuro low-key lighting, volumetric haze, muted teal and amber palette, matte materials, shallow depth of field, figures seen from behind or far away, no faces, no text"
   pause_s: 46                   # palier gratuit Pollinations : 1 image / 45 s
 
 qualite:
@@ -88,10 +90,46 @@ budget:
   max_eur_par_video: 0.50
   max_eur_par_mois: 10.00
 
+conversation:
+  # Format messagerie (CONVERSATION / LONG CONVERSATION) : deux époques ou deux objets qui s'écrivent.
+  messages_short: [16, 26]
+  messages_long: [170, 280]
+  duree_short: [40, 75]         # secondes
+  voix_gemini: ["Puck", "Charon"]          # A (gauche) / B (droite), en un seul appel Gemini TTS multi-voix
+  voix_edge: ["fr-FR-RemyMultilingualNeural", "fr-FR-HenriNeural"]   # secours, message par message
+  repliques_par_appel: 24
+  dans_auto: true               # AUTO peut choisir ce format (selon tes stats)
+
+apprentissage:
+  # Chaque vidéo publiée depuis > 48 h reçoit une note relative à ton compte (vues vs ta médiane + engagement).
+  # AUTO choisit le thème par tirage de Thompson : ce qui marche sort plus souvent, le reste garde sa chance.
+  seuil_gagnant: 0.35           # note moyenne (≥ 3 vidéos) au-dessus de laquelle un thème est « gagnant »
+  exploration: 1.0              # 0.5 = mise à fond sur ce qui marche ; 1.5 = teste plus de nouveautés
+  min_videos_etude: 6           # étude des gagnantes : au moins 6 vidéos publiées sur 7 jours
+  part_idees: 0.6               # en AUTO, 60 % des vidéos reprennent une idée « comme les gagnantes »
+  idees_sur_commande: true      # une commande de thème (HORREUR…) prend aussi l'idée gagnante de ce thème s'il y en a
+  bonus: true                   # thème gagnant → 1 vidéo bonus par jour (créneau de ~20h17) sur ce thème
+
 publication:
   # Créneaux AUTO (heure de Paris) gérés par .github/workflows/usine.yml
   auto_par_jour: 2
   hashtags_fixes: ["#histoirevraie", "#culturegenerale", "#documentaire"]
+  fuseau: Europe/Paris
+  # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).
+  # "zernio" = Instagram aussi via Zernio (3e compte = 6 $/mois).
+  instagram_via: meta
+  tiktok_confidentialite: PUBLIC_TO_EVERYONE
+  heure_long: "18:00"           # vidéo longue programmée au prochain 18h (heure de Paris) ; "" = tout de suite
+  # Compte absent (clé ou compte non connecté) : la vidéo validée part en « kit » sur Telegram (vidéo + texte),
+  # et la commande PUBLIER la postera plus tard, une fois le compte connecté.
+  youtube:
+    visibilite: public
+    categorie_short: "27"       # 27 = Éducation (24 = Divertissement)
+    categorie_long: "27"
+    divulgation_ia: true        # « contenu modifié ou synthétique » : obligatoire avec voix IA / reconstitutions
+    premier_commentaire: true   # question au spectateur postée en 1er commentaire (vidéo longue)
+    playlist_long: ""           # id d'une playlist où ranger les épisodes (facultatif)
+    chaine_verifiee: false      # passer à true après youtube.com/verify : > 15 min + miniatures perso
 
 # ============================================================
 #  VIDÉOS LONGUES (YouTube 16:9) — commande : LONG <THÈME ou sujet> / TEST LONG <...>
@@ -99,9 +137,13 @@ publication:
 #  « chaque rang de… », « N choses de plus en plus… »), phénomènes étranges, « et si… », histoire vraie.
 # ============================================================
 longue:
-  duree_min: [9, 14]            # minutes visées (jamais de remplissage : le script s'arrête quand le sujet est épuisé)
+  duree_min: [10, 20]           # minutes visées (jamais de remplissage : la matière décide, plan puis rédaction par blocs)
   mots_par_s: 2.55              # débit de narration d'un long format (plus posé qu'un short)
-  segments: [7, 12]             # éléments de la liste / chapitres
+  segments: [8, 15]             # éléments de la liste / chapitres
+  segments_par_appel: 4         # rédaction par blocs de 4 segments (un texte de 3000 mots d'un coup sort trop court)
+  elements_min: 6               # sujet refusé s'il y a moins de 6 éléments documentés (trop maigre pour 10 min)
+  max_appels: 40                # appels Gemini max pour un épisode (plan + ~4 blocs + juge, 2 tours)
+  rendu_reduit_au_dela_min: 17  # au-delà : rendu 900p agrandi (~30 % plus rapide) pour tenir sous 6 h
   largeur: 1920
   hauteur: 1080
   fps: 24
@@ -109,9 +151,10 @@ longue:
   processus: 3                  # Chrome en parallèle (runner GitHub public = 4 cœurs)
   max_plan_s: 5.5               # au-delà, la caméra change d'angle sur le même objet
   fiche_s: 2.6                  # durée de la fiche de segment (NIVEAU 3, RANG DIAMANT…) avant la voix
-  max_visuels: 40
-  max_reconstitutions: 10       # images IA (Pollinations : 1 / 46 s en gratuit)
-  articles_max: 6               # articles Wikipédia lus (un par élément de liste si possible)
+  max_visuels: 60
+  max_reconstitutions: 14       # images IA (Pollinations : 1 / 46 s en gratuit → ~11 min)
+  articles_max: 10              # articles Wikipédia lus (un par élément de liste si possible)
   crf: 21                       # grain plus léger + crf 21 : fichier ~2x plus petit
   max_corrections: 1
-  publier_auto: false           # YouTube = publication manuelle pour l'instant : vidéo + miniature + texte prêts
+  relecture_ensemble: true      # relecture complète de l'épisode après la rédaction par blocs (1 appel)
+  publier_auto: true            # publie si le compte YouTube est connecté dans Zernio, sinon kit manuel

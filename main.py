@@ -3,7 +3,7 @@
   python main.py SCIENCE        -> crée + publie 3 vidéos sur le thème
   python main.py AUTO           -> le système choisit le thème
   python main.py TEST SCIENCE   -> crée sans publier (vidéos envoyées sur Telegram)
-  python main.py LONG SCIENCE   -> vidéo longue YouTube 16:9 (~10 min) ; sujet libre accepté : LONG SOMMEIL
+  python main.py LONG SCIENCE   -> vidéo longue YouTube 16:9 (10 à 20 min) ; sujet libre accepté : LONG SOMMEIL
   python main.py TEST LONG ...  -> vidéo longue sans publication
   python main.py STATUS | STATS | BUDGET | STOP | START | RETRY
   python main.py poll           -> lit les commandes Telegram (utilisé par GitHub Actions)
@@ -18,10 +18,11 @@ import sys
 import requests
 
 from usine import notify, stats
-from usine.core import DATA, STOP_FILE, THEMES, Run, all_runs, budget_state, read_json, secret, write_json
+from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state, read_json, secret, write_json
 
 HELP = ("Commandes : " + ", ".join(sorted(THEMES)) + ", AUTO, TEST <THÈME>, LONG <THÈME ou sujet>, "
-        "TEST LONG <...>, STATUS, STATS, BUDGET, STOP, START, RETRY")
+        "TEST LONG <...>, CONVERSATION [sujet], LONG CONVERSATION [sujet], STATUS, STATS, BUDGET, STOP, START, "
+        "RETRY, PUBLIER [id], ETUDE")
 
 
 def cmd_status() -> str:
@@ -37,13 +38,8 @@ def cmd_status() -> str:
 
 def cmd_stats() -> str:
     n = stats.refresh()
-    L = stats.learnings()
-    out = [f"Stats mises à jour ({n} vidéos)."]
-    for plat, d in L.items():
-        best = sorted(d.get("meilleurs", {}).items(), key=lambda x: -x[1])[:4]
-        out.append(f"{plat} ({d['nb_videos']} vidéos) : " + (", ".join(f"{k}={v} vues" for k, v in best)
-                                                              or "pas encore assez de données (min 3)"))
-    return "\n".join(out)
+    etude = stats.study_winners()
+    return f"Stats mises à jour ({n} vidéos).\n" + stats.report() + (f"\n\n{etude}" if etude else "")
 
 
 def cmd_budget() -> str:
@@ -60,13 +56,14 @@ def cmd_retry():
     return Run(failed[-1])
 
 
-def dispatch_github(keyword: str, test: bool, long: bool = False):
+def dispatch_github(keyword: str, test: bool, long: bool = False, raw: bool = False):
     """Depuis le poller : lance le workflow de production (le poller reste léger)."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/usine.yml/dispatches",
                       headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"},
                       json={"ref": os.environ.get("GITHUB_REF_NAME", "main"),
-                            "inputs": {"commande": f"{'TEST ' if test else ''}{'LONG ' if long else ''}{keyword}"}},
+                            "inputs": {"commande": keyword if raw else
+                                       f"{'TEST ' if test else ''}{'LONG ' if long else ''}{keyword}"}},
                       timeout=30)
     return r.status_code == 204
 
@@ -89,6 +86,32 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return cmd_status()
     if c == "STATS":
         return cmd_stats()
+    if c == "STATSQUIET":                                  # chaque matin : stats + étude des gagnantes
+        stats.refresh()
+        etude = stats.study_winners()
+        if etude:
+            notify.send(etude)
+        return None
+    if c in ("ETUDE", "GAGNANTES"):                        # forcer l'étude des gagnantes maintenant
+        if from_poller:
+            ok = dispatch_github("ETUDE", False, raw=True)
+            return "🔎 Étude des gagnantes lancée." if ok else "❌ Impossible de lancer le workflow."
+        stats.refresh()
+        notify.send(stats.study_winners(force=True) or "Pas assez de vidéos publiées pour une étude (il en faut 6 sur 7 jours).")
+        return None
+    if c == "BONUS":                                       # créneau bonus : seulement si un thème gagne nettement
+        if STOP_FILE.exists() or not CFG.get("apprentissage", {}).get("bonus", True):
+            return None
+        w = stats.winner()
+        if not w:
+            print("Pas de thème gagnant : créneau bonus ignoré.")
+            return None
+        if from_poller:
+            return None
+        from usine.pipeline import run_pipeline
+        notify.send(f"🏆 Créneau bonus : {w} performe nettement au-dessus de ta moyenne → une vidéo de plus.")
+        run_pipeline(w, False)
+        return None
     if c == "BUDGET":
         return cmd_budget()
     if c == "STOP":
@@ -101,15 +124,37 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return "🟢 Reprise : le système tourne de nouveau."
     if c in ("HELP", "AIDE", "START@"):
         return HELP
+    if c in ("PUBLIER", "PUBLISH"):                       # poste une vidéo restée en kit manuel / échec
+        rid = parts[1].lower() if len(parts) > 1 else ""
+        if from_poller:
+            ok = dispatch_github(f"PUBLIER {rid}".strip(), False, raw=True)
+            return "📤 Publication lancée." if ok else "❌ Impossible de lancer le workflow."
+        from usine.later import publish_later
+        out = publish_later(rid or None)
+        notify.send(out)
+        return None
     test = c == "TEST"
     rest = parts[1:] if test else parts
+    if rest and rest[0] == "CONVERSATION" or (rest[:2] and rest[0] in ("LONG", "LONGUE") and rest[1:2] == ["CONVERSATION"]):
+        long = rest[0] in ("LONG", "LONGUE")
+        sujet = " ".join(rest[2:] if long else rest[1:]) or "CONVERSATION"
+        if STOP_FILE.exists():
+            STOP_FILE.unlink()
+        if from_poller:
+            ok = dispatch_github(f"{'TEST ' if test else ''}{'LONG ' if long else ''}CONVERSATION {sujet}".strip(),
+                                 False, raw=True)
+            return (f"🚀 {'TEST ' if test else ''}CONVERSATION {'longue ' if long else ''}{sujet} : production lancée."
+                    if ok else "❌ Impossible de lancer le workflow.")
+        from usine.conversation import run_conversation
+        run_conversation(sujet if sujet != "CONVERSATION" else "CONVERSATION", test, "long" if long else "short")
+        return None
     if rest and rest[0] in ("LONG", "LONGUE"):           # vidéo longue : thème connu OU sujet libre
         kw = " ".join(rest[1:]) or "CURIOSITE"
         if STOP_FILE.exists():
             STOP_FILE.unlink()
         if from_poller:
             ok = dispatch_github(kw, test, long=True)
-            return (f"🚀 {'TEST ' if test else ''}LONG {kw} : production lancée (1 h 30 à 3 h)." if ok
+            return (f"🚀 {'TEST ' if test else ''}LONG {kw} : production lancée (2 h à 4 h)." if ok
                     else "❌ Impossible de lancer le workflow.")
         from usine.long import run_long
         run_long(kw, test)
@@ -129,7 +174,10 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         r = cmd_retry()
         if not r:
             return "Rien à relancer."
-        if r.d.get("long"):
+        if r.d.get("conversation"):
+            from usine.conversation import run_conversation
+            run_conversation(r.d["keyword"], r.d["test"], r.d["conversation"], resume=r)
+        elif r.d.get("long"):
             from usine.long import run_long
             run_long(r.d["keyword"], r.d["test"], resume=r)
         else:
@@ -157,6 +205,11 @@ def poll():
         if reply:
             notify.send(reply)
     write_json(st_path, st)
+    try:                                                  # liens des posts programmés / en traitement
+        from usine.later import pending_check
+        pending_check()
+    except Exception as e:                                # jamais bloquant pour le poller
+        print(f"suivi des publications : {e}")
 
 
 def main(argv):
