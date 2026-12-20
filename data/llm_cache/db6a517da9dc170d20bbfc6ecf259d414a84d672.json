@@ -1,0 +1,463 @@
+{
+  "titre": "Why the Half-Space Overload Breaks Any Defense",
+  "accroche": {
+    "petit": "TACTICAL SECRET",
+    "grand": "THE HALF-SPACE TRAP"
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "texte": "Forget the wings and the absolute center of the pitch.",
+      "titre": "THE 5 LANES",
+      "pions": [
+        {
+          "id": "cm",
+          "equipe": "A",
+          "n": 8,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "w",
+          "equipe": "A",
+          "n": 7,
+          "x": 52,
+          "y": 32
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "n": 10,
+          "x": 44,
+          "y": 40
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 48
+        },
+        {
+          "id": "st",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 24
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "n": 11,
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 6,
+          "x": 28,
+          "y": 62
+        },
+        {
+          "id": "lb_b",
+          "equipe": "B",
+          "n": 3,
+          "x": 52,
+          "y": 30
+        },
+        {
+          "id": "lcb_b",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 22
+        },
+        {
+          "id": "rcb_b",
+          "equipe": "B",
+          "n": 5,
+          "x": 28,
+          "y": 22
+        },
+        {
+          "id": "rb_b",
+          "equipe": "B",
+          "n": 2,
+          "x": 16,
+          "y": 28
+        },
+        {
+          "id": "lm_b",
+          "equipe": "B",
+          "n": 11,
+          "x": 48,
+          "y": 45
+        },
+        {
+          "id": "lcm_b",
+          "equipe": "B",
+          "n": 8,
+          "x": 36,
+          "y": 46
+        }
+      ],
+      "ballon": "cm",
+      "zones": [
+        {
+          "x": 40,
+          "y": 18,
+          "w": 14,
+          "h": 50,
+          "couleur": "vert",
+          "label": "RIGHT HALF-SPACE"
+        }
+      ],
+      "camera": {
+        "x": 34,
+        "y": 42,
+        "zoom": 1.1
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "This narrow vertical corridor decides elite football.",
+      "titre": "HALF-SPACE",
+      "zones": [
+        {
+          "x": 40,
+          "y": 18,
+          "w": 14,
+          "h": 45,
+          "couleur": "vert",
+          "label": "GOLDEN ZONE"
+        }
+      ],
+      "camera": {
+        "x": 44,
+        "y": 38,
+        "zoom": 1.4
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "A low block easily clears wide crosses and crowded middle lanes.",
+      "titre": "EASY DEFENDING",
+      "zones": [
+        {
+          "x": 24,
+          "y": 18,
+          "w": 20,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "PACKED BOX"
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lw",
+          "a": [
+            34,
+            20
+          ],
+          "style": "danger"
+        }
+      ],
+      "camera": {
+        "x": 34,
+        "y": 30,
+        "zoom": 1.2
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "So Pep and Arteta flood four attackers into one single channel.",
+      "titre": "4-MAN OVERLOAD",
+      "mouvements": [
+        {
+          "id": "w",
+          "a": [
+            48,
+            30
+          ]
+        },
+        {
+          "id": "am",
+          "a": [
+            43,
+            34
+          ]
+        },
+        {
+          "id": "rb",
+          "a": [
+            49,
+            42
+          ]
+        },
+        {
+          "id": "cm",
+          "a": [
+            44,
+            46
+          ]
+        }
+      ],
+      "ballon": "cm",
+      "camera": {
+        "x": 46,
+        "y": 36,
+        "zoom": 1.5
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "Suddenly, it is a devastating four against two overload.",
+      "titre": "NUMERICAL EDGE",
+      "zones": [
+        {
+          "x": 40,
+          "y": 26,
+          "w": 14,
+          "h": 22,
+          "couleur": "vert",
+          "label": "4 v 2"
+        }
+      ],
+      "camera": {
+        "x": 46,
+        "y": 36,
+        "zoom": 1.5
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "The opposing fullback faces an impossible marking nightmare.",
+      "titre": "DILEMMA",
+      "focus": "lb_b",
+      "etiquettes": [
+        {
+          "texte": "Who do I mark?",
+          "sur": "lb_b"
+        }
+      ],
+      "camera": {
+        "x": 48,
+        "y": 32,
+        "zoom": 1.8
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "If he steps out to press the ball, space explodes behind him.",
+      "titre": "GAP CREATED",
+      "mouvements": [
+        {
+          "id": "lb_b",
+          "a": [
+            49,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "w",
+          "a": [
+            52,
+            18
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 16,
+          "w": 10,
+          "h": 12,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "camera": {
+        "x": 48,
+        "y": 28,
+        "zoom": 1.5
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "If the center-back shifts across to help, the center striker is completely free.",
+      "titre": "BOX VACATED",
+      "mouvements": [
+        {
+          "id": "lcb_b",
+          "a": [
+            44,
+            24
+          ]
+        },
+        {
+          "id": "st",
+          "a": [
+            34,
+            18
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 14,
+          "w": 16,
+          "h": 12,
+          "couleur": "vert",
+          "label": "STRIKER OPEN"
+        }
+      ],
+      "camera": {
+        "x": 38,
+        "y": 24,
+        "zoom": 1.4
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "One quick third-man slip pass slices open the backline.",
+      "titre": "THIRD MAN RUN",
+      "fleches": [
+        {
+          "de": "cm",
+          "a": "am",
+          "style": "passe"
+        },
+        {
+          "de": "am",
+          "a": [
+            50,
+            18
+          ],
+          "style": "passe"
+        },
+        {
+          "id": "w",
+          "a": [
+            50,
+            18
+          ],
+          "style": "course"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "w",
+          "a": [
+            50,
+            18
+          ]
+        }
+      ],
+      "ballon": [
+        50,
+        18
+      ],
+      "camera": {
+        "x": 46,
+        "y": 24,
+        "zoom": 1.6
+      }
+    },
+    {
+      "type": "terrain",
+      "texte": "Cutback, tap-in, goal. Pure geometry, zero dribbling required.",
+      "titre": "TAP-IN",
+      "mouvements": [
+        {
+          "id": "st",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            50,
+            18
+          ],
+          "a": "st",
+          "style": "passe"
+        },
+        {
+          "de": "st",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ],
+      "effet": "impact",
+      "camera": {
+        "x": 34,
+        "y": 16,
+        "zoom": 1.3
+      }
+    },
+    {
+      "type": "liste",
+      "texte": "The half-space overload always forces a fatal mistake.",
+      "titre": "HOW TO BREAK LOW BLOCKS",
+      "items": [
+        "1. Overload one half-space",
+        "2. Freeze the fullback",
+        "3. Attack the vacated blind spot"
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Is this setup completely unstoppable, or how would you counter it?",
+      "titre": "TACTICAL DEBATE",
+      "camera": {
+        "x": 34,
+        "y": 40,
+        "zoom": 1.0
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "Why The Half-Space Overload Breaks ANY Defense",
+    "description": "Packing four players into the half-space forces defenders into impossible 2v1 decisions. Here is the exact tactical breakdown used by elite managers.",
+    "hashtags": [
+      "#FootballTactics",
+      "#PepGuardiola",
+      "#TacticalAnalysis",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why modern coaches overload the half-space to shatter low blocks. Tactical breakdown on the board! 🧠⚽",
+    "hashtags": [
+      "#footballtactics",
+      "#tactics",
+      "#guardiola",
+      "#soccer",
+      "#coaching"
+    ]
+  },
+  "instagram": {
+    "description": "Forget crossing from the wings. The half-space overload creates unmarkable passing angles and forces defenders to make fatal choices.",
+    "hashtags": [
+      "#footballanalysis",
+      "#tacticsboard",
+      "#soccerdrills",
+      "#coachingtactics"
+    ]
+  }
+}
