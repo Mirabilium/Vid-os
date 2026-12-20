@@ -16,7 +16,7 @@ import requests
 from .core import WORK, log
 from .lang import wiki_langs
 
-UA = {"User-Agent": "LeSaviezTuBot/1.0 (videos educatives; contact via GitHub Mirabilium/Vid-os)"}
+UA = {"User-Agent": "MirabiliumBot/1.0 (educational videos; contact via GitHub Mirabilium/Vid-os)"}
 CACHE = WORK / "archives"
 CACHE.mkdir(parents=True, exist_ok=True)
 OK_LICENSES = ("public domain", "domaine public", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa")
