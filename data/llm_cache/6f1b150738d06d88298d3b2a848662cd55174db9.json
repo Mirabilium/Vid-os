@@ -1,0 +1,265 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "TACTICAL ADAPTATION",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": "2",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": "5",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": "4",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": "12",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": "14",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": "19",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": "8",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": "22",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": "7",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": "9",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "n": "23",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": "19",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": "3",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "n": "12",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": "5",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Cuadrado",
+          "n": "7",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": "17",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": "9",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Zidane adapts his formation flexibility during the half-time break.",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "PUSHING HIGHER",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            30,
+            40
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            30,
+            60
+          ]
+        },
+        {
+          "id": "dm",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "texte": "He instructs players to push higher up the pitch.",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL DEFICIT",
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            55,
+            35
+          ]
+        },
+        {
+          "id": "cm2",
+          "a": [
+            55,
+            65
+          ]
+        }
+      ],
+      "texte": "This tactical shift closes the gaps for the opponent.",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "SUBSTITUTES IMPACT",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "texte": "Zidane uses substitutes effectively to overturn deficits.",
+      "ballon": "am"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Formation flexibility changes shape.",
+        "Midfield lines push forward.",
+        "Substitutes maintain high intensity.",
+        "Opponent space is compressed."
+      ]
+    }
+  ]
+}

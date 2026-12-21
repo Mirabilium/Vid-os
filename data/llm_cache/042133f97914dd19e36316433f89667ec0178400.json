@@ -1,0 +1,346 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE INHERENT FLAW",
+      "texte": "Watch the structural vulnerability of the asymmetrical 4-3-3.",
+      "ballon": "dm",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": 16,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "LEFT FLANK GAP",
+      "texte": "Now look at the left flank left completely unoccupied.",
+      "ballon": "lb",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            30,
+            80
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 70,
+          "w": 30,
+          "h": 25,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE WORK RATE",
+      "texte": "This tactical choice requires immense defensive work rate.",
+      "ballon": "lb",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            45,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lb",
+          "a": "cm2",
+          "style": "course"
+        }
+      ],
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "POSSESSION LOSS",
+      "texte": "If possession is lost during the shift, danger arrives.",
+      "ballon": "cm2",
+      "mouvements": [
+        {
+          "id": "cm2",
+          "a": [
+            40,
+            60
+          ]
+        },
+        {
+          "id": "jrw",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm2",
+          "a": "jrw",
+          "style": "danger"
+        }
+      ],
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "COUNTER ATTACK",
+      "texte": "The team remains highly vulnerable to rapid counter-attacks.",
+      "ballon": "jrw",
+      "mouvements": [
+        {
+          "id": "jrw",
+          "a": [
+            75,
+            30
+          ]
+        },
+        {
+          "id": "jcu",
+          "a": [
+            85,
+            20
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 10,
+          "w": 30,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "VULNERABLE"
+        }
+      ],
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DOWN THAT SIDE",
+      "texte": "Rapid attacks target that exact space down the side.",
+      "ballon": "jrw",
+      "mouvements": [
+        {
+          "id": "jrw",
+          "a": [
+            90,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jrw",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "faits": [
+        "F18"
+      ]
+    }
+  ]
+}

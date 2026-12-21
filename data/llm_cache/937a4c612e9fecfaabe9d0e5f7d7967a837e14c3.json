@@ -1,0 +1,260 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE ASYMMETRICAL 4-3-3",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": "2",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": "5",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": "4",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": "12",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": "14",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": "8",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": "19",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": "22",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": "7",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": "9",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": "15",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": "19",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": "3",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": "12",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "CM",
+          "n": "5",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": "7",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "LW",
+          "n": "17",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "ST",
+          "n": "9",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Zidane uses a base 4-3-3 formation. This setup transforms dynamically during play.",
+      "faits": [
+        "F5",
+        "F12"
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Casemiro holds the base alone. He protects the back four.",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            52
+          ]
+        }
+      ],
+      "focus": "dm",
+      "titre": "THE ANCHOR"
+    },
+    {
+      "type": "terrain",
+      "texte": "Kroos and Modric dictate the tempo. They connect defense to attack.",
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "am",
+          "style": "passe"
+        },
+        {
+          "de": "cm2",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "titre": "TEMPO CONTROL"
+    },
+    {
+      "type": "terrain",
+      "texte": "Isco drifts from his nominal role. Versatility is his primary weapon.",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            60,
+            35
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 30,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "INSIDE CHANNEL"
+        }
+      ],
+      "faits": [
+        "F18"
+      ],
+      "titre": "DRIFTING INSIDE"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Casemiro anchors the defense.",
+        "Kroos and Modric control rhythm.",
+        "Isco exploits the half-spaces."
+      ]
+    }
+  ]
+}

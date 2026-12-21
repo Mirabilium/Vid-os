@@ -1,0 +1,321 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ULTIMATE LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "cm2": {
+            "id": "cm2",
+            "nom": "LCM",
+            "poste": "CM",
+            "x": 45,
+            "y": 65
+          }
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jdm1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "am",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE IDEAS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "cm1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "vert",
+          "label": "FLEX"
+        }
+      ],
+      "ballon": "cm1",
+      "faits": [
+        "F13"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE IDEAS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            70,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jrb",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "OVERLOAD"
+        }
+      ],
+      "ballon": "rw",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE IDEAS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "lw",
+          "a": [
+            70,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lw",
+          "a": "jlb",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 60,
+          "w": 20,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SHIFT"
+        }
+      ],
+      "ballon": "lw",
+      "faits": [
+        "F7"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "First, formation flexibility trumps rigid systems.",
+        "Second, inside channel overloads create unstoppable numerical advantages.",
+        "Third, Zinedine Zidane redefined modern management before stepping down.",
+        "cta: true"
+      ]
+    }
+  ],
+  "texte": "What is the complete answer in three ideas and a question for you? First, formation flexibility trumps rigid systems. Second, inside channel overloads create unstoppable numerical advantages. Third, Zinedine Zidane redefined modern management before stepping down. Now tell us: would this asymmetrical system work in today's Premier League?"
+}

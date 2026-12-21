@@ -1,0 +1,1147 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING CHANNELS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Watch the center get overloaded by the diamond shape.",
+      "ballon": "am",
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE HESITATION",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Defenders hesitate because central pressure pulls them inward.",
+      "zones": [
+        {
+          "x": 70,
+          "y": 35,
+          "w": 12,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "jcb1",
+          "a": [
+            80,
+            42
+          ]
+        }
+      ],
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING SPACE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Now look at Cristiano Ronaldo attack the vacated spaces.",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            85,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": [
+            85,
+            38
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING CHANNELS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 85,
+          "y": 38
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "You exploit the inside channels with lethal precision here.",
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "rw",
+      "faits": [
+        "F8"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE OPENING GOAL",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 90,
+          "y": 45
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Cristiano Ronaldo scored the opening goal in the twentieth minute.",
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "ballon": "jgk",
+      "faits": [
+        "F26"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTENDING THE LEAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 92,
+          "y": 50
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Cristiano Ronaldo scored his second goal from close range to extend.",
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "ballon": "jgk",
+      "faits": [
+        "F29"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Overload the center.",
+        "Exploit inside channels.",
+        "Secure vital goals."
+      ]
+    }
+  ]
+}

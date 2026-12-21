@@ -1,0 +1,365 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "texte": "Watch Messi, our false nine, a striker dropping into midfield.",
+      "ballon": [
+        55,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "FORCED MOVEMENT",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            65,
+            50
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            68,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "danger"
+        }
+      ],
+      "texte": "Messi drops deep. The center-back must decide to track him.",
+      "ballon": [
+        65,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 68,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "texte": "If the defender follows, he abandons his defensive shape.",
+      "ballon": [
+        65,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING SPACE",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 68,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pedro",
+          "a": [
+            60,
+            30
+          ]
+        }
+      ],
+      "texte": "Now look at Pedro. He exploits the gap left behind.",
+      "ballon": [
+        65,
+        50
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Messi drops into midfield.",
+        "Defenders are forced to step up.",
+        "The defensive line breaks.",
+        "Teammates attack the open space."
+      ]
+    }
+  ]
+}

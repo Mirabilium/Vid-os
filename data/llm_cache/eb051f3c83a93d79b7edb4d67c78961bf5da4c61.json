@@ -1,0 +1,261 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE UNTHINKABLE DYNASTY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "n": 15,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "equipe": "B",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "texte": "How does a team break the laws of European football?",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINAL STAND",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            90,
+            30
+          ]
+        },
+        {
+          "id": "jrb",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jrb",
+          "style": "danger"
+        }
+      ],
+      "texte": "In 2017, Real Madrid faced the ultimate defensive iron wall.",
+      "ballon": "rw"
+    },
+    {
+      "type": "terrain",
+      "titre": "FOUR TO ONE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            95,
+            30
+          ]
+        }
+      ],
+      "texte": "They dismantled Juventus four to one in the final.",
+      "ballon": "rw"
+    },
+    {
+      "type": "terrain",
+      "titre": "ZIDANE'S LEGACY",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "texte": "Zidane became the first and only coach to win three consecutive titles.",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "HISTORY SECURED",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            70,
+            50
+          ]
+        }
+      ],
+      "texte": "Real Madrid secured a historic third consecutive UEFA Champions League title during this era.",
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "FOLLOW THE FLOW",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            55,
+            35
+          ]
+        }
+      ],
+      "texte": "If you want to see the game like a coach, subscribe.",
+      "cta": true,
+      "ballon": "cm1"
+    }
+  ]
+}

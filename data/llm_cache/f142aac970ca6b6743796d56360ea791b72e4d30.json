@@ -1,0 +1,367 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL ADVANTAGE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "cm1",
+          "nom": "CM1",
+          "n": "",
+          "poste": "CM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "cm2",
+          "nom": "CM2",
+          "n": "",
+          "poste": "CM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30,
+          "equipe": "A"
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70,
+          "equipe": "A"
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM1",
+          "n": "",
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": "",
+          "poste": "RW",
+          "x": 55,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70,
+          "equipe": "B"
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "SLIDING INSIDE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            50,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "DIAMOND SHAPE",
+      "pions": [],
+      "mouvements": [],
+      "liens": [
+        [
+          "dm",
+          "cm1",
+          "am"
+        ],
+        [
+          "dm",
+          "cm2",
+          "am"
+        ]
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTRA MAN",
+      "pions": [],
+      "mouvements": [],
+      "zones": [
+        {
+          "x": 40,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "NUMERICAL ADVANTAGE"
+        }
+      ],
+      "focus": "am",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "RIGID MIDFIELD",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "jdm1",
+          "a": [
+            65,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": [
+            60,
+            45
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "UNABLE TO TRACK",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "jdm2",
+          "a": [
+            65,
+            60
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 45,
+          "w": 10,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "FREE SPACE"
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL CONTROL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "EXCEPTIONAL VISION",
+      "pions": [],
+      "mouvements": [],
+      "focus": "am",
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATIVE ROLE",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "rw"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Slide inside to form a diamond.",
+        "Gain a permanent numerical advantage.",
+        "Exploit channels next."
+      ]
+    }
+  ]
+}

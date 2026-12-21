@@ -1,0 +1,289 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "TACTICAL OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "equipe": "B",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "equipe": "B",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "equipe": "B",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "equipe": "B",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch the rival midfielder track Isco closely. This man-marking, a defensive system following one player, disrupts our flow.",
+      "fleches": [
+        {
+          "de": "jdm2",
+          "a": "am",
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Zidane reacts at half-time. He instructs his players to push higher up the pitch.",
+      "faits": [
+        "F32"
+      ],
+      "mouvements": [
+        {
+          "id": "rb",
+          "a": [
+            35,
+            20
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            35,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Now, the full-backs squeeze the pitch. This forces the opponent into deeper defensive positions.",
+      "zones": [
+        {
+          "x": 70,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "COMPRESSED"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "jrb",
+          "a": [
+            85,
+            20
+          ]
+        },
+        {
+          "id": "jlb",
+          "a": [
+            85,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "With the team pushed up, Isco finds space between lines. This is the area behind the midfield.",
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "texte": "This movement disrupts the man-marker. The diamond shape creates numerical superiority in the middle.",
+      "liens": [
+        [
+          "dm",
+          "cm1",
+          "cm2",
+          "am"
+        ]
+      ],
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Zidane uses substitutes effectively to refresh the attack. This keeps the pressure high.",
+      "faits": [
+        "F17"
+      ],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Push high to compress space.",
+        "Use substitutes for late impact.",
+        "Maintain fluidity to break blocks."
+      ]
+    }
+  ]
+}

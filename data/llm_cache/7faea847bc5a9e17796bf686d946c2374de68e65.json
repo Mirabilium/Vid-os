@@ -1,0 +1,1356 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL ADVANTAGE",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "ballon": "dm",
+      "texte": "By sliding inside, Isco forms a temporary diamond with Casemiro, Kroos, and Modric."
+    },
+    {
+      "type": "terrain",
+      "titre": "SLIDING INSIDE",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "dm",
+          "cm1",
+          "am"
+        ],
+        [
+          "dm",
+          "cm2",
+          "am"
+        ]
+      ],
+      "ballon": "dm",
+      "texte": "You watch number 22 drift inward to overload central zones."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTRA MAN",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "NUMERICAL ADVANTAGE"
+        }
+      ],
+      "ballon": "dm",
+      "texte": "You gain a permanent numerical advantage right in the center."
+    },
+    {
+      "type": "terrain",
+      "titre": "RIGID MIDFIELD",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": "am",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "dm",
+      "texte": "Rigid midfields simply cannot track the extra man here."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXCEPTIONAL VISION",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "ballon": "am",
+      "texte": "You rely on exceptional vision and passing accuracy to progress."
+    },
+    {
+      "type": "terrain",
+      "titre": "DRIBBLING THREAT",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "ballon": "am",
+      "texte": "You use exceptional dribbling ability to break defensive lines."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING IMPACT",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "equipe": "B",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "equipe": "B",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "equipe": "B",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "equipe": "B",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "equipe": "B",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "equipe": "B",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "equipe": "B",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "equipe": "B",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "equipe": "B",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "rw",
+      "texte": "You see number 22 contribute key goals and creative plays."
+    }
+  ]
+}

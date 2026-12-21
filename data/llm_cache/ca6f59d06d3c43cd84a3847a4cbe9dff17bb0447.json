@@ -1,0 +1,301 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE DIAMOND OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Isco moves inside from his wide starting position.",
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATING THE DIAMOND",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "dm",
+          "am",
+          "cm1"
+        ],
+        [
+          "cm1",
+          "am",
+          "cm2"
+        ]
+      ],
+      "texte": "He joins Casemiro, Kroos, and Modric to form a diamond shape.",
+      "ballon": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL SUPERIORITY",
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": [
+            60,
+            40
+          ],
+          "style": "adverse"
+        },
+        {
+          "de": "jdm2",
+          "a": [
+            60,
+            60
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 40,
+          "w": 10,
+          "h": 20,
+          "couleur": "vert",
+          "label": "OVERLOAD"
+        }
+      ],
+      "texte": "You now have four midfielders against the two Juventus central players.",
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE BLOCK",
+      "fleches": [
+        {
+          "de": "jcf1",
+          "a": [
+            50,
+            50
+          ],
+          "style": "adverse"
+        }
+      ],
+      "texte": "The rigid block struggles to track this extra man centrally.",
+      "ballon": "cm1"
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL CONFUSION",
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            40,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "Isco uses his vision to exploit the space behind the midfield line.",
+      "ballon": "am",
+      "focus": "am"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Isco drifts inward.",
+        "Form a central diamond.",
+        "Overload the opponent pivot.",
+        "Exploit the gaps created."
+      ]
+    }
+  ]
+}

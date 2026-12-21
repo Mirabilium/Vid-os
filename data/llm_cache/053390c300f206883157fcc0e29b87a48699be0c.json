@@ -1,0 +1,265 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "equipe": "A",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "equipe": "A",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "equipe": "A",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "equipe": "A",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "equipe": "A",
+          "n": 9,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "equipe": "B",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "equipe": "B",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 100,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "CM1",
+          "equipe": "A",
+          "n": 6,
+          "poste": "CM",
+          "x": 40,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "CM2",
+          "equipe": "A",
+          "n": 8,
+          "poste": "CM",
+          "x": 40,
+          "y": 65
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "equipe": "A",
+          "n": 2,
+          "poste": "LB",
+          "x": 30,
+          "y": 10
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "equipe": "A",
+          "n": 22,
+          "poste": "RB",
+          "x": 30,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "nom": "DM",
+          "equipe": "A",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "b1",
+          "nom": "LB",
+          "equipe": "B",
+          "n": 3,
+          "poste": "LB",
+          "x": 75,
+          "y": 15
+        },
+        {
+          "id": "b2",
+          "nom": "RB",
+          "equipe": "B",
+          "n": 2,
+          "poste": "RB",
+          "x": 75,
+          "y": 85
+        },
+        {
+          "id": "b3",
+          "nom": "CM",
+          "equipe": "B",
+          "n": 8,
+          "poste": "CM",
+          "x": 60,
+          "y": 40
+        },
+        {
+          "id": "b4",
+          "nom": "CM",
+          "equipe": "B",
+          "n": 10,
+          "poste": "CM",
+          "x": 60,
+          "y": 60
+        }
+      ],
+      "texte": "Watch Messi, our false nine, a striker who drops deep.",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DROP",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "texte": "He retreats into the space between lines, the zone between midfield and defense.",
+      "focus": "messi",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            60,
+            40
+          ],
+          "style": "course"
+        },
+        {
+          "de": "cb2",
+          "a": [
+            60,
+            60
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "This movement forces the center-backs to step up. Do they follow him?",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GAP",
+      "zones": [
+        {
+          "x": 65,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "If they follow, they abandon their defensive shape. A massive gap opens behind them.",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE EXPLOIT",
+      "mouvements": [
+        {
+          "id": "pedro",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "texte": "Now look at Pedro. He exploits the space left by the defender.",
+      "focus": "pedro",
+      "ballon": "messi"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Messi drops into midfield.",
+        "Center-backs step up to track.",
+        "Space opens behind the defense.",
+        "Teammates attack the vacant gap."
+      ]
+    }
+  ]
+}

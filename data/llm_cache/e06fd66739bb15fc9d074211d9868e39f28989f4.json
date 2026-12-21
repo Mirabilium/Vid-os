@@ -1,0 +1,313 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ULTIMATE LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 10,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "ballon": "am",
+      "texte": "Watch formation flexibility trump rigid systems every single time."
+    },
+    {
+      "type": "terrain",
+      "titre": "DIAMOND OVERLOAD",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jdm1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "am",
+      "texte": "Inside channel overloads create unstoppable numerical advantages against blocks."
+    },
+    {
+      "type": "terrain",
+      "titre": "HISTORY MADE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            50,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "ballon": "rw",
+      "texte": "Zinedine Zidane became the first and only coach to win three consecutive European titles."
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL GENIUS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            80,
+            30
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "ballon": "rw",
+      "texte": "His coaching style involved total formation flexibility and attacking football."
+    },
+    {
+      "type": "terrain",
+      "titre": "STEPPING DOWN",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "ballon": "dm",
+      "texte": "Zidane decided to step down from his managerial position shortly after the season concluded."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "First, formation flexibility trumps rigid systems.",
+        "Second, inside channel overloads create unstoppable numerical advantages.",
+        "Third, Zinedine Zidane redefined modern management before stepping down."
+      ],
+      "texte": "Here is the complete answer in three core ideas."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE QUESTION",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "ballon": "am",
+      "texte": "Would this asymmetrical diamond system actually work in today's Premier League?"
+    }
+  ]
+}

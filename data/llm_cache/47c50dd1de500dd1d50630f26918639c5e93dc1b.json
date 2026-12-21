@@ -1,0 +1,318 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "ISCO MAN-MARKED",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "n": 15,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "n": 23,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": "am",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "am",
+      "texte": "Watch Juventus assign a midfielder to track Isco. This man-marking, a tight defensive coverage, neutralizes our playmaker."
+    },
+    {
+      "type": "terrain",
+      "titre": "HALF-TIME ADJUSTMENT",
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            55,
+            35
+          ]
+        },
+        {
+          "id": "cm2",
+          "a": [
+            55,
+            65
+          ]
+        },
+        {
+          "id": "rb",
+          "a": [
+            35,
+            20
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            35,
+            80
+          ]
+        }
+      ],
+      "texte": "Zidane demands higher positioning during the break. Our midfielders push up to occupy the space.",
+      "faits": [
+        "F32"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATING SPACE",
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            65,
+            50
+          ],
+          "style": "course"
+        },
+        {
+          "de": "jdm1",
+          "a": [
+            65,
+            50
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Isco drags his marker away. This creates a pocket, an open area behind the midfield line."
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL OVERLOAD",
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": [
+            60,
+            40
+          ],
+          "style": "passe"
+        },
+        {
+          "de": "cm2",
+          "a": [
+            60,
+            60
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "Now, our advanced midfielders overload the center. The opponent cannot track every runner effectively."
+    },
+    {
+      "type": "terrain",
+      "titre": "SUBSTITUTE IMPACT",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "texte": "Zidane uses substitutes to inject fresh energy. We push higher to force errors in their block.",
+      "faits": [
+        "F17",
+        "F16"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Track Isco to open gaps.",
+        "Push lines higher up.",
+        "Overload the central zones.",
+        "Use fresh legs effectively."
+      ]
+    }
+  ]
+}

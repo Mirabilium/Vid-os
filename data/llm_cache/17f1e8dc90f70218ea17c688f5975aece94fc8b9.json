@@ -1,0 +1,364 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE PROMISED DYNASTY",
+      "texte": "How did Real Madrid achieve the unthinkable in Europe?",
+      "ballon": "am",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30,
+          "equipe": "A"
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70,
+          "equipe": "A"
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70,
+          "equipe": "B"
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jcf1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 58,
+          "y": 42,
+          "w": 10,
+          "h": 16,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE IN A ROW",
+      "texte": "You witness history as Zinedine Zidane becomes the first and only coach to win the Champions League three consecutive times.",
+      "ballon": "am",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            70,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            70,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "DIAMOND"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINAL SHOWDOWN",
+      "texte": "Real Madrid secure a historic third consecutive UEFA Champions League title during the season.",
+      "ballon": "rw",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            80,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": [
+            80,
+            30
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 20,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "WING"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "FOUR TO ONE",
+      "texte": "Real Madrid defeated Juventus four to one in the final to win their second consecutive Champions League title under the modern format.",
+      "ballon": "lw",
+      "mouvements": [
+        {
+          "id": "lw",
+          "a": [
+            85,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lw",
+          "a": [
+            90,
+            70
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 85,
+          "y": 60,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "GOAL ZONE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL MASTERY",
+      "texte": "If you want to see the game like a coach, subscribe.",
+      "cta": true,
+      "ballon": "dm",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": [
+            45,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "ANCHOR"
+        }
+      ]
+    }
+  ]
+}

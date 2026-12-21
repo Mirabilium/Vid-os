@@ -1,0 +1,304 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE MIDFIELD TRAP",
+      "texte": "Standard midfields pack central zones with rigid lines.",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "n": "",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "n": "",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": "",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": "",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "ballon": "dm",
+      "faits": [
+        "F5"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "RIGID BLOCKS",
+      "texte": "You see how opponents try to suffocate play.",
+      "mouvements": [
+        {
+          "id": "jdm1",
+          "a": [
+            63,
+            45
+          ]
+        },
+        {
+          "id": "jdm2",
+          "a": [
+            63,
+            55
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SUFFOCATE"
+        }
+      ],
+      "ballon": "dm",
+      "faits": [
+        "F12"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE SHAPES",
+      "texte": "They maintain strict defensive shapes across the pitch.",
+      "mouvements": [
+        {
+          "id": "jcb1",
+          "a": [
+            80,
+            40
+          ]
+        },
+        {
+          "id": "jcb2",
+          "a": [
+            80,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": "jdm2",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "dm",
+      "faits": [
+        "F15"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL TRAP",
+      "texte": "Opponents dare teams to beat them through predictability.",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "ballon": "dm",
+      "faits": [
+        "F5"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Standard midfields pack zones.",
+        "Defensive shapes suffocate play.",
+        "Tactical predictability creates traps."
+      ]
+    }
+  ]
+}
