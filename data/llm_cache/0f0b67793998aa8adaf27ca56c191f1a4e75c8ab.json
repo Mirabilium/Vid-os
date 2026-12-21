@@ -1,0 +1,317 @@
+{
+  "titre": "The Goalkeeper Who Caught a Meteor",
+  "accroche": {
+    "petit": "SPACE ROCK",
+    "grand": "INSANE SAVE"
+  },
+  "plans": [
+    {
+      "texte": "A burning ball of space rock hurtles toward the top corner at thirty thousand miles per hour.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.9
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "It's the final minute of stoppage time.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#ffff00",
+          "barbe": true
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Big Dave faces the apocalypse instead of a regular penalty.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    },
+    {
+      "texte": "The referee checks VAR. The cosmic threat is inside the box.",
+      "type": "texte",
+      "lignes": [
+        "*VAR CHECK*",
+        "METEOR IN BOX"
+      ]
+    },
+    {
+      "texte": "But here's the thing.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#ffff00",
+          "barbe": true
+        },
+        "expression": "neutre"
+      }
+    },
+    {
+      "texte": "Big Dave never misses a high cross.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    },
+    {
+      "texte": "He jumps. He catches the blazing meteor cleanly in two hands.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The crowd goes silent. The pitch is on fire.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#ffff00",
+          "barbe": true
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "He does not celebrate.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He immediately rolls the flaming rock out to his winger.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.7,
+          "action": "tir",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "winger",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      }
+    },
+    {
+      "texte": "Prime Ronaldo receives the pass and scores on the counter.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    },
+    {
+      "texte": "The referee gives a yellow card to NASA for delay of game.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "MATCH REF",
+          "grand": "YELLOW CARD",
+          "coin": "NASA"
+        }
+      ]
+    },
+    {
+      "texte": "Three points saved.",
+      "type": "texte",
+      "lignes": [
+        "*3 POINTS*",
+        "SAVED"
+      ]
+    },
+    {
+      "texte": "Could your goalkeeper save a meteor?",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#ffff00",
+          "barbe": true
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Caught a Meteor ☄️⚽",
+    "description": "When a space rock attacks the goal during stoppage time, Big Dave handles business like a true professional. Counter-attack launched immediately.",
+    "hashtags": [
+      "#football",
+      "#pixelart",
+      "#goalkeeper",
+      "#soccer",
+      "#shorts"
+    ]
+  },
+  "tiktok": {
+    "description": "Big Dave never parries when he can hold it. ☄️🧤",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#goalkeeper",
+      "#pixelart",
+      "#gaming"
+    ]
+  },
+  "instagram": {
+    "description": "Facing a meteor in the 90th minute? Just another Tuesday for Big Dave.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#goalkeepers",
+      "#pixelart",
+      "#retro"
+    ]
+  }
+}
