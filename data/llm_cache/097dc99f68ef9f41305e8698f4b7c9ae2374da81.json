@@ -1,0 +1,435 @@
+{
+  "titre": "The Kroos Drop: Real Madrid Tactical Masterclass",
+  "accroche": {
+    "petit": "THE KROOS DROP",
+    "grand": "PRESSING SUICIDE"
+  },
+  "equipes": {
+    "A": "Real Madrid",
+    "B": "Opponents"
+  },
+  "plans": [
+    {
+      "texte": "Watch what happens to the opposing winger the second Toni Kroos drops left.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "navas",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Navas",
+          "x": 34,
+          "y": 96
+        },
+        {
+          "id": "carvajal",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Carvajal",
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "varane",
+          "equipe": "A",
+          "n": 5,
+          "nom": "Varane",
+          "x": 42,
+          "y": 82
+        },
+        {
+          "id": "ramos",
+          "equipe": "A",
+          "n": 4,
+          "nom": "Ramos",
+          "x": 26,
+          "y": 82
+        },
+        {
+          "id": "marcelo",
+          "equipe": "A",
+          "n": 12,
+          "nom": "Marcelo",
+          "x": 10,
+          "y": 75
+        },
+        {
+          "id": "casemiro",
+          "equipe": "A",
+          "n": 14,
+          "nom": "Casemiro",
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "modric",
+          "equipe": "A",
+          "n": 19,
+          "nom": "Modrić",
+          "x": 48,
+          "y": 60
+        },
+        {
+          "id": "kroos",
+          "equipe": "A",
+          "n": 8,
+          "nom": "Kroos",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "isco",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Isco",
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "benzema",
+          "equipe": "A",
+          "n": 9,
+          "nom": "Benzema",
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "ronaldo",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Ronaldo",
+          "x": 15,
+          "y": 30
+        },
+        {
+          "id": "b_gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "b_rb",
+          "equipe": "B",
+          "n": 2,
+          "nom": "RB",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "b_cb1",
+          "equipe": "B",
+          "n": 4,
+          "nom": "CB",
+          "x": 42,
+          "y": 28
+        },
+        {
+          "id": "b_cb2",
+          "equipe": "B",
+          "n": 5,
+          "nom": "CB",
+          "x": 26,
+          "y": 28
+        },
+        {
+          "id": "b_lb",
+          "equipe": "B",
+          "n": 3,
+          "nom": "LB",
+          "x": 13,
+          "y": 30
+        },
+        {
+          "id": "b_rw",
+          "equipe": "B",
+          "n": 7,
+          "nom": "RW",
+          "x": 18,
+          "y": 70
+        },
+        {
+          "id": "b_cm1",
+          "equipe": "B",
+          "n": 6,
+          "nom": "CM",
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b_cm2",
+          "equipe": "B",
+          "n": 8,
+          "nom": "CM",
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b_lw",
+          "equipe": "B",
+          "n": 11,
+          "nom": "LW",
+          "x": 50,
+          "y": 70
+        },
+        {
+          "id": "b_st1",
+          "equipe": "B",
+          "n": 9,
+          "nom": "ST",
+          "x": 28,
+          "y": 78
+        },
+        {
+          "id": "b_st2",
+          "equipe": "B",
+          "n": 10,
+          "nom": "ST",
+          "x": 40,
+          "y": 78
+        }
+      ],
+      "ballon": "ramos",
+      "focus": "kroos",
+      "titre": "THE KROOS DROP"
+    },
+    {
+      "texte": "Opponents tried pressing Sergio Ramos and Raphaël Varane high up.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "b_st1",
+          "a": [
+            26,
+            75
+          ]
+        },
+        {
+          "id": "b_st2",
+          "a": [
+            40,
+            75
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b_st1",
+          "a": "ramos",
+          "style": "adverse"
+        },
+        {
+          "de": "b_st2",
+          "a": "varane",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "ramos",
+      "camera": {
+        "x": 34,
+        "y": 75,
+        "zoom": 1.2
+      }
+    },
+    {
+      "texte": "So Kroos leaves central midfield and slides deep into the left-back slot.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kroos",
+          "a": [
+            12,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "ramos",
+          "a": [
+            12,
+            85
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "kroos",
+      "focus": "kroos"
+    },
+    {
+      "texte": "At the exact same time, Marcelo charges high up the touchline.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "marcelo",
+          "a": [
+            10,
+            45
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 2,
+          "y": 40,
+          "w": 16,
+          "h": 25,
+          "couleur": "vert",
+          "label": "OVERLOAD"
+        }
+      ],
+      "ballon": "kroos"
+    },
+    {
+      "texte": "This leaves the opposing right-winger in an impossible dilemma.",
+      "type": "terrain",
+      "focus": "b_rw",
+      "etiquettes": [
+        {
+          "texte": "IMPOSSIBLE CHOICE",
+          "sur": "b_rw"
+        }
+      ],
+      "ballon": "kroos"
+    },
+    {
+      "texte": "If he steps up to press Kroos...",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "b_rw",
+          "a": [
+            13,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b_rw",
+          "a": "kroos",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "kroos"
+    },
+    {
+      "texte": "Kroos bypasses him in two touches to find Marcelo completely free.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "kroos",
+          "a": "marcelo",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "marcelo",
+          "a": [
+            10,
+            35
+          ]
+        }
+      ],
+      "ballon": "marcelo"
+    },
+    {
+      "texte": "But if the winger stays back on Marcelo...",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "b_rw",
+          "a": [
+            12,
+            55
+          ]
+        },
+        {
+          "id": "kroos",
+          "a": [
+            14,
+            82
+          ]
+        }
+      ],
+      "ballon": "kroos"
+    },
+    {
+      "texte": "Kroos turns effortlessly with time to launch a sixty-yard lethal pass.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "kroos",
+          "a": "ronaldo",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "ronaldo",
+          "a": [
+            15,
+            20
+          ]
+        }
+      ],
+      "ballon": "ronaldo"
+    },
+    {
+      "texte": "In 2017, this simple rotation helped Real Madrid sweep La Liga and Champions League.",
+      "type": "terrain",
+      "stats": [
+        {
+          "label": "Unbeaten streak",
+          "valeur": "40",
+          "unite": "games"
+        }
+      ],
+      "ballon": "ronaldo"
+    },
+    {
+      "texte": "You cannot press a playmaker who breaks geometry.",
+      "type": "texte",
+      "lignes": [
+        "CANNOT PRESS",
+        "*PURE GEOMETRY*"
+      ]
+    },
+    {
+      "texte": "Which midfielder today has an escape valve this deadly?",
+      "type": "terrain",
+      "titre": "WHO DOES THIS NOW?",
+      "ballon": "kroos"
+    }
+  ],
+  "youtube": {
+    "titre": "The Kroos Drop: Why High-Pressing Real Madrid Was Suicide",
+    "description": "Discover how Toni Kroos created an impossible tactical dilemma for opposing wingers by dropping outside the box during Real Madrid's historic 2016-17 season.",
+    "hashtags": [
+      "#FootballTactics",
+      "#RealMadrid",
+      "#ToniKroos",
+      "#ChampionsLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why pressing 2017 Real Madrid was total suicide 🧠 #football #tactics #realmadrid #kroos",
+    "hashtags": [
+      "#football",
+      "#tactics",
+      "#realmadrid",
+      "#kroos"
+    ]
+  },
+  "instagram": {
+    "description": "The exact mechanism Toni Kroos used to break high presses in two touches for Real Madrid.",
+    "hashtags": [
+      "#FootballTactics",
+      "#RealMadrid",
+      "#ToniKroos",
+      "#Zidane"
+    ]
+  }
+}
