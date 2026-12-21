@@ -73,7 +73,8 @@ function drawCaptions(t, p) {
   const lines = [[]]; let lw = 0;
   txts.forEach((s, i) => { const ww = ctx.measureText(s).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += ww + sp; });
   const lh = size * 1.18;
-  const y0 = look === "neon" ? H * 0.17 : (look === "pixel" ? H * 0.25 : H * 0.655);
+  // zone sûre : tout ce qui compte reste entre 18 % et 80 % de la hauteur (aperçu 4:5 / 3:4 d'Instagram, interface TikTok)
+  const y0 = look === "neon" ? H * 0.225 : (look === "pixel" ? H * 0.27 : H * 0.655);
   const age = t - ch[0].s, pop = look === "neon" ? back(age / 0.22) : 0.9 + 0.1 * back(age / 0.12);
   lines.forEach((ln, li) => {
     const widths = ln.map((i) => ctx.measureText(txts[i]).width);
@@ -137,9 +138,9 @@ function prepTableau() {
   }
 }
 function pitchToScreen(cm, x, y) {
-  const s = (W * 0.84 / PW) * cm.z;
+  const s = (W * 0.84 / PW) * cm.z;   // terrain centré à 47 % : visible en 9:16 comme en aperçu 4:5
   const dx = (x - cm.x) * s, dy = (y - cm.y) * s, cr = Math.cos(cm.r), sr = Math.sin(cm.r);
-  return [W / 2 + dx * cr - dy * sr, H * 0.44 + dx * sr + dy * cr, s];
+  return [W / 2 + dx * cr - dy * sr, H * 0.47 + dx * sr + dy * cr, s];
 }
 function drawPitchBg(t) {
   const g = ctx.createLinearGradient(0, 0, 0, H);
@@ -275,14 +276,14 @@ function drawTerrain(p, u, d, t) {
   }
   if (p.titre) {
     const kt = (u - 0.05) / 0.55;
-    spaced(typeText(p.titre.toUpperCase(), kt), W / 2, H * 0.135, 62, "#3ef0a0", "rgba(62,240,160,0.9)", "center", 0.12);
+    spaced(typeText(p.titre.toUpperCase(), kt), W / 2, H * 0.215, 62, "#3ef0a0", "rgba(62,240,160,0.9)", "center", 0.12);
   }
   if (p.stats) drawStats(p.stats, u);
 }
 function drawStats(stats, u) {
   stats.forEach((st, i) => {
     const k = back((u - 0.15 - i * 0.18) / 0.4); if (k <= 0) return;
-    const x = stats.length === 1 ? W / 2 : W * (0.27 + 0.46 * i), y = H * 0.12;
+    const x = stats.length === 1 ? W / 2 : W * (0.27 + 0.46 * i), y = H * 0.205;
     ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
     ctx.font = `46px Serif`; ctx.fillStyle = "#f3ead8"; ctx.shadowColor = "rgba(0,0,0,0.7)"; ctx.shadowBlur = 12; ctx.fillText(st.label || "", 0, -10);
     const v = String(st.valeur ?? "");
@@ -300,7 +301,7 @@ function drawListe(p, u, d) {
   const items = p.items || [], n = items.length;
   items.forEach((it, i) => {
     const ki = easeOut((u - (i / Math.max(1, n)) * d * 0.7) / 0.35);
-    const y = H * 0.16 + i * 84;
+    const y = H * 0.22 + i * 84;
     ctx.save(); ctx.globalAlpha = 0.28 + 0.72 * clamp(ki, 0, 1); ctx.font = `800 64px InterX`; ctx.textAlign = "center";
     ctx.fillStyle = "#ffffff"; ctx.shadowColor = "rgba(62,240,160,0.6)"; ctx.shadowBlur = ki > 0.9 ? 18 : 0; ctx.fillText(it, W / 2, y); ctx.restore();
   });
@@ -701,7 +702,7 @@ function drawCartes(p, u, d) {                        // fiches empilées : « F
   if (cfg.look === "pixel") { ctx.fillStyle = "#0e111c"; ctx.fillRect(0, 0, W, H); } else if (cfg.look === "neon") drawNeonBg(u, d); else drawPitchBg(0);
   (p.cartes || []).forEach((c, i) => {
     const k = back((u - i * Math.min(0.6, d / 4)) / 0.35); if (k <= 0) return;
-    const y = H * (cfg.look === "tableau" ? 0.13 : 0.33) + i * 200;
+    const y = H * (cfg.look === "tableau" ? 0.2 : 0.33) + i * 200;
     ctx.save(); ctx.translate(W / 2, y + 80); ctx.scale(k, k); ctx.translate(-W / 2, -(y + 80));
     ctx.fillStyle = "#151a26"; rr(ctx, W * 0.12, y, W * 0.76, 170, 14); ctx.fill();
     ctx.fillStyle = "#ffcf4a"; ctx.fillRect(W * 0.12, y, 8, 170);
@@ -716,8 +717,8 @@ function drawAccroche(t) {
   const k = back(t / 0.3), out = clamp(((a.duree || 2.2) - t) / 0.25, 0, 1);
   ctx.save(); ctx.globalAlpha = out; ctx.textAlign = "center";
   if (cfg.look === "tableau") {
-    spaced((a.petit || "").toUpperCase(), W / 2, H * 0.075, 30, "#cfe", null, "center", 0.22);
-    ctx.translate(W / 2, H * 0.13); ctx.scale(k, k);
+    spaced((a.petit || "").toUpperCase(), W / 2, H * 0.19, 30, "#cfe", null, "center", 0.22);
+    ctx.translate(W / 2, H * 0.245); ctx.scale(k, k);
     ctx.font = `128px Anton`; ctx.fillStyle = "#3ef0a0"; ctx.shadowColor = "#3ef0a0"; ctx.shadowBlur = 30; ctx.textBaseline = "middle"; ctx.fillText((a.grand || "").toUpperCase(), 0, 0);
   } else {
     ctx.translate(W / 2, H * 0.36); ctx.scale(k, k); ctx.textBaseline = "middle";
@@ -733,8 +734,8 @@ function drawAccroche(t) {
 function drawSigle() {
   if (!cfg.sigle) return;
   ctx.save(); ctx.globalAlpha = 0.75;
-  spaced(cfg.sigle.toUpperCase(), 40, 74, 24, cfg.look === "tableau" ? "#3ef0a0" : "#ffffff", null, "left", 0.3);
-  if (cfg.look === "tableau") { ctx.fillStyle = "rgba(62,240,160,0.35)"; ctx.fillRect(40, 96, W - 80, 2); }
+  spaced(cfg.sigle.toUpperCase(), 60, H * 0.165, 24, cfg.look === "tableau" ? "#3ef0a0" : "#ffffff", null, "left", 0.3);
+  if (cfg.look === "tableau") { ctx.fillStyle = "rgba(62,240,160,0.35)"; ctx.fillRect(60, H * 0.165 + 22, W - 120, 2); }
   ctx.restore();
 }
 

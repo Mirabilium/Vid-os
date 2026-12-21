@@ -554,7 +554,7 @@ def rotation_pick() -> str:
 
 
 def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet: str | None = None,
-             auto: bool = False) -> Run:
+             auto: bool = False, heure: str | None = None) -> Run:
     from .pipeline import record_publication
     from .publish import publish
     sujet = sujet or (resume.d.get("sujet") if resume else None)
@@ -620,6 +620,14 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             for p, v in run.d["videos"].items():
                 meta = {**v["meta"], "format": "short",
                         "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:5] + CFG["publication"]["hashtags_fixes"]))[:6]}
+                if heure:                                 # créneau auto : en ligne pile à l'heure prévue
+                    import datetime as _dt
+                    try:
+                        t = _dt.datetime.fromisoformat(heure)
+                        if t > _dt.datetime.now(t.tzinfo) + _dt.timedelta(minutes=3):
+                            meta["programmer"] = t.isoformat()
+                    except ValueError:
+                        pass
                 record_publication(v, publish(p, Path(v["path"]), meta, key=v.setdefault("cle_publication", str(uuid.uuid4()))))
                 run.save()
         run.d["status"] = "done"

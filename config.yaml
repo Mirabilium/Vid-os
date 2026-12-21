@@ -108,7 +108,8 @@ foot:
   voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
   # Une idée envoyée au bot (FORMAT sujet / IDEE sujet) est EN PLUS : 6 ce jour-là.
-  creneaux: ["09:47", "12:47", "16:17", "18:47", "21:17"]
+  creneaux: ["14:00", "18:00", "20:00", "22:00", "00:00"]   # heure de MISE EN LIGNE (Paris)
+  avance_min: 40                # la vidéo est fabriquée ~40 min avant puis programmée pile à l'heure
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 
 conversation:
@@ -138,7 +139,7 @@ publication:
   fuseau: Europe/Paris
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).
   # "zernio" = Instagram aussi via Zernio (3e compte = 6 $/mois).
-  instagram_via: meta
+  instagram_via: zernio         # Instagram connecté dans Zernio (meta = API Meta directe, jetons IG_* requis)
   tiktok_confidentialite: PUBLIC_TO_EVERYONE
   heure_long: "18:00"           # vidéo longue programmée au prochain 18h (heure de Paris) ; "" = tout de suite
   # Compte absent (clé ou compte non connecté) : la vidéo validée part en « kit » sur Telegram (vidéo + texte),

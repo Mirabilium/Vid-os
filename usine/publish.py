@@ -69,7 +69,7 @@ def account_id(platform: str) -> str:
 def available(platform: str) -> bool:
     """Le compte est-il prêt à publier ? (sert à choisir entre publication auto et kit manuel)"""
     try:
-        if platform == "instagram" and P.get("instagram_via", "meta") == "meta":
+        if platform == "instagram" and P.get("instagram_via", "meta") == "meta" and secret("IG_ACCESS_TOKEN"):
             return bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID"))
         account_id(platform)
         return True
@@ -251,7 +251,8 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
     last = None
     for attempt in range(retries + 1):
         try:
-            via_meta = platform == "instagram" and P.get("instagram_via", "meta") == "meta"
+            via_meta = (platform == "instagram" and P.get("instagram_via", "meta") == "meta"
+                        and bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")))   # sinon : Zernio
             if via_meta:
                 if not (secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")):
                     raise NotConnected("Instagram non connecté (IG_ACCESS_TOKEN / IG_USER_ID)")

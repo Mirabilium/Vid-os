@@ -134,7 +134,8 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         if STOP_FILE.exists():
             return None
         from usine.foot import rotation_pick, run_foot
-        run_foot(rotation_pick(), False, auto=True)
+        heure = text.split()[1] if len(text.split()) > 1 else None   # heure de mise en ligne (ISO)
+        run_foot(rotation_pick(), False, auto=True, heure=heure)
         return None
     if c in ("STATUS",):
         return cmd_status()
@@ -297,30 +298,37 @@ def poll():
 
 
 def auto_slots():
-    """5 vidéos par jour sans rien envoyer : à chaque passage (~10 min), lance le créneau échu du jour s'il n'a
-    pas encore été lancé. Un créneau raté depuis plus de 2 h est abandonné (pas de rafale après une panne)."""
+    """5 vidéos par jour sans rien envoyer, en ligne PILE aux heures de foot.creneaux (14h, 18h, 20h, 22h, minuit).
+    Le poller (toutes les 10 min) lance la fabrication `avance_min` minutes avant ; la vidéo est ensuite
+    programmée sur les 3 plateformes pour l'heure exacte. Un créneau raté de plus de 2 h est abandonné."""
     from zoneinfo import ZoneInfo
-    slots = CFG.get("foot", {}).get("creneaux") or []
+    fc = CFG.get("foot", {})
+    slots = fc.get("creneaux") or []
     if not slots or STOP_FILE.exists():
         return
-    now = dt.datetime.now(ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris")))
+    tz = ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris"))
+    now = dt.datetime.now(tz)
+    avance = dt.timedelta(minutes=int(fc.get("avance_min", 40)))
     path = DATA / "creneaux.json"
     st = read_json(path, {})
-    day = now.strftime("%Y-%m-%d")
-    if st.get("jour") != day:
-        st = {"jour": day, "faits": []}
-    for hm in slots:
-        h, m = (int(x) for x in hm.split(":"))
-        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
-        if hm in st["faits"] or now < t:
-            continue
-        st["faits"].append(hm)
-        if now - t > dt.timedelta(hours=2):
-            continue
-        ok = dispatch_github("AUTOFOOT", False, raw=True)
-        print(f"créneau {hm} : {'lancé' if ok else 'échec du lancement'}")
-        break                                             # un créneau à la fois
-    write_json(path, st)
+    faits = [k for k in st.get("faits", []) if k >= (now - dt.timedelta(days=3)).strftime("%Y-%m-%d")]
+    for jour in (now.date(), now.date() + dt.timedelta(days=1)):
+        for hm in slots:
+            h, m = (int(x) for x in hm.split(":"))
+            t = dt.datetime(jour.year, jour.month, jour.day, h, m, tzinfo=tz)
+            cle = t.strftime("%Y-%m-%d %H:%M")
+            if cle in faits or now < t - avance:
+                continue
+            if now - t > dt.timedelta(hours=2):
+                faits.append(cle)
+                continue
+            ok = dispatch_github(f"AUTOFOOT {t.isoformat()}", False, raw=True)
+            print(f"créneau {cle} : {'lancé' if ok else 'échec du lancement, nouvel essai au prochain passage'}")
+            if ok:
+                faits.append(cle)
+            write_json(path, {"faits": faits})
+            return                                        # un créneau par passage
+    write_json(path, {"faits": faits})
 
 
 def _watchdog(argv):
