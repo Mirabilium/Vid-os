@@ -133,9 +133,9 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     if c == "AUTOFOOT":   # créneau automatique foot (lancé par le poller) : rotation + apprentissage, publication
         if STOP_FILE.exists():
             return None
-        from usine.foot import rotation_pick, run_foot
+        from usine.foot import run_slot
         heure = text.split()[1] if len(text.split()) > 1 else None   # heure de mise en ligne (ISO)
-        run_foot(rotation_pick(), False, auto=True, heure=heure)
+        run_slot(heure)
         return None
     if c in ("STATUS",):
         return cmd_status()
@@ -299,7 +299,7 @@ def poll():
 
 def auto_slots():
     """5 vidéos par jour sans rien envoyer, en ligne PILE aux heures de foot.creneaux (14h, 18h, 20h, 22h, minuit).
-    Le poller (en pratique toutes les 45-80 min) lance la fabrication `avance_min` minutes avant ; la vidéo est ensuite
+    Le poller (en pratique toutes les 45-140 min) lance la fabrication `avance_min` minutes avant ; la vidéo est ensuite
     programmée sur les 3 plateformes pour l'heure exacte. Un créneau raté de plus de 2 h est abandonné."""
     from zoneinfo import ZoneInfo
     fc = CFG.get("foot", {})
@@ -308,7 +308,7 @@ def auto_slots():
         return
     tz = ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris"))
     now = dt.datetime.now(tz)
-    avance = dt.timedelta(minutes=int(fc.get("avance_min", 150)))
+    avance = dt.timedelta(minutes=int(fc.get("avance_min", 300)))
     path = DATA / "creneaux.json"
     st = read_json(path, {})
     faits = [k for k in st.get("faits", []) if k >= (now - dt.timedelta(days=3)).strftime("%Y-%m-%d")]

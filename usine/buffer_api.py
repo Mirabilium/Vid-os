@@ -31,7 +31,11 @@ class BufferIncertain(BufferError):
 
 
 def _h() -> dict:
-    return {"Authorization": f"Bearer {secret('BUFFER_API_KEY')}"}
+    cle = secret("BUFFER_API_KEY") or ""
+    if not cle.isascii() or any(c.isspace() for c in cle):     # clé masquée « •••• » copiée à la place de la vraie
+        raise BufferError("BUFFER_API_KEY invalide : la clé masquée (••••) a été collée, pas la vraie. "
+                          "Recrée une clé dans Buffer et remplace le secret GitHub")
+    return {"Authorization": f"Bearer {cle}"}
 
 
 def gql(query: str, variables: dict | None = None) -> dict:

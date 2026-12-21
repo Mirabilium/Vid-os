@@ -143,6 +143,18 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
   Jamais « like and subscribe ».
 - 32 à 55 secondes au total (≈ 85 à 140 mots). Pas de remplissage."""
 
+# Mots max par look pour rester sous foot.duree (62 s) : mesuré sur les vidéos réelles, pauses comprises
+# (neon ≈ 1,65 mot/s, pixel ≈ 2,2, tableau ≈ 2,15 à 2,4). Au-delà : -6 en montage, donc jamais publiée.
+MOTS_MAX = {"neon": 95, "pixel": 125, "tableau": 125}
+
+
+def trop_long(keyword: str, script: dict) -> str | None:
+    n, maxi = sum(len(str(p.get("texte") or "").split()) for p in script["plans"]), MOTS_MAX[LOOKS[keyword]]
+    if n <= maxi:
+        return None
+    return (f"TROP LONG : {n} mots, maximum {maxi}. Raccourcis le milieu (garde l'accroche et la chute), "
+            f"vise {maxi - 10} mots au total.")
+
 
 # ------------------------------------------------------------------ éditorial
 def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
@@ -173,6 +185,7 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
 def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     look = LOOKS[keyword]
     fix = f"\nCorrige impérativement :\n{critique}\n" if critique else ""
+    fix += f"\nLONGUEUR : {MOTS_MAX[look]} mots MAXIMUM au total (toutes les phrases additionnées).\n"
     faits = ""
     if keyword == "MOMENT":
         faits = (f"Faits vérifiés (SEULE matière autorisée pour les faits, chiffres et noms) : "
@@ -591,6 +604,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             if len(script["plans"]) < 8:
                 critique = "Il faut 10 à 18 plans, chacun avec sa phrase."
                 continue
+            long = trop_long(keyword, script)
+            if long and r < CFG["qualite"].get("max_corrections", 2):
+                critique = "\n".join(x for x in (critique, long) if x)
+                continue
             ed = judge(keyword, script, facts, run)
             if not ed.get("contenu_interdit") and not (ed.get("affirmations_non_sourcees") and keyword in ("MOMENT", "TACTIQUE")) \
                     and ed.get("accroche", 0) + ed.get("scenario", 0) >= 32:
@@ -640,4 +657,25 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         log.exception("FOOT en échec")
     run.save()
     notify.report(run)
+    return run
+
+
+def run_slot(heure: str | None) -> Run | None:
+    """Créneau automatique : si la vidéo est refusée ou plante AVANT toute publication, on en refait une autre
+    (autre format), sans jamais baisser le seuil de qualité. Dès qu'un envoi a été tenté, on s'arrête (pas de doublon)."""
+    import time
+    from . import llm
+    debut, run, essais = time.time(), None, int(FC.get("essais_creneau", 3))
+    for n in range(1, essais + 1):
+        llm._ko.clear()                                    # un modèle en panne tout à l'heure peut être revenu
+        run = run_foot(rotation_pick(), False, auto=True, heure=heure)
+        envoye = any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values())
+        if envoye or run.d["status"] == "stopped" or run.d.get("step") == "publication":
+            return run
+        if n == essais or time.time() - debut > 55 * 60:   # le garde-fou coupe le run à 95 min
+            break
+        notify.send(f"🔁 Créneau {heure or ''} : vidéo non publiable, j'en refais une autre ({n + 1}/{essais}).")
+        if run.d["status"] == "failed":
+            time.sleep(300)                                # panne passagère (Gemini 503…)
+    notify.send(f"⚠️ Créneau {heure or ''} : aucune vidéo au niveau, rien n'est publié.")
     return run

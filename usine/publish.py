@@ -289,7 +289,7 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
         except (PublishError, buffer_api.BufferError, requests.RequestException, OSError) as e:
             last = str(e)
             log.warning("Publication %s échec %s/%s: %s", platform, attempt + 1, retries + 1, last)
-            if "15 minutes" in last or "verif" in last.lower():
+            if "15 minutes" in last or "verif" in last.lower() or "BUFFER_API_KEY invalide" in last:
                 break                                       # limite de chaîne non vérifiée : réessayer ne sert à rien
             time.sleep(30 * (attempt + 1))
     return {"ok": False, "error": last}
