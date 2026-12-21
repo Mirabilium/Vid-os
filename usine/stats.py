@@ -154,7 +154,8 @@ def _samples() -> list[dict]:
                      + s.get("likes", 0))
             rows.append({"plat": _platform(plat), "format": "long" if plat == "youtube_long" else "short",
                          "theme": theme, "direction": direction, "vues": vu, "engagement": inter / max(vu, 1),
-                         "look": v.get("format_video") or r.get("format_video") or ("conversation" if r.get("conversation") else "studio"),
+                         "look": (r.get("script") or {}).get("look") or v.get("format_video") or r.get("format_video") or ("conversation" if r.get("conversation") else "studio"),
+                         "premiere_phrase": str((((r.get("script") or {}).get("plans") or [{}])[0] or {}).get("texte", ""))[:160],
                          "type_accroche": v.get("type_accroche", ""), "rythme": v.get("rythme"),
                          "sujet": v.get("sujet") or (r.get("concept") or {}).get("titre", ""),
                          "date": r.get("created", "")[:10], "stats": v.get("stats"),
@@ -167,6 +168,10 @@ def _samples() -> list[dict]:
                      "vues": x["vues"], "engagement": 0.0, "look": x.get("look", ""), "type_accroche": x.get("type_accroche", ""),
                      "rythme": None, "sujet": x["titre"], "date": x["date"], "stats": {"vues": x["vues"]},
                      "duree": int(x["duree"] // 15 * 15), "accroche": x.get("accroche", ""), "titre": x["titre"], "qa": None})
+    # une plateforme qui ne montre pas encore nos vidéos (compte neuf à 0 vue) n'apprend rien : on l'ignore
+    for pl in {x["plat"] for x in rows}:
+        if max(x["vues"] for x in rows if x["plat"] == pl) < 20:
+            rows = [x for x in rows if x["plat"] != pl]
     # note relative au compte : log des vues vs médiane de la plateforme, + engagement relatif
     by = defaultdict(list)
     for x in rows:
@@ -270,7 +275,7 @@ def study_winners(force: bool = False) -> str | None:
     rows.sort(key=lambda x: -x["note"])
     q = max(2, len(rows) // 4)
     top, bottom = rows[:q], rows[-q:]
-    keep = ("plat", "theme", "look", "type_accroche", "accroche", "titre", "sujet", "duree", "rythme", "vues", "note")
+    keep = ("plat", "theme", "look", "type_accroche", "premiere_phrase", "accroche", "titre", "sujet", "duree", "rythme", "vues", "note")
     fmt = lambda xs: [{k: x.get(k) for k in keep} for x in xs]   # noqa: E731
     try:
         rec = ask(f"""Tu es l'analyste d'une chaîne de vidéos courtes (YouTube Shorts, TikTok, Reels) et de vidéos longues.

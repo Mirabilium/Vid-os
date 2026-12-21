@@ -109,11 +109,23 @@ def controle_mecanique(texte: str, dossier: dict, autorises: str = "") -> list[s
 
 
 # ------------------------------------------------------------------ 1. sujet et dossier de preuves
+def _vues() -> str:
+    """Ce qui a vraiment marché sur nos comptes + leçons du jour. Jamais bloquant."""
+    try:
+        from .writer import recipe_guide
+        return "\n".join(x for x in (recipe_guide(), foot.lessons()[0]) if x)
+    except Exception as e:
+        log.warning("leçons indisponibles : %s", e)
+        return ""
+
+
 def concepts(run, sujet: str | None) -> list[dict]:
     fam = foot.famille("TACTIQUE") if not sujet else f"SUJET IMPOSÉ PAR LE PATRON : « {sujet} ». Les 5 concepts sont 5 angles de ce sujet."
     d = ask(f"""Tu es rédacteur en chef d'une grande chaîne YouTube d'analyse tactique foot (anglais). Il faut UNE vidéo longue de 10 à 12 minutes
 qu'un fan de 15 ans comprend et qu'un coach respecte. {fam}
 {foot.ANGLES['TACTIQUE']}
+{_vues()}
+{foot.signaux('foot') if not sujet else ''}
 Déjà faits : {json.dumps(recent_titles(), ensure_ascii=False)}
 Un bon sujet : une équipe, un coach ou un joueur que tout le monde connaît, un mystère à résoudre (« pourquoi personne n'y arrivait ? »), un
 mécanisme qu'on peut dessiner en 10 étapes, et beaucoup d'articles Wikipédia détaillés (saison du club, coach, joueurs clés, finale).
@@ -211,7 +223,8 @@ def ecrire(k: int, P: dict, c: dict, D: dict, run, avant: str, critique: str | N
     consigne = ""
     if intro:
         consigne = ("INTRODUCTION : la 1re phrase (≤ 12 mots) ouvre un mystère ; à 20 secondes le spectateur sait ce qu'il va comprendre et pourquoi c'est "
-                    "incroyable ; donne le nom de la tactique. Avant-dernier plan : demande de s'abonner en UNE phrase naturelle liée au sujet "
+                    "incroyable ; donne le nom de la tactique. Zéro présentation, zéro contexte avant l'action : le 1er plan montre déjà le "
+                    "moment où l'adversaire est piégé, puis on remonte. Promets une réponse précise qui n'arrive qu'à la fin. Avant-dernier plan : demande de s'abonner en UNE phrase naturelle liée au sujet "
                     "(« If you want to see the game like a coach, subscribe. ») avec \"cta\":true sur ce plan.")
     if fin:
         consigne = ("CONCLUSION : la réponse complète en 3 idées (plan \"liste\"), une phrase qui reste en tête, UNE phrase pour s'abonner "
@@ -223,6 +236,7 @@ FAITS PROUVÉS utilisables ici (les seuls) :
 {_liste(dedans)}
 Composition et positions de départ : {json.dumps(P.get('composition', {}), ensure_ascii=False)}
 {consigne}
+{_vues() if intro else ''}
 {_regles()}
 {foot.SCHEMA['tableau']}
 Le 1er plan du chapitre place TOUS les pions (22 si possible), mêmes identifiants que la composition. Vidéo horizontale.
