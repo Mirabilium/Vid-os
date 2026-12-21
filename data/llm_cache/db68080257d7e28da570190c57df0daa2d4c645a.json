@@ -1,0 +1,350 @@
+{
+  "titre": "The 1999 Corner Trap",
+  "accroche": {
+    "petit": "Injury time",
+    "grand": "How the final turned"
+  },
+  "plans": [
+    {
+      "texte": "You are leading the Champions League final in injury time, and you take off your best target man.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "p1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "p2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "p3",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "p4",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "p5",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "p6",
+          "equipe": "B",
+          "n": 4,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "p7",
+          "equipe": "B",
+          "n": 5,
+          "x": 48,
+          "y": 30
+        }
+      ],
+      "ballon": [
+        34,
+        60
+      ],
+      "focus": "p4",
+      "titre": "THE SUBSTITUTION",
+      "camera": {
+        "x": 34,
+        "y": 60,
+        "zoom": 1.5
+      }
+    },
+    {
+      "texte": "Twenty-six May nineteen ninety-nine at Camp Nou in Barcelona.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "CAMP NOU",
+      "etiquettes": [
+        {
+          "texte": "1999 FINAL",
+          "sur": [
+            34,
+            50
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.2
+      }
+    },
+    {
+      "texte": "Mario Basler scored an early goal for Bayern Munich to give them the lead.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p6",
+          "a": [
+            34,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p6",
+          "a": [
+            34,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "titre": "EARLY GOAL",
+      "ballon": [
+        34,
+        5
+      ],
+      "camera": {
+        "x": 34,
+        "y": 30,
+        "zoom": 1.3
+      }
+    },
+    {
+      "texte": "Both teams entered the final chasing a historic treble.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "THE TREBLE",
+      "stats": [
+        {
+          "label": "Stakes",
+          "valeur": "Treble",
+          "unite": ""
+        }
+      ],
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.1
+      }
+    },
+    {
+      "texte": "But here is the thing. Three minutes changed everything.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "THREE MINUTES",
+      "effet": "impact",
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.3
+      }
+    },
+    {
+      "texte": "Teddy Sheringham scored an equalising goal during injury time.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p4",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p4",
+          "a": [
+            34,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "titre": "SHERINGHAM",
+      "ballon": [
+        34,
+        5
+      ],
+      "camera": {
+        "x": 34,
+        "y": 20,
+        "zoom": 1.6
+      }
+    },
+    {
+      "texte": "Then Ole Gunnar Solskjær scored the winning goal during injury time.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p3",
+          "a": [
+            34,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p3",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "titre": "SOLSKJÆR",
+      "ballon": [
+        34,
+        4
+      ],
+      "camera": {
+        "x": 34,
+        "y": 20,
+        "zoom": 1.6
+      }
+    },
+    {
+      "texte": "Manchester United defeated Bayern Munich two to one.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "2 - 1",
+      "stats": [
+        {
+          "label": "Score",
+          "valeur": "2-1",
+          "unite": "FT"
+        }
+      ],
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.2
+      }
+    },
+    {
+      "texte": "They secured their first European Cup title since nineteen sixty-eight.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "EUROPEAN CROWN",
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.1
+      }
+    },
+    {
+      "texte": "Referee Pierluigi Collina described the crowd noise as a lion's roar.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "LION'S ROAR",
+      "etiquettes": [
+        {
+          "texte": "COLLINA",
+          "sur": [
+            34,
+            50
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.2
+      }
+    },
+    {
+      "texte": "Could you survive the ultimate three-minute collapse?",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "titre": "SURVIVE?",
+      "ballon": [
+        34,
+        50
+      ],
+      "camera": {
+        "x": 34,
+        "y": 50,
+        "zoom": 1.3
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "How Manchester United Stole the 1999 Final in Three Minutes",
+    "description": "Relive the dramatic 1999 Champions League final where Manchester United scored two injury-time goals against Bayern Munich to complete the treble.",
+    "hashtags": [
+      "#ChampionsLeague",
+      "#ManUtd",
+      "#BayernMunich",
+      "#FootballHistory"
+    ]
+  },
+  "tiktok": {
+    "description": "The wildest three minutes in Champions League history. Manchester United vs Bayern Munich 1999.",
+    "hashtags": [
+      "#football",
+      "#UCL",
+      "#manchesterunited",
+      "#bayernmunich"
+    ]
+  },
+  "instagram": {
+    "description": "When Manchester United stunned Bayern Munich in injury time to win the 1999 Champions League final.",
+    "hashtags": [
+      "#soccer",
+      "#championsleague",
+      "#history",
+      "#mufc"
+    ]
+  }
+}
