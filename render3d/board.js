@@ -1,5 +1,5 @@
 // LE PLATEAU MIRABILIUM : direction artistique des analyses (foot et basket), chargée après foot.js.
-// Idée : un vrai jeu de plateau posé sur une table bleu nuit. Terrain en perspective, pions de dame épais aux couleurs des
+// Idée : un vrai jeu de plateau posé sur une table bleu nuit. Terrain vu strictement du dessus, pions de dame épais aux couleurs des
 // équipes, bandeau crème, accents corail et or. Trois zones qui ne se touchent jamais : bandeau (titre), plateau, sous-titres.
 // 9:16 : on attaque vers le haut. 16:9 (vidéos longues) : on attaque vers la droite.
 "use strict";
@@ -7,8 +7,7 @@ const INK = "#12172b", CREAM = "#f7f0e1", CORAL = "#ff5a3c", GOLD = "#ffc531";
 const LAND = () => W > H;
 const MINI = () => plans.length === 1 && plans[0].type === "miniature";
 const FEN = () => MINI() ? { x0: 110, x1: W - 110, y0: H * 0.5, y1: H * 0.9 } : LAND() ? { x0: 90, x1: W - 90, y0: H * 0.215, y1: H * 0.93 } : { x0: 78, x1: W - 78, y0: H * 0.272, y1: H * 0.672 };
-const TILT = () => LAND() ? 0.70 : 0.76;
-const PERS = () => (BASKET ? 0.0052 : 0.0036);
+const TILT = () => 1, PERS = () => 0;              // vue du dessus, demandée par Phileas : aucune perspective
 const uv = (x, y) => LAND() ? [PL - y, x] : [x, y];
 
 // ------------------------------------------------------------------ couleurs
@@ -38,16 +37,17 @@ function tient(cm, pts) {
   return pts.every(([x, y]) => { const q = proj(cm, x, y); return q[0] > f.x0 && q[0] < f.x1 && q[1] > f.y0 && q[1] < f.y1; });
 }
 function cadrer(pts, prev, large) {
+  const LY = BASKET ? 47 : PL; pts = pts.map(([x, y]) => [clamp(x, -1, PW + 1), clamp(y, -1, LY + 1)]);   // rien à montrer hors du terrain
   const f = FEN(), P = pts.map(([x, y]) => uv(x, y));
   const u0 = Math.min(...P.map((p) => p[0])), u1 = Math.max(...P.map((p) => p[0])), v0 = Math.min(...P.map((p) => p[1])), v1 = Math.max(...P.map((p) => p[1]));
-  const smax = BASKET ? (LAND() ? 27 : 21) : (LAND() ? 27 : 25), smin = BASKET ? 13 : (LAND() ? 9 : 7);
+  const smax = BASKET ? (LAND() ? 24 : 21) : (LAND() ? 24 : 24), smin = BASKET ? 13 : (LAND() ? 9 : 7);
   const cm = { u: (u0 + u1) / 2, v: (v0 + v1) / 2, s: smax };
   const recentrer = () => {                           // le plateau remplit l'écran : pas de grand vide de table sur un côté
     const L = LAND() ? PL : PW, demi = W / 2 / cm.s; cm.u = demi * 2 >= L ? L / 2 : clamp((u0 + u1) / 2, demi - 5, L - demi + 5);
     if (LAND()) { const dv = (f.y1 - f.y0) / 2 / (cm.s * TILT()); cm.v = dv * 2 >= PW ? PW / 2 : clamp((v0 + v1) / 2, dv - 4, PW - dv + 4); }
   };
   recentrer(); while (cm.s > smin && !tient(cm, pts)) { cm.s *= 0.97; recentrer(); }
-  if (prev && !large && tient(prev, pts) && cm.s < prev.s * 1.35) return { ...prev };   // déjà bien cadré : la caméra ne bouge pas
+  if (prev && !large && tient(prev, pts) && cm.s < prev.s * 1.15) return { ...prev };   // déjà bien cadré : la caméra ne bouge pas
   return cm;
 }
 prepTableau = function () {
@@ -136,20 +136,20 @@ function plateau(cm) {
       const Y = (y) => t ? PL - y : y;
       trait(cm, [[13.84, Y(0)], [13.84, Y(16.5)], [54.16, Y(16.5)], [54.16, Y(0)]], w); trait(cm, [[24.84, Y(0)], [24.84, Y(5.5)], [43.16, Y(5.5)], [43.16, Y(0)]], w);
       trait(cm, arc(34, 11, 9.15, 0.6435, Math.PI - 0.6435).map(([x, y]) => [x, Y(y)]), w);
-      // but en relief
-      const p = [proj(cm, 30.34, Y(0)), proj(cm, 30.34, Y(0), 2.3), proj(cm, 37.66, Y(0), 2.3), proj(cm, 37.66, Y(0))];
-      ctx.save(); ctx.fillStyle = "rgba(247,240,225,0.28)"; ctx.lineWidth = 0.42 * cm.s; ctx.beginPath(); p.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.fill(); ctx.stroke(); ctx.restore();
+      // but vu du dessus : cadre et filet derrière la ligne
+      const d = t ? 1 : -1, y0 = Y(0); ctx.save(); poly(cm, [[30.34, y0], [30.34, y0 + 2.2 * d], [37.66, y0 + 2.2 * d], [37.66, y0]], false); ctx.fillStyle = "rgba(18,23,43,0.35)"; ctx.fill();
+      ctx.lineWidth = 0.4 * cm.s; ctx.strokeStyle = INK; ctx.stroke(); ctx.restore();
     }
   }
   ctx.restore();
 }
 function rayon(cm) { return (BASKET ? clamp(cm.s * 1.5, 26, 40) : clamp(cm.s * 1.75, 24, 40)) * (LAND() ? 0.92 : 1) * (cfg._grand || 1); }
 function pion(cm, x, y, e, actif, foc, t) {
-  const [sx, sy, d] = proj(cm, x, y), r = rayon(cm) * clamp(d, 0.8, 1.25), k = 0.8, ep = r * 0.42, c = CT[e.eq] || CT.A;
+  const [sx, sy, d] = proj(cm, x, y), r = rayon(cm) * clamp(d, 0.8, 1.25), k = 1, ep = 0, c = CT[e.eq] || CT.A;
   ctx.save(); ctx.globalAlpha = actif ? 1 : 0.8;
-  ctx.fillStyle = "rgba(10,14,30,0.42)"; ctx.beginPath(); ctx.ellipse(sx + r * 0.16, sy + r * 0.2, r * 1.1, r * 0.86, 0, 0, 7); ctx.fill();
-  if (foc) { const q = 1.5 + 0.1 * Math.sin(t * 5); ctx.strokeStyle = GOLD; ctx.lineWidth = r * 0.16; ctx.beginPath(); ctx.ellipse(sx, sy, r * q, r * q * k, 0, 0, 7); ctx.stroke(); }
-  ctx.fillStyle = css(ton(c, -0.42)); ctx.beginPath(); ctx.ellipse(sx, sy, r, r * k, 0, 0, Math.PI); ctx.lineTo(sx - r, sy - ep); ctx.lineTo(sx + r, sy - ep); ctx.closePath(); ctx.fill(); ctx.fillRect(sx - r, sy - ep, 2 * r, ep);
+  ctx.fillStyle = "rgba(10,14,30,0.42)"; ctx.beginPath(); ctx.arc(sx + r * 0.13, sy + r * 0.2, r * 1.1, 0, 7); ctx.fill();
+  if (foc) { const q = 1.5 + 0.1 * Math.sin(t * 5); ctx.strokeStyle = GOLD; ctx.lineWidth = r * 0.16; ctx.beginPath(); ctx.arc(sx, sy, r * q, 0, 7); ctx.stroke(); }
+  ctx.fillStyle = css(ton(c, -0.42)); ctx.beginPath(); ctx.arc(sx, sy, r * 1.07, 0, 7); ctx.fill();      // tranche du pion vue du dessus
   const Y = sy - ep;
   ctx.fillStyle = css(c); ctx.beginPath(); ctx.ellipse(sx, Y, r, r * k, 0, 0, 7); ctx.fill();
   ctx.lineWidth = r * 0.07; ctx.strokeStyle = css(ton(c, lum(c) > 140 ? -0.28 : 0.35)); ctx.beginPath(); ctx.ellipse(sx, Y, r * 0.78, r * 0.78 * k, 0, 0, 7); ctx.stroke();
@@ -182,8 +182,8 @@ function fleche(cm, a, b, k, style) {
   ctx.restore();
 }
 function balle(cm, x, y, h) {
-  const [gx, gy, d] = proj(cm, x, y), r = rayon(cm) * 0.44 * d; const by = gy - r * 0.8 - h * cm.s * d;
-  ctx.save(); ctx.fillStyle = "rgba(10,14,30,0.45)"; ctx.beginPath(); ctx.ellipse(gx, gy, r * 1.05, r * 0.7, 0, 0, 7); ctx.fill();
+  const [gx, gy, d] = proj(cm, x, y), r = rayon(cm) * 0.44 * d; const by = gy - h * cm.s * 0.35;
+  ctx.save(); ctx.fillStyle = "rgba(10,14,30,0.45)"; ctx.beginPath(); ctx.arc(gx + r * 0.15 + h * cm.s * 0.2, gy + r * 0.2 + h * cm.s * 0.3, r, 0, 7); ctx.fill();
   const g = ctx.createRadialGradient(gx - r * 0.35, by - r * 0.4, r * 0.1, gx, by, r); if (BASKET) { g.addColorStop(0, "#ffb066"); g.addColorStop(1, "#e2661a"); } else { g.addColorStop(0, "#ffffff"); g.addColorStop(1, "#d5dae6"); }
   ctx.fillStyle = g; ctx.strokeStyle = INK; ctx.lineWidth = Math.max(2.5, r * 0.16); ctx.beginPath(); ctx.arc(gx, by, r, 0, 7); ctx.fill(); ctx.stroke();
   if (BASKET) { ctx.lineWidth = r * 0.12; ctx.beginPath(); ctx.moveTo(gx - r, by); ctx.lineTo(gx + r, by); ctx.moveTo(gx, by - r); ctx.lineTo(gx, by + r); ctx.stroke(); }
@@ -228,7 +228,7 @@ drawTerrain = function (p, u, d, t) {
   const sz = Math.round(clamp(rayon(cm) * 0.74, LAND() ? 22 : 25, 40)), mis = [];
   for (const [id, x, y, r] of poses.filter((q) => p._end[q[0]].nom).sort((a1, b1) => p._act.has(b1[0]) - p._act.has(a1[0]))) {
     const e = p._end[id], act = p._act.has(id); if (e.eq === "B" && !act) continue;    // noms adverses seulement s'ils jouent un rôle dans le plan
-    ctx.font = `800 ${sz}px InterX`; const w = ctx.measureText(e.nom).width / 2 + sz * 0.5, yy = e.eq === "B" ? y - r * 1.75 : y + r * 0.95 + sz * 0.5;
+    ctx.font = `800 ${sz}px InterX`; const w = ctx.measureText(e.nom).width / 2 + sz * 0.5, yy = e.eq === "B" ? y - r * 1.1 - sz * 0.75 : y + r * 1.1 + sz * 0.7;
     if (mis.some((o) => Math.abs(o[0] - x) < o[2] + w && Math.abs(o[1] - yy) < sz * 1.4) && !act) continue;
     mis.push([x, yy, w]); plaque(e.nom, x, yy, sz, act ? CREAM : "rgba(247,240,225,0.75)", INK, act || tous ? 1 : 0.8);
   }
