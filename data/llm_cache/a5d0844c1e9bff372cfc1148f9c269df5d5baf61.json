@@ -1,0 +1,282 @@
+{
+  "titre": "The Arsenal Corner Heist",
+  "accroche": {
+    "petit": "TACTICAL BREAKDOWN",
+    "grand": "THE SIX-YARD WRESTLING RING"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CORNER SETUP",
+      "texte": "Why do six defenders run away from Declan Rice the second Arsenal wins a corner?",
+      "pions": [
+        {
+          "id": "gk_a",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 95,
+          "nom": "David Raya"
+        },
+        {
+          "id": "cb1_a",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 80,
+          "nom": "Saliba"
+        },
+        {
+          "id": "cb2_a",
+          "equipe": "A",
+          "n": 6,
+          "x": 38,
+          "y": 80,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "mid_a",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 15,
+          "nom": "Rice"
+        },
+        {
+          "id": "eng_a",
+          "equipe": "A",
+          "n": 8,
+          "x": 45,
+          "y": 20,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "win_a",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 5,
+          "nom": "Saka"
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 8
+        },
+        {
+          "id": "def1_b",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 15
+        },
+        {
+          "id": "def2_b",
+          "equipe": "B",
+          "n": 4,
+          "x": 38,
+          "y": 15
+        },
+        {
+          "id": "def3_b",
+          "equipe": "B",
+          "n": 5,
+          "x": 25,
+          "y": 18
+        },
+        {
+          "id": "def4_b",
+          "equipe": "B",
+          "n": 3,
+          "x": 43,
+          "y": 18
+        }
+      ],
+      "ballon": [
+        68,
+        0
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE SCREEN",
+      "texte": "Declan Rice plants his feet right in front of the opposing goalkeeper.",
+      "mouvements": [
+        {
+          "id": "mid_a",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "focus": "mid_a",
+      "ballon": [
+        68,
+        0
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "HUMAN BARRICADE",
+      "texte": "He acts as a physical human screen inside the six-yard box.",
+      "zones": [
+        {
+          "x": 28,
+          "y": 5,
+          "w": 12,
+          "h": 12,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "focus": "mid_a",
+      "ballon": [
+        68,
+        0
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE PANIC",
+      "texte": "The defenders struggle to push past the blockade to reach the ball.",
+      "mouvements": [
+        {
+          "id": "def2_b",
+          "a": [
+            38,
+            18
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "def2_b",
+          "a": "mid_a",
+          "style": "adverse"
+        }
+      ],
+      "ballon": [
+        68,
+        0
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE SWINGING DELIVERY",
+      "texte": "As the delivery swings into the crowded area, the marker cannot move forward.",
+      "fleches": [
+        {
+          "de": [
+            68,
+            0
+          ],
+          "a": [
+            34,
+            12
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": [
+        34,
+        12
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE RUN",
+      "texte": "Gabriel times his run from slightly deeper to attack the vacant space.",
+      "mouvements": [
+        {
+          "id": "cb2_a",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb2_a",
+          "a": [
+            34,
+            14
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "cb2_a",
+      "ballon": [
+        34,
+        12
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "texte": "He meets the cross in the air while the goalkeeper is pinned on the line.",
+      "mouvements": [
+        {
+          "id": "cb2_a",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb2_a",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Arsenal Turns Corners Into Wrestling Rings",
+    "description": "A precise tactical breakdown of Mikel Arteta's set-piece routine using Declan Rice as a human screen.",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#DeclanRice",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "How Mikel Arteta turned the six-yard box into a legal wrestling ring. #Arsenal #Tactics #DeclanRice",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "The Arsenal Corner Heist: how Declan Rice blocks the keeper for Gabriel. #Arsenal #Tactics #Football",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#Football"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "titre": "The Arsenal Corner Heist",
+  "accroche": {
+    "petit": "Why do they run?",
+    "grand": "THE CORNER HEIST"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why do six defenders run away from Declan Rice the second Arsenal wins a corner?",
+      "type": "terrain",
+      "titre": "THE SIX-YARD RING",
+      "pions": [
+        {
+          "id": "raya",
+          "nom": "Raya",
+          "equipe": "A",
+          "numero": 22,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "saliba",
+          "nom": "Saliba",
+          "equipe": "A",
+          "numero": 2,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "gabriel",
+          "nom": "Gabriel",
+          "equipe": "A",
+          "numero": 6,
+          "x": 48,
+          "y": 80
+        },
+        {
+          "id": "rice",
+          "nom": "Rice",
+          "equipe": "A",
+          "numero": 41,
+          "x": 34,
+          "y": 7
+        },
+        {
+          "id": "saka",
+          "nom": "Saka",
+          "equipe": "A",
+          "numero": 7,
+          "x": 68,
+          "y": 10
+        },
+        {
+          "id": "odegaard",
+          "nom": "Odegaard",
+          "equipe": "A",
+          "numero": 8,
+          "x": 30,
+          "y": 25
+        },
+        {
+          "id": "gk_b",
+          "nom": "GK",
+          "equipe": "B",
+          "numero": 1,
+          "x": 34,
+          "y": 2
+        },
+        {
+          "id": "d1",
+          "nom": "D",
+          "equipe": "B",
+          "numero": 2,
+          "x": 28,
+          "y": 5
+        },
+        {
+          "id": "d2",
+          "nom": "D",
+          "equipe": "B",
+          "numero": 3,
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "d3",
+          "nom": "D",
+          "equipe": "B",
+          "numero": 4,
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "d4",
+          "nom": "D",
+          "equipe": "B",
+          "numero": 5,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "d5",
+          "nom": "D",
+          "equipe": "B",
+          "numero": 6,
+          "x": 34,
+          "y": 12
+        }
+      ],
+      "ballon": [
+        68,
+        10
+      ]
+    },
+    {
+      "texte": "The taker places the ball, while Arsenal crowds the six-yard box.",
+      "type": "terrain",
+      "titre": "CROWDING THE KEEPER",
+      "mouvements": [
+        {
+          "id": "saliba",
+          "a": [
+            28,
+            8
+          ]
+        },
+        {
+          "id": "gabriel",
+          "a": [
+            40,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Declan Rice plants himself directly in front of the goalkeeper.",
+      "type": "terrain",
+      "titre": "THE HUMAN BARRICADE",
+      "focus": "rice",
+      "fleches": [
+        {
+          "de": "rice",
+          "a": [
+            34,
+            4
+          ],
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "texte": "He acts as a legal human screen, pinning his marker.",
+      "type": "terrain",
+      "titre": "LEGAL CONTACT",
+      "zones": [
+        {
+          "x": 30,
+          "y": 2,
+          "w": 8,
+          "h": 6,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ]
+    },
+    {
+      "texte": "Defenders panic, caught between man-marking and the physical wall.",
+      "type": "terrain",
+      "titre": "THE DEFENSIVE DILEMMA",
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            25,
+            4
+          ]
+        },
+        {
+          "id": "d2",
+          "a": [
+            43,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "As the delivery swings in, the defender cannot advance through Rice.",
+      "type": "terrain",
+      "titre": "LOCKED IN",
+      "ballon": [
+        34,
+        5
+      ],
+      "fleches": [
+        {
+          "de": [
+            68,
+            10
+          ],
+          "a": [
+            34,
+            5
+          ],
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "texte": "Gabriel times his run from deep into the vacant space.",
+      "type": "terrain",
+      "titre": "TIMED ATTACK",
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            34,
+            6
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 5,
+          "w": 8,
+          "h": 5,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "The keeper is pinned, leaving the goal exposed.",
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "focus": "gabriel",
+      "fleches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ]
+    },
+    {
+      "texte": "Can any team survive this wrestling ring?",
+      "type": "terrain",
+      "titre": "UNSTOPPABLE?",
+      "ballon": [
+        34,
+        2
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Arsenal turned corners into a wrestling ring",
+    "description": "A tactical breakdown of Arsenal's set-piece dominance under Mikel Arteta. Watch how Declan Rice creates space for Gabriel.",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#Arteta",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why defenders are terrified of Arsenal's corners. The Declan Rice blockade explained. #Arsenal #Tactics #Football",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The Arsenal Corner Heist: How Arteta uses Rice to clear the path. #Arsenal #PremierLeague #Tactics",
+    "hashtags": [
+      "#Arsenal",
+      "#PremierLeague",
+      "#Tactics"
+    ]
+  }
+}

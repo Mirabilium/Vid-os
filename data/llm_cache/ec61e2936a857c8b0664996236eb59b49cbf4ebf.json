@@ -1,0 +1,294 @@
+{
+  "titre": "The Arsenal Corner Heist",
+  "accroche": {
+    "petit": "Why do defenders run?",
+    "grand": "The Arsenal Corner Heist"
+  },
+  "plans": [
+    {
+      "texte": "Why do six defenders run away from Declan Rice the second Arsenal wins a corner?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "raya",
+          "equipe": "A",
+          "nom": "Raya",
+          "numero": 22,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "saliba",
+          "equipe": "A",
+          "nom": "Saliba",
+          "numero": 2,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "gabriel",
+          "equipe": "A",
+          "nom": "Gabriel",
+          "numero": 6,
+          "x": 48,
+          "y": 80
+        },
+        {
+          "id": "rice",
+          "equipe": "A",
+          "nom": "Rice",
+          "numero": 41,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "odegaard",
+          "equipe": "A",
+          "nom": "Ødegaard",
+          "numero": 8,
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "saka",
+          "equipe": "A",
+          "nom": "Saka",
+          "numero": 7,
+          "x": 43,
+          "y": 15
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "nom": "GK",
+          "numero": 1,
+          "x": 34,
+          "y": 2
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Def",
+          "numero": 4,
+          "x": 30,
+          "y": 5
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Def",
+          "numero": 5,
+          "x": 38,
+          "y": 5
+        }
+      ],
+      "titre": "THE HUMAN BARRICADE"
+    },
+    {
+      "texte": "It is not a mistake. It is tactical engineering.",
+      "type": "terrain",
+      "focus": "rice"
+    },
+    {
+      "texte": "Arsenal floods the six-yard box immediately.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            30,
+            8
+          ]
+        },
+        {
+          "id": "odegaard",
+          "a": [
+            38,
+            8
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 0,
+          "w": 28,
+          "h": 6,
+          "couleur": "rouge",
+          "label": "HOT ZONE"
+        }
+      ]
+    },
+    {
+      "texte": "Declan Rice plants his feet right in front of the keeper.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "rice",
+          "a": [
+            34,
+            3
+          ]
+        }
+      ],
+      "focus": "rice"
+    },
+    {
+      "texte": "He becomes a stationary human screen.",
+      "type": "terrain",
+      "liens": [
+        [
+          "rice",
+          "gk_b"
+        ]
+      ]
+    },
+    {
+      "texte": "The defenders are now caught in a dilemma.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            28,
+            7
+          ]
+        },
+        {
+          "id": "d2",
+          "a": [
+            40,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "They cannot man-mark because Rice is physically blocking their path.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "d1",
+          "a": "rice",
+          "style": "adverse"
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing: the chaos is just a distraction.",
+      "type": "terrain",
+      "focus": "gabriel"
+    },
+    {
+      "texte": "Gabriel waits for the perfect delivery.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "As the ball swings in, the defenders are pinned.",
+      "type": "terrain",
+      "ballon": [
+        34,
+        8
+      ],
+      "fleches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            6
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "They cannot move forward to challenge the cross.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 25,
+          "y": 3,
+          "w": 18,
+          "h": 5,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Gabriel attacks the vacant space.",
+      "type": "terrain",
+      "ballon": "gabriel"
+    },
+    {
+      "texte": "The header finds the net.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            0
+          ],
+          "style": "tir"
+        }
+      ]
+    },
+    {
+      "texte": "Is this the smartest set-piece routine in the league?",
+      "type": "liste",
+      "items": [
+        "Pin the keeper.",
+        "Create the gap.",
+        "Head it home."
+      ]
+    }
+  ],
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "youtube": {
+    "titre": "How Arsenal turned the six-yard box into a wrestling ring",
+    "description": "Tactical breakdown of Arsenal's set-piece dominance under Mikel Arteta. See how Declan Rice creates space for Gabriel Magalhães.",
+    "hashtags": [
+      "#Arsenal",
+      "#Arteta",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why defenders can't stop Arsenal's corner routine. #Arsenal #Tactics #Football",
+    "hashtags": [
+      "#Arsenal",
+      "#Rice",
+      "#Gabriel",
+      "#Tactics"
+    ]
+  },
+  "instagram": {
+    "description": "The tactical genius behind Arsenal's corner routine. #Arsenal #Tactics #Football",
+    "hashtags": [
+      "#Arsenal",
+      "#Rice",
+      "#Gabriel",
+      "#Tactics"
+    ]
+  }
+}
