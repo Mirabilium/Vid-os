@@ -111,8 +111,14 @@ def report(run):
                 continue
             sent.add(v["path"])
             send_video(v["path"], f"TEST {plat} — {v.get('qa', {}).get('score', '?')}/100")
-    for plat, v in manual:                         # kit prêt à poster : vidéo + texte à copier
-        m = v.get("meta", {})
-        send_video(v["path"], f"À poster sur {plat}")
-        send(f"📋 {plat} — à copier\n\n{m.get('titre', '')}\n\n{m.get('description', '')}\n\n"
-             f"{' '.join(m.get('hashtags') or [])}")
+    for plat, v in manual:
+        kit(plat, v)
+
+
+def kit(plat: str, v: dict):
+    """Prêt à poster à la main : la vidéo, puis le texte seul dans un message (appui long = copier)."""
+    m = v.get("meta", {})
+    tiktok = plat == "tiktok"
+    send_video(v["path"], f"À poster sur {plat}" + (". Avant de publier, active l'étiquette « contenu généré par IA »." if tiktok else ""))
+    titre = "" if tiktok else f"{m.get('titre', '')}\n\n"
+    send(f"{titre}{m.get('description', '')}\n\n{' '.join(m.get('hashtags') or [])}")

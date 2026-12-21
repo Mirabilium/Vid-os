@@ -182,6 +182,15 @@ def post_status(pid: str) -> dict:
     return r.json().get("post", {})
 
 
+def annuler(pid: str) -> str | None:
+    """Annule un post programmé chez Zernio. None = annulé, sinon la raison."""
+    try:
+        r = requests.delete(f"{ZERNIO}/posts/{pid}", headers=_zh(), timeout=30)
+    except (requests.RequestException, PublishError) as e:
+        return str(e)[:200]
+    return None if r.status_code in (200, 204) else f"{r.status_code} {r.text[:150]}"
+
+
 def wait_post(pid: str, platform: str, minutes: int) -> dict:
     """Suit un post en cours de traitement (upload YouTube d'une vidéo longue : plusieurs minutes)."""
     end = time.time() + minutes * 60

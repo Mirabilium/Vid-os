@@ -218,6 +218,14 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine.poster import run as poster_run
         poster_run(parts[1] if len(parts) > 1 else None)
         return None
+    if c == "TIKTOKMAIN":                                 # TIKTOKMAIN 2 : les 2 prochaines TikTok arrivent ici, à poster à la main
+        n = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 1
+        if from_poller:
+            ok = dispatch_github(f"TIKTOKMAIN {n}", False, raw=True)
+            return "📱 C'est noté." if ok else "❌ Impossible de lancer le workflow."
+        from usine.demarrage import a_la_main
+        notify.send(a_la_main(n))
+        return None
     if c in ("PUBLIER", "PUBLISH"):                       # poste une vidéo restée en kit manuel / échec
         args = [p.lower() for p in parts[1:]]
         force = any(a in ("force", "forcer") for a in args)

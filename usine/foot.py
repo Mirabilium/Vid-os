@@ -901,6 +901,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             for p, v in run.d["videos"].items():
                 if p == "tiktok" and auto and (d_tt := demarrage.decision(run.d)) != "publier":
                     v["statut"], v["kit_appli"] = demarrage.RETENUE, d_tt == "kit"
+                    demarrage.une_de_moins()
                     run.save()
                     continue
                 meta = {**v["meta"], "format": "short",
