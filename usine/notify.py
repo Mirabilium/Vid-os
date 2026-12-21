@@ -85,6 +85,10 @@ def report(run):
             status = f"programmée ({v.get('programmee_pour', '?')})"
         elif st == "en cours":
             status = "envoyée, en traitement (le lien arrivera ici)"
+        elif st == "retenue TikTok":
+            status = "pas envoyée (démarrage du compte)" + (", prête à poster dans l'appli ci-dessous" if v.get("kit_appli") else "")
+            if v.get("kit_appli"):
+                manual.append((plat, v))
         elif st == "kit manuel":
             status = "compte non connecté → kit à poster ci-dessous"
             manual.append((plat, v))

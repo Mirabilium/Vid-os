@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import lang, notify, scriptlint, soin, sources, studio, terrain, writer
+from . import demarrage, lang, notify, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -74,6 +74,9 @@ Deux familles :
   (les corners d'Arsenal 2025/26), un pressing, une relance, une faiblesse que tout le monde exploite.
 - LÉGENDE RÉCENTE (environ 2008 à 2022, pas plus vieux) : pourquoi le Real 2016-2018 gagnait tout, le Barça de Guardiola,
   le Leicester 2016, le Liverpool 2019, l'Espagne 2008-2012, l'Atlético 2014, le Bayern 2013 ou 2020, Chelsea 2021…
+Tournures qui dépassent 380 000 vues chez d'autres comptes (garde le ressort, jamais le sujet ni le texte) : « la formation la plus
+dangereuse, et presque personne n'ose l'utiliser », « pourquoi c'est si pénible de jouer contre [équipe] », « le poste de [n°]
+expliqué simplement » (toujours à travers un vrai joueur), « comment battre [ce pressing] ».
 Une vidéo = UNE question précise (« Pourquoi personne n'arrivait à presser ce milieu ? ») et sa réponse complète :
 1) le problème posé à l'adversaire, 2) la structure exacte (système, qui joue où, numéros et noms), 3) le déclencheur (quand,
 qui bouge le premier), 4) la réaction en chaîne : quel défenseur doit choisir, quel espace s'ouvre et où, 5) la conclusion :
@@ -896,6 +899,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         if not test and q["decision"] == "publier":
             run.step("publication")
             for p, v in run.d["videos"].items():
+                if p == "tiktok" and auto and (d_tt := demarrage.decision(run.d)) != "publier":
+                    v["statut"], v["kit_appli"] = demarrage.RETENUE, d_tt == "kit"
+                    run.save()
+                    continue
                 meta = {**v["meta"], "format": "short",
                         "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:3]
                                                       + (["#basketball", "#nba"] if sport(keyword) == "basket"

@@ -144,6 +144,8 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
         body["tiktokSettings"] = {"privacy_level": P.get("tiktok_confidentialite", "PUBLIC_TO_EVERYONE"),
                                   "allow_comment": True, "allow_duet": True, "allow_stitch": True,
                                   "video_cover_timestamp_ms": 1200,      # couverture = l'accroche à l'écran
+                                  # voix de synthèse réaliste : TikTok impose l'étiquette « généré par IA »
+                                  "video_made_with_ai": bool(P.get("tiktok_etiquette_ia", True)),
                                   "content_preview_confirmed": True, "express_consent_given": True}
     elif platform == "instagram":
         if meta.get("premier_commentaire"):

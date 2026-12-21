@@ -160,6 +160,13 @@ def _samples() -> list[dict]:
                          "date": r.get("created", "")[:10], "stats": v.get("stats"),
                          "duree": int(v.get("duration", 0) // 15 * 15), "accroche": v.get("accroche", ""),
                          "titre": (v.get("meta") or {}).get("titre", ""), "qa": (v.get("qa") or {}).get("score")})
+    # vidéos postées à la main (hors système) : vues relevées sur la page publique, voir data/externes.json
+    for x in read_json(DATA / "externes.json", []):
+        rows.append({"plat": x["plat"], "format": "short", "theme": x["theme"],
+                     "direction": (THEMES.get(x["theme"]) or {}).get("direction", "documentaire"),
+                     "vues": x["vues"], "engagement": 0.0, "look": x.get("look", ""), "type_accroche": x.get("type_accroche", ""),
+                     "rythme": None, "sujet": x["titre"], "date": x["date"], "stats": {"vues": x["vues"]},
+                     "duree": int(x["duree"] // 15 * 15), "accroche": x.get("accroche", ""), "titre": x["titre"], "qa": None})
     # note relative au compte : log des vues vs médiane de la plateforme, + engagement relatif
     by = defaultdict(list)
     for x in rows:
