@@ -1,0 +1,20 @@
+{
+  "note": 8,
+  "defauts": [
+    {
+      "type": "mineur : texte_coupe",
+      "image": 1,
+      "detail": "The bottom text overlay is slightly too close to the safe zone edge on some mobile devices."
+    },
+    {
+      "type": "action_cachee",
+      "image": 7,
+      "detail": "The 'SPACE' label is small and partially obscured by the player icon, making it hard to read quickly."
+    }
+  ],
+  "conseils": [
+    "Increase the contrast of the tactical labels (like 'SPACE') against the pitch background to ensure they pop instantly.",
+    "Use dynamic camera zooms when the action focuses on the six-yard box to better utilize the vertical screen real estate.",
+    "Ensure the bottom text overlays maintain a consistent vertical margin to avoid visual clutter near the phone's UI elements."
+  ]
+}
