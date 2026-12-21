@@ -221,16 +221,21 @@ BASKET_VISUEL = {
 
 GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 - Anglais oral, phrases de 3 à 12 mots. Une phrase forte par plan. 1 plan = 1 à 2 phrases (1,5 à 4 s).
-- Accroche : la 1re phrase (≤ 10 mots) pose une question, un paradoxe ou une promesse qui oblige à rester.
+- Accroche : la 1re phrase (≤ 9 mots) se comprend SANS contexte et ouvre une question dans la tête (paradoxe, enjeu, défi,
+  chiffre vérifié, erreur que tout le monde fait). Un nom connu ou une situation vécue dès les premiers mots. Jamais « today »,
+  « in this video », « have you ever ». Écris 5 premières phrases de types différents, garde la plus forte.
+- L'accroche à l'écran COMPLÈTE la phrase dite, elle ne la répète pas. Le 1er plan montre une action déjà en cours, pas une mise en place.
+- La promesse de l'accroche est tenue, mais seulement dans le dernier tiers : avant, chaque réponse ouvre une nouvelle question.
 - Relance toutes les 6-8 secondes (« But here's the thing. », un chiffre, un retournement).
 - Chaque plan montre EXACTEMENT ce que dit sa phrase (le spectateur voit l'idée).
-- Fin : une chute qui frappe ou fait rire, puis (sur la dernière phrase seulement) une question qui fait commenter.
-  Jamais « like and subscribe ».
-- 32 à 55 secondes au total (≈ 85 à 140 mots). Pas de remplissage."""
+- Fin : une chute qui frappe ou fait rire, puis une dernière phrase courte qui fait commenter (deux camps honnêtes, réponse en
+  2 mots) ET qui s'enchaîne naturellement avec la 1re phrase quand la vidéo repart en boucle. Rien après. Jamais « like and subscribe ».
+- Une raison de l'envoyer à UN ami précis (le coéquipier qui ne passe jamais, celui qui défend ce joueur, le coach).
+- 28 à 48 secondes au total. Chaque phrase qu'on peut enlever sans perdre le sens est enlevée."""
 
 # Mots max par look pour rester sous foot.duree (62 s) : mesuré sur les vidéos réelles, pauses comprises
 # (neon ≈ 1,65 mot/s, pixel ≈ 2,2, tableau ≈ 2,15 à 2,4). Au-delà : -6 en montage, donc jamais publiée.
-MOTS_MAX = {"neon": 95, "pixel": 125, "tableau": 130}
+MOTS_MAX = {"neon": 80, "pixel": 104, "tableau": 118}   # visé ≈ 48 s : une vidéo courte est plus souvent vue en entier
 
 
 def limite_mots(look: str) -> int:
@@ -247,6 +252,22 @@ def trop_long(keyword: str, script: dict) -> str | None:
 
 # ------------------------------------------------------------------ éditorial
 SOURCES_REQUISES = ("MOMENT", "TACTIQUE", "DEBAT")          # sujets réels : pas d'article Wikipédia = pas de vidéo
+
+
+def signaux(sp: str) -> str:
+    """Ce que les gens cherchent en ce moment (Google Trends US, pages Wikipédia les plus lues). Jamais bloquant."""
+    from . import trends
+    try:
+        d = trends.collect(["google_trends", "wikipedia"])
+        d = {k: d.get(k) for k in ("google_trends", "wikipedia") if d.get(k)}
+        if not d:
+            return ""
+    except Exception as e:
+        log.warning("tendances indisponibles : %s", e)
+        return ""
+    return (f"CE QUE LES GENS CHERCHENT AUJOURD'HUI (tous sujets) : {json.dumps(d, ensure_ascii=False)[:2500]}\n"
+            f"Si un joueur, club ou match de {'basket' if sp == 'basket' else 'football (soccer)'} y figure ET colle au format, donne-lui la priorité. "
+            f"Sinon ignore cette liste. Jamais de drame, de blessure grave, de décès ni de vie privée.")
 
 
 def famille(keyword: str) -> str:
@@ -332,10 +353,12 @@ et reconnaissable. Format du jour : {keyword}.
 {ANGLES[keyword]}{impose}
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
+{signaux(sp) if not sujet else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
 Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
-comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de partager.
+comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de l'envoyer à un ami, un débat possible
+en commentaire. Quand le format le permet, pars d'un joueur, club ou match que le grand public connaît et cherche.
 {"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if base(keyword) in SOURCES_REQUISES else ""}
 JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","premiere_phrase":"1re phrase de la voix",
 "recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10}}]}}"""
@@ -388,7 +411,11 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {schema(keyword)}
 {fix}
 Écris la vidéo complète : 10 à 18 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
-JSON : {{"titre":"titre ≤ 60 car.","accroche":{{"petit":"2-4 mots","grand":"2-4 mots chocs"}},
+LÉGENDES : 1re ligne = les mots que les gens tapent dans la recherche (joueur, équipe, idée), en phrase naturelle. Puis une question.
+TikTok ≤ 150 caractères. Instagram : finit par une invitation naturelle à l'envoyer à quelqu'un. YouTube : titre ≤ 50 caractères, mot-clé
+au début, sans dévoiler la réponse. Hashtags : 3 ou 4, précis (joueur, équipe, sujet), jamais #fyp ni #viral. Rien de trompeur.
+JSON : {{"accroches_testees":["5 premières phrases essayées"],"type_accroche":"question|paradoxe|chiffre|defi|erreur|enjeu",
+"titre":"titre ≤ 60 car.","accroche":{{"petit":"2-4 mots","grand":"2-4 mots chocs"}},
 "plans":[{{"texte":"…","type":"…", "...":"champs du plan"}}],
 "youtube":{{"titre":"…","description":"2 phrases","hashtags":["#…"]}},"tiktok":{{"description":"…","hashtags":["#…"]}},
 "instagram":{{"description":"…","hashtags":["#…"]}}}}"""
@@ -495,7 +522,8 @@ def judge(keyword: str, script: dict, facts: dict, run) -> dict:
 Vidéo : {json.dumps([p['texte'] for p in script['plans']], ensure_ascii=False)}
 Plans (ce qu'on voit) : {json.dumps([{k: v for k, v in p.items() if k != 'texte'} for p in script['plans']], ensure_ascii=False)[:16000]}
 Évalue :
-- accroche (0-20) : la 1re phrase et le visuel d'ouverture obligent-ils à rester ?
+- accroche (0-20) : la 1re phrase et le visuel d'ouverture obligent-ils à rester ? Juge comme un inconnu qui fait défiler son fil sans le son :
+  14 MAXIMUM si elle demande un contexte, si elle pourrait ouvrir n'importe quelle vidéo, si le texte à l'écran répète la voix ou s'il ne se passe rien au 1er plan.
 - scenario (0-20) : clair, ça monte, relances, zéro remplissage, chute réussie, chaque plan montre ce qui est dit.
 - originalite (0-5).
 {regle}
@@ -642,7 +670,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
         run.step("voix")
         voix = FC.get("voix_edge", {}).get(look) or CFG["voix"]["liste"][0]
         voice = narrate(script["narration"], voix, FC.get("debit", {}).get(look, "+4%"), run.dir, tag, consigne=VOIX_BASKET if look == "tableau" and sport(keyword) == "basket" else VOIX[look])
-    total = float(voice["duration"]) + 0.9
+    total = float(voice["duration"]) + 0.45                # fin sèche : la vidéo repart en boucle sans blanc
     words = [dict(w) for w in voice["words"]]
     toks = script["narration"].split()
     if len(toks) == len(words):                      # remet la ponctuation (coupe des sous-titres en fin de phrase)
@@ -667,7 +695,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
            f"[1:a]aresample={SR},apad=pad_dur=1,asplit=2[vo][vs];"
            f"[3:a]aresample={SR},volume={vc['volume_musique_db'] + (2 if look == 'neon' else 0)}dB,atrim=0:{total}[mu0];"
            f"[mu0][vs]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[mu];"
-           f"[vo][2:a][mu]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={total - 0.7}:d=0.7,"
+           f"[vo][2:a][mu]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={total - 0.25}:d=0.25,"
            f"loudnorm=I=-14:TP=-1.5:LRA=11[a]",
            "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast",
            "-crf", str(vc["crf"]), "-r", str(fps), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
@@ -856,20 +884,22 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         src = facts.get("sources") or []
         for p in [p for p in ("youtube", "tiktok", "instagram") if CFG["plateformes"][p].get("actif", True)]:
             pm = script.get(p) or {}
-            desc = (pm.get("description") or "") + ("\n" + lang.t("sources") + " ".join(s["url"] for s in src) if src else "")
+            # liens cliquables seulement sur YouTube : ailleurs ils sont inertes et noient la légende
+            liens = " ".join(s["url"] for s in src) if p == "youtube" else "Wikipedia"
+            desc = (pm.get("description") or "") + ("\n" + lang.t("sources") + liens if src else "")
             meta = {"titre": pm.get("titre") or script.get("titre", ""), "description": desc + "\n" + mention,
                     "hashtags": pm.get("hashtags") or []}
             run.d["videos"][p] = {"path": video["path"], "duration": video["duration"], "qa": q, "decision": q["decision"],
                                   "meta": meta, "accroche": script["accroche"].get("grand", ""), "format": "short",
-                                  "type_accroche": keyword, "sujet": concept["titre"]}
+                                  "type_accroche": script.get("type_accroche") or keyword, "sujet": concept["titre"]}
         run.save()
         if not test and q["decision"] == "publier":
             run.step("publication")
             for p, v in run.d["videos"].items():
                 meta = {**v["meta"], "format": "short",
-                        "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:5] 
+                        "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:3]
                                                       + (["#basketball", "#nba"] if sport(keyword) == "basket"
-                                                         else CFG["publication"]["hashtags_fixes"])))[:7]}
+                                                         else CFG["publication"]["hashtags_fixes"])))[:5]}   # Instagram : 5 maximum
                 if heure:                                 # créneau auto : en ligne pile à l'heure prévue
                     import datetime as _dt
                     try:

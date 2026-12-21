@@ -807,7 +807,7 @@ function drawCartes(p, u, d) {                        // fiches empilées : « F
 }
 function drawAccroche(t) {
   const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return;
-  const k = back(t / 0.3), out = clamp(((a.duree || 2.2) - t) / 0.25, 0, 1);
+  const k = 1 + 0.1 * Math.max(0, 1 - t / 0.3), out = clamp(((a.duree || 2.2) - t) / 0.25, 0, 1);
   ctx.save(); ctx.globalAlpha = out; ctx.textAlign = "center";
   if (cfg.look === "tableau") {
     spaced((a.petit || "").toUpperCase(), W / 2, H * 0.19, 30, "#cfe", null, "center", 0.22);

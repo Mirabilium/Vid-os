@@ -319,12 +319,12 @@ drawCaptions = function (t, p) {
 const _accroche = drawAccroche;
 drawAccroche = function (t) {
   if (cfg.look !== "tableau") return _accroche(t);
-  const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return; const k = back(t / 0.35), y = H * 0.125, w = W - 88;
+  const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return; const k = 1 + 0.07 * Math.max(0, 1 - t / 0.3), y = H * 0.125, w = W - 88;   // lisible dès la 1re image (décision de rester ou non)
   ctx.save(); ctx.translate(W / 2, y); ctx.scale(k, k); ctx.rotate(-0.012); carte(-w / 2, 0, w, 356, CORAL, 34); jeton(-w / 2 + 70, 64, 34);
   ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = CREAM; const p = (a.petit || "").toUpperCase(); ajuste(p, inter, 46, w - 170); ctx.fillText(p, -w / 2 + 122, 66);
   const g = (a.grand || "").toUpperCase(), mots = g.split(" "); let L = [g];
   if (mots.length > 1) { let best = 1e9; for (let i = 1; i < mots.length; i++) { const c = [mots.slice(0, i).join(" "), mots.slice(i).join(" ")], m = Math.max(c[0].length, c[1].length); if (m < best) { best = m; L = c; } } }
-  ctx.textAlign = "center"; ctx.fillStyle = CREAM; const s = Math.min(...L.map((l) => ajuste(l, anton, L.length > 1 ? 122 : 170, w - 80))); ctx.font = anton(s); L.forEach((l, i) => ctx.fillText(l, 0, 224 + (i - (L.length - 1) / 2) * s * 1.02)); ctx.restore();
+  ctx.textAlign = "center"; ctx.fillStyle = CREAM; const s = Math.min(...L.map((l) => ajuste(l, anton, L.length > 1 ? 112 : 170, w - 80))); ctx.font = anton(s); L.forEach((l, i) => ctx.fillText(l, 0, 232 + (i - (L.length - 1) / 2) * s * 1.02)); ctx.restore();
 };
 const _sigle = drawSigle; drawSigle = function () { if (cfg.look !== "tableau") _sigle(); };
 const _texte = drawTexte;

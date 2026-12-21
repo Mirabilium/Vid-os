@@ -143,6 +143,7 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     elif platform == "tiktok":
         body["tiktokSettings"] = {"privacy_level": P.get("tiktok_confidentialite", "PUBLIC_TO_EVERYONE"),
                                   "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                                  "video_cover_timestamp_ms": 1200,      # couverture = l'accroche à l'écran
                                   "content_preview_confirmed": True, "express_consent_given": True}
     elif platform == "instagram":
         if meta.get("premier_commentaire"):

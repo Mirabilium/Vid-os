@@ -17,7 +17,7 @@ from pathlib import Path
 from .core import CFG, DATA, all_runs, log, read_json, write_json
 
 REG, SOIN = DATA / "reglages.json", DATA / "soin.json"
-BORNES = {"neon": (75, 110), "pixel": (100, 140), "tableau": (105, 145)}
+BORNES = {"neon": (62, 90), "pixel": (80, 112), "tableau": (90, 124)}
 GRAVES = ("texte_illisible", "texte_coupe", "action_cachee", "ecran_vide", "image_cassee")
 
 
@@ -70,7 +70,7 @@ def regler(look: str, mots: int, duree: float):
     m.append(round(mots / max(1.0, duree), 3))
     d["debits"][look] = m[-8:]
     if len(m) >= 3:
-        cible = float(CFG["foot"].get("duree", [30, 62])[1]) - 4
+        cible = float(CFG["foot"].get("duree_visee", 48))
         lo, hi = BORNES[look]
         # débit prudent (le plus lent des mesures récentes, hors extrême) : on ne dépasse plus la durée
         neuf = int(max(lo, min(hi, sorted(m[-8:])[1 if len(m) > 4 else 0] * cible)))
