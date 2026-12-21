@@ -1,0 +1,231 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Defensive Block",
+      "couleur": "#333333"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE FALSE NINE MYSTERY",
+      "texte": "How did one simple position change football forever?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 5,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        }
+      ],
+      "ballon": [
+        55,
+        50
+      ]
+    },
+    {
+      "titre": "A NEW ERA",
+      "texte": "Pep Guardiola took over in 2008.",
+      "type": "terrain",
+      "faits": [
+        "F1"
+      ],
+      "focus": "messi"
+    },
+    {
+      "titre": "REBUILDING THE SQUAD",
+      "texte": "He offloaded stars like Ronaldinho and Deco.",
+      "type": "terrain",
+      "faits": [
+        "F3"
+      ],
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "THE POSSESSION GOAL",
+      "texte": "Pep wanted to dominate through constant possession.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "pique",
+          "a": "messi",
+          "style": "passe"
+        }
+      ],
+      "ballon": "messi"
+    },
+    {
+      "titre": "THE DEFENSIVE WALL",
+      "texte": "But compact defensive blocks blocked his path.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 70,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "THE TACTICAL TRAP",
+      "texte": "Look at the center space. It is completely crowded.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "CROWDED"
+        }
+      ]
+    },
+    {
+      "titre": "FORCING A CHANGE",
+      "texte": "Traditional strikers struggled against these tight lines.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "adverse"
+        }
+      ]
+    },
+    {
+      "titre": "THE FALSE NINE SOLUTION",
+      "texte": "Pep needed a way to pull defenders out.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CREATING SPACE",
+      "texte": "If the defender follows, a gap opens behind.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 35,
+          "w": 10,
+          "h": 10,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ]
+    },
+    {
+      "titre": "SUBSCRIBE",
+      "texte": "If you want to see the game like a coach, subscribe.",
+      "type": "terrain",
+      "cta": true
+    }
+  ]
+}

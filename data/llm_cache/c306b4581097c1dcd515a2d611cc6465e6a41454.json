@@ -1,0 +1,404 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "Drifting Inside",
+      "texte": "Watch Isco leave the left flank completely open.",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "n": 19,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            50,
+            55
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 15,
+          "y": 70,
+          "w": 25,
+          "h": 25,
+          "couleur": "vert",
+          "label": "EMPTY FLANK"
+        }
+      ],
+      "focus": "am",
+      "ballon": "cm2",
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "Moving Inward",
+      "texte": "You observe him moving inward between the lines.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            60,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 45,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "BETWEEN LINES"
+        }
+      ],
+      "focus": "am",
+      "ballon": "cm2",
+      "faits": [
+        "F18",
+        "F23"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "Dragging Markers",
+      "texte": "He starts dragging markers out of their defensive position.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "a": [
+            62,
+            53
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm2",
+          "a": "am",
+          "style": "adverse"
+        }
+      ],
+      "focus": "jdm2",
+      "ballon": "cm2",
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "Spatial Confusion",
+      "texte": "This movement creates instant spatial confusion.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "jcb2",
+          "a": [
+            78,
+            58
+          ]
+        },
+        {
+          "id": "jdm1",
+          "a": [
+            62,
+            43
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 62,
+          "y": 38,
+          "w": 15,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "focus": "jcb2",
+      "ballon": "cm2",
+      "faits": [
+        "F23"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "Creative Role",
+      "texte": "Isco played a significant creative role from this zone.",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "focus": "am",
+      "ballon": "am",
+      "faits": [
+        "F10",
+        "F23"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "Next Step",
+      "texte": "Now look at the numerical advantage taking shape.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            40,
+            75
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lb",
+          "a": [
+            40,
+            75
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 70,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "OVERLOAD"
+        }
+      ],
+      "focus": "lb",
+      "ballon": "am",
+      "faits": [
+        "F10"
+      ]
+    }
+  ]
+}

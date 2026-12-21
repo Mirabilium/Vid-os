@@ -1,0 +1,311 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "MAN-MARKING THE DIAMOND",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Cuadrado",
+          "equipe": "B",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "equipe": "B",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "equipe": "B",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Watch the rival midfielder track Isco closely. This man-marking clogs the central zone.",
+      "fleches": [
+        {
+          "de": "jdm2",
+          "a": "am",
+          "style": "danger"
+        }
+      ],
+      "focus": "am"
+    },
+    {
+      "titre": "HALF-TIME ADJUSTMENT",
+      "type": "terrain",
+      "texte": "At half-time, Zidane demands a higher defensive line. This pushes the team forward.",
+      "faits": [
+        "F32"
+      ],
+      "mouvements": [
+        {
+          "id": "rb",
+          "a": [
+            35,
+            20
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            35,
+            80
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            30,
+            40
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            30,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "SQUEEZING THE PITCH",
+      "type": "terrain",
+      "texte": "The full-backs squeeze higher. This compresses space for the opponent.",
+      "zones": [
+        {
+          "x": 40,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "COMPRESSION"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "jrb",
+          "a": [
+            70,
+            20
+          ]
+        },
+        {
+          "id": "jlb",
+          "a": [
+            70,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "ISCO FINDS FREEDOM",
+      "type": "terrain",
+      "texte": "Now, Isco drifts into the half-spaces. He escapes his marker’s reach.",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            65,
+            35
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "titre": "TACTICAL FLEXIBILITY",
+      "type": "terrain",
+      "texte": "Zidane uses formation flexibility to confuse their defensive shape.",
+      "faits": [
+        "F16"
+      ],
+      "liens": [
+        [
+          "am",
+          "rw",
+          "lw"
+        ]
+      ]
+    },
+    {
+      "titre": "REFRESHING THE ATTACK",
+      "type": "terrain",
+      "texte": "Substitutes enter to maintain high intensity. They overturn tactical deficits effectively.",
+      "faits": [
+        "F17"
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "vert",
+          "label": "FRESH LEGS"
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Push the line higher.",
+        "Compress the central space.",
+        "Use fresh legs.",
+        "Exploit the vacancy."
+      ]
+    }
+  ]
+}

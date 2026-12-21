@@ -1,0 +1,239 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE FALSE NINE",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 22,
+          "y": 25
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 46,
+          "y": 25
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 15,
+          "y": 70
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 53,
+          "y": 70
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 25,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 43,
+          "y": 80
+        }
+      ],
+      "texte": "Watch Messi start in the center. He is the key structure.",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 22,
+          "y": 25
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 46,
+          "y": 25
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 15,
+          "y": 70
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 53,
+          "y": 70
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 25,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 43,
+          "y": 80
+        }
+      ],
+      "titre": "THE DILEMMA",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            34,
+            65
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            25,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "danger"
+        }
+      ],
+      "texte": "Guardiola moved Messi into a false nine role. This is a striker who drops deep.",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE CHOICE",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            25,
+            55
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 75,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Now look at the defenders. They must choose.",
+      "ballon": "messi"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GAP",
+      "mouvements": [
+        {
+          "id": "pedro",
+          "a": [
+            15,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pedro",
+          "a": [
+            15,
+            80
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "If the center back follows Messi, he leaves space. Pedro exploits this gap.",
+      "ballon": "messi"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Messi occupies the center.",
+        "Defenders must decide.",
+        "Space opens behind."
+      ]
+    }
+  ]
+}

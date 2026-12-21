@@ -1,0 +1,171 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE FALSE NINE ARCHITECT",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 22,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 22,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "texte": "Who is the key to this structure? Watch Messi, our false nine, a striker who drops into midfield."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "danger"
+        }
+      ],
+      "texte": "Messi drifts away from the defensive line. Now look at the opponent's centre-back."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 25,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "If the centre-back follows him, he leaves his position. This creates a dangerous gap behind him."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "pedro",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pedro",
+          "a": [
+            75,
+            20
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Pedro now exploits that open space. He runs into the void left by the defender."
+    },
+    {
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "pedro",
+          "style": "passe"
+        }
+      ],
+      "texte": "Messi provides the pass. Guardiola uses this movement to manipulate the entire defensive block."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Messi drops deep.",
+        "Defender must choose.",
+        "Space opens behind.",
+        "Winger exploits gap."
+      ]
+    }
+  ]
+}

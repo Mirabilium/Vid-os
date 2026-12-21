@@ -1,0 +1,456 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "nom_court": "Real",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Low block",
+      "nom_court": "Def",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING CHANNELS",
+      "faits": [
+        "F8"
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 40,
+          "y": 18
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 60,
+          "y": 18
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 50,
+          "y": 35
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "n": 8,
+          "poste": "RCM",
+          "x": 35,
+          "y": 45
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "n": 10,
+          "poste": "LCM",
+          "x": 65,
+          "y": 45
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 30,
+          "y": 75
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 70,
+          "y": 75
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 40,
+          "y": 82
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 60,
+          "y": 82
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 40,
+          "y": 65
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 30,
+          "y": 55
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 70,
+          "y": 55
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "am",
+      "liens": [],
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE HESITATION",
+      "faits": [
+        "F8"
+      ],
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            68
+          ]
+        },
+        {
+          "id": "jdm1",
+          "a": [
+            45,
+            62
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jdm1",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 65,
+          "w": 20,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "hesitation",
+          "sur": "jdm1"
+        }
+      ],
+      "ballon": "am",
+      "liens": [],
+      "focus": "jdm1"
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING SPACE",
+      "faits": [
+        "F8"
+      ],
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            40,
+            75
+          ]
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "a": [
+            42,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            40,
+            75
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 70,
+          "w": 18,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "attack space",
+          "sur": "rw"
+        }
+      ],
+      "ballon": "am",
+      "liens": [],
+      "focus": "rw"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE KILLER PASS",
+      "faits": [
+        "F8"
+      ],
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "nom": "Isco",
+          "a": [
+            50,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "nom": "Isco",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "inside channel",
+          "sur": "rw"
+        }
+      ],
+      "ballon": "rw",
+      "liens": [
+        [
+          "am",
+          "rw",
+          "passe"
+        ]
+      ],
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "OPENING GOAL",
+      "faits": [
+        "F26"
+      ],
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            45,
+            82
+          ]
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "a": [
+            48,
+            92
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            48,
+            94
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "minute 20",
+          "sur": "rw"
+        }
+      ],
+      "ballon": [
+        48,
+        94
+      ],
+      "liens": [],
+      "focus": "rw"
+    },
+    {
+      "type": "terrain",
+      "titre": "CLOSE RANGE FINISH",
+      "faits": [
+        "F29"
+      ],
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            50,
+            88
+          ]
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "a": [
+            52,
+            92
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "nom": "Ronaldo",
+          "a": [
+            50,
+            93
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "second goal",
+          "sur": "rw"
+        }
+      ],
+      "ballon": [
+        50,
+        93
+      ],
+      "liens": [],
+      "focus": "rw"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Overload the center.",
+        "Defenders hesitate.",
+        "Attack inside channels."
+      ]
+    }
+  ]
+}

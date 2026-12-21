@@ -1,0 +1,267 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ASYMMETRICAL DIAMOND",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "equipe": "B",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "equipe": "B",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "equipe": "B",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "equipe": "B",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch the asymmetrical diamond shape. Isco drifts wide to create overload, a numerical advantage. This leaves the left flank vacant."
+    },
+    {
+      "type": "terrain",
+      "titre": "MARCELO PUSHES HIGH",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            60,
+            80
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Marcelo pushes high to provide width. He occupies the final third offensively. His defensive zone remains empty."
+    },
+    {
+      "type": "terrain",
+      "titre": "TRANSITION VULNERABILITY",
+      "fleches": [
+        {
+          "de": "jcu",
+          "a": [
+            20,
+            20
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "If possession is lost, the threat is immediate. The opponent targets this vast open space. Marcelo is too far to recover."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE COVERAGE DILEMMA",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            75
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": [
+            20,
+            80
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Casemiro must shift left to cover the hole. This moves the defensive block away from center."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL EXPOSURE",
+      "zones": [
+        {
+          "x": 35,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "texte": "The center is now vulnerable to quick vertical passes. Midfield rotation leaves the back line isolated."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE INHERENT FLAW",
+      "texte": "Zidane accepts this risk. The system relies on intense defensive work rate. Without it, the structure collapses."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Diamond creates numerical superiority.",
+        "Left side requires extreme recovery.",
+        "Midfield block risks central gaps.",
+        "Success demands total defensive commitment."
+      ]
+    }
+  ]
+}

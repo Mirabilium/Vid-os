@@ -1,0 +1,583 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL ADVANTAGE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Modric",
+          "n": 10,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "cm1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "DIAMOND"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "sliding inside",
+          "sur": "am"
+        }
+      ],
+      "ballon": "am",
+      "liens": [
+        [
+          "dm",
+          "cm1",
+          "cm2"
+        ],
+        [
+          "cm1",
+          "am",
+          "cm2"
+        ]
+      ],
+      "focus": "am",
+      "texte": "Watch Isco slide inside to form a temporary diamond."
+    },
+    {
+      "type": "terrain",
+      "titre": "FOUR MAN SHAPE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            50
+          ]
+        },
+        {
+          "id": "cm1",
+          "a": [
+            45,
+            35
+          ]
+        },
+        {
+          "id": "cm2",
+          "a": [
+            45,
+            65
+          ]
+        },
+        {
+          "id": "am",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 35,
+          "w": 30,
+          "h": 30,
+          "couleur": "vert",
+          "label": "MIDFIELD OVERLOAD"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "four midfielders",
+          "sur": "am"
+        }
+      ],
+      "ballon": "dm",
+      "liens": [
+        [
+          "dm",
+          "cm1"
+        ],
+        [
+          "dm",
+          "cm2"
+        ],
+        [
+          "cm1",
+          "am"
+        ],
+        [
+          "cm2",
+          "am"
+        ]
+      ],
+      "focus": "am",
+      "texte": "Casemiro, Kroos, Modric, and Isco lock the center."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTRA MAN",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "jdm1",
+          "a": [
+            63,
+            42
+          ]
+        },
+        {
+          "id": "jdm2",
+          "a": [
+            63,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": "am",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 58,
+          "y": 45,
+          "w": 12,
+          "h": 12,
+          "couleur": "rouge",
+          "label": "+1 PLAYER"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "cannot track",
+          "sur": "jdm1"
+        }
+      ],
+      "ballon": "am",
+      "liens": [],
+      "focus": "am",
+      "texte": "You gain a permanent numerical advantage against rigid midfields."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXCEPTIONAL VISION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "PASSING LANE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "exceptional vision",
+          "sur": "am"
+        }
+      ],
+      "ballon": "am",
+      "liens": [
+        [
+          "am",
+          "rw"
+        ]
+      ],
+      "focus": "am",
+      "texte": "Exceptional vision lets Isco pick out the free runner."
+    },
+    {
+      "type": "terrain",
+      "titre": "PASSING ACCURACY",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            78,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 25,
+          "w": 10,
+          "h": 15,
+          "couleur": "vert",
+          "label": "TARGET"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "passing accuracy",
+          "sur": "am"
+        }
+      ],
+      "ballon": "rw",
+      "liens": [],
+      "focus": "rw",
+      "texte": "Passing accuracy breaks the defensive line cleanly."
+    },
+    {
+      "type": "terrain",
+      "titre": "DRIBBLING THREAT",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            62,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            68,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 58,
+          "y": 42,
+          "w": 12,
+          "h": 16,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "dribbling ability",
+          "sur": "am"
+        }
+      ],
+      "ballon": "am",
+      "liens": [],
+      "focus": "am",
+      "texte": "Dribbling ability forces defenders to back off him."
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATIVE ROLE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            64,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "lw",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 55,
+          "w": 15,
+          "h": 15,
+          "couleur": "vert",
+          "label": "CHANCE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "creative role",
+          "sur": "am"
+        }
+      ],
+      "ballon": "lw",
+      "liens": [
+        [
+          "am",
+          "lw"
+        ]
+      ],
+      "focus": "am",
+      "texte": "His creative role dictates the tempo of every attack."
+    },
+    {
+      "type": "terrain",
+      "titre": "CAMPAIGN IMPACT",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "lw",
+          "a": [
+            80,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lw",
+          "a": [
+            85,
+            70
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 80,
+          "y": 60,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "GOAL ZONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "campaign impact",
+          "sur": "lw"
+        }
+      ],
+      "ballon": "lw",
+      "liens": [],
+      "focus": "lw",
+      "texte": "This central overload drove the team forward all campaign."
+    }
+  ]
+}

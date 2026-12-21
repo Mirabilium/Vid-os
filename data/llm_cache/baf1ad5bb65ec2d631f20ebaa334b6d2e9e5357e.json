@@ -1,0 +1,284 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE ULTIMATE LEGACY",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "poste": "Khedira",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Zidane redefined modern management before he chose to step down. Watch how his diamond shape forces defensive chaos."
+    },
+    {
+      "titre": "FLEXIBLE SYSTEMS",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "am",
+          "nom": "Isco",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "x": 65,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            70,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jdm1",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 45,
+          "w": 10,
+          "h": 10,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "texte": "Rigid systems fail against fluid movement. Isco drifts, pulling markers away to expose central gaps."
+    },
+    {
+      "titre": "NUMERICAL OVERLOAD",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            60,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lb",
+          "a": "lw",
+          "style": "passe"
+        }
+      ],
+      "texte": "Inside channel overloads create unstoppable numbers. Marcelo pushes high to create a two-on-one against the defender."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Formation flexibility beats rigid tactics.",
+        "Inside overloads create numerical advantages.",
+        "Zidane remains the only three-peat Champions League winner."
+      ],
+      "texte": "Zidane mastered the art of the perfect exit."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Would this asymmetrical system",
+        "work in today's Premier League?",
+        "Subscribe for more analysis."
+      ]
+    }
+  ]
+}

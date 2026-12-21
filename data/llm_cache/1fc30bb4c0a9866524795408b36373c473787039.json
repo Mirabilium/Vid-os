@@ -1,0 +1,180 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Watch the low block. Opponents pack the central area, a dense defensive formation.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "titre": "THE DEFENSIVE WALL",
+      "ballon": [
+        55,
+        50
+      ]
+    },
+    {
+      "texte": "Barcelona midfielders struggle to find space. The center is completely neutralized.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 40,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "titre": "CENTRAL CONGESTION",
+      "ballon": [
+        55,
+        50
+      ]
+    },
+    {
+      "texte": "Guardiola needs to pull defenders out. He uses a false nine to create numerical advantage.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "titre": "CREATING THE OVERLOAD",
+      "ballon": "messi",
+      "faits": [
+        "F13"
+      ]
+    },
+    {
+      "texte": "Now look at the center backs. They face a choice: follow Messi or stay put.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            55,
+            40
+          ],
+          "style": "danger"
+        },
+        {
+          "de": "cb2",
+          "a": [
+            55,
+            60
+          ],
+          "style": "danger"
+        }
+      ],
+      "titre": "THE DILEMMA",
+      "ballon": "messi"
+    },
+    {
+      "texte": "If they follow Messi, they leave a gap. This opens a lane for wingers.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 20,
+          "h": 10,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "titre": "EXPOSING THE LINE",
+      "ballon": "messi"
+    },
+    {
+      "texte": "Guardiola forces the defense to break. The wall is no longer disciplined.",
+      "type": "terrain",
+      "titre": "BREAKING THE BLOCK",
+      "ballon": "messi"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Pack the center.",
+        "Drop the striker.",
+        "Create the gap."
+      ]
+    }
+  ]
+}

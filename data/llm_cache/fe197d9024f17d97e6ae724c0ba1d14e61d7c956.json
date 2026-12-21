@@ -1,0 +1,260 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE DIAMOND OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "How did Zidane overload the midfield to shatter the toughest defense in Europe?",
+      "ballon": [
+        35,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL PARADOX",
+      "texte": "Watch Isco drift between the lines to create an extra passing option.",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jdm1",
+          "style": "danger"
+        }
+      ],
+      "ballon": [
+        50,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE BLOCK",
+      "texte": "Juventus defenders face a dilemma: stay compact or track the roaming playmaker.",
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": [
+        50,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "HISTORIC DOMINANCE",
+      "texte": "Real Madrid defeated Juventus 4-1 in the final, securing a second consecutive title.",
+      "ballon": [
+        90,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "CHAMPIONS AGAIN",
+      "texte": "Zidane became the first coach to win the Champions League 3 consecutive times.",
+      "ballon": [
+        90,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "A DYNASTY SEALED",
+      "texte": "The team secured a historic 3rd consecutive UEFA Champions League title.",
+      "ballon": [
+        90,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NEXT PUZZLE",
+      "texte": "If you want to see the game like a coach, subscribe.",
+      "cta": true,
+      "ballon": [
+        90,
+        50
+      ]
+    }
+  ]
+}

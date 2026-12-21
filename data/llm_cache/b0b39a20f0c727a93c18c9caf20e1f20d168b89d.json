@@ -1,0 +1,275 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "DIAMOND OVERLOAD",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "equipe": "B",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "equipe": "B",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "equipe": "B",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "equipe": "B",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch the center. Our diamond shape forces defenders inward.",
+      "ballon": "am"
+    },
+    {
+      "titre": "DEFENSIVE HESITATION",
+      "type": "terrain",
+      "texte": "Defenders hesitate as the middle becomes too crowded.",
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": [
+            60,
+            45
+          ],
+          "style": "course"
+        },
+        {
+          "de": "jdm2",
+          "a": [
+            60,
+            55
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "am",
+      "ballon": "am"
+    },
+    {
+      "titre": "OPENING THE CHANNEL",
+      "type": "terrain",
+      "texte": "Isco draws markers deep, leaving space in the inside channels.",
+      "zones": [
+        {
+          "x": 65,
+          "y": 25,
+          "w": 15,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            65,
+            30
+          ]
+        }
+      ],
+      "ballon": "am"
+    },
+    {
+      "titre": "LETHAL PRECISION",
+      "type": "terrain",
+      "texte": "Ronaldo attacks the vacated space with clinical intent.",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "rw"
+    },
+    {
+      "titre": "THE OPENER",
+      "type": "terrain",
+      "texte": "Ronaldo finds the net in the twentieth minute.",
+      "faits": [
+        "F26"
+      ],
+      "ballon": "rw"
+    },
+    {
+      "titre": "VITAL IMPACT",
+      "type": "terrain",
+      "texte": "He plays a vital role, constantly exploiting these gaps.",
+      "faits": [
+        "F8"
+      ],
+      "ballon": "rw"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Overload the central core.",
+        "Force defensive hesitation.",
+        "Attack the inside channels.",
+        "Execute with precision."
+      ]
+    }
+  ]
+}

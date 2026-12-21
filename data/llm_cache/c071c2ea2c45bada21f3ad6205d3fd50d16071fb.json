@@ -1,0 +1,251 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "OVERLOADING THE CENTER",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "equipe": "B",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "equipe": "B",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "equipe": "B",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "Watch the center get crowded. Defenders move inward to cover Isco.",
+      "ballon": "am"
+    },
+    {
+      "titre": "EXPLOITING THE CHANNEL",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            60,
+            30
+          ]
+        },
+        {
+          "id": "jrb",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": [
+            60,
+            30
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Cristiano Ronaldo exploits the inside channel. He attacks the space left by the fullback.",
+      "focus": "rw",
+      "ballon": "rw",
+      "faits": [
+        "F8"
+      ]
+    },
+    {
+      "titre": "LETHAL PRECISION",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            55,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": [
+            95,
+            50
+          ],
+          "style": "tir"
+        }
+      ],
+      "texte": "Ronaldo finds the target. He scores the opening goal in the 20th minute.",
+      "ballon": "jgk",
+      "faits": [
+        "F26"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Overload the center to pull defenders narrow.",
+        "Attack the vacated inside channels.",
+        "Execute with clinical precision."
+      ]
+    }
+  ]
+}

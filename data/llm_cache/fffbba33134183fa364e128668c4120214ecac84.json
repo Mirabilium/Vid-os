@@ -1,0 +1,23 @@
+{
+  "verifiees": 0,
+  "refusees": [
+    {
+      "chapitre": 1,
+      "phrase": "Real Madrid secured a historic third consecutive Champions League title.",
+      "raison": "Le script mélange les saisons 2016-17 et 2017-18. En 2017, c'était le deuxième titre consécutif, pas le troisième.",
+      "correction": "Real Madrid secured a historic second consecutive Champions League title."
+    },
+    {
+      "chapitre": 8,
+      "phrase": "Casemiro scores the second goal with a long-range strike.",
+      "raison": "Dans la finale 2017, le deuxième but de Madrid a été marqué par Casemiro, mais c'était un tir dévié de loin, pas le deuxième but du match (le score était 2-1 après le but de Casemiro).",
+      "correction": "Casemiro scores the second goal for Madrid with a long-range strike."
+    },
+    {
+      "chapitre": 8,
+      "phrase": "This system secures their second consecutive Champions League title.",
+      "raison": "Le chapitre 8 fait référence à la finale 2017, mais le script mentionne précédemment une 'troisième' victoire consécutive, créant une confusion factuelle sur la chronologie.",
+      "correction": "This system secured their second consecutive Champions League title in 2017."
+    }
+  ]
+}

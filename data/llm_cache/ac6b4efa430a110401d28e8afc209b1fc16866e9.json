@@ -1,0 +1,214 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE CARDIFF MASTERCLASS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "The 2017 final proves this asymmetrical system works. Real Madrid defeated Juventus 4-1."
+    },
+    {
+      "type": "terrain",
+      "titre": "CASEMIRO'S STRIKE",
+      "ballon": [
+        50,
+        50
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": [
+            65,
+            50
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "dm",
+      "texte": "Casemiro scores with a long-range strike. The ball deflects off Khedira into the net."
+    },
+    {
+      "type": "terrain",
+      "titre": "ASENSIO'S IMPACT",
+      "ballon": "lw",
+      "mouvements": [
+        {
+          "id": "lw",
+          "a": [
+            85,
+            50
+          ]
+        }
+      ],
+      "focus": "lw",
+      "texte": "Substitute Asensio enters the pitch late. He finds space behind the tired defense."
+    },
+    {
+      "type": "terrain",
+      "titre": "FINALIZING THE RESULT",
+      "ballon": "lw",
+      "fleches": [
+        {
+          "de": "lw",
+          "a": [
+            95,
+            50
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "lw",
+      "texte": "Asensio scores in the 90th minute. He finalizes the 4-1 victory for Madrid."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Diamond creates central overload.",
+        "Midfielders pin opposing defenders.",
+        "Substitutions exploit late spaces."
+      ]
+    }
+  ]
+}

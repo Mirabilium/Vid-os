@@ -1,0 +1,267 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ASYMMETRICAL RISK",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Barzagli",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Zidane uses an asymmetrical diamond. Isco drifts wide to create space."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            40,
+            80
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "VULNERABLE ZONE"
+        }
+      ],
+      "texte": "Marcelo pushes high as a winger. This leaves the left flank empty."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            25,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "lb",
+          "style": "danger"
+        }
+      ],
+      "texte": "Casemiro shifts left to cover. The central anchor leaves his post."
+    },
+    {
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "jcu",
+          "a": [
+            30,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "The opponent exploits this gap. They target the center during transitions."
+    },
+    {
+      "type": "terrain",
+      "texte": "This system demands immense work rate. It relies on constant defensive compensation."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Diamond creates superiority.",
+        "Left side remains exposed.",
+        "Casemiro covers the flank.",
+        "Center becomes vulnerable."
+      ]
+    }
+  ]
+}

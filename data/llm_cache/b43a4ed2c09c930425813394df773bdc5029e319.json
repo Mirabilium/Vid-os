@@ -1,0 +1,294 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CARDIFF MASTERCLASS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "n": 15,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "n": 23,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch the 2017 Champions League final. Real Madrid faces Juventus in Cardiff."
+    },
+    {
+      "type": "terrain",
+      "titre": "DIAMOND OVERLOAD",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "focus": "dm",
+      "ballon": "jgk",
+      "texte": "Casemiro scores the second goal with a long-range strike. The ball deflects in."
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL DOMINANCE",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            80,
+            50
+          ]
+        }
+      ],
+      "focus": "am",
+      "texte": "The diamond midfield, a four-man narrow block, suffocates the Juventus central passing lanes."
+    },
+    {
+      "type": "terrain",
+      "titre": "FINAL BLOW",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "focus": "rw",
+      "texte": "Ronaldo drifts wide, forcing the Juventus full-back to vacate his central defensive post."
+    },
+    {
+      "type": "terrain",
+      "titre": "SUBSTITUTE IMPACT",
+      "mouvements": [
+        {
+          "id": "jcb1",
+          "a": [
+            82,
+            45
+          ]
+        },
+        {
+          "id": "jcb2",
+          "a": [
+            82,
+            55
+          ]
+        }
+      ],
+      "focus": "jcb1",
+      "texte": "Asensio enters the pitch. He exploits the gaps created by the tired Juventus defense."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FOURTH GOAL",
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jcf1",
+          "style": "passe"
+        }
+      ],
+      "focus": "jcf1",
+      "ballon": "jcf1",
+      "texte": "Asensio scores the fourth goal in the 90th minute. This seals the 4-1 victory."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Diamond shape controls space.",
+        "Asymmetry confuses the markers.",
+        "Second consecutive title secured."
+      ]
+    }
+  ]
+}

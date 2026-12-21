@@ -1,0 +1,292 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "DRIFTING INSIDE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "equipe": "A",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "equipe": "A",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "n": 19,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "equipe": "B",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "equipe": "B",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch Isco operating as an attacking midfielder."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "texte": "He relies on exceptional vision and passing accuracy."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            50,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Isco starts his drift toward the center."
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "jdm2",
+          "a": [
+            55,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm2",
+          "a": [
+            55,
+            60
+          ],
+          "style": "adverse"
+        }
+      ],
+      "texte": "This movement forces Khedira to step up."
+    },
+    {
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 50,
+          "y": 60,
+          "w": 15,
+          "h": 15,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "texte": "A massive pocket opens behind the midfielder."
+    },
+    {
+      "type": "terrain",
+      "focus": "am",
+      "texte": "Isco exploits this defensive hesitation perfectly."
+    },
+    {
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            45,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "He uses his dribbling to destabilize the block."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Drift inside.",
+        "Drag the marker.",
+        "Exploit the gap."
+      ]
+    }
+  ]
+}

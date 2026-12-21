@@ -1,0 +1,259 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE DEFENSIVE WALL",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "busquets",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "CDM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "xavi",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "iniesta",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "dm1",
+          "nom": "DM",
+          "n": 6,
+          "poste": "CDM",
+          "x": 70,
+          "y": 40
+        },
+        {
+          "id": "dm2",
+          "nom": "DM",
+          "n": 8,
+          "poste": "CDM",
+          "x": 70,
+          "y": 60
+        },
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        }
+      ],
+      "texte": "Watch this defensive wall. Opponents pack the center. This neutralizes the Barcelona midfielders.",
+      "ballon": "busquets"
+    },
+    {
+      "titre": "THE MIDFIELD TRAP",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "CONGESTED"
+        }
+      ],
+      "texte": "The low block sits deep. It stays compact in the middle. Our midfielders find no space.",
+      "ballon": "xavi"
+    },
+    {
+      "titre": "ISOLATED WINGERS",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "pedro",
+          "a": [
+            65,
+            20
+          ]
+        },
+        {
+          "id": "villa",
+          "a": [
+            65,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "xavi",
+          "a": "pedro",
+          "style": "danger"
+        }
+      ],
+      "texte": "Now look at the wingers. They are isolated out wide. They cannot influence the game here.",
+      "ballon": "xavi"
+    },
+    {
+      "titre": "THE FALSE NINE",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "busquets",
+          "style": "passe"
+        }
+      ],
+      "texte": "Guardiola changes the plan. Messi drops into midfield. This creates a numerical advantage.",
+      "ballon": "messi"
+    },
+    {
+      "titre": "THE DILEMMA",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            60,
+            40
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            60,
+            60
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Do the defenders follow him? If they stay, Messi is free. If they move, space opens.",
+      "ballon": "messi"
+    },
+    {
+      "titre": "THE RESULT",
+      "type": "liste",
+      "items": [
+        "Messi creates confusion.",
+        "Defenders leave their line.",
+        "Wingers exploit the gap."
+      ],
+      "texte": "This movement breaks the wall. Guardiola finds the key. The game changes completely now."
+    }
+  ]
+}

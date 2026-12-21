@@ -1,0 +1,186 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE DEFENSIVE WALL",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 20,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 9,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        }
+      ],
+      "texte": "Watch this tight defensive structure. The opponents pack central areas to block our passing lanes."
+    },
+    {
+      "type": "terrain",
+      "texte": "Midfielders struggle to find space. The rivals simply wait for a mistake.",
+      "fleches": [
+        {
+          "de": "messi",
+          "a": [
+            60,
+            50
+          ],
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 40,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "CONGESTED"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Now look at the problem. Our wingers are isolated against a disciplined line.",
+      "focus": "pedro"
+    },
+    {
+      "type": "terrain",
+      "texte": "Guardiola needs a solution. He must pull these markers out of their safe zone.",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            68,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Messi drops deep into midfield. This creates a numerical advantage against the defenders.",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            72,
+            45
+          ]
+        },
+        {
+          "id": "messi",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 20,
+          "w": 10,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "If the center back follows, he leaves a gap behind him. Pedro can exploit this.",
+      "fleches": [
+        {
+          "de": "pedro",
+          "a": [
+            80,
+            20
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Pack central areas.",
+        "Drop to create numbers.",
+        "Drag defenders out."
+      ]
+    }
+  ]
+}

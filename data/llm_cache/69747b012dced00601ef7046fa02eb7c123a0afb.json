@@ -1,0 +1,327 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE DIAMOND OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": "2",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "n": "5",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "n": "4",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": "12",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": "14",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "CM",
+          "n": "19",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "CM",
+          "n": "8",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": "22",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": "7",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": "9",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "n": "23",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "n": "15",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "n": "19",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "n": "12",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "n": "5",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "n": "23",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": "17",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": "9",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": "7",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Watch the central structure.",
+      "ballon": [
+        45,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATING THE DIAMOND",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "am",
+          "style": "danger"
+        },
+        {
+          "de": "cm1",
+          "a": "am",
+          "style": "danger"
+        },
+        {
+          "de": "cm2",
+          "a": "am",
+          "style": "danger"
+        }
+      ],
+      "texte": "Isco slides inside to form a diamond.",
+      "ballon": [
+        60,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL OVERLOAD",
+      "fleches": [
+        {
+          "de": "jdm2",
+          "a": [
+            60,
+            60
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "EXTRA MAN"
+        }
+      ],
+      "texte": "Rigid midfields cannot track the extra man.",
+      "ballon": [
+        60,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        },
+        {
+          "id": "jdm2",
+          "a": [
+            65,
+            65
+          ]
+        }
+      ],
+      "texte": "He drags his marker out of position.",
+      "ballon": [
+        60,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING VISION",
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            75,
+            40
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "Isco uses his vision to exploit the gap.",
+      "ballon": [
+        75,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "CREATIVE IMPACT",
+      "focus": "am",
+      "texte": "He provides essential creativity throughout the campaign.",
+      "ballon": [
+        75,
+        40
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Form a diamond.",
+        "Overload the center.",
+        "Exploit the vision."
+      ]
+    }
+  ]
+}

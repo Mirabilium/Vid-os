@@ -1,0 +1,243 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE CARDIFF MASTERCLASS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "equipe": "A",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "equipe": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "equipe": "A",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "equipe": "A",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "equipe": "A",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "equipe": "A",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "equipe": "A",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "equipe": "A",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "equipe": "A",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "equipe": "A",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "equipe": "B",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "equipe": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "equipe": "B",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "equipe": "B",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "equipe": "B",
+          "x": 65,
+          "y": 60
+        }
+      ],
+      "texte": "Watch the 2017 Champions League final. Real Madrid destroys Juventus 4-1."
+    },
+    {
+      "type": "terrain",
+      "titre": "CASEMIRO'S LONG STRIKE",
+      "pions": [
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "equipe": "A",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "equipe": "B",
+          "x": 65,
+          "y": 40
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": [
+            95,
+            50
+          ],
+          "style": "tir"
+        }
+      ],
+      "texte": "Casemiro fires a long-range strike. The ball deflects past the keeper.",
+      "faits": [
+        "F28"
+      ],
+      "ballon": [
+        95,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "ASENSIO CLOSES THE DOOR",
+      "pions": [
+        {
+          "id": "am",
+          "nom": "Asensio",
+          "equipe": "A",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "equipe": "B",
+          "x": 85,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "texte": "In the 90th minute, Asensio scores the 4th goal. The dominance is absolute.",
+      "faits": [
+        "F30"
+      ],
+      "ballon": [
+        95,
+        50
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Real Madrid wins 4-1.",
+        "Second consecutive title.",
+        "System destroys elite teams."
+      ],
+      "faits": [
+        "F4",
+        "F24"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#FFFFFF"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ULTIMATE LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Barzagli",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Alves",
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Zidane redefined management by trusting player intuition over rigid systems."
+    },
+    {
+      "type": "terrain",
+      "titre": "FLEXIBLE STRUCTURES",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jcf1",
+          "style": "danger"
+        }
+      ],
+      "texte": "Formation flexibility allows stars like Isco to exploit space between the lines."
+    },
+    {
+      "type": "terrain",
+      "titre": "NUMERICAL OVERLOADS",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            60,
+            30
+          ]
+        },
+        {
+          "id": "jrb",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "rw",
+          "am",
+          "cm1"
+        ]
+      ],
+      "texte": "Inside channel overloads force defenders into impossible choices, creating numerical advantages."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINAL EXIT",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            80
+          ]
+        }
+      ],
+      "focus": "dm",
+      "texte": "Zidane became the only coach to win 3 consecutive Champions League titles before stepping down."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Formation flexibility beats rigid systems.",
+        "Inside channels create unstoppable overloads.",
+        "Zidane redefined management through elite adaptation."
+      ]
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "A system built on talent, not just tactics.",
+        "Subscribe for more deep-dive analysis.",
+        "Would this asymmetrical diamond work in today's Premier League?"
+      ]
+    }
+  ]
+}

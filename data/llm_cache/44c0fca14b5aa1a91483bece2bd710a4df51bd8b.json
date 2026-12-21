@@ -1,0 +1,401 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE INHERENT FLAW",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": "2",
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": "4",
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": "5",
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": "12",
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": "14",
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": "19",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": "8",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": "22",
+          "poste": "AM",
+          "x": 60,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": "7",
+          "poste": "RW",
+          "x": 75,
+          "y": 30,
+          "equipe": "A"
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": "9",
+          "poste": "LW",
+          "x": 75,
+          "y": 70,
+          "equipe": "A"
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": "23",
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": "19",
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": "3",
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": "12",
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": "5",
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": "21",
+          "poste": "RW",
+          "x": 55,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": "17",
+          "poste": "LW",
+          "x": 55,
+          "y": 70,
+          "equipe": "B"
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": "9",
+          "poste": "ST",
+          "x": 45,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": "7",
+          "poste": "RM",
+          "x": 70,
+          "y": 20,
+          "equipe": "B"
+        }
+      ],
+      "texte": "Watch the structural vulnerability of the asymmetrical 4-3-3 system.",
+      "faits": [
+        "F16",
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE LEFT FLANK",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            35,
+            75
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 70,
+          "w": 30,
+          "h": 25,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "texte": "Leaving the left flank unoccupied requires immense work rate.",
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE WORK RATE",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            20,
+            80
+          ]
+        },
+        {
+          "id": "jcu",
+          "a": [
+            55,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "lb",
+          "a": "jcu",
+          "style": "course"
+        }
+      ],
+      "texte": "The left back must sprint back constantly to defend.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "POSSESSION LOST",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            40,
+            50
+          ]
+        },
+        {
+          "id": "jdm1",
+          "a": [
+            55,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "jdm1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "jdm1",
+      "texte": "If possession is lost during the shift forward.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "COUNTER ATTACK",
+      "mouvements": [
+        {
+          "id": "jcu",
+          "a": [
+            40,
+            25
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            25,
+            70
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 15,
+          "w": 30,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jcu",
+          "a": [
+            40,
+            25
+          ],
+          "style": "danger"
+        }
+      ],
+      "texte": "The team remains highly vulnerable to rapid counter-attacks.",
+      "faits": [
+        "F18"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DOWN THAT SIDE",
+      "mouvements": [
+        {
+          "id": "jcu",
+          "a": [
+            30,
+            20
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            25,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jcu",
+          "a": [
+            30,
+            20
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "jcu",
+      "texte": "Rapid attacks strike directly down that exposed side.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Unoccupied left flank.",
+        "Immense work rate needed.",
+        "Vulnerable counter-attacks."
+      ],
+      "texte": "The inherent flaw of the tactical system."
+    }
+  ]
+}

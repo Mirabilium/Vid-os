@@ -1,0 +1,256 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#FFFFFF"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE DRIFT BEGINS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Varane",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Ramos",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Alves",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Barzagli",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Sandro",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Cuadrado",
+          "x": 70,
+          "y": 20
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": [
+            55,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 75,
+          "w": 30,
+          "h": 25,
+          "couleur": "vert",
+          "label": "ISCO'S VACATED ZONE"
+        }
+      ],
+      "ballon": "am",
+      "focus": "am",
+      "faits": [
+        "F18",
+        "F23"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINES",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            50,
+            50
+          ]
+        },
+        {
+          "id": "jdm1",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": [
+            60,
+            40
+          ],
+          "style": "adverse"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Dragging the marker",
+          "sur": "jdm1"
+        }
+      ],
+      "ballon": "am",
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "titre": "SPATIAL CHAOS",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "CONFUSION ZONE"
+        }
+      ],
+      "ballon": "am",
+      "focus": "am",
+      "faits": [
+        "F10"
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Isco abandons his wide position.",
+        "He drifts into the central pocket.",
+        "Opponent midfielders follow him inside.",
+        "Defensive structure loses its shape."
+      ]
+    }
+  ]
+}

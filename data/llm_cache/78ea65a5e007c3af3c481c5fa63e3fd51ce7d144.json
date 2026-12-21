@@ -1,0 +1,342 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE MIDFIELD TRAP",
+      "texte": "Standard midfields pack the central zones with rigid lines.",
+      "ballon": "dm",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rb",
+          "nom": "Carvajal",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Ramos",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Varane",
+          "n": 5,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "n": 12,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Modric",
+          "n": 10,
+          "poste": "RCM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kroos",
+          "n": 8,
+          "poste": "LCM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70
+        },
+        {
+          "id": "jgk",
+          "nom": "Buffon",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "jrb",
+          "nom": "Dani Alves",
+          "n": 23,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "jcb1",
+          "nom": "Bonucci",
+          "n": 19,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "jcb2",
+          "nom": "Chiellini",
+          "n": 3,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "n": 12,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jdm1",
+          "nom": "Pjanic",
+          "n": 5,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "Khedira",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "jrw",
+          "nom": "Dybala",
+          "n": 21,
+          "poste": "RW",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "n": 7,
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 30,
+          "w": 25,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SUFFOCATE"
+        }
+      ],
+      "faits": [
+        "F12",
+        "F15"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE SHAPES",
+      "texte": "You see how opponents try to suffocate play.",
+      "ballon": "jdm1",
+      "mouvements": [
+        {
+          "id": "jdm1",
+          "a": [
+            63,
+            45
+          ]
+        },
+        {
+          "id": "jdm2",
+          "a": [
+            63,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jdm1",
+          "a": "dm",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "focus": "jdm1",
+      "faits": [
+        "F15"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "STRICT LINES",
+      "texte": "They maintain strict defensive shapes across the pitch.",
+      "ballon": "jdm2",
+      "mouvements": [
+        {
+          "id": "jcb1",
+          "a": [
+            80,
+            42
+          ]
+        },
+        {
+          "id": "jcb2",
+          "a": [
+            80,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jcb1",
+          "a": "jdm1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 25,
+          "w": 10,
+          "h": 50,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "focus": "jcb1",
+      "faits": [
+        "F5"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL PREDICTABILITY",
+      "texte": "They dare teams to beat them through sheer tactical predictability.",
+      "ballon": "dm",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            58,
+            50
+          ]
+        },
+        {
+          "id": "dm",
+          "a": [
+            37,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 40,
+          "w": 12,
+          "h": 20,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "focus": "am",
+      "faits": [
+        "F5",
+        "F12"
+      ]
+    }
+  ]
+}

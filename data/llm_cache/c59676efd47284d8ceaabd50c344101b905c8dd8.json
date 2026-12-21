@@ -1,0 +1,351 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING CHANNELS",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "n": 14,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "cm1",
+          "nom": "RCM",
+          "poste": "RCM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "cm2",
+          "nom": "LCM",
+          "poste": "LCM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "n": 22,
+          "poste": "AM",
+          "x": 60,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "rw",
+          "nom": "Ronaldo",
+          "n": 7,
+          "poste": "RW",
+          "x": 75,
+          "y": 30,
+          "equipe": "A"
+        },
+        {
+          "id": "lw",
+          "nom": "Benzema",
+          "n": 9,
+          "poste": "LW",
+          "x": 75,
+          "y": 70,
+          "equipe": "A"
+        },
+        {
+          "id": "jgk",
+          "nom": "GK",
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "jrb",
+          "nom": "RB",
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb1",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jcb2",
+          "nom": "CB",
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jlb",
+          "nom": "LB",
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm1",
+          "nom": "CM",
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "jdm2",
+          "nom": "Khedira",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "jrw",
+          "nom": "RW",
+          "poste": "RW",
+          "x": 55,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "jam",
+          "nom": "Mandzukic",
+          "n": 17,
+          "poste": "LW",
+          "x": 55,
+          "y": 70,
+          "equipe": "B"
+        },
+        {
+          "id": "jcf1",
+          "nom": "Higuain",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "jcf1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "am",
+      "texte": "Watch defenders hesitate when the center gets overloaded."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING SPACES",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            80,
+            30
+          ]
+        },
+        {
+          "id": "jrb",
+          "a": [
+            80,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": [
+            80,
+            30
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "am",
+      "texte": "You see Cristiano Ronaldo attack the vacated spaces."
+    },
+    {
+      "type": "terrain",
+      "titre": "INSIDE CHANNELS",
+      "mouvements": [
+        {
+          "id": "am",
+          "a": [
+            65,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "rw",
+      "texte": "He exploits the inside channels with lethal precision."
+    },
+    {
+      "type": "terrain",
+      "titre": "OPENING GOAL",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            88,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "ballon": "jgk",
+      "faits": [
+        "F26"
+      ],
+      "texte": "Cristiano Ronaldo scored the opening goal in the twentieth minute."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTENDING LEAD",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            88,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "jgk",
+          "style": "tir"
+        }
+      ],
+      "ballon": "jgk",
+      "faits": [
+        "F29"
+      ],
+      "texte": "He scored his second goal from close range to extend the lead."
+    },
+    {
+      "type": "terrain",
+      "titre": "VITAL ROLE",
+      "mouvements": [
+        {
+          "id": "rw",
+          "a": [
+            75,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rw",
+          "a": "am",
+          "style": "passe"
+        }
+      ],
+      "ballon": "am",
+      "faits": [
+        "F8"
+      ],
+      "texte": "Cristiano Ronaldo played a vital role in the attack."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Overload the center.",
+        "Exploit inside channels.",
+        "Secure vital goals."
+      ],
+      "texte": "Summary of inside channel exploitation."
+    }
+  ]
+}

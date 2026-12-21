@@ -1,0 +1,290 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Juventus",
+      "couleur": "#000000"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ASYMMETRICAL DIAMOND",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "texte": "Zidane uses an asymmetrical 4-3-3 formation. Isco drifts wide to create an overload.",
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "LEFT FLANK"
+        }
+      ],
+      "focus": "am"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "titre": "THE DEFENSIVE GAP",
+      "mouvements": [
+        {
+          "id": "lb",
+          "a": [
+            35,
+            80
+          ]
+        }
+      ],
+      "texte": "Marcelo pushes high. This leaves the left defensive zone vacant.",
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EXPOSED"
+        }
+      ],
+      "focus": "lb"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 35,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "titre": "ANCHOR RELOCATION",
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": [
+            35,
+            65
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Casemiro shifts left to cover. He vacates the central anchor position.",
+      "focus": "dm"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Navas",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "Marcelo",
+          "poste": "LB",
+          "x": 35,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "nom": "Casemiro",
+          "poste": "DM",
+          "x": 35,
+          "y": 65
+        },
+        {
+          "id": "am",
+          "nom": "Isco",
+          "poste": "AM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "jlb",
+          "nom": "Alex Sandro",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "jcu",
+          "nom": "Cuadrado",
+          "poste": "RM",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "titre": "VULNERABLE TRANSITION",
+      "mouvements": [
+        {
+          "id": "jcu",
+          "a": [
+            40,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "jcu",
+          "a": [
+            40,
+            20
+          ],
+          "style": "danger"
+        }
+      ],
+      "texte": "If possession is lost, opponents target this central void. Rapid counters exploit this.",
+      "focus": "jcu"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Diamond creates numerical superiority.",
+        "Left flank depends on Marcelo.",
+        "Midfield anchor leaves center.",
+        "Counter-attacks exploit the gap."
+      ]
+    }
+  ]
+}

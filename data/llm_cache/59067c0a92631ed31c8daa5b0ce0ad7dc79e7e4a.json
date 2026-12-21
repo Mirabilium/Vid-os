@@ -1,0 +1,234 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE TACTICAL PROMISE",
+      "texte": "How could one man dismantle a defensive wall alone?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "valdes",
+          "nom": "Valdes",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "pique",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "puyol",
+          "nom": "Puyol",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "messi",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "F9",
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": "pedro",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "villa",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 2,
+          "poste": "CB",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        }
+      ],
+      "ballon": [
+        55,
+        50
+      ]
+    },
+    {
+      "titre": "A NEW ERA",
+      "texte": "In 2008, Pep Guardiola took charge of a rebuilding Barcelona.",
+      "type": "terrain",
+      "faits": [
+        "F1"
+      ],
+      "focus": "messi"
+    },
+    {
+      "titre": "CLEANING HOUSE",
+      "texte": "Stars like Deco and Ronaldinho were offloaded to reset the identity.",
+      "type": "terrain",
+      "faits": [
+        "F3"
+      ]
+    },
+    {
+      "titre": "POSSESSION FOCUS",
+      "texte": "Guardiola wanted to dominate the game through constant ball control.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "pique",
+          "a": [
+            30,
+            35
+          ]
+        },
+        {
+          "id": "puyol",
+          "a": [
+            30,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "THE OBSTACLE",
+      "texte": "But compact defensive blocks created a wall he could not penetrate.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ]
+    },
+    {
+      "titre": "THE PROBLEM",
+      "texte": "Defenders packed the center, leaving zero space for the forwards.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "messi",
+          "a": "cb1",
+          "style": "adverse"
+        }
+      ]
+    },
+    {
+      "titre": "THE LOGIC",
+      "texte": "If the strikers stayed high, the defenders simply stood their ground.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            75,
+            40
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            75,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "THE SHIFT",
+      "texte": "Guardiola needed a way to drag those markers out of position.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "messi",
+          "a": [
+            40,
+            50
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "titre": "THE FALSE NINE",
+      "texte": "He moved Messi into a false nine, a striker dropping into midfield.",
+      "type": "terrain",
+      "focus": "messi",
+      "mouvements": [
+        {
+          "id": "messi",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "THE DILEMMA",
+      "texte": "Now, the central defenders faced a choice: follow him or stay put.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            50,
+            40
+          ],
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "titre": "SUBSCRIBE",
+      "texte": "If you want to see the game like a coach, subscribe.",
+      "type": "terrain",
+      "cta": true
+    }
+  ]
+}
