@@ -94,8 +94,8 @@ def refresh():
         for plat, v in run.get("videos", {}).items():
             url = v.get("post_url")
             pid = str(v.get("post_id") or "")
-            if pid.startswith("buffer:") and url and _age_h(run) > 14 * 24:
-                continue                       # quota Buffer (250 appels/jour) : 2 semaines de suivi suffisent
+            if pid.startswith("buffer:") and (v.get("stats") or not 72 <= _age_h(run) <= 14 * 24):
+                continue                       # Buffer gratuit = 1000 appels / 30 jours : UN seul relevé par Reel, à 3 jours
             if not url:
                 continue
             try:

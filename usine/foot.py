@@ -1,4 +1,4 @@
-"""Format FOOT : la ligne éditoriale de la chaîne depuis le 20/12/2026 (foot, motivation, remise en question,
+"""Formats FOOT et BASKET : la ligne éditoriale de la chaîne depuis le 20/12/2026 (foot, motivation, remise en question,
 petites histoires, humour). Six commandes, trois looks animés en 2D par le code (render3d/foot.html) :
 
   TACTIQUE   tactique expliquée vue du dessus, pions de dame lumineux, flèches, zones      (look tableau)
@@ -7,6 +7,9 @@ petites histoires, humour). Six commandes, trois looks animés en 2D par le code
   REMISE     remise en question : deux attitudes face à face, une gagne, l'autre s'éteint      (look néon)
   FICTION    histoire fictive de joueur (le gars qui ne rate jamais, celui qui a raté LE penalty) (pixel)
   DELIRE     mini histoire absurde et drôle (un attaquant face à Méduse…) avec un joueur inventé    (pixel)
+
+BASKET (30 % des créneaux auto, config foot.part_basket) : mêmes looks, demi-terrain NBA.
+  BASKET (analyse de jeu), BDEBAT (débat), BWHATIF (et si…), BMOTIVATION, BREMISE
 
 Vrais joueurs : autorisés partout (comme les chaînes d'animation foot), avec la règle VRAIS_NOMS ci-dessous. On ne
 dessine jamais un visage réaliste (pions, silhouettes, pixel art générique aux couleurs du maillot) ni un logo de club.
@@ -26,8 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import notify, scriptlint, studio, writer
-from . import lang
+from . import lang, notify, scriptlint, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -38,7 +40,20 @@ SR = 44100
 FC = CFG.get("foot", {})
 
 LOOKS = {"TACTIQUE": "tableau", "MOMENT": "tableau", "MOTIVATION": "neon", "REMISE": "neon",
-         "FICTION": "pixel", "DELIRE": "pixel"}
+         "FICTION": "pixel", "DELIRE": "pixel",
+         "BASKET": "tableau", "BDEBAT": "neon", "BWHATIF": "pixel", "BMOTIVATION": "neon", "BREMISE": "neon"}
+# format basket -> règles du format foot équivalent (faits vérifiés, fiction, juge…)
+BASE = {"BASKET": "TACTIQUE", "BDEBAT": "DEBAT", "BWHATIF": "FICTION", "BMOTIVATION": "MOTIVATION", "BREMISE": "REMISE"}
+
+
+def base(keyword: str) -> str:
+    return BASE.get(keyword, keyword)
+
+
+def sport(keyword: str) -> str:
+    return "basket" if keyword in BASE else "foot"
+
+
 VOIX = {   # consigne de jeu pour Gemini TTS (en français, la voix lit en anglais)
     "tableau": "Analyste foot passionné mais précis, voix claire et dynamique, comme un coach qui montre un schéma "
                "à un joueur. Rythme vif, petites pauses avant chaque point clé, jamais de ton de pub.",
@@ -47,15 +62,23 @@ VOIX = {   # consigne de jeu pour Gemini TTS (en français, la voix lit en angla
     "pixel": "Conteur d'histoire, voix chaleureuse et expressive, un peu de sourire dans la voix sur les passages "
              "drôles, du suspense sur les moments clés, rythme vivant comme un bon narrateur de TikTok.",
 }
+VOIX_BASKET = VOIX["tableau"].replace("Analyste foot", "Analyste basket")
 MOOD = {"tableau": "lumineux", "neon": "sombre", "pixel": "lumineux"}
-SIGLE = {"TACTIQUE": "Tactics Room", "MOMENT": "Moment Breakdown"}
+SIGLE = {"TACTIQUE": "Tactics Room", "MOMENT": "Moment Breakdown", "BASKET": "Film Room", "BDEBAT": "The Debate"}
 
 ANGLES = {
-    "TACTIQUE": """Une vidéo = UNE idée tactique claire, montrée avec des pions sur un terrain vu du dessus.
-Exemples de formats qui marchent : « Ce qui fait un bon latéral gauche : 5 choses », « Pourquoi le pressing à 6 secondes
-marche », « Comment casser un bloc bas », « Le 3e homme expliqué », « Pourquoi les ailiers rentrent intérieur ».
-Liste numérotée (Un : … Deux : …) ou problème → solution. Vocabulaire exact (half-space, overload, third man…),
-chaque terme expliqué en 5 mots. Aucune affirmation fausse sur le jeu.""",
+    "TACTIQUE": """Une analyse tactique PRÉCISE d'une vraie équipe, d'un vrai entraîneur ou d'un vrai joueur, montrée avec des
+pions sur un terrain vu du dessus. Jamais un concept abstrait sans équipe (« le demi-espace expliqué » est INTERDIT).
+Deux familles :
+- ACTUEL : le système d'un entraîneur en place, pourquoi tel joueur est indispensable à son équipe, une arme précise
+  (les corners d'Arsenal 2025/26), un pressing, une relance, une faiblesse que tout le monde exploite.
+- LÉGENDE RÉCENTE (environ 2008 à 2022, pas plus vieux) : pourquoi le Real 2016-2018 gagnait tout, le Barça de Guardiola,
+  le Leicester 2016, le Liverpool 2019, l'Espagne 2008-2012, l'Atlético 2014, le Bayern 2013 ou 2020, Chelsea 2021…
+Une vidéo = UNE question précise (« Pourquoi personne n'arrivait à presser ce milieu ? ») et sa réponse complète :
+1) le problème posé à l'adversaire, 2) la structure exacte (système, qui joue où, numéros et noms), 3) le déclencheur (quand,
+qui bouge le premier), 4) la réaction en chaîne : quel défenseur doit choisir, quel espace s'ouvre et où, 5) la conclusion :
+passe, centre, tir, 6) la limite ou la parade. Chaque étape dit QUI, OÙ et POURQUOI. Interdit : « they create chaos »,
+« pure geometry », « elite football », toute phrase qui irait à n'importe quelle équipe.""",
     "MOMENT": """Un VRAI moment de foot célèbre, décortiqué : pourquoi ce but / cette action / ce penalty / cette remontée
 a marché ou raté (le placement, la course, la décision, le chiffre qui surprend). Exemples : la remontée de Barcelone
 contre le PSG en 2017, le penalty en panenka de Panenka en 1976, le but de Maradona en 1986, la finale d'Istanbul 2005.
@@ -79,6 +102,28 @@ un défenseur envoyé dans la Rome antique, un gardien qui arrête une météori
 extraterrestres, un arbitre qui siffle Zeus. Le comique vient du sérieux de la narration et d'un détail foot
 appliqué au mythe (il ne regarde jamais Méduse dans les yeux parce qu'il ne lève jamais la tête quand il frappe).
 Joueur inventé (Big Dave…) ou vrai joueur en parodie (« prime Ronaldo », règle VRAIS_NOMS). Chute drôle.""",
+    "BASKET": """Une analyse de jeu PRÉCISE d'une vraie équipe, d'un vrai coach ou d'un vrai joueur NBA (ou EuroLeague, sélection),
+sur un demi-terrain vu du dessus. Jamais un concept abstrait sans équipe.
+- ACTUEL : le système d'un coach en place, pourquoi tel joueur change tout, une action qu'on ne sait pas défendre.
+- LÉGENDE RÉCENTE (environ 2000 à 2022) : les Warriors 2015-2018 et le jeu sans ballon de Curry, les Spurs 2014, le Heat de LeBron
+  2012-2013, les Mavericks 2011, les Lakers de Kobe et du triangle…
+Une vidéo = UNE question et sa réponse complète : l'alignement (spacing), le déclencheur (écran, coupe, passe), le défenseur qui
+doit choisir (drop, switch, hedge, help), l'espace qui s'ouvre, le tir obtenu, la parade. Chaque étape dit QUI, OÙ et POURQUOI.
+Chaque terme (drop coverage, short roll, weak side…) est expliqué en 5 mots.""",
+    "BDEBAT": """Un DÉBAT basket qui divise vraiment et remplit les commentaires : deux joueurs, deux équipes, deux époques ou deux
+idées face à face (« Prime Shaq ou prime Giannis ? », « Le tir à 3 a-t-il tué le jeu poste bas ? »). Les deux côtés ont droit à leur
+MEILLEUR argument, à tour de rôle, avec des chiffres vérifiés. Deux silhouettes face à face avec leur nom en label, gros chiffres.
+On ne tranche pas à la place du public : dernière phrase = question simple à deux réponses. Respect total des deux joueurs.""",
+    "BWHATIF": """« ET SI… » basket, clairement hypothétique (« What if Curry had been drafted by Minnesota ? », « Et si chaque tir rentrait ? »,
+« Et si le panier montait de 30 cm par saison ? »). La 1re phrase commence par « What if ». Chaîne de conséquences : une
+cause → 3 ou 4 effets de plus en plus gros → un retournement → une chute. Tout ce qui est imaginé est dit au conditionnel (would, could) ;
+jamais une fausse info présentée comme vraie.""",
+    "BMOTIVATION": """Motivation par le basket : une vérité dure et simple, un déclic (« Nobody claps for the shots you take alone »).
+Images symboliques : silhouette seule qui shoote, panier vide, ballon, anneau du temps, escalier, trophée. Phrases courtes, rythme qui
+monte, chute qui frappe. Aucune statistique ni citation inventée.""",
+    "BREMISE": """Remise en question par le basket : deux attitudes face à face (« Celui qui veut le dernier tir vs celui qui s'entraîne pour »,
+« Celui qui accuse le coach vs celui qui demande la vidéo »). Côte à côte, l'un construit (mur de briques), l'autre stagne puis
+s'éteint (gris). Le spectateur se reconnaît sans être insulté. Fin : une question qui fait réfléchir.""",
 }
 
 VRAIS_NOMS = """VRAIS JOUEURS / CLUBS : on peut les nommer (analyse, parodie absurde, « et si… »). Règles strictes :
@@ -88,6 +133,7 @@ VRAIS_NOMS = """VRAIS JOUEURS / CLUBS : on peut les nommer (analyse, parodie abs
 - Rien de diffamant ni d'humiliant sur la vie réelle : crime, drogue, dopage, paris, sexe, argent, santé, famille,
   racisme, religion, politique. Aucune guerre, génocide, attentat, catastrophe ou événement politique réel
   (pas d'« envahir la Pologne », pas de dictateurs) : préférer la mythologie, l'Antiquité, la science-fiction.
+- Mêmes règles pour les joueurs et franchises de basket.
 - On écrit « prime Ronaldo », « 2016 Messi » : pas de logo ni d'écusson, les maillots sont juste des couleurs."""
 
 SCHEMA = {
@@ -102,7 +148,16 @@ Types de plan :
    Les pions RESTENT d'un plan à l'autre (place-les tous au 1er plan : 6 à 14 pions réalistes, numéros cohérents) ;
    ensuite donne seulement les mouvements, flèches, focus. "de"/"a" d'une flèche = id de pion ou [x,y].
 - {"type":"liste","items":["Play forward.","Overlap or underlap.","Cut it back."]} : récapitulatif final.
-- {"type":"texte","lignes":["*3* THINGS"]} : carton plein écran (rare). *mot* = couleur.""",
+- {"type":"texte","lignes":["*3* THINGS"]} : carton plein écran (rare). *mot* = couleur.
+Ajoute "nom":"Rice" (nom court) aux pions des joueurs cités. À la racine du JSON : "equipes":{"A":"Arsenal","B":"Low block"}.
+COHÉRENCE (contrôlée par un programme, une erreur = plan refusé) :
+- 1er plan : 16 à 22 pions, la vraie structure des deux équipes, un gardien n° 1 de chaque côté (A vers y=100, B vers y=4).
+  La gauche de notre équipe = x petit. Un latéral gauche est à gauche, un ailier droit à droite, sur tous les plans.
+- HORS-JEU : au départ d'une passe, aucun attaquant A n'a un y plus petit que l'avant-dernier défenseur B (gardien compris) ni que le
+  ballon. Le receveur part EN JEU (y plus grand que la ligne) et la dépasse APRÈS la passe, dans "mouvements" du même plan.
+- Le ballon ne saute jamais : la passe part de celui qui l'a. "ballon" = id de celui qui l'a à la fin du plan.
+- Les défenseurs réagissent : quand un attaquant bouge, donne aussi le mouvement du défenseur qui le suit ou hésite.
+- Chaque plan bouge (mouvement, flèche ou zone) et montre exactement sa phrase. Zones placées là où est vraiment l'espace.""",
     "neon": """PLANS (look « néon » : fond noir, projecteur, sol lumineux, silhouettes blanches type pictogramme qui
 regardent vers la droite, accent rouge ; les sous-titres s'affichent en GROS en haut, mot par mot).
 Types de plan :
@@ -134,6 +189,32 @@ Types de plan :
 - {"type":"texte","lignes":["*2 YEARS*","LATER."]} : carton de transition.""",
 }
 
+SCHEMA_BASKET = """PLANS (look « tableau » : demi-terrain NBA vu du dessus, unités en PIEDS, x = 0-50 de gauche à droite, y = 0-47,
+y = 0 = ligne de fond sous le panier, panier en (25, 5.25), ligne médiane à y = 47. Équipe A (orange) attaque, B (violette) défend).
+Repères : raquette x 17-33, y 0-19 ; lancer franc y=19 ; ligne à 3 points : corners x 3 et 47 (y 0-14), sommet (25, 29) ;
+ailes (8, 22) et (42, 22) ; poste haut (25, 19) ; coudes (17, 19) et (33, 19).
+Types de plan :
+- {"type":"terrain", "pions":[{"id":"pg","equipe":"A","n":30,"nom":"Curry","x":25,"y":32}], "mouvements":[{"id":"pg","a":[33,27]}],
+   "fleches":[{"de":"pg","a":"c","style":"passe|course|dribble|ecran|tir|danger|adverse"}], "zones":[{"x":36,"y":0,"w":12,"h":14,
+   "couleur":"rouge|vert","label":"OPEN CORNER"}], "etiquettes":[{"texte":"drop","sur":"d5"}], "ballon":"pg" ou [x,y],
+   "focus":"pg", "titre":"THE SCREEN" (2-3 mots), "stats":[{"label":"3-pointers","valeur":"402","unite":""}],
+   "camera":{"x":25,"y":22,"zoom":1.2}, "effet":"impact"}
+   Un tir vise [25,5.25]. "ecran" : la flèche finit par une barre, là où l'écran est posé.
+- {"type":"liste","items":["Set the screen.","Read the big.","Punish the help."]} : récapitulatif final.
+- {"type":"texte","lignes":["*3* READS"]} : carton plein écran (rare).
+À la racine du JSON : "equipes":{"A":"Warriors","B":"Drop coverage"}.
+COHÉRENCE (contrôlée par un programme) :
+- 1er plan : les 10 joueurs (5 A, 5 B), chaque défenseur entre son joueur et le panier. Les pions RESTENT d'un plan à l'autre.
+- Le ballon ne saute jamais : la passe part de celui qui l'a. "ballon" = id de celui qui l'a à la fin du plan.
+- Quand un attaquant bouge, son défenseur bouge aussi (il suit, change ou aide). Spacing réaliste : pas deux attaquants à moins de 8 pieds,
+  sauf pour un écran. Chaque plan bouge et montre exactement sa phrase."""
+
+BASKET_VISUEL = {
+    "neon": """BASKET : objets en plus : "panier" (à la place de "but"), "ballon" est un ballon de basket. Pose en plus : "shoot".""",
+    "pixel": """BASKET : decor = "parquet" (salle NBA), "playground" (terrain de rue), vestiaire, chambre, trophees, rue_nuit, espace.
+"but" dessine un panier de basket (x, taille) et "ballon":{"a":"but"} y envoie le ballon en cloche ("lob":true).""",
+}
+
 GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 - Anglais oral, phrases de 3 à 12 mots. Une phrase forte par plan. 1 plan = 1 à 2 phrases (1,5 à 4 s).
 - Accroche : la 1re phrase (≤ 10 mots) pose une question, un paradoxe ou une promesse qui oblige à rester.
@@ -145,7 +226,7 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 
 # Mots max par look pour rester sous foot.duree (62 s) : mesuré sur les vidéos réelles, pauses comprises
 # (neon ≈ 1,65 mot/s, pixel ≈ 2,2, tableau ≈ 2,15 à 2,4). Au-delà : -6 en montage, donc jamais publiée.
-MOTS_MAX = {"neon": 95, "pixel": 125, "tableau": 125}
+MOTS_MAX = {"neon": 95, "pixel": 125, "tableau": 130}
 
 
 def trop_long(keyword: str, script: dict) -> str | None:
@@ -157,20 +238,78 @@ def trop_long(keyword: str, script: dict) -> str | None:
 
 
 # ------------------------------------------------------------------ éditorial
+SOURCES_REQUISES = ("MOMENT", "TACTIQUE", "DEBAT")          # sujets réels : pas d'article Wikipédia = pas de vidéo
+
+
+def famille(keyword: str) -> str:
+    """Date du jour + famille de sujets tirée au sort (6 fois sur 10 : actuel) pour les analyses."""
+    import datetime as dt
+    if base(keyword) != "TACTIQUE":
+        return ""
+    d = dt.date.today()
+    a = d.year if d.month >= 8 else d.year - 1
+    if random.random() < float(FC.get("part_actuel", 0.6)):
+        return (f"Nous sommes le {d.isoformat()} : saison {a}/{(a + 1) % 100:02d} en cours, la précédente est {a - 1}/{a % 100:02d}. FAMILLE IMPOSÉE : "
+                f"ACTUEL (ces deux saisons). Date toujours la saison à l'écran. Tes connaissances peuvent être en retard : préfère un "
+                f"sujet de {a - 1}/{a % 100:02d} bien documenté à une rumeur, et donne dans recherche_wikipedia l'article de la saison du club "
+                f"ou de la franchise, puis celui du coach ou du joueur.")
+    return ("FAMILLE IMPOSÉE : LÉGENDE RÉCENTE. 6 équipes ou joueurs différents, une question tactique précise chacun, avec l'article "
+            "de la saison ou de la finale dans recherche_wikipedia.")
+
+
+MOTS_TACTIQUES = ("tactic", "formation", "press", "midfield", "defen", "attack", "corner", "set piece", "set-piece", "possession", "counter",
+                  "winger", "full-back", "fullback", "striker", "playmak", "style of play", "position", "role", "system", "offen",
+                  "screen", "pick", "three-point", "rebound", "assist", "spacing", "triangle", "motion", "coach", "manager", "goals", "points")
+
+
+def analyse_facts(concept: dict, run, sp: str) -> dict:
+    """Vérification propre aux analyses de jeu : dans des articles entiers, on garde surtout les paragraphes qui parlent de jeu
+    (« Style of play », « Tactics »…), souvent absents du début de l'article."""
+    qs = [q for q in (concept.get("recherche_wikipedia") or []) if q] + [concept["titre"]]
+    arts = sources.gather(qs[:4], max_articles=4, max_chars=120000, per_query=1)
+    if not arts:
+        return {"verdict": "incertain", "faits_verifies": [], "sources": []}
+    docs = []
+    for i, a in enumerate(arts):
+        paras = [x for x in a["texte"].split("\n") if len(x) > 80]
+        note = lambda x: sum(x.lower().count(m) for m in MOTS_TACTIQUES) / (len(x) ** 0.5)     # noqa: E731
+        garde = set(sorted(range(len(paras)), key=lambda k: -note(paras[k]))[:14]) | {0, 1}
+        docs.append(f"[A{i + 1}] {a['titre']} ({a['url']})\n" + "\n".join(p[:1400] for k, p in enumerate(paras) if k in garde)[:11000])
+    d = ask(f"""Tu es analyste vidéo {'NBA' if sp == 'basket' else 'foot'} diplômé. Sujet : {concept['titre']} ({concept.get('histoire', '')}).
+Articles Wikipédia :
+{chr(10).join(docs)}
+
+- verdict : "vrai" si les articles confirment l'équipe, la période et l'idée centrale ; "partiellement_vrai" si une partie seulement ;
+  "faux" s'ils contredisent ; "incertain" s'ils n'en parlent pas.
+- faits_verifies : 6 à 14 faits ÉCRITS dans les articles (saison, coach, joueurs, système, rôle, résultats, chiffres), avec leur source.
+- mecanisme : 5 à 8 étapes concrètes du mécanisme de jeu, dans l'ordre (qui, où sur le terrain, quand, quel adversaire doit choisir, quel espace).
+  Uniquement ce qui est écrit OU largement documenté et dont tu es CERTAIN pour cette équipe à cette période. Un doute = tu n'écris pas.
+  AUCUN chiffre ici.
+- composition : les joueurs réellement titulaires à cette période, avec poste et numéro si tu en es certain (numéro null sinon).
+- nuances : ce qui ne doit pas être affirmé.
+JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"mecanisme":["…"],"composition":[{{"nom":"…","poste":"…","numero":null}}],
+"nuances":"…"}}""", run=run, temperature=0.1, timeout=240)
+    d["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) and f.get("fait") else str(f)
+                           for f in d.get("faits_verifies") or []]
+    d["sources"] = [{"titre": a["titre"], "url": a["url"]} for a in arts]
+    return d
+
+
 def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
-    look = LOOKS[keyword]
+    look, sp = LOOKS[keyword], sport(keyword)
     impose = (f"\nSUJET IMPOSÉ PAR LE PATRON (obligatoire) : « {sujet} ». Les 6 concepts sont 6 angles de CE sujet "
               f"(garde son idée, rends-la la plus virale possible). Si le sujet mélange un vrai joueur et une situation "
               f"interdite par la règle ci-dessous, garde le joueur et remplace la situation par une équivalente autorisée.\n"
               f"{VRAIS_NOMS}") if sujet else ""
-    prompt = f"""Tu es le rédacteur en chef d'une chaîne foot anglophone (TikTok, Reels, Shorts) au style animé propre
+    prompt = f"""Tu es le rédacteur en chef d'une chaîne {"foot et basket (vidéo BASKET aujourd'hui)" if sp == "basket" else "foot"} anglophone (TikTok, Reels, Shorts) au style animé propre
 et reconnaissable. Format du jour : {keyword}.
 {ANGLES[keyword]}{impose}
+{famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
 comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de partager.
-{"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if keyword in ("MOMENT", "TACTIQUE") else ""}
+{"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if base(keyword) in SOURCES_REQUISES else ""}
 JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","premiere_phrase":"1re phrase de la voix",
 "recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10}}]}}"""
     data = ask(prompt, run=run, temperature=0.95)
@@ -182,22 +321,33 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
     return cs
 
 
+def schema(keyword: str) -> str:
+    look = LOOKS[keyword]
+    if sport(keyword) != "basket":
+        return SCHEMA[look]
+    return SCHEMA_BASKET if look == "tableau" else SCHEMA[look] + "\n" + BASKET_VISUEL[look]
+
+
 def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     look = LOOKS[keyword]
     fix = f"\nCorrige impérativement :\n{critique}\n" if critique else ""
     fix += f"\nLONGUEUR : {MOTS_MAX[look]} mots MAXIMUM au total (toutes les phrases additionnées).\n"
     faits = ""
-    if keyword == "MOMENT":
+    if base(keyword) in ("MOMENT", "DEBAT"):
         faits = (f"Faits vérifiés (SEULE matière autorisée pour les faits, chiffres et noms) : "
                  f"{json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
                  f"À ne pas affirmer : {facts.get('nuances', '')}")
-    elif keyword == "TACTIQUE" and facts.get("faits_verifies"):
-        faits = (f"Faits vérifiés (les SEULS chiffres, noms, scores et dates autorisés ; le mécanisme tactique, lui, "
-                 f"peut être expliqué avec ton savoir de coach, sans inventer de statistique) : "
-                 f"{json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}")
-    if keyword in ("FICTION", "DELIRE"):
+    elif base(keyword) == "TACTIQUE" and facts.get("faits_verifies"):
+        faits = (f"Faits vérifiés (les SEULS chiffres, scores et dates autorisés) : "
+                 f"{json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
+                 f"Mécanisme à expliquer, étape par étape (ne rien ajouter de contradictoire) : "
+                 f"{json.dumps(facts.get('mecanisme', []), ensure_ascii=False)}\n"
+                 f"Joueurs réels à placer sur le terrain, au bon poste (ne montre un numéro que s'il est donné ici) : "
+                 f"{json.dumps(facts.get('composition', []), ensure_ascii=False)}\n"
+                 f"À ne pas affirmer : {facts.get('nuances', '')}")
+    if base(keyword) in ("FICTION", "DELIRE"):
         faits = "C'est une FICTION / PARODIE assumée.\n" + VRAIS_NOMS
-    elif keyword in ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE"):
+    else:
         faits += "\n" + VRAIS_NOMS
     prompt = f"""Vidéo verticale « {concept['titre']} » ({keyword}). Principe : {concept.get('histoire', '')}
 1re phrase proposée : {concept.get('premiere_phrase', '')}
@@ -207,7 +357,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {lessons()[0]}
 {chr(10).join("- " + x for x in lessons()[1].get(keyword, []))}
 {writer.recipe_guide()}
-{SCHEMA[look]}
+{schema(keyword)}
 {fix}
 Écris la vidéo complète : 10 à 18 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
 JSON : {{"titre":"titre ≤ 60 car.","accroche":{{"petit":"2-4 mots","grand":"2-4 mots chocs"}},
@@ -279,7 +429,7 @@ def lessons_update() -> str | None:
     if len(crit) < 3:
         return None
     rec = stats.recipe() or {}
-    d = ask(f"""Tu es le directeur artistique d'une chaîne foot animée (formats : {', '.join(LOOKS)}).
+    d = ask(f"""Tu es le directeur artistique d'une chaîne foot et basket animée (formats : {', '.join(LOOKS)}).
 Critiques du contrôle qualité sur les dernières vidéos : {json.dumps(crit[-40:], ensure_ascii=False)[:9000]}
 Ce qui marche sur NOS comptes (vues, partages, commentaires) : {json.dumps(rec, ensure_ascii=False)[:3000]}
 Écris 8 à 12 règles COURTES, concrètes et vérifiables pour que les prochaines vidéos soient meilleures (accroche,
@@ -294,19 +444,25 @@ JSON : {{"lecons":["…"],"par_format":{{"DELIRE":["…"]}}}}""", temperature=0.
 
 
 def judge(keyword: str, script: dict, facts: dict, run) -> dict:
+    b, sp = base(keyword), sport(keyword)
     regle = {
         "MOMENT": f"Faits vérifiés (seule vérité admise) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
                   "- affirmations_non_sourcees : phrases qui affirment un fait ABSENT des faits vérifiés.",
-        "TACTIQUE": "- affirmations_non_sourcees : erreurs de tactique ou de vocabulaire (ce qu'un coach diplômé corrigerait).",
+        "TACTIQUE": "- affirmations_non_sourcees : erreurs de tactique, de règle ou de vocabulaire (ce qu'un coach diplômé corrigerait), "
+                    "joueur à un poste ou dans une équipe qui n'est pas la sienne à cette période, schéma qui contredit la phrase.\n"
+                    "- precision : scenario 13 MAXIMUM si une phrase clé pourrait décrire n'importe quelle équipe, ou si le spectateur "
+                    "ne sait pas QUI bouge, OÙ est l'espace et POURQUOI le défenseur est piégé.",
+        "DEBAT": f"Faits vérifiés (seule vérité admise) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
+                 "- affirmations_non_sourcees : chiffre ou fait ABSENT de ces faits. scenario 13 MAXIMUM si un camp est avantagé.",
         "MOTIVATION": "- affirmations_non_sourcees : statistiques ou études chiffrées inventées présentées comme vraies.",
         "REMISE": "- affirmations_non_sourcees : statistiques ou études chiffrées inventées présentées comme vraies.",
-    }.get(keyword, "- affirmations_non_sourcees : [] (fiction).")
-    if keyword == "TACTIQUE" and facts.get("faits_verifies"):
+    }.get(b, "- affirmations_non_sourcees : [] (fiction).")
+    if b == "TACTIQUE" and facts.get("faits_verifies"):
         regle += (f"\nFaits vérifiés : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
                   "  -> ajoute aux affirmations_non_sourcees tout chiffre, score ou date absent de ces faits.")
-    e = ask(f"""Tu es le contrôleur qualité sans indulgence d'une chaîne foot ({keyword}).
+    e = ask(f"""Tu es le contrôleur qualité sans indulgence d'une chaîne {sp} ({keyword}).
 Vidéo : {json.dumps([p['texte'] for p in script['plans']], ensure_ascii=False)}
-Plans (ce qu'on voit) : {json.dumps([{k: v for k, v in p.items() if k != 'texte'} for p in script['plans']], ensure_ascii=False)[:6000]}
+Plans (ce qu'on voit) : {json.dumps([{k: v for k, v in p.items() if k != 'texte'} for p in script['plans']], ensure_ascii=False)[:16000]}
 Évalue :
 - accroche (0-20) : la 1re phrase et le visuel d'ouverture obligent-ils à rester ?
 - scenario (0-20) : clair, ça monte, relances, zéro remplissage, chute réussie, chaque plan montre ce qui est dit.
@@ -454,7 +610,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     if voice is None:
         run.step("voix")
         voix = FC.get("voix_edge", {}).get(look) or CFG["voix"]["liste"][0]
-        voice = narrate(script["narration"], voix, FC.get("debit", {}).get(look, "+4%"), run.dir, tag, consigne=VOIX[look])
+        voice = narrate(script["narration"], voix, FC.get("debit", {}).get(look, "+4%"), run.dir, tag, consigne=VOIX_BASKET if look == "tableau" and sport(keyword) == "basket" else VOIX[look])
     total = float(voice["duration"]) + 0.9
     words = [dict(w) for w in voice["words"]]
     toks = script["narration"].split()
@@ -464,7 +620,8 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     plans = timeline(script, words, total)
     hook_d = 2.0 if script["accroche"].get("grand") else 0
     plan = {"look": look, "seed": seed, "plans": plans, "words": words,
-            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, "")}
+            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""),
+            "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
     spath = run.dir / f"{tag}.sfx.wav"
     _wav(spath, sfx(plans, look, total, seed) * 32767 * 0.5)
     from .music import for_theme
@@ -517,9 +674,9 @@ def evaluate(video: dict, editorial: dict, keyword: str, facts: dict) -> dict:
     det["originalite"] = int(min(5, max(0, e.get("originalite", 0))))
     if e.get("contenu_interdit"):
         elim.append("contenu interdit")
-    if e.get("affirmations_non_sourcees") and keyword in ("MOMENT", "TACTIQUE"):
+    if e.get("affirmations_non_sourcees") and base(keyword) in SOURCES_REQUISES:
         elim.append("affirmation non vérifiée")
-    if keyword == "MOMENT" and not facts.get("sources"):
+    if base(keyword) in ("MOMENT", "DEBAT") and not facts.get("sources"):
         elim.append("information non vérifiée")
     det["mesures"] = {"duree_s": round(dur, 1), "lufs": lufs, "noir_s": blk}
     score = sum(det[k] for k in ("accroche", "scenario", "visuel", "audio", "montage", "sous_titres", "originalite"))
@@ -540,9 +697,11 @@ def choose_format() -> str:
 
 def format_for(sujet: str, run) -> str:
     """IDEE <sujet> : le système choisit le meilleur format pour l'idée."""
-    d = ask(f"""Idée de vidéo foot : « {sujet} ». Choisis LE format qui la rendra la plus virale :
+    d = ask(f"""Idée de vidéo foot ou basket : « {sujet} ». Choisis LE format qui la rendra la plus virale :
 TACTIQUE (explication tactique en pions), MOMENT (vrai moment/match décortiqué), MOTIVATION, REMISE (remise en
 question), FICTION (histoire émouvante de joueur), DELIRE (histoire absurde et drôle).
+Si l'idée parle de BASKET, choisis parmi : BASKET (analyse de jeu), BDEBAT (débat, comparaison), BWHATIF (et si…), BMOTIVATION,
+BREMISE (remise en question).
 JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2)
     f = str(d.get("format", "")).upper()
     return f if f in LOOKS else "DELIRE"
@@ -557,8 +716,12 @@ def rotation_pick() -> str:
     from . import stats
     fen = int(FC.get("rotation_fenetre", 10))
     auto = [r for r in all_runs() if r.get("foot") and r.get("auto") and r.get("keyword") in LOOKS]
-    recent = [r["keyword"] for r in auto[-(fen - 1):]]
-    cands = [k for k in THEMES if k in LOOKS]
+    # part du basket (30 %) comptée sur les vidéos réellement envoyées, jamais deux basket trop proches
+    postees = [sport(r["keyword"]) for r in auto if any(v.get("statut") for v in (r.get("videos") or {}).values())]
+    quota = round(fen * float(FC.get("part_basket", 0.3)))
+    sp = "basket" if postees[-(fen - 1):].count("basket") < quota and "basket" not in postees[-2:] else "foot"
+    cands = [k for k in THEMES if k in LOOKS and sport(k) == sp]
+    recent = [r["keyword"] for r in auto if sport(r["keyword"]) == sp][-(fen - 1 if sp == "foot" else 7):]
     missing = [k for k in cands if k not in recent]
     if missing:
         last = {k: max([i for i, r in enumerate(auto) if r["keyword"] == k], default=-1) for k in missing}
@@ -580,16 +743,18 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
     try:
         if not run.d.get("concept"):
             run.step("concepts")
-            for c in plan_concepts(keyword, run, sujet)[:3]:
+            b = base(keyword)
+            for c in plan_concepts(keyword, run, sujet)[:4]:
                 f = {}
-                if keyword == "MOMENT" or (keyword == "TACTIQUE" and sujet):
+                if b in SOURCES_REQUISES:
                     run.step("vérification des faits")
-                    f = writer.fact_check(c, run)
-                    ok = f.get("verdict") in ("vrai", "partiellement_vrai") and f.get("faits_verifies")
-                    if keyword == "MOMENT" and not ok:
+                    f = analyse_facts(c, run, sport(keyword)) if b == "TACTIQUE" else writer.fact_check(c, run)
+                    ok = f.get("verdict") in ("vrai", "partiellement_vrai") and f.get("faits_verifies") \
+                        and (b != "TACTIQUE" or len(f.get("mecanisme") or []) >= 3)
+                    if not ok and not (sujet and b == "TACTIQUE"):
                         continue
-                    if not ok:                   # tactique : le mécanisme reste expliquable, sans aucun chiffre
-                        f = {"faits_verifies": [], "sources": []}
+                    if not ok:                   # ton sujet : le mécanisme reste expliquable, sans aucun chiffre
+                        f = {**f, "faits_verifies": [], "sources": []}
                 c["fingerprint"] = fingerprint(c["titre"])
                 run.d["concept"], run.d["facts"] = c, f
                 run.save()
@@ -608,8 +773,14 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             if long and r < CFG["qualite"].get("max_corrections", 2):
                 critique = "\n".join(x for x in (critique, long) if x)
                 continue
+            soucis = terrain.controle(script, sport(keyword)) if LOOKS[keyword] == "tableau" else []
+            if soucis and r < CFG["qualite"].get("max_corrections", 2):      # corrigé avant de payer un appel au juge
+                critique = "\n".join([critique or "", "SCHÉMA INCOHÉRENT : " + " | ".join(soucis)]).strip()
+                continue
             ed = judge(keyword, script, facts, run)
-            if not ed.get("contenu_interdit") and not (ed.get("affirmations_non_sourcees") and keyword in ("MOMENT", "TACTIQUE")) \
+            if soucis:
+                ed["scenario"] = max(0, int(ed.get("scenario", 0) or 0) - min(3, len(soucis)))
+            if not ed.get("contenu_interdit") and not (ed.get("affirmations_non_sourcees") and base(keyword) in SOURCES_REQUISES) \
                     and ed.get("accroche", 0) + ed.get("scenario", 0) >= 32:
                 break
             critique = ed.get("critique", "")
@@ -621,6 +792,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         except Exception as e:
             log.warning("critique non enregistrée : %s", e)
         mention = "Fictional story, animated with code. Voice generated with AI." if keyword in ("FICTION", "DELIRE") \
+            else "Hypothetical story, animated with code. Voice generated with AI." if keyword == "BWHATIF" \
             else "Animated with code. Voice generated with AI."
         src = facts.get("sources") or []
         for p in [p for p in ("youtube", "tiktok", "instagram") if CFG["plateformes"][p].get("actif", True)]:
@@ -636,7 +808,9 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             run.step("publication")
             for p, v in run.d["videos"].items():
                 meta = {**v["meta"], "format": "short",
-                        "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:5] + CFG["publication"]["hashtags_fixes"]))[:6]}
+                        "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:5] 
+                                                      + (["#basketball", "#nba"] if sport(keyword) == "basket"
+                                                         else CFG["publication"]["hashtags_fixes"])))[:7]}
                 if heure:                                 # créneau auto : en ligne pile à l'heure prévue
                     import datetime as _dt
                     try:

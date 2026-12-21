@@ -88,8 +88,10 @@ MENU_TXT = ("⚽ Choisis une vidéo avec les boutons (le système trouve le suje
             "  IDEE <ton idée> (le système choisit le format)\n"
             "Ajoute TEST devant pour recevoir la vidéo sans la publier.\n"
             "Formats : TACTIQUE (pions), MOMENT (vrai moment décortiqué), MOTIVATION, REMISE (remise en question), "
-            "FICTION (histoire de joueur), DELIRE (histoire absurde).")
-FOOT = ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE", "FICTION", "DELIRE")
+            "FICTION (histoire de joueur), DELIRE (histoire absurde).\n"
+            "Basket : BASKET (analyse), BDEBAT (débat), BWHATIF (et si…), BMOTIVATION, BREMISE.")
+FOOT = ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE", "FICTION", "DELIRE",
+        "BASKET", "BDEBAT", "BWHATIF", "BMOTIVATION", "BREMISE")
 
 
 def handle_foot(raw: str, from_poller: bool) -> str | None:

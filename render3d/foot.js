@@ -89,7 +89,7 @@ function drawCaptions(t, p) {
       const active = i === cur, said = i <= cur || cur < 0;
       const s = txts[i];
       if (look === "tableau" && active) {
-        ctx.fillStyle = "#3ef0a0"; rr(ctx, x - 10, y - size * 0.6, widths[k] + 20, size * 1.18, 8); ctx.fill();
+        ctx.fillStyle = ACC; rr(ctx, x - 10, y - size * 0.6, widths[k] + 20, size * 1.18, 8); ctx.fill();
         ctx.fillStyle = "#06231a"; ctx.fillText(s, x, y);
       } else if (look === "neon") {
         ctx.shadowColor = active ? "rgba(255,40,70,0.9)" : "rgba(255,255,255,0.35)"; ctx.shadowBlur = active ? 30 : 14;
@@ -108,24 +108,31 @@ function drawCaptions(t, p) {
 }
 
 // ================================================================== LOOK TABLEAU (terrain vu du dessus, pions)
-const PL = 105, PW = 68;                          // terrain vertical : x = largeur (0-68), y = longueur (0 = but adverse)
+let ACC = "#3ef0a0", ACR = "62,240,160", BASKET = false;   // couleur d'accent (vert foot, orange basket)
+let PL = 105, PW = 68, MID = [34, 52.5];                          // terrain vertical : x = largeur (0-68), y = longueur (0 = but adverse)
 const TEAM = { A: ["#3ef0a0", "#0b3b2c"], B: ["#9a7bff", "#2a1d5c"], N: ["#e8eef0", "#3a4448"] };
 let pitchLayer = null;
-function cam(c) { return { x: c?.x ?? 34, y: c?.y ?? 52.5, z: c?.zoom ?? 1, r: c?.rot ?? 0 }; }
+function cam(c) { return { x: c?.x ?? MID[0], y: c?.y ?? MID[1], z: c?.zoom ?? 1, r: c?.rot ?? 0 }; }
 function prepTableau() {
-  const state = {}, ball = { p: [34, 60] };
-  let camPrev = cam(null);
+  const state = {}, ball = { p: BASKET ? [25, 32] : [34, 60] };
+  let camPrev = cam(null), camFirst = true;
   for (const p of plans) {
     if (p.type !== "terrain") continue;
     p._start = {}; p._end = {};
     for (const [k, v] of Object.entries(state)) p._start[k] = { ...v };
     if (p.reset) for (const k of Object.keys(p._start)) delete p._start[k];
-    for (const pc of p.pions || []) p._start[pc.id] = { x: pc.x, y: pc.y, eq: pc.equipe || (p._start[pc.id] || {}).eq || "A", n: pc.n ?? (p._start[pc.id] || {}).n ?? "" };
+    for (const pc of p.pions || []) p._start[pc.id] = { x: pc.x, y: pc.y, eq: pc.equipe || (p._start[pc.id] || {}).eq || "A", n: pc.n ?? (p._start[pc.id] || {}).n ?? "", nom: pc.nom || (p._start[pc.id] || {}).nom || "" };
     for (const id of p.retirer || []) delete p._start[id];
     for (const [k, v] of Object.entries(p._start)) p._end[k] = { ...v };
     for (const m of p.mouvements || []) if (p._end[m.id] && m.a) { p._end[m.id].x = m.a[0]; p._end[m.id].y = m.a[1]; }
     for (const k of Object.keys(state)) delete state[k];
     Object.assign(state, JSON.parse(JSON.stringify(p._end)));
+    if (camFirst) {
+      const f0 = (p.fleches || []).find((f) => (f.style || "passe") === "passe"), src = f0 ? f0.de : p.ballon;
+      const q = typeof src === "string" ? p._start[src] : null;
+      if (q) ball.p = [q.x + 1.2, q.y - 1.2]; else if (Array.isArray(src)) ball.p = [...src];
+      camFirst = false;
+    }
     p._b0 = [...ball.p];
     let b1 = p.ballon ?? null;
     if (typeof b1 === "string") b1 = p._end[b1] ? [p._end[b1].x + 1.2, p._end[b1].y - 1.2] : null;
@@ -133,7 +140,7 @@ function prepTableau() {
     if (typeof p.ballon === "string" && !p._start[p.ballon]) p._b1 = [...ball.p];
     ball.p = [...p._b1];
     let c = p.camera;
-    if (!c && p.focus && p._end[p.focus]) c = { x: lerp(34, p._end[p.focus].x, 0.6), y: p._end[p.focus].y + 4, zoom: 1.3 };
+    if (!c && p.focus && p._end[p.focus]) c = { x: lerp(MID[0], p._end[p.focus].x, 0.6), y: p._end[p.focus].y + 4, zoom: 1.3 };
     p._c0 = camPrev; p._c1 = cam(c); camPrev = p._c1;
   }
 }
@@ -144,10 +151,30 @@ function pitchToScreen(cm, x, y) {
 }
 function drawPitchBg(t) {
   const g = ctx.createLinearGradient(0, 0, 0, H);
-  g.addColorStop(0, "#081418"); g.addColorStop(0.5, "#0c2327"); g.addColorStop(1, "#071114");
+  const f = BASKET ? ["#150d0a", "#2a1810", "#100a08"] : ["#081418", "#0c2327", "#071114"];
+  g.addColorStop(0, f[0]); g.addColorStop(0.5, f[1]); g.addColorStop(1, f[2]);
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 }
+function drawCourt(cm) {                             // demi-terrain NBA (pieds) : ligne de fond en haut
+  ctx.save();
+  const [ox, oy, s] = pitchToScreen(cm, 0, 0);
+  ctx.translate(ox, oy); ctx.rotate(cm.r); ctx.scale(s, s);
+  for (let i = -2; i < 27; i++) { ctx.fillStyle = i % 2 ? "rgba(255,170,90,0.055)" : "rgba(0,0,0,0.05)"; ctx.fillRect(i * 2, -4, 2, 55); }
+  ctx.fillStyle = "rgba(255,140,60,0.10)"; ctx.fillRect(17, 0, 16, 19);
+  ctx.strokeStyle = "rgba(255,205,150,0.55)"; ctx.lineWidth = 0.24; ctx.shadowColor = "rgba(255,150,70,0.5)"; ctx.shadowBlur = 10;
+  ctx.strokeRect(0, 0, 50, 47); ctx.strokeRect(17, 0, 16, 19); ctx.strokeRect(19, 0, 12, 19);
+  ctx.beginPath(); ctx.arc(25, 19, 6, 0, Math.PI); ctx.stroke();
+  ctx.save(); ctx.setLineDash([1, 1]); ctx.beginPath(); ctx.arc(25, 19, 6, Math.PI, 2 * Math.PI); ctx.stroke(); ctx.restore();
+  const a = Math.acos(22 / 23.75);                    // ligne à 3 points : droite dans les corners puis arc de 23,75 pieds
+  ctx.beginPath(); ctx.moveTo(47, 0); ctx.lineTo(47, 5.25 + 23.75 * Math.sin(a)); ctx.arc(25, 5.25, 23.75, a, Math.PI - a); ctx.lineTo(3, 0); ctx.stroke();
+  ctx.beginPath(); ctx.arc(25, 5.25, 4, 0, Math.PI); ctx.stroke();
+  ctx.beginPath(); ctx.arc(25, 47, 6, Math.PI, 2 * Math.PI); ctx.stroke();
+  ctx.lineWidth = 0.4; ctx.strokeStyle = "#ffffff"; ctx.beginPath(); ctx.moveTo(22, 4); ctx.lineTo(28, 4); ctx.stroke();
+  ctx.strokeStyle = "#ff5a2a"; ctx.beginPath(); ctx.arc(25, 5.25, 0.9, 0, 7); ctx.stroke();
+  ctx.restore();
+}
 function drawPitch(cm) {
+  if (BASKET) return drawCourt(cm);
   ctx.save();
   const [ox, oy, s] = pitchToScreen(cm, 0, 0);
   ctx.translate(ox, oy); ctx.rotate(cm.r); ctx.scale(s, s);
@@ -165,8 +192,8 @@ function drawPitch(cm) {
   }
   ctx.restore();
 }
-function piece(x, y, s, eq, n, focus, alpha) {
-  const r = Math.max(27, s * 1.85), [c1, c2] = TEAM[eq] || TEAM.A;
+function piece(x, y, s, eq, n, focus, alpha, nom) {
+  const r = BASKET ? Math.max(30, s * 1.6) : Math.max(27, s * 1.85), [c1, c2] = TEAM[eq] || TEAM.A;
   ctx.save(); ctx.globalAlpha = alpha;
   ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.beginPath(); ctx.ellipse(x + r * 0.12, y + r * 0.22, r * 1.02, r * 0.98, 0, 0, 7); ctx.fill();
   ctx.shadowColor = c1; ctx.shadowBlur = focus ? 46 : 18;
@@ -181,6 +208,11 @@ function piece(x, y, s, eq, n, focus, alpha) {
     ctx.fillStyle = "#04201a"; ctx.font = `800 ${Math.round(r * 0.95)}px InterX`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
     ctx.fillText(String(n), x, y + r * 0.04);
   }
+  if (nom) {                                          // nom du joueur sous le pion
+    ctx.font = `800 ${Math.round(Math.max(22, r * 0.72))}px InterX`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.lineWidth = 7; ctx.lineJoin = "round"; ctx.strokeStyle = "rgba(4,10,12,0.9)"; ctx.strokeText(nom, x, y + r * 1.62);
+    ctx.fillStyle = "#ffffff"; ctx.fillText(nom, x, y + r * 1.62);
+  }
   if (focus) {
     ctx.strokeStyle = c1; ctx.lineWidth = r * 0.12; ctx.shadowColor = c1; ctx.shadowBlur = 24;
     ctx.beginPath(); ctx.arc(x, y, r * (1.45 + 0.08 * Math.sin(focus * 6)), 0, 7); ctx.stroke();
@@ -189,9 +221,10 @@ function piece(x, y, s, eq, n, focus, alpha) {
 }
 function arrow(pts, k, style, s) {
   if (k <= 0) return;
-  const col = { passe: "#e9fff7", course: "#3ef0a0", tir: "#ffd84a", danger: "#ff3b5c", adverse: "#9a7bff" }[style] || "#e9fff7";
+  const col = { passe: "#e9fff7", course: ACC, dribble: "#ffffff", ecran: "#ffd84a", tir: "#ffd84a", danger: "#ff3b5c", adverse: "#9a7bff" }[style] || "#e9fff7";
   ctx.save(); ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = s * (style === "tir" ? 0.55 : 0.34); ctx.lineCap = "round";
   ctx.shadowColor = col; ctx.shadowBlur = 16;
+  if (style === "dribble") ctx.setLineDash([s * 0.35, s * 0.7]);
   if (style === "course" || style === "adverse" || style === "danger") ctx.setLineDash([s * 1.1, s * 0.8]);
   // courbe de Bézier (légère pour une course, droite pour une passe)
   const [a, b] = pts, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
@@ -201,7 +234,10 @@ function arrow(pts, k, style, s) {
   ctx.beginPath(); ctx.moveTo(a[0], a[1]);
   for (let u = 0.04; u <= k + 1e-6; u += 0.04) { const p = P(u); ctx.lineTo(p[0], p[1]); }
   ctx.stroke(); ctx.setLineDash([]);
-  if (k > 0.96) {
+  if (k > 0.96 && style === "ecran") {                // écran : barre perpendiculaire au bout
+    const p1 = P(1), p0 = P(0.94), g = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]) + Math.PI / 2, h = s * 1.8;
+    ctx.beginPath(); ctx.moveTo(p1[0] - h * Math.cos(g), p1[1] - h * Math.sin(g)); ctx.lineTo(p1[0] + h * Math.cos(g), p1[1] + h * Math.sin(g)); ctx.stroke();
+  } else if (k > 0.96) {
     const p1 = P(1), p0 = P(0.94), ang = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]), h = s * 1.5;
     ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p1[0] - h * Math.cos(ang - 0.45), p1[1] - h * Math.sin(ang - 0.45));
     ctx.lineTo(p1[0] - h * Math.cos(ang + 0.45), p1[1] - h * Math.sin(ang + 0.45)); ctx.closePath(); ctx.fill();
@@ -233,7 +269,7 @@ function drawTerrain(p, u, d, t) {
   for (const z of p.zones || []) {
     const kz = easeOut((u - 0.15) / 0.5); if (kz <= 0) continue;
     const [x0, y0] = pitchToScreen(cm, z.x, z.y), [x1, y1] = pitchToScreen(cm, z.x + z.w, z.y + z.h);
-    const col = z.couleur === "rouge" ? "255,59,92" : "62,240,160";
+    const col = z.couleur === "rouge" ? "255,59,92" : ACR;
     ctx.save(); ctx.globalAlpha = kz; ctx.fillStyle = `rgba(${col},0.14)`; ctx.strokeStyle = `rgba(${col},0.95)`; ctx.lineWidth = 4;
     ctx.shadowColor = `rgb(${col})`; ctx.shadowBlur = 20;
     rr(ctx, Math.min(x0, x1), Math.min(y0, y1), Math.abs(x1 - x0), Math.abs(y1 - y0), 10); ctx.fill(); ctx.stroke();
@@ -257,7 +293,7 @@ function drawTerrain(p, u, d, t) {
   for (const id of ids) {
     const q = pos(id, km); const [x, y] = pitchToScreen(cm, q[0], q[1]);
     const fresh = !Object.keys(p._start).includes(id);
-    piece(x, y, s, p._end[id].eq, p._end[id].n, id === p.focus ? t + 1 : 0, p.focus && id !== p.focus && p.attenuer ? 0.45 : 1);
+    piece(x, y, s, p._end[id].eq, p._end[id].n, id === p.focus ? t + 1 : 0, p.focus && id !== p.focus && p.attenuer ? 0.45 : 1, p._end[id].nom);
   }
   // ballon
   if (p.ballon !== false) {
@@ -265,20 +301,29 @@ function drawTerrain(p, u, d, t) {
     const bx = lerp(p._b0[0], p._b1[0], kb), by = lerp(p._b0[1], p._b1[1], kb), lift = Math.sin(Math.PI * kb) * (Math.hypot(p._b1[0] - p._b0[0], p._b1[1] - p._b0[1]) > 15 ? 2.2 : 0.4);
     const [x, y] = pitchToScreen(cm, bx, by);
     ctx.fillStyle = "rgba(0,0,0,0.5)"; ctx.beginPath(); ctx.ellipse(x + 4, y + 6, s * 0.75, s * 0.6, 0, 0, 7); ctx.fill();
-    ctx.save(); ctx.shadowColor = "#fff"; ctx.shadowBlur = 18; ctx.fillStyle = "#ffffff";
+    ctx.save(); ctx.shadowColor = "#fff"; ctx.shadowBlur = 18; ctx.fillStyle = BASKET ? "#ff8a2b" : "#ffffff";
     ctx.beginPath(); ctx.arc(x, y - lift * s, s * 0.72 * (1 + lift * 0.08), 0, 7); ctx.fill(); ctx.restore();
   }
   // étiquettes sur le terrain
   for (const e of p.etiquettes || []) {
     const ke = easeOut((u - 0.3) / 0.4); if (ke <= 0) continue;
-    const q = resolve(e.sur || [e.x, e.y], true) || [34, 52]; const [x, y] = pitchToScreen(cm, q[0], q[1]);
-    ctx.save(); ctx.globalAlpha = ke; spaced(typeText(e.texte.toUpperCase(), ke * 1.3), x, y - s * 3.2, 26, "#bfffe6", "rgba(62,240,160,0.8)", "center", 0.14); ctx.restore();
+    const q = resolve(e.sur || [e.x, e.y], true) || MID; const [x, y] = pitchToScreen(cm, q[0], q[1]);
+    ctx.save(); ctx.globalAlpha = ke; spaced(typeText(e.texte.toUpperCase(), ke * 1.3), x, y - s * 3.2, 26, "#bfffe6", `rgba(${ACR},0.8)`, "center", 0.14); ctx.restore();
   }
-  if (p.titre) {
+  const accrocheVisible = cfg.accroche && t < (cfg.accroche.duree || 2.2);      // jamais deux titres superposés
+  if (p.titre && !accrocheVisible) {
     const kt = (u - 0.05) / 0.55;
-    spaced(typeText(p.titre.toUpperCase(), kt), W / 2, H * 0.215, 62, "#3ef0a0", "rgba(62,240,160,0.9)", "center", 0.12);
+    const T = p.titre.toUpperCase(), nT = [...T].length;
+    spaced(typeText(T, kt), W / 2, H * 0.215, Math.min(62, Math.floor(W * 0.88 / (nT * 0.86))), ACC, `rgba(${ACR},0.9)`, "center", 0.12);
   }
-  if (p.stats) drawStats(p.stats, u);
+  if (p.stats && !accrocheVisible) drawStats(p.stats, u);
+  else if (cfg.equipes && !p.titre && !(cfg.accroche && t < (cfg.accroche.duree || 2.2))) drawEquipes();
+}
+function drawEquipes() {                              // légende : qui est en couleur, qui est en violet
+  [["A", 0.29], ["B", 0.71]].forEach(([k, fx]) => {
+    const n = cfg.equipes[k]; if (!n) return;
+    spaced(String(n).toUpperCase().slice(0, 16), W * fx, H * 0.215, 30, TEAM[k][0], null, "center", 0.08);
+  });
 }
 function drawStats(stats, u) {
   stats.forEach((st, i) => {
@@ -296,14 +341,14 @@ function drawStats(stats, u) {
 }
 function drawListe(p, u, d) {
   drawPitchBg(0);
-  const cmv = { x: 34, y: 60, z: 1.0 + 0.03 * u / d, r: 0 }; drawPitch(cmv);
+  const cmv = { x: MID[0], y: BASKET ? 27 : 60, z: 1.0 + 0.03 * u / d, r: 0 }; drawPitch(cmv);
   ctx.fillStyle = "rgba(4,12,14,0.55)"; ctx.fillRect(0, 0, W, H);
   const items = p.items || [], n = items.length;
   items.forEach((it, i) => {
     const ki = easeOut((u - (i / Math.max(1, n)) * d * 0.7) / 0.35);
     const y = H * 0.22 + i * 84;
     ctx.save(); ctx.globalAlpha = 0.28 + 0.72 * clamp(ki, 0, 1); ctx.font = `800 64px InterX`; ctx.textAlign = "center";
-    ctx.fillStyle = "#ffffff"; ctx.shadowColor = "rgba(62,240,160,0.6)"; ctx.shadowBlur = ki > 0.9 ? 18 : 0; ctx.fillText(it, W / 2, y); ctx.restore();
+    ctx.fillStyle = "#ffffff"; ctx.shadowColor = `rgba(${ACR},0.6)`; ctx.shadowBlur = ki > 0.9 ? 18 : 0; ctx.fillText(it, W / 2, y); ctx.restore();
   });
 }
 
@@ -320,6 +365,7 @@ const POSES = {
   agenouille: [10, 14, [30, 40], [-6, 30], [88, -88], [0, -88]],
   frappe:     [-12, -4, [-70, 10], [60, 10], [70, 20], [-24, 0]],
   pointe:     [0, -4, [14, 0], [96, 0], [5, 0], [-5, 0]],
+  shoot:      [-4, -10, [158, 14], [-172, 24], [12, -10], [-8, 0]],
   allonge:    [92, 0, [70, 0], [110, 0], [-88, 0], [-92, 0]],
   doute:      [4, 20, [30, 120], [-8, 6], [5, 0], [-5, 0]],
   pose_brique: [64, 26, [100, 20], [110, 10], [70, -80], [0, -70]],
@@ -382,7 +428,7 @@ function prop(pr, u, d) {
   const x = (pr.x ?? 0.5) * W, fl = FLOOR(), k = clamp(u / Math.max(0.3, d * 0.8), 0, 1);
   const prog = lerp(pr.de ?? 0, pr.a ?? pr.de ?? 1, ease(k));
   ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
-  switch (pr.type) {
+  switch (BASKET && pr.type === "but" ? "panier" : pr.type) {
     case "mur": {                                     // mur de briques qui monte
       const rows = Math.round(prog * (pr.rangs || 14)), bw = 76, bh = 38, cols = pr.largeur || 4;
       for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
@@ -392,10 +438,26 @@ function prop(pr, u, d) {
       }
       break;
     }
+    case "panier": {                                  // panier de basket vu de côté
+      const d = pr.miroir ? -1 : 1; glowStroke("rgba(255,255,255,0.9)", 9, 18);
+      ctx.beginPath(); ctx.moveTo(x + 70 * d, fl); ctx.lineTo(x + 70 * d, fl - 520); ctx.lineTo(x + 6 * d, fl - 560); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x, fl - 660); ctx.lineTo(x, fl - 500); ctx.stroke();
+      glowStroke("#ff2e4d", 10, 24); ctx.beginPath(); ctx.moveTo(x - 8 * d, fl - 530); ctx.lineTo(x - 108 * d, fl - 530); ctx.stroke();
+      ctx.strokeStyle = "rgba(255,255,255,0.45)"; ctx.lineWidth = 3; ctx.shadowBlur = 0;
+      for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(x - (12 + i * 24) * d, fl - 526); ctx.lineTo(x - (32 + i * 14) * d, fl - 440); ctx.stroke(); }
+      break;
+    }
     case "ballon": {
       let bx = x, by = fl - 34;
       if (pr.vers) { const kk = ease((u - (pr.t ?? 0.3) * d) / 0.7); bx = lerp(x, pr.vers[0] * W, kk); by = lerp(fl - 34, (pr.vers[1] ?? 0.5) * H, kk) - Math.sin(Math.PI * kk) * 160; }
       ctx.fillStyle = "#fff"; ctx.shadowColor = "#fff"; ctx.shadowBlur = 30; ctx.beginPath(); ctx.arc(bx, by, 32, 0, 7); ctx.fill();
+      if (BASKET) {
+        ctx.fillStyle = "#ff8a2b"; ctx.shadowColor = "#ff8a2b"; ctx.beginPath(); ctx.arc(bx, by, 33, 0, 7); ctx.fill();
+        ctx.shadowBlur = 0; ctx.strokeStyle = "#2a1208"; ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.moveTo(bx - 33, by); ctx.lineTo(bx + 33, by); ctx.moveTo(bx, by - 33); ctx.lineTo(bx, by + 33); ctx.stroke();
+        ctx.beginPath(); ctx.arc(bx - 38, by, 26, -0.9, 0.9); ctx.stroke(); ctx.beginPath(); ctx.arc(bx + 38, by, 26, Math.PI - 0.9, Math.PI + 0.9); ctx.stroke();
+        break;
+      }
       ctx.shadowBlur = 0; ctx.fillStyle = "#1a0d10"; ctx.beginPath(); ctx.arc(bx, by, 11, 0, 7); ctx.fill();
       for (let i = 0; i < 5; i++) { const a = i * 1.2566; ctx.beginPath(); ctx.arc(bx + Math.cos(a) * 24, by + Math.sin(a) * 24, 6, 0, 7); ctx.fill(); }
       break;
@@ -508,8 +570,21 @@ function dither(y0, y1, c1, c2, r) { for (let y = y0; y < y1; y++) { const k = (
 function bands(y0, y1, cols) { const n = cols.length; for (let i = 0; i < n; i++) P(0, y0 + (y1 - y0) * i / n, pw(), (y1 - y0) / n + 1, cols[i]); }
 function grass(y0) {
   const w = pw(), h = ph();
+  if (BASKET) {                                       // terrain de rue
+    P(0, y0, w, h - y0, "#5b6472"); for (let i = 0; i < 60; i++) P((i * 53) % w, y0 + (i * 37) % (h - y0), 2, 1, "#525a67");
+    P(0, y0 + 3, w, 1, "#e9eef5"); P(w * 0.28, y0 + 3, 1, 46, "#e9eef5"); P(w * 0.72, y0 + 3, 1, 46, "#e9eef5"); P(w * 0.28, y0 + 49, w * 0.44, 1, "#e9eef5");
+    return;
+  }
   for (let i = 0; y0 + i * 10 < h; i++) P(0, y0 + i * 10, w, 10, i % 2 ? "#3f9a3a" : "#47a841");
   P(0, y0 + 2, w, 1, "#e9f5e1");
+}
+function hoopPx(cx, gy, k, net) {                     // panier de face : poteau, planche, arceau, filet
+  const top = gy - Math.round(74 * k);
+  P(cx - 2, top + 20, 4, gy - top - 20, "#3a404c"); P(cx - 18 * k, top, 36 * k, 24 * k, "#f2f5fa"); P(cx - 18 * k, top, 36 * k, 1, "#c8d0dc");
+  P(cx - 7 * k, top + 9 * k, 14 * k, 1, "#e6403c"); P(cx - 7 * k, top + 19 * k, 14 * k, 1, "#e6403c"); P(cx - 7 * k, top + 9 * k, 1, 10 * k, "#e6403c"); P(cx + 7 * k, top + 9 * k, 1, 11 * k, "#e6403c");
+  P(cx - 7 * k, top + 21 * k, 15 * k, 2, "#ff6a2a");
+  for (let i = 0; i < 9; i++) P(cx - 6 * k + (i % 2) + (net || 0), top + 23 * k + i, 12 * k - i, 1, i % 2 ? "rgba(255,255,255,0.65)" : "rgba(255,255,255,0.3)");
+  return top + 21 * k;
 }
 function goalPx(cx, gy, gw, gh, net) {
   P(cx - gw / 2, gy - gh, gw, 2, "#ffffff"); P(cx - gw / 2, gy - gh, 2, gh, "#ffffff"); P(cx + gw / 2 - 2, gy - gh, 2, gh, "#ffffff");
@@ -519,7 +594,20 @@ function goalPx(cx, gy, gw, gh, net) {
 function decor(name, u, seed) {
   const w = pw(), h = ph(), r = rng(seed);
   const G = Math.round(h * 0.58);
+  if (BASKET && (name === "stade" || name === "stade_nuit")) name = "parquet";
+  if (name === "playground") name = "quartier";
   switch (name) {
+    case "parquet": {                                 // salle : tribunes sombres, parquet brillant
+      P(0, 0, w, G, "#0d0f1c");
+      for (let y = Math.round(h * 0.14); y < G - 8; y += 4) for (let x = (y / 4) % 2 ? 0 : 2; x < w; x += 4) {
+        const v = r(), jump = Math.sin(u * 7 + x * 0.9 + y) > 0.7 ? 1 : 0;
+        P(x, y + 1 - jump, 3, 2, v < 0.35 ? "#d8743a" : v < 0.6 ? "#2a2f55" : v < 0.8 ? "#c9c9d4" : "#7a2438"); P(x + 1, y - jump, 2, 1, ["#f2c6a0", "#c98f62", "#8a5a3c", "#5e3b28"][(v * 40 | 0) % 4]);
+      }
+      P(0, G - 8, w, 8, "#1d2333"); for (let x = 0; x < w; x += 12) P(x, G - 7, 8, 4, ["#ffd84a", "#ff7a2a", "#3a7bff"][(x / 12) % 3 | 0]);
+      for (let y = G, i = 0; y < h; y += 6, i++) { P(0, y, w, 6, i % 2 ? "#c98a4b" : "#d19455"); for (let x = (i * 17) % 40; x < w; x += 40) P(x, y, 1, 6, "#b97b3f"); }
+      P(0, G + 3, w, 1, "#ffffff"); P(w * 0.28, G + 3, w * 0.44, 46, "rgba(200,60,40,0.55)"); P(w * 0.28, G + 49, w * 0.44, 1, "#ffffff"); P(w * 0.28, G + 3, 1, 46, "#ffffff"); P(w * 0.72, G + 3, 1, 46, "#ffffff");
+      break;
+    }
     case "stade": case "stade_nuit": {
       bands(0, h * 0.16, ["#070b1c", "#0b1230", "#101a40"]);
       for (let y = Math.round(h * 0.16); y < G - 8; y += 4) {
@@ -590,13 +678,13 @@ function personnage(c, x, y, act, ph, s = 2) {
   if (act === "celebre") y -= Math.round(Math.abs(Math.sin(ph * 0.8)) * 4) * s;
   if (act === "tombe") { Q(-9, -3, 7, 3, sh); Q(-2, -3, 3, 3, sho); Q(1, -3, 6, 2, so); Q(-13, -4, 4, 4, sk); if (hair) Q(-13, -5, 4, 2, hair); return; }
   Q(-3, 0, 9, 1, "rgba(0,0,0,0.25)");
-  if (act === "tir") { Q(-3, -6, 2, 6, so); Q(1, -8, 5, 2, so); Q(5, -8, 2, 2, "#111"); Q(-3, -1, 2, 1, "#111"); }
+  if (act === "tir" && !BASKET) { Q(-3, -6, 2, 6, so); Q(1, -8, 5, 2, so); Q(5, -8, 2, 2, "#111"); Q(-3, -1, 2, 1, "#111"); }
   else { Q(-3 + step, -6, 2, 5, so); Q(1 - step, -6, 2, 5, so); Q(-3 + step, -1, 2, 1, "#111"); Q(1 - step, -1, 2, 1, "#111"); }
   Q(-3, -9, 6, 3, sho);
   const bend = act === "triste" ? 1 : 0;
   Q(-4, -15 + bend, 8, 6, sh); Q(-4, -15 + bend, 8, 1, "rgba(255,255,255,0.25)");
   if (c.numero) Q(-1, -14 + bend, 2, 3, "#ffffff");
-  if (act === "celebre") { Q(-6, -21, 2, 6, sk); Q(4, -21, 2, 6, sk); }
+  if (act === "celebre" || (act === "tir" && BASKET)) { Q(-6, -21, 2, 6, sk); Q(4, -21, 2, 6, sk); }
   else if (act === "garde") { Q(-8, -15, 4, 2, sh); Q(4, -15, 4, 2, sh); Q(-9, -16, 2, 2, "#ffd84a"); Q(7, -16, 2, 2, "#ffd84a"); }
   else { const sw = run ? step : 0; Q(-6, -15 + bend + sw, 2, 5, sh); Q(4, -15 + bend - sw, 2, 5, sh); Q(-6, -10 + bend + sw, 2, 1, sk); Q(4, -10 + bend - sw, 2, 1, sk); }
   const hy = -21 + bend * 2, ey = hy + 2 + bend;
@@ -646,7 +734,8 @@ function drawPixel(p, u, d, t, idx) {
     grosPlan(p.gros_plan.perso || {}, p.gros_plan.expression || "neutre", u);
   } else {
     const goal = p.but;                               // {x: 0..1, taille}
-    if (goal) goalPx(goal.x * w, G + 10, 56 * (goal.taille || 1), 30 * (goal.taille || 1), p._goalHit && u > p._goalHit ? Math.round(Math.sin(u * 30)) : 0);
+    const rim = goal && BASKET ? hoopPx(goal.x * w, G + 12, goal.taille || 1, p.ballon && p.ballon.a === "but" && u > (p.ballon.t ?? 0.35) * d + 0.6 ? Math.round(Math.sin(u * 30)) : 0) : 0;
+    if (goal && !BASKET) goalPx(goal.x * w, G + 10, 56 * (goal.taille || 1), 30 * (goal.taille || 1), p._goalHit && u > p._goalHit ? Math.round(Math.sin(u * 30)) : 0);
     for (const c of p.personnages || []) {
       const k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1));
       const x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * w, y = G + 12 + (c.prof ?? 0.5) * 100;
@@ -658,7 +747,11 @@ function drawPixel(p, u, d, t, idx) {
       const a = [b.de?.[0] ?? 0.5, b.de?.[1] ?? 0.7];
       const to = b.a === "but" && goal ? [goal.x, -0.08] : (b.a || a);
       const bx = lerp(a[0], to[0], k) * w, by = (G + 12 + lerp(a[1], to[1], k) * 100 - 3) - Math.sin(Math.PI * k) * (b.lob ? 30 : 10);
-      P(bx - 2, by - 2, 4, 4, "#ffffff"); P(bx - 1, by - 1, 2, 2, "#333");
+      if (BASKET) {                                   // le ballon part des mains, monte en cloche et tombe dans l'arceau
+        const y0 = G + 12 + a[1] * 100 - 30, y1 = b.a === "but" && goal ? rim : G + 12 + to[1] * 100 - 26;
+        const yb = lerp(y0, y1, k) - Math.sin(Math.PI * k) * (b.a === "but" ? 42 : 12) + (b.a === "but" && k >= 1 ? Math.min(40, (u - t0 - 0.6) * 90) : 0);
+        P(bx - 3, yb - 3, 6, 6, "#ff8a2b"); P(bx - 3, yb, 6, 1, "#7a3410"); P(bx, yb - 3, 1, 6, "#7a3410");
+      } else { P(bx - 2, by - 2, 4, 4, "#ffffff"); P(bx - 1, by - 1, 2, 2, "#333"); }
     }
   }
   ctx.save(); ctx.imageSmoothingEnabled = false; ctx.drawImage(pc, 0, 0, w, h, 0, 0, W, H); ctx.restore();
@@ -691,7 +784,7 @@ function drawTexte(p, u, d) {                         // carton plein écran : �
     ctx.font = `${size}px Anton`;
     const sg = segs(ln.toUpperCase()); const tw = sg.reduce((n, s) => n + ctx.measureText(s.t).width, 0); let x = -tw / 2;
     for (const s of sg) {
-      const col = s.a ? (look === "tableau" ? "#3ef0a0" : look === "pixel" ? "#ffcf4a" : "#ff2e4d") : "#ffffff";
+      const col = s.a ? (look === "tableau" ? ACC : look === "pixel" ? "#ffcf4a" : "#ff2e4d") : "#ffffff";
       ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = s.a ? 40 : 10; ctx.textAlign = "left"; ctx.fillText(s.t, x, 0); x += ctx.measureText(s.t).width;
     }
     ctx.restore();
@@ -719,14 +812,16 @@ function drawAccroche(t) {
   if (cfg.look === "tableau") {
     spaced((a.petit || "").toUpperCase(), W / 2, H * 0.19, 30, "#cfe", null, "center", 0.22);
     ctx.translate(W / 2, H * 0.245); ctx.scale(k, k);
-    ctx.font = `128px Anton`; ctx.fillStyle = "#3ef0a0"; ctx.shadowColor = "#3ef0a0"; ctx.shadowBlur = 30; ctx.textBaseline = "middle"; ctx.fillText((a.grand || "").toUpperCase(), 0, 0);
+    ctx.font = `128px Anton`; { const w0 = ctx.measureText((a.grand || "").toUpperCase()).width, mx = W * 0.86; if (w0 > mx) ctx.font = `${Math.floor(128 * mx / w0)}px Anton`; } ctx.fillStyle = ACC; ctx.shadowColor = ACC; ctx.shadowBlur = 30; ctx.textBaseline = "middle"; ctx.fillText((a.grand || "").toUpperCase(), 0, 0);
   } else {
     ctx.translate(W / 2, H * 0.36); ctx.scale(k, k); ctx.textBaseline = "middle";
     ctx.font = `50px "Archivo Black"`; ctx.fillStyle = "#fff"; ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 20;
     ctx.font = `150px Anton`;
     const lines = wrapWords(ctx, (a.grand || "").toUpperCase(), W * 0.9);
-    ctx.font = `50px "Archivo Black"`; ctx.fillText((a.petit || "").toUpperCase(), 0, -lines.length * 75 - 70);
+    ctx.font = `50px "Archivo Black"`; { const wp = ctx.measureText((a.petit || "").toUpperCase()).width; if (wp > W * 0.88) ctx.font = `${Math.floor(50 * W * 0.88 / wp)}px "Archivo Black"`; }
+    ctx.fillText((a.petit || "").toUpperCase(), 0, -lines.length * 75 - 70);
     ctx.font = `150px Anton`; const col = cfg.look === "neon" ? "#ff2e4d" : "#ffcf4a"; ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 30;
+    const mw = Math.max(...lines.map((l) => ctx.measureText(l).width), 1); if (mw > W * 0.9) ctx.font = `${Math.floor(150 * W * 0.9 / mw)}px Anton`;
     lines.forEach((l, i) => ctx.fillText(l, 0, 10 + (i - (lines.length - 1) / 2) * 150));
   }
   ctx.restore();
@@ -734,8 +829,8 @@ function drawAccroche(t) {
 function drawSigle() {
   if (!cfg.sigle) return;
   ctx.save(); ctx.globalAlpha = 0.75;
-  spaced(cfg.sigle.toUpperCase(), 60, H * 0.165, 24, cfg.look === "tableau" ? "#3ef0a0" : "#ffffff", null, "left", 0.3);
-  if (cfg.look === "tableau") { ctx.fillStyle = "rgba(62,240,160,0.35)"; ctx.fillRect(60, H * 0.165 + 22, W - 120, 2); }
+  spaced(cfg.sigle.toUpperCase(), 60, H * 0.165, 24, cfg.look === "tableau" ? ACC : "#ffffff", null, "left", 0.3);
+  if (cfg.look === "tableau") { ctx.fillStyle = `rgba(${ACR},0.35)`; ctx.fillRect(60, H * 0.165 + 22, W - 120, 2); }
   ctx.restore();
 }
 
@@ -753,7 +848,9 @@ function drawPlan(p, t, idx) {
   }
 }
 window.init = async (c) => {
-  cfg = c; W = c.W; H = c.H; canvas.width = W; canvas.height = H;
+  cfg = c; BASKET = c.sport === "basket";
+  if (BASKET) { ACC = "#ff9f45"; ACR = "255,159,69"; TEAM.A = ["#ff9f45", "#5a2a08"]; PL = 47; PW = 50; MID = [25, 23.5]; }
+  W = c.W; H = c.H; canvas.width = W; canvas.height = H;
   plans = (c.plans || []).slice().sort((a, b) => a.s - b.s);
   words = c.words || [];
   pc = document.createElement("canvas"); pc.width = pw(); pc.height = ph(); px = pc.getContext("2d");

@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from .core import CFG, log, secret
+from .core import CFG, DATA, log, read_json, secret, write_json
 
 API = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads"
@@ -50,11 +50,15 @@ def gql(query: str, variables: dict | None = None) -> dict:
 
 
 _CANAL: tuple[str, str] | None = None
+_MEMO = DATA / "buffer.json"                    # canal gardé 7 jours : quota gratuit = 1000 appels / 30 jours
 
 
 def canal() -> tuple[str, str] | None:
     """(organisation, canal Instagram) connecté dans Buffer, ou None."""
     global _CANAL
+    m = read_json(_MEMO, {})
+    if _CANAL is None and m.get("canal") and time.time() - m.get("t", 0) < 7 * 86400:
+        _CANAL = tuple(m["canal"])
     if _CANAL is None:
         orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
         for o in orgs:
@@ -63,6 +67,7 @@ def canal() -> tuple[str, str] | None:
             for c in chans:
                 if c["service"] == "instagram" and not c["isDisconnected"] and not c["isLocked"]:
                     _CANAL = (o["id"], c["id"])
+                    write_json(_MEMO, {"canal": list(_CANAL), "t": time.time()})
                     return _CANAL
     return _CANAL
 
@@ -78,6 +83,7 @@ def envoyer(path: Path, org: str) -> str:
             "Upload-Length": str(size), "Content-Length": str(size),
             "Upload-Metadata": f"filename {b64(path.name)},organizationId {b64(org)}"})
     if r.status_code != 201:
+        oublier_canal()
         raise BufferError(f"Buffer envoi {r.status_code}: {r.text[:200]}")
     a = r.json()
     if a.get("status") == "failed":
@@ -91,6 +97,13 @@ def en_utc(iso: str) -> str:
     if t.tzinfo is None:
         t = t.replace(tzinfo=ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris")))
     return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
+def oublier_canal():
+    """Après une erreur : le canal a pu être déconnecté ou recréé, on le redemandera à Buffer."""
+    global _CANAL
+    _CANAL = None
+    write_json(_MEMO, {})
 
 
 def poster(path: Path, texte: str, programmer: str | None = None) -> dict:
@@ -109,6 +122,7 @@ def poster(path: Path, texte: str, programmer: str | None = None) -> dict:
         raise BufferIncertain(f"Buffer : réponse perdue, vérifie la file dans Buffer avant de reposter ({e.__class__.__name__})")
     res = d.get("createPost") or {}
     if not res.get("post"):
+        oublier_canal()
         raise BufferError(f"Buffer {res.get('__typename')}: {res.get('message')}")
     pid = PREFIXE + res["post"]["id"]
     if programmer:

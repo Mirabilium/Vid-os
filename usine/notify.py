@@ -27,7 +27,8 @@ def send(text: str):
     _api("sendMessage", text=text[:4000], disable_web_page_preview="true")
 
 
-MENU = [["TACTIQUE", "MOMENT", "MOTIVATION"], ["REMISE", "FICTION", "DELIRE"], ["AUTO", "TEST AUTO", "STATUS"]]
+MENU = [["TACTIQUE", "MOMENT", "MOTIVATION"], ["REMISE", "FICTION", "DELIRE"],
+        ["BASKET", "BDEBAT", "BWHATIF"], ["BMOTIVATION", "BREMISE"], ["AUTO", "TEST AUTO", "STATUS"]]
 
 
 def send_menu(text: str):
