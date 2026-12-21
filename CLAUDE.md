@@ -7,6 +7,7 @@ Repo public `Mirabilium/Vid-os`, tout tourne sur GitHub Actions, piloté par un 
 Ce repo est PUBLIC. Jamais de mot de passe, clé, jeton ou identifiant dans un fichier. Les clés sont dans
 *Settings → Secrets and variables → Actions* : `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `ZERNIO_API_KEY`, `BUFFER_API_KEY`,
 `POLLINATIONS_KEY`. Claude ne les lit jamais.
+Anonymat : jamais le prénom du propriétaire ici, écrire « propriétaire ».
 
 ## Ce qui tourne
 - 5 vidéos courtes par jour, EN LIGNE à 14h, 18h, 20h, 22h, minuit (Paris), fabriquées jusqu'à 5 h avant. TikTok + YouTube par Zernio, Instagram par Buffer.
@@ -25,7 +26,7 @@ Ce repo est PUBLIC. Jamais de mot de passe, clé, jeton ou identifiant dans un f
 - Vrais joueurs autorisés avec respect ; parodie évidente seulement ; aucune fausse citation.
 
 ## Travailler ici
-- Lecture : clone public. Écriture : GitHub Desktop sur le PC de Phileas, puis `git fetch` et comparaison.
+- Lecture : clone public. Écriture : GitHub Desktop sur le PC du propriétaire, puis `git fetch` et comparaison.
 - Quota Gemini gratuit très limité sur les bons modèles (remis à zéro à 9 h, Paris) : `data/quota.json`.
 
 ## Vidéos déjà postées (anti-doublons)

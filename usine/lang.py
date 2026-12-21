@@ -1,6 +1,6 @@
 """Langue des vidéos (config.yaml > identite.langue : "en" ou "fr").
 
-Les consignes internes de l'usine restent en français (c'est la langue de Phileas, et les rapports Telegram
+Les consignes internes de l'usine restent en français (c'est la langue du propriétaire, et les rapports Telegram
 restent en français), mais TOUT ce que voit ou entend le spectateur suit cette langue : narration, voix,
 sous-titres, accroche, incrustations, étiquettes, titres, descriptions, hashtags, miniatures, cartes, documents,
 messages du format conversation. Un seul endroit : la règle de langue est ajoutée à chaque appel à l'IA (llm.ask).

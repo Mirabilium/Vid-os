@@ -1,6 +1,6 @@
 # NEXT_TASKS
 
-## Phileas (une seule fois, ~40 min)
+## Propriétaire (une seule fois, ~40 min)
 1. Email dédié pour « Le Saviez-Tu » (ou un autre nom → `identite.nom` dans config.yaml).
 2. Créer : GitHub (même identité), clé Gemini (AI Studio), bot Telegram (@BotFather).
 3. Créer le repo **public** `usine-videos`, y déposer le code, ajouter les 3 secrets (GEMINI_API_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID).

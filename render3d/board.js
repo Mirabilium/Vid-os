@@ -7,7 +7,7 @@ const INK = "#12172b", CREAM = "#f7f0e1", CORAL = "#ff5a3c", GOLD = "#ffc531";
 const LAND = () => W > H;
 const MINI = () => plans.length === 1 && plans[0].type === "miniature";
 const FEN = () => MINI() ? { x0: 110, x1: W - 110, y0: H * 0.5, y1: H * 0.9 } : LAND() ? { x0: 90, x1: W - 90, y0: H * 0.215, y1: H * 0.93 } : { x0: 78, x1: W - 78, y0: H * 0.272, y1: H * 0.672 };
-// Demande de Phileas : plan large = vue du dessus ; plan serré = la caméra s'incline un peu et donne du relief.
+// Demande du propriétaire : plan large = vue du dessus ; plan serré = la caméra s'incline un peu et donne du relief.
 const INCL = (cm) => { if (MINI()) return 0; const a = BASKET ? 16 : LAND() ? 14 : 16, b = BASKET ? 21 : LAND() ? 22 : 23, k = clamp((cm.s - a) / (b - a), 0, 1); return k * k * (3 - 2 * k); };
 const TILT = (cm) => 1 - 0.26 * INCL(cm), PERS = (cm) => (BASKET ? 0.0052 : 0.0042) * INCL(cm);
 const uv = (x, y) => LAND() ? [PL - y, x] : [x, y];

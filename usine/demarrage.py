@@ -40,4 +40,4 @@ def decision(run_d: dict, runs: list[dict] | None = None, aujourdhui: dt.date | 
         kits += bool(v.get("kit_appli"))
     if envois < int(c["par_jour"]):
         return "publier"
-    return "retenir" if kits else "kit"
+    return "kit" if c.get("kit_appli") and not kits else "retenir"

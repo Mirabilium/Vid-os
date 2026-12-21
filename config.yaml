@@ -169,9 +169,10 @@ publication:
   tiktok_confidentialite: PUBLIC_TO_EVERYONE
   tiktok_etiquette_ia: true     # obligatoire chez TikTok : la voix est synthétique et réaliste
   # Compte TikTok neuf bloqué à 0 vue : moins d'envois par outil au début, puis retour automatique à 5 par jour.
-  # La 1re vidéo retenue du jour arrive sur Telegram, prête à poster à la main dans l'appli (facultatif).
+  # Entièrement automatique : rien n'est demandé au propriétaire (décision du 21/12/2026).
   tiktok_demarrage:
     actif: true                 # false = 5 par jour tout de suite
+    kit_appli: false            # true = la 1re vidéo retenue du jour arrive sur Telegram, à poster à la main dans l'appli
     par_jour: 1                 # envois automatiques par jour pendant le démarrage
     vues_ok: 200                # dès qu'une vidéo TikTok atteint ce nombre de vues : fin du démarrage
     fin: "2027-01-05"           # au plus tard ce jour-là, retour à 5 par jour quoi qu'il arrive

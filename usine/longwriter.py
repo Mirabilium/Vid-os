@@ -1,6 +1,6 @@
 """Cerveau éditorial des VIDÉOS LONGUES (YouTube 16:9, 10 à 20 min).
 
-Formats repris des longs formats faceless qui marchent (références de Phileas, 20/12/2026) :
+Formats repris des longs formats faceless qui marchent (références du propriétaire, 20/12/2026) :
   - escalade : « Toutes les couches de X expliquées », « N choses de plus en plus Y » (chaque élément dépasse le précédent)
   - rangs    : « Ta vie à chaque rang de X » (du débutant au sommet ; scénario typique, appuyé sur des faits réels)
   - liste    : « Les phénomènes les plus étranges de X »
