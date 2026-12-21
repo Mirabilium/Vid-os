@@ -299,7 +299,7 @@ def poll():
 
 def auto_slots():
     """5 vidéos par jour sans rien envoyer, en ligne PILE aux heures de foot.creneaux (14h, 18h, 20h, 22h, minuit).
-    Le poller (toutes les 10 min) lance la fabrication `avance_min` minutes avant ; la vidéo est ensuite
+    Le poller (en pratique toutes les 45-80 min) lance la fabrication `avance_min` minutes avant ; la vidéo est ensuite
     programmée sur les 3 plateformes pour l'heure exacte. Un créneau raté de plus de 2 h est abandonné."""
     from zoneinfo import ZoneInfo
     fc = CFG.get("foot", {})
@@ -308,7 +308,7 @@ def auto_slots():
         return
     tz = ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris"))
     now = dt.datetime.now(tz)
-    avance = dt.timedelta(minutes=int(fc.get("avance_min", 40)))
+    avance = dt.timedelta(minutes=int(fc.get("avance_min", 150)))
     path = DATA / "creneaux.json"
     st = read_json(path, {})
     faits = [k for k in st.get("faits", []) if k >= (now - dt.timedelta(days=3)).strftime("%Y-%m-%d")]

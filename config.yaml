@@ -109,7 +109,7 @@ foot:
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
   # Une idée envoyée au bot (FORMAT sujet / IDEE sujet) est EN PLUS : 6 ce jour-là.
   creneaux: ["14:00", "18:00", "20:00", "22:00", "00:00"]   # heure de MISE EN LIGNE (Paris)
-  avance_min: 40                # la vidéo est fabriquée ~40 min avant puis programmée pile à l'heure
+  avance_min: 150               # fabriquée jusqu'à 2 h 30 avant (GitHub ne réveille le poller que toutes les 45-80 min), programmée pile à l'heure
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 
 conversation:
