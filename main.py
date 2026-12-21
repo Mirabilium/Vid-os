@@ -89,6 +89,7 @@ MENU_TXT = ("⚽ Choisis une vidéo avec les boutons (le système trouve le suje
             "Ajoute TEST devant pour recevoir la vidéo sans la publier.\n"
             "Formats : TACTIQUE (pions), MOMENT (vrai moment décortiqué), MOTIVATION, REMISE (remise en question), "
             "FICTION (histoire de joueur), DELIRE (histoire absurde).\n"
+            "ANALYSE [sujet] = vidéo longue YouTube (faits vérifiés, 95/100 minimum).\n"
             "Basket : BASKET (analyse), BDEBAT (débat), BWHATIF (et si…), BMOTIVATION, BREMISE.")
 FOOT = ("TACTIQUE", "MOMENT", "MOTIVATION", "REMISE", "FICTION", "DELIRE",
         "BASKET", "BDEBAT", "BWHATIF", "BMOTIVATION", "BREMISE")
@@ -139,6 +140,17 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         heure = text.split()[1] if len(text.split()) > 1 else None   # heure de mise en ligne (ISO)
         run_slot(heure)
         return None
+    if c in ("AUTOLONG", "LONGFOOT", "ANALYSE") or (c == "TEST" and parts[1:2] and parts[1] in ("LONGFOOT", "ANALYSE")):
+        test, mots = c == "TEST", text.split()              # analyse longue YouTube : ANALYSE [sujet], TEST ANALYSE [sujet]
+        reste = " ".join(mots[2 if test else 1:]).strip()
+        if from_poller:
+            ok = dispatch_github(f"{'TEST ' if test else ''}LONGFOOT {reste}".strip(), False, raw=True)
+            return "🎬 Analyse longue lancée (1 h à 2 h)." if ok else "❌ Impossible de lancer le workflow."
+        if c == "AUTOLONG" and STOP_FILE.exists():
+            return None
+        from usine.longfoot import run_analyse
+        run_analyse(None if c == "AUTOLONG" else reste or None, test, heure=reste if c == "AUTOLONG" and reste else None)
+        return None
     if c in ("STATUS",):
         return cmd_status()
     if c == "STATS":
@@ -151,6 +163,10 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         try:
             from usine.foot import lessons_update
             lessons_update()
+            from usine.soin import bilan_soin
+            b = bilan_soin()
+            if b:
+                notify.send(b)
         except Exception as e:
             print(f"leçons : {e}")
         return None
@@ -292,6 +308,11 @@ def poll():
         auto_slots()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"créneaux auto : {e}")
+    try:                                                  # répare seul : renvois, créneaux vides, alertes
+        from usine.soin import sante
+        sante(lambda cmd: dispatch_github(cmd, False, raw=True))
+    except Exception as e:
+        print(f"soin : {e}")
     try:                                                  # liens des posts programmés / en traitement
         from usine.later import pending_check
         pending_check()
@@ -328,9 +349,25 @@ def auto_slots():
             print(f"créneau {cle} : {'lancé' if ok else 'échec du lancement, nouvel essai au prochain passage'}")
             if ok:
                 faits.append(cle)
-            write_json(path, {"faits": faits})
+                st.setdefault("lances", {})[t.isoformat()] = dt.datetime.now(dt.timezone.utc).isoformat()
+            st["lances"] = dict(list(st.get("lances", {}).items())[-20:])
+            write_json(path, {**st, "faits": faits})
             return                                        # un créneau par passage
-    write_json(path, {"faits": faits})
+    # analyse longue YouTube : foot_long.creneaux, ex. {2: "18:30", 6: "17:30"} (0 = lundi … 6 = dimanche)
+    lg = CFG.get("foot_long", {})
+    for jour in (now.date(), now.date() + dt.timedelta(days=1)):
+        hm = (lg.get("creneaux") or {}).get(jour.weekday())
+        if not hm:
+            continue
+        h, m = (int(x) for x in hm.split(":"))
+        t = dt.datetime(jour.year, jour.month, jour.day, h, m, tzinfo=tz)
+        cle = "long " + t.strftime("%Y-%m-%d %H:%M")
+        if cle in st.get("longs", []) or now < t - dt.timedelta(hours=float(lg.get("avance_h", 20))) or now > t:
+            continue
+        if dispatch_github(f"AUTOLONG {t.isoformat()}", False, raw=True):
+            st["longs"] = (st.get("longs", []) + [cle])[-12:]
+        break
+    write_json(path, {**st, "faits": faits})
 
 
 def _watchdog(argv):
@@ -342,7 +379,7 @@ def _watchdog(argv):
     import time as _t
     faulthandler.dump_traceback_later(int(CFG.get("garde_fou", {}).get("pile_toutes_les_s", 900)), repeat=True)
     g = CFG.get("garde_fou", {})
-    limite = g.get("long_min", 330) if "LONG" in [a.upper() for a in argv[:2]] else g.get("court_min", 95)
+    limite = g.get("long_min", 330) if any("LONG" in a.upper() or a.upper() == "ANALYSE" for a in argv[:2]) else g.get("court_min", 95)
     debut = _t.time()
 
     def stop():

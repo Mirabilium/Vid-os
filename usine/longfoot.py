@@ -1,0 +1,558 @@
+"""ANALYSE LONGUE (YouTube 16:9, 2 fois par semaine) : une question tactique, 9 à 12 chapitres courts, sur le plateau Mirabilium.
+
+Références de forme : chapitres courts et nommés, une tactique baptisée d'un nom qu'on retient, terrain en perspective, joueurs nommés,
+triangles tracés, une idée par plan. Jamais d'images de match (droits).
+
+Rien n'est publié si :  note < foot_long.note_min (95)  |  une seule affirmation non prouvée  |  durée < 8 min 30 (8 min = seuil YouTube
+des publicités en cours de vidéo).
+
+VÉRIFICATION DES FAITS, en 5 barrières :
+ 1. Chaque fait est extrait d'un article avec sa CITATION exacte ; le programme vérifie que la citation existe vraiment dans l'article.
+ 2. Le rédacteur n'a droit qu'à ces faits, numérotés, et déclare lesquels il utilise.
+ 3. Le programme contrôle chaque nombre, année, score et nom propre du script : absent des faits prouvés = réécriture.
+ 4. Un vérificateur IA découpe le script en affirmations et doit relier chacune à un fait ; un 2e, indépendant, cherche les erreurs
+    en relisant les passages d'origine.
+ 5. Après 3 réécritures, s'il reste une seule affirmation douteuse : sujet abandonné, on passe au suivant.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import random
+import re
+import subprocess
+import unicodedata
+import uuid
+from pathlib import Path
+
+import numpy as np
+
+from . import foot, notify, soin, sources, studio, terrain
+from .core import CFG, Run, Stopped, fingerprint, log, recent_titles, used_topics
+from .llm import LLMError, ask
+from .qa import black_seconds, loudness, probe
+
+L = CFG.get("foot_long", {})
+W, H, FPS = 1920, 1080, int(L.get("fps", 30))
+SR = 44100
+SAFE_MIN_S = 480                                            # seuil YouTube des coupures publicitaires
+
+
+# ------------------------------------------------------------------ outils de preuve (sans IA)
+def _norm(s: str) -> str:
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s)) if not unicodedata.combining(ch)).lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def citation_exacte(citation: str, texte_norm: str) -> bool:
+    c = _norm(citation)
+    return len(c.split()) >= 5 and c in texte_norm
+
+
+UNITES = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+                                     "sixteen seventeen eighteen nineteen".split())}
+DIZAINES = {w: 10 * i for i, w in enumerate("x x twenty thirty forty fifty sixty seventy eighty ninety".split()) if i > 1}
+
+
+def nombres(texte: str) -> set[str]:
+    """Tous les nombres d'un texte, en chiffres ou en lettres (« twenty-three » = 23, « nineteen ninety-nine » = 1999)."""
+    out = {str(int(x)) if x.isdigit() else x for x in re.findall(r"\d+(?:\.\d+)?", re.sub(r"(?<=\d),(?=\d{3})", "", texte))}
+    vals, prec = [], None
+    for m in re.findall(r"[a-z]+", texte.lower().replace("-", " ")):
+        v = UNITES.get(m, DIZAINES.get(m))
+        if v is None:
+            prec = None if m != "hundred" else prec
+            if m == "hundred" and vals:
+                vals[-1] *= 100
+            continue
+        if prec is not None and prec >= 20 and prec % 10 == 0 and v < 10:
+            vals[-1] += v
+            prec = None
+        else:
+            vals.append(v)
+            prec = v
+    out |= {str(v) for v in vals}
+    for a, b in zip(vals, vals[1:]):                        # années dites en deux morceaux
+        if 18 <= a <= 20 and 0 <= b <= 99:
+            out.add(str(a * 100 + b))
+    return out
+
+
+COURANTS = set("""the a an and but so if when then this that these those what why how who where which watch look now here there it its he his him they
+their them we our you your i in on at to from of for with without by as is are was were be been do does did not no yes one two every each
+all both most more less first second third next last again still only even just because while until after before against between inside
+outside behind left right back front high low deep wide centre center goal ball team side space line block press pass run football soccer
+premier league champions world cup europe european english spanish german italian french season final manager coach striker winger
+midfielder defender goalkeeper fullback let imagine picture remember think ask answer question problem solution step rule part chapter
+subscribe mirabilium var fifa uefa""".split())
+
+
+def noms_propres(texte: str) -> set[str]:
+    """Mots à majuscule qui ne commencent pas une phrase : joueurs, clubs, lieux, compétitions."""
+    out = set()
+    for ph in re.split(r"(?<=[.!?…:])\s+", texte):
+        for i, m in enumerate(re.findall(r"[^\W\d_][\w'’-]*", ph)):
+            if i and m[0].isupper() and len(m) > 2:
+                n = _norm(re.sub(r"['’]s$", "", m))
+                if n and n not in COURANTS:
+                    out.add(n)
+    return out
+
+
+def controle_mecanique(texte: str, dossier: dict, autorises: str = "") -> list[str]:
+    """Barrière 3 : nombres et noms propres absents des faits prouvés."""
+    preuve = " ".join([f["fait"] + " " + f["citation"] for f in dossier["faits"]] + [autorises])
+    np_, pn = nombres(preuve), _norm(preuve)
+    mauvais = [f"nombre non prouvé : {n}" for n in sorted(nombres(texte) - np_) if not (n.isdigit() and int(n) <= 11)]
+    mauvais += [f"nom non prouvé : {n}" for n in sorted(noms_propres(texte)) if not all(x in pn for x in n.split())]
+    return mauvais
+
+
+# ------------------------------------------------------------------ 1. sujet et dossier de preuves
+def concepts(run, sujet: str | None) -> list[dict]:
+    fam = foot.famille("TACTIQUE") if not sujet else f"SUJET IMPOSÉ PAR LE PATRON : « {sujet} ». Les 5 concepts sont 5 angles de ce sujet."
+    d = ask(f"""Tu es rédacteur en chef d'une grande chaîne YouTube d'analyse tactique foot (anglais). Il faut UNE vidéo longue de 10 à 12 minutes
+qu'un fan de 15 ans comprend et qu'un coach respecte. {fam}
+{foot.ANGLES['TACTIQUE']}
+Déjà faits : {json.dumps(recent_titles(), ensure_ascii=False)}
+Un bon sujet : une équipe, un coach ou un joueur que tout le monde connaît, un mystère à résoudre (« pourquoi personne n'y arrivait ? »), un
+mécanisme qu'on peut dessiner en 10 étapes, et beaucoup d'articles Wikipédia détaillés (saison du club, coach, joueurs clés, finale).
+JSON : {{"concepts":[{{"titre":"…","histoire":"la question et la réponse en 2 phrases","nom_tactique":"nom court et marquant de 2-3 mots qu'on
+invente pour la tactique","recherche_wikipedia":["6 à 9 titres d'articles Wikipédia anglais"],"potentiel":0-10,"documentation":0-10}}]}}""",
+            run=run, temperature=0.9)
+    used = used_topics()
+    cs = [c for c in d.get("concepts", []) if isinstance(c, dict) and c.get("titre") and (sujet or fingerprint(c["titre"]) not in used)]
+    return sorted(cs, key=lambda c: -(c.get("potentiel", 0) * 0.5 + c.get("documentation", 0) * 0.5))
+
+
+def dossier(c: dict, run) -> dict | None:
+    """Barrière 1 : que des faits dont la citation exacte est retrouvée par le programme dans l'article."""
+    arts, vus = [], set()
+    for q in (c.get("recherche_wikipedia") or [])[:9]:
+        for a in sources.gather([q], max_articles=1, max_chars=160000, per_query=1):
+            if a["url"] not in vus:
+                vus.add(a["url"])
+                arts.append(a)
+    arts = arts[: int(L.get("articles_max", 7))]
+    if len(arts) < 3:
+        log.info("Dossier refusé (%d articles) : %s", len(arts), c["titre"])
+        return None
+    faits, jetes = [], 0
+    for i, a in enumerate(arts):
+        paras = [x for x in a["texte"].split("\n") if len(x) > 80]
+        note = lambda x: sum(x.lower().count(m) for m in foot.MOTS_TACTIQUES) / (len(x) ** 0.5)     # noqa: E731
+        garde = set(sorted(range(len(paras)), key=lambda k: -note(paras[k]))[:16]) | {0, 1}
+        passage = "\n".join(p[:1600] for k, p in enumerate(paras) if k in garde)[:14000]
+        a["passage"] = passage
+        d = ask(f"""Article Wikipédia « {a['titre']} » :
+{passage}
+
+Sujet de la vidéo : {c['titre']} — {c.get('histoire', '')}
+Extrais 6 à 14 faits utiles (système de jeu, rôle d'un joueur, choix du coach, matchs, résultats, chiffres, dates, transferts liés au jeu).
+Pour CHAQUE fait, "citation" = le morceau de phrase de l'article qui le prouve, RECOPIÉ À L'IDENTIQUE, 8 à 30 mots, sans coupure ni « … ».
+Pas de citation exacte = n'écris pas le fait. JSON : {{"faits":[{{"fait":"…","citation":"…"}}]}}""", run=run, temperature=0.0, timeout=240)
+        tn = _norm(a["texte"])
+        for f in d.get("faits") or []:
+            if isinstance(f, dict) and f.get("fait") and citation_exacte(f.get("citation", ""), tn):
+                # le fait reformulé ne doit pas ajouter de nombre absent de sa propre citation
+                if {n for n in nombres(f["fait"]) if not (n.isdigit() and int(n) <= 11)} <= nombres(f["citation"] + " " + a["titre"]):
+                    faits.append({"id": f"F{len(faits) + 1}", "fait": f["fait"], "citation": f["citation"], "article": a["titre"], "url": a["url"]})
+                    continue
+            jetes += 1
+    log.info("Dossier « %s » : %d faits prouvés, %d rejetés, %d articles", c["titre"], len(faits), jetes, len(arts))
+    if len(faits) < int(L.get("faits_min", 20)):
+        return None
+    return {"faits": faits, "rejetes": jetes, "articles": arts, "sources": [{"titre": a["titre"], "url": a["url"]} for a in arts]}
+
+
+def _liste(faits: list[dict]) -> str:
+    return "\n".join(f"{f['id']}: {f['fait']}" for f in faits)
+
+
+# ------------------------------------------------------------------ 2. plan et rédaction
+def plan_video(c: dict, D: dict, run) -> dict:
+    n = L.get("chapitres", [9, 12])
+    d = ask(f"""Vidéo YouTube longue : « {c['titre']} ». {c.get('histoire', '')} Nom donné à la tactique : {c.get('nom_tactique', '')}.
+FAITS PROUVÉS (seule matière autorisée pour ce qui est factuel) :
+{_liste(D['faits'])}
+
+Construis le plan : 1 introduction + {n[0]} à {n[1]} chapitres. Chaque chapitre répond à UNE petite question et finit par la question suivante :
+on ne peut pas s'arrêter. Progression : la promesse → le problème posé à l'adversaire → la structure (qui joue où) → le mécanisme étape par étape
+(un chapitre par étape) → la variante quand l'adversaire s'adapte → un vrai match ou une vraie saison qui le prouve → la faille → l'héritage.
+Dernier chapitre : la réponse complète en 3 idées, puis une question au public.
+Donne aussi : la composition des deux équipes (joueurs prouvés par les faits, sinon un poste comme « CB »), leurs couleurs réelles de maillot (hex).
+TITRE : 45 à 60 caractères, un nom connu + une promesse, sans mensonge ni majuscules partout (max 1 mot en capitales). 3 propositions.
+MINIATURE : 2 à 4 mots, différents du titre, le mot clé entre *étoiles*.
+JSON : {{"titres":["…","…","…"],"miniature":"THE *KROOS* DROP","description":"3 phrases avec les mots que les fans cherchent",
+"tags":["12 à 15 mots-clés de recherche"],"hashtags":["#3 max"],"premier_commentaire":"question simple qui divise",
+"equipes":{{"A":{{"nom":"…","couleur":"#ffffff"}},"B":{{"nom":"…","couleur":"#aa1122"}}}},
+"composition":{{"A":[{{"id":"kroos","nom":"Kroos","n":8,"poste":"LCM","x":22,"y":60}}],"B":[…]}},
+"chapitres":[{{"titre":"2 à 4 mots","question":"…","contenu":"ce qu'on explique, étape précise","faits":["F1","F7"]}}]}}""",
+            run=run, temperature=0.6, timeout=240)
+    if len(d.get("chapitres") or []) < 7:
+        raise LLMError("plan trop court")
+    return d
+
+
+def _regles() -> str:
+    mots = L.get("mots_chapitre", [140, 175])
+    return f"""ÉCRITURE : anglais oral, phrases de 4 à 16 mots, une idée par phrase, {mots[0]} à {mots[1]} mots pour ce chapitre. Clair pour un fan de 15 ans : tout terme
+technique est expliqué en 5 mots la première fois. Précis pour un coach : QUI bouge, OÙ, QUAND, quel adversaire doit choisir, quel espace s'ouvre.
+« Watch… », « Now look at… » : on fait regarder le plateau. Une surprise ou un retournement par chapitre. Interdit : remplissage, superlatifs vides,
+phrases valables pour n'importe quelle équipe, « in this video », chiffre ou nom absent des faits. Écris les nombres en chiffres.
+Ce qui n'est pas un fait prouvé doit être un RAISONNEMENT visible sur le plateau (« if the winger steps up, this lane opens »), jamais une
+affirmation historique. 1 plan = 1 ou 2 phrases, 9 à 14 plans par chapitre."""
+
+
+def ecrire(k: int, P: dict, c: dict, D: dict, run, avant: str, critique: str | None = None) -> dict:
+    ch = P["chapitres"][k]
+    intro, fin = k == 0, k == len(P["chapitres"]) - 1
+    dedans = [f for f in D["faits"] if f["id"] in (ch.get("faits") or [])] or D["faits"][:8]
+    consigne = ""
+    if intro:
+        consigne = ("INTRODUCTION : la 1re phrase (≤ 12 mots) ouvre un mystère ; à 20 secondes le spectateur sait ce qu'il va comprendre et pourquoi c'est "
+                    "incroyable ; donne le nom de la tactique. Avant-dernier plan : demande de s'abonner en UNE phrase naturelle liée au sujet "
+                    "(« If you want to see the game like a coach, subscribe. ») avec \"cta\":true sur ce plan.")
+    if fin:
+        consigne = ("CONCLUSION : la réponse complète en 3 idées (plan \"liste\"), une phrase qui reste en tête, UNE phrase pour s'abonner "
+                    "(\"cta\":true sur ce plan terrain), puis la question au public. Aucun nouveau fait.")
+    d = ask(f"""Tu écris le chapitre {k + 1}/{len(P['chapitres'])} « {ch['titre']} » d'une analyse longue : « {P['titres'][0]} ».
+Question du chapitre : {ch.get('question', '')}. Contenu : {ch.get('contenu', '')}
+Chapitre suivant : {P['chapitres'][k + 1]['titre'] if not fin else '(fin)'}. Fin du chapitre précédent : « {avant[-260:]} »
+FAITS PROUVÉS utilisables ici (les seuls) :
+{_liste(dedans)}
+Composition et positions de départ : {json.dumps(P.get('composition', {}), ensure_ascii=False)}
+{consigne}
+{_regles()}
+{foot.SCHEMA['tableau']}
+Le 1er plan du chapitre place TOUS les pions (22 si possible), mêmes identifiants que la composition. Vidéo horizontale.
+{f'CORRIGE IMPÉRATIVEMENT : {critique}' if critique else ''}
+JSON : {{"plans":[{{"texte":"…","type":"terrain","faits":["F3"],"...":"…"}}]}}""", run=run, temperature=0.7, timeout=240)
+    s = foot.normalize({"plans": d.get("plans"), "accroche": {}}, "tableau")
+    for p in s["plans"]:
+        if p["type"] == "texte" and len(s["plans"]) > 3:
+            p.setdefault("lignes", [p["texte"]])
+    return s
+
+
+# ------------------------------------------------------------------ 4. vérificateurs IA
+def verifier(chs: list[dict], P: dict, D: dict, run, adverse: bool = False) -> dict[int, list[str]]:
+    """Renvoie {chapitre: [affirmations refusées]}. adverse=True : 2e lecteur, qui relit les passages d'origine et cherche l'erreur."""
+    texte = "\n".join(f"[C{i + 1}] " + s["narration"] for i, s in enumerate(chs))
+    if adverse:
+        base = "PASSAGES D'ORIGINE :\n" + "\n\n".join(f"## {a['titre']}\n{a['passage'][:6500]}" for a in D["articles"])
+        role = ("Tu es un journaliste sportif payé pour trouver des ERREURS. Relis le script contre les passages : mauvaise saison, mauvais club, "
+                "joueur pas encore ou plus dans l'équipe, résultat faux, cause inventée, exagération (« never », « every », « the first »), "
+                "poste faux, règle du jeu fausse, raisonnement tactique impossible. Dans le doute, tu refuses.")
+    else:
+        base = "FAITS PROUVÉS :\n" + _liste(D["faits"])
+        role = ("Tu découpes le script en affirmations élémentaires. Une affirmation historique ou factuelle (qui, quand, résultat, chiffre, rôle réel, "
+                "intention d'une personne) doit être entièrement contenue dans un fait prouvé, dont tu donnes l'identifiant. Un raisonnement "
+                "géométrique visible sur le plateau (si A monte, B est libre) est accepté s'il est correct. Tout le reste est refusé.")
+    d = ask(f"""{role}
+{base}
+
+SCRIPT :
+{texte}
+
+Liste UNIQUEMENT les affirmations refusées, avec la correction à faire. Liste vide si tout est prouvé.
+JSON : {{"verifiees":0,"refusees":[{{"chapitre":1,"phrase":"…","raison":"…","correction":"supprimer ou reformuler comme ceci…"}}]}}""",
+            run=run, temperature=0.0, use_cache=False, timeout=240)
+    out: dict[int, list[str]] = {}
+    for r in d.get("refusees") or []:
+        if isinstance(r, dict) and r.get("phrase"):
+            n = int(re.sub(r"\D", "", str(r.get("chapitre", 1))) or 1) - 1
+            out.setdefault(max(0, min(len(chs) - 1, n)), []).append(f"« {r['phrase']} » : {r.get('raison', '')} → {r.get('correction', '')}"[:420])
+    run.d.setdefault("verifications", []).append({"adverse": adverse, "verifiees": d.get("verifiees"), "refusees": sum(map(len, out.values()))})
+    run.save()
+    return out
+
+
+def juger(chs: list[dict], P: dict, run) -> dict:
+    return ask(f"""Tu es directeur éditorial d'une chaîne d'analyse tactique à un million d'abonnés, très exigeant. Note cette vidéo longue.
+Titre : {P['titres'][0]}. Script par chapitre :
+{chr(10).join(f"[C{i + 1} {P['chapitres'][i]['titre']}] {s['narration']}" for i, s in enumerate(chs))}
+- accroche (0-20) : 20 = impossible de partir pendant les 30 premières secondes.
+- scenario (0-20) : précision tactique (qui, où, quand, pourquoi), progression, clarté pour un fan de 15 ans, aucun remplissage ni redite.
+- originalite (0-5). 95 % des vidéos ne méritent pas 19 ou 20 : justifie.
+- a_reecrire : les chapitres faibles (numéro + consigne précise et actionnable). Vide seulement si tout est excellent.
+JSON : {{"accroche":0,"scenario":0,"originalite":0,"contenu_interdit":false,"critique":"…","a_reecrire":[{{"chapitre":1,"consigne":"…"}}]}}""",
+               run=run, temperature=0.2, use_cache=False, timeout=240)
+
+
+def redaction(c: dict, D: dict, run) -> tuple[dict, list[dict], dict] | None:
+    """Plan + chapitres + 5 barrières + jury. None si le sujet n'atteint pas le niveau exigé."""
+    run.step("plan de l'analyse")
+    P = plan_video(c, D, run)
+    autorises = json.dumps(P.get("composition", {}), ensure_ascii=False) if L.get("compo_prouvee") else ""
+    # la composition ne peut citer que des joueurs prouvés : sinon, poste seulement
+    pn = _norm(" ".join(f["fait"] + " " + f["citation"] for f in D["faits"]))
+    for eq in ("A", "B"):
+        for j in (P.get("composition") or {}).get(eq) or []:
+            if isinstance(j, dict) and j.get("nom") and not all(x in pn.split() for x in _norm(j["nom"]).split()):
+                j["nom"], j["n"] = j.get("poste") or "", ""
+    autorises += " ".join([str(c.get("nom_tactique", "")), P.get("miniature", "")]
+                          + [str((P.get("equipes") or {}).get(e, {}).get("nom", "")) for e in "AB"] + [x["titre"] for x in P["chapitres"]])
+    chs: list[dict] = []
+
+    def refaire(k: int, critique: str | None):
+        for essai in range(3):
+            s = ecrire(k, P, c, D, run, chs[k - 1]["narration"] if k else "", critique)
+            s["equipes"] = P.get("equipes")
+            soucis = terrain.controle(s) + (["moins de 7 plans"] if len(s["plans"]) < 7 else []) + controle_mecanique(s["narration"], D, autorises)
+            if not soucis or essai == 2:
+                s["_soucis"] = soucis
+                return s
+            critique = ((critique or "") + " | " + " | ".join(soucis))[:1800]
+
+    for k in range(len(P["chapitres"])):
+        run.step(f"écriture chapitre {k + 1}/{len(P['chapitres'])}")
+        chs.append(refaire(k, None))
+    ed: dict = {}
+    for tour in range(int(L.get("tours", 3)) + 1):
+        run.step(f"vérification des faits (tour {tour + 1})")
+        refus: dict[int, list[str]] = {}
+        for i, s in enumerate(chs):
+            m = controle_mecanique(s["narration"], D, autorises)
+            if m:
+                refus.setdefault(i, []).extend(m)
+        for src in (verifier(chs, P, D, run), verifier(chs, P, D, run, adverse=True)):
+            for i, l in src.items():
+                refus.setdefault(i, []).extend(l)
+        ed = juger(chs, P, run)
+        note = ed.get("accroche", 0) + ed.get("scenario", 0) + ed.get("originalite", 0)
+        mots = sum(len(s["narration"].split()) for s in chs)
+        log.info("Analyse tour %d : %d affirmations refusées, jury %s/45, %d mots", tour + 1, sum(map(len, refus.values())), note, mots)
+        ed["_refus"] = sum(map(len, refus.values()))
+        besoin = int(L.get("note_min", 95)) - 55
+        if not refus and note >= besoin and mots >= int(L.get("mots_min", 1300)):
+            return P, chs, ed
+        if tour == int(L.get("tours", 3)):
+            break
+        ordres = {i: ["FAITS : " + x for x in l] for i, l in refus.items()}
+        if note < besoin:
+            for r in ed.get("a_reecrire") or []:
+                n = int(re.sub(r"\D", "", str(r.get("chapitre", 0))) or 0) - 1
+                if 0 <= n < len(chs):
+                    ordres.setdefault(n, []).append("NIVEAU : " + str(r.get("consigne", "")))
+        if mots < int(L.get("mots_min", 1300)):
+            for i in sorted(range(len(chs)), key=lambda i: len(chs[i]["narration"].split()))[:4]:
+                ordres.setdefault(i, []).append("TROP COURT : développe une étape du mécanisme, sans répétition")
+        if not ordres:
+            ordres = {0: [ed.get("critique", "accroche plus forte")]}
+        for i, l in ordres.items():
+            chs[i] = refaire(i, "Texte actuel : " + chs[i]["narration"][:1500] + "\nÀ corriger : " + " | ".join(l)[:2200])
+    run.error(f"« {c['titre']} » abandonné : {ed.get('_refus')} affirmation(s) non prouvée(s), jury {ed.get('accroche')}/{ed.get('scenario')}/{ed.get('originalite')}")
+    return None
+
+
+# ------------------------------------------------------------------ 5. fabrication
+def _rendre(job: dict) -> str:
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", "-vf",
+           "noise=alls=2:allf=t,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(L.get("crf", 19)), "-r", str(FPS), job["out"]]
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for fr in studio.render_frames(job["plan"], job["duree"], W, H, FPS, foot.PAGE):
+            pr.stdin.write(fr)
+    finally:
+        pr.stdin.close()
+        if pr.wait() != 0:
+            raise RuntimeError("ffmpeg (chapitre)")
+    return job["out"]
+
+
+def miniature(P: dict, chs: list[dict], seed: int, out: Path) -> Path:
+    """1280x720 sur le plateau : l'action la plus parlante (liens, zone, flèches) et les mots clés."""
+    meilleur, best = None, -1
+    for s in chs:
+        etat: dict = {}
+        for p in s["plans"]:
+            if p.get("type") != "terrain":
+                continue
+            for q in p.get("pions") or []:
+                etat[q["id"]] = {**etat.get(q["id"], {}), **q}
+            deb = [dict(v) for v in etat.values()]
+            for m in p.get("mouvements") or []:
+                if m["id"] in etat:
+                    etat[m["id"]].update(x=m["a"][0], y=m["a"][1])
+            n = 3 * bool(p.get("liens")) + 2 * bool(p.get("zones")) + min(3, len(p.get("fleches") or [])) + bool(p.get("focus"))
+            if n > best and len(deb) >= 12:
+                best, meilleur = n, {**p, "pions": deb, "etiquettes": [], "stats": None}
+    plan = {**(meilleur or chs[0]["plans"][0]), "type": "miniature", "mots": P.get("miniature") or P["titres"][0], "s": 0, "e": 3.2}
+    fr = next(iter(studio.render_frames({"look": "tableau", "seed": seed, "plans": [plan], "words": [], "accroche": None, "sport": "foot",
+                                         "equipes": P.get("equipes")}, 0.1, 1280, 720, FPS, foot.PAGE)))
+    out.write_bytes(fr)
+    return out
+
+
+def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
+    from multiprocessing import get_context
+    from .long import _chunks_text, _fmt_ts, _pcm, _write, write_srt
+    from .music import for_theme
+    from .voice import align, narrate
+    CFG["voix"]["moteurs"] = ["edge"]                       # une seule voix du début à la fin, sans toucher au quota des vidéos courtes
+    voix = L.get("voix", "en-US-AndrewMultilingualNeural")
+    carton, jobs, segs, t0 = float(L.get("carton_s", 2.0)), [], [], 0.0
+    tag = "long-analyse-" + fingerprint(" ".join(s["narration"] for s in chs))
+    for k, s in enumerate(chs):
+        run.step(f"voix {k + 1}/{len(chs)}")
+        v = narrate(s["narration"], voix, L.get("debit", "+3%"), run.dir, f"{tag}-s{k}")
+        if v.get("moteur") == "aucun":
+            raise RuntimeError("voix indisponible")
+        align(v["words"], s["narration"])
+        off = 0.25 if k == 0 else carton
+        duree = round(off + v["duration"] + (2.5 if k == len(chs) - 1 else 0.45), 3)
+        pl = foot.timeline(s, v["words"], v["duration"])
+        for p in pl:
+            p["s"], p["e"] = p["s"] + off, p["e"] + off
+        pl[-1]["e"] = duree
+        pl[0]["s"] = off if k else 0.0
+        if not pl[0].get("titre"):
+            pl[0]["titre"] = P["chapitres"][k]["titre"]
+        if k:
+            pl.insert(0, {"type": "chapitre", "numero": k, "titre": P["chapitres"][k]["titre"], "s": 0.0, "e": off})
+        plan = {"look": "tableau", "seed": seed + k, "plans": pl, "words": [], "accroche": None, "sport": "foot", "equipes": P.get("equipes"),
+                "sous_titres": False, "chapitre": f"{k:02d}" if k else "", "titre": P["chapitres"][k]["titre"]}
+        jobs.append({"plan": plan, "duree": duree, "out": str(run.dir / f"{tag}-s{k}.mp4")})
+        segs.append({"t0": t0, "off": off, "duree": duree, "voice": v, "plans": pl})
+        t0 += duree
+    total = round(t0, 3)
+    log.info("Analyse : %d chapitres, %.1f min", len(chs), total / 60)
+    if total < SAFE_MIN_S + 10:
+        raise RuntimeError(f"trop court : {total / 60:.1f} min (minimum 8 min pour les pubs en cours de vidéo)")
+    run.step("rendu du plateau")
+    with get_context("spawn").Pool(int(L.get("processus", 3))) as pool:
+        parts = pool.map(_rendre, jobs, chunksize=1)
+    run.step("son")
+    piste, bruit, cues = (np.zeros(int(total * SR) + SR, np.int32), np.zeros(int(total * SR) + SR, np.float32), [])
+    for i, g in enumerate(segs):
+        pcm = _pcm(g["voice"]["audio"])
+        a = int((g["t0"] + g["off"]) * SR)
+        piste[a:a + len(pcm)] += pcm
+        fx = foot.sfx([p for p in g["plans"]], "tableau", g["duree"], seed + i)
+        a = int(g["t0"] * SR)
+        bruit[a:a + len(fx)] += fx[: len(bruit) - a]
+        cues += [(g["t0"] + g["off"] + x, g["t0"] + g["off"] + y, t) for x, y, t in _chunks_text(g["voice"]["words"], chs[i]["narration"])]
+    vp, fp = run.dir / f"{tag}.voix.wav", run.dir / f"{tag}.sfx.wav"
+    _write(vp, np.clip(piste[: int(total * SR)], -32767, 32767))
+    foot._wav(fp, bruit[: int(total * SR)] * 32767 * 0.4)
+    mus = for_theme("TACTIQUE", total + 1, run.dir, seed % 7, mood="lumineux")
+    srt = run.dir / f"{tag}.srt"
+    write_srt(cues, srt)
+    run.step("assemblage")
+    lst, out, vc = run.dir / f"{tag}.concat.txt", run.dir / f"{tag}.mp4", CFG["video"]
+    lst.write_text("".join(f"file '{Path(p).name}'\n" for p in parts))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(vp), "-i", str(fp),
+                    "-stream_loop", "-1", "-i", str(mus), "-filter_complex",
+                    f"[1:a]asplit=2[vo][vs];[3:a]aresample={SR},volume={vc['volume_musique_db'] - 1}dB,atrim=0:{total}[m0];"
+                    f"[m0][vs]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700[mu];[vo][2:a][mu]amix=inputs=3:duration=first:normalize=0,"
+                    f"afade=t=out:st={total - 1.5}:d=1.5,loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "192k", "-t", str(total), "-movflags", "+faststart", str(out)], check=True)
+    chap = [f"{_fmt_ts(g['t0'])} {P['chapitres'][i]['titre']}" for i, g in enumerate(segs)]
+    mini = miniature(P, chs, seed, run.dir / f"{tag}.miniature.jpg")
+    return {"path": str(out), "duration": total, "srt": str(srt), "miniature": str(mini), "chapitres": chap}
+
+
+def note_finale(v: dict, ed: dict) -> dict:
+    elim, info = [], probe(v["path"])
+    dur, noir = float(info["format"]["duration"]) if info else 0, black_seconds(v["path"])
+    lufs, _ = loudness(v["path"])
+    if dur < SAFE_MIN_S:
+        elim.append(f"{dur / 60:.1f} min : sous les 8 minutes (publicités en cours de vidéo impossibles)")
+    if ed.get("_refus"):
+        elim.append("affirmation non sourcée")
+    if ed.get("contenu_interdit"):
+        elim.append("contenu interdit")
+    det = {"visuel": 15 - (8 if noir > 1 else 0), "audio": 15 - (5 if not -17 <= lufs <= -11 else 0), "montage": 15 - (5 if dur > 15 * 60 else 0),
+           "sous_titres": 10, "accroche": min(20, int(ed.get("accroche", 0))), "scenario": min(20, int(ed.get("scenario", 0))),
+           "originalite": min(5, int(ed.get("originalite", 0))), "mesures": {"duree_s": round(dur), "lufs": lufs, "noir_s": noir}}
+    note = sum(x for x in det.values() if isinstance(x, int))
+    return {"score": note, "details": det, "eliminatoire": elim, "critique": ed.get("critique", ""),
+            "decision": "publier" if not elim and note >= int(L.get("note_min", 95)) else "refus"}
+
+
+def textes(P: dict, D: dict, v: dict) -> dict:
+    """Référencement : l'essentiel dans les 2 premières lignes, chapitres, sources, mots-clés."""
+    ids = {a["url"]: a["titre"] for a in D["sources"]}
+    desc = (P.get("description", "").strip() + "\n\nSubscribe to Mirabilium for a new tactical deep dive twice a week.\n\nCHAPTERS\n" + "\n".join(v["chapitres"])
+            + "\n\nSOURCES\n" + "\n".join(f"{t}: {u}" for u, t in ids.items())
+            + "\n\nEvery fact in this video was checked against the sources above. Animated with code. Voice generated with AI.\n\n"
+            + " ".join((P.get("hashtags") or ["#football", "#tactics"])[:3]))
+    tags, n = [], 0
+    for t in P.get("tags") or []:
+        t = str(t).strip().lstrip("#")[:30]
+        if t and n + len(t) < 450:
+            tags.append(t)
+            n += len(t) + 2
+    return {"titre": str(P["titres"][0])[:100], "description": desc[:4900], "tags": tags[:15], "titres_possibles": P["titres"],
+            "premier_commentaire": P.get("premier_commentaire", "")}
+
+
+def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None = None) -> Run:
+    from .long import report
+    from .pipeline import record_publication
+    from .publish import available, publish
+    run = Run.new("LONG ANALYSE", test)
+    run.d.update(long=True, keyword="ANALYSE", sujet=sujet, heure=heure)
+    CFG["llm"]["max_appels_par_video"] = int(L.get("max_appels", 160))
+    notify.send(f"🎬 {'TEST ' if test else ''}Analyse longue lancée{f' : {sujet}' if sujet else ''} ({run.id}). Fait vérifié par fait, publiée à "
+                f"{L.get('note_min', 95)}/100 minimum.")
+    try:
+        bon = None
+        for essai in range(int(L.get("vagues", 2))):
+            run.step("choix du sujet")
+            for c in concepts(run, sujet)[: int(L.get("sujets_max", 3))]:
+                run.step("dossier de preuves")
+                D = dossier(c, run)
+                if not D:
+                    continue
+                try:
+                    r = redaction(c, D, run)
+                except LLMError as e:
+                    run.error(str(e))
+                    if "Plafond" in str(e):
+                        raise
+                    continue
+                if r:
+                    bon = (c, D, *r)
+                    break
+            if bon:
+                break
+        if not bon:
+            raise LLMError("aucun sujet n'a atteint le niveau exigé (faits 100 % prouvés et 95/100) : rien n'est publié")
+        c, D, P, chs, ed = bon
+        c["fingerprint"] = fingerprint(c["titre"])
+        run.d["concept"], run.d["facts"] = {**c, "format": "analyse"}, {"verdict": "vrai", "sources": D["sources"], "faits_verifies": D["faits"]}
+        run.d["script_long"] = {"titre": P["titres"][0], "plan": P, "segments": [{"titre": P["chapitres"][i]["titre"], "narration": s["narration"]}
+                                                                              for i, s in enumerate(chs)]}
+        run.save()
+        v = produire(run, P, chs, random.randint(1, 10**6))
+        q, meta = note_finale(v, ed), textes(P, D, v)
+        run.d["regard"] = vu = soin.regard(v, {"plans": chs[0]["plans"]}, run)
+        if vu["graves"]:
+            q["decision"], q["critique"] = "refus", q["critique"] + " ; IMAGE : " + " | ".join(vu["graves"])
+        txt = Path(v["path"]).with_suffix(".youtube.txt")
+        txt.write_text(f"TITRE\n{meta['titre']}\n\nDESCRIPTION\n{meta['description']}\n\nTAGS\n{', '.join(meta['tags'])}\n", encoding="utf-8")
+        x = run.d["videos"]["youtube_long"] = {**v, "texte": str(txt), "meta": meta, "qa": q, "decision": q["decision"], "reconstitution": False,
+                                               "sujet": c["titre"], "format": "long"}
+        run.save()
+        if not test and q["decision"] == "publier":
+            run.step("publication YouTube")
+            if not available("youtube"):
+                x.update(statut="kit manuel", publish_error="YouTube non connecté dans Zernio")
+            else:
+                m = {**meta, "hashtags": [], "format": "long", "miniature": v["miniature"]}
+                if heure and dt.datetime.fromisoformat(heure) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5):
+                    m["programmer"] = heure
+                record_publication(x, publish("youtube", Path(v["path"]), m, key=x.setdefault("cle_publication", str(uuid.uuid4()))))
+        run.d["status"] = "done"
+    except Stopped as e:
+        run.d["status"] = "stopped"
+        run.error(str(e))
+    except Exception as e:
+        run.d["status"] = "failed"
+        run.error(f"{e.__class__.__name__}: {e}")
+        log.exception("Analyse longue en échec")
+    run.save()
+    report(run)
+    return run

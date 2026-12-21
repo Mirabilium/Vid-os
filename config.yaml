@@ -4,7 +4,7 @@
 # ============================================================
 
 identite:
-  youtube_handle: "@Mirabilium"   # pour compter les abonnés YouTube (à corriger si ta chaîne a un autre @)
+  youtube_handle: "@mirabilium-k4t"   # pour compter les abonnés YouTube (à corriger si ta chaîne a un autre @)
   nom: "Mirabilium"            # nom de la chaîne (YouTube, TikTok, Instagram)
   langue: en                    # en = vidéos en anglais (voix, sous-titres, textes, sources) ; fr = en français
                                 # (les rapports Telegram restent en français)
@@ -114,6 +114,27 @@ foot:
   part_basket: 0.3              # 3 vidéos auto sur 10 en basket, 7 en foot
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
+
+# ANALYSE LONGUE YouTube (usine/longfoot.py) : 2 par semaine, rien sous 95/100 ni avec un fait non prouvé.
+foot_long:
+  creneaux: {2: "18:30", 6: "17:30"}   # mercredi et dimanche, heure de Paris (0 = lundi)
+  avance_h: 20                  # lancée la veille au soir ou le matin : le temps de vérifier, réécrire et rendre
+  note_min: 95
+  chapitres: [9, 12]            # + l'introduction comprise
+  mots_chapitre: [140, 175]
+  mots_min: 1300                # ≈ 10 min ; jamais moins de 8 min (seuil YouTube des pubs en cours de vidéo)
+  faits_min: 20                 # faits avec citation exacte retrouvée dans l'article
+  articles_max: 7
+  tours: 3                      # réécritures maximum avant d'abandonner le sujet
+  sujets_max: 3
+  vagues: 2
+  max_appels: 160
+  voix: "en-US-AndrewMultilingualNeural"
+  debit: "+3%"
+  carton_s: 2.0
+  fps: 30
+  crf: 19
+  processus: 3
 
 conversation:
   # Format messagerie (CONVERSATION / LONG CONVERSATION) : deux époques ou deux objets qui s'écrivent.

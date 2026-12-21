@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import lang, notify, scriptlint, sources, studio, terrain, writer
+from . import lang, notify, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -143,13 +143,16 @@ Types de plan :
 - {"type":"terrain", "pions":[{"id":"lb","equipe":"A","n":3,"x":8,"y":70}], "mouvements":[{"id":"lb","a":[8,50]}],
    "fleches":[{"de":"cb","a":"lb","style":"passe|course|tir|danger|adverse"}], "zones":[{"x":2,"y":55,"w":16,"h":20,
    "couleur":"rouge|vert","label":"EMPTY"}], "etiquettes":[{"texte":"down the line","sur":"lb"}], "ballon":"lb" ou [x,y],
-   "focus":"lb" (zoom sur ce pion), "titre":"PLAY FORWARD" (2-3 mots, gros en haut), "stats":[{"label":"Top speed",
-   "valeur":"33","unite":"km/h"}], "camera":{"x":34,"y":60,"zoom":1.3}, "effet":"impact"}
+   "liens":[["cm","lb","dm"]] (triangle ou ligne tracé entre des joueurs), "ligne_hj":true (montre la ligne de hors-jeu),
+   "focus":"lb" (joueur entouré), "titre":"PLAY FORWARD" (2 à 4 mots, bandeau du haut : change-le à chaque nouvelle idée), "stats":[{"label":"Top speed",
+   "valeur":"33","unite":"km/h"}], "effet":"impact"}
+   La caméra cadre seule les joueurs qui agissent : ne mets dans mouvements/flèches/liens que ceux dont parle la phrase.
    Les pions RESTENT d'un plan à l'autre (place-les tous au 1er plan : 6 à 14 pions réalistes, numéros cohérents) ;
    ensuite donne seulement les mouvements, flèches, focus. "de"/"a" d'une flèche = id de pion ou [x,y].
 - {"type":"liste","items":["Play forward.","Overlap or underlap.","Cut it back."]} : récapitulatif final.
 - {"type":"texte","lignes":["*3* THINGS"]} : carton plein écran (rare). *mot* = couleur.
-Ajoute "nom":"Rice" (nom court) aux pions des joueurs cités. À la racine du JSON : "equipes":{"A":"Arsenal","B":"Low block"}.
+Ajoute "nom":"Rice" (nom court) aux pions des joueurs cités. À la racine du JSON : "equipes":{"A":{"nom":"Arsenal","couleur":"#e0202b"},"B":{"nom":"Low block","couleur":"#1d3f8f"}}
+(vraie couleur principale du maillot, en hexadécimal). Le 1er plan a TOUJOURS un "titre".
 COHÉRENCE (contrôlée par un programme, une erreur = plan refusé) :
 - 1er plan : 16 à 22 pions, la vraie structure des deux équipes, un gardien n° 1 de chaque côté (A vers y=100, B vers y=4).
   La gauche de notre équipe = x petit. Un latéral gauche est à gauche, un ailier droit à droite, sur tous les plans.
@@ -198,11 +201,12 @@ Types de plan :
    "fleches":[{"de":"pg","a":"c","style":"passe|course|dribble|ecran|tir|danger|adverse"}], "zones":[{"x":36,"y":0,"w":12,"h":14,
    "couleur":"rouge|vert","label":"OPEN CORNER"}], "etiquettes":[{"texte":"drop","sur":"d5"}], "ballon":"pg" ou [x,y],
    "focus":"pg", "titre":"THE SCREEN" (2-3 mots), "stats":[{"label":"3-pointers","valeur":"402","unite":""}],
-   "camera":{"x":25,"y":22,"zoom":1.2}, "effet":"impact"}
+   "effet":"impact"}
    Un tir vise [25,5.25]. "ecran" : la flèche finit par une barre, là où l'écran est posé.
 - {"type":"liste","items":["Set the screen.","Read the big.","Punish the help."]} : récapitulatif final.
 - {"type":"texte","lignes":["*3* READS"]} : carton plein écran (rare).
-À la racine du JSON : "equipes":{"A":"Warriors","B":"Drop coverage"}.
+À la racine du JSON : "equipes":{"A":{"nom":"Warriors","couleur":"#1d4fbf"},"B":{"nom":"Drop coverage","couleur":"#7a1030"}}
+(vraie couleur du maillot, en hexadécimal). Le 1er plan a TOUJOURS un "titre". "liens":[["pg","sg"]] relie des joueurs.
 COHÉRENCE (contrôlée par un programme) :
 - 1er plan : les 10 joueurs (5 A, 5 B), chaque défenseur entre son joueur et le panier. Les pions RESTENT d'un plan à l'autre.
 - Le ballon ne saute jamais : la passe part de celui qui l'a. "ballon" = id de celui qui l'a à la fin du plan.
@@ -229,8 +233,12 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 MOTS_MAX = {"neon": 95, "pixel": 125, "tableau": 130}
 
 
+def limite_mots(look: str) -> int:
+    return soin.mots_max(look, MOTS_MAX[look])                # se règle seul sur le débit de voix mesuré
+
+
 def trop_long(keyword: str, script: dict) -> str | None:
-    n, maxi = sum(len(str(p.get("texte") or "").split()) for p in script["plans"]), MOTS_MAX[LOOKS[keyword]]
+    n, maxi = sum(len(str(p.get("texte") or "").split()) for p in script["plans"]), limite_mots(LOOKS[keyword])
     if n <= maxi:
         return None
     return (f"TROP LONG : {n} mots, maximum {maxi}. Raccourcis le milieu (garde l'accroche et la chute), "
@@ -331,7 +339,7 @@ def schema(keyword: str) -> str:
 def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     look = LOOKS[keyword]
     fix = f"\nCorrige impérativement :\n{critique}\n" if critique else ""
-    fix += f"\nLONGUEUR : {MOTS_MAX[look]} mots MAXIMUM au total (toutes les phrases additionnées).\n"
+    fix += f"\nLONGUEUR : {limite_mots(look)} mots MAXIMUM au total (toutes les phrases additionnées).\n"
     faits = ""
     if base(keyword) in ("MOMENT", "DEBAT"):
         faits = (f"Faits vérifiés (SEULE matière autorisée pour les faits, chiffres et noms) : "
@@ -620,7 +628,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     plans = timeline(script, words, total)
     hook_d = 2.0 if script["accroche"].get("grand") else 0
     plan = {"look": look, "seed": seed, "plans": plans, "words": words,
-            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""),
+            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
             "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
     spath = run.dir / f"{tag}.sfx.wav"
     _wav(spath, sfx(plans, look, total, seed) * 32767 * 0.5)
@@ -737,7 +745,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
     run = resume or Run.new(keyword if keyword in LOOKS else "IDEE", test)
     if keyword not in LOOKS:
         keyword = format_for(sujet, run) if sujet else choose_format()
-    run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet, auto=auto or run.d.get("auto", False))
+    run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet, auto=auto or run.d.get("auto", False), heure=heure or run.d.get("heure"))
     notify.send(f"▶️ {'TEST ' if test else ''}{keyword}{f' « {sujet} »' if sujet else ''} lancé ({run.id})")
     CFG["llm"]["max_appels_par_video"] = max(CFG["llm"]["max_appels_par_video"], 16)
     try:
@@ -787,6 +795,17 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         run.d["script"] = script
         video = produce(run, keyword, script, random.randint(1, 10**6))
         q = evaluate(video, ed, keyword, facts)
+        vu = soin.regard(video, script, run)                # l'IA regarde la vidéo finie, comme un spectateur
+        run.d["regard"] = vu
+        if vu["graves"]:
+            q["decision"] = "corriger" if q["decision"] == "publier" else q["decision"]
+            q["critique"] = (q.get("critique") or "") + " ; IMAGE : " + " | ".join(vu["graves"])
+        elif vu["conseils"]:
+            ed["critique"] = (ed.get("critique") or "")[:420] + " ; IMAGE : " + " | ".join(vu["conseils"])
+        try:
+            soin.regler(LOOKS[keyword], len(script["narration"].split()), video["duration"])
+        except Exception as e:
+            log.warning("réglage : %s", e)
         try:
             remember_critique(keyword, script, ed, q)
         except Exception as e:

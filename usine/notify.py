@@ -28,7 +28,7 @@ def send(text: str):
 
 
 MENU = [["TACTIQUE", "MOMENT", "MOTIVATION"], ["REMISE", "FICTION", "DELIRE"],
-        ["BASKET", "BDEBAT", "BWHATIF"], ["BMOTIVATION", "BREMISE"], ["AUTO", "TEST AUTO", "STATUS"]]
+        ["BASKET", "BDEBAT", "BWHATIF"], ["BMOTIVATION", "BREMISE"], ["ANALYSE", "AUTO", "STATUS"]]
 
 
 def send_menu(text: str):
