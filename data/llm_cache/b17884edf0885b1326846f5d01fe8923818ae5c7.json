@@ -1,0 +1,331 @@
+{
+  "titre": "The Gym Rat vs. The Natural",
+  "accroche": {
+    "petit": "RAW TALENT",
+    "grand": "GETS CRUSHED"
+  },
+  "plans": [
+    {
+      "texte": "You think raw talent is enough until work ethic arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "THE NATURAL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "label": "THE GYM RAT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Meet two players starting at the exact same line.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "NATURAL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "GYM RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The Natural never sweats because everything comes easy.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "label": "GIFTED",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.45
+        }
+      ]
+    },
+    {
+      "texte": "The Gym Rat has zero gifts, just relentless discipline.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "label": "DISCIPLINE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.2
+        }
+      ]
+    },
+    {
+      "texte": "Month one: pure talent takes an effortless lead.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "AHEAD",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "label": "BEHIND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.15,
+          "texte": "MONTH 1"
+        }
+      ]
+    },
+    {
+      "texte": "Month six: the worker lays a brick every single morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "label": "DAILY GRIND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.2,
+          "a": 0.55
+        }
+      ]
+    },
+    {
+      "texte": "Meanwhile, the gifted kid rests on his early hype.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "label": "RESTING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "canape",
+          "x": 0.27
+        },
+        {
+          "type": "telephone",
+          "x": 0.38
+        }
+      ]
+    },
+    {
+      "texte": "Because when talent defines you, hard work feels embarrassing.",
+      "type": "texte",
+      "lignes": [
+        "TALENT MAKES YOU COCKY.",
+        "HABIT MAKES YOU DANGEROUS."
+      ]
+    },
+    {
+      "texte": "Year two: the gap quietly disappears.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "label": "STAGNANT",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "TIED",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.55,
+          "a": 0.75
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The Natural panics as the wall keeps rising.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "label": "PANIC",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "label": "FOCUSED",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.75,
+          "a": 0.95
+        }
+      ]
+    },
+    {
+      "texte": "He looks for excuses while the other keeps building.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "label": "EXCUSES",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "UNBOTHERED",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.95,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "Slowly, untouched talent fades completely into grey.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "agenouille",
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "label": "UNSTOPPABLE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Hard work did not beat talent. Talent defeated itself.",
+      "type": "texte",
+      "lignes": [
+        "DISCIPLINE BUILT THE WALL.",
+        "TALENT QUIT."
+      ]
+    },
+    {
+      "texte": "So be honest: are you building today, or just coasting?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "YOUR CHOICE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Gym Rat vs. The Natural (Why Talent Quits)",
+    "description": "Talent gives you a head start, but consistency builds the wall. Watch what happens when effortless potential meets relentless execution.",
+    "hashtags": [
+      "#mindset",
+      "#discipline",
+      "#gymrat",
+      "#motivation",
+      "#workethic"
+    ]
+  },
+  "tiktok": {
+    "description": "Talent wins day one. Discipline takes the decade. Which side are you on?",
+    "hashtags": [
+      "#gymtok",
+      "#discipline",
+      "#mindsetshift",
+      "#hardwork",
+      "#consistency"
+    ]
+  },
+  "instagram": {
+    "description": "You think raw talent is enough until daily habits show up. Build your wall brick by brick.",
+    "hashtags": [
+      "#discipline",
+      "#mindset",
+      "#grind",
+      "#gymrat",
+      "#selfimprovement"
+    ]
+  }
+}
