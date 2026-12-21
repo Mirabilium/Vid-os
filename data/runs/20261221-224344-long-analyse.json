@@ -1,0 +1,79 @@
+{
+  "id": "20261221-224344-long-analyse",
+  "keyword": "ANALYSE",
+  "test": true,
+  "created": "2026-12-21T22:43:44+00:00",
+  "status": "failed",
+  "step": "jury",
+  "videos": {},
+  "errors": [
+    {
+      "t": "2026-12-21T22:46:36+00:00",
+      "msg": "LLMError: verdict 112/100, 0 affirmation(s) refusée(s) : vidéo non fabriquée"
+    }
+  ],
+  "llm_calls": 5,
+  "gh_run_id": "50917256557",
+  "long": true,
+  "sujet": null,
+  "heure": null,
+  "preuves": {
+    "retrouvee": 17,
+    "page illisible ici": 12,
+    "absente": []
+  },
+  "verifications": [
+    {
+      "adverse": false,
+      "verifiees": 0,
+      "refusees": 0
+    },
+    {
+      "adverse": true,
+      "verifiees": 1,
+      "refusees": 0
+    }
+  ],
+  "jury": [
+    {
+      "accroche": 19,
+      "scenario": 19,
+      "originalite": 19,
+      "critique": "This is a masterclass in tactical storytelling. You have successfully gamified high-level football analysis without losing the technical rigor. The 'Ghost Nine' concept is sticky, the pacing is relentless, and the transition from the Inter Milan 'system' victory to the Arsenal 'adaptation' struggle provides a perfect narrative arc. The script respects the viewer's intelligence by avoiding fluff and focusing on the 'why' behind the movement. It is rare to see a script that balances the 'what' (tactics) with the 'who' (the players) so effectively.",
+      "a_reecrire": [
+        {
+          "chapitre": 1,
+          "consigne": "The opening is strong, but tighten the transition between the 2025 final and the 'Ghost Nine' definition. Ensure the hook emphasizes the 'mistake' aspect more sharply to create immediate curiosity about why a professional team would intentionally kick the ball out of play."
+        },
+        {
+          "chapitre": 8,
+          "consigne": "The description of Arsenal's wall is excellent, but add a specific detail about the 'trigger' for their defensive shift. Why did they choose that specific moment to abandon man-marking? A brief mention of the 'defensive block's geometry' would add even more tactical weight."
+        }
+      ]
+    },
+    {
+      "accroche": 19,
+      "scenario": 19,
+      "originalite": 19,
+      "critique": "The script is exceptional. It treats the viewer as an intelligent student of the game rather than a passive consumer. The 'Ghost Nine' concept is explained with surgical precision, and the narrative arc—from the Inter Milan demolition to the Arsenal tactical stalemate—is perfectly paced. The use of the 'First Kick' as a hook is brilliant because it reframes a mundane action into a strategic weapon. The writing is lean, punchy, and avoids the typical 'YouTuber' fluff. It earns a 19/20 in originality because, while tactical analysis exists, this specific 'story-driven' approach to tactical evolution is rare and highly effective.",
+      "a_reecrire": [
+        {
+          "chapitre": 8,
+          "consigne": "The transition between the Arsenal wall and the Paris struggle feels slightly rushed. Add one sentence clarifying why the 'Ghost Nine' specifically fails against a zonal block (the lack of vertical stretching) before moving to the solution in Chapter 9."
+        }
+      ]
+    },
+    {
+      "accroche": 19,
+      "scenario": 19,
+      "originalite": 19,
+      "critique": "This is a masterclass in tactical storytelling. You have successfully translated complex positional play into a narrative that feels like a high-stakes thriller. The 'Ghost Nine' concept is sticky, the pacing is relentless, and the transition from the Inter Milan dominance to the Arsenal tactical wall creates a perfect three-act structure. The decision to use a hypothetical 2025/2026 timeline allows for creative freedom while maintaining grounded, realistic tactical logic. It avoids the 'YouTuber fluff' entirely and respects the audience's intelligence. The 19/20 in originality is justified because, while the 'false nine' analysis is a known trope, your framing of it as a 'Ghost Nine' combined with the specific 'First Kick' trade-off theory is fresh, analytical, and highly shareable.",
+      "a_reecrire": [
+        {
+          "chapitre": 8,
+          "consigne": "The transition from the Arsenal wall to the Paris struggle is excellent, but ensure the visual description emphasizes the 'spatial' nature of Arsenal's defense. Add a specific line about how Arsenal's defensive shape forced Paris into 'sideways passing traps' to make the frustration of the Paris players more palpable before the pivot in Chapter 9."
+        }
+      ]
+    }
+  ]
+}
