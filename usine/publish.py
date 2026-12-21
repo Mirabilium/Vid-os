@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+from . import buffer_api
 from .core import CFG, log, secret
 
 ZERNIO = "https://zernio.com/api/v1"
@@ -69,11 +70,13 @@ def account_id(platform: str) -> str:
 def available(platform: str) -> bool:
     """Le compte est-il prêt à publier ? (sert à choisir entre publication auto et kit manuel)"""
     try:
+        if platform == "instagram" and P.get("instagram_via") == "buffer":
+            return bool(secret("BUFFER_API_KEY") and buffer_api.canal())
         if platform == "instagram" and P.get("instagram_via", "meta") == "meta" and secret("IG_ACCESS_TOKEN"):
             return bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID"))
         account_id(platform)
         return True
-    except (PublishError, requests.RequestException):
+    except (PublishError, buffer_api.BufferError, requests.RequestException):
         return False
 
 
@@ -251,6 +254,12 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
     last = None
     for attempt in range(retries + 1):
         try:
+            if platform == "instagram" and P.get("instagram_via") == "buffer":
+                if not secret("BUFFER_API_KEY"):
+                    raise NotConnected("BUFFER_API_KEY manquante")
+                if not buffer_api.canal():
+                    raise NotConnected("Instagram non connecté dans Buffer")
+                return {"ok": True, **buffer_api.poster(path, _caption(meta), meta.get("programmer"))}
             via_meta = (platform == "instagram" and P.get("instagram_via", "meta") == "meta"
                         and bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")))   # sinon : Zernio
             if via_meta:
@@ -275,7 +284,9 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
         except NotConnected as e:
             log.info("Publication %s : %s → kit manuel", platform, e)
             return {"ok": False, "manuel": True, "error": str(e)}
-        except (PublishError, requests.RequestException, OSError) as e:
+        except buffer_api.BufferIncertain as e:             # peut-être déjà créé : jamais de 2e essai
+            return {"ok": False, "error": str(e)}
+        except (PublishError, buffer_api.BufferError, requests.RequestException, OSError) as e:
             last = str(e)
             log.warning("Publication %s échec %s/%s: %s", platform, attempt + 1, retries + 1, last)
             if "15 minutes" in last or "verif" in last.lower():
@@ -284,16 +295,48 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
     return {"ok": False, "error": last}
 
 
+def _suivi_buffer(plat: str, v: dict, out: list[str]) -> bool:
+    age_h = 0.0
+    if v.get("programmee_pour"):
+        t = dt.datetime.fromisoformat(buffer_api.en_utc(v["programmee_pour"]))
+        age_h = (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 3600
+        if age_h < 0:
+            return False                                    # pas encore l'heure : on économise les appels
+    if not secret("BUFFER_API_KEY"):
+        return False
+    try:
+        e = buffer_api.etat(v["post_id"])
+    except (buffer_api.BufferError, requests.RequestException) as err:
+        log.warning("suivi Buffer : %s", err)
+        return False
+    if e.get("externalLink"):
+        v["post_url"], v["statut"] = e["externalLink"], "publiée"
+        out.append(f"✅ En ligne ({plat}) : {e['externalLink']}")
+        return True
+    if e.get("status") == "error":
+        v["statut"], v["publish_error"] = "échec", (e.get("error") or {}).get("message") or "erreur Buffer"
+        out.append(f"❌ Publication {plat} échouée : {v['publish_error']}")
+        return True
+    if e.get("status") == "sent" and age_h > 6:
+        v["statut"] = "publiée"
+        out.append(f"✅ {plat} : publiée d'après Buffer, mais Buffer ne donne pas le lien")
+        return True
+    return False
+
+
 def check_pending(runs: list[dict]) -> list[str]:
     """Appelé par le poller : complète les posts programmés / en cours dont l'URL n'est pas encore connue."""
     out = []
-    if not secret("ZERNIO_API_KEY"):
-        return out
     for d in runs:
         changed = False
         for plat, v in (d.get("videos") or {}).items():
             pid = v.get("post_id")
             if not pid or v.get("post_url") or v.get("statut") not in ("programmée", "en cours"):
+                continue
+            if pid.startswith(buffer_api.PREFIXE):
+                changed = _suivi_buffer(plat, v, out) or changed
+                continue
+            if not secret("ZERNIO_API_KEY"):
                 continue
             try:
                 post = post_status(pid)

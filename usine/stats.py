@@ -93,11 +93,17 @@ def refresh():
         changed = False
         for plat, v in run.get("videos", {}).items():
             url = v.get("post_url")
+            pid = str(v.get("post_id") or "")
+            if pid.startswith("buffer:") and url and _age_h(run) > 14 * 24:
+                continue                       # quota Buffer (250 appels/jour) : 2 semaines de suivi suffisent
             if not url:
                 continue
             try:
                 if plat == "instagram" and v.get("ig_media_id"):
                     s = instagram_stats(v["ig_media_id"])
+                elif pid.startswith("buffer:"):
+                    from . import buffer_api
+                    s = buffer_api.stats(pid)
                 else:
                     s = zernio_stats(v.get("post_id")) or (youtube_stats(url) if "youtu" in url else None)
             except Exception as e:

@@ -137,9 +137,9 @@ publication:
   auto_par_jour: 5             # voir foot.creneaux (les crons de usine.yml ne lancent plus rien)
   hashtags_fixes: ["#football", "#soccer"]   # + les hashtags propres à chaque vidéo
   fuseau: Europe/Paris
-  # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par l'API officielle Meta (gratuite).
-  # "zernio" = Instagram aussi via Zernio (3e compte = 6 $/mois).
-  instagram_via: zernio         # Instagram connecté dans Zernio (meta = API Meta directe, jetons IG_* requis)
+  # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par Buffer gratuit (secret BUFFER_API_KEY).
+  # Autres valeurs : zernio (3e compte = 6 $/mois), meta (API Meta directe, jetons IG_* requis).
+  instagram_via: buffer
   tiktok_confidentialite: PUBLIC_TO_EVERYONE
   heure_long: "18:00"           # vidéo longue programmée au prochain 18h (heure de Paris) ; "" = tout de suite
   # Compte absent (clé ou compte non connecté) : la vidéo validée part en « kit » sur Telegram (vidéo + texte),
