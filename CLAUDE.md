@@ -38,5 +38,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-20 · TACTIQUE · **The Half-Space Overload** : Why packing four players into the channel between the wing and center breaks defensive structures. You force the opponent into impossible marking choices. (tiktok)
 - 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
 - 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
-- 2026-12-21 · BMOTIVATION · **The Empty Gym Debt** : Success is a payment plan where you pay the interest in private before you get the capital in public. Nobody sees the thousands of shots you take in the dark. (youtube, tiktok, instagram)
+- 2026-12-21 · BMOTIVATION · **The Empty Gym Debt** : Success is a payment plan where you pay the interest in private before you get the capital in public. Nobody sees the thousands of shots you take in the dark. (youtube, instagram)
 <!-- videos-postees:fin -->
