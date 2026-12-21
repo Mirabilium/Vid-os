@@ -118,7 +118,7 @@ foot:
 # ANALYSE LONGUE YouTube (usine/longfoot.py) : 2 par semaine, rien sous 95/100 ni avec un fait non prouvé.
 foot_long:
   creneaux: {2: "18:30", 6: "17:30"}   # mercredi et dimanche, heure de Paris (0 = lundi)
-  avance_h: 20                  # lancée la veille au soir ou le matin : le temps de vérifier, réécrire et rendre
+  avance_h: 8.5                 # lancée le matin, juste après la remise à zéro du quota Gemini (9 h à Paris)
   note_min: 95
   chapitres: [9, 12]            # + l'introduction comprise
   mots_chapitre: [140, 175]

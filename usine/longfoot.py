@@ -150,7 +150,7 @@ def dossier(c: dict, run) -> dict | None:
 Sujet de la vidéo : {c['titre']} — {c.get('histoire', '')}
 Extrais 6 à 14 faits utiles (système de jeu, rôle d'un joueur, choix du coach, matchs, résultats, chiffres, dates, transferts liés au jeu).
 Pour CHAQUE fait, "citation" = le morceau de phrase de l'article qui le prouve, RECOPIÉ À L'IDENTIQUE, 8 à 30 mots, sans coupure ni « … ».
-Pas de citation exacte = n'écris pas le fait. JSON : {{"faits":[{{"fait":"…","citation":"…"}}]}}""", run=run, temperature=0.0, timeout=240)
+Pas de citation exacte = n'écris pas le fait. JSON : {{"faits":[{{"fait":"…","citation":"…"}}]}}""", run=run, temperature=0.0, timeout=240, leger=True)
         tn = _norm(a["texte"])
         for f in d.get("faits") or []:
             if isinstance(f, dict) and f.get("fait") and citation_exacte(f.get("citation", ""), tn):

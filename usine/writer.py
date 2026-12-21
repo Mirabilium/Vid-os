@@ -202,7 +202,7 @@ Ta mission : extraire l'histoire vraie TELLE QU'ELLE EST ÉCRITE dans ces articl
 JSON : {{"verdict":"…","titre_histoire":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],
 "anecdotes":[{{"fait":"…","source":"A1"}}],"personnages":[{{"nom":"…","etiquette":"…"}}],
 "citations":[{{"texte":"…","auteur":"…","source":"A1"}}],"nuances":"…","archives":["…"]}}"""
-    data = ask(prompt, run=run, temperature=0.1)
+    data = ask(prompt, run=run, temperature=0.1, leger=True)
     facts = data.get("faits_verifies") or []
     data["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) else str(f) for f in facts]
     anec = [f"{a['fait']} [{a.get('source', '')}]" if isinstance(a, dict) else str(a) for a in data.get("anecdotes") or []]

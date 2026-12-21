@@ -42,13 +42,31 @@ def _thumb(path: str) -> bytes:
     return r.stdout
 
 
+def _jour() -> str:
+    """Jour de quota Gemini : remis à zéro à minuit, heure du Pacifique (9 h à Paris)."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
+def _epuises() -> list[str]:
+    d = read_json(CACHE.parent / "quota.json", {})
+    return d.get("modeles", []) if d.get("jour") == _jour() else []
+
+
+def _epuiser(model: str):
+    """Quota du jour atteint : ce modèle n'est plus appelé jusqu'à demain, par aucun run (fini les minutes d'attente pour rien)."""
+    write_json(CACHE.parent / "quota.json", {"jour": _jour(), "modeles": sorted(set(_epuises()) | {model})})
+
+
 _ko: dict[str, int] = {}   # échecs (délai dépassé / 5xx) par modèle pendant ce run
 
 
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
-        images: list[str] | None = None, timeout: int = 90) -> dict:
+        images: list[str] | None = None, timeout: int = 90, leger: bool = False) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
-    grounded=True active la recherche Google (vérif des faits)."""
+    grounded=True active la recherche Google (vérif des faits).
+    leger=True : tâche simple, on garde le petit quota des meilleurs modèles pour écrire et juger."""
     from .lang import directive
     prompt = prompt + directive()          # langue des vidéos (anglais) : règle ajoutée à chaque appel
     key = secret("GEMINI_API_KEY")
@@ -78,7 +96,14 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
     use_search = grounded and _grounding_ok[0] and CFG["llm"].get("recherche_web", False)
     body = build_body(use_search)
     last_err = None
-    for model in CFG["llm"]["modeles"]:
+    ordre = list(CFG["llm"]["modeles"])
+    if leger:
+        ordre.sort(key=lambda m: "lite" not in m)
+    fini = _epuises()
+    for model in ordre:
+        if model in fini:
+            last_err = last_err or f"{model} : quota du jour atteint"
+            continue
         if _ko.get(model, 0) >= 2:
             continue   # modèle en panne (2 échecs d'affilée dans ce run) : on passe directement au suivant
         attempt = 0
@@ -109,9 +134,13 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
                 detail = r.text[:400]
                 last_err = f"{model} 429: {detail}"
                 log.warning("Quota Gemini %s: %s", model, detail)
-                if "limit: 0" in detail or "PerDay" in detail:
-                    break  # pas de quota sur ce modèle aujourd'hui -> modèle suivant
-                time.sleep(20 * attempt)
+                if "limit: 0" in r.text or "PerDay" in r.text:
+                    _epuiser(model)
+                    break  # plus de quota sur ce modèle aujourd'hui -> modèle suivant, tout de suite
+                if attempt >= 2:
+                    break
+                m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
+                time.sleep(min(60, int(m.group(1)) + 2) if m else 25)
                 continue
             if r.status_code >= 500:
                 last_err = f"{model} {r.status_code}"

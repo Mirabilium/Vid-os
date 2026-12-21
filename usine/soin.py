@@ -46,7 +46,7 @@ Regarde-la comme un spectateur sur téléphone et comme un directeur artistique.
 - defauts : seulement ceux que tu VOIS vraiment, parmi {', '.join(GRAVES)}, ou "mineur : …". Une image prise en pleine transition n'est pas un défaut.
 - note (0-10) : lisibilité, clarté de l'action, composition, envie de rester.
 - conseils : 1 à 3 consignes concrètes de mise en scène pour les prochaines vidéos de ce format.
-JSON : {{"note":0,"defauts":[{{"type":"…","image":1,"detail":"…"}}],"conseils":["…"]}}""", run=run, temperature=0.1, images=[str(img)], use_cache=False)
+JSON : {{"note":0,"defauts":[{{"type":"…","image":1,"detail":"…"}}],"conseils":["…"]}}""", run=run, temperature=0.1, images=[str(img)], use_cache=False, leger=True)
     except Exception as e:
         log.warning("regard indisponible : %s", e)
         return {"note": None, "graves": [], "conseils": []}

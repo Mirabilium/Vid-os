@@ -156,7 +156,11 @@ def _whisper_words(wav: Path) -> list[dict]:
 
     if _WHISPER[0] is None:
         _WHISPER[0] = WhisperModel(_vcfg().get("whisper_modele", "base"), device="cpu", compute_type="int8")
-    segs, _ = _WHISPER[0].transcribe(str(wav), language=LANG, word_timestamps=True, beam_size=1,
+    import numpy as np
+    # décodage par ffmpeg : le décodeur interne (PyAV) casse à chaque changement de version → sous-titres mal calés
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True)
+    son = np.frombuffer(r.stdout, np.int16).astype(np.float32) / 32768.0
+    segs, _ = _WHISPER[0].transcribe(son, language=LANG, word_timestamps=True, beam_size=1,
                                      vad_filter=False, condition_on_previous_text=False)
     return [{"w": w.word.strip(), "s": w.start, "e": w.end} for sg in segs for w in (sg.words or [])]
 

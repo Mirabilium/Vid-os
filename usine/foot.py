@@ -296,7 +296,7 @@ Articles Wikipédia :
 - composition : les joueurs réellement titulaires à cette période, avec poste et numéro si tu en es certain (numéro null sinon).
 - nuances : ce qui ne doit pas être affirmé.
 JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"mecanisme":["…"],"composition":[{{"nom":"…","poste":"…","numero":null}}],
-"nuances":"…"}}""", run=run, temperature=0.1, timeout=240)
+"nuances":"…"}}""", run=run, temperature=0.1, timeout=240, leger=True)
     d["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) and f.get("fait") else str(f)
                            for f in d.get("faits_verifies") or []]
     d["sources"] = [{"titre": a["titre"], "url": a["url"]} for a in arts]
@@ -710,7 +710,7 @@ TACTIQUE (explication tactique en pions), MOMENT (vrai moment/match décortiqué
 question), FICTION (histoire émouvante de joueur), DELIRE (histoire absurde et drôle).
 Si l'idée parle de BASKET, choisis parmi : BASKET (analyse de jeu), BDEBAT (débat, comparaison), BWHATIF (et si…), BMOTIVATION,
 BREMISE (remise en question).
-JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2)
+JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2, leger=True)
     f = str(d.get("format", "")).upper()
     return f if f in LOOKS else "DELIRE"
 
