@@ -186,7 +186,7 @@ publication:
     divulgation_ia: true        # « contenu modifié ou synthétique » : obligatoire avec voix IA / reconstitutions
     premier_commentaire: true   # question au spectateur postée en 1er commentaire (vidéo longue)
     playlist_long: ""           # id d'une playlist où ranger les épisodes (facultatif)
-    chaine_verifiee: false      # passer à true après youtube.com/verify : > 15 min + miniatures perso
+    chaine_verifiee: true       # passer à true après youtube.com/verify : > 15 min + miniatures perso
 
 # ============================================================
 #  VIDÉOS LONGUES (YouTube 16:9) — commande : LONG <THÈME ou sujet> / TEST LONG <...>

@@ -258,14 +258,19 @@ def _edge(text: str, voice: str, rate: str, out_dir: Path, name: str) -> tuple[P
         pitch = "+3Hz" if sent.rstrip().endswith("?") else ("-3Hz" if k == 0 else "-1Hz")
         mp3 = out_dir / f"{name}.e{k}.mp3"
         ws = None
-        for attempt in range(3):
+        essais = int(_vcfg().get("edge_essais", 12))
+        for attempt in range(essais):               # service gratuit qui coupe souvent : on insiste, de plus en plus espacé
+            if attempt:
+                time.sleep(min(60, 2 * 2 ** min(attempt, 5)))
+            if attempt == 6:                        # toujours refusée : réglages neutres, au cas où le débit gêne
+                r, pitch = base, "+0Hz"
             try:
                 ws = asyncio.run(asyncio.wait_for(_edge_chunk(sent, voice, f"{r:+d}%", pitch, mp3),
                                                   timeout=_vcfg().get("edge_timeout_s", 45)))
                 if ws and mp3.stat().st_size > 500:
                     break
             except Exception as e:
-                log.warning("edge-tts échec (%s/3): %s", attempt + 1, e)
+                log.warning("edge-tts échec (%s/%s) « %s » : %s", attempt + 1, essais, sent[:40], str(e)[:120])
             ws = None
         if not ws:
             return None

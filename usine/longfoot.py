@@ -283,7 +283,7 @@ JSON : {{"verifiees":0,"refusees":[{{"chapitre":1,"phrase":"…","raison":"…",
 
 
 def juger(chs: list[dict], P: dict, run) -> dict:
-    return ask(f"""Tu es directeur éditorial d'une chaîne d'analyse tactique à un million d'abonnés, très exigeant. Note cette vidéo longue.
+    e = ask(f"""Tu es directeur éditorial d'une chaîne d'analyse tactique à un million d'abonnés, très exigeant. Note cette vidéo longue.
 Titre : {P['titres'][0]}. Script par chapitre :
 {chr(10).join(f"[C{i + 1} {P['chapitres'][i]['titre']}] {s['narration']}" for i, s in enumerate(chs))}
 - accroche (0-20) : 20 = impossible de partir pendant les 30 premières secondes.
@@ -292,6 +292,9 @@ Titre : {P['titres'][0]}. Script par chapitre :
 - a_reecrire : les chapitres faibles (numéro + consigne précise et actionnable). Vide seulement si tout est excellent.
 JSON : {{"accroche":0,"scenario":0,"originalite":0,"contenu_interdit":false,"critique":"…","a_reecrire":[{{"chapitre":1,"consigne":"…"}}]}}""",
                run=run, temperature=0.2, use_cache=False, timeout=240)
+    for k, m in (("accroche", 20), ("scenario", 20), ("originalite", 5)):       # le juge dépasse parfois son barème
+        e[k] = max(0, min(m, int(float(e.get(k, 0) or 0))))
+    return e
 
 
 def redaction(c: dict, D: dict, run) -> tuple[dict, list[dict], dict] | None:
