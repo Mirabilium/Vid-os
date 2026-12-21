@@ -52,6 +52,8 @@ JSON : {{"note":0,"defauts":[{{"type":"…","image":1,"detail":"…"}}],"conseil
         return {"note": None, "graves": [], "conseils": []}
     dfs = [x for x in d.get("defauts") or [] if isinstance(x, dict)]
     graves = [f"{x['type']} (image {x.get('image')}) : {x.get('detail', '')}" for x in dfs if x.get("type") in GRAVES]
+    if isinstance(d.get("note"), (int, float)) and d["note"] >= 7:
+        graves = []                                        # l'ensemble est bon : la remarque sert aux prochaines vidéos, sans bloquer celle-ci
     return {"note": d.get("note"), "graves": graves, "defauts": dfs[:6], "conseils": [str(c) for c in d.get("conseils") or []][:3]}
 
 

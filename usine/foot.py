@@ -296,12 +296,25 @@ Articles Wikipédia :
 - faits_verifies : 6 à 14 faits ÉCRITS dans les articles (saison, coach, joueurs, système, rôle, résultats, chiffres), avec leur source.
 - mecanisme : 5 à 8 étapes concrètes du mécanisme de jeu, dans l'ordre (qui, où sur le terrain, quand, quel adversaire doit choisir, quel espace).
   Uniquement ce qui est écrit OU largement documenté et dont tu es CERTAIN pour cette équipe à cette période. Un doute = tu n'écris pas.
-  AUCUN chiffre ici.
+  AUCUN chiffre ici. Règle absolue : on n'attribue une action à un JOUEUR NOMMÉ que si un article l'écrit ; tu recopies alors la phrase exacte
+  (8 mots minimum) dans "citation". Sinon tu écris son rôle, sans nom (« the corner taker », « the screener », « the far-post runner »).
 {DEBAT_FAITS if b == "DEBAT" else ""}
 - composition : les joueurs réellement titulaires à cette période, avec poste et numéro si tu en es certain (numéro null sinon).
 - nuances : ce qui ne doit pas être affirmé.
-JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"mecanisme":["…"],"composition":[{{"nom":"…","poste":"…","numero":null}}],
-"nuances":"…"}}""", run=run, temperature=0.1, timeout=240, leger=True)
+JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"mecanisme":[{{"etape":"…","citation":"" ou "phrase exacte de l'article"}}],"composition":[{{"nom":"…","poste":"…","numero":null}}],
+"nuances":"…"}}""", run=run, temperature=0.1, timeout=240)
+    # contrôle par le programme : une étape qui nomme un joueur sans phrase retrouvée dans un article est jetée
+    from .longfoot import _norm, citation_exacte, noms_propres
+    tout, gardees = _norm(" ".join(a["texte"] for a in arts)), []
+    joueurs = {n for j in d.get("composition") or [] if isinstance(j, dict) for n in _norm(j.get("nom") or "").split() if len(n) > 2}
+    for m in d.get("mecanisme") or []:
+        m = m if isinstance(m, dict) else {"etape": str(m)}
+        nomme = joueurs & {x for n in noms_propres("x " + str(m.get("etape", ""))) for x in n.split()}
+        if b == "TACTIQUE" and nomme and not citation_exacte(m.get("citation", ""), tout):
+            log.info("Étape jetée (joueur sans preuve %s) : %s", nomme, m.get("etape"))
+            continue
+        gardees.append(str(m.get("etape", "")))
+    d["mecanisme"] = gardees
     d["faits_verifies"] = [f"{f['fait']} [{f.get('source', '')}]" if isinstance(f, dict) and f.get("fait") else str(f)
                            for f in d.get("faits_verifies") or []]
     d["sources"] = [{"titre": a["titre"], "url": a["url"]} for a in arts]
@@ -358,6 +371,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
                  f"{json.dumps(facts.get('mecanisme', []), ensure_ascii=False)}\n"
                  f"Joueurs réels à placer sur le terrain, au bon poste (ne montre un numéro que s'il est donné ici) : "
                  f"{json.dumps(facts.get('composition', []), ensure_ascii=False)}\n"
+                 f"Un joueur nommé ne fait QUE ce que ces faits et ce mécanisme disent de lui. Pour toute autre action, écris le rôle sans nom.\n"
                  f"À ne pas affirmer : {facts.get('nuances', '')}")
     if base(keyword) in ("FICTION", "DELIRE"):
         faits = "C'est une FICTION / PARODIE assumée.\n" + VRAIS_NOMS
@@ -464,6 +478,9 @@ def judge(keyword: str, script: dict, facts: dict, run) -> dict:
                   "- affirmations_non_sourcees : phrases qui affirment un fait ABSENT des faits vérifiés.",
         "TACTIQUE": "- affirmations_non_sourcees : erreurs de tactique, de règle ou de vocabulaire (ce qu'un coach diplômé corrigerait), "
                     "joueur à un poste ou dans une équipe qui n'est pas la sienne à cette période, schéma qui contredit la phrase.\n"
+                    f"Mécanisme vérifié : {json.dumps(facts.get('mecanisme', []), ensure_ascii=False)}\n"
+                    "Un joueur NOMMÉ à qui le script prête une action absente des faits et du mécanisme = affirmation non sourcée.\n"
+                    "Repère : l'équipe A attaque vers y=0, son gardien est donc normalement vers y=100 (foot).\n"
                     "- precision : scenario 13 MAXIMUM si une phrase clé pourrait décrire n'importe quelle équipe, ou si le spectateur "
                     "ne sait pas QUI bouge, OÙ est l'espace et POURQUOI le défenseur est piégé.",
         "DEBAT": f"Faits vérifiés (seule vérité admise) : {json.dumps(facts.get('faits_verifies', []), ensure_ascii=False)}\n"
