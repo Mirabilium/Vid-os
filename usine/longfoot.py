@@ -392,7 +392,7 @@ def miniature(P: dict, chs: list[dict], seed: int, out: Path) -> Path:
             n = 3 * bool(p.get("liens")) + 2 * bool(p.get("zones")) + min(3, len(p.get("fleches") or [])) + bool(p.get("focus"))
             if n > best and len(deb) >= 12:
                 best, meilleur = n, {**p, "pions": deb, "etiquettes": [], "stats": None}
-    plan = {**(meilleur or chs[0]["plans"][0]), "type": "miniature", "mots": P.get("miniature") or P["titres"][0], "s": 0, "e": 3.2}
+    plan = {**(P.get("miniature_plan") or meilleur or chs[0]["plans"][0]), "type": "miniature", "mots": P.get("miniature") or P["titres"][0], "s": 0, "e": 3.2}
     fr = next(iter(studio.render_frames({"look": "tableau", "seed": seed, "plans": [plan], "words": [], "accroche": None, "sport": "foot",
                                          "equipes": P.get("equipes")}, 0.1, 1280, 720, FPS, foot.PAGE)))
     out.write_bytes(fr)
@@ -425,7 +425,7 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
             pl[0]["titre"] = P["chapitres"][k]["titre"]
         if k:
             pl.insert(0, {"type": "chapitre", "numero": k, "titre": P["chapitres"][k]["titre"], "s": 0.0, "e": off})
-        plan = {"look": "tableau", "seed": seed + k, "plans": pl, "words": [], "accroche": None, "sport": "foot", "equipes": P.get("equipes"),
+        plan = {"look": "tableau", "seed": seed + k, "plans": pl, "words": [], "accroche": None, "sport": "foot", "equipes": s.get("equipes") or P.get("equipes"),
                 "sous_titres": False, "chapitre": f"{k:02d}" if k else "", "titre": P["chapitres"][k]["titre"]}
         jobs.append({"plan": plan, "duree": duree, "out": str(run.dir / f"{tag}-s{k}.mp4")})
         segs.append({"t0": t0, "off": off, "duree": duree, "voice": v, "plans": pl})
@@ -502,7 +502,81 @@ def textes(P: dict, D: dict, v: dict) -> dict:
             "premier_commentaire": P.get("premier_commentaire", "")}
 
 
-def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None = None) -> Run:
+# ------------------------------------------------------------------ script déjà écrit (scripts_longs/<nom>.json)
+def _page(url: str) -> str:
+    """Texte brut d'une source. Wikipédia par son API, le reste en HTML sans balises. '' si la page ne se laisse pas lire."""
+    import html
+    from urllib.parse import unquote
+    import requests
+    if "wikipedia.org/wiki/" in url:
+        a = sources.wiki_article(unquote(url.split("/wiki/")[1]).replace("_", " "), url.split("//")[1].split(".")[0], 400000)
+        return (a or {}).get("texte", "")
+    try:
+        r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0 (Mirabilium fact-check)"})
+        return html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", r.text))) if r.ok else ""
+    except requests.RequestException:
+        return ""
+
+
+def pret(nom: str, run) -> tuple[dict, dict, dict, list[dict], dict]:
+    """Script écrit et sourcé à la main : mêmes barrières que d'habitude (preuves, nombres, noms, schémas, 2 vérificateurs, jury à 95)."""
+    d = json.loads((foot.ROOT / "scripts_longs" / f"{re.sub(r'[^a-z0-9_-]', '', nom.lower())}.json").read_text(encoding="utf-8"))
+    c, P, chs, bloc = d["concept"], d["plan"], [], []
+    run.step("preuves relues à la source")
+    pages = {u: _norm(_page(u)) for u in dict.fromkeys(f["url"] for f in d["faits"])}
+    lus = {"retrouvee": 0, "page illisible ici": 0, "absente": []}
+    for f in d["faits"]:
+        if not f.get("citation"):
+            continue
+        t = pages[f["url"]]
+        if citation_exacte(f["citation"], t):
+            lus["retrouvee"] += 1
+        elif len(t) < 3000 or "wikipedia" not in f["url"]:
+            lus["page illisible ici"] += 1
+        else:
+            lus["absente"].append(f"{f['id']} {f['citation']}")
+    log.info("Preuves : %s ; pages %s", lus, {u: len(t) for u, t in pages.items()})
+    run.d["preuves"] = lus
+    arts: dict[str, list[str]] = {}
+    for f in d["faits"]:
+        arts.setdefault(f["article"], []).append(f["fait"])
+    D = {"faits": d["faits"], "articles": [{"titre": k, "passage": "\n".join(v)} for k, v in arts.items()],
+         "sources": [{"titre": a, "url": u} for a, u in {f["article"]: f["url"] for f in d["faits"]}.items()]}
+    autorises = " ".join([c.get("nom_tactique", ""), str(P["equipes"]["A"]["nom"])] + [x["titre"] for x in P["chapitres"]])
+    for k, s0 in enumerate(d["chapitres"]):
+        s = foot.normalize({"plans": s0["plans"], "accroche": {}}, "tableau")
+        s["equipes"] = s0.get("equipes") or P["equipes"]
+        bloc += [f"chapitre {k} : {x}" for x in terrain.controle(s) + controle_mecanique(s["narration"], D, autorises)]
+        chs.append(s)
+    if bloc:
+        raise LLMError("script à corriger : " + " | ".join(bloc)[:900])
+    run.step("vérification des faits")
+    refus = [x for src in (verifier(chs, P, D, run), verifier(chs, P, D, run, adverse=True)) for l in src.values() for x in l]
+    if refus:                                               # un refus ne compte que s'il est confirmé, preuves en main
+        a = ask(f"""FAITS PROUVÉS :
+{_liste(D['faits'])}
+
+Un relecteur a refusé ces affirmations du script. Pour chacune, relis les faits : si un ou plusieurs faits la prouvent, ou si c'est un raisonnement
+visible sur le plateau, une image de style ou une question au public, elle est acceptée (donne l'identifiant du fait). Sinon elle est confirmée.
+{json.dumps(refus, ensure_ascii=False)[:9000]}
+JSON : {{"confirmees":[{{"phrase":"…","raison":"ce qu'aucun fait ne dit"}}],"acceptees":[{{"phrase":"…","fait":"F3 ou raisonnement"}}]}}""",
+                run=run, temperature=0.0, use_cache=False, timeout=240)
+        run.d["refus_arbitres"] = a
+        refus = [x for x in a.get("confirmees") or [] if x]
+    run.step("jury")
+    cle = lambda e: sum(int(e.get(x, 0) or 0) for x in ("accroche", "scenario", "originalite"))     # noqa: E731
+    jurys = sorted((juger(chs, P, run) for _ in range(3)), key=cle)
+    ed = jurys[1]                                           # la note du milieu : ni la plus dure ni la plus gentille
+    ed["_refus"] = len(refus)
+    run.d["jury"] = [{x: e.get(x) for x in ("accroche", "scenario", "originalite", "critique", "a_reecrire")} for e in jurys]
+    log.info("VERDICT « %s » : jurys %s/45, refus confirmés %s", nom, [cle(e) for e in jurys], json.dumps(refus, ensure_ascii=False)[:3000])
+    for e in jurys:
+        log.info("Jury %s : %s | %s", cle(e), e.get("critique"), json.dumps(e.get("a_reecrire"), ensure_ascii=False)[:1200])
+    run.save()
+    return c, D, P, chs, ed
+
+
+def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None = None, script: str | None = None) -> Run:
     from .long import report
     from .pipeline import record_publication
     from .publish import available, publish
@@ -512,8 +586,12 @@ def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None 
     notify.send(f"🎬 {'TEST ' if test else ''}Analyse longue lancée{f' : {sujet}' if sujet else ''} ({run.id}). Fait vérifié par fait, publiée à "
                 f"{L.get('note_min', 95)}/100 minimum.")
     try:
-        bon = None
-        for essai in range(int(L.get("vagues", 2))):
+        bon = pret(script, run) if script else None
+        if script:
+            note = 55 + sum(int(bon[4].get(x, 0) or 0) for x in ("accroche", "scenario", "originalite"))
+            if test or bon[4]["_refus"] or note < int(L.get("note_min", 95)):       # TEST = verdict seul, sans fabriquer la vidéo
+                raise LLMError(f"verdict {note}/100, {bon[4]['_refus']} affirmation(s) refusée(s) : vidéo non fabriquée")
+        for essai in range(0 if bon else int(L.get("vagues", 2))):
             run.step("choix du sujet")
             for c in concepts(run, sujet)[: int(L.get("sujets_max", 3))]:
                 run.step("dossier de preuves")

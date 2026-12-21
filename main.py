@@ -140,6 +140,12 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         heure = text.split()[1] if len(text.split()) > 1 else None   # heure de mise en ligne (ISO)
         run_slot(heure)
         return None
+    if "LONGPRET" in (c, (parts[1:2] or [""])[0]):          # LONGPRET psg : script déjà écrit ; TEST LONGPRET psg : verdict seul
+        if from_poller:
+            return "🎬 C'est lancé." if dispatch_github(text, False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine.longfoot import run_analyse
+        run_analyse(None, c == "TEST", script=text.split()[-1])
+        return None
     if c in ("AUTOLONG", "LONGFOOT", "ANALYSE") or (c == "TEST" and parts[1:2] and parts[1] in ("LONGFOOT", "ANALYSE")):
         test, mots = c == "TEST", text.split()              # analyse longue YouTube : ANALYSE [sujet], TEST ANALYSE [sujet]
         reste = " ".join(mots[2 if test else 1:]).strip()

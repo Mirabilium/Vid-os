@@ -71,7 +71,7 @@ prepTableau = function () {
     Object.assign(state, JSON.parse(JSON.stringify(p._end)));
     // ballon
     const pt = (v, S) => typeof v === "string" ? (S[v] ? [S[v].x, S[v].y] : null) : Array.isArray(v) ? [+v[0], +v[1]] : null;
-    if (prem) { const f0 = (p.fleches || []).find((f) => (f.style || "passe") === "passe"); ball = pt(f0 ? f0.de : p.ballon, p._start) || ball; prem = false; }
+    if (prem || p.reset) { const f0 = (p.fleches || []).find((f) => (f.style || "passe") === "passe"); ball = pt(f0 ? f0.de : p.ballon, p._start) || ball; prem = false; }
     p._b0 = [...ball]; p._b1 = pt(p.ballon, p._end) || [...ball]; ball = [...p._b1];
     // joueurs concernés par le plan
     const S = new Set((p.mouvements || []).map((m) => m.id));

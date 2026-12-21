@@ -72,7 +72,7 @@ def controle(script: dict, sport: str = "foot") -> list[str]:
         tous = [q for p in plans for q in p["pions"]]
         for eq, y in (("A", 100), ("B", 4)):
             if any(q.get("equipe", "A") == eq for q in tous) and not any(
-                    q.get("equipe", "A") == eq and str(q.get("n")) == "1" for q in tous):
+                    q.get("equipe", "A") == eq and (str(q.get("n")) == "1" or str(q["id"]).startswith("gk")) for q in tous):
                 plans[0]["pions"].append({"id": f"gk_{eq.lower()}_auto", "equipe": eq, "n": 1, "x": 34, "y": y})
 
     pos: dict[str, dict] = {}
@@ -103,7 +103,7 @@ def controle(script: dict, sport: str = "foot") -> list[str]:
         if p["mouvements"] or p["fleches"] or p["zones"] or p["pions"]:
             actifs += 1
 
-        if i == 0:                                           # point de départ du ballon = le premier passeur ou porteur
+        if i == 0 or p.get("reset"):                         # (nouvelle scène) point de départ du ballon = le premier passeur ou porteur
             src = passes[0]["de"] if passes else p.get("ballon")
             if isinstance(src, str):
                 ballon, tenu = [pos[src]["x"], pos[src]["y"]], src
