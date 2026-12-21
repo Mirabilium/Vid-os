@@ -1,38 +1,40 @@
 # CLAUDE.md — à lire en premier
 
-Projet : usine à mini-documentaires verticaux (YouTube Shorts, TikTok, Reels), lancée par un mot-clé envoyé
-au bot Telegram (ex. `TEST ANECDOTE`). Repo public `Mirabilium/Vid-os`. Tout tourne sur GitHub Actions.
+Projet : usine à vidéos **Mirabilium** (YouTube, TikTok, Instagram), 100 % automatique. Foot 70 %, basket 30 %, vidéos en anglais.
+Repo public `Mirabilium/Vid-os`, tout tourne sur GitHub Actions, piloté par un bot Telegram (rapports en français).
 
 ## Règle n°1 : aucun secret ici
-Ce repo est PUBLIC. Jamais de mot de passe, clé API, jeton ou identifiant dans un fichier.
-Les clés sont dans *Settings → Secrets and variables → Actions* :
-`GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `POLLINATIONS_KEY`, plus tard `ZERNIO_API_KEY`,
-`IG_ACCESS_TOKEN`. Claude ne les lit jamais et n'en a pas besoin.
+Ce repo est PUBLIC. Jamais de mot de passe, clé, jeton ou identifiant dans un fichier. Les clés sont dans
+*Settings → Secrets and variables → Actions* : `GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `ZERNIO_API_KEY`, `BUFFER_API_KEY`,
+`POLLINATIONS_KEY`. Claude ne les lit jamais.
 
-## Accès de Claude au repo
-- Lecture : clone public anonyme (`git clone https://github.com/Mirabilium/Vid-os`).
-- Écriture : par le navigateur intégré de l'app Claude sur le PC de Phileas, où il est connecté à GitHub
-  (la connexion reste dans ce navigateur). Alternative durable : relier GitHub à Claude
-  (claude.ai → connecteurs → GitHub) pour pousser directement.
-- Toujours vérifier après un envoi : `git fetch` puis comparer les fichiers.
+## Ce qui tourne
+- 5 vidéos courtes par jour, EN LIGNE à 14h, 18h, 20h, 22h, minuit (Paris), fabriquées jusqu'à 5 h avant. TikTok + YouTube par Zernio, Instagram par Buffer.
+- 2 analyses longues par semaine (mercredi 18h30, dimanche 17h30) : `usine/longfoot.py`, plus de 8 min, 95/100 minimum, chaque fait prouvé par une citation.
+- Auto-réparation et auto-réglage : `usine/soin.py` (aucun besoin de Claude).
 
 ## Où sont les choses
-- `main.py` : commandes (thèmes, TEST, STATUS, STATS, BUDGET, STOP, RETRY).
-- `usine/pipeline.py` : orchestration. `writer.py` : histoire, vérification, storyboard, juge.
-- `usine/sources.py` : Wikipédia (faits) + Wikimedia Commons (archives libres).
-- `usine/visuals.py` : reconstitutions 3D (Pollinations, 1 image / 46 s en gratuit) + archives.
-- `usine/compose.py` (image), `edit.py` (sous-titres, étiquettes, son), `voice.py` (edge-tts), `qa.py` (note /100).
-- `themes.yaml` : un bloc = un mot-clé. `config.yaml` : réglages (aucun secret).
-- Suivi du projet : `docs/*.md` (CURRENT_PROGRESS, NEXT_TASKS, …).
+- `main.py` : commandes et créneaux. `config.yaml` : réglages. `themes.yaml` : formats.
+- `usine/foot.py` : vidéos courtes (sujets, faits, écriture, juge, rendu). `usine/terrain.py` : contrôle hors-jeu et cohérence, sans IA.
+- `render3d/board.js` : direction artistique des analyses (plateau, bandeau, sous-titres). `render3d/foot.js` : néon et pixel art.
+- `usine/publish.py`, `usine/buffer_api.py` : publication. `usine/stats.py` : apprentissage. `data/` : mémoire du système.
 
 ## Ligne éditoriale (non négociable)
-- Histoires vraies uniquement, faits tirés d'articles Wikipédia lus par le code. Tout ce qui n'y est pas
-  est interdit (le juge IA liste les affirmations non sourcées → refus).
-- Citations : seulement celles des articles, mot pour mot. À l'écran : « TÉMOIGNAGE RECONSTITUÉ · VOIX DE SYNTHÈSE ».
-- Images : vraies archives Commons en priorité (étiquette « ARCHIVE » + crédit) ; sinon reconstitution en
-  maquette 3D, jamais une fausse photo, étiquetée « RECONSTITUTION 3D · IMAGE IA ».
-- Description : sources + crédits photo + « Reconstitutions 3D et voix générées par IA ».
-- Pas de gore, respect des victimes, pas d'affaire non résolue où quelqu'un pourrait être accusé à tort.
+- Analyses PRÉCISES d'une vraie équipe, d'un coach ou d'un joueur : actuel, ou légende récente. Jamais un concept abstrait.
+- Aucun chiffre ni fait hors des articles lus. Aucun joueur hors-jeu au départ d'une passe. Jamais d'images de match ni de logo.
+- Vrais joueurs autorisés avec respect ; parodie évidente seulement ; aucune fausse citation.
 
-## Tester
-`python tests/test_offline.py` (IA, voix et images simulées). En réel : `TEST <THÈME>` sur Telegram.
+## Travailler ici
+- Lecture : clone public. Écriture : GitHub Desktop sur le PC de Phileas, puis `git fetch` et comparaison.
+- Quota Gemini gratuit très limité sur les bons modèles (remis à zéro à 9 h, Paris) : `data/quota.json`.
+
+## Vidéos déjà postées (anti-doublons)
+Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne jamais refaire un de ces concepts.
+<!-- videos-postees:debut -->
+- 2026-12-20 · TACTIQUE · **The third man run, explained** : Why do the best teams pass backwards to go forwards? It's called the third man run. Your centre back has the ball. The forward pass is blocked. (tiktok)
+- 2026-12-20 · REMISE · **The striker who never misses** : Two strikers. Same talent. Same team. The first one waits for the perfect chance. The second one shoots. And misses. (tiktok)
+- 2026-12-20 · DELIRE · **Sunday league striker vs Medusa** : Medusa turned every hero who looked at her into stone. Then Big Dave walks into her temple. Sunday league striker. Forty one goals. Zero assists. (tiktok)
+- 2026-12-20 · TACTIQUE · **The Half-Space Overload** : Why packing four players into the channel between the wing and center breaks defensive structures. You force the opponent into impossible marking choices. (tiktok)
+- 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
+- 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
+<!-- videos-postees:fin -->

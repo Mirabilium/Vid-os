@@ -316,6 +316,8 @@ def poll():
     try:                                                  # liens des posts programmés / en traitement
         from usine.later import pending_check
         pending_check()
+        from usine.soin import memoire
+        memoire()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"suivi des publications : {e}")
 

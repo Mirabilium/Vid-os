@@ -127,6 +127,23 @@ def sante(lancer) -> None:
     write_json(SOIN, d)
 
 
+DEBUT, FIN = "<!-- videos-postees:debut -->", "<!-- videos-postees:fin -->"
+
+
+def memoire():
+    """Tient à jour dans CLAUDE.md la liste des vidéos POSTÉES et leur concept (anti-doublons, pour Claude comme pour le système)."""
+    from .core import ROOT, videos_postees
+    p = ROOT / "CLAUDE.md"
+    t = p.read_text(encoding="utf-8")
+    if DEBUT not in t or FIN not in t:
+        return
+    lignes = [f"- {v['date']} · {v['format']} · **{v['titre']}** : {' '.join(str(v['concept']).split())[:260]} ({', '.join(v['ou'])})" for v in videos_postees()]
+    neuf = t.split(DEBUT)[0] + DEBUT + "\n" + "\n".join(lignes) + "\n" + FIN + t.split(FIN, 1)[1]
+    if neuf != t:
+        p.write_text(neuf, encoding="utf-8")
+        subprocess.run(["git", "add", "CLAUDE.md"], cwd=ROOT, check=False)      # part avec la sauvegarde d'état du poller
+
+
 def bilan_soin() -> str | None:
     d = read_json(SOIN, {})
     hier = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat()

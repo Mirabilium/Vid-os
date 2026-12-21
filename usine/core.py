@@ -113,17 +113,38 @@ def all_runs() -> list[dict]:
     return sorted((read_json(p, {}) for p in RUNS.glob("*.json")), key=lambda r: r.get("created", ""))
 
 
-def used_topics() -> set[str]:
-    out = set()
+def postee(r: dict) -> bool:
+    """La vidéo est-elle en ligne (ou programmée) quelque part ? Un sujet refusé ou un TEST peut, lui, être repris."""
+    return any(v.get("post_url") or v.get("post_id") for v in (r.get("videos") or {}).values())
+
+
+def videos_postees() -> list[dict]:
+    """Toutes les vidéos postées : date, format, titre, concept, plateformes. Sert aux anti-doublons et à CLAUDE.md."""
+    out = []
+    for cle, x in read_json(DATA / "postes.json", {}).items():          # vidéos déposées dans a_publier/ (commande POSTER)
+        nom, plat = cle.rsplit(":", 1)
+        if x.get("ok"):
+            s = read_json(ROOT / "a_publier" / nom / "script.json", {})
+            dej = next((o for o in out if o["id"] == nom), None)
+            if dej:
+                dej["ou"].append(plat)
+            else:
+                out.append({"id": nom, "date": "2026-12-20", "format": s.get("format", ""), "titre": s.get("titre") or nom,
+                            "concept": " ".join(p.get("texte", "") for p in (s.get("plans") or [])[:3]), "ou": [plat]})
     for r in all_runs():
-        if r.get("concept", {}).get("fingerprint"):
-            out.add(r["concept"]["fingerprint"])
+        if postee(r) and r.get("concept", {}).get("titre"):
+            out.append({"id": r["id"], "date": r.get("created", "")[:10], "format": r.get("keyword", ""), "titre": r["concept"]["titre"],
+                        "concept": r["concept"].get("histoire", ""), "ou": [p for p, v in r["videos"].items() if v.get("post_url") or v.get("post_id")]})
     return out
 
 
-def recent_titles(n=40) -> list[str]:
-    t = [r["concept"]["titre"] for r in all_runs() if r.get("concept", {}).get("titre")]
-    return t[-n:]
+def used_topics() -> set[str]:
+    return {r["concept"]["fingerprint"] for r in all_runs() if postee(r) and r.get("concept", {}).get("fingerprint")}
+
+
+def recent_titles(n=120) -> list[str]:
+    """Sujets déjà POSTÉS (titre + idée), donnés au rédacteur pour ne jamais refaire la même vidéo."""
+    return [f"{v['titre']} — {v['concept'][:110]}" for v in videos_postees()][-n:]
 
 
 # ---------------- STOP ----------------

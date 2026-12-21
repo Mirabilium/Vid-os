@@ -270,7 +270,11 @@ MOTS_TACTIQUES = ("tactic", "formation", "press", "midfield", "defen", "attack",
                   "screen", "pick", "three-point", "rebound", "assist", "spacing", "triangle", "motion", "coach", "manager", "goals", "points")
 
 
-def analyse_facts(concept: dict, run, sp: str) -> dict:
+DEBAT_FAITS = """C'EST UN DÉBAT : faits_verifies doit contenir AUTANT de faits et de chiffres comparables pour CHACUN des deux camps (au moins 4 chacun),
+sinon verdict "incertain". mecanisme = les arguments, en alternance : camp 1, camp 2, camp 1, camp 2… (6 au total). composition = []."""
+
+
+def analyse_facts(concept: dict, run, sp: str, b: str = "TACTIQUE") -> dict:
     """Vérification propre aux analyses de jeu : dans des articles entiers, on garde surtout les paragraphes qui parlent de jeu
     (« Style of play », « Tactics »…), souvent absents du début de l'article."""
     qs = [q for q in (concept.get("recherche_wikipedia") or []) if q] + [concept["titre"]]
@@ -293,6 +297,7 @@ Articles Wikipédia :
 - mecanisme : 5 à 8 étapes concrètes du mécanisme de jeu, dans l'ordre (qui, où sur le terrain, quand, quel adversaire doit choisir, quel espace).
   Uniquement ce qui est écrit OU largement documenté et dont tu es CERTAIN pour cette équipe à cette période. Un doute = tu n'écris pas.
   AUCUN chiffre ici.
+{DEBAT_FAITS if b == "DEBAT" else ""}
 - composition : les joueurs réellement titulaires à cette période, avec poste et numéro si tu en es certain (numéro null sinon).
 - nuances : ce qui ne doit pas être affirmé.
 JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"mecanisme":["…"],"composition":[{{"nom":"…","poste":"…","numero":null}}],
@@ -315,6 +320,7 @@ et reconnaissable. Format du jour : {keyword}.
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
+{"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
 Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
 comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de partager.
 {"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if base(keyword) in SOURCES_REQUISES else ""}
@@ -756,9 +762,9 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                 f = {}
                 if b in SOURCES_REQUISES:
                     run.step("vérification des faits")
-                    f = analyse_facts(c, run, sport(keyword)) if b == "TACTIQUE" else writer.fact_check(c, run)
+                    f = analyse_facts(c, run, sport(keyword), b) if b in ("TACTIQUE", "DEBAT") else writer.fact_check(c, run)
                     ok = f.get("verdict") in ("vrai", "partiellement_vrai") and f.get("faits_verifies") \
-                        and (b != "TACTIQUE" or len(f.get("mecanisme") or []) >= 3)
+                        and (b not in ("TACTIQUE", "DEBAT") or len(f.get("mecanisme") or []) >= 3)
                     if not ok and not (sujet and b == "TACTIQUE"):
                         continue
                     if not ok:                   # ton sujet : le mécanisme reste expliquable, sans aucun chiffre
@@ -771,28 +777,45 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                 raise LLMError("Aucun concept n'a passé la vérification.")
         concept, facts = run.d["concept"], run.d.get("facts") or {}
         critique, script, ed = None, None, {}
-        for r in range(CFG["qualite"].get("max_corrections", 2) + 1):
+        tours = int(FC.get("tours", 4))
+        for r in range(tours):
             run.step(f"script (tour {r + 1})")
             script = write(keyword, concept, facts, run, critique)
             if len(script["plans"]) < 8:
                 critique = "Il faut 10 à 18 plans, chacun avec sa phrase."
                 continue
             long = trop_long(keyword, script)
-            if long and r < CFG["qualite"].get("max_corrections", 2):
+            if long and r < tours - 1:
                 critique = "\n".join(x for x in (critique, long) if x)
                 continue
             soucis = terrain.controle(script, sport(keyword)) if LOOKS[keyword] == "tableau" else []
-            if soucis and r < CFG["qualite"].get("max_corrections", 2):      # corrigé avant de payer un appel au juge
-                critique = "\n".join([critique or "", "SCHÉMA INCOHÉRENT : " + " | ".join(soucis)]).strip()
+            if base(keyword) in SOURCES_REQUISES and facts.get("faits_verifies"):       # chiffres absents des faits : repérés sans IA
+                from .longfoot import nombres
+                preuve = nombres(json.dumps([facts.get("faits_verifies"), facts.get("composition"), concept.get("titre")], ensure_ascii=False))
+                faux = [n for n in sorted(nombres(script["narration"]) - preuve) if not (n.isdigit() and int(n) <= 11)]
+                if faux:
+                    soucis = soucis + [f"nombre absent des faits vérifiés, à supprimer : {n}" for n in faux[:5]]
+            if soucis and r < tours - 1:      # corrigé avant de payer un appel au juge
+                critique = "\n".join([critique or "", "INCOHÉRENCES : " + " | ".join(soucis)]).strip()
                 continue
             ed = judge(keyword, script, facts, run)
             if soucis:
                 ed["scenario"] = max(0, int(ed.get("scenario", 0) or 0) - min(3, len(soucis)))
             if not ed.get("contenu_interdit") and not (ed.get("affirmations_non_sourcees") and base(keyword) in SOURCES_REQUISES) \
-                    and ed.get("accroche", 0) + ed.get("scenario", 0) >= 32:
+                    and ed.get("accroche", 0) + ed.get("scenario", 0) + ed.get("originalite", 0) >= 36:
                 break
             critique = ed.get("critique", "")
         run.d["script"] = script
+        # déjà condamnée par les faits ou la note : inutile de fabriquer 10 min de vidéo, on passe à un autre sujet
+        plafond = 55 + sum(int(ed.get(k, 0) or 0) for k in ("accroche", "scenario", "originalite"))
+        non_source = ed.get("affirmations_non_sourcees") if base(keyword) in SOURCES_REQUISES else None
+        if run.d.get("auto") and not sujet and (non_source or ed.get("contenu_interdit") or plafond < CFG["qualite"]["seuil_publication"]):
+            remember_critique(keyword, script, ed, {"score": plafond, "eliminatoire": ["affirmation non vérifiée"] if non_source else []})
+            run.d["status"] = "done"
+            run.d["refus"] = f"{plafond}/100 au mieux" + (f", non prouvé : {non_source}" if non_source else "")
+            run.save()
+            log.info("Refusée avant rendu : %s", run.d["refus"])
+            return run
         video = produce(run, keyword, script, random.randint(1, 10**6))
         q = evaluate(video, ed, keyword, facts)
         vu = soin.regard(video, script, run)                # l'IA regarde la vidéo finie, comme un spectateur
