@@ -32,6 +32,20 @@ def _extract_json(text: str):
     return json.loads(text[start:])
 
 
+def _objet(data, prompt: str):
+    """Les petits modèles renvoient parfois la liste seule au lieu de {"cle": [liste]} : on remet l'objet attendu."""
+    if isinstance(data, list):
+        m = re.search(r'JSON\s*:?\s*\{\s*"(\w+)"\s*:', prompt)
+        cle = m.group(1) if m else None
+        if data and isinstance(data[0], dict) and (len(data) == 1 and (cle is None or cle in data[0])):
+            return data[0]
+        if cle:
+            return {cle: data}
+    if not isinstance(data, dict):
+        raise ValueError(f"objet JSON attendu, reçu {type(data).__name__}")
+    return data
+
+
 def _thumb(path: str) -> bytes:
     """Miniature JPEG (512 px de large) pour l'envoyer à Gemini sans gaspiller de quota."""
     import subprocess
@@ -80,7 +94,10 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
     h = hashlib.sha1(f"{grounded}|{temperature}|{prompt}|{ih}".encode()).hexdigest()
     cpath = CACHE / f"{h}.json"
     if use_cache and cpath.exists():
-        return read_json(cpath, {})
+        try:
+            return _objet(read_json(cpath, {}), prompt)
+        except ValueError:
+            pass
     if run is not None:
         if run.d["llm_calls"] >= CFG["llm"]["max_appels_par_video"]:
             raise LLMError("Plafond d'appels IA atteint pour cette vidéo (protection quota).")
@@ -155,7 +172,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
             try:
                 parts = r.json()["candidates"][0]["content"]["parts"]
                 text = "".join(p.get("text", "") for p in parts)
-                data = _extract_json(text)
+                data = _objet(_extract_json(text), prompt)
             except Exception as e:
                 last_err = f"réponse illisible: {e}"
                 continue
