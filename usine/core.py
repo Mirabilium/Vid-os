@@ -139,12 +139,13 @@ def videos_postees() -> list[dict]:
 
 
 def used_topics() -> set[str]:
-    return {r["concept"]["fingerprint"] for r in all_runs() if postee(r) and r.get("concept", {}).get("fingerprint")}
+    return {r["concept"]["fingerprint"] for r in all_runs() if (postee(r) or r.get("status") == "stock") and r.get("concept", {}).get("fingerprint")}
 
 
 def recent_titles(n=120) -> list[str]:
     """Sujets déjà POSTÉS (titre + idée), donnés au rédacteur pour ne jamais refaire la même vidéo."""
-    return [f"{v['titre']} — {v['concept'][:110]}" for v in videos_postees()][-n:]
+    prets = [f"{r['concept']['titre']} — {str(r['concept'].get('histoire') or '')[:110]}" for r in all_runs() if r.get("status") == "stock" and r.get("concept")]
+    return ([f"{v['titre']} — {v['concept'][:110]}" for v in videos_postees()] + prets)[-n:]                 # + scripts en réserve
 
 
 # ---------------- STOP ----------------

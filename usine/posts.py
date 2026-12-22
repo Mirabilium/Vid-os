@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from . import buffer_api, notify
+from . import buffer_api, croissance, notify
 from .core import CFG, DATA, ROOT, STOP_FILE, log, read_json, secret, write_json
 
 DOSSIER, AUTO, ETAT = ROOT / "posts", DATA / "posts", DATA / "posts.json"      # séries écrites à la main / par posts_auto.py / mémoire
@@ -52,7 +52,7 @@ def _envoyer(p: dict) -> str:
     try:
         d = buffer_api.gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename "
                            "... on PostActionSuccess { post { id status } } ... on MutationError { message } } }",
-                           {"i": {"channelId": chan, "text": p["texte"][:2200], "schedulingType": "automatic", "mode": "customScheduled",
+                           {"i": {"channelId": chan, "text": croissance.avec_appel(p["texte"], "instagram", p["cle"])[:2200], "schedulingType": "automatic", "mode": "customScheduled",
                                   "dueAt": buffer_api.en_utc(p["t"].isoformat()), "assets": assets,
                                   "metadata": {"instagram": {"type": "post", "shouldShareToFeed": True}}}})
     except requests.RequestException as e:

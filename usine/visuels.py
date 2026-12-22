@@ -35,7 +35,8 @@ def _t(s: str) -> str:
 
 def _bas(source: str, page: str = "", rubrique: str = "") -> str:
     return (f'<div class="bas"><b>MIRABILIUM <i style="font-style:normal;color:{OR};margin-left:14px">{html.escape(rubrique)}</i></b>'
-            f'<span>{html.escape(source)}</span>{f"<b>{page}</b>" if page else ""}</div>')
+            f'<span>{html.escape(source)}</span>{f"<b>{page}</b>" if page else ""}</div>'
+            f'<div style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font:400 26px/1 A;letter-spacing:1px;color:{CRAIE}">LIKE + FOLLOW <i style="font-style:normal;color:{ROUGE};margin:0 8px">/</i> FULL FILMS ON YOUTUBE @MIRABILIUM-K4T</div>')
 
 
 FONDS = {"vert": ("#0f4e2e", "#125a35"), "rouge": ("#b3121f", "#c41a28"), "bleu": ("#1546b8", "#1b51cd"), "nuit": ("#0d1220", "#111829")}

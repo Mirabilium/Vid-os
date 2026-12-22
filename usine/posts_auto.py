@@ -14,7 +14,7 @@ import unicodedata
 import zipfile
 from pathlib import Path
 
-from . import notify
+from . import croissance, notify
 from .core import CFG, DATA, log, read_json, write_json
 from .posts import AUTO, _tous, series
 
@@ -90,7 +90,7 @@ def _court(s, n) -> bool:
 
 
 def _texte_de(p: dict) -> str:
-    return " ".join([p.get("texte", "")] + [str(v) for x in p.get("pages", []) for v in (x.get("titre"), x.get("texte"), *(x.get("choix") or [])) if v] + (p.get("sondage", {}).get("choix") or []))
+    return " ".join([croissance.sans_appel(p.get("texte", ""))] + [str(v) for x in p.get("pages", []) for v in (x.get("titre"), x.get("texte"), *(x.get("choix") or [])) if v] + (p.get("sondage", {}).get("choix") or []))
 
 
 def _legende(s) -> str | None:
@@ -262,7 +262,7 @@ def generer(n_ig: int = 8, n_yt: int = 7) -> str:
                         z.write(f, f"{p['id']}/{f.name}")
     for p, q in zip(ig, _creneaux(INSTAGRAM, len(ig))):
         p["quand"] = q
-    yt = [{**p, "id": f"yt-{i:02d}", "quand": q} for i, (p, q) in enumerate(zip(yt, _creneaux(YOUTUBE, len(yt))), 1)]
+    yt = [{**p, "texte": croissance.avec_appel(p["texte"], YOUTUBE, nom + str(i)), "id": f"yt-{i:02d}", "quand": q} for i, (p, q) in enumerate(zip(yt, _creneaux(YOUTUBE, len(yt))), 1)]
     (AUTO / f"{nom}.json").write_text(json.dumps({"serie": nom, "posts": ig + yt}, ensure_ascii=False, indent=1), encoding="utf-8")
     vieux_zip = (dt.date.today() - dt.timedelta(days=21)).isoformat()
     for z in AUTO.glob("*.zip"):                              # images déjà publiées : on ne garde que les textes (anti-doublons)

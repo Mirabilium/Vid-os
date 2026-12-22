@@ -173,6 +173,14 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return None
     if c in ("STATUS",):
         return cmd_status()
+    if c == "SCRIPTS":                                      # écrit les scripts du jour (lancé tout seul après 9 h)
+        if from_poller:
+            return "✍️ Écriture lancée." if dispatch_github("SCRIPTS", False, raw=True) else "❌ Impossible de lancer le workflow."
+        if STOP_FILE.exists():
+            return None
+        from usine.foot import ecrire_stock
+        ecrire_stock()
+        return None
     if c == "POSTSAUTO":                                    # écrit les posts des 2 jours suivants (images + textes)
         if from_poller:
             return "🗓 J'écris les prochains posts (10 min)." if dispatch_github("POSTSAUTO", False, raw=True) else "❌ Impossible de lancer le workflow."
@@ -342,7 +350,8 @@ def poll():
             notify.send(reply)
     write_json(st_path, st)
     try:
-        auto_slots()
+        if not scripts_du_matin():                        # à 9 h : d'abord écrire les scripts, les créneaux au passage suivant
+            auto_slots()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"créneaux auto : {e}")
     try:                                                  # posts Instagram en images (carrousels, débats, quiz)
@@ -365,6 +374,22 @@ def poll():
         memoire()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"suivi des publications : {e}")
+
+
+def scripts_du_matin() -> bool:
+    """1er passage du poller après 9 h (Paris) : lance SCRIPTS, une fois par jour, quand le quota Gemini vient d'être rechargé."""
+    from zoneinfo import ZoneInfo
+    fc = CFG.get("foot", {})
+    if not fc.get("scripts_matin", True) or STOP_FILE.exists():
+        return False
+    now = dt.datetime.now(ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris")))
+    path = DATA / "scripts.json"
+    if not 9 <= now.hour < 12 or (now.hour == 9 and now.minute < 5) or read_json(path, {}).get("jour") == now.date().isoformat():
+        return False
+    if not dispatch_github("SCRIPTS", False, raw=True):
+        return False
+    write_json(path, {"jour": now.date().isoformat()})
+    return now.hour < 11                                  # trop tard pour attendre : le créneau de 14 h part tout de suite
 
 
 def auto_slots():

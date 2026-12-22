@@ -233,9 +233,9 @@ def ecrire(k: int, P: dict, c: dict, D: dict, run, avant: str, critique: str | N
         consigne = ("INTRODUCTION : la 1re phrase (≤ 12 mots) ouvre un mystère ; à 20 secondes le spectateur sait ce qu'il va comprendre et pourquoi c'est "
                     "incroyable ; donne le nom de la tactique. Zéro présentation, zéro contexte avant l'action : le 1er plan montre déjà le "
                     "moment où l'adversaire est piégé, puis on remonte. Promets une réponse précise qui n'arrive qu'à la fin. Avant-dernier plan : demande de s'abonner en UNE phrase naturelle liée au sujet "
-                    "(« If you want to see the game like a coach, subscribe. ») avec \"cta\":true sur ce plan.")
+                    "(« If you want to see the game like a coach, leave a like and subscribe. ») avec \"cta\":true sur ce plan.")
     if fin:
-        consigne = ("CONCLUSION : la réponse complète en 3 idées (plan \"liste\"), une phrase qui reste en tête, UNE phrase pour s'abonner "
+        consigne = ("CONCLUSION : la réponse complète en 3 idées (plan \"liste\"), une phrase qui reste en tête, UNE phrase pour liker, s'abonner et regarder une autre vidéo longue de la chaîne "
                     "(\"cta\":true sur ce plan terrain), puis la question au public. Aucun nouveau fait.")
     d = ask(f"""Tu écris le chapitre {k + 1}/{len(P['chapitres'])} « {ch['titre']} » d'une analyse longue : « {P['titres'][0]} ».
 Question du chapitre : {ch.get('question', '')}. Contenu : {ch.get('contenu', '')}
@@ -628,7 +628,7 @@ def note_finale(v: dict, ed: dict) -> dict:
 def textes(P: dict, D: dict, v: dict) -> dict:
     """Référencement : l'essentiel dans les 2 premières lignes, chapitres, sources, mots-clés."""
     ids = {a["url"]: a["titre"] for a in D["sources"]}
-    desc = (P.get("description", "").strip() + "\n\nSubscribe to Mirabilium for a new tactical deep dive twice a week.\n\nCHAPTERS\n" + "\n".join(v["chapitres"])
+    desc = (P.get("description", "").strip() + "\n\nIf it helped you see the game differently, leave a like and subscribe to Mirabilium: a new full film twice a week. More long films on the channel.\n\nCHAPTERS\n" + "\n".join(v["chapitres"])
             + "\n\nSOURCES\n" + "\n".join(f"{t}: {u}" for u, t in ids.items())
             + "\n\nEvery fact in this video was checked against the sources above. Animated with code. Voice generated with AI.\n\n"
             + " ".join((P.get("hashtags") or ["#football", "#tactics"])[:3]))

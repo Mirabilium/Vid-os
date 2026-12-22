@@ -144,7 +144,7 @@ def lancer(nom: str, lien: str, test: bool = False) -> None:
         run.d["concept"] = {"titre": d["titre"], "histoire": f"Bande-annonce de {lien}", "format": "promo"}
         for plat in ("youtube", "tiktok", "instagram"):       # lien cliquable seulement via « Vidéo similaire » (YouTube) et la bio (TikTok, Instagram)
             bio = "" if plat == "youtube" else " (@mirabilium-k4t)"
-            meta = {"titre": d["titre"], "description": f"{d['titre'] + chr(10) if bio else ''}{d['description']}\n\n▶️ Watch the full video on YouTube{bio}: {lien}",
+            meta = {"titre": d["titre"], "description": f"{d['titre'] + chr(10) if bio else ''}{d['description']}\n\n▶️ Watch the full video on YouTube{bio}: {lien}\n\n{"Like and subscribe" if plat == "youtube" else "Like and follow"} for the next one.",
                     "hashtags": (d.get("hashtags") or {}).get(plat, []), "tags": d["tags"], "premier_commentaire": f"Watch the full video here 👉 {lien}", "format": "short"}
             run.d["videos"][plat] = {**x, "meta": meta}
         run.save()

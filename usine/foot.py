@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import demarrage, lang, notify, scriptlint, soin, sources, studio, terrain, writer
+from . import croissance, demarrage, lang, notify, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -779,7 +779,7 @@ def rotation_pick() -> str:
     fen = int(FC.get("rotation_fenetre", 10))
     auto = [r for r in all_runs() if r.get("foot") and r.get("auto") and r.get("keyword") in LOOKS]
     # part du basket (30 %) comptée sur les vidéos réellement envoyées, jamais deux basket trop proches
-    postees = [sport(r["keyword"]) for r in auto if any(v.get("statut") for v in (r.get("videos") or {}).values())]
+    postees = [sport(r["keyword"]) for r in auto if r.get("status") == "stock" or any(v.get("statut") for v in (r.get("videos") or {}).values())]
     quota = round(fen * float(FC.get("part_basket", 0.3)))
     sp = "basket" if postees[-(fen - 1):].count("basket") < quota and "basket" not in postees[-2:] else "foot"
     cands = [k for k in THEMES if k in LOOKS and sport(k) == sp]
@@ -792,7 +792,8 @@ def rotation_pick() -> str:
 
 
 def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet: str | None = None,
-             auto: bool = False, heure: str | None = None) -> Run:
+             auto: bool = False, heure: str | None = None, ecrire: bool = False) -> Run:
+    """ecrire=True : s'arrête une fois le script validé (statut « stock ») ; la vidéo sera fabriquée au moment du créneau."""
     from .pipeline import record_publication
     from .publish import publish
     sujet = sujet or (resume.d.get("sujet") if resume else None)
@@ -800,7 +801,8 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
     if keyword not in LOOKS:
         keyword = format_for(sujet, run) if sujet else choose_format()
     run.d.update(status="running", keyword=keyword, foot=True, sujet=sujet, auto=auto or run.d.get("auto", False), heure=heure or run.d.get("heure"))
-    notify.send(f"▶️ {'TEST ' if test else ''}{keyword}{f' « {sujet} »' if sujet else ''} lancé ({run.id})")
+    if not ecrire:
+        notify.send(f"▶️ {'TEST ' if test else ''}{keyword}{f' « {sujet} »' if sujet else ''} lancé ({run.id})")
     CFG["llm"]["max_appels_par_video"] = max(CFG["llm"]["max_appels_par_video"], 16)
     try:
         if not run.d.get("concept"):
@@ -826,7 +828,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         concept, facts = run.d["concept"], run.d.get("facts") or {}
         critique, script, ed = None, None, {}
         tours = int(FC.get("tours", 4))
-        for r in range(tours):
+        pret = run.d.get("pret")                           # script déjà écrit et jugé à 9 h : aucun appel à l'IA ici
+        if pret:
+            script, ed = run.d["script"], pret["ed"]
+        for r in range(0 if pret else tours):
             run.step(f"script (tour {r + 1})")
             script = write(keyword, concept, facts, run, critique)
             if len(script["plans"]) < 8:
@@ -864,6 +869,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             run.save()
             log.info("Refusée avant rendu : %s", run.d["refus"])
             return run
+        if ecrire:
+            run.d["pret"], run.d["status"] = {"ed": ed, "note": plafond}, "stock"
+            run.step("script prêt")
+            return run
         video = produce(run, keyword, script, random.randint(1, 10**6))
         q = evaluate(video, ed, keyword, facts)
         vu = soin.regard(video, script, run)                # l'IA regarde la vidéo finie, comme un spectateur
@@ -889,10 +898,11 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             pm = script.get(p) or {}
             # liens cliquables seulement sur YouTube : ailleurs ils sont inertes et noient la légende
             liens = " ".join(s["url"] for s in src) if p == "youtube" else "Wikipedia"
-            desc = (pm.get("description") or "") + ("\n" + lang.t("sources") + liens if src else "")
+            desc = (pm.get("description") or "") + "\n" + croissance.suivre(p, run.id) + ("\n" + lang.t("sources") + liens if src else "")
             meta = {"titre": pm.get("titre") or script.get("titre", ""), "description": desc + "\n" + mention,
-                    "hashtags": pm.get("hashtags") or []}
-            run.d["videos"][p] = {"path": video["path"], "duration": video["duration"], "qa": q, "decision": q["decision"],
+                    "hashtags": pm.get("hashtags") or [],
+                    "premier_commentaire": croissance.commentaire(run.id, sport(keyword)) if p == "youtube" else ""}
+            run.d["videos"][p] = {"path": croissance.badge(video["path"], p, video["duration"]), "duration": video["duration"], "qa": q, "decision": q["decision"],
                                   "meta": meta, "accroche": script["accroche"].get("grand", ""), "format": "short",
                                   "type_accroche": script.get("type_accroche") or keyword, "sujet": concept["titre"]}
         run.save()
@@ -927,8 +937,58 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         run.error(f"{e.__class__.__name__}: {e}")
         log.exception("FOOT en échec")
     run.save()
-    notify.report(run)
+    if not ecrire:
+        notify.report(run)
     return run
+
+
+def creneaux_a_ecrire() -> list[str]:
+    """Créneaux des 24 h à venir, pas encore lancés et sans script en réserve (mêmes heures ISO que auto_slots)."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    from .core import DATA, all_runs, read_json
+    tz = ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris"))
+    now = dt.datetime.now(tz)
+    faits = set(read_json(DATA / "creneaux.json", {}).get("faits", []))
+    pris = {r.get("heure") for r in all_runs() if r.get("status") == "stock"}
+    out = []
+    for j in (now.date(), now.date() + dt.timedelta(days=1)):
+        for hm in FC.get("creneaux") or []:
+            h, m = (int(x) for x in hm.split(":"))
+            t = dt.datetime(j.year, j.month, j.day, h, m, tzinfo=tz)
+            if now + dt.timedelta(minutes=40) < t < now + dt.timedelta(hours=24) and t.strftime("%Y-%m-%d %H:%M") not in faits and t.isoformat() not in pris:
+                out.append(t.isoformat())
+    return sorted(out)
+
+
+def ecrire_stock() -> None:
+    """SCRIPTS, chaque matin après 9 h (quota Gemini rechargé) : un script validé par créneau du jour.
+    S'arrête dès que les deux bons modèles sont épuisés : les petits modèles écrivent sous le seuil et gâchent les essais."""
+    import time
+    from . import llm
+    bons, debut, ok, essais = set(CFG["llm"]["modeles"][:2]), time.time(), 0, 0
+    a_faire = creneaux_a_ecrire()
+    total = len(a_faire)
+    while a_faire and essais < total * 3 and time.time() - debut < 75 * 60:
+        if bons <= set(llm._epuises()):
+            log.info("Bons modèles épuisés : arrêt de l'écriture (%s/%s)", ok, total)
+            break
+        essais += 1
+        llm._ko.clear()
+        run = run_foot(rotation_pick(), False, auto=True, heure=a_faire[0], ecrire=True)
+        if run.d["status"] == "stopped":
+            break
+        if run.d["status"] == "stock":
+            ok += 1
+            a_faire.pop(0)
+    notify.send(f"✍️ {ok}/{total} scripts du jour prêts ({essais} essais)." + (" Les autres créneaux seront écrits au dernier moment." if ok < total else ""))
+
+
+def _en_stock(heure: str | None) -> Run | None:
+    """Le script écrit le matin pour CE créneau précis (jamais partagé : deux runs parallèles ne peuvent pas prendre le même)."""
+    from .core import all_runs
+    d = next((r for r in all_runs() if r.get("status") == "stock" and heure and r.get("heure") == heure), None)
+    return Run(d) if d else None
 
 
 def run_slot(heure: str | None) -> Run | None:
@@ -939,7 +999,8 @@ def run_slot(heure: str | None) -> Run | None:
     debut, run, essais = time.time(), None, int(FC.get("essais_creneau", 3))
     for n in range(1, essais + 1):
         llm._ko.clear()                                    # un modèle en panne tout à l'heure peut être revenu
-        run = run_foot(rotation_pick(), False, auto=True, heure=heure)
+        stock = _en_stock(heure)
+        run = run_foot(stock.d["keyword"], False, resume=stock, auto=True, heure=heure) if stock else run_foot(rotation_pick(), False, auto=True, heure=heure)
         envoye = any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values())
         if envoye or run.d["status"] == "stopped" or run.d.get("step") == "publication":
             return run

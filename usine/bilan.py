@@ -125,6 +125,8 @@ def rapport() -> str:
     lignes.append(f"👥 Abonnés : total {_fmt(ta)}{_delta(ta, tpa)}")
     for p in PLATS:
         lignes.append(f"   • {NOMS[p]} : {_fmt(ab[p])}{_delta(ab[p], pa.get(p))}")
+    from .croissance import jauges
+    lignes += jauges(ab)
     rev, prev_rev = cur.get("revenus") or {}, prev.get("revenus") or {}
     if rev or prev_rev:
         src = rev or prev_rev
