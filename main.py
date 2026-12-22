@@ -23,7 +23,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
         "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
         "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
-        "PUBLIER [id] [FORCE], ETUDE")
+        "PUBLIER [id] [FORCE], ETUDE, POSTS")
 
 
 def cmd_status() -> str:
@@ -173,6 +173,9 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return None
     if c in ("STATUS",):
         return cmd_status()
+    if c == "POSTS":                                        # posts Instagram en images : où en est la série
+        from usine.posts import resume
+        return resume()
     if c == "STATS":
         return cmd_stats()
     if c == "STATSQUIET":                                  # chaque matin : stats + étude des gagnantes
@@ -336,6 +339,11 @@ def poll():
         auto_slots()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"créneaux auto : {e}")
+    try:                                                  # posts Instagram en images (carrousels, débats, quiz)
+        from usine.posts import passage
+        passage()
+    except Exception as e:
+        print(f"posts Instagram : {e}")
     try:                                                  # répare seul : renvois, créneaux vides, alertes
         from usine.soin import sante
         sante(lambda cmd: dispatch_github(cmd, False, raw=True))

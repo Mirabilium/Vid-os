@@ -33,6 +33,8 @@ def _ass(d: dict, mots: list[dict], fin: float, duree: float, path: Path):
     def accent(t: str) -> str:                                # *mot* en rouge
         return re.sub(r"\*(.+?)\*", lambda m: "{\\c&H402BFF&}" + m[1] + "{\\c&HFFFFFF&}", t.upper()).replace("\n", "\\N")
     L.append(f"Dialogue: 1,{_ts(0)},{_ts(duree)},Haut,,0,0,0,," + accent(d["accroche"]))
+    t = d.get("_texte") or ""                                 # la voix rend des mots sans ponctuation : on la relit dans le script, pour ne jamais mélanger deux phrases
+    mots = [{**w, "w": re.match(r"\S+", t[w["c"]:])[0]} if t and w.get("c") is not None and re.match(r"\S+", t[w["c"]:]) else w for w in mots]
     g, cur = [], []
     for w in mots:
         if cur and (len(cur) >= 3 or len(" ".join(x["w"] for x in cur + [w])) > 17 or re.search(r"[.,!?:]$", cur[-1]["w"])):
@@ -85,7 +87,7 @@ def fabriquer(s: dict, d: dict, v: dict, dossier: Path, tag: str, seed: int = 7)
     fx, mus, ass = dossier / f"{tag}.sfx.wav", dossier / f"{tag}.musique.wav", dossier / f"{tag}.ass"
     foot._wav(fx, rythme.bruitages(plan["plans"], duree, seed) * 32767 * 0.34)
     rythme.musique(duree + 1, [0.0], mus, seed)
-    _ass(d, v["words"], fin, duree, ass)
+    _ass({**d, "_texte": s["narration"]}, v["words"], fin, duree, ass)
     assembler(scene, [Path(v["audio"]), fx, mus], ass, fin, duree, out)
     return {"path": str(out), "duration": duree, "fin": fin}
 

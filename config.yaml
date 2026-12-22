@@ -101,6 +101,11 @@ budget:
   max_eur_par_video: 0.50
   max_eur_par_mois: 10.00
 
+# Posts Instagram en images (usine/posts.py, séries dans posts/) : programmés tout seuls dans Buffer. Commande Telegram : POSTS
+posts_images:
+  actif: true
+  avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)
+
 # Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
 foot:
   fps: 30
