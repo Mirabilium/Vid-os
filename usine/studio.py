@@ -21,6 +21,35 @@ CHROME_ARGS = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--igno
                "--allow-file-access-from-files", "--disable-web-security"]
 
 
+# Dessin 2D sans accélération émulée : sur certaines machines GitHub, le GPU logiciel coûte ~3 s par image de plateau.
+ARGS_2D = ["--disable-gpu", "--disable-accelerated-2d-canvas", "--allow-file-access-from-files", "--disable-web-security"]
+
+
+def mode_rapide(plan: dict, duree: float, W: int, H: int, fps: int, page: Path) -> tuple[list[str], float]:
+    """Mesure chaque façon de dessiner sur un extrait et rend (options Chrome, secondes par image) de la plus rapide."""
+    import time
+    res = []
+    for nom, args in (("2D logiciel", ARGS_2D), ("GPU émulé", CHROME_ARGS)):
+        try:
+            gen, n, t0 = render_frames(plan, duree, W, H, fps, page, args), 0, None
+            for _ in gen:                                      # la 1re image (chargement) n'est pas comptée
+                if t0 is None:
+                    t0 = time.time()
+                    continue
+                n += 1
+                if n >= 90 or time.time() - t0 > 45:
+                    break
+            gen.close()
+            res.append(((time.time() - t0) / max(1, n), nom, args))
+            log.info("Vitesse de rendu (%s) : %.3f s par image", nom, res[-1][0])
+        except Exception as e:
+            log.warning("Mode de rendu « %s » indisponible : %s", nom, str(e)[:160])
+    if not res:
+        return CHROME_ARGS, 1.0
+    v, _, args = min(res, key=lambda r: r[0])
+    return args, v
+
+
 def available() -> bool:
     return ENGINE.exists() and (ROOT / "render3d" / "node_modules" / "three").exists() and bool(_chrome())
 
@@ -76,13 +105,15 @@ def build_plan(scenes: list[dict], seed: int, direction: dict | None = None) -> 
             "motionBlur": CFG["video"].get("flou_mouvement", True)}
 
 
-def render_frames(plan: dict, duration: float, W: int, H: int, fps: int, page: Path | None = None):
+def render_frames(plan: dict, duration: float, W: int, H: int, fps: int, page: Path | None = None, args: list[str] | None = None):
     """Générateur d'images JPEG (bytes). page = engine.html (plateau 3D) ou chat.html (conversation)."""
+    import time
+
     from playwright.sync_api import sync_playwright
 
     n = int(round(duration * fps))
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path=_chrome(), args=CHROME_ARGS)
+        browser = p.chromium.launch(executable_path=_chrome(), args=args or CHROME_ARGS)
         page_path = page
         page = browser.new_page(viewport={"width": 400, "height": 400})
         page.on("console", lambda m: m.type == "error" and log.warning("studio3d: %s", m.text))
@@ -91,8 +122,11 @@ def render_frames(plan: dict, duration: float, W: int, H: int, fps: int, page: P
         page.wait_for_function("typeof window.init === 'function'", timeout=60000)
         page.evaluate("cfg => window.init(cfg)", {**plan, "W": W, "H": H, "fps": fps})
         log.info("Rendu prêt (%s) : %d images à rendre", (page_path or ENGINE).stem, n)
+        t0 = time.time()
         try:
             for i in range(n):
+                if i and i % 600 == 0:
+                    log.info("Rendu : %d/%d images (%.3f s par image)", i, n, (time.time() - t0) / i)
                 url = page.evaluate(f"window.frame({i / fps:.4f})")
                 yield base64.b64decode(url.split(",", 1)[1])
         finally:

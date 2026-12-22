@@ -365,11 +365,12 @@ def redaction(c: dict, D: dict, run) -> tuple[dict, list[dict], dict] | None:
 
 # ------------------------------------------------------------------ 5. fabrication
 def _rendre(job: dict) -> str:
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", "-vf",
+    fps = int(job.get("fps", FPS))                             # images dessinées ; la sortie reste à FPS
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-", "-vf",
            "noise=alls=2:allf=t,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(L.get("crf", 19)), "-r", str(FPS), job["out"]]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
-        for fr in studio.render_frames(job["plan"], job["duree"], W, H, FPS, foot.PAGE):
+        for fr in studio.render_frames(job["plan"], job["duree"], W, H, fps, foot.PAGE, job.get("args")):
             pr.stdin.write(fr)
     finally:
         pr.stdin.close()
@@ -438,7 +439,14 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
     if total < SAFE_MIN_S + 10:
         raise RuntimeError(f"trop court : {total / 60:.1f} min (minimum 8 min pour les pubs en cours de vidéo)")
     run.step("rendu du plateau")
-    with get_context("spawn").Pool(int(L.get("processus", 3))) as pool:
+    nproc = int(L.get("processus", 3))
+    args, vit = studio.mode_rapide(jobs[0]["plan"], jobs[0]["duree"], W, H, FPS, foot.PAGE)
+    limite = float(L.get("rendu_max_min", 150)) * 60           # au-delà, moins d'images dessinées plutôt qu'un rendu coupé
+    fps = next((f for f in (FPS, 24, 20, 15) if f <= FPS and vit * 1.6 * f * sum(j["duree"] for j in jobs) / nproc < limite), 12)
+    log.info("Rendu long : %d images/s dessinées, %.3f s par image", fps, vit)
+    for j in jobs:
+        j.update(args=args, fps=fps)
+    with get_context("spawn").Pool(nproc) as pool:
         parts = pool.map(_rendre, jobs, chunksize=1)
     run.step("son")
     piste, bruit, cues = (np.zeros(int(total * SR) + SR, np.int32), np.zeros(int(total * SR) + SR, np.float32), [])
