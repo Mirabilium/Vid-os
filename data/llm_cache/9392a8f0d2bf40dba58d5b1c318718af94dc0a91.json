@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play the exact same ninety minutes.",
+    "Most strikers wait for the perfect pass while you watch them fade.",
+    "Why does one striker chase every lost ball while the other stands?",
+    "Two players share the same pitch but live in completely different dimensions.",
+    "Carlos Tevez chased every single lost ball while his teammate waited."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+  "accroche": {
+    "petit": "SAME PITCH.",
+    "grand": "DIFFERENT UNIVERSE."
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same ninety minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.45,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.5,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One hunts every single lost ball across the entire grass.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "court",
+          "vers": 0.65,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.65,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other stands completely still waiting for a clean delivery.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "arrete",
+          "vers": 0.65,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch the worker build a fortress of possession with every sprint.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "pose_brique",
+          "vers": 0.65,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.35,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the waiter slowly fades into the background gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "pose_brique",
+          "vers": 0.65,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.35,
+          "de": 0.8,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one defines your game on the pitch?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "vers": 0.27,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "attends",
+          "vers": 0.72,
+          "label": "WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to that one teammate.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "SEND TO FRIEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+    "description": "Two players on the pitch, two completely different mindsets. Which one are you?",
+    "hashtags": [
+      "#football",
+      "#tactics",
+      "#striker",
+      "#tevez"
+    ]
+  },
+  "tiktok": {
+    "description": "Worker or waiter? Send this to that one teammate who never runs.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Worker versus waiter on the pitch. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#workrate",
+      "#tevez"
+    ]
+  }
+}

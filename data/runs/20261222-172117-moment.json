@@ -1,0 +1,545 @@
+{
+  "id": "20261222-172117-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-22T17:21:17+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 3,
+  "gh_run_id": "51121448185",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T20:00:00+01:00",
+  "concept": {
+    "titre": "The 1986 Maradona Pivot",
+    "histoire": "Maradona's famous goal against England wasn't just skill; it was a masterclass in body feints. He used his lower center of gravity to pivot, forcing defenders to commit their weight too early.",
+    "premiere_phrase": "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+    "recherche_wikipedia": [
+      "Argentina vs England (1986 FIFA World Cup)"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "b6e44c00615a"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "The 1986 Maradona Pivot",
+    "faits_verifies": [
+      "The 1986 FIFA World Cup took place in Mexico from 31 May to 29 June 1986. [A1]",
+      "Colombia withdrew from hosting the 1986 World Cup in November 1982 for economic reasons. [A1]",
+      "Mexico was selected as the new host in May 1983, becoming the first country to host the tournament more than once. [A1]",
+      "Argentina won the 1986 World Cup, capturing their second title after defeating West Germany 3-2 in the final. [A1]",
+      "Diego Maradona was twenty-five years old and captained the Argentina national team during the tournament. [A1]",
+      "Diego Maradona scored five goals during the tournament and created another five for his teammates. [A1]",
+      "Diego Maradona scored his 'Hand of God' goal and another voted the 'Goal of the Century' in the same quarter-final match against England. [A1]",
+      "Diego Maradona was voted Best Player of the tournament and received the Silver Boot. [A2]",
+      "(anecdote) The advertising boards of all the stadia displayed the FIFA and United Nations logos along with the legend 'Football for Peace – Peace Year' because 1986 was declared the International Year of Peace. [A1]",
+      "(anecdote) Henry Kissinger remarked after the bidding process that 'The politics of soccer make me nostalgic for the politics of the Middle East.' [A1]"
+    ],
+    "anecdotes": [
+      "The advertising boards of all the stadia displayed the FIFA and United Nations logos along with the legend 'Football for Peace – Peace Year' because 1986 was declared the International Year of Peace. [A1]",
+      "Henry Kissinger remarked after the bidding process that 'The politics of soccer make me nostalgic for the politics of the Middle East.' [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Diego Maradona",
+        "etiquette": "tournament-winning captain"
+      }
+    ],
+    "citations": [
+      {
+        "texte": "The politics of soccer make me nostalgic for the politics of the Middle East.",
+        "auteur": "Henry Kissinger",
+        "source": "A1"
+      },
+      {
+        "texte": "El Mundo Unido por Un Balón",
+        "auteur": "Unofficial motto",
+        "source": "A1"
+      }
+    ],
+    "nuances": "The provided Wikipedia sources confirm that Diego Maradona scored two famous goals against England in the 1986 quarter-final—including the Goal of the Century—and won the tournament, but the specific biomechanical details regarding his lower center of gravity, body feints, and forcing defenders to commit their weight early are not explicitly detailed in the source texts.",
+    "archives": [
+      "Diego Maradona 1986 World Cup",
+      "Argentina West Germany 1986 World Cup final",
+      "Estadio Azteca 1986 World Cup",
+      "Diego Maradona Argentina vs England 1986"
+    ],
+    "sources": [
+      {
+        "titre": "1986 FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+      },
+      {
+        "titre": "Argentina at the FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/Argentina_at_the_FIFA_World_Cup"
+      },
+      {
+        "titre": "Équipe de Tunisie de football",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Tunisie_de_football"
+      }
+    ],
+    "articles_images": [
+      "Argentina_Starting_XI_Argentina_v_Egypt_7_July_2026-118.jpg",
+      "Logo_Fédération_Tunisienne_Football_Étoile.svg"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+      "How did twenty-five year old Diego Maradona beat six England players in 1986?",
+      "Diego Maradona solved a physics puzzle in the 1986 World Cup.",
+      "Every defender guessed wrong when twenty-five year old Diego Maradona pivoted.",
+      "Diego Maradona destroyed England in 1986 using pure physics."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 1986 Maradona Pivot",
+    "accroche": {
+      "petit": "Physics stopped",
+      "grand": "Everyone failed"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Argentina",
+        "couleur": "#75aadb"
+      },
+      "B": {
+        "nom": "England",
+        "couleur": "#ffffff"
+      }
+    },
+    "plans": [
+      {
+        "type": "terrain",
+        "titre": "THE PIVOT",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "d1",
+            "equipe": "A",
+            "n": 2,
+            "x": 20,
+            "y": 80
+          },
+          {
+            "id": "d2",
+            "equipe": "A",
+            "n": 5,
+            "x": 48,
+            "y": 80
+          },
+          {
+            "id": "m1",
+            "equipe": "A",
+            "n": 7,
+            "x": 34,
+            "y": 60
+          },
+          {
+            "id": "maradona",
+            "nom": "Maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34,
+            "y": 40
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          },
+          {
+            "id": "def1",
+            "nom": "Butcher",
+            "equipe": "B",
+            "n": 6,
+            "x": 30,
+            "y": 30
+          },
+          {
+            "id": "def2",
+            "nom": "Fenwick",
+            "equipe": "B",
+            "n": 5,
+            "x": 38,
+            "y": 30
+          },
+          {
+            "id": "def3",
+            "nom": "Reid",
+            "equipe": "B",
+            "n": 4,
+            "x": 22,
+            "y": 35
+          },
+          {
+            "id": "def4",
+            "nom": "Hodge",
+            "equipe": "B",
+            "n": 19,
+            "x": 45,
+            "y": 35
+          },
+          {
+            "id": "def5",
+            "nom": "Sansom",
+            "equipe": "B",
+            "n": 3,
+            "x": 34,
+            "y": 20
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              35
+            ]
+          },
+          {
+            "id": "def1",
+            "a": [
+              30,
+              28
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "maradona",
+            "a": "def1",
+            "style": "danger"
+          }
+        ],
+        "zones": [
+          {
+            "x": 25,
+            "y": 25,
+            "w": 20,
+            "h": 15,
+            "couleur": "rouge",
+            "label": "TRAP"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "Twenty-five years old",
+            "sur": "maradona"
+          }
+        ],
+        "ballon": "maradona",
+        "effet": "impact",
+        "texte": "Physics is the only defender that could have stopped Diego Maradona in 1986."
+      },
+      {
+        "type": "terrain",
+        "titre": "CENTER OF GRAVITY",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "maradona",
+            "nom": "Maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34,
+            "y": 35
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          },
+          {
+            "id": "def1",
+            "nom": "Butcher",
+            "equipe": "B",
+            "n": 6,
+            "x": 30,
+            "y": 28
+          },
+          {
+            "id": "def2",
+            "nom": "Fenwick",
+            "equipe": "B",
+            "n": 5,
+            "x": 38,
+            "y": 28
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              30
+            ]
+          },
+          {
+            "id": "def1",
+            "a": [
+              32,
+              25
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "maradona",
+            "a": [
+              34,
+              30
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": "maradona",
+        "stats": [
+          {
+            "label": "Goals",
+            "valeur": "5",
+            "unite": "total"
+          }
+        ],
+        "texte": "His lower center of gravity changed everything."
+      },
+      {
+        "type": "terrain",
+        "titre": "THE PIVOT",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "maradona",
+            "nom": "Maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34,
+            "y": 30
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          },
+          {
+            "id": "def1",
+            "nom": "Butcher",
+            "equipe": "B",
+            "n": 6,
+            "x": 32,
+            "y": 25
+          },
+          {
+            "id": "def2",
+            "nom": "Fenwick",
+            "equipe": "B",
+            "n": 5,
+            "x": 38,
+            "y": 25
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              28,
+              25
+            ]
+          },
+          {
+            "id": "def1",
+            "a": [
+              34,
+              22
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "def1",
+            "a": "maradona",
+            "style": "adverse"
+          }
+        ],
+        "ballon": "maradona",
+        "texte": "He forced defenders to commit their weight too early."
+      },
+      {
+        "type": "terrain",
+        "titre": "MEXICO 1986",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "maradona",
+            "nom": "Maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 28,
+            "y": 25
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          },
+          {
+            "id": "def2",
+            "nom": "Fenwick",
+            "equipe": "B",
+            "n": 5,
+            "x": 34,
+            "y": 20
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              18
+            ]
+          },
+          {
+            "id": "def2",
+            "a": [
+              36,
+              15
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "maradona",
+            "a": "def2",
+            "style": "course"
+          }
+        ],
+        "ballon": "maradona",
+        "stats": [
+          {
+            "label": "Assists",
+            "valeur": "5",
+            "unite": "total"
+          }
+        ],
+        "texte": "Every turn opened a new passing lane."
+      },
+      {
+        "type": "terrain",
+        "titre": "FINAL GLORY",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "maradona",
+            "nom": "Maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34,
+            "y": 15
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              8
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "maradona",
+            "a": [
+              34,
+              6
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "maradona",
+        "effet": "impact",
+        "texte": "Send this to the friend who still can't turn."
+      }
+    ],
+    "youtube": {
+      "titre": "The 1986 Maradona Pivot",
+      "description": "How Diego Maradona used his center of gravity to beat England in 1986. Watch the masterclass unfold.",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#Football"
+      ]
+    },
+    "tiktok": {
+      "description": "How Diego Maradona pivoted past England in 1986. Send this to your midfielder.",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#Football"
+      ]
+    },
+    "instagram": {
+      "description": "The exact physics behind Diego Maradona's 1986 masterclass against England. Tag a teammate who needs to see this.",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#Football"
+      ]
+    },
+    "narration": "Physics is the only defender that could have stopped Diego Maradona in 1986. His lower center of gravity changed everything. He forced defenders to commit their weight too early. Every turn opened a new passing lane. Send this to the friend who still can't turn.",
+    "look": "tableau"
+  },
+  "refus": "55/100 au mieux"
+}

@@ -1,0 +1,240 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez ran like someone was chasing his childhood.",
+    "Why did Tevez sprint like his life depended on it?",
+    "Twelve miles of pure lung-burning fury every single match.",
+    "He played every single minute like it was his last.",
+    "Carlos Tevez sprinted until his lungs caught fire."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Last Dance of the Street King",
+  "accroche": {
+    "petit": "Pure fury",
+    "grand": "Never stopped running"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Carlos Tevez sprinted like his life depended on it."
+    },
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Every single step echoed the dirt pitches of Apache."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Defenders backed off when the storm arrived."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Trophies piled up, but the hunger never faded."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Until the final whistle called time on the street king."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Send this to the teammate who never stops running."
+    }
+  ],
+  "youtube": {
+    "titre": "The Last Dance of the Street King",
+    "description": "Carlos Tevez ran like someone was chasing his childhood. Watch the final sprint.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#StreetKing"
+    ]
+  },
+  "tiktok": {
+    "description": "He ran until his lungs burned. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Striker"
+    ]
+  },
+  "instagram": {
+    "description": "The Apache spirit never left the pitch. Send this to your tireless teammate.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Legend"
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play ninety minutes.",
+    "Carlos Tevez ran fifty yards back just to press.",
+    "Two strikers play ninety minutes on the exact same pitch.",
+    "One striker chases every lost ball while the other waits.",
+    "Some players press every ball while others wait statically."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Carlos Tevez Hustle vs The Statue",
+  "accroche": {
+    "petit": "You are watching",
+    "grand": "TWO IDENTICAL STRIKERS"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same ninety minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.5,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5,
+          "texte": "0'"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One chases every lost ball like prime Carlos Tevez at Manchester City.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "vers": 0.8,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.8,
+          "de": 0,
+          "a": 0.8,
+          "texte": "15'"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other stands waiting for a clean pass that never actually arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch the worker build a fortress of total possession on the pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "vers": 0.5,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0.1,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the waiter slowly fades into gray and disappears from the game.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the brutal truth about ninety minutes of football effort.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Only one of these two profiles touches the ball twice as much.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.6,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "2X",
+        "unite": "touches",
+        "label": "more action"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which teammate are you on matchday?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "vers": 0.3,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to that one teammate.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "THE HUSTLE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Carlos Tevez Hustle vs The Statue",
+    "description": "Comparing the relentless pressing of Carlos Tevez against the static waiting striker. See who actually builds possession.",
+    "hashtags": [
+      "#carlostevez",
+      "#mancity",
+      "#tactics",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "The Carlos Tevez hustle compared to the waiting statue striker. Send this to your teammate. #carlostevez #mancity #football #tactics"
+  },
+  "instagram": {
+    "description": "The Carlos Tevez hustle vs the waiting statue striker. Send this to that one teammate who never runs back."
+  }
+}

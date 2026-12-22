@@ -1,0 +1,507 @@
+{
+  "accroches_testees": [
+    "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+    "Could physics stop Diego Maradona in 1986?",
+    "Why couldn't anyone stop twenty-five year old Diego Maradona in 1986?",
+    "Diego Maradona beat five players in 1986 using pure physics.",
+    "The 1986 World Cup secret of Diego Maradona."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Pivot",
+  "accroche": {
+    "petit": "Physics is the only",
+    "grand": "DEFENDER"
+  },
+  "plans": [
+    {
+      "texte": "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+      "type": "terrain",
+      "titre": "THE 1986 PIVOT",
+      "equipes": {
+        "A": {
+          "nom": "Argentina",
+          "couleur": "#75aadb"
+        },
+        "B": {
+          "nom": "England",
+          "couleur": "#ffffff"
+        }
+      },
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 4,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Maradona",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 40
+        },
+        {
+          "id": "egk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": "e1",
+          "style": "course"
+        }
+      ],
+      "ballon": "m1",
+      "effet": "impact"
+    },
+    {
+      "texte": "Twenty-five year old Diego captained his nation in Mexico.",
+      "type": "terrain",
+      "titre": "LOW CENTER",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 4,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Maradona",
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 35
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 35
+        },
+        {
+          "id": "egk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            35
+          ]
+        },
+        {
+          "id": "e1",
+          "a": [
+            34,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": [
+            34,
+            35
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "m1",
+      "effet": "impact"
+    },
+    {
+      "texte": "He used sudden body feints.",
+      "type": "terrain",
+      "titre": "BODY FEINTS",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 4,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Maradona",
+          "x": 34,
+          "y": 35
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 28
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 28
+        },
+        {
+          "id": "egk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            42,
+            28
+          ]
+        },
+        {
+          "id": "e1",
+          "a": [
+            36,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": [
+            42,
+            28
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "m1",
+      "effet": "impact"
+    },
+    {
+      "texte": "Defenders committed their weight too early.",
+      "type": "terrain",
+      "titre": "DEFENDER WEIGHT",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 4,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Maradona",
+          "x": 42,
+          "y": 28
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 5,
+          "x": 36,
+          "y": 25
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 6,
+          "x": 44,
+          "y": 22
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 28
+        },
+        {
+          "id": "egk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            18
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            42,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": [
+            34,
+            18
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "m1",
+      "effet": "impact"
+    },
+    {
+      "texte": "He scored five goals during the tournament.",
+      "type": "terrain",
+      "titre": "FIVE GOALS",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 4,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Maradona",
+          "x": 34,
+          "y": 18
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 15
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 15
+        },
+        {
+          "id": "egk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": [
+            34,
+            12
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "m1",
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the friend who pivots too late.",
+      "type": "liste",
+      "items": [
+        "1986 World Cup",
+        "Diego Maradona",
+        "Goal of the Century"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Pivot",
+    "description": "Discover how Diego Maradona used body feints and balance to dominate the 1986 World Cup.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "How Diego Maradona fooled every defender in 1986. Send this to a teammate.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#1986",
+      "#FootballPhysics"
+    ]
+  },
+  "instagram": {
+    "description": "The exact pivot that made Diego Maradona unstoppable in 1986. Send this to your midfielder.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup1986",
+      "#Argentina",
+      "#Football"
+    ]
+  }
+}
