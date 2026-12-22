@@ -1,0 +1,411 @@
+{
+  "accroches_testees": [
+    "Five England players could not stop one man in nineteen eighty-six.",
+    "How did five defenders let one player slice right through them?",
+    "Diego Maradona turned five opponents into statues in Mexico.",
+    "One player bypassed five defenders without a single teammate.",
+    "Five defenders chased a ghost across the pitch in nineteen eighty-six."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Maradona's 1986 Geometry",
+  "accroche": {
+    "petit": "Five defenders",
+    "grand": "Zero answers"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "texte": "Five England players, one ball, and a man who carved an entire defense.",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 4,
+          "x": 48,
+          "y": 80
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 65,
+          "nom": "Marates"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 6,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 45
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 2,
+          "x": 42,
+          "y": 40
+        },
+        {
+          "id": "e5",
+          "equipe": "B",
+          "n": 3,
+          "x": 34,
+          "y": 35
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": [
+            34,
+            58
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "m1",
+      "titre": "THE TRAP"
+    },
+    {
+      "type": "terrain",
+      "texte": "Every single opponent stepped directly toward the exact same narrow corridor.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 58,
+          "nom": "Marates"
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 6,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 45
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "e1",
+          "a": [
+            34,
+            52
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            35,
+            48
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 25,
+          "y": 35,
+          "w": 18,
+          "h": 25,
+          "couleur": "rouge",
+          "label": "CORRIDOR"
+        }
+      ],
+      "ballon": "m1",
+      "titre": "CONVERGENCE"
+    },
+    {
+      "type": "terrain",
+      "texte": "He used his own momentum to pull them into a tight knot.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 50,
+          "nom": "Marates"
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 5,
+          "x": 35,
+          "y": 48
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "e1",
+          "a": "m1",
+          "style": "danger"
+        }
+      ],
+      "ballon": "m1",
+      "titre": "MAGNETIC RUN"
+    },
+    {
+      "type": "terrain",
+      "texte": "Four goals earlier in the tournament proved he loved crowded spaces.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 42,
+          "nom": "Marates"
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 4,
+          "x": 32,
+          "y": 38
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 2,
+          "x": 36,
+          "y": 36
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            28
+          ]
+        }
+      ],
+      "ballon": "m1",
+      "stats": [
+        {
+          "label": "Tournament goals",
+          "valeur": "5",
+          "unite": "total"
+        }
+      ],
+      "titre": "FIVE GOALS"
+    },
+    {
+      "type": "terrain",
+      "texte": "By nineteen eighty-six in Mexico, nobody could calculate his angles.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 28,
+          "nom": "Marates"
+        },
+        {
+          "id": "e5",
+          "equipe": "B",
+          "n": 3,
+          "x": 34,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            12
+          ]
+        },
+        {
+          "id": "e5",
+          "a": [
+            34,
+            22
+          ]
+        }
+      ],
+      "ballon": "m1",
+      "titre": "MEXICO 1986"
+    },
+    {
+      "type": "terrain",
+      "texte": "The Golden Ball winner simply walked past the final barrier.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 12,
+          "nom": "Marates"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            8
+          ]
+        },
+        {
+          "id": "gk2",
+          "a": [
+            30,
+            6
+          ]
+        }
+      ],
+      "ballon": "m1",
+      "titre": "GOLDEN TOUCH"
+    },
+    {
+      "type": "terrain",
+      "texte": "Send this to the teammate who still runs straight into three defenders.",
+      "pions": [
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 8,
+          "nom": "Marates"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            4
+          ]
+        }
+      ],
+      "ballon": "m1",
+      "titre": "SEND IT"
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's 1986 Geometry",
+    "description": "How Diego Maradona used body positioning and angles to slice through five England defenders during the 1986 World Cup.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Five defenders, one corridor, zero answers. Tag that one friend who always dribbles into traffic. #Maradona #Argentina #WorldCup #Football",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "How Maradona manipulated five England players in Mexico. Send this to your teammate who refuses to pass.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  }
+}

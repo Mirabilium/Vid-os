@@ -1,0 +1,370 @@
+{
+  "accroches_testees": [
+    "Five England players, one ball, and a man who turned an entire defense into his own personal obstacles.",
+    "How did one man hypnotize five defenders in sixty yards?",
+    "Five defenders converged, but Maradona found the only geometry that mattered.",
+    "Sixty yards of traffic couldn't stop the twentieth century's greatest solo run.",
+    "Five England players watched a single Argentine ghost right past them."
+  ],
+  "type_accroche": "chiffre",
+  "titre": "Maradona's 1986 Geometry",
+  "accroche": {
+    "petit": "FIVE ENGLAND PLAYERS",
+    "nom": "Maradona",
+    "grand": "ONE IMPOSSIBLE PATH"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "texte": "Five England players, one ball, and a man who turned an entire defense into his own personal obstacles.",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "df2",
+          "equipe": "A",
+          "n": 4,
+          "x": 48,
+          "y": 80
+        },
+        {
+          "id": "md1",
+          "equipe": "A",
+          "n": 5,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "mar",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 45,
+          "nom": "Maradona"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 55,
+          "nom": "Beardsley"
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 6,
+          "x": 42,
+          "y": 52,
+          "nom": "Reid"
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 8,
+          "x": 26,
+          "y": 40,
+          "nom": "Butcher"
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 5,
+          "x": 40,
+          "y": 38,
+          "nom": "Fenwick"
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 12,
+          "x": 36,
+          "y": 25,
+          "nom": "Hodgson"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mar",
+          "a": [
+            34,
+            35
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "THE SIXTY YARD TRAP"
+    },
+    {
+      "type": "terrain",
+      "texte": "Two midfielders converge instantly.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            34,
+            28
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            32,
+            32
+          ]
+        },
+        {
+          "id": "d2",
+          "a": [
+            38,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d1",
+          "a": "mar",
+          "style": "danger"
+        },
+        {
+          "de": "d2",
+          "a": "mar",
+          "style": "danger"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "COLLAPSING SPACE"
+    },
+    {
+      "type": "terrain",
+      "texte": "Diego keeps the ball glued to his left foot.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            32,
+            22
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mar",
+          "a": [
+            32,
+            22
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "BALL CONTROL"
+    },
+    {
+      "type": "terrain",
+      "texte": "He uses his body as a magnetic shield.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            36,
+            17
+          ]
+        },
+        {
+          "id": "d3",
+          "a": [
+            32,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d3",
+          "a": "mar",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "SHIELDING THE BALL"
+    },
+    {
+      "type": "terrain",
+      "texte": "A fourth defender lunges.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            34,
+            12
+          ]
+        },
+        {
+          "id": "d4",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d4",
+          "a": "mar",
+          "style": "danger"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "DESPERATE TACKLE"
+    },
+    {
+      "type": "terrain",
+      "texte": "Only the goalkeeper remains.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            34,
+            8
+          ]
+        },
+        {
+          "id": "gk2",
+          "a": [
+            34,
+            5
+          ]
+        },
+        {
+          "id": "d5",
+          "a": [
+            35,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mar",
+          "a": [
+            34,
+            8
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mar",
+      "focus": "mar",
+      "titre": "ONE ON ONE"
+    },
+    {
+      "type": "terrain",
+      "texte": "Goal of the Century.",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mar",
+          "a": [
+            34,
+            4
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mar",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        4
+      ],
+      "focus": "mar",
+      "titre": "HISTORY WRITTEN"
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's 1986 Geometry",
+    "description": "How Diego Maradona beat five England players in sixty yards. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Five England players, one ball, zero answers. Send this to your central midfielder.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#GoalOfTheCentury"
+    ]
+  },
+  "instagram": {
+    "description": "Five defenders, one absolute masterclass. Send this to your friend who still tries to dribble the whole team.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#FootballHistory"
+    ]
+  }
+}

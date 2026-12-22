@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "Five England players, one ball, and a genius.",
+    "How did one man outrun five England defenders?",
+    "Maradona turned an entire defense into obstacles.",
+    "Geometry reveals how Maradona beat five players.",
+    "One player vs five defenders: the 1986 secret."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Maradona's 1986 Geometry",
+  "accroche": {
+    "petit": "Five players,",
+    "grand": "one genius."
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75AADB"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Five England players, one ball, and a genius.",
+      "type": "terrain",
+      "titre": "THE ANGLE",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 40,
+          "nom": "Maradona"
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 45,
+          "nom": "Beardsley"
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 4,
+          "x": 38,
+          "y": 45,
+          "nom": "Reid"
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 55,
+          "nom": "Butcher"
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 5,
+          "x": 30,
+          "y": 60,
+          "nom": "Fenwick"
+        },
+        {
+          "id": "e5",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 95,
+          "nom": "Shilton"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "It looks like chaos. It was pure geometry.",
+      "type": "terrain",
+      "titre": "THE GEOMETRY",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Maradona holds the ball in a tight corridor.",
+      "type": "terrain",
+      "titre": "THE CORRIDOR",
+      "zones": [
+        {
+          "x": 30,
+          "y": 45,
+          "w": 8,
+          "h": 20,
+          "couleur": "vert",
+          "label": "CORRIDOR"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He uses his body as a magnetic force.",
+      "type": "terrain",
+      "titre": "THE MAGNET",
+      "mouvements": [
+        {
+          "id": "e1",
+          "a": [
+            32,
+            48
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            36,
+            48
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Five defenders are pulled into his gravity.",
+      "type": "terrain",
+      "titre": "THE GRAVITY",
+      "liens": [
+        [
+          "e1",
+          "maradona"
+        ],
+        [
+          "e2",
+          "maradona"
+        ],
+        [
+          "e3",
+          "maradona"
+        ]
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "One quick touch breaks the line.",
+      "type": "terrain",
+      "titre": "THE BREAK",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            70
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "The defenders collide as he accelerates.",
+      "type": "terrain",
+      "titre": "THE COLLISION",
+      "mouvements": [
+        {
+          "id": "e3",
+          "a": [
+            33,
+            72
+          ]
+        },
+        {
+          "id": "e4",
+          "a": [
+            35,
+            72
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Shilton is left completely stranded.",
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            90
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He scored five goals that tournament.",
+      "type": "texte",
+      "lignes": [
+        "*FIVE* GOALS",
+        "GOLDEN BALL"
+      ]
+    },
+    {
+      "texte": "Pure skill or perfect math?",
+      "type": "liste",
+      "items": [
+        "Skill",
+        "Math"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's Goal Geometry",
+    "description": "How Maradona navigated five defenders in 1986. A breakdown of his movement and tactical genius.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Maradona turned five defenders into ghosts. Send this to your teammates who never pass.",
+    "hashtags": [
+      "#Maradona",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "How Maradona turned five defenders into ghosts. Send this to your teammates who never pass.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Football"
+    ]
+  }
+}
