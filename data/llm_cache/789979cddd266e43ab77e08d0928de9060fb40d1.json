@@ -1,0 +1,239 @@
+{
+  "accroches_testees": [
+    "Why did every Premier League defender leave their post for Tevez?",
+    "How did Manchester City force defenders to abandon the center?",
+    "The secret to Tevez's movement that ruined defensive lines.",
+    "Why was Carlos Tevez impossible to mark in 2012?",
+    "Every defender followed Tevez, and City punished them for it."
+  ],
+  "type_accroche": "question",
+  "titre": "The Carlos Tevez Trap",
+  "accroche": {
+    "petit": "Why did every",
+    "grand": "defender follow him?"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4b2c61"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why did every Premier League defender leave their post when Carlos Tevez dropped deep?",
+      "type": "terrain",
+      "titre": "THE TEVEZ TRAP",
+      "pions": [
+        {
+          "id": "tevez",
+          "equipe": "A",
+          "nom": "Tevez",
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "aguero",
+          "equipe": "A",
+          "nom": "Agüero",
+          "x": 34,
+          "y": 85
+        },
+        {
+          "id": "silva",
+          "equipe": "A",
+          "nom": "Silva",
+          "x": 50,
+          "y": 75
+        },
+        {
+          "id": "cb1",
+          "equipe": "B",
+          "nom": "CB",
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "cb2",
+          "equipe": "B",
+          "nom": "CB",
+          "x": 50,
+          "y": 45
+        }
+      ],
+      "ballon": [
+        34,
+        60
+      ]
+    },
+    {
+      "texte": "The trigger was simple: Tevez dropping into midfield.",
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "mouvements": [
+        {
+          "id": "tevez",
+          "a": [
+            34,
+            48
+          ]
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Opposing center-backs faced a brutal dilemma.",
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            34,
+            50
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "If they stayed, Tevez had time to turn.",
+      "type": "terrain",
+      "titre": "THE TEVEZ SPACE",
+      "zones": [
+        {
+          "x": 25,
+          "y": 45,
+          "w": 20,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "If they followed, the central corridor became a void.",
+      "type": "terrain",
+      "titre": "VACATED CORE",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            34,
+            52
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 55,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "VOID"
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Silva and Agüero exploited this instantly.",
+      "type": "terrain",
+      "titre": "THE EXPLOIT",
+      "mouvements": [
+        {
+          "id": "silva",
+          "a": [
+            34,
+            65
+          ]
+        },
+        {
+          "id": "aguero",
+          "a": [
+            50,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "tevez",
+          "a": "silva",
+          "style": "passe"
+        }
+      ],
+      "ballon": "silva"
+    },
+    {
+      "texte": "Tevez delivered the ball into the gap.",
+      "type": "terrain",
+      "titre": "THE DELIVERY",
+      "ballon": "silva"
+    },
+    {
+      "texte": "A clear path to goal opened up.",
+      "type": "terrain",
+      "titre": "HIGH PERCENTAGE",
+      "fleches": [
+        {
+          "de": "silva",
+          "a": [
+            34,
+            95
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "silva"
+    },
+    {
+      "texte": "The only counter? A holding midfielder tracking the drop.",
+      "type": "liste",
+      "items": [
+        "Drop-off triggers CB",
+        "Gap opens behind",
+        "Silva exploits void"
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who never tracks back.",
+      "type": "texte",
+      "lignes": [
+        "NEVER",
+        "LEAVE",
+        "THE GAP"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Manchester City's Trap Worked",
+    "description": "Tactical breakdown of the 2011-12 Manchester City attack. See why Tevez was the key to unlocking defenses.",
+    "hashtags": [
+      "#ManCity",
+      "#Tactics",
+      "#Tevez"
+    ]
+  },
+  "tiktok": {
+    "description": "The Carlos Tevez trap that won the title. #ManCity #Tactics #Football",
+    "hashtags": [
+      "#ManCity",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "How City's 2012 attack dismantled defenses. Tag a defender who needs to see this. #ManCity #Tactics #Tevez",
+    "hashtags": [
+      "#ManCity",
+      "#Tactics",
+      "#Tevez"
+    ]
+  }
+}

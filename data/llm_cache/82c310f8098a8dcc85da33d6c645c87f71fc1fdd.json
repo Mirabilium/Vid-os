@@ -1,0 +1,219 @@
+{
+  "accroches_testees": [
+    "Physics is the only defender that could stop Maradona.",
+    "How did Maradona break English defenders in 1986?",
+    "Diego Maradona made a masterclass look like pure magic.",
+    "The 1986 goal that defied every law of physics.",
+    "Maradona did not just run past the entire team."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Pivot",
+  "accroche": {
+    "petit": "Physics is the",
+    "grand": "only true defender"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75AADB"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Physics is the only defender that could stop Maradona.",
+      "type": "terrain",
+      "titre": "THE 1986 PIVOT",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 20,
+          "nom": "Maradona"
+        },
+        {
+          "id": "eng1",
+          "equipe": "B",
+          "n": 5,
+          "x": 30,
+          "y": 30,
+          "nom": "Defender"
+        },
+        {
+          "id": "eng2",
+          "equipe": "B",
+          "n": 6,
+          "x": 38,
+          "y": 30,
+          "nom": "Defender"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "It was 1986, Mexico, quarter-finals against England.",
+      "type": "terrain",
+      "titre": "THE SETTING",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He stands at twenty-five, the undisputed captain.",
+      "type": "terrain",
+      "titre": "THE CAPTAIN",
+      "focus": "maradona",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Watch his center of gravity drop low.",
+      "type": "terrain",
+      "titre": "BODY POSITION",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            40
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He shifts his weight to bait the tackle.",
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "mouvements": [
+        {
+          "id": "eng1",
+          "a": [
+            32,
+            38
+          ]
+        },
+        {
+          "id": "eng2",
+          "a": [
+            36,
+            38
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "The defenders commit their weight too early.",
+      "type": "terrain",
+      "titre": "THE MISTAKE",
+      "fleches": [
+        {
+          "de": "eng1",
+          "a": "maradona"
+        },
+        {
+          "de": "eng2",
+          "a": "maradona"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "But here is the thing. He pivots instantly.",
+      "type": "terrain",
+      "titre": "THE PIVOT",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            45,
+            45
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "They are stuck in their momentum.",
+      "type": "terrain",
+      "titre": "STUCK",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He is already gone, accelerating away.",
+      "type": "terrain",
+      "titre": "ACCELERATION",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            45,
+            60
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Five tournament goals, five assists.",
+      "type": "texte",
+      "lignes": [
+        "5 GOALS",
+        "5 ASSISTS"
+      ]
+    },
+    {
+      "texte": "Golden Ball winner, World Cup champion.",
+      "type": "texte",
+      "lignes": [
+        "GOLDEN BALL",
+        "WORLD CHAMPION"
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who never passes.",
+      "type": "liste",
+      "items": [
+        "Tag a teammate",
+        "Who never passes"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's 1986 Pivot Breakdown",
+    "description": "How Diego Maradona used biomechanics to dismantle England in 1986. A tactical look at the pivot.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Maradona really beat the defense in 1986. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#Maradona",
+      "#1986",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The physics behind Maradona's 1986 masterpiece. Tag your teammate who needs to learn this pivot.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup1986",
+      "#Soccer"
+    ]
+  }
+}

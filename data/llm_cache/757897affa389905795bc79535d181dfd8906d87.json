@@ -1,0 +1,286 @@
+{
+  "accroches_testees": [
+    "Physics was the only defender against Diego Maradona.",
+    "Did physics stop Maradona in nineteen eighty-six?",
+    "Maradona used gravity to destroy England's defense.",
+    "How did Maradona dribble through the entire defense?",
+    "Physics is the only defender that stopped Maradona."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Physics of Maradona's Century Goal",
+  "accroche": {
+    "petit": "Physics is the",
+    "grand": "only defender"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75AADB"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Physics is the only defender that could stop Maradona.",
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE PIVOT",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "eng1",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "id": "eng2",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 35
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 10,
+          "y": 45
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 58,
+          "y": 45
+        },
+        {
+          "id": "eng3",
+          "equipe": "B",
+          "n": 2,
+          "x": 15,
+          "y": 20
+        },
+        {
+          "id": "eng4",
+          "equipe": "B",
+          "n": 3,
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "eng5",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "eng6",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 15
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            30
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Nineteen eighty-six. Mexico. England faces the legend.",
+      "type": "terrain",
+      "titre": "MEXICO 1986",
+      "fleches": [
+        {
+          "de": "maradona",
+          "a": "eng1",
+          "style": "danger"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Maradona controls the ball. Two defenders close in.",
+      "type": "terrain",
+      "titre": "TRAPPED",
+      "mouvements": [
+        {
+          "id": "eng1",
+          "a": [
+            32,
+            38
+          ]
+        },
+        {
+          "id": "eng2",
+          "a": [
+            36,
+            38
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "They expect a change of direction.",
+      "type": "terrain",
+      "titre": "WEIGHT SHIFT",
+      "fleches": [
+        {
+          "de": "eng1",
+          "a": [
+            28,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "But Diego has a lower center of gravity.",
+      "type": "terrain",
+      "titre": "THE PIVOT",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            38,
+            25
+          ]
+        }
+      ],
+      "focus": "maradona",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He pivots on a dime.",
+      "type": "terrain",
+      "titre": "BALANCE BREAKER",
+      "mouvements": [
+        {
+          "id": "eng1",
+          "a": [
+            25,
+            42
+          ]
+        },
+        {
+          "id": "eng2",
+          "a": [
+            40,
+            42
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Defenders commit their weight too early.",
+      "type": "terrain",
+      "titre": "GRAVITY WINS",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "They are off-balance. He is gone.",
+      "type": "terrain",
+      "titre": "CLEAN BREAK",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Five goals scored. Five assists provided.",
+      "type": "texte",
+      "lignes": [
+        "5 GOALS",
+        "5 ASSISTS"
+      ]
+    },
+    {
+      "texte": "Golden Ball winner. World Cup champion.",
+      "type": "texte",
+      "lignes": [
+        "GOLDEN BALL",
+        "WORLD CHAMPION"
+      ]
+    },
+    {
+      "texte": "Masterclass or just basic physics?",
+      "type": "terrain",
+      "titre": "THE DEBATE",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Send this to someone with terrible balance.",
+      "type": "liste",
+      "items": [
+        "Tag a clumsy teammate",
+        "Physics or skill?"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's Physics Defying Pivot",
+    "description": "How Diego Maradona used body mechanics to dismantle the England defense in 1986. A breakdown of his legendary movement.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup1986",
+      "#FootballPhysics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Maradona used physics to destroy the England defense. Tag your clumsiest teammate. #Maradona #1986 #FootballSkills",
+    "hashtags": [
+      "#Maradona",
+      "#1986",
+      "#FootballSkills"
+    ]
+  },
+  "instagram": {
+    "description": "The physics behind Maradona's greatest goal. Was it pure skill or just perfect mechanics? Send this to a teammate who needs to work on their balance. #Maradona #Mexico86 #FootballAnalysis",
+    "hashtags": [
+      "#Maradona",
+      "#Mexico86",
+      "#FootballAnalysis"
+    ]
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "id": "20261222-153307-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-22T15:33:07+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51096881419",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T18:00:00+01:00",
+  "concept": {
+    "titre": "The 1986 Maradona Pivot",
+    "histoire": "Maradona's famous goal against England wasn't just skill; it was a masterclass in body feints. He used his lower center of gravity to pivot, forcing defenders to commit their weight too early.",
+    "premiere_phrase": "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+    "recherche_wikipedia": [
+      "Argentina vs England (1986 FIFA World Cup)"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "b6e44c00615a"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "The 1986 Maradona Pivot",
+    "faits_verifies": [
+      "The 1986 FIFA World Cup was played in Mexico from May thirty-first to June twenty-ninth, 1986. [A2]",
+      "Colombia was originally chosen to host the competition but withdrew in November 1982 due to economic reasons. [A2]",
+      "Mexico was selected as the new replacement host in May 1983. [A2]",
+      "Argentina won their second World Cup title by defeating West Germany 3-2 in the final. [A1]",
+      "Diego Maradona was captain of Argentina at twenty-five years old during the tournament. [A2]",
+      "Maradona scored his 'Hand of God' goal and another voted the 'Goal of the Century' in the same quarter-final match against England. [A2]",
+      "Maradona scored five goals during the tournament and created another five for his teammates. [A2]",
+      "Diego Maradona was voted Best Player and won the Golden Ball of the tournament. [A1]",
+      "Maradona assisted Jorge Burruchaga's winner against West Germany in the eighty-fourth minute of the final. [A1]",
+      "(anecdote) A severe earthquake struck in September 1985, eight months before the tournament, casting doubt over Mexico's ability to organise the event. [A2]",
+      "(anecdote) The Mexican wave spectator phenomenon was popularised worldwide after featuring during the 1986 World Cup. [A2]"
+    ],
+    "anecdotes": [
+      "A severe earthquake struck in September 1985, eight months before the tournament, casting doubt over Mexico's ability to organise the event. [A2]",
+      "The Mexican wave spectator phenomenon was popularised worldwide after featuring during the 1986 World Cup. [A2]"
+    ],
+    "personnages": [
+      {
+        "nom": "Diego Maradona",
+        "etiquette": "Argentina captain and star playmaker"
+      }
+    ],
+    "citations": [
+      {
+        "texte": "The politics of soccer make me nostalgic for the politics of the Middle East.",
+        "auteur": "Henry Kissinger",
+        "source": "A2"
+      }
+    ],
+    "nuances": "The provided Wikipedia sources confirm that Maradona scored his famous goals against England and won the 1986 World Cup, but they do not detail specific biomechanical descriptions of body feints, lower center of gravity, or pivots.",
+    "archives": [
+      "Diego Maradona 1986 World Cup",
+      "Argentina West Germany 1986 World Cup final",
+      "Estadio Azteca 1986",
+      "Maradona England 1986"
+    ],
+    "sources": [
+      {
+        "titre": "Argentina at the FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/Argentina_at_the_FIFA_World_Cup"
+      },
+      {
+        "titre": "1986 FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+      },
+      {
+        "titre": "Équipe de Tunisie de football",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Tunisie_de_football"
+      }
+    ],
+    "articles_images": [
+      "Argentina_Starting_XI_Argentina_v_Egypt_7_July_2026-118.jpg",
+      "Logo_Fédération_Tunisienne_Football_Étoile.svg"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Physics was the only defender against Diego Maradona.",
+      "Did physics stop Maradona in nineteen eighty-six?",
+      "Maradona used gravity to destroy England's defense.",
+      "How did Maradona dribble through the entire defense?",
+      "Physics is the only defender that stopped Maradona."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Physics of Maradona's Century Goal",
+    "accroche": {
+      "petit": "Physics is the",
+      "grand": "only defender"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Argentina",
+        "couleur": "#75AADB"
+      },
+      "B": {
+        "nom": "England",
+        "couleur": "#FFFFFF"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Physics is the only defender that could stop Maradona.",
+        "type": "terrain",
+        "titre": "THE IMPOSSIBLE PIVOT",
+        "pions": [
+          {
+            "id": "maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 40.0
+          },
+          {
+            "id": "eng1",
+            "equipe": "B",
+            "n": 4,
+            "x": 30.0,
+            "y": 35.0
+          },
+          {
+            "id": "eng2",
+            "equipe": "B",
+            "n": 5,
+            "x": 38.0,
+            "y": 35.0
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 2,
+            "x": 10.0,
+            "y": 45.0
+          },
+          {
+            "id": "a3",
+            "equipe": "A",
+            "n": 3,
+            "x": 58.0,
+            "y": 45.0
+          },
+          {
+            "id": "eng3",
+            "equipe": "B",
+            "n": 2,
+            "x": 15.0,
+            "y": 20.0
+          },
+          {
+            "id": "eng4",
+            "equipe": "B",
+            "n": 3,
+            "x": 50.0,
+            "y": 20.0
+          },
+          {
+            "id": "eng5",
+            "equipe": "B",
+            "n": 6,
+            "x": 25.0,
+            "y": 15.0
+          },
+          {
+            "id": "eng6",
+            "equipe": "B",
+            "n": 7,
+            "x": 40.0,
+            "y": 15.0
+          },
+          {
+            "id": "gkA",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "gkB",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34.0,
+              30.0
+            ]
+          }
+        ],
+        "ballon": "maradona",
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Nineteen eighty-six. Mexico. England faces the legend.",
+        "type": "terrain",
+        "titre": "MEXICO 1986",
+        "fleches": [
+          {
+            "de": "maradona",
+            "a": "eng1",
+            "style": "danger"
+          }
+        ],
+        "ballon": "maradona",
+        "pions": [],
+        "mouvements": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Maradona controls the ball. Two defenders close in.",
+        "type": "terrain",
+        "titre": "TRAPPED",
+        "mouvements": [
+          {
+            "id": "eng1",
+            "a": [
+              32.0,
+              38.0
+            ]
+          },
+          {
+            "id": "eng2",
+            "a": [
+              36.0,
+              38.0
+            ]
+          }
+        ],
+        "ballon": "maradona",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "They expect a change of direction.",
+        "type": "terrain",
+        "titre": "WEIGHT SHIFT",
+        "fleches": [
+          {
+            "de": "eng1",
+            "a": [
+              28,
+              40
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": "maradona",
+        "pions": [],
+        "mouvements": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "But Diego has a lower center of gravity.",
+        "type": "terrain",
+        "titre": "THE PIVOT",
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              38.0,
+              25.0
+            ]
+          }
+        ],
+        "focus": "maradona",
+        "ballon": "maradona",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "He pivots on a dime.",
+        "type": "terrain",
+        "titre": "BALANCE BREAKER",
+        "mouvements": [
+          {
+            "id": "eng1",
+            "a": [
+              25.0,
+              42.0
+            ]
+          },
+          {
+            "id": "eng2",
+            "a": [
+              40.0,
+              42.0
+            ]
+          }
+        ],
+        "ballon": "maradona",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Defenders commit their weight too early.",
+        "type": "terrain",
+        "titre": "GRAVITY WINS",
+        "ballon": "maradona",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "They are off-balance. He is gone.",
+        "type": "terrain",
+        "titre": "CLEAN BREAK",
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34.0,
+              15.0
+            ]
+          }
+        ],
+        "ballon": "maradona",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Five goals scored. Five assists provided.",
+        "type": "texte",
+        "lignes": [
+          "5 GOALS",
+          "5 ASSISTS"
+        ]
+      },
+      {
+        "texte": "Golden Ball winner. World Cup champion.",
+        "type": "texte",
+        "lignes": [
+          "GOLDEN BALL",
+          "WORLD CHAMPION"
+        ]
+      },
+      {
+        "texte": "Masterclass or just basic physics?",
+        "type": "terrain",
+        "titre": "THE DEBATE",
+        "ballon": "maradona",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Send this to someone with terrible balance.",
+        "type": "liste",
+        "items": [
+          "Tag a clumsy teammate",
+          "Physics or skill?"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "Maradona's Physics Defying Pivot",
+      "description": "How Diego Maradona used body mechanics to dismantle the England defense in 1986. A breakdown of his legendary movement.",
+      "hashtags": [
+        "#Maradona",
+        "#WorldCup1986",
+        "#FootballPhysics"
+      ]
+    },
+    "tiktok": {
+      "description": "How Maradona used physics to destroy the England defense. Tag your clumsiest teammate. #Maradona #1986 #FootballSkills",
+      "hashtags": [
+        "#Maradona",
+        "#1986",
+        "#FootballSkills"
+      ]
+    },
+    "instagram": {
+      "description": "The physics behind Maradona's greatest goal. Was it pure skill or just perfect mechanics? Send this to a teammate who needs to work on their balance. #Maradona #Mexico86 #FootballAnalysis",
+      "hashtags": [
+        "#Maradona",
+        "#Mexico86",
+        "#FootballAnalysis"
+      ]
+    },
+    "narration": "Physics is the only defender that could stop Maradona. Nineteen eighty-six. Mexico. England faces the legend. Maradona controls the ball. Two defenders close in. They expect a change of direction. But Diego has a lower center of gravity. He pivots on a dime. Defenders commit their weight too early. They are off-balance. He is gone. Five goals scored. Five assists provided. Golden Ball winner. World Cup champion. Masterclass or just basic physics? Send this to someone with terrible balance.",
+    "look": "tableau"
+  },
+  "refus": "85/100 au mieux, non prouvé : ['Physics is the only defender that could stop Maradona.', 'He pivots on a dime.', 'Defenders commit their weight too early.']"
+}

@@ -1,0 +1,415 @@
+{
+  "accroches_testees": [
+    "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+    "Could physics stop Diego Maradona in 1986?",
+    "Diego Maradona beat five defenders using pure physics.",
+    "How did Diego Maradona freeze every defender in 1986?",
+    "One pivot let Diego Maradona destroy the entire English defense."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Pivot",
+  "accroche": {
+    "petit": "Physics could not",
+    "grand": "STOP MARADONA"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Physics is the only defender that could have stopped Diego Maradona in 1986.",
+      "type": "terrain",
+      "titre": "THE 1986 PIVOT",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 80
+        },
+        {
+          "id": "d3",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 80
+        },
+        {
+          "id": "d4",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "m1",
+          "equipe": "A",
+          "n": 5,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "m2",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 55
+        },
+        {
+          "id": "m3",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 60
+        },
+        {
+          "id": "f1",
+          "equipe": "A",
+          "n": 9,
+          "x": 25,
+          "y": 40
+        },
+        {
+          "id": "mara",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 45,
+          "nom": "Maradona"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 25
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 5,
+          "x": 30,
+          "y": 22
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 6,
+          "x": 38,
+          "y": 22
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 3,
+          "x": 48,
+          "y": 25
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            34,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "e2",
+          "a": "mara",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 25,
+          "y": 30,
+          "w": 18,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "PIVOT ZONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Low center of gravity",
+          "sur": "mara"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara",
+      "stats": [
+        {
+          "label": "Age",
+          "valeur": "25",
+          "unite": "yrs"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "At twenty-five years old, the Argentina captain received the ball deep in his own half.",
+      "type": "terrain",
+      "titre": "RECEIVING DEEP",
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            34,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            70
+          ],
+          "a": "mara",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara"
+    },
+    {
+      "texte": "Two defenders rushed in to crush his space instantly.",
+      "type": "terrain",
+      "titre": "THE TRAP",
+      "mouvements": [
+        {
+          "id": "e2",
+          "a": [
+            30,
+            48
+          ]
+        },
+        {
+          "id": "e3",
+          "a": [
+            38,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "e2",
+          "a": "mara",
+          "style": "adverse"
+        },
+        {
+          "de": "e3",
+          "a": "mara",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "e2",
+      "effet": "impact"
+    },
+    {
+      "texte": "Instead of sprinting, he dropped his center of gravity.",
+      "type": "terrain",
+      "titre": "BODY FEINT",
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            32,
+            44
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 28,
+          "y": 40,
+          "w": 12,
+          "h": 10,
+          "couleur": "vert",
+          "label": "PIVOT"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara"
+    },
+    {
+      "texte": "Defenders committed their weight forward too early.",
+      "type": "terrain",
+      "titre": "WEIGHT COMMITTED",
+      "mouvements": [
+        {
+          "id": "e2",
+          "a": [
+            31,
+            46
+          ]
+        },
+        {
+          "id": "e3",
+          "a": [
+            37,
+            46
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "e2",
+          "a": [
+            31,
+            46
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "e3"
+    },
+    {
+      "texte": "A sharp pivot left both opponents lunging at empty air.",
+      "type": "terrain",
+      "titre": "CLEAN TURN",
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            34,
+            35
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            28,
+            50
+          ]
+        },
+        {
+          "id": "e3",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara"
+    },
+    {
+      "texte": "He scored five goals during the tournament and created five more.",
+      "type": "terrain",
+      "titre": "TOURNAMENT STATS",
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "stats": [
+        {
+          "label": "Goals",
+          "valeur": "5",
+          "unite": "goals"
+        },
+        {
+          "label": "Assists",
+          "valeur": "5",
+          "unite": "assists"
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara"
+    },
+    {
+      "texte": "Named best player, he won the Golden Ball in Mexico.",
+      "type": "terrain",
+      "titre": "GOLDEN BALL",
+      "mouvements": [
+        {
+          "id": "mara",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "ballon": "mara",
+      "focus": "mara",
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the friend who still thinks pace beats physics.",
+      "type": "liste",
+      "items": [
+        "Low center of gravity",
+        "Force early commitment",
+        "Pivot and accelerate"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Pivot",
+    "description": "How Diego Maradona used body feints and physics to beat defenders in 1986. Send this to your teammate.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#FootballPhysics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Maradona's pivot broke physics in 1986. Tag your teammate who needs this move.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The physics behind Maradona's 1986 masterclass. Send this to the friend who needs better body feints.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Argentina",
+      "#Football"
+    ]
+  }
+}

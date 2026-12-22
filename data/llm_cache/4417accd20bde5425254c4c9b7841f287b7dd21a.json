@@ -1,0 +1,234 @@
+{
+  "accroches_testees": [
+    "Why did every defender ignore Carlos Tevez?",
+    "Why did Tevez make defenses collapse on purpose?",
+    "The simple trick that destroyed Premier League defenses.",
+    "How Tevez created space by leaving his post.",
+    "Why defenders feared the empty space Tevez created."
+  ],
+  "type_accroche": "question",
+  "titre": "The Carlos Tevez Trap",
+  "accroche": {
+    "petit": "Why did defenders",
+    "grand": "leave their post?"
+  },
+  "plans": [
+    {
+      "texte": "Why did every defender leave their post the moment Carlos Tevez dropped deep?",
+      "type": "terrain",
+      "titre": "THE TEVEZ TRAP",
+      "pions": [
+        {
+          "id": "tevez",
+          "nom": "Tevez",
+          "poste": "Forward",
+          "equipe": "A",
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "aguero",
+          "nom": "Agüero",
+          "poste": "Striker",
+          "equipe": "A",
+          "x": 34,
+          "y": 85
+        },
+        {
+          "id": "silva",
+          "nom": "Silva",
+          "poste": "Midfielder",
+          "equipe": "A",
+          "x": 15,
+          "y": 75
+        },
+        {
+          "id": "cb",
+          "nom": "CB",
+          "poste": "Defender",
+          "equipe": "B",
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "gk_a",
+          "nom": "GK",
+          "poste": "GK",
+          "equipe": "A",
+          "x": 34,
+          "y": 100
+        },
+        {
+          "id": "gk_b",
+          "nom": "GK",
+          "poste": "GK",
+          "equipe": "B",
+          "x": 34,
+          "y": 0
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "City needed a way to break the tightest blocks.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "tevez",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Tevez drops into the midfield, dragging the defender with him.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cb",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb",
+          "a": "tevez",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "The defender faces a brutal dilemma: stay or follow.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 20,
+          "y": 40,
+          "w": 28,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "THE VOID"
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Following Tevez leaves a massive hole behind the line.",
+      "type": "terrain",
+      "focus": "tevez",
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Silva and Agüero watch the space open up.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "aguero",
+          "a": [
+            34,
+            45
+          ]
+        },
+        {
+          "id": "silva",
+          "a": [
+            20,
+            45
+          ]
+        }
+      ],
+      "ballon": "tevez"
+    },
+    {
+      "texte": "Tevez uses his vision to deliver the perfect pass.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "tevez",
+          "a": [
+            34,
+            45
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "aguero"
+    },
+    {
+      "texte": "The striker exploits the void for a clear shot.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "aguero",
+          "a": [
+            34,
+            20
+          ]
+        }
+      ],
+      "ballon": "aguero"
+    },
+    {
+      "texte": "This movement defined City's attacking fluidity.",
+      "type": "terrain",
+      "ballon": "aguero"
+    },
+    {
+      "texte": "Defenses learned to hold the line, but it was already too late.",
+      "type": "terrain",
+      "ballon": "aguero"
+    },
+    {
+      "texte": "Send this to the teammate who never tracks back.",
+      "type": "liste",
+      "items": [
+        "Drop deep.",
+        "Drag markers.",
+        "Exploit space."
+      ]
+    }
+  ],
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CABDD"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4B0082"
+    }
+  },
+  "youtube": {
+    "titre": "How Tevez broke Premier League defenses",
+    "description": "Tactical analysis of the 2011-12 Manchester City movement. See how Carlos Tevez manipulated defenders to create space for his teammates.",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "The trap that defined the 2012 title race. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#ManCity",
+      "#FootballTactics",
+      "#Tevez"
+    ]
+  },
+  "instagram": {
+    "description": "The trap that defined the 2012 title race. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#ManCity",
+      "#FootballTactics",
+      "#Tevez"
+    ]
+  }
+}

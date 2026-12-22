@@ -1,0 +1,244 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play the exact same ninety minutes.",
+    "Why does one striker run thirty miles while the statue waits for room service?",
+    "Carlos Tevez sprints every lost cause into gold while statues wait for room service.",
+    "Most strikers wait for the perfect pass while Carlos Tevez invents one.",
+    "Carlos Tevez chases every ghost ball while the standing statue waits for room service."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Carlos Tevez vs The Standing Statue",
+  "accroche": {
+    "petit": "Two strikers",
+    "grand": "ONE BALL"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same ninety minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.35,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": "0"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Carlos Tevez chases every lost cause into panic.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.5,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The statue waits for clean service like royalty at a banquet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.65,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.1,
+          "a": 0.1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch the worker build a fortress of pure possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "pousse",
+          "puis": "celebre",
+          "vers": 0.75,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0.1,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the waiter slowly fades into gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.75,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.75,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.1,
+          "a": 0.1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one are you on Sunday morning?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "celebre",
+          "vers": 0.4,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.6,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.6,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Carlos Tevez vs The Standing Statue",
+    "description": "Two strikers, two completely different realities on the pitch. Which one is your teammate?",
+    "hashtags": [
+      "#carlostevez",
+      "#mancity",
+      "#footballtactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the teammate who runs like Tevez, or stands like a statue.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Build the fortress or fade into gray. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#carlostevez",
+      "#mancity",
+      "#football"
+    ]
+  }
+}
