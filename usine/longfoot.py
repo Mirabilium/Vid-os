@@ -18,11 +18,15 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import random
 import re
+import signal
 import subprocess
+import time
 import unicodedata
 import uuid
+from multiprocessing import get_context
 from pathlib import Path
 
 import numpy as np
@@ -370,13 +374,81 @@ def _rendre(job: dict) -> str:
            "noise=alls=2:allf=t,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(L.get("crf", 19)), "-r", str(FPS), job["out"]]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
-        for fr in studio.render_frames(job["plan"], job["duree"], W, H, fps, foot.PAGE, job.get("args")):
+        for i, fr in enumerate(studio.render_frames(job["plan"], job["duree"], W, H, fps, foot.PAGE, job.get("args"))):
             pr.stdin.write(fr)
+            if i % 15 == 0:
+                Path(job["out"] + ".pouls").touch()            # signe de vie lu par _rendre_tout
     finally:
         pr.stdin.close()
         if pr.wait() != 0:
             raise RuntimeError("ffmpeg (chapitre)")
     return job["out"]
+
+
+def _tuer(pid: int) -> None:
+    """Tue un rendu et toute sa descendance (Chrome est dans son propre groupe : on suit les parents)."""
+    enfants: dict[int, list[int]] = {}
+    for l in subprocess.run(["ps", "-eo", "pid=,ppid="], capture_output=True, text=True).stdout.splitlines():
+        a, b = map(int, l.split())
+        enfants.setdefault(b, []).append(a)
+    pile, tous = [pid], []
+    while pile:
+        x = pile.pop()
+        tous.append(x)
+        pile += enfants.get(x, [])
+    for x in tous:
+        try:
+            os.kill(x, signal.SIGKILL)
+        except OSError:
+            pass
+
+
+def _complet(job: dict) -> bool:
+    """Le chapitre existe et dure ce qu'il doit durer."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", job["out"]],
+                           capture_output=True, text=True, timeout=60)
+        return abs(float(r.stdout.strip()) - job["duree"]) < 0.25
+    except Exception:
+        return False
+
+
+def _rendre_tout(jobs: list[dict], nproc: int) -> list[str]:
+    """Un processus par chapitre, surveillé : figé ou mort, il est tué et relancé (un Pool attendrait sans fin)."""
+    ctx, gel, essais_max = get_context("spawn"), float(L.get("gel_s", 90)), int(L.get("rendu_essais", 4))
+    file, actifs, essais = list(range(len(jobs))), {}, dict.fromkeys(range(len(jobs)), 0)
+    while file or actifs:
+        while file and len(actifs) < nproc:
+            k = file.pop(0)
+            essais[k] += 1
+            pouls = Path(jobs[k]["out"] + ".pouls")
+            pouls.touch()
+            pr = ctx.Process(target=_rendre, args=(jobs[k],))
+            pr.start()
+            actifs[k] = (pr, pouls)
+        time.sleep(1)
+        for k, (pr, pouls) in list(actifs.items()):
+            fige = pr.is_alive() and time.time() - pouls.stat().st_mtime > gel
+            if pr.is_alive() and not fige:
+                continue
+            if fige:
+                etat = subprocess.run("free -m; df -h /tmp . | tail -2; uptime; ps -eo pid,ppid,stat,rss,etimes,comm --sort=-rss | head -14; "
+                                      "sudo -n dmesg 2>/dev/null | tail -8", shell=True, capture_output=True, text=True).stdout
+                log.warning("Chapitre %d figé depuis %d s : relancé. État de la machine :\n%s", k, gel, etat)
+                _tuer(pr.pid)
+            pr.join(20)
+            del actifs[k]
+            pouls.unlink(missing_ok=True)
+            if not fige and pr.exitcode == 0 and _complet(jobs[k]):
+                log.info("Chapitre %d rendu (%d/%d)", k, len(jobs) - len(file) - len(actifs), len(jobs))
+                continue
+            if essais[k] >= essais_max:
+                for q, _ in actifs.values():
+                    _tuer(q.pid)
+                raise RuntimeError(f"rendu du chapitre {k} impossible après {essais_max} essais")
+            log.warning("Chapitre %d à refaire (essai %d, code %s)", k, essais[k], pr.exitcode)
+            file.append(k)
+    return [j["out"] for j in jobs]
 
 
 def miniature(P: dict, chs: list[dict], seed: int, out: Path) -> Path:
@@ -404,7 +476,6 @@ def miniature(P: dict, chs: list[dict], seed: int, out: Path) -> Path:
 
 
 def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
-    from multiprocessing import get_context
     from .long import _chunks_text, _fmt_ts, _pcm, _write, write_srt
     from .music import for_theme
     from .voice import align, narrate
@@ -446,8 +517,7 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
     log.info("Rendu long : %d images/s dessinées, %.3f s par image", fps, vit)
     for j in jobs:
         j.update(args=args, fps=fps)
-    with get_context("spawn").Pool(nproc) as pool:
-        parts = pool.map(_rendre, jobs, chunksize=1)
+    parts = _rendre_tout(jobs, nproc)
     run.step("son")
     piste, bruit, cues = (np.zeros(int(total * SR) + SR, np.int32), np.zeros(int(total * SR) + SR, np.float32), [])
     for i, g in enumerate(segs):
