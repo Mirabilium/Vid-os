@@ -1,0 +1,279 @@
+{
+  "id": "20261222-083949-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-22T08:39:49+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 4,
+  "gh_run_id": "51012838486",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T14:00:00+01:00",
+  "concept": {
+    "titre": "Hansi Flick's Suicidal High Line at Barcelona",
+    "histoire": "Hansi Flick's 2025/26 Barcelona side held an absurdly high defensive line right up to the halfway line. By instructing Jules Koundé and Iñigo Martínez to step up precisely when the passer drops his head, they caught opponents offside over six times per game.",
+    "premiere_phrase": "How Barcelona made the highest offside line in football actually work in 2025/26.",
+    "recherche_wikipedia": [
+      "2025–26 FC Barcelona season",
+      "Hansi Flick",
+      "Jules Koundé"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 9,
+    "fingerprint": "ee17783ddc76"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Hansi Flick managed Barcelona during the 2025-26 season. [A1]",
+      "Barcelona deployed an aggressive offside trap and a high defensive line under Flick. [A3]",
+      "Real Madrid were caught offside twelve times against Barcelona using this high defensive line. [A3]",
+      "Flick signed as the manager of Barcelona until June 30, 2026. [A3]",
+      "Lamine Yamal played as a right winger for Barcelona during this period. [A2]",
+      "Barcelona won La Liga during the 2024-25 season and secured consecutive success. [A1]"
+    ],
+    "mecanisme": [
+      "The defensive line maintains an extremely high position close to the halfway line.",
+      "The central defenders step up in complete synchronization as soon as the opposing passer drops their head.",
+      "The backline moves forward aggressively to catch advancing opposition forwards in an offside trap.",
+      "The midfield unit applies immediate pressure on the ball carrier to limit passing angles.",
+      "Opposing attackers are repeatedly flagged offside, disrupting their rhythm and breaking up build-up play."
+    ],
+    "composition": [
+      {
+        "nom": "Joan Garcia",
+        "poste": "Goalkeeper",
+        "numero": null
+      },
+      {
+        "nom": "Jules Koundé",
+        "poste": "Defender",
+        "numero": null
+      },
+      {
+        "nom": "Iñigo Martínez",
+        "poste": "Defender",
+        "numero": null
+      },
+      {
+        "nom": "Ronald Araújo",
+        "poste": "Defender",
+        "numero": null
+      },
+      {
+        "nom": "Pedri",
+        "poste": "Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Dani Olmo",
+        "poste": "Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Lamine Yamal",
+        "poste": "Forward",
+        "numero": null
+      },
+      {
+        "nom": "Raphinha",
+        "poste": "Forward",
+        "numero": null
+      },
+      {
+        "nom": "Robert Lewandowski",
+        "poste": "Forward",
+        "numero": null
+      },
+      {
+        "nom": "Ferran Torres",
+        "poste": "Forward",
+        "numero": null
+      },
+      {
+        "nom": "Marcus Rashford",
+        "poste": "Forward",
+        "numero": null
+      }
+    ],
+    "nuances": "While the high defensive line and offside trap generate high turnover rates and catch opponents offside frequently, this high-risk tactical approach also leaves the team vulnerable to quick, direct counter-attacks when timing is missed.",
+    "sources": [
+      {
+        "titre": "2025–26 FC Barcelona season",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Barcelona_season"
+      },
+      {
+        "titre": "Lamine Yamal",
+        "url": "https://fr.wikipedia.org/wiki/Lamine_Yamal"
+      },
+      {
+        "titre": "Hansi Flick",
+        "url": "https://en.wikipedia.org/wiki/Hansi_Flick"
+      },
+      {
+        "titre": "Hansi Flick",
+        "url": "https://fr.wikipedia.org/wiki/Hansi_Flick"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "How Barcelona made the highest offside line in football actually work in 2025/26.",
+      "Can an absurdly high defensive line stop every attack?",
+      "Why did opponents keep falling into Barcelona's offside trap?",
+      "The suicidal high line that caught twelve offsides in one game.",
+      "How Barcelona mastered the highest offside line in football."
+    ],
+    "type_accroche": "chiffre",
+    "titre": "Barcelona's Suicidal High Line",
+    "accroche": {
+      "petit": "The highest offside line",
+      "grand": "SUICIDAL HIGH LINE"
+    },
+    "plans": [
+      {
+        "texte": "How Barcelona made the highest offside line in football actually work in 2025/26.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "ko",
+            "nom": "Jules Koundé",
+            "equipe": "A",
+            "n": 2,
+            "x": 20,
+            "y": 52
+          },
+          {
+            "id": "im",
+            "nom": "Iñigo Martínez",
+            "equipe": "A",
+            "n": 4,
+            "x": 48,
+            "y": 52
+          },
+          {
+            "id": "pe",
+            "nom": "Pedri",
+            "equipe": "A",
+            "n": 8,
+            "x": 34,
+            "y": 65
+          },
+          {
+            "id": "do",
+            "nom": "Dani Olmo",
+            "nom_court": "Olmo",
+            "equipe": "A",
+            "n": 10,
+            "x": 50,
+            "y": 40
+          },
+          {
+            "id": "ly",
+            "nom": "Lamine Yamal",
+            "nom_court": "Yamal",
+            "equipe": "A",
+            "n": 19,
+            "x": 60,
+            "y": 30
+          },
+          {
+            "id": "ra",
+            "nom": "Raphinha",
+            "nom_court": "Raphinha",
+            "equipe": "A",
+            "n": 11,
+            "x": 10,
+            "y": 30
+          },
+          {
+            "id": "le",
+            "nom": "Robert Lewandowski",
+            "nom_court": "Lewandowski",
+            "equipe": "A",
+            "n": 9,
+            "x": 34,
+            "y": 20
+          },
+          {
+            "id": "gb",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 6
+          },
+          {
+            "id": "b2",
+            "equipe": "B",
+            "n": 5,
+            "x": 30,
+            "y": 45
+          },
+          {
+            "id": "b3",
+            "equipe": "B",
+            "n": 7,
+            "x": 40,
+            "y": 45
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": [
+          {
+            "texte": "High line",
+            "sur": "ko"
+          }
+        ],
+        "ballon": "le",
+        "ligne_hj": true,
+        "focus": "ko",
+        "titre": "HIGH DEFENSIVE LINE",
+        "stats": []
+      }
+    ],
+    "youtube": {
+      "titre": "Barcelona's Suicidal High Line",
+      "description": "How Barcelona executed the highest offside line in football during 2025/26. Send this to your coach.",
+      "hashtags": [
+        "#Barcelona",
+        "#Flick",
+        "#Tactics",
+        "#Football"
+      ]
+    },
+    "tiktok": {
+      "description": "How Barcelona mastered the highest offside line in football. Share with a teammate.",
+      "hashtags": [
+        "#Barcelona",
+        "#Flick",
+        "#Tactics",
+        "#Football"
+      ]
+    },
+    "instagram": {
+      "description": "How Barcelona mastered the highest offside line in football during 2025/26. Send this to your teammate.",
+      "hashtags": [
+        "#Barcelona",
+        "#Flick",
+        "#Tactics",
+        "#Football"
+      ]
+    },
+    "narration": "How Barcelona made the highest offside line in football actually work in 2025/26.",
+    "look": "tableau"
+  },
+  "refus": "55/100 au mieux"
+}

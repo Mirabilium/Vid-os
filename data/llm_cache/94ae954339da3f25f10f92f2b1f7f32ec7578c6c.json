@@ -1,0 +1,285 @@
+{
+  "accroches_testees": [
+    "How Barcelona made the highest offside line in football actually work in 2025/26.",
+    "Why does Barcelona hold their defensive line right on the halfway line?",
+    "How did Jules Koundé master the deadliest offside trap in Europe?",
+    "Real Madrid got caught offside twelve times by this exact high line.",
+    "Why is beating Barcelona's suicidal high line almost impossible?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Hansi Flick's High Defensive Line at Barcelona",
+  "accroche": {
+    "petit": "The highest offside line",
+    "grand": "In modern football"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE HALFWAY TRAP",
+      "ballon": [
+        34,
+        52
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "kounde",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 50,
+          "nom": "Koundé"
+        },
+        {
+          "id": "martinez",
+          "equipe": "A",
+          "n": 5,
+          "x": 48,
+          "y": 50,
+          "nom": "Martínez"
+        },
+        {
+          "id": "araujo",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 50,
+          "nom": "Araújo"
+        },
+        {
+          "id": "pedri",
+          "equipe": "A",
+          "n": 8,
+          "x": 30,
+          "y": 65,
+          "nom": "Pedri"
+        },
+        {
+          "id": "olmo",
+          "equipe": "A",
+          "n": 10,
+          "x": 38,
+          "y": 65,
+          "nom": "Olmo"
+        },
+        {
+          "id": "yamal",
+          "equipe": "A",
+          "n": 19,
+          "x": 60,
+          "y": 70,
+          "nom": "Yamal"
+        },
+        {
+          "id": "raphinha",
+          "equipe": "A",
+          "n": 11,
+          "x": 10,
+          "y": 70,
+          "nom": "Raphinha"
+        },
+        {
+          "id": "lewandowski",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 80,
+          "nom": "Lewandowski"
+        },
+        {
+          "id": "opp_gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "opp_def1",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 35
+        },
+        {
+          "id": "opp_def2",
+          "equipe": "B",
+          "n": 4,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "opp_mid1",
+          "equipe": "B",
+          "n": 6,
+          "x": 30,
+          "y": 45
+        },
+        {
+          "id": "opp_att1",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 48
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "How Barcelona made the highest offside line in football actually work."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE HALFWAY TRAP",
+      "ballon": "opp_mid1",
+      "mouvements": [
+        {
+          "id": "kounde",
+          "a": [
+            20,
+            48
+          ]
+        },
+        {
+          "id": "martinez",
+          "a": [
+            48,
+            48
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "The defensive line maintains an extremely high position close to the halfway line."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "ballon": "opp_mid1",
+      "mouvements": [
+        {
+          "id": "kounde",
+          "a": [
+            20,
+            46
+          ]
+        },
+        {
+          "id": "martinez",
+          "a": [
+            48,
+            46
+          ]
+        },
+        {
+          "id": "araujo",
+          "a": [
+            34,
+            46
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "The central defenders step up in complete synchronization as soon as the opposing passer drops their head."
+    },
+    {
+      "type": "terrain",
+      "titre": "STEPPING UP",
+      "ballon": "opp_mid1",
+      "mouvements": [
+        {
+          "id": "kounde",
+          "a": [
+            20,
+            44
+          ]
+        },
+        {
+          "id": "martinez",
+          "a": [
+            48,
+            44
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "The backline moves forward aggressively to catch advancing opposition forwards in an offside trap."
+    },
+    {
+      "type": "terrain",
+      "titre": "MIDFIELD PRESSURE",
+      "ballon": "opp_mid1",
+      "mouvements": [
+        {
+          "id": "pedri",
+          "a": [
+            30,
+            48
+          ]
+        },
+        {
+          "id": "olmo",
+          "a": [
+            38,
+            48
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "The midfield unit applies immediate pressure on the ball carrier to limit passing angles."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE OFFSIDE",
+      "ballon": "opp_mid1",
+      "mouvements": [
+        {
+          "id": "opp_att1",
+          "a": [
+            34,
+            43
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "texte": "Opposing attackers are repeatedly flagged offside, disrupting their rhythm and breaking up build-up play."
+    }
+  ],
+  "youtube": {
+    "titre": "Why Barcelona's Offside Trap Works",
+    "description": "An analytical look at how Hansi Flick organizes Barcelona's high defensive line.",
+    "hashtags": [
+      "#Barcelona",
+      "#HansiFlick",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Hansi Flick masters the high offside line at Barcelona. Send this to a teammate who always plays opponents onside.",
+    "hashtags": [
+      "#Barcelona",
+      "#Flick",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "The exact tactical mechanism behind Barcelona's aggressive offside trap under Hansi Flick. Send this to your football-obsessed friend.",
+    "hashtags": [
+      "#Barcelona",
+      "#HansiFlick",
+      "#Tactics"
+    ]
+  }
+}
