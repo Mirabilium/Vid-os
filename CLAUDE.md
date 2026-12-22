@@ -48,4 +48,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-22 · REMISE · **The Carlos Tevez Grind vs The Waiting Star** : Two players on the pitch: one runs until his lungs burn like Carlos Tevez at Manchester City, the other waits for the perfect tactical system. Watch the worker build a brick wall of success while the waiter slowly turns to dust. (youtube, instagram)
 - 2026-12-22 · ANALYSE · **The Ghost Nine: how Luis Enrique's PSG won back-to-back Champions Leagues** : Dembélé leaves the striker position, nobody can mark him; Arsenal stop it by guarding spaces, and Luis Enrique wins by swapping the jobs. (youtube_long)
 - 2026-12-22 · PROMO · **You're the centre-back. Dembélé walks away. What do you do?** : Bande-annonce de https://www.youtube.com/watch?v=Q0cFwWs2oOE (youtube, tiktok, instagram)
+- 2026-12-22 · FICTION · **The Last Dance of the Street King** : Carlos Tevez steps onto the pitch for one final match, running until his lungs burn like he is still playing on the dirt pitches of Apache. Every sprint tells a story of a boy who never forgot where he came from. (youtube, instagram)
 <!-- videos-postees:fin -->
