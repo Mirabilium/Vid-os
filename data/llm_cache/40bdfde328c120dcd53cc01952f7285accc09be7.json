@@ -1,0 +1,176 @@
+{
+  "accroches_testees": [
+    "Physics was the only defender for 1986 Maradona.",
+    "Did physics stop Diego Maradona in 1986?",
+    "Maradona beat England with just his center gravity.",
+    "How Maradona turned defenders into statues in 1986.",
+    "Maradona’s secret was not speed, it was physics."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Physics of Maradona's 1986 Pivot",
+  "accroche": {
+    "petit": "Physics was the",
+    "grand": "only defender"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Physics was the only defender for Maradona in 1986.",
+      "type": "terrain",
+      "titre": "THE 1986 PIVOT",
+      "pions": [
+        {
+          "id": "m10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 50,
+          "nom": "Maradona"
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 55,
+          "nom": "Butcher"
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 6,
+          "x": 38,
+          "y": 55,
+          "nom": "Fenwick"
+        }
+      ],
+      "focus": "m10",
+      "ballon": "m10"
+    },
+    {
+      "texte": "Instead of sprinting, he dropped his center of gravity.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "m10",
+          "a": [
+            34,
+            48
+          ]
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Low stance",
+          "sur": "m10"
+        }
+      ]
+    },
+    {
+      "texte": "Defenders committed their weight forward way too early.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            32,
+            45
+          ]
+        },
+        {
+          "id": "d2",
+          "a": [
+            36,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d1",
+          "a": "m10",
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "texte": "A sharp pivot left both opponents lunging at air.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "m10",
+          "a": [
+            34,
+            40
+          ]
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "He created five goals during that legendary World Cup.",
+      "type": "texte",
+      "lignes": [
+        "5 ASSISTS",
+        "WORLD CUP 1986"
+      ]
+    },
+    {
+      "texte": "It was pure genius, not just raw speed.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "m10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "focus": "m10"
+    },
+    {
+      "texte": "Send this to the friend who always bites on feints.",
+      "type": "liste",
+      "items": [
+        "Stay balanced.",
+        "Read the hips.",
+        "Don't bite."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Maradona Used Physics to Dominate 1986",
+    "description": "Diego Maradona's 1986 World Cup performance was a masterclass in balance. See how he used biomechanics to dismantle England's defense.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup1986",
+      "#FootballAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Maradona vs Physics. Who would you bet on? Send this to your teammate who always falls for the body feint.",
+    "hashtags": [
+      "#Maradona",
+      "#FootballSkills",
+      "#1986WorldCup"
+    ]
+  },
+  "instagram": {
+    "description": "Physics was the only defender for Maradona in 1986. Tag the teammate who always bites on the pivot.",
+    "hashtags": [
+      "#Maradona",
+      "#SoccerTactics",
+      "#WorldCupHistory"
+    ]
+  }
+}

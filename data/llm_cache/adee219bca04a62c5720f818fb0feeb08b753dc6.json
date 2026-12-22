@@ -1,0 +1,298 @@
+{
+  "accroches_testees": [
+    "Why was it impossible to pass through City in 2010?",
+    "How did Tevez turn City into a defensive nightmare?",
+    "The secret behind Mancini's 2011 defensive trap.",
+    "Why did opponents constantly panic against City in 2010?",
+    "How Carlos Tevez forced opponents into direct errors."
+  ],
+  "type_accroche": "question",
+  "titre": "Carlos Tevez's Defensive Trap at Manchester City",
+  "accroche": {
+    "petit": "Why was passing",
+    "grand": "impossible against City?"
+  },
+  "plans": [
+    {
+      "texte": "Why was it impossible to play through City's midfield in 2010?",
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE PASS",
+      "pions": [
+        {
+          "nom": "Tevez",
+          "poste": "Forward",
+          "numero": 32,
+          "x": 34,
+          "y": 75
+        },
+        {
+          "nom": "Silva",
+          "poste": "Midfielder",
+          "numero": 21,
+          "x": 20,
+          "y": 50
+        },
+        {
+          "nom": "Toure",
+          "poste": "Midfielder",
+          "numero": 42,
+          "x": 48,
+          "y": 50
+        },
+        {
+          "nom": "Kompany",
+          "poste": "Centre-Back",
+          "numero": 4,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "nom": "GK1",
+          "poste": "GK",
+          "numero": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "nom": "Opp1",
+          "poste": "CB",
+          "numero": 5,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "nom": "Opp2",
+          "poste": "CB",
+          "numero": 6,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "nom": "Pivot",
+          "poste": "CDM",
+          "numero": 8,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "nom": "Mid1",
+          "poste": "CM",
+          "numero": 10,
+          "x": 20,
+          "y": 60
+        },
+        {
+          "nom": "Mid2",
+          "poste": "CM",
+          "numero": 11,
+          "x": 48,
+          "y": 60
+        }
+      ],
+      "ballon": [
+        34,
+        80
+      ]
+    },
+    {
+      "texte": "The opponent tried to build from the back.",
+      "type": "terrain",
+      "titre": "THE BUILD-UP",
+      "mouvements": [
+        {
+          "id": "Opp1",
+          "a": [
+            10,
+            82
+          ]
+        }
+      ],
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "Tevez immediately initiated a high, aggressive press.",
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "mouvements": [
+        {
+          "id": "Tevez",
+          "a": [
+            15,
+            75
+          ]
+        }
+      ],
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "He angled his run to block the central pivot.",
+      "type": "terrain",
+      "titre": "CUTTING LANES",
+      "mouvements": [
+        {
+          "id": "Tevez",
+          "a": [
+            30,
+            68
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "Tevez",
+          "a": "Pivot",
+          "style": "adverse"
+        }
+      ],
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "The pivot was now completely cut off.",
+      "type": "terrain",
+      "titre": "TRAPPED",
+      "zones": [
+        {
+          "x": 30,
+          "y": 60,
+          "w": 8,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "The ball carrier panicked under this pressure.",
+      "type": "terrain",
+      "titre": "THE PANIC",
+      "focus": "Opp1",
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "Short passing lanes disappeared instantly.",
+      "type": "terrain",
+      "titre": "NO OPTIONS",
+      "ballon": [
+        10,
+        80
+      ]
+    },
+    {
+      "texte": "Desperate, they forced a predictable long ball.",
+      "type": "terrain",
+      "titre": "THE LONG BALL",
+      "mouvements": [
+        {
+          "id": "Opp1",
+          "a": [
+            34,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "Opp1",
+          "a": [
+            34,
+            30
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": [
+        34,
+        30
+      ]
+    },
+    {
+      "texte": "Kompany waited in the perfect defensive zone.",
+      "type": "terrain",
+      "titre": "THE INTERCEPTOR",
+      "mouvements": [
+        {
+          "id": "Kompany",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        30
+      ]
+    },
+    {
+      "texte": "Vincent Kompany easily won the aerial duel.",
+      "type": "terrain",
+      "titre": "BALL RECOVERY",
+      "ballon": [
+        34,
+        35
+      ]
+    },
+    {
+      "texte": "Tevez weaponized his intensity to simplify defending.",
+      "type": "terrain",
+      "titre": "TOTAL CONTROL",
+      "ballon": [
+        34,
+        35
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who never presses.",
+      "type": "liste",
+      "items": [
+        "Tevez the engine",
+        "Kompany the rock",
+        "Perfect defensive trap"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Carlos Tevez Weaponized City's Press",
+    "description": "Discover how Carlos Tevez used his relentless work rate to funnel opponents into Vincent Kompany. A tactical breakdown of the 2010/11 Manchester City defense.",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#TacticalAnalysis",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "How Carlos Tevez weaponized his press at Man City. Send this to the teammate who refuses to track back. #ManCity #Tevez #Tactics #Football",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The tactical trap that defined the 2010/11 Manchester City defense. Carlos Tevez cutting off the pivot, forcing long balls to Kompany. Tag a teammate who needs to see this. #ManCity #Tevez #Tactics #PremierLeague",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  }
+}

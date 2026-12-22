@@ -1,0 +1,192 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez just ignored the Roman Empire's defense.",
+    "Why is Tevez playing against Roman gladiators today?",
+    "Tevez refuses to track back, even in Rome.",
+    "Most players fear gladiators, but Tevez just runs.",
+    "The Praetorian Guard cannot stop Carlos Tevez."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Tevez vs The Roman Empire",
+  "accroche": {
+    "petit": "Carlos Tevez",
+    "grand": "vs Roman Empire"
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez never cared about hostile away atmospheres.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Not even when the away end has literal gladiators.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "gladiateur",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "debout",
+          "maillot": "#808080",
+          "short": "#808080",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "He just ghosts the entire Praetorian Guard.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing about Tevez.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "He refuses to track back, especially on Tuesdays.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Caesar offers a loan move to the Colosseum.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "caesar",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.7,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Tevez just keeps running towards the exit.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.9,
+          "prof": 0.5,
+          "vers": 0.9,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Pure grit or just lazy?",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Tevez vs The Roman Empire",
+    "description": "Carlos Tevez faces the Praetorian Guard. Does he track back?",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#soccer",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "Tevez vs The Roman Empire. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#gladiator",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When the away game is in Ancient Rome but you have a flight to catch. Send this to your lazy teammate.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#soccer",
+      "#humor"
+    ]
+  }
+}

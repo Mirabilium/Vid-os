@@ -1,0 +1,264 @@
+{
+  "accroches_testees": [
+    "Why was it impossible to pass through City's midfield?",
+    "How did Carlos Tevez paralyze every opponent in 2010?",
+    "The simple trick that broke every midfield in 2010.",
+    "Why 2010 City's defense felt like a trap.",
+    "How Carlos Tevez forced opponents into constant errors."
+  ],
+  "type_accroche": "question",
+  "titre": "Carlos Tevez's Defensive Trap at Manchester City",
+  "accroche": {
+    "petit": "Midfield deadlock",
+    "grand": "The Tevez Trap"
+  },
+  "plans": [
+    {
+      "texte": "Why was it impossible to pass through City's midfield?",
+      "type": "terrain",
+      "titre": "THE TEVEZ TRAP",
+      "pions": [
+        {
+          "id": "tevez",
+          "nom": "Tevez",
+          "poste": "Forward",
+          "numero": 32,
+          "equipe": "A",
+          "x": 34,
+          "y": 80
+        },
+        {
+          "id": "silva",
+          "nom": "Silva",
+          "poste": "Midfielder",
+          "numero": 21,
+          "equipe": "A",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "toure",
+          "nom": "Toure",
+          "poste": "Midfielder",
+          "numero": 42,
+          "equipe": "A",
+          "x": 48,
+          "y": 60
+        },
+        {
+          "id": "kompany",
+          "nom": "Kompany",
+          "poste": "Centre-Back",
+          "numero": 4,
+          "equipe": "A",
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "gka",
+          "nom": "GK",
+          "poste": "GK",
+          "numero": 1,
+          "equipe": "A",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "opp1",
+          "nom": "CB",
+          "poste": "CB",
+          "numero": 5,
+          "equipe": "B",
+          "x": 20,
+          "y": 95
+        },
+        {
+          "id": "opp2",
+          "nom": "CB",
+          "poste": "CB",
+          "numero": 6,
+          "equipe": "B",
+          "x": 48,
+          "y": 95
+        },
+        {
+          "id": "opp3",
+          "nom": "Pivot",
+          "poste": "CDM",
+          "numero": 8,
+          "equipe": "B",
+          "x": 34,
+          "y": 85
+        },
+        {
+          "id": "opp4",
+          "nom": "CM",
+          "poste": "CM",
+          "numero": 10,
+          "equipe": "B",
+          "x": 25,
+          "y": 70
+        },
+        {
+          "id": "opp5",
+          "nom": "CM",
+          "poste": "CM",
+          "numero": 11,
+          "equipe": "B",
+          "x": 43,
+          "y": 70
+        },
+        {
+          "id": "gkb",
+          "nom": "GK",
+          "poste": "GK",
+          "numero": 1,
+          "equipe": "B",
+          "x": 34,
+          "y": 102
+        }
+      ],
+      "ballon": [
+        20,
+        95
+      ]
+    },
+    {
+      "texte": "Tevez starts his press the moment central defenders touch the ball.",
+      "type": "terrain",
+      "titre": "HIGH PRESS",
+      "mouvements": [
+        {
+          "id": "tevez",
+          "a": [
+            30,
+            88
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "tevez",
+          "a": [
+            34,
+            85
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": [
+        20,
+        95
+      ]
+    },
+    {
+      "texte": "He angles his run to cut off the deep central pivot.",
+      "type": "terrain",
+      "titre": "SHADOW COVER",
+      "liens": [
+        [
+          "tevez",
+          "opp3"
+        ]
+      ],
+      "ballon": [
+        20,
+        95
+      ]
+    },
+    {
+      "texte": "The opponent is denied any short passing lane.",
+      "type": "terrain",
+      "titre": "ISOLATION",
+      "zones": [
+        {
+          "x": 25,
+          "y": 75,
+          "w": 18,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "LANE BLOCKED"
+        }
+      ],
+      "ballon": [
+        20,
+        95
+      ]
+    },
+    {
+      "texte": "Panic sets in as the ball carrier rushes a long ball.",
+      "type": "terrain",
+      "titre": "FORCED CLEARANCE",
+      "fleches": [
+        {
+          "de": [
+            20,
+            95
+          ],
+          "a": [
+            34,
+            40
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ]
+    },
+    {
+      "texte": "Kompany reads the flight and wins the aerial duel.",
+      "type": "terrain",
+      "titre": "DOMINANCE",
+      "focus": "kompany",
+      "mouvements": [
+        {
+          "id": "kompany",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        35
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who never tracks back.",
+      "type": "liste",
+      "items": [
+        "Cut passing lanes",
+        "Force long balls",
+        "Kompany cleans up"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Tevez created a defensive trap",
+    "description": "Discover how Tevez mastered the high press under Mancini. A tactical breakdown of the 2010 City trap.",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Tevez's defensive secret at Man City. #ManCity #Tevez #FootballTactics",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics"
+    ]
+  },
+  "instagram": {
+    "description": "How Carlos Tevez weaponized his press. Send this to your teammate who never tracks back. #ManCity #Tevez #FootballTactics",
+    "hashtags": [
+      "#ManCity",
+      "#Tevez",
+      "#Tactics"
+    ]
+  }
+}
