@@ -25,7 +25,8 @@ voix:
   edge_timeout_s: 45            # une phrase edge-tts qui ne répond pas en 45 s = nouvel essai (avant : blocage infini)
   whisper_modele: "base"        # horodatage des mots pour la voix Gemini (gratuit, CPU)
   gemini:
-    modeles: ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]   # 3.8-tts n'existe pas (404)
+    modeles: ["gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"]   # 3.1 arrêté le 17/11/2026 ; 3.8-flash gardé pour les longues
+    style: "football storyteller talking to a friend: lively, natural breaths, punchy, never like an advert"
     voix: ["Charon", "Algenib", "Iapetus"]   # graves et posées ; même voix pour les 3 versions d'une vidéo
     consigne: >-
       Narrateur de mini-documentaire, en français. Voix grave, posée, intime, comme quelqu'un qui raconte une
@@ -133,7 +134,21 @@ foot_long:
   max_appels: 160
   voix: "en-US-AndrewMultilingualNeural"
   debit: "+3%"
-  carton_s: 2.0
+  voix_humaine:                 # Gemini (gratuit, 10 appels/jour par modèle) puis Kokoro (libre, sur la machine, ne coupe jamais) puis edge
+    modeles: ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+    voix: "Puck"                # enjouée ; autres : Fenrir (excitée), Achird (amicale), Zubenelgenubi (décontractée), Sadachbia (vive)
+    style: "young football YouTuber telling a friend something unbelievable: fast, playful, natural breaths, real excitement on key words"
+    mots_par_appel: 480
+    kokoro_voix: "am_michael"
+    kokoro_vitesse: 1.12
+    silence_max_s: 0.34         # silences plus longs = coupés (montage « jump cut »)
+  style: nuit                   # nuit = néon + stade en vue télé (render3d/nuit.js) ; plateau = ancien rendu
+  vue_s: 3.5                    # changement d'angle toutes les ~3,5 s
+  volume_musique_db: -17
+  volume_bruitages: 0.34
+  miniature_note_min: 95        # en dessous : vidéo prête mais pas publiée, miniature envoyée sur Telegram
+  miniature_tours: 5            # 3 essais par tour, chaque tour corrige le précédent
+  carton_s: 1.25
   fps: 30
   crf: 19
   processus: 3
@@ -186,7 +201,7 @@ publication:
     divulgation_ia: true        # « contenu modifié ou synthétique » : obligatoire avec voix IA / reconstitutions
     premier_commentaire: true   # question au spectateur postée en 1er commentaire (vidéo longue)
     playlist_long: ""           # id d'une playlist où ranger les épisodes (facultatif)
-    chaine_verifiee: true       # passer à true après youtube.com/verify : > 15 min + miniatures perso
+    chaine_verifiee: false      # passer à true après youtube.com/verify : > 15 min + miniatures perso
 
 # ============================================================
 #  VIDÉOS LONGUES (YouTube 16:9) — commande : LONG <THÈME ou sujet> / TEST LONG <...>

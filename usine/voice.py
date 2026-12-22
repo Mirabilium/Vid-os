@@ -103,6 +103,14 @@ def _gemini_tts(text: str, out_wav: Path, seed_key: str, consigne: str | None = 
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     for model in g.get("modeles", []):
+        if model.startswith("gemini-3.8"):      # nouvelle API : le texte est lu mot pour mot, le jeu passe à part
+            if model not in _TTS_KO:
+                from .voixlongue import gemini as g38
+                if g38(text, model, voice, g.get("style", ""), out_wav):
+                    log.info("Voix Gemini %s (%s)", model, voice)
+                    return True
+                _TTS_KO.add(model)
+            continue
         if model in _TTS_KO:
             continue                       # modèle déjà en échec dans ce run : on ne reperd pas de temps
         for attempt in range(2):

@@ -31,7 +31,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import foot, notify, soin, sources, studio, terrain
+from . import foot, miniatures, notify, rythme, soin, sources, studio, terrain, voixlongue
 from .core import CFG, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -198,7 +198,7 @@ on ne peut pas s'arrêter. Progression : la promesse → le problème posé à l
 Dernier chapitre : la réponse complète en 3 idées, puis une question au public.
 Donne aussi : la composition des deux équipes (joueurs prouvés par les faits, sinon un poste comme « CB »), leurs couleurs réelles de maillot (hex).
 TITRE : 45 à 60 caractères, un nom connu + une promesse, sans mensonge ni majuscules partout (max 1 mot en capitales). 3 propositions.
-MINIATURE : 2 à 4 mots, différents du titre, le mot clé entre *étoiles*.
+MINIATURE : 1 à 3 mots, différents du titre, qui posent une question, le mot clé entre *étoiles*.
 JSON : {{"titres":["…","…","…"],"miniature":"THE *KROOS* DROP","description":"3 phrases avec les mots que les fans cherchent",
 "tags":["12 à 15 mots-clés de recherche"],"hashtags":["#3 max"],"premier_commentaire":"question simple qui divise",
 "equipes":{{"A":{{"nom":"…","couleur":"#ffffff"}},"B":{{"nom":"…","couleur":"#aa1122"}}}},
@@ -212,12 +212,16 @@ JSON : {{"titres":["…","…","…"],"miniature":"THE *KROOS* DROP","descriptio
 
 def _regles() -> str:
     mots = L.get("mots_chapitre", [140, 175])
-    return f"""ÉCRITURE : anglais oral, phrases de 4 à 16 mots, une idée par phrase, {mots[0]} à {mots[1]} mots pour ce chapitre. Clair pour un fan de 15 ans : tout terme
-technique est expliqué en 5 mots la première fois. Précis pour un coach : QUI bouge, OÙ, QUAND, quel adversaire doit choisir, quel espace s'ouvre.
-« Watch… », « Now look at… » : on fait regarder le plateau. Une surprise ou un retournement par chapitre. Interdit : remplissage, superlatifs vides,
-phrases valables pour n'importe quelle équipe, « in this video », chiffre ou nom absent des faits. Écris les nombres en chiffres.
+    return f"""ÉCRITURE : anglais PARLÉ d'un YouTubeur passionné qui explique à un pote, {mots[0]} à {mots[1]} mots pour ce chapitre. Contractions partout (he's, that's,
+don't), phrases de 2 à 14 mots, longueurs très variées : une longue, puis « Gone. ». Tu t'adresses au spectateur (« you're the centre-back »), tu réagis
+(« and look at this », « that's insane », « wait. »), tu poses une question et tu fais attendre la réponse. Une touche d'humour sec par chapitre.
+RYTHME : une info nouvelle, un retournement ou une question toutes les 8 secondes ; jamais deux phrases construites pareil à la suite ; le chapitre démarre
+en pleine action, sans transition scolaire, et finit sur une question ouverte. Clair pour un fan de 15 ans : tout terme technique est expliqué en 5 mots.
+Précis pour un coach : QUI bouge, OÙ, QUAND, quel adversaire doit choisir, quel espace s'ouvre. Interdit : remplissage, superlatifs vides, ton de
+documentaire ou de rapport, « in this video », « let's dive in », chiffre ou nom absent des faits. Écris les nombres en chiffres.
 Ce qui n'est pas un fait prouvé doit être un RAISONNEMENT visible sur le plateau (« if the winger steps up, this lane opens »), jamais une
-affirmation historique. 1 plan = 1 ou 2 phrases, 9 à 14 plans par chapitre."""
+affirmation historique. IMAGE : 1 plan = 1 phrase (2 si elles sont très courtes), 12 à 18 plans par chapitre, chaque plan montre un mouvement différent.
+1 plan sur 3 a "choc" : 1 à 4 mots CONSÉCUTIFS de sa phrase, recopiés à l'identique, écrits en énorme quand la voix les dit, le plus fort entre *étoiles*."""
 
 
 def ecrire(k: int, P: dict, c: dict, D: dict, run, avant: str, critique: str | None = None) -> dict:
@@ -245,7 +249,7 @@ Composition et positions de départ : {json.dumps(P.get('composition', {}), ensu
 {foot.SCHEMA['tableau']}
 Le 1er plan du chapitre place TOUS les pions (22 si possible), mêmes identifiants que la composition. Vidéo horizontale.
 {f'CORRIGE IMPÉRATIVEMENT : {critique}' if critique else ''}
-JSON : {{"plans":[{{"texte":"…","type":"terrain","faits":["F3"],"...":"…"}}]}}""", run=run, temperature=0.7, timeout=240)
+JSON : {{"plans":[{{"texte":"…","type":"terrain","faits":["F3"],"choc":"the box *empty*","...":"…"}}]}}""", run=run, temperature=0.7, timeout=240)
     s = foot.normalize({"plans": d.get("plans"), "accroche": {}}, "tableau")
     for p in s["plans"]:
         if p["type"] == "texte" and len(s["plans"]) > 3:
@@ -291,6 +295,7 @@ def juger(chs: list[dict], P: dict, run) -> dict:
 Titre : {P['titres'][0]}. Script par chapitre :
 {chr(10).join(f"[C{i + 1} {P['chapitres'][i]['titre']}] {s['narration']}" for i, s in enumerate(chs))}
 - accroche (0-20) : 20 = impossible de partir pendant les 30 premières secondes.
+- Un script qui sonne écrit, scolaire ou monotone (phrases de même longueur, ton de rapport) ne dépasse jamais 15 en scénario.
 - scenario (0-20) : précision tactique (qui, où, quand, pourquoi), progression, clarté pour un fan de 15 ans, aucun remplissage ni redite.
 - originalite (0-5). 95 % des vidéos ne méritent pas 19 ou 20 : justifie.
 - a_reecrire : les chapitres faibles (numéro + consigne précise et actionnable). Vide seulement si tout est excellent.
@@ -451,47 +456,91 @@ def _rendre_tout(jobs: list[dict], nproc: int) -> list[str]:
     return [j["out"] for j in jobs]
 
 
-def miniature(P: dict, chs: list[dict], seed: int, out: Path) -> Path:
-    """1280x720 sur le plateau : l'action la plus parlante (liens, zone, flèches) et les mots clés."""
-    meilleur, best = None, -1
-    for s in chs:
-        etat: dict = {}
-        for p in s["plans"]:
-            if p.get("type") != "terrain":
-                continue
-            for q in p.get("pions") or []:
-                etat[q["id"]] = {**etat.get(q["id"], {}), **q}
-            deb = [dict(v) for v in etat.values()]
-            for m in p.get("mouvements") or []:
-                if m["id"] in etat:
-                    etat[m["id"]].update(x=m["a"][0], y=m["a"][1])
-            n = 3 * bool(p.get("liens")) + 2 * bool(p.get("zones")) + min(3, len(p.get("fleches") or [])) + bool(p.get("focus"))
-            if n > best and len(deb) >= 12:
-                best, meilleur = n, {**p, "pions": deb, "etiquettes": [], "stats": None}
-    plan = {**(P.get("miniature_plan") or meilleur or chs[0]["plans"][0]), "type": "miniature", "mots": P.get("miniature") or P["titres"][0], "s": 0, "e": 3.2}
-    fr = next(iter(studio.render_frames({"look": "tableau", "seed": seed, "plans": [plan], "words": [], "accroche": None, "sport": "foot",
-                                         "equipes": P.get("equipes")}, 0.1, 1280, 720, FPS, foot.PAGE)))
-    out.write_bytes(fr)
-    return out
+# ------------------------------------------------------------------ rythme : angles de caméra et mots-chocs calés sur la voix
+def vues(p: dict) -> list[float]:
+    """Changement d'angle toutes les 3 à 4 secondes ; jamais avant la fin du mouvement montré."""
+    d = p["e"] - p["s"]
+    k = max(1, round(d / float(L.get("vue_s", 3.5))))
+    m1 = min(d * 0.8, min(0.3, d * 0.12) + 2.2)
+    return [0.0] + [round(max(d * i / k, min(m1 + 0.25, d - 1.2) if i == 1 else 0), 3) for i in range(1, k)]
 
 
-def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
+def _mot_clef(x: str) -> str:
+    return "".join(c for c in x.casefold() if c.isalnum())
+
+
+def _quand(expr: str, mots: list[dict]) -> float | None:
+    """Moment où la voix dit cette expression (1er mot)."""
+    c, m = [_mot_clef(x) for x in re.split(r"[\s-]+", expr.replace("*", "")) if _mot_clef(x)], [_mot_clef(w["w"]) for w in mots]
+    for i in range(len(m)):
+        if c and m[i:i + len(c)] == c:
+            return mots[i]["s"]
+    return next((mots[i]["s"] for i in range(len(m)) if c and len(c[0]) > 3 and m[i] == c[0]), None)
+
+
+def caler(pl: list[dict], mots: list[dict]):
+    """Place dans chaque plan : angles, instant du mot-choc, instants des points d'une liste."""
+    for i, p in enumerate(pl):
+        dans = [w for w in mots if p["s"] - 0.1 <= w["s"] < p["e"]]
+        if p["type"] == "terrain":
+            p["vues"] = vues(p)
+        if p.get("choc"):
+            t = _quand(str(p["choc"]), dans)
+            p["_tc"] = None if t is None else round(max(0.0, min(t - p["s"] - 0.04, p["e"] - p["s"] - 0.9)), 3)
+        if p["type"] == "liste":
+            n = len(p.get("items") or [])
+            chiffres = [next((w["s"] for w in dans if _mot_clef(w["w"]) in (str(k + 1), ("one", "two", "three", "four", "five")[min(k, 4)], ("first", "second", "third", "fourth", "fifth")[min(k, 4)])), None) for k in range(n)]
+            if n and all(x is not None for x in chiffres) and chiffres == sorted(chiffres) and len(set(chiffres)) == n:
+                p["_ti"] = [round(max(0, x - p["s"] - 0.05), 3) for x in chiffres]
+
+
+def mots_chocs(chs: list[dict], run) -> None:
+    """2 à 4 mots PRIS DANS LA PHRASE à écrire en énorme quand la voix les dit (1 plan sur 3). Rien d'inventé : le programme vérifie."""
+    if sum(1 for s in chs for p in s["plans"] if p.get("choc")) >= len(chs):
+        return
+    try:
+        d = ask(f"""Monteur d'une chaîne YouTube d'analyse foot très dynamique. Voici les phrases, numérotées chapitre.phrase :
+{chr(10).join(f"{i}.{j}: {p['texte']}" for i, s in enumerate(chs) for j, p in enumerate(s['plans']) if p['type'] == 'terrain')}
+Choisis environ 1 phrase sur 3 (jamais 2 de suite) : celles qui surprennent, cognent ou donnent la clé. Pour chacune, "choc" = 1 à 4 mots
+CONSÉCUTIFS recopiés à l'identique depuis la phrase, le mot le plus fort entre *étoiles*. Exemple : phrase « He leaves the box empty. » → « the box *empty* ».
+JSON : {{"chocs":[{{"n":"0.2","choc":"…"}}]}}""", run=run, temperature=0.4, leger=True, timeout=120)
+    except LLMError as e:
+        log.warning("Mots-chocs : %s", str(e)[:160])
+        return
+    k = 0
+    for c in d.get("chocs") or []:
+        m = re.fullmatch(r"(\d+)\.(\d+)", str((c or {}).get("n", "")))
+        if not m or int(m[1]) >= len(chs) or int(m[2]) >= len(chs[int(m[1])]["plans"]):
+            continue
+        p, t = chs[int(m[1])]["plans"][int(m[2])], str(c.get("choc", "")).strip(" .,!?")
+        nu = [_mot_clef(x) for x in t.replace("*", "").split() if _mot_clef(x)]
+        ph = [_mot_clef(x) for x in p["texte"].split() if _mot_clef(x)]
+        if 0 < len(nu) <= 4 and any(ph[i:i + len(nu)] == nu for i in range(len(ph))) and p["type"] == "terrain" and not p.get("stats"):
+            p["choc"] = t if t.count("*") == 2 else re.sub(r"(\S+)$", r"*\1*", t.replace("*", ""))
+            k += 1
+    log.info("Mots-chocs : %d", k)
+
+
+def produire(run: Run, P: dict, chs: list[dict], seed: int, extrait: bool = False) -> dict:
     from .long import _chunks_text, _fmt_ts, _pcm, _write, write_srt
-    from .music import for_theme
     from .voice import align, narrate
     CFG["voix"]["moteurs"] = ["edge"]                       # une seule voix du début à la fin, sans toucher au quota des vidéos courtes
     voix = L.get("voix", "en-US-AndrewMultilingualNeural")
     carton, jobs, segs, t0 = float(L.get("carton_s", 2.0)), [], [], 0.0
     tag = "long-analyse-" + fingerprint(" ".join(s["narration"] for s in chs))
+    mots_chocs(chs, run)
+    run.step("voix")
+    humaines = voixlongue.narrer([s["narration"] for s in chs], run.dir, tag)
+    run.d["voix"] = humaines[0]["moteur"] if humaines else "edge"
     for k, s in enumerate(chs):
-        run.step(f"voix {k + 1}/{len(chs)}")
-        v = narrate(s["narration"], voix, L.get("debit", "+3%"), run.dir, f"{tag}-s{k}")
+        v = humaines[k] if humaines else narrate(s["narration"], voix, L.get("debit", "+3%"), run.dir, f"{tag}-s{k}")
         if v.get("moteur") == "aucun":
             raise RuntimeError("voix indisponible")
         align(v["words"], s["narration"])
         off = 0.25 if k == 0 else carton
-        duree = round(off + v["duration"] + (2.5 if k == len(chs) - 1 else 0.45), 3)
+        duree = round(off + v["duration"] + (2.2 if k == len(chs) - 1 else 0.22), 3)
         pl = foot.timeline(s, v["words"], v["duration"])
+        caler(pl, v["words"])
         for p in pl:
             p["s"], p["e"] = p["s"] + off, p["e"] + off
         pl[-1]["e"] = duree
@@ -500,14 +549,16 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
             pl[0]["titre"] = P["chapitres"][k]["titre"]
         if k:
             pl.insert(0, {"type": "chapitre", "numero": k, "titre": P["chapitres"][k]["titre"], "s": 0.0, "e": off})
-        plan = {"look": "tableau", "seed": seed + k, "plans": pl, "words": [], "accroche": None, "sport": "foot", "equipes": s.get("equipes") or P.get("equipes"),
+        plan = {"look": "tableau", "style": L.get("style", "nuit"), "seed": seed + k, "plans": pl, "words": [], "accroche": None, "sport": "foot", "equipes": s.get("equipes") or P.get("equipes"),
                 "sous_titres": False, "chapitre": f"{k:02d}" if k else "", "titre": P["chapitres"][k]["titre"]}
         jobs.append({"plan": plan, "duree": duree, "out": str(run.dir / f"{tag}-s{k}.mp4")})
         segs.append({"t0": t0, "off": off, "duree": duree, "voice": v, "plans": pl})
         t0 += duree
     total = round(t0, 3)
     log.info("Analyse : %d chapitres, %.1f min", len(chs), total / 60)
-    if total < SAFE_MIN_S + 10:
+    for j, g in zip(jobs, segs):
+        j["plan"].update(debut=g["t0"], total=total)
+    if not extrait and total < SAFE_MIN_S + 10:
         raise RuntimeError(f"trop court : {total / 60:.1f} min (minimum 8 min pour les pubs en cours de vidéo)")
     run.step("rendu du plateau")
     nproc = int(L.get("processus", 3))
@@ -524,14 +575,14 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
         pcm = _pcm(g["voice"]["audio"])
         a = int((g["t0"] + g["off"]) * SR)
         piste[a:a + len(pcm)] += pcm
-        fx = foot.sfx([p for p in g["plans"]], "tableau", g["duree"], seed + i)
+        fx = rythme.bruitages(g["plans"], g["duree"], seed + i)
         a = int(g["t0"] * SR)
         bruit[a:a + len(fx)] += fx[: len(bruit) - a]
         cues += [(g["t0"] + g["off"] + x, g["t0"] + g["off"] + y, t) for x, y, t in _chunks_text(g["voice"]["words"], chs[i]["narration"])]
     vp, fp = run.dir / f"{tag}.voix.wav", run.dir / f"{tag}.sfx.wav"
     _write(vp, np.clip(piste[: int(total * SR)], -32767, 32767))
-    foot._wav(fp, bruit[: int(total * SR)] * 32767 * 0.4)
-    mus = for_theme("TACTIQUE", total + 1, run.dir, seed % 7, mood="lumineux")
+    foot._wav(fp, bruit[: int(total * SR)] * 32767 * float(L.get("volume_bruitages", 0.34)))
+    mus = rythme.musique(total + 1, [g["t0"] for g in segs], run.dir / f"{tag}.musique.wav", seed)
     srt = run.dir / f"{tag}.srt"
     write_srt(cues, srt)
     run.step("assemblage")
@@ -539,12 +590,12 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int) -> dict:
     lst.write_text("".join(f"file '{Path(p).name}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(vp), "-i", str(fp),
                     "-stream_loop", "-1", "-i", str(mus), "-filter_complex",
-                    f"[1:a]asplit=2[vo][vs];[3:a]aresample={SR},volume={vc['volume_musique_db'] - 1}dB,atrim=0:{total}[m0];"
+                    f"[1:a]asplit=2[vo][vs];[3:a]aresample={SR},volume={L.get('volume_musique_db', -17)}dB,atrim=0:{total}[m0];"
                     f"[m0][vs]sidechaincompress=threshold=0.02:ratio=5:attack=40:release=700[mu];[vo][2:a][mu]amix=inputs=3:duration=first:normalize=0,"
                     f"afade=t=out:st={total - 1.5}:d=1.5,loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-t", str(total), "-movflags", "+faststart", str(out)], check=True)
     chap = [f"{_fmt_ts(g['t0'])} {P['chapitres'][i]['titre']}" for i, g in enumerate(segs)]
-    mini = miniature(P, chs, seed, run.dir / f"{tag}.miniature.jpg")
+    mini = run.dir / f"{tag}.miniature.jpg"
     return {"path": str(out), "duration": total, "srt": str(srt), "miniature": str(mini), "chapitres": chap}
 
 
@@ -657,6 +708,35 @@ JSON : {{"confirmees":[{{"phrase":"…","raison":"ce qu'aucun fait ne dit"}}],"a
     return c, D, P, chs, ed
 
 
+def extrait(nom: str, n: int = 2) -> None:
+    """LONGEXTRAIT psg : les n premiers chapitres avec la vraie voix, le vrai montage et une miniature, envoyés sur Telegram. Rien n'est publié."""
+    run = Run.new("LONG EXTRAIT", True)
+    CFG["llm"]["max_appels_par_video"] = int(L.get("max_appels", 160))
+    d = json.loads((foot.ROOT / "scripts_longs" / f"{re.sub(r'[^a-z0-9_-]', '', nom.lower())}.json").read_text(encoding="utf-8"))
+    P, chs = d["plan"], []
+    for s0 in d["chapitres"]:
+        s = foot.normalize({"plans": s0["plans"], "accroche": {}}, "tableau")
+        s["equipes"] = s0.get("equipes") or P["equipes"]
+        terrain.controle(s)
+        chs.append(s)
+    try:
+        v = produire(run, P, chs[:n], 7, extrait=True)
+        petit = Path(v["path"]).with_suffix(".tel.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-c:v", "libx264", "-preset", "medium", "-b:v", f"{int(44 * 8000 / v['duration'])}k", "-maxrate", "6000k",
+                        "-bufsize", "9000k", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(petit)], check=True)
+        notify.send_video(str(petit), f"🎬 Extrait du nouveau style ({v['duration']:.0f} s). Voix : {run.d.get('voix')}")
+        m = miniatures.creer(P, chs, 7, Path(v["miniature"]), run)
+        run.d["miniature"] = m
+        notify.send_photo(v["miniature"], f"🖼 Miniature automatique : {m['note']}/100. {m.get('lecon', '')}")
+        run.d["status"] = "done"
+    except Exception as e:
+        run.d["status"] = "failed"
+        run.error(f"{e.__class__.__name__}: {e}")
+        log.exception("Extrait en échec")
+        notify.send(f"❌ Extrait raté : {str(e)[:300]}")
+    run.save()
+
+
 def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None = None, script: str | None = None) -> Run:
     from .long import report
     from .pipeline import record_publication
@@ -699,8 +779,16 @@ def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None 
         run.d["script_long"] = {"titre": P["titres"][0], "plan": P, "segments": [{"titre": P["chapitres"][i]["titre"], "narration": s["narration"]}
                                                                               for i, s in enumerate(chs)]}
         run.save()
-        v = produire(run, P, chs, random.randint(1, 10**6))
+        graine = random.randint(1, 10**6)
+        v = produire(run, P, chs, graine)
+        run.step("miniature")
+        m = miniatures.creer(P, chs, graine, Path(v["miniature"]), run)
+        run.d["miniature"] = m
         q, meta = note_finale(v, ed), textes(P, D, v)
+        if m["note"] < int(L.get("miniature_note_min", 95)):
+            q["decision"], q["critique"] = "refus", f"{q['critique']} ; MINIATURE : {m['note']}/100"
+            notify.send_photo(v["miniature"], f"🖼 Meilleure miniature : {m['note']}/100 (il faut {L.get('miniature_note_min', 95)}). La vidéo est prête mais pas publiée. "
+                                              f"Pour la publier quand même : PUBLIER {run.id} FORCE")
         run.d["regard"] = vu = soin.regard(v, {"plans": chs[0]["plans"]}, run)
         if vu["graves"]:
             q["decision"], q["critique"] = "refus", q["critique"] + " ; IMAGE : " + " | ".join(vu["graves"])

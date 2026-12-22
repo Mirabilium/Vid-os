@@ -140,6 +140,13 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         heure = text.split()[1] if len(text.split()) > 1 else None   # heure de mise en ligne (ISO)
         run_slot(heure)
         return None
+    if c == "LONGEXTRAIT":                                  # LONGEXTRAIT psg : 2 chapitres + miniature sur Telegram, rien de publié
+        if from_poller:
+            return "🎬 Extrait lancé (20 min)." if dispatch_github(text, False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine.longfoot import extrait
+        mots = text.split()
+        extrait(mots[1], int(mots[2]) if len(mots) > 2 and mots[2].isdigit() else 2)
+        return None
     if "LONGPRET" in (c, (parts[1:2] or [""])[0]):          # LONGPRET psg : script déjà écrit ; TEST LONGPRET psg : verdict seul
         if from_poller:
             return "🎬 C'est lancé." if dispatch_github(text, False, raw=True) else "❌ Impossible de lancer le workflow."
