@@ -1,0 +1,25 @@
+{
+  "note": 7,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 4,
+      "detail": "The bottom text 'YOU'RE THE' is cut off and incomplete, creating a jarring visual break."
+    },
+    {
+      "type": "texte_coupe",
+      "image": 5,
+      "detail": "The text 'YOU DO INTER' is fragmented and lacks context, making it hard to read quickly."
+    },
+    {
+      "type": "texte_coupe",
+      "image": 6,
+      "detail": "The text 'FINAL 5-0 A' is cut off, losing the narrative flow of the sentence."
+    }
+  ],
+  "conseils": [
+    "Ensure all text overlays are contained within the 'safe zone' of the vertical frame to prevent clipping on different mobile devices.",
+    "Maintain consistent text placement; avoid having captions jump between the top and bottom of the screen to keep the viewer's eye focused.",
+    "Use high-contrast backgrounds for text overlays to ensure readability against the busy tactical animations."
+  ]
+}
