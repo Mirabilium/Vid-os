@@ -1,0 +1,161 @@
+{
+  "accroches_testees": [
+    "Most strikers lose the game before kickoff.",
+    "Are you a builder or just a spectator?",
+    "Two strikers share the same pitch today.",
+    "Your work rate defines your entire legacy.",
+    "Why does one striker disappear after kickoff?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Hustle vs The Statue",
+  "accroche": {
+    "petit": "Most strikers",
+    "grand": "lose before kickoff."
+  },
+  "plans": [
+    {
+      "texte": "Most strikers lose the game before kickoff.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "label": "HUSTLER",
+          "couleur": "blanc"
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "STATUE",
+          "couleur": "blanc"
+        }
+      ]
+    },
+    {
+      "texte": "One chases every loose ball like madness.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.5,
+          "label": "HUSTLER",
+          "couleur": "blanc"
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6
+        }
+      ]
+    },
+    {
+      "texte": "He builds a fortress of possession daily.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pose_brique",
+          "label": "HUSTLER",
+          "couleur": "blanc"
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.47,
+          "de": 0,
+          "a": 0.8
+        }
+      ]
+    },
+    {
+      "texte": "The other just waits for clean passes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "STATUE",
+          "couleur": "blanc"
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing about stagnation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "label": "STATUE",
+          "couleur": "gris"
+        }
+      ]
+    },
+    {
+      "texte": "Without movement, you slowly fade away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "allonge",
+          "label": "STATUE",
+          "couleur": "gris"
+        }
+      ]
+    },
+    {
+      "texte": "Which one are you on the pitch?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "label": "HUSTLER",
+          "couleur": "blanc"
+        },
+        {
+          "x": 0.72,
+          "pose": "allonge",
+          "label": "STATUE",
+          "couleur": "gris"
+        }
+      ]
+    },
+    {
+      "texte": "Own it.",
+      "type": "texte",
+      "lignes": [
+        "OWN",
+        "IT."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Hustler vs The Statue",
+    "description": "Two players on the pitch, but only one is playing. Which striker are you?",
+    "hashtags": [
+      "#football",
+      "#tactics",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "The difference between building a legacy and fading away. Send this to the teammate who never moves.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#teammate"
+    ]
+  },
+  "instagram": {
+    "description": "Building or waiting? Send this to your teammate who expects the ball at his feet.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mentality"
+    ]
+  }
+}

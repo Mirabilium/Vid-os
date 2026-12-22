@@ -1,0 +1,199 @@
+{
+  "accroches_testees": [
+    "He never missed a shot, then he walked away.",
+    "The boy who never missed a single goal.",
+    "Why did the golden striker quit at twenty?",
+    "Every shot went in, yet he retired early.",
+    "His perfect record cost him everything he loved."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Never Missed",
+  "accroche": {
+    "petit": "He never missed,",
+    "grand": "then walked away."
+  },
+  "plans": [
+    {
+      "texte": "He never missed a shot, then he walked away.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Ten years of perfection on the dirt.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.8,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The scouts noticed his impossible accuracy.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing about perfection.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "It gets lonely at the top.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "One final goal to win it all.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.8,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Then he left the jersey behind.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Choose peace or keep scoring?",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Walked Away",
+    "description": "Every shot he took found the net. Then he simply quit.",
+    "hashtags": [
+      "#football",
+      "#fiction",
+      "#tevez"
+    ]
+  },
+  "tiktok": {
+    "description": "Imagine never missing a goal but hating the game. Send to your teammate who overthinks.",
+    "hashtags": [
+      "#football",
+      "#story",
+      "#tevez"
+    ]
+  },
+  "instagram": {
+    "description": "The perfect record. Send this to the person you'd leave it all for.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tevez"
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "accroches_testees": [
+    "He never missed a single shot in his entire career.",
+    "Could one player score every time he touched the ball?",
+    "Statistically impossible, he scored ten thousand consecutive goals.",
+    "Every single shot he took ended up in the net.",
+    "He scored every single time without ever missing once."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Player Who Never Missed",
+  "accroche": {
+    "petit": "STATISTICALLY IMPOSSIBLE",
+    "grand": "HE NEVER MISSED"
+  },
+  "plans": [
+    {
+      "texte": "He never missed a single shot in his entire career.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "From dusty street corners to packed stadium finals.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Ten thousand shots. Ten thousand goals.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the catch no one knew.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "100%",
+        "petit": "accuracy",
+        "legende": "system error detected"
+      }
+    },
+    {
+      "texte": "Every strike erased a memory from his childhood.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Perfection costs everything.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Miss on purpose.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Final · Match",
+          "grand": "Score 0-1",
+          "coin": "he missed"
+        }
+      ]
+    },
+    {
+      "texte": "Would you trade your memories to win?",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Player Who Never Missed",
+    "description": "He scored every single shot he ever took, but perfection came with a devastating hidden cost.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker"
+    ]
+  },
+  "tiktok": {
+    "description": "He never missed a shot, but every goal cost him a memory. Send this to your teammate who always shoots.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "Ten thousand shots, ten thousand goals, zero memories left. Send this to the most selfish striker you know.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker"
+    ]
+  }
+}

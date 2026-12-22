@@ -1,0 +1,334 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play the exact same ninety minutes.",
+    "Carlos Tevez ran fifty yards back while prime Ronaldo waited for the ball.",
+    "One striker chases every lost ball while the other stands entirely still.",
+    "Why do some strikers sprint eighty yards while others just wait?",
+    "Most forwards stop running the second they lose the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Carlos Tevez vs The Standing Statue",
+  "accroche": {
+    "petit": "Two strikers on",
+    "grand": "THE SAME PITCH"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same ninety minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.27,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.27,
+          "vers": [
+            0.35,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts down every single lost ball across the entire pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.45,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "vers": [
+            0.45,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the other stands waiting for a clean pass to his feet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "pousse",
+          "puis": "frappe",
+          "vers": 0.55,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.55,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch the worker build a relentless fortress of possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.55,
+          "pose": "frappe",
+          "puis": "pose_brique",
+          "vers": 0.55,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.67,
+          "de": 0,
+          "a": 0.6,
+          "texte": "BUILD"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Brick by brick, every sprint creates an attacking option.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.55,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.55,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.67,
+          "de": 0.6,
+          "a": 1.0,
+          "texte": "FORTRESS"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the thing about standing still.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.55,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.55,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.67,
+          "de": 1.0,
+          "a": 1.0,
+          "texte": "BUILT"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The waiter slowly fades into gray as the game moves past him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.55,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.55,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.67,
+          "de": 1.0,
+          "a": 1.0,
+          "texte": ""
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.4,
+          "gris": true,
+          "texte": "FADE"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one are you on your Sunday league pitch?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Carlos Tevez vs The Standing Statue",
+    "description": "Comparing the relentless work rate of Carlos Tevez against players who wait for the ball. Send this to your teammate who never tracks back.",
+    "hashtags": [
+      "#carlostevez",
+      "#manchestercity",
+      "#footballtactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you the worker building the play or the statue waiting for a pass? Send this to your striker. #carlostevez #footballtactics #premierleague",
+    "hashtags": [
+      "#carlostevez",
+      "#footballtactics",
+      "#premierleague"
+    ]
+  },
+  "instagram": {
+    "description": "Two strikers on the same pitch, but only one is working. Tag your teammate who never runs back on defense. #carlostevez #footballtactics #manchestercity",
+    "hashtags": [
+      "#carlostevez",
+      "#footballtactics",
+      "#manchestercity"
+    ]
+  }
+}

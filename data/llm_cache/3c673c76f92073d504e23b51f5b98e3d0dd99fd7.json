@@ -1,0 +1,230 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play ninety minutes.",
+    "Why does prime Carlos Tevez outrun your entire Sunday league team?",
+    "Every pitch has a runner and a statue.",
+    "You spent ninety minutes watching one player chase every single lost ball.",
+    "Carlos Tevez never stopped running while your striker waited for room service."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+  "accroche": {
+    "petit": "Two strikers.",
+    "grand": "Same ninety minutes."
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same ninety minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.35,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One chases every lost ball like Carlos Tevez at Manchester City.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "court",
+          "vers": 0.55,
+          "label": "CARLOS TEVEZ",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.55,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other stands completely still waiting for a clean pass.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch the worker build a fortress of possession touch by touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "vers": 0.3,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the waiter fades slowly into gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "FADING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real question.",
+      "type": "texte",
+      "lignes": [
+        "BUT HERE IS",
+        "THE REAL QUESTION."
+      ]
+    },
+    {
+      "texte": "Which one are you when nobody is passing to your feet?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to that one teammate who never tracks back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "SEND TO HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+    "description": "Are you building possession or waiting for a clean pass? Send this to your teammate.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#ManchesterCity",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Worker or statue? Send this to the teammate who never runs.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Two strikers. Same pitch. Different work rates. Send this to your striker.",
+    "hashtags": [
+      "#Tevez",
+      "#ManchesterCity",
+      "#Striker"
+    ]
+  }
+}

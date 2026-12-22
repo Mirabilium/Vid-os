@@ -1,0 +1,160 @@
+{
+  "accroches_testees": [
+    "Leo never passed the ball in seven years.",
+    "The boy scored a thousand goals alone.",
+    "Everyone hates the striker who never shares.",
+    "He played for ten years without a team.",
+    "Leo chose the park over the stadium."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Never Passed",
+  "accroche": {
+    "petit": "Seven long years.",
+    "grand": "He never passed."
+  },
+  "plans": [
+    {
+      "texte": "Leo never passed the ball in seven years.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "He turned every pitch into his private stage.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Scouts ignored his ego, then saw the trophies.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "But the cost? Zero friends left.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Glory is a cold, lonely place.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "Pass or win?",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Never Passed",
+    "description": "Was the glory worth the solitude? Send this to that selfish teammate who never passes.",
+    "hashtags": [
+      "#football",
+      "#fiction",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Glory or friends? The choice is harder than you think. Send this to your selfish teammate.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#story"
+    ]
+  },
+  "instagram": {
+    "description": "One player, zero passes, infinite goals. Would you trade your teammates for the trophy? Tag a selfish friend.",
+    "hashtags": [
+      "#football",
+      "#baller",
+      "#storytelling"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez didn't run for the ball, he hunted it.",
+    "Why does prime Carlos Tevez still terrify modern defenders?",
+    "You train hard until nobody is watching you anymore.",
+    "Carlos Tevez trained like his entire family's survival depended on it.",
+    "Your work rate stops the second the coach looks away."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Carlos Tevez Inheritance",
+  "accroche": {
+    "petit": "Carlos Tevez didn't run",
+    "grand": "he hunted the grass."
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "effet": "impact",
+      "texte": "Carlos Tevez didn't run for the ball, he hunted it until the grass gave up."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "effet": "zoom",
+      "texte": "You stopped after ten minutes against the brick wall."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "pose_brique",
+          "vers": 0.5,
+          "label": "STANDARD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 2026,
+          "a": 2027,
+          "texte": "2027"
+        }
+      ],
+      "effet": "impact",
+      "texte": "Effort is the only currency that never depreciates in football."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.2,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "zoom",
+      "texte": "Talent without work rate always ends up on the bench."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "NOBODY IS COMING",
+        "TO SAVE YOUR CAREER."
+      ]
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.8,
+          "label": "LEGEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "effet": "impact",
+      "texte": "Send this to the teammate who needs to run more."
+    }
+  ],
+  "youtube": {
+    "titre": "The Carlos Tevez Work Rate Mindset",
+    "description": "Why effort remains the only currency that never loses its value in football. Compare your training habits to a true legend.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#workrate",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez didn't just play, he hunted every single ball. Send this to your lazy teammate.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The Carlos Tevez inheritance. Effort doesn't depreciate. Send this to the coathanger who stops running early.",
+    "hashtags": [
+      "#tevez",
+      "#football",
+      "#motivation",
+      "#training"
+    ]
+  }
+}

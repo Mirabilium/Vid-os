@@ -1,0 +1,210 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez didn't run for the ball, he hunted it.",
+    "Why does your training stop the second nobody is watching?",
+    "Carlos Tevez never walked when he could sprint at ghosts.",
+    "Talent sits on the bench while endless work takes the pitch.",
+    "You know exactly why your last session ended early."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Carlos Tevez Inheritance",
+  "accroche": {
+    "petit": "Carlos Tevez didn't run,",
+    "grand": "he hunted the grass."
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez didn't run for the ball, he hunted it until the grass gave up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.7,
+          "label": "TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.9,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to rescue your ambitions at the local pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The psychologists call it immediate discounting.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "HABIT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0.2,
+          "a": 0.8,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here's the thing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.4,
+          "label": "TRUTH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Effort is the only currency that never depreciates.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "LEGACY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what to do. That is the problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "CHOICE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to the teammate who stops running at minute sixty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "START",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Carlos Tevez Inheritance",
+    "description": "Effort is the only currency that doesn't depreciate in football.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#FootballTraining",
+      "#WorkRate",
+      "#SoccerMotivation"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez didn't run for the ball, he hunted it. Send this to your teammate.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#Football",
+      "#WorkRate",
+      "#Training"
+    ]
+  },
+  "instagram": {
+    "description": "The relentless work rate of a legend compared to your training habits. Send this to the teammate who needs to hear it.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#FootballMotivation",
+      "#TrainingMindset",
+      "#Soccer"
+    ]
+  }
+}
