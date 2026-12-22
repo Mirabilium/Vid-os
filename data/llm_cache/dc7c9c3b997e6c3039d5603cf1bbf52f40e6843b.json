@@ -1,0 +1,220 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez never played for the win, he played to keep the clock from stopping.",
+    "Did Tevez actually buy extra time by running faster than everyone?",
+    "Every sprint Carlos Tevez made literally stopped the stadium clock.",
+    "Carlos Tevez ran so hard he kept reality from ending.",
+    "Why did Tevez play every single match like time was running out?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tevez Clock",
+  "accroche": {
+    "petit": "Carlos Tevez",
+    "grand": "never played to win."
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez never played for the win, he played to keep the clock from stopping.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He sprinted like the stadium would vanish the second time ran out.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every brutal tackle bought his teammates three extra seconds of existence.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the terrifying part.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The scoreboard timer was powered entirely by his lungs.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "If he walked, the grass simply ceased to be.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Ninety minutes became eternity.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Minute 90",
+          "grand": "Still running",
+          "coin": "Infinity"
+        }
+      ]
+    },
+    {
+      "texte": "Until he finally stopped.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the friend who never tracks back.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tevez Clock",
+    "description": "Carlos Tevez ran so hard he kept reality from ending on the pitch.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Striker"
+    ]
+  },
+  "tiktok": {
+    "description": "What if running faster literally bought your team extra time in the tournament? Send this to your hardest working teammate.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "Carlos Tevez never played for the win, he played to keep the clock from stopping. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Soccer"
+    ]
+  }
+}

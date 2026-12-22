@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Five English defenders had forty yards to stop Maradona.",
+    "Did five England players fail to stop Diego Maradona?",
+    "Forty yards separated five defenders from stopping Diego Maradona.",
+    "Maradona beat five defenders to score the best goal.",
+    "Five defenders watched Maradona run forty yards to score."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Geometry Lesson",
+  "accroche": {
+    "petit": "Forty yards.",
+    "grand": "Five defenders."
+  },
+  "plans": [
+    {
+      "texte": "Five English players had forty yards to stop Diego Maradona.",
+      "type": "terrain",
+      "titre": "THE GEOMETRY",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 40,
+          "nom": "Maradona"
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 55
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 58
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 6,
+          "x": 35,
+          "y": 65
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 12,
+          "x": 32,
+          "y": 70
+        },
+        {
+          "id": "e5",
+          "equipe": "B",
+          "n": 14,
+          "x": 40,
+          "y": 75
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            90
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "But they all ran the wrong way.",
+      "type": "terrain",
+      "titre": "WRONG PATHS",
+      "mouvements": [
+        {
+          "id": "e1",
+          "a": [
+            10,
+            55
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            58,
+            58
+          ]
+        },
+        {
+          "id": "e3",
+          "a": [
+            20,
+            65
+          ]
+        },
+        {
+          "id": "e4",
+          "a": [
+            50,
+            70
+          ]
+        },
+        {
+          "id": "e5",
+          "a": [
+            60,
+            75
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Maradona accelerated four times in sixty yards.",
+      "type": "terrain",
+      "titre": "FOUR PHASES",
+      "fleches": [
+        {
+          "de": "maradona",
+          "a": [
+            34,
+            50
+          ],
+          "style": "course"
+        },
+        {
+          "de": [
+            34,
+            50
+          ],
+          "a": [
+            34,
+            65
+          ],
+          "style": "course"
+        },
+        {
+          "de": [
+            34,
+            65
+          ],
+          "a": [
+            34,
+            80
+          ],
+          "style": "course"
+        },
+        {
+          "de": [
+            34,
+            80
+          ],
+          "a": [
+            34,
+            95
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Here is the thing: they chased his shadow.",
+      "type": "terrain",
+      "titre": "SHADOW PLAY",
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 30,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Send this to the teammate who never tracks back.",
+      "type": "liste",
+      "items": [
+        "Focus on the ball.",
+        "Stop the runner.",
+        "Track back now."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's 1986 Goal Decoded",
+    "description": "How did Maradona beat five defenders in forty yards? We break down the geometry of the Goal of the Century.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#FootballAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Forty yards, five defenders, zero chance. Why did England run the wrong way?",
+    "hashtags": [
+      "#Maradona",
+      "#1986",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Five defenders, one genius. Send this to the teammate who refuses to track back.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Soccer"
+    ]
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  }
+}

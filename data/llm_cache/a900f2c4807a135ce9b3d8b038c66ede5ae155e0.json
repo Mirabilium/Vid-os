@@ -1,0 +1,197 @@
+{
+  "accroches_testees": [
+    "You already know why you are stuck on the bench.",
+    "Your excuses stopped fooling the coach three games ago.",
+    "Ninety percent of substitutes blame luck instead of their stamina.",
+    "You missed five open passes because your first touch is lazy.",
+    "The excuse expiration date arrived the moment you missed practice."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Excuse Expiration Date",
+  "accroche": {
+    "petit": "STUCK ON",
+    "grand": "THE BENCH"
+  },
+  "plans": [
+    {
+      "texte": "You already know why you are stuck on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Stop blaming bad pitches and referees for your missed runs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pointe",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          " x": 0.6,
+          "de": 0,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to save your career at the local park.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "SOLO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without extra work always ends up watching from the sideline.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "croise",
+          "vers": 0.2,
+          "label": "BENCH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what to fix. That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TRUTH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who needs to wake up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "START",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0.5,
+          "a": 1,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Excuse Expiration Date",
+    "description": "Stop blaming bad luck and start putting in the work. Send this to your teammate who needs a reality check.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Your excuses expired three games ago. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#soccer",
+      "#mindset",
+      "#baller"
+    ]
+  },
+  "instagram": {
+    "description": "The hard truth about why you are still on the bench. Send this to that one friend who always blames the referee.",
+    "hashtags": [
+      "#football",
+      "#workrate",
+      "#grind"
+    ]
+  }
+}

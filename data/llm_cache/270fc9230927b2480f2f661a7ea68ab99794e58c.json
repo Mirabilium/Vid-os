@@ -1,0 +1,257 @@
+{
+  "accroches_testees": [
+    "Why do defenders look lost during Arsenal corners?",
+    "How does Arsenal score so many corner goals?",
+    "Why is Arsenal's corner routine impossible to stop?",
+    "The secret behind Arsenal's nineteen corner goals.",
+    "Why do markers freeze when Arsenal gets a corner?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Arsenal 2026 Corner Trap",
+  "accroche": {
+    "petit": "Arsenal's Corner Trap",
+    "grand": "Why defenders freeze"
+  },
+  "plans": [
+    {
+      "texte": "Why do defenders look lost during Arsenal corner kicks?",
+      "type": "terrain",
+      "titre": "THE CORNER TRAP",
+      "pions": [
+        {
+          "id": "raya",
+          "nom": "Raya",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "saliba",
+          "nom": "Saliba",
+          "equipe": "A",
+          "n": 2,
+          "x": 28,
+          "y": 20
+        },
+        {
+          "id": "gabriel",
+          "nom": "Gabriel",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "timber",
+          "nom": "Timber",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 18
+        },
+        {
+          "id": "calafiori",
+          "nom": "Calafiori",
+          "equipe": "A",
+          "n": 33,
+          "x": 30,
+          "y": 15
+        },
+        {
+          "id": "rice",
+          "nom": "Rice",
+          "equipe": "A",
+          "n": 41,
+          "x": 38,
+          "y": 15
+        },
+        {
+          "id": "saka",
+          "nom": "Saka",
+          "equipe": "A",
+          "n": 7,
+          "x": 68,
+          "y": 0
+        },
+        {
+          "id": "havertz",
+          "nom": "Havertz",
+          "equipe": "A",
+          "n": 29,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "b1",
+          "nom": "GK",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ]
+    },
+    {
+      "texte": "They scored nineteen goals from corners last season.",
+      "type": "texte",
+      "lignes": [
+        "19 GOALS",
+        "FROM CORNERS"
+      ]
+    },
+    {
+      "texte": "The taker waits while the team piles in.",
+      "type": "terrain",
+      "titre": "MASSING THE BOX",
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            65,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Two blockers move to screen the goalkeeper.",
+      "type": "terrain",
+      "titre": "THE SCREEN",
+      "mouvements": [
+        {
+          "id": "saliba",
+          "a": [
+            30,
+            8
+          ]
+        },
+        {
+          "id": "gabriel",
+          "a": [
+            38,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "saliba",
+          "a": "b1",
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "texte": "The rest time their runs perfectly.",
+      "type": "terrain",
+      "titre": "TIMING TRIGGER",
+      "mouvements": [
+        {
+          "id": "timber",
+          "a": [
+            20,
+            15
+          ]
+        },
+        {
+          "id": "havertz",
+          "a": [
+            48,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Now the defender faces a cruel choice.",
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "zones": [
+        {
+          "x": 20,
+          "y": 5,
+          "w": 28,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "FREE SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Do they follow the runner or stay put?",
+      "type": "terrain",
+      "titre": "THE FREEZE",
+      "fleches": [
+        {
+          "de": "timber",
+          "a": [
+            20,
+            5
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "The screen isolates the target man instantly.",
+      "type": "terrain",
+      "titre": "ISOLATION",
+      "focus": "timber"
+    },
+    {
+      "texte": "A free header is the only result.",
+      "type": "terrain",
+      "titre": "FREE HEADER",
+      "fleches": [
+        {
+          "de": "saka",
+          "a": "timber",
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "texte": "Is it a foul or just clever play?",
+      "type": "texte",
+      "lignes": [
+        "FOUL OR",
+        "TACTICAL?"
+      ]
+    },
+    {
+      "texte": "Send this to the friend who marks nobody.",
+      "type": "liste",
+      "items": [
+        "Screening",
+        "Timing",
+        "Isolation"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Arsenal Breaks Corner Defenses",
+    "description": "Arsenal's tactical masterclass on corners explained. See how their shield setup creates free headers every game.",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why nobody can stop Arsenal's corner routine. Tag your defender friend.",
+    "hashtags": [
+      "#Arsenal",
+      "#Arteta",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "The secret behind Arsenal's set-piece dominance. Send this to your teammate who loses his man.",
+    "hashtags": [
+      "#Arsenal",
+      "#PremierLeague",
+      "#SoccerAnalysis"
+    ]
+  }
+}

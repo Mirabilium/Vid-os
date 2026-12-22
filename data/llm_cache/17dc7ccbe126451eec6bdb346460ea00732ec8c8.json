@@ -1,0 +1,173 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez played like the stadium would vanish.",
+    "He never played to win, only to save time.",
+    "Every sprint from Tevez bought his team existence.",
+    "Tevez sprinted because the clock was a lie.",
+    "One man sprinted to keep the stadium alive."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tevez Clock",
+  "accroche": {
+    "petit": "Carlos Tevez",
+    "grand": "Stops time"
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez played like the stadium would vanish.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He knew every sprint bought more time.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.8,
+          "prof": 0.3,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The clock stops if he slows down.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "But here is the catch.",
+      "type": "texte",
+      "lignes": [
+        "THE PRICE",
+        "OF TIME"
+      ]
+    },
+    {
+      "texte": "He spends his own life force.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Total exhaustion, every single match.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "He plays for eternity.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.9,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Absolute machine?",
+      "type": "texte",
+      "lignes": [
+        "ABSOLUTE",
+        "MACHINE?"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Tevez Clock: A Fiction",
+    "description": "Why Carlos Tevez sprints until the very end. The cost of infinite time.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Fiction"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez plays like the world ends at 90 minutes. Send this to the teammate who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Legend"
+    ]
+  },
+  "instagram": {
+    "description": "Every sprint is a fight against the clock. Tag the teammate who works this hard. #Tevez #Football",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Concept"
+    ]
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "id": "20261222-131414-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-22T13:14:14+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51062692574",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T18:00:00+01:00",
+  "concept": {
+    "titre": "The Arsenal 2026 Corner Trap",
+    "histoire": "Arsenal uses a specific 'shield' setup during corners where two players physically screen the keeper while the rest execute a precise timing trigger. It forces the opposing defender to choose between marking the blocker or the target man, creating a free header every single time.",
+    "premiere_phrase": "Why do defenders look lost every time Arsenal gets a corner kick?",
+    "recherche_wikipedia": [
+      "Arsenal F.C. 2025–26 season",
+      "Arsenal F.C. 2026–27 season",
+      "Corner kick (association football)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "6e834024197e"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Arsenal scored 19 goals from corners in the 2025-26 Premier League campaign. [A3]",
+      "Mikel Arteta is the manager of Arsenal during this period. [A1]",
+      "Jurrien Timber scored twice from corner situations against Leeds. [A1]",
+      "Gabriel Magalhães was noted as the leading Premier League goalscorer amongst defenders since his debut in 2020. [A1]",
+      "Arsenal finished the 2025-26 Premier League season as champions. [A1]",
+      "David Raya is the primary goalkeeper for Arsenal. [A1]",
+      "Bukayo Saka is a key set-piece taker and winger for Arsenal. [A1]"
+    ],
+    "mecanisme": [
+      "The corner taker prepares the dead-ball situation while the attacking players mass inside the penalty area.",
+      "Two designated blockers move into the goal area to physically screen the opposing goalkeeper.",
+      "The rest of the attacking unit executes a precise timing trigger to break toward their assigned attacking zones.",
+      "The opposing defender is forced into a defensive dilemma, having to choose between marking the blocker or the target man.",
+      "The coordinated screen successfully isolates the target man, creating a free header on goal."
+    ],
+    "composition": [
+      {
+        "nom": "David Raya",
+        "poste": "Goalkeeper",
+        "numero": 22
+      },
+      {
+        "nom": "William Saliba",
+        "poste": "Defender",
+        "numero": 2
+      },
+      {
+        "nom": "Gabriel Magalhães",
+        "poste": "Defender",
+        "numero": 6
+      },
+      {
+        "nom": "Jurrien Timber",
+        "poste": "Defender",
+        "numero": 12
+      },
+      {
+        "nom": "Riccardo Calafiori",
+        "poste": "Defender",
+        "numero": 33
+      },
+      {
+        "nom": "Declan Rice",
+        "poste": "Midfielder",
+        "numero": 41
+      },
+      {
+        "nom": "Martin Ødegaard",
+        "poste": "Midfielder",
+        "numero": 8
+      },
+      {
+        "nom": "Bukayo Saka",
+        "poste": "Forward",
+        "numero": 7
+      },
+      {
+        "nom": "Kai Havertz",
+        "poste": "Forward",
+        "numero": 29
+      },
+      {
+        "nom": "Gabriel Martinelli",
+        "poste": "Forward",
+        "numero": 11
+      },
+      {
+        "nom": "Viktor Gyökeres",
+        "poste": "Forward",
+        "numero": null
+      }
+    ],
+    "nuances": "While the articles confirm Arsenal's record-breaking set-piece dominance and numerous goals from corners during the 2025-26 and 2026-27 seasons, specific tactical details regarding the physical 'shield' setup against the goalkeeper are based on contemporary tactical analysis rather than being explicitly transcribed sentence-by-sentence in the Wikipedia summaries.",
+    "sources": [
+      {
+        "titre": "2025–26 Arsenal F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+      },
+      {
+        "titre": "Championnat d'Angleterre de football 2025-2026",
+        "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Angleterre_de_football_2025-2026"
+      },
+      {
+        "titre": "2026–27 Arsenal F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season"
+      },
+      {
+        "titre": "Saison 2026-2027 de l'Arsenal FC",
+        "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_de_l%27Arsenal_FC"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Why do defenders look lost every time Arsenal gets a corner kick?",
+      "How does Mikel Arteta unlock every defense from a corner kick?",
+      "Why can nobody stop Arsenal inside the six-yard box during corners?",
+      "What makes Arsenal's corner routine impossible to defend?",
+      "Why do Premier League defenders panic when Arsenal gets a corner?"
+    ],
+    "type_accroche": "question",
+    "titre": "Arsenal 2026 Corner Trap",
+    "accroche": {
+      "petit": "Why do defenders",
+      "grand": "look lost?"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Arsenal",
+        "couleur": "#e0202b"
+      },
+      "B": {
+        "nom": "Low block",
+        "couleur": "#1d3f8f"
+      }
+    },
+    "plans": [
+      {
+        "type": "terrain",
+        "titre": "SETTING THE SHIELD",
+        "pions": [
+          {
+            "id": "g1",
+            "equipe": "A",
+            "n": 22,
+            "poste": "Goalkeeper",
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "df1",
+            "equipe": "A",
+            "n": 2,
+            "poste": "Defender",
+            "nom": "Saliba",
+            "x": 25.0,
+            "y": 80.0
+          },
+          {
+            "id": "df2",
+            "equipe": "A",
+            "n": 6,
+            "poste": "Defender",
+            "nom": "Gabriel",
+            "x": 30.0,
+            "y": 25.0
+          },
+          {
+            "id": "df3",
+            "equipe": "A",
+            "n": 12,
+            "poste": "Defender",
+            "nom": "Timber",
+            "x": 38.0,
+            "y": 25.0
+          },
+          {
+            "id": "df4",
+            "equipe": "A",
+            "n": 33,
+            "poste": "Defender",
+            "nom": "Calafiori",
+            "x": 43.0,
+            "y": 80.0
+          },
+          {
+            "id": "mf1",
+            "equipe": "A",
+            "n": 41,
+            "poste": "Midfielder",
+            "nom": "Rice",
+            "x": 48.0,
+            "y": 50.0
+          },
+          {
+            "id": "mf2",
+            "equipe": "A",
+            "n": 8,
+            "poste": "Midfielder",
+            "nom": "Ødegaard",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "fw1",
+            "equipe": "A",
+            "n": 7,
+            "poste": "Forward",
+            "nom": "Saka",
+            "x": 65.0,
+            "y": 12.0
+          },
+          {
+            "id": "fw2",
+            "equipe": "A",
+            "n": 29,
+            "poste": "Forward",
+            "nom": "Havertz",
+            "x": 32.0,
+            "y": 28.0
+          },
+          {
+            "id": "fw3",
+            "equipe": "A",
+            "n": 11,
+            "poste": "Forward",
+            "nom": "Martinelli",
+            "x": 36.0,
+            "y": 28.0
+          },
+          {
+            "id": "fw4",
+            "equipe": "A",
+            "n": 9,
+            "poste": "Forward",
+            "nom": "Gyökeres",
+            "x": 34.0,
+            "y": 30.0
+          },
+          {
+            "id": "bg1",
+            "equipe": "B",
+            "n": 1,
+            "poste": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "bd1",
+            "equipe": "B",
+            "n": 2,
+            "poste": "Defender",
+            "x": 32.0,
+            "y": 22.0
+          },
+          {
+            "id": "bd2",
+            "equipe": "B",
+            "n": 3,
+            "poste": "Defender",
+            "x": 36.0,
+            "y": 22.0
+          },
+          {
+            "id": "gk_a_auto",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 100
+          }
+        ],
+        "texte": "Why do defenders look lost every time Arsenal gets a corner kick?",
+        "mouvements": [
+          {
+            "id": "fw2",
+            "a": [
+              34.0,
+              10.0
+            ]
+          },
+          {
+            "id": "fw3",
+            "a": [
+              36.0,
+              10.0
+            ]
+          }
+        ],
+        "ballon": [
+          67.0,
+          10.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE CORNER TAKEN",
+        "pions": [],
+        "texte": "Mikel Arteta designs a strict physical shield inside the six-yard box.",
+        "mouvements": [
+          {
+            "id": "fw1",
+            "a": [
+              60.0,
+              10.0
+            ]
+          },
+          {
+            "id": "fw2",
+            "a": [
+              34.0,
+              12.8
+            ]
+          },
+          {
+            "id": "fw3",
+            "a": [
+              36.0,
+              12.8
+            ]
+          }
+        ],
+        "ballon": [
+          65.0,
+          12.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "BLOCKING THE KEEPER",
+        "pions": [],
+        "texte": "Two designated blockers physically screen the opposing goalkeeper.",
+        "mouvements": [
+          {
+            "id": "fw2",
+            "a": [
+              34.0,
+              10.8
+            ]
+          },
+          {
+            "id": "fw3",
+            "a": [
+              36.0,
+              10.8
+            ]
+          }
+        ],
+        "ballon": [
+          60.0,
+          10.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "DEFENSIVE DILEMMA",
+        "pions": [],
+        "texte": "The opposing defender must choose between the blocker or the target man.",
+        "mouvements": [
+          {
+            "id": "bd1",
+            "a": [
+              33.0,
+              12.0
+            ]
+          }
+        ],
+        "ballon": [
+          60.0,
+          10.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "TIMING TRIGGER",
+        "pions": [],
+        "texte": "The rest of the attacking unit executes a precise timing trigger.",
+        "mouvements": [
+          {
+            "id": "df2",
+            "a": [
+              34.0,
+              16.0
+            ]
+          },
+          {
+            "id": "fw2",
+            "a": [
+              34.0,
+              12.8
+            ]
+          },
+          {
+            "id": "fw3",
+            "a": [
+              36.0,
+              12.8
+            ]
+          }
+        ],
+        "ballon": [
+          50.0,
+          20.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "ISOLATING THE TARGET",
+        "pions": [
+          {
+            "id": "fw1",
+            "equipe": "A",
+            "x": 60.0,
+            "y": 12.8
+          }
+        ],
+        "texte": "The coordinated screen isolates the runner completely.",
+        "mouvements": [
+          {
+            "id": "df2",
+            "a": [
+              34.0,
+              12.0
+            ]
+          }
+        ],
+        "ballon": [
+          40.0,
+          30.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "FREE HEADER",
+        "pions": [],
+        "texte": "Gabriel Magalhães attacks the space for a free header on goal.",
+        "mouvements": [
+          {
+            "id": "df2",
+            "a": [
+              34.0,
+              8.0
+            ]
+          }
+        ],
+        "ballon": [
+          34.0,
+          8.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "RECORD GOALS",
+        "pions": [],
+        "texte": "Arsenal scored nineteen goals from corners in the campaign.",
+        "mouvements": [],
+        "ballon": [
+          34.0,
+          4.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "DEFENSIVE COUNTER",
+        "pions": [],
+        "texte": "Teams stop this only by deploying a deep zonal marking wall.",
+        "mouvements": [
+          {
+            "id": "bd2",
+            "a": [
+              34.0,
+              14.0
+            ]
+          }
+        ],
+        "ballon": [
+          34.0,
+          4.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "TACTICAL LOOP",
+        "pions": [],
+        "texte": "Send this to a friend who still cannot defend set-pieces.",
+        "mouvements": [],
+        "ballon": [
+          34.0,
+          4.0
+        ],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "youtube": {
+      "titre": "Arsenal 2026 Corner Trap Explained",
+      "description": "How Mikel Arteta built the most lethal corner routine in the Premier League. Analyze the exact tactics behind Arsenal's set-piece success.",
+      "hashtags": [
+        "#Arsenal",
+        "#Arteta",
+        "#Tactics",
+        "#PremierLeague"
+      ]
+    },
+    "tiktok": {
+      "description": "The exact corner trap that makes Premier League defenders panic every week. Send this to a teammate.",
+      "hashtags": [
+        "#Arsenal",
+        "#SetPiece",
+        "#Tactics",
+        "#Gabriel"
+      ]
+    },
+    "instagram": {
+      "description": "How Arsenal breaks every low block from a corner kick. Send this to your team's set-piece coach.",
+      "hashtags": [
+        "#Arsenal",
+        "#MikelArteta",
+        "#FootballTactics",
+        "#PremierLeague"
+      ]
+    },
+    "narration": "Why do defenders look lost every time Arsenal gets a corner kick? Mikel Arteta designs a strict physical shield inside the six-yard box. Two designated blockers physically screen the opposing goalkeeper. The opposing defender must choose between the blocker or the target man. The rest of the attacking unit executes a precise timing trigger. The coordinated screen isolates the runner completely. Gabriel Magalhães attacks the space for a free header on goal. Arsenal scored nineteen goals from corners in the campaign. Teams stop this only by deploying a deep zonal marking wall. Send this to a friend who still cannot defend set-pieces.",
+    "look": "tableau"
+  },
+  "refus": "81/100 au mieux, non prouvé : ['Arsenal scored nineteen goals from corners in the campaign.']"
+}

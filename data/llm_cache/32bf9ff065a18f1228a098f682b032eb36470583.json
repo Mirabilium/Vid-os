@@ -1,0 +1,162 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez played every match to stop time.",
+    "Did Tevez run just to keep the clock alive?",
+    "Tevez never played for wins, only for more time.",
+    "The secret behind every Tevez sprint revealed.",
+    "Tevez ran until the stadium vanished at ninety."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tevez Clock",
+  "accroche": {
+    "petit": "Carlos Tevez",
+    "grand": "Stopped Time"
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez never played to win, he played to keep the clock from stopping.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He believed the stadium would vanish at ninety minutes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Every sprint added a fraction of a second.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.8,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      }
+    },
+    {
+      "texte": "But here is the thing: the clock never hit ninety.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He ran forever to keep us all playing.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Run hard.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Tevez Clock Explained",
+    "description": "Was Carlos Tevez actually running to keep time alive? Send this to the teammate who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#FootballFiction",
+      "#TacticalAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez: The man who cheated the clock. Send this to your teammate who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Fiction"
+    ]
+  },
+  "instagram": {
+    "description": "What if Carlos Tevez ran to keep the game alive? Tag the friend who works harder than everyone else.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#SportsFiction"
+    ]
+  }
+}

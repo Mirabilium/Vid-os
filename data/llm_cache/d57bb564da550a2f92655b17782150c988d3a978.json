@@ -1,0 +1,210 @@
+{
+  "accroches_testees": [
+    "You already know why you are stuck on the bench.",
+    "Your poor training habits are why you never start.",
+    "Blaming bad luck will never fix your terrible first touch.",
+    "You missed practice again and expected a different result.",
+    "The excuse expiration date passed two seasons ago."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Excuse Expiration Date",
+  "accroche": {
+    "petit": "STUCK ON",
+    "grand": "THE BENCH"
+  },
+  "plans": [
+    {
+      "texte": "You already know why you are stuck on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "It is not the coach. It is not bad luck.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.3,
+          "label": "COACH",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You stopped running when the whistle blew.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ]
+    },
+    {
+      "texte": "While you slept, someone else hit the wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.3,
+          "label": "THEM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "WALL"
+        },
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.6,
+            0.5
+          ],
+          "texte": ""
+        }
+      ]
+    },
+    {
+      "texte": "The calendar keeps turning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TIME",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ]
+    },
+    {
+      "texte": "Your excuse expiration date is today.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ]
+    },
+    {
+      "texte": "Send this to your teammate who blames everyone else.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "FRIEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "The Excuse Expiration Date",
+    "description": "Stop blaming bad luck and look at your own training habits. Send this to a teammate who needs a reality check.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#motivation",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "You already know why you are stuck on the bench. Stop blaming the coach and start working.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "Your excuse expiration date arrived. Send this to the teammate who always blames bad luck instead of working harder.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#workrate"
+    ]
+  }
+}

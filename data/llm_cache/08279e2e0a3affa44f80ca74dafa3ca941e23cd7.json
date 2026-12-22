@@ -1,0 +1,938 @@
+{
+  "accroches_testees": [
+    "Why do defenders look lost every time Arsenal gets a corner kick?",
+    "How does Mikel Arteta score nineteen goals from simple corners?",
+    "Why can no defender stop Arsenal from scoring on every corner?",
+    "What makes Arsenal unstoppable during every single corner kick?",
+    "How do two Arsenal players completely trap the opposing goalkeeper?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Arsenal 2026 Corner Trap",
+  "accroche": {
+    "petit": "The corner trap",
+    "grand": "Why defenders look lost"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why do defenders look lost every time Arsenal gets a corner kick?",
+      "type": "terrain",
+      "titre": "THE CORNER SETUP",
+      "ballon": "a7",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 25,
+          "y": 70,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 43,
+          "y": 68,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 20,
+          "y": 75,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 34,
+          "y": 18,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [],
+      "fleches": []
+    },
+    {
+      "texte": "The corner taker prepares the dead-ball situation while attacking players mass inside the penalty area.",
+      "type": "terrain",
+      "titre": "THE MASSING SETUP",
+      "ballon": "a7",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 25,
+          "y": 70,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 43,
+          "y": 68,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 20,
+          "y": 75,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 34,
+          "y": 18,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a2",
+          "a": [
+            30,
+            20
+          ]
+        },
+        {
+          "id": "a5",
+          "a": [
+            38,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a2",
+          "a": [
+            30,
+            20
+          ],
+          "style": "course"
+        },
+        {
+          "de": "a5",
+          "a": [
+            38,
+            20
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "Two designated blockers move into the goal area to physically screen the opposing goalkeeper.",
+      "type": "terrain",
+      "titre": "THE KEEPER SCREEN",
+      "ballon": "a7",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 20,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 43,
+          "y": 68,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 38,
+          "y": 20,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 34,
+          "y": 18,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b1",
+          "a": [
+            34,
+            10
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 28,
+          "y": 6,
+          "w": 12,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ]
+    },
+    {
+      "texte": "The rest of the attacking unit executes a precise timing trigger to break toward their assigned zones.",
+      "type": "terrain",
+      "titre": "THE TIMING TRIGGER",
+      "ballon": "a7",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 20,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 43,
+          "y": 68,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 38,
+          "y": 20,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 34,
+          "y": 18,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a3",
+          "a": [
+            34,
+            25
+          ]
+        },
+        {
+          "id": "b4",
+          "a": [
+            34,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a3",
+          "a": [
+            34,
+            25
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "The opposing defender is forced into a defensive dilemma, having to choose between marking the blocker or the target man.",
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "ballon": "a7",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 20,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 34,
+          "y": 25,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 38,
+          "y": 20,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 15,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 15,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 32,
+          "y": 22,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b4",
+          "a": [
+            30,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b4",
+          "a": [
+            30,
+            20
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 23,
+          "w": 6,
+          "h": 6,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "The coordinated screen successfully isolates the target man, creating a free header on goal.",
+      "type": "terrain",
+      "titre": "THE FREE HEADER",
+      "ballon": "a3",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 20,
+          "nom": "Saliba"
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 6,
+          "x": 34,
+          "y": 25,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 75,
+          "nom": "Timber"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 33,
+          "x": 38,
+          "y": 20,
+          "nom": "Calafiori"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 60,
+          "nom": "Rice"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 10,
+          "nom": "Saka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 29,
+          "x": 30,
+          "y": 50,
+          "nom": "Havertz"
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 11,
+          "x": 40,
+          "y": 50,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10,
+          "nom": "GK"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 28,
+          "y": 15,
+          "nom": "Def"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 40,
+          "y": 15,
+          "nom": "Def"
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 20,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a3",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a7",
+          "a": "a3",
+          "style": "passe"
+        },
+        {
+          "de": "a3",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 10,
+          "w": 8,
+          "h": 10,
+          "couleur": "vert",
+          "label": "HEADER"
+        }
+      ]
+    },
+    {
+      "texte": "Send this to your friend who still defends man-to-man.",
+      "type": "liste",
+      "items": [
+        "Shield the keeper.",
+        "Trigger the run.",
+        "Score every time."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Arsenal Corner Trap",
+    "description": "Why defenders fail to stop Arsenal's set-piece routines. Send this to a teammate.",
+    "hashtags": [
+      "#Arsenal",
+      "#Arteta",
+      "#PremierLeague",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Mikel Arteta engineered the ultimate corner trap. Send this to your coach.",
+    "hashtags": [
+      "#Arsenal",
+      "#Gabriel",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The exact mechanism behind Arsenal's corner routine. Send this to your teammate who cannot defend set pieces.",
+    "hashtags": [
+      "#Arsenal",
+      "#PremierLeague",
+      "#SetPieces",
+      "#Football"
+    ]
+  }
+}

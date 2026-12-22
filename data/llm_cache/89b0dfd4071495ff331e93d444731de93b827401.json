@@ -1,0 +1,520 @@
+{
+  "accroches_testees": [
+    "Why do defenders look lost every time Arsenal gets a corner kick?",
+    "How do Arsenal score so easily from every corner?",
+    "Can any Premier League team stop Arsenal's corner routine?",
+    "Why is Arsenal's corner setup impossible to defend?",
+    "What makes Arsenal unstoppable during corner kicks?"
+  ],
+  "type_accroche": "question",
+  "titre": "Arsenal Corner Trap",
+  "accroche": {
+    "petit": "The corner trap",
+    "grand": "Why defenders look lost"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why do defenders look lost every time Arsenal gets a corner kick?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "raya",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "saliba",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 12
+        },
+        {
+          "id": "gabriel",
+          "equipe": "A",
+          "n": 6,
+          "x": 38,
+          "y": 10
+        },
+        {
+          "id": "timber",
+          "equipe": "A",
+          "n": 12,
+          "x": 32,
+          "y": 15
+        },
+        {
+          "id": "calafiori",
+          "equipe": "A",
+          "n": 33,
+          "x": 36,
+          "y": 15
+        },
+        {
+          "id": "rice",
+          "equipe": "A",
+          "n": 41,
+          "x": 34,
+          "y": 18
+        },
+        {
+          "id": "odegaard",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "saka",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "havertz",
+          "equipe": "A",
+          "n": 29,
+          "x": 34,
+          "y": 8
+        },
+        {
+          "id": "martinelli",
+          "equipe": "A",
+          "n": 11,
+          "x": 3,
+          "y": 20
+        },
+        {
+          "id": "gyokeres",
+          "equipe": "A",
+          "n": 9,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 2,
+          "x": 33,
+          "y": 7
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 3,
+          "x": 35,
+          "y": 7
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 10
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 5,
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "d6",
+          "equipe": "B",
+          "n": 7,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "d7",
+          "equipe": "B",
+          "n": 8,
+          "x": 25,
+          "y": 35
+        },
+        {
+          "id": "d8",
+          "equipe": "B",
+          "n": 9,
+          "x": 43,
+          "y": 35
+        },
+        {
+          "id": "d9",
+          "equipe": "B",
+          "n": 10,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "d10",
+          "equipe": "B",
+          "n": 11,
+          "x": 18,
+          "y": 40
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "THE DEAD BALL"
+    },
+    {
+      "texte": "Arsenal scored nineteen goals from corners in the twenty twenty-five campaign.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "RECORD GOALS",
+      "stats": [
+        {
+          "label": "Goals",
+          "valeur": "19",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Bukayo Saka prepares the dead-ball situation out wide.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            62,
+            18
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "WIDE DELIVERY"
+    },
+    {
+      "texte": "Two designated blockers move directly into the goal area.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "timber",
+          "a": [
+            32,
+            9
+          ]
+        },
+        {
+          "id": "calafiori",
+          "a": [
+            36,
+            9
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "timber",
+          "a": [
+            32,
+            9
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 4,
+          "w": 8,
+          "h": 6,
+          "couleur": "vert",
+          "label": "SCREEN"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Blockers",
+          "sur": "timber"
+        }
+      ],
+      "ballon": "saka",
+      "titre": "THE SHIELD"
+    },
+    {
+      "texte": "They physically screen the opposing goalkeeper inside the box.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "gk",
+          "a": [
+            34,
+            5
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "timber",
+          "a": "gk",
+          "style": "danger"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "etiquette_focus": "gk",
+      "ballon": "saka",
+      "titre": "GK BLOCKED"
+    },
+    {
+      "texte": "The rest of the attacking unit masses inside the penalty area.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            38,
+            12
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "BOX MASSING"
+    },
+    {
+      "texte": "A precise timing trigger breaks the defensive structure.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            38,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "gabriel",
+          "a": [
+            38,
+            8
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "TIMING TRIGGER"
+    },
+    {
+      "texte": "The opposing defender faces an instant tactical dilemma.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            33,
+            9
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 32,
+          "y": 6,
+          "w": 5,
+          "h": 5,
+          "couleur": "rouge",
+          "label": "DILEMMA"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "DEFENSIVE DILEMMA"
+    },
+    {
+      "texte": "He must choose between marking the blocker or the target man.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            32,
+            9
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d1",
+          "a": "timber",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "THE CHOICE"
+    },
+    {
+      "texte": "Gabriel Magalhães remains the ultimate target in the zone.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 36,
+          "y": 6,
+          "w": 6,
+          "h": 6,
+          "couleur": "vert",
+          "label": "TARGET"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Gabriel",
+          "sur": "gabriel"
+        }
+      ],
+      "ballon": "saka",
+      "titre": "TARGET MAN"
+    },
+    {
+      "texte": "The coordinated screen successfully isolates him completely.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "d2",
+          "a": [
+            35,
+            11
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d2",
+          "a": "d1",
+          "style": "adverse"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "saka",
+      "titre": "ISOLATION"
+    },
+    {
+      "texte": "This creates a free header on goal every single time.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            38,
+            6
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "gabriel",
+          "a": [
+            38,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "gabriel",
+      "titre": "FREE HEADER"
+    },
+    {
+      "texte": "Send this to the friend who still concedes at every corner.",
+      "type": "liste",
+      "items": [
+        "Shield the keeper.",
+        "Timing trigger.",
+        "Free header."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Arsenal's Unstoppable Corner Trap Explained",
+    "description": "How Mikel Arteta's side uses a physical shield setup to score from every corner kick.",
+    "hashtags": [
+      "#Arsenal",
+      "#Arteta",
+      "#PremierLeague",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Why defenders cannot stop Arsenal's corner routine. Send this to a teammate!",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#Gabriel",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "The exact corner trap Mikel Arteta uses to dominate the Premier League. Send this to your coach.",
+    "hashtags": [
+      "#Arsenal",
+      "#PremierLeague",
+      "#Tactics",
+      "#Football"
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "20261222-131647-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-22T13:16:47+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "51062692574",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T18:00:00+01:00",
+  "concept": {
+    "titre": "The excuse expiration date",
+    "histoire": "Addressing players who blame bad luck, coaches, or bad pitches instead of looking at their own habits.",
+    "premiere_phrase": "You already know why you are stuck on the bench.",
+    "recherche_wikipedia": [
+      "Stan Lee"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "9de56953f425"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You already know why you are stuck on the bench.",
+      "Why is your name still written on the substitutes bench?",
+      "Eighty percent of players blame the coach when they fail.",
+      "Your excuse expiration date arrived three seasons ago.",
+      "Stop blaming the turf when your first touch dies."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Excuse Expiration Date",
+    "accroche": {
+      "petit": "STUCK ON",
+      "grand": "THE BENCH"
+    },
+    "plans": [
+      {
+        "texte": "You already know why you are stuck on the bench.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "assis",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Nobody is coming to rescue you at the local pitch.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "marche",
+            "vers": 0.6,
+            "label": "SOLO",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "You blame the bad turf, the referee, and the coach.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pointe",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "EXCUSE",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "gris",
+            "vers": 0.72,
+            "label": "REALITY",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the hard truth.",
+        "type": "texte",
+        "lignes": [
+          "THE HARD TRUTH",
+          "NO MORE EXCUSES."
+        ]
+      },
+      {
+        "texte": "Talent without midnight work ends up watching from the sideline.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "frappe",
+            "puis": "pousse",
+            "vers": 0.4,
+            "label": "GRIND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.65,
+            "de": 0,
+            "a": 1,
+            "gris": false,
+            "texte": "WALL"
+          },
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "vers": [
+              0.62,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The clock is ticking down.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "court",
+            "vers": 0.7,
+            "label": "TIME",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.7,
+            "de": 0,
+            "a": 0.6,
+            "texte": "2026"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "You know exactly what you need to fix.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "agenouille",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "FOCUS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "That is the real problem.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "bras_leves",
+            "vers": 0.5,
+            "label": "AWAKE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Tag your teammate who needs to wake up.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "celebre",
+            "vers": 0.5,
+            "label": "START NOW",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Excuse Expiration Date",
+      "description": "Stop blaming bad luck and start fixing your habits. Send this to your teammate.",
+      "hashtags": [
+        "#football",
+        "#motivation",
+        "#mindset"
+      ]
+    },
+    "tiktok": {
+      "description": "Your excuse expiration date arrived. Stop blaming the coach and put in the work. Tag your teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#mindset"
+      ]
+    },
+    "instagram": {
+      "description": "Nobody is coming to rescue you at the local pitch. Send this to the teammate who needs to hear the truth.",
+      "hashtags": [
+        "#football",
+        "#grind",
+        "#training"
+      ]
+    },
+    "narration": "You already know why you are stuck on the bench. Nobody is coming to rescue you at the local pitch. You blame the bad turf, the referee, and the coach. But here is the hard truth. Talent without midnight work ends up watching from the sideline. The clock is ticking down. You know exactly what you need to fix. That is the real problem. Tag your teammate who needs to wake up.",
+    "look": "neon"
+  },
+  "refus": "84/100 au mieux"
+}

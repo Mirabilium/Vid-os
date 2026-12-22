@@ -1,0 +1,364 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez never played for the win, he played to keep the clock from stopping.",
+    "Carlos Tevez ran so the stadium would not vanish into thin air.",
+    "Every sprint Carlos Tevez made added ninety seconds to the universe.",
+    "Carlos Tevez sprinted because stopping the run meant stopping time itself.",
+    "The scoreboard clock only moved when Carlos Tevez's legs kept turning."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tevez Clock",
+  "accroche": {
+    "petit": "He refused",
+    "grand": "to stop running"
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez never played for the win, he played to keep the clock from stopping.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The scoreboard timer was powered entirely by his lungs.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "court",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "If he walked, the grass simply ceased to be.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He chased every lost ball across the turf.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Buying twenty extra seconds with every desperate tackle.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the terrifying catch.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1b4d3e",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The tournament rules demanded ninety minutes flat.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Match · Final",
+          "grand": "90 Minutes",
+          "coin": "Strict"
+        }
+      ]
+    },
+    {
+      "texte": "So he sprinted faster into stoppage time.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.2,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Stretching the final whistle across decades.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.8,
+          "prof": 0.4,
+          "vers": 0.3,
+          "action": "celebre",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Until the stadium lights finally gave up.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Keep running.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "ct",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1b4d3e",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tevez Clock",
+    "description": "Carlos Tevez ran to keep time alive. Send this to the friend who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#History"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez played to keep the clock from stopping. Send this to your fittest teammate. #Tevez #Football #Soccer",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Carlos Tevez ran so the stadium wouldn't vanish. Send this to the friend who runs too much on the pitch. #Tevez #Football #Soccer",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Soccer"
+    ]
+  }
+}

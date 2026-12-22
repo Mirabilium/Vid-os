@@ -1,0 +1,344 @@
+{
+  "id": "20261222-125541-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-22T12:55:41+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "51062692574",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T18:00:00+01:00",
+  "concept": {
+    "titre": "The 1986 Maradona Geometry Lesson",
+    "histoire": "Diego Maradona covers sixty yards against England in 1986 using four distinct acceleration phases. We map the exact distance between Player Five and the goal line.",
+    "premiere_phrase": "Five English players had forty yards to stop Diego Maradona, and they all ran the wrong way.",
+    "recherche_wikipedia": [
+      "1986 FIFA World Cup",
+      "England v Argentina (1986 FIFA World Cup)"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 9,
+    "fingerprint": "17c93c87d0d2"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "The 1986 Maradona Geometry Lesson",
+    "faits_verifies": [
+      "The 1986 FIFA World Cup was held in Mexico from 31 May to 29 June 1986. [A1]",
+      "Colombia was originally chosen to host the competition by FIFA, but withdrew in November 1982 due to economic reasons. [A1]",
+      "Mexico was selected as the replacement host in May 1983, becoming the first country to host the World Cup more than once. [A1]",
+      "Argentina won the World Cup, capturing their second title after 1978. [A1]",
+      "Argentina was captained by twenty-five-year-old Diego Maradona. [A1]",
+      "Diego Maradona scored his Hand of God goal and another voted the Goal of the Century in the same quarter-final match against England. [A1]",
+      "Diego Maradona scored a total of five goals during the tournament and created another five for his teammates. [A1]",
+      "Argentina defeated West Germany 3-2 in the final at Mexico City's Estadio Azteca. [A1]",
+      "(anecdote) The Mexican wave spectator phenomenon was popularized worldwide after featuring during the 1986 tournament. [A1]",
+      "(anecdote) Because 1986 was declared the International Year of Peace by the United Nations, stadium advertising boards displayed FIFA and UN logos with the legend Football for Peace – Peace Year. [A1]"
+    ],
+    "anecdotes": [
+      "The Mexican wave spectator phenomenon was popularized worldwide after featuring during the 1986 tournament. [A1]",
+      "Because 1986 was declared the International Year of Peace by the United Nations, stadium advertising boards displayed FIFA and UN logos with the legend Football for Peace – Peace Year. [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Diego Maradona",
+        "etiquette": "Argentina captain and star player"
+      }
+    ],
+    "citations": [
+      {
+        "texte": "The politics of soccer make me nostalgic for the politics of the Middle East.",
+        "auteur": "Henry Kissinger",
+        "source": "A1"
+      }
+    ],
+    "nuances": "The provided Wikipedia articles confirm Diego Maradona's role, the match against England, and his iconic goals in the 1986 World Cup, but they do not detail the specific sixty-yard acceleration phases or the exact distance between Player Five and the goal line.",
+    "archives": [
+      "Diego Maradona 1986 World Cup",
+      "Estadio Azteca 1986",
+      "Argentina England 1986 World Cup",
+      "1986 FIFA World Cup"
+    ],
+    "sources": [
+      {
+        "titre": "1986 FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+      },
+      {
+        "titre": "1986 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      },
+      {
+        "titre": "Coupe intercontinentale de la FIFA",
+        "url": "https://fr.wikipedia.org/wiki/Coupe_intercontinentale_de_la_FIFA"
+      }
+    ],
+    "articles_images": [
+      "2025_FIFA_Intercontinental_Cup.webp"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Five English players watched Maradona run past them all.",
+      "Did five English players stop the wrong Diego Maradona?",
+      "Diego Maradona beat five players with one legendary run.",
+      "One man against five defenders, who really won?",
+      "Watch how five defenders failed to stop Diego Maradona."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Maradona Geometry Lesson",
+    "accroche": {
+      "petit": "Five defenders, one goal.",
+      "grand": "They ran the wrong way."
+    },
+    "plans": [
+      {
+        "texte": "Five English players had one chance to stop Diego Maradona.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "maradona",
+            "equipe": "A",
+            "n": 10,
+            "x": 34,
+            "y": 20
+          },
+          {
+            "id": "e1",
+            "equipe": "B",
+            "n": 2,
+            "x": 20,
+            "y": 30
+          },
+          {
+            "id": "e2",
+            "equipe": "B",
+            "n": 3,
+            "x": 30,
+            "y": 35
+          },
+          {
+            "id": "e3",
+            "equipe": "B",
+            "n": 4,
+            "x": 40,
+            "y": 35
+          },
+          {
+            "id": "e4",
+            "equipe": "B",
+            "n": 5,
+            "x": 34,
+            "y": 40
+          },
+          {
+            "id": "e5",
+            "equipe": "B",
+            "n": 6,
+            "x": 50,
+            "y": 30
+          },
+          {
+            "id": "gk",
+            "equipe": "B",
+            "n": 1,
+            "x": 34,
+            "y": 5
+          },
+          {
+            "id": "a1",
+            "equipe": "A",
+            "n": 7,
+            "x": 10,
+            "y": 25
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 9,
+            "x": 60,
+            "y": 25
+          },
+          {
+            "id": "b1",
+            "equipe": "B",
+            "n": 7,
+            "x": 15,
+            "y": 45
+          },
+          {
+            "id": "b2",
+            "equipe": "B",
+            "n": 8,
+            "x": 25,
+            "y": 50
+          },
+          {
+            "id": "b3",
+            "equipe": "B",
+            "n": 9,
+            "x": 45,
+            "y": 50
+          },
+          {
+            "id": "b4",
+            "equipe": "B",
+            "n": 10,
+            "x": 55,
+            "y": 45
+          },
+          {
+            "id": "gka",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 95
+          }
+        ],
+        "titre": "THE ANGLE OF ATTACK",
+        "ballon": "maradona"
+      },
+      {
+        "texte": "But they all chased shadows in the wrong direction.",
+        "type": "terrain",
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              10
+            ]
+          },
+          {
+            "id": "e1",
+            "a": [
+              15,
+              25
+            ]
+          },
+          {
+            "id": "e2",
+            "a": [
+              25,
+              30
+            ]
+          },
+          {
+            "id": "e3",
+            "a": [
+              45,
+              30
+            ]
+          },
+          {
+            "id": "e4",
+            "a": [
+              34,
+              25
+            ]
+          },
+          {
+            "id": "e5",
+            "a": [
+              55,
+              25
+            ]
+          }
+        ],
+        "titre": "WRONG DIRECTION",
+        "ballon": "maradona"
+      },
+      {
+        "texte": "Maradona accelerated through the heart of the defense.",
+        "type": "terrain",
+        "mouvements": [
+          {
+            "id": "maradona",
+            "a": [
+              34,
+              5
+            ]
+          },
+          {
+            "id": "gk",
+            "a": [
+              30,
+              2
+            ]
+          }
+        ],
+        "titre": "PURE VELOCITY",
+        "ballon": "maradona"
+      },
+      {
+        "texte": "It was the defining moment of the 1986 World Cup.",
+        "type": "texte",
+        "lignes": [
+          "1986",
+          "WORLD CUP",
+          "MEXICO"
+        ]
+      },
+      {
+        "texte": "He created five goals for his teammates that tournament.",
+        "type": "liste",
+        "items": [
+          "Five assists",
+          "Five goals",
+          "One trophy"
+        ]
+      },
+      {
+        "texte": "Was it brilliance, or just poor defensive geometry?",
+        "type": "texte",
+        "lignes": [
+          "PURE",
+          "GENIUS",
+          "OR",
+          "LUCK?"
+        ]
+      },
+      {
+        "texte": "Send this to the friend who blames the defenders.",
+        "type": "texte",
+        "lignes": [
+          "SEND TO",
+          "A FRIEND"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "Maradona's Geometry Lesson",
+      "description": "How Diego Maradona dismantled England in 1986. A tactical breakdown of the Goal of the Century.",
+      "hashtags": [
+        "#Maradona",
+        "#WorldCup",
+        "#Football"
+      ]
+    },
+    "tiktok": {
+      "description": "Maradona vs five defenders. Who had the better angle?",
+      "hashtags": [
+        "#Maradona",
+        "#1986",
+        "#Soccer"
+      ]
+    },
+    "instagram": {
+      "description": "Maradona's masterclass against England. Send this to the teammate who never tracks back.",
+      "hashtags": [
+        "#Maradona",
+        "#Legend",
+        "#Football"
+      ]
+    },
+    "narration": "Five English players had one chance to stop Diego Maradona. But they all chased shadows in the wrong direction. Maradona accelerated through the heart of the defense. It was the defining moment of the 1986 World Cup. He created five goals for his teammates that tournament. Was it brilliance, or just poor defensive geometry? Send this to the friend who blames the defenders.",
+    "look": "tableau"
+  },
+  "refus": "55/100 au mieux"
+}

@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "Five English players failed to stop Diego Maradona.",
+    "Did five English players run the wrong way?",
+    "Diego Maradona beat five players with pure geometry.",
+    "Why did five defenders ignore Diego Maradona's path?",
+    "One man against five, yet they all failed."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Geometry Lesson",
+  "accroche": {
+    "petit": "FIVE PLAYERS",
+    "grand": "THE WRONG WAY"
+  },
+  "plans": [
+    {
+      "texte": "Five English players had one chance to stop Diego Maradona.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "eng1",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 50
+        },
+        {
+          "id": "eng2",
+          "equipe": "B",
+          "n": 4,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "eng3",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 55
+        },
+        {
+          "id": "eng4",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 52
+        },
+        {
+          "id": "eng5",
+          "equipe": "B",
+          "n": 8,
+          "x": 43,
+          "y": 52
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "titre": "THE ANGLE OF ATTACK",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He accelerates, forcing them to retreat instantly.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            55
+          ]
+        },
+        {
+          "id": "eng1",
+          "a": [
+            28,
+            60
+          ]
+        },
+        {
+          "id": "eng2",
+          "a": [
+            40,
+            60
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "The defenders backpedal, creating a massive gap.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            65
+          ]
+        },
+        {
+          "id": "eng3",
+          "a": [
+            34,
+            68
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "They expect a pass to his teammate.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "eng4",
+          "a": [
+            20,
+            65
+          ]
+        },
+        {
+          "id": "eng5",
+          "a": [
+            48,
+            65
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "But Maradona ignores the overlap.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            80
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "He cuts inside, defying their containment line.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            90
+          ]
+        },
+        {
+          "id": "eng3",
+          "a": [
+            30,
+            92
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Suddenly, the goalkeeper is completely isolated.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            98
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "One touch, and the angle vanishes.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            102
+          ]
+        }
+      ],
+      "ballon": "maradona"
+    },
+    {
+      "texte": "It was not luck; it was pure geometry.",
+      "type": "liste",
+      "items": [
+        "Predictable pathing",
+        "Defensive hesitation",
+        "Individual brilliance"
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who never passes.",
+      "type": "liste",
+      "items": [
+        "Ball hog",
+        "Or genius?"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's 1986 Geometry Lesson",
+    "description": "How Diego Maradona dismantled the English defense in 1986. Analyzing the tactical failure of the five defenders.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Maradona beat five players with geometry in 1986. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#Maradona",
+      "#Mexico86",
+      "#FootballAnalysis"
+    ]
+  },
+  "instagram": {
+    "description": "Five defenders, one goal. How Maradona's 1986 run changed football geometry forever. Tag a teammate who needs to see this.",
+    "hashtags": [
+      "#Maradona",
+      "#1986WorldCup",
+      "#TacticalAnalysis"
+    ]
+  }
+}

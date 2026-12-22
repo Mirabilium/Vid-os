@@ -1,0 +1,269 @@
+{
+  "accroches_testees": [
+    "Five English players had forty yards to stop Diego Maradona.",
+    "Did five English defenders help Maradona score his greatest goal?",
+    "Why did five English players run away from Diego Maradona?",
+    "Diego Maradona beat five defenders in forty yards of space.",
+    "The 1986 goal was a geometry lesson for English defenders."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Geometry Lesson",
+  "accroche": {
+    "petit": "Five English players",
+    "grand": "Forty yards to fail"
+  },
+  "plans": [
+    {
+      "texte": "Five English players had forty yards to stop Diego Maradona.",
+      "type": "terrain",
+      "titre": "THE WRONG WAY",
+      "pions": [
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 2,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 3,
+          "x": 35,
+          "y": 55
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 5,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 6,
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 35,
+          "y": 70,
+          "nom": "Maradona"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            40
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "It was the 1986 World Cup quarter-final.",
+      "type": "terrain",
+      "titre": "MEXICO 1986",
+      "pions": [
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 35,
+          "y": 40
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            20
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "Maradona accelerated through four distinct phases.",
+      "type": "terrain",
+      "titre": "FOUR PHASES",
+      "pions": [
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 35,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            35,
+            10
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "The English defensive line retreated.",
+      "type": "terrain",
+      "titre": "STATIC DEFENSE",
+      "pions": [
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d3",
+          "a": [
+            40,
+            5
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "They prioritized the space, not the man.",
+      "type": "terrain",
+      "titre": "SPACE VS MAN",
+      "pions": [
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 5,
+          "x": 45,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d4",
+          "a": [
+            50,
+            10
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "Maradona exploited this geometry.",
+      "type": "terrain",
+      "titre": "GEOMETRY LESSON",
+      "pions": [
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 35,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            34,
+            5
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "He turned sixty yards into a tactical nightmare.",
+      "type": "terrain",
+      "titre": "TACTICAL NIGHTMARE",
+      "pions": [
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            34,
+            0
+          ]
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "He finished the run at the goal line.",
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "pions": [
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 0
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "texte": "Was it brilliance or a defensive collapse?",
+      "type": "liste",
+      "items": [
+        "Brilliance",
+        "Collapse"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona: 1986 Geometry Lesson",
+    "description": "Analyzing the tactical breakdown of Maradona's iconic run. Why did five defenders fail to stop him?",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Five defenders, forty yards, one legend. Why did England's defense vanish?",
+    "hashtags": [
+      "#Maradona",
+      "#1986",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The math behind Maradona's greatest goal. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Tactics"
+    ]
+  }
+}

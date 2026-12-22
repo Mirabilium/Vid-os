@@ -1,0 +1,256 @@
+{
+  "accroches_testees": [
+    "Five English players watched Maradona run past them all.",
+    "Did five English players stop the wrong Diego Maradona?",
+    "Diego Maradona beat five players with one legendary run.",
+    "One man against five defenders, who really won?",
+    "Watch how five defenders failed to stop Diego Maradona."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Maradona Geometry Lesson",
+  "accroche": {
+    "petit": "Five defenders, one goal.",
+    "grand": "They ran the wrong way."
+  },
+  "plans": [
+    {
+      "texte": "Five English players had one chance to stop Diego Maradona.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "e1",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "e2",
+          "equipe": "B",
+          "n": 3,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "id": "e3",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 35
+        },
+        {
+          "id": "e4",
+          "equipe": "B",
+          "n": 5,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "e5",
+          "equipe": "B",
+          "n": 6,
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 7,
+          "x": 10,
+          "y": 25
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 9,
+          "x": 60,
+          "y": 25
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 7,
+          "x": 15,
+          "y": 45
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 8,
+          "x": 25,
+          "y": 50
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 9,
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 10,
+          "x": 55,
+          "y": 45
+        },
+        {
+          "id": "gka",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        }
+      ],
+      "titre": "THE ANGLE OF ATTACK",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "But they all chased shadows in the wrong direction.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            10
+          ]
+        },
+        {
+          "id": "e1",
+          "a": [
+            15,
+            25
+          ]
+        },
+        {
+          "id": "e2",
+          "a": [
+            25,
+            30
+          ]
+        },
+        {
+          "id": "e3",
+          "a": [
+            45,
+            30
+          ]
+        },
+        {
+          "id": "e4",
+          "a": [
+            34,
+            25
+          ]
+        },
+        {
+          "id": "e5",
+          "a": [
+            55,
+            25
+          ]
+        }
+      ],
+      "titre": "WRONG DIRECTION",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "Maradona accelerated through the heart of the defense.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "maradona",
+          "a": [
+            34,
+            5
+          ]
+        },
+        {
+          "id": "gk",
+          "a": [
+            30,
+            2
+          ]
+        }
+      ],
+      "titre": "PURE VELOCITY",
+      "ballon": "maradona"
+    },
+    {
+      "texte": "It was the defining moment of the 1986 World Cup.",
+      "type": "texte",
+      "lignes": [
+        "1986",
+        "WORLD CUP",
+        "MEXICO"
+      ]
+    },
+    {
+      "texte": "He created five goals for his teammates that tournament.",
+      "type": "liste",
+      "items": [
+        "Five assists",
+        "Five goals",
+        "One trophy"
+      ]
+    },
+    {
+      "texte": "Was it brilliance, or just poor defensive geometry?",
+      "type": "texte",
+      "lignes": [
+        "PURE",
+        "GENIUS",
+        "OR",
+        "LUCK?"
+      ]
+    },
+    {
+      "texte": "Send this to the friend who blames the defenders.",
+      "type": "texte",
+      "lignes": [
+        "SEND TO",
+        "A FRIEND"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Maradona's Geometry Lesson",
+    "description": "How Diego Maradona dismantled England in 1986. A tactical breakdown of the Goal of the Century.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Maradona vs five defenders. Who had the better angle?",
+    "hashtags": [
+      "#Maradona",
+      "#1986",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Maradona's masterclass against England. Send this to the teammate who never tracks back.",
+    "hashtags": [
+      "#Maradona",
+      "#Legend",
+      "#Football"
+    ]
+  }
+}
