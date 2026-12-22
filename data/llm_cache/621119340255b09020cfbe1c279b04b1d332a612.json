@@ -1,0 +1,160 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez ran like his childhood was chasing him.",
+    "He sprinted like he was running from his past.",
+    "Tevez never stopped running, even at the very end.",
+    "Why did Carlos Tevez never stop running for us?",
+    "Every sprint by Tevez was a debt to pay."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Last Dance of the Street King",
+  "accroche": {
+    "petit": "He ran forever.",
+    "grand": "Childhood chasing him."
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez ran like his childhood was chasing him.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Dirt pitches built those lungs.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Then came the trophies.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "But the cost? Constant noise.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "He chose the dirt over the gold.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.8,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Run home.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Last Dance of Tevez",
+    "description": "Why Carlos Tevez never stopped running. Send this to the friend who gives everything on the pitch.",
+    "hashtags": [
+      "#Tevez",
+      "#Apache",
+      "#FootballLegend"
+    ]
+  },
+  "tiktok": {
+    "description": "He ran like his childhood was chasing him. Send this to your teammate who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#StreetFootball",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Every sprint tells a story. Share this with the person who still plays for the love of the game.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#FootballStory",
+      "#Legends"
+    ]
+  }
+}

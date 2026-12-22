@@ -1,0 +1,249 @@
+{
+  "id": "20261222-163042-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-22T16:30:42+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 3,
+  "gh_run_id": "51109765962",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T22:00:00+01:00",
+  "concept": {
+    "titre": "The Last Dance of the Street King",
+    "histoire": "Carlos Tevez steps onto the pitch for one final match, running until his lungs burn like he is still playing on the dirt pitches of Apache. Every sprint tells a story of a boy who never forgot where he came from.",
+    "premiere_phrase": "Carlos Tevez didn't just run on a football pitch; he ran like someone was chasing his entire childhood.",
+    "recherche_wikipedia": [
+      "Carlos Tevez"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "4493371ce7ed"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Carlos Tevez didn't just run on a pitch.",
+      "Why did Carlos Tevez sprint like his life depended on it?",
+      "Every sprint by Carlos Tevez told a forgotten street story.",
+      "Carlos Tevez ran until his lungs burned for the Apache dirt.",
+      "He played every single match like it was his very last."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Last Dance of the Street King",
+    "accroche": {
+      "petit": "Apache street king",
+      "grand": "Ran like chased"
+    },
+    "plans": [
+      {
+        "texte": "Carlos Tevez didn't just run on a football pitch; he ran like someone was chasing his entire childhood.",
+        "type": "pixel",
+        "decor": "rue_nuit",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Born in Fuerte Apache, a ball made of rags was his only ticket out.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "While others walked, he chased every lost cause into the corner.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.6,
+            "prof": 0.4,
+            "vers": 0.2,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "Champions Leagues and Premier League titles followed him across the globe.",
+        "type": "pixel",
+        "decor": "trophees",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the twist. Millions in the bank could not buy back the dirt pitches.",
+        "type": "pixel",
+        "decor": "chambre",
+        "ecran": {
+          "grand": "416K",
+          "petit": "views",
+          "legende": "street king returns"
+        }
+      },
+      {
+        "texte": "He walked away from European giants to finish where it all began.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "One final match for the badge on his chest.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.45,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to the teammate who never tracks back.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Last Dance of Carlos Tevez",
+      "description": "Why Carlos Tevez ran like his life depended on every single sprint.",
+      "hashtags": [
+        "#CarlosTevez",
+        "#Football",
+        "#StreetFootball"
+      ]
+    },
+    "tiktok": {
+      "description": "He never forgot where he came from. Send this to your hardest working teammate.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#BocaJuniors"
+      ]
+    },
+    "instagram": {
+      "description": "The street king who never stopped running. Send this to the teammate who runs the most.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#Soccer"
+      ]
+    },
+    "narration": "Carlos Tevez didn't just run on a football pitch; he ran like someone was chasing his entire childhood. Born in Fuerte Apache, a ball made of rags was his only ticket out. While others walked, he chased every lost cause into the corner. Champions Leagues and Premier League titles followed him across the globe. But here is the twist. Millions in the bank could not buy back the dirt pitches. He walked away from European giants to finish where it all began. One final match for the badge on his chest. Send this to the teammate who never tracks back.",
+    "look": "pixel"
+  },
+  "refus": "86/100 au mieux"
+}

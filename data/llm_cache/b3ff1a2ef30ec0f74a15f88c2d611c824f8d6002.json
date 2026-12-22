@@ -1,0 +1,248 @@
+{
+  "accroches_testees": [
+    "Why was it impossible to pass through City's midfield?",
+    "How did Carlos Tevez paralyze every Premier League team?",
+    "Why did opponents constantly bypass their own midfielders?",
+    "The simple trick that ruined every City opponent's build-up.",
+    "How Tevez turned City's pressing into a defensive weapon."
+  ],
+  "type_accroche": "question",
+  "titre": "The Tevez Tactical Trap",
+  "accroche": {
+    "petit": "TEVEZ'S DEFENSIVE TRAP",
+    "grand": "WHY MIDFIELDS FAILED"
+  },
+  "plans": [
+    {
+      "texte": "Why was it impossible to play through Manchester City's midfield in twenty ten?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "ct",
+          "nom": "Tevez",
+          "poste": "Forward",
+          "equipe": "A",
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "vk",
+          "nom": "Kompany",
+          "poste": "Defender",
+          "equipe": "A",
+          "x": 34,
+          "y": 85
+        },
+        {
+          "id": "yt",
+          "nom": "Toure",
+          "poste": "Midfielder",
+          "equipe": "A",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ds",
+          "nom": "Silva",
+          "poste": "Midfielder",
+          "equipe": "A",
+          "x": 48,
+          "y": 50
+        },
+        {
+          "id": "jl",
+          "nom": "Lescott",
+          "poste": "Defender",
+          "equipe": "A",
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "x": 48,
+          "y": 30
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "x": 34,
+          "y": 35
+        }
+      ],
+      "titre": "THE TEVEZ TRAP",
+      "ballon": [
+        34,
+        20
+      ]
+    },
+    {
+      "texte": "Carlos Tevez spearheaded a ruthless high press.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "ct",
+          "a": [
+            34,
+            38
+          ]
+        }
+      ],
+      "titre": "THE TRIGGER",
+      "ballon": [
+        34,
+        20
+      ]
+    },
+    {
+      "texte": "He positioned himself to cut off the opponent's pivot.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "ct",
+          "a": "b4",
+          "style": "danger"
+        }
+      ],
+      "titre": "BLOCKING THE LANE",
+      "ballon": [
+        34,
+        20
+      ]
+    },
+    {
+      "texte": "This forced the center-backs to avoid the middle.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "b2",
+          "a": [
+            10,
+            20
+          ]
+        },
+        {
+          "id": "b3",
+          "a": [
+            58,
+            20
+          ]
+        }
+      ],
+      "titre": "NO SHORT OPTIONS",
+      "ballon": [
+        34,
+        20
+      ]
+    },
+    {
+      "texte": "They were compelled to play predictable long balls.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "b1",
+          "a": [
+            34,
+            80
+          ],
+          "style": "passe"
+        }
+      ],
+      "titre": "FORCED LONG BALLS",
+      "ballon": [
+        34,
+        80
+      ]
+    },
+    {
+      "texte": "Vincent Kompany stepped up to anticipate the flight.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vk",
+          "a": [
+            34,
+            75
+          ]
+        }
+      ],
+      "focus": "vk",
+      "titre": "COMPACT DEFENSE",
+      "ballon": [
+        34,
+        80
+      ]
+    },
+    {
+      "texte": "City recovered possession and countered instantly.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vk",
+          "a": [
+            34,
+            60
+          ]
+        },
+        {
+          "id": "ds",
+          "a": [
+            34,
+            55
+          ]
+        }
+      ],
+      "titre": "INSTANT COUNTER",
+      "ballon": [
+        34,
+        60
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who ignores the pivot.",
+      "type": "liste",
+      "items": [
+        "Watch the pivot",
+        "Trigger the press",
+        "Force the long ball"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Tevez's Pressing Ruined Midfields",
+    "description": "Discover how Carlos Tevez used a specific tactical trap to force opponents into long balls. Perfect for understanding 2010s Manchester City.",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "The tactical trap that defined 2010 City. Send this to the teammate who ignores the pivot! #Tevez #ManCity #FootballTactics",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "Carlos Tevez's defensive masterclass at Manchester City. Why was it impossible to play through them? Send this to your favorite center-back. #Tevez #ManCity #Tactics",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#Tactics"
+    ]
+  }
+}

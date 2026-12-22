@@ -1,0 +1,220 @@
+{
+  "accroches_testees": [
+    "Why was it impossible to pass through City in 2010?",
+    "How did Tevez trap every opponent in 2010?",
+    "Why did Mancini’s City force every long ball?",
+    "How did Carlos Tevez stop teams from playing?",
+    "Why was playing against City a tactical nightmare?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Carlos Tevez Defensive Trap",
+  "accroche": {
+    "petit": "Midfield trap",
+    "grand": "How Tevez choked the game"
+  },
+  "plans": [
+    {
+      "titre": "THE TEVEZ TRAP",
+      "texte": "Why was it impossible to play through City’s midfield in 2010?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "tevez",
+          "nom": "Tevez",
+          "poste": "Forward",
+          "equipe": "A",
+          "x": 34,
+          "y": 85
+        },
+        {
+          "id": "silva",
+          "nom": "Silva",
+          "poste": "Midfielder",
+          "equipe": "A",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "toure",
+          "nom": "Toure",
+          "poste": "Midfielder",
+          "equipe": "A",
+          "x": 48,
+          "y": 60
+        },
+        {
+          "id": "kompany",
+          "nom": "Kompany",
+          "poste": "Defender",
+          "equipe": "A",
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "lescott",
+          "nom": "Lescott",
+          "poste": "Defender",
+          "equipe": "A",
+          "x": 10,
+          "y": 40
+        },
+        {
+          "id": "opp1",
+          "nom": "Opp",
+          "poste": "Midfielder",
+          "equipe": "B",
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "opp2",
+          "nom": "Opp",
+          "poste": "Defender",
+          "equipe": "B",
+          "x": 20,
+          "y": 90
+        },
+        {
+          "id": "opp3",
+          "nom": "Opp",
+          "poste": "Defender",
+          "equipe": "B",
+          "x": 48,
+          "y": 90
+        }
+      ],
+      "ballon": "opp2"
+    },
+    {
+      "titre": "BLOCKING THE PIVOT",
+      "texte": "Carlos Tevez didn't just chase; he shadowed the opponent's pivot.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "tevez",
+          "a": [
+            34,
+            72
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "tevez",
+          "a": "opp1",
+          "style": "danger"
+        }
+      ],
+      "focus": "tevez",
+      "ballon": "opp2"
+    },
+    {
+      "titre": "FORCING THE LONG BALL",
+      "texte": "By cutting off short lanes, he trapped them into a dead end.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 25,
+          "y": 65,
+          "w": 18,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "LANE CLOSED"
+        }
+      ],
+      "ballon": "opp2"
+    },
+    {
+      "titre": "THE KOMPANY WALL",
+      "texte": "Panicked defenders were forced to launch predictable long balls.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "opp2",
+          "a": [
+            34,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "opp2",
+          "a": [
+            34,
+            45
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "opp2"
+    },
+    {
+      "titre": "AERIAL DOMINANCE",
+      "texte": "Vincent Kompany simply anticipated the flight and reclaimed possession.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kompany",
+          "a": [
+            34,
+            45
+          ]
+        }
+      ],
+      "focus": "kompany",
+      "ballon": "kompany"
+    },
+    {
+      "titre": "THE TRAP REPEATS",
+      "texte": "This cycle kept the ball away from Toure and Silva.",
+      "type": "terrain",
+      "liens": [
+        [
+          "tevez",
+          "opp1"
+        ],
+        [
+          "kompany",
+          "opp2"
+        ]
+      ],
+      "ballon": "kompany"
+    },
+    {
+      "titre": "EFFICIENT PRESSURE",
+      "texte": "Send this to the teammate who never tracks back.",
+      "type": "liste",
+      "items": [
+        "Tevez pressed smart.",
+        "Kompany cleaned up.",
+        "Opponents crumbled."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Tevez trapped opponents",
+    "description": "Tactical analysis of how Carlos Tevez weaponized his pressing at Manchester City. See how he forced opponents to play into Vincent Kompany.",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Tevez turned pressing into a defensive trap. Send this to your striker. #Tevez #ManCity #FootballTactics",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "The Carlos Tevez defensive trap. Send this to a teammate who needs to learn how to press. #Tevez #ManCity #Tactics",
+    "hashtags": [
+      "#Tevez",
+      "#ManCity",
+      "#Tactics"
+    ]
+  }
+}

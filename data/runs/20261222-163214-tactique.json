@@ -1,0 +1,316 @@
+{
+  "id": "20261222-163214-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-22T16:32:14+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51109765962",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T22:00:00+01:00",
+  "concept": {
+    "titre": "Carlos Tevez's Defensive Trap at Manchester City",
+    "histoire": "How Carlos Tevez weaponized his pressing in the 2010/11 season at Manchester City by cutting off the opponent's pivot, forcing predictable long balls straight to Vincent Kompany.",
+    "premiere_phrase": "Why was it impossible to play a simple pass through Manchester City's midfield during the twenty ten to eleven season?",
+    "recherche_wikipedia": [
+      "Carlos Tevez",
+      "2010-11 Manchester City F.C. season",
+      "Roberto Mancini"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 9,
+    "fingerprint": "9531522d4fcf"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "Carlos Tevez was appointed club captain of Manchester City on 18 August 2010. [A1]",
+      "Roberto Mancini managed Manchester City during the 2010–11 season. [A3]",
+      "Tevez was the team's top goalscorer with 21 goals in all competitions during the 2010–11 season. [A1]",
+      "Manchester City finished third in the Premier League in the 2010–11 season. [A3]",
+      "Tevez was extremely useful when possession was lost and excelled at pressing opponents. [A1]",
+      "Vincent Kompany was a key defender for Manchester City during this era. [A3]"
+    ],
+    "mecanisme": [
+      "The forward initiates a high press from the front line to disrupt the opponent's build-up.",
+      "The forward positions himself to block the passing lane to the opponent's defensive midfielder.",
+      "The opponent's center-backs are forced to bypass the midfield due to the lack of a short passing option.",
+      "The opponent is compelled to play long balls toward the strikers.",
+      "The central defender anticipates the aerial ball to regain possession for the team."
+    ],
+    "composition": [
+      {
+        "nom": "Carlos Tevez",
+        "poste": "Forward",
+        "numero": null
+      },
+      {
+        "nom": "Vincent Kompany",
+        "poste": "Defender",
+        "numero": null
+      },
+      {
+        "nom": "Yaya Toure",
+        "poste": "Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "David Silva",
+        "poste": "Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Joleon Lescott",
+        "poste": "Defender",
+        "numero": null
+      }
+    ],
+    "nuances": "While Tevez's high work rate and pressing ability are well-documented in the provided articles, the specific tactical 'trap' forcing balls to Kompany is a tactical interpretation of his defensive role rather than a direct quote from the source material. The articles confirm his defensive contribution but do not explicitly detail the specific 'pivot-cutting' mechanism.",
+    "sources": [
+      {
+        "titre": "Carlos Tevez",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      },
+      {
+        "titre": "Carlos Tévez",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_T%C3%A9vez"
+      },
+      {
+        "titre": "2010–11 Manchester City F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Manchester_City_F.C._season"
+      },
+      {
+        "titre": "Saison 2015-2016 du Manchester City FC",
+        "url": "https://fr.wikipedia.org/wiki/Saison_2015-2016_du_Manchester_City_FC"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Why was it impossible to pass through City in 2010?",
+      "How did Tevez trap every opponent in 2010?",
+      "Why did Mancini’s City force every long ball?",
+      "How did Carlos Tevez stop teams from playing?",
+      "Why was playing against City a tactical nightmare?"
+    ],
+    "type_accroche": "question",
+    "titre": "The Carlos Tevez Defensive Trap",
+    "accroche": {
+      "petit": "Midfield trap",
+      "grand": "How Tevez choked the game"
+    },
+    "plans": [
+      {
+        "titre": "THE TEVEZ TRAP",
+        "texte": "Why was it impossible to play through City’s midfield in 2010?",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "tevez",
+            "nom": "Tevez",
+            "poste": "Forward",
+            "equipe": "A",
+            "x": 34,
+            "y": 85
+          },
+          {
+            "id": "silva",
+            "nom": "Silva",
+            "poste": "Midfielder",
+            "equipe": "A",
+            "x": 20,
+            "y": 60
+          },
+          {
+            "id": "toure",
+            "nom": "Toure",
+            "poste": "Midfielder",
+            "equipe": "A",
+            "x": 48,
+            "y": 60
+          },
+          {
+            "id": "kompany",
+            "nom": "Kompany",
+            "poste": "Defender",
+            "equipe": "A",
+            "x": 34,
+            "y": 40
+          },
+          {
+            "id": "lescott",
+            "nom": "Lescott",
+            "poste": "Defender",
+            "equipe": "A",
+            "x": 10,
+            "y": 40
+          },
+          {
+            "id": "opp1",
+            "nom": "Opp",
+            "poste": "Midfielder",
+            "equipe": "B",
+            "x": 34,
+            "y": 70
+          },
+          {
+            "id": "opp2",
+            "nom": "Opp",
+            "poste": "Defender",
+            "equipe": "B",
+            "x": 20,
+            "y": 90
+          },
+          {
+            "id": "opp3",
+            "nom": "Opp",
+            "poste": "Defender",
+            "equipe": "B",
+            "x": 48,
+            "y": 90
+          }
+        ],
+        "ballon": "opp2"
+      },
+      {
+        "titre": "BLOCKING THE PIVOT",
+        "texte": "Carlos Tevez didn't just chase; he shadowed the opponent's pivot.",
+        "type": "terrain",
+        "mouvements": [
+          {
+            "id": "tevez",
+            "a": [
+              34,
+              72
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "tevez",
+            "a": "opp1",
+            "style": "danger"
+          }
+        ],
+        "focus": "tevez",
+        "ballon": "opp2"
+      },
+      {
+        "titre": "FORCING THE LONG BALL",
+        "texte": "By cutting off short lanes, he trapped them into a dead end.",
+        "type": "terrain",
+        "zones": [
+          {
+            "x": 25,
+            "y": 65,
+            "w": 18,
+            "h": 15,
+            "couleur": "rouge",
+            "label": "LANE CLOSED"
+          }
+        ],
+        "ballon": "opp2"
+      },
+      {
+        "titre": "THE KOMPANY WALL",
+        "texte": "Panicked defenders were forced to launch predictable long balls.",
+        "type": "terrain",
+        "mouvements": [
+          {
+            "id": "opp2",
+            "a": [
+              34,
+              30
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "opp2",
+            "a": [
+              34,
+              45
+            ],
+            "style": "passe"
+          }
+        ],
+        "ballon": "opp2"
+      },
+      {
+        "titre": "AERIAL DOMINANCE",
+        "texte": "Vincent Kompany simply anticipated the flight and reclaimed possession.",
+        "type": "terrain",
+        "mouvements": [
+          {
+            "id": "kompany",
+            "a": [
+              34,
+              45
+            ]
+          }
+        ],
+        "focus": "kompany",
+        "ballon": "kompany"
+      },
+      {
+        "titre": "THE TRAP REPEATS",
+        "texte": "This cycle kept the ball away from Toure and Silva.",
+        "type": "terrain",
+        "liens": [
+          [
+            "tevez",
+            "opp1"
+          ],
+          [
+            "kompany",
+            "opp2"
+          ]
+        ],
+        "ballon": "kompany"
+      },
+      {
+        "titre": "EFFICIENT PRESSURE",
+        "texte": "Send this to the teammate who never tracks back.",
+        "type": "liste",
+        "items": [
+          "Tevez pressed smart.",
+          "Kompany cleaned up.",
+          "Opponents crumbled."
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "How Tevez trapped opponents",
+      "description": "Tactical analysis of how Carlos Tevez weaponized his pressing at Manchester City. See how he forced opponents to play into Vincent Kompany.",
+      "hashtags": [
+        "#Tevez",
+        "#ManCity",
+        "#Tactics"
+      ]
+    },
+    "tiktok": {
+      "description": "How Tevez turned pressing into a defensive trap. Send this to your striker. #Tevez #ManCity #FootballTactics",
+      "hashtags": [
+        "#Tevez",
+        "#ManCity",
+        "#FootballTactics"
+      ]
+    },
+    "instagram": {
+      "description": "The Carlos Tevez defensive trap. Send this to a teammate who needs to learn how to press. #Tevez #ManCity #Tactics",
+      "hashtags": [
+        "#Tevez",
+        "#ManCity",
+        "#Tactics"
+      ]
+    },
+    "narration": "Why was it impossible to play through City’s midfield in 2010? Carlos Tevez didn't just chase; he shadowed the opponent's pivot. By cutting off short lanes, he trapped them into a dead end. Panicked defenders were forced to launch predictable long balls. Vincent Kompany simply anticipated the flight and reclaimed possession. This cycle kept the ball away from Toure and Silva. Send this to the teammate who never tracks back.",
+    "look": "tableau"
+  },
+  "refus": "80/100 au mieux, non prouvé : ['The specific tactical setup of Tevez blocking the pivot is a generic representation not tied to a specific match date or opponent, making the tactical claim anecdotal rather than historical fact.', 'The coordinates provided for the players do not correspond to any specific historical match data from the 2010-11 season.']"
+}

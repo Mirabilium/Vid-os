@@ -1,0 +1,195 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez never cared about hostile away atmospheres, even when the away supporters are actual Roman gladiators.",
+    "Why did Carlos Tevez refuse to track back against the Roman Empire?",
+    "Playing at the Colosseum on a Tuesday night is tougher than you think.",
+    "Carlos Tevez got a red card and decided to outrun the entire Praetorian Guard.",
+    "Caesar tried to offer Carlos Tevez a loan move to Rome."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Carlos Tevez Fights the Roman Empire",
+  "accroche": {
+    "petit": "Colosseum away day",
+    "grand": "Tevez vs Rome"
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez never cared about hostile away atmospheres.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Even when the supporters are actual Roman gladiators.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "guard",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "garde",
+          "maillot": "#8b0000",
+          "short": "#b8860b",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He got sent off on a brutal away day at the Colosseum.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "And simply out-runs the entire Praetorian Guard.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Caesar tried to offer him a loan move.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "caesar",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#b8860b",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "But Tevez refuses to track back on a Tuesday in Rome.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to a friend who never tracks back.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "carlos",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Carlos Tevez Fights the Roman Empire",
+    "description": "Carlos Tevez gets sent off at the Colosseum and out-runs the Praetorian Guard. Send this to a friend who hates tracking back.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#Football",
+      "#Parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When Carlos Tevez plays a Tuesday away match in ancient Rome. Send this to your lazy teammate.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Carlos Tevez takes a red card at the Colosseum. Send this to the friend who refuses to defend.",
+    "hashtags": [
+      "#CarlosTevez",
+      "#Football",
+      "#Comedy"
+    ]
+  }
+}
