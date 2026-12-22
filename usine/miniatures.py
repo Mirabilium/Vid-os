@@ -10,7 +10,7 @@ import base64
 import datetime as dt
 import html
 import json
-import re
+import unicodedata
 from pathlib import Path
 
 import cv2
@@ -205,6 +205,14 @@ def _texte(txt: str, x: float, larg: float, ancre: str) -> str:
 def fabriquer(b: dict, P: dict, chs: list[dict], seed: int, out: Path, k: int = 0) -> Path:
     from playwright.sync_api import sync_playwright
     b = {"texte": "", "numero": "10", "nom": "", **{x: y for x, y in b.items() if y is not None}}
+    norme = lambda x: "".join(c for c in unicodedata.normalize("NFKD", str(x or "").lower()) if c.isalnum())     # noqa: E731
+    effectif = [(j, e) for e in "AB" for j in (P.get("composition") or {}).get(e) or [] if isinstance(j, dict)] + \
+               [(j, j.get("equipe") or "A") for s in chs for p in s["plans"] for j in p.get("pions") or []]
+    vrai = next(((j, e) for j, e in effectif if norme(b["nom"]) and norme(j.get("nom")) == norme(b["nom"])), None)
+    if vrai:                                                    # nom, numéro et équipe viennent toujours de la composition
+        b.update(nom=vrai[0]["nom"], numero=vrai[0].get("n") or b["numero"], equipe=vrai[1])
+    else:
+        b["nom"] = ""
     b["cote"] = "gauche" if "gauche" in str(b.get("cote_heros")) else "droite"
     b["couleur"] = b.get("couleur") if b.get("couleur") in TEINTES else "rouge"
     b["equipe"] = "B" if b.get("equipe") == "B" else "A"

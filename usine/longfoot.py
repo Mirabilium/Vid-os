@@ -532,6 +532,14 @@ def produire(run: Run, P: dict, chs: list[dict], seed: int, extrait: bool = Fals
     run.step("voix")
     humaines = voixlongue.narrer([s["narration"] for s in chs], run.dir, tag)
     run.d["voix"] = humaines[0]["moteur"] if humaines else "edge"
+    prevu = sum(v["duration"] for v in humaines or []) + len(chs) * (carton + 0.22)
+    if humaines and not extrait and SAFE_MIN_S * 0.9 < prevu < SAFE_MIN_S + 25:       # juste sous les 8 minutes : débit ralenti de quelques %, imperceptible
+        f = max(0.92, prevu / (SAFE_MIN_S + 25))
+        log.info("Voix ralentie de %.1f %% pour dépasser 8 minutes", (1 - f) * 100)
+        for v in humaines:
+            lent = v["audio"].replace(".wav", ".lent.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["audio"], "-af", f"atempo={f:.4f}", lent], check=True)
+            v.update(audio=lent, duration=v["duration"] / f, words=[{**w, "s": w["s"] / f, "e": w["e"] / f} for w in v["words"]])
     for k, s in enumerate(chs):
         v = humaines[k] if humaines else narrate(s["narration"], voix, L.get("debit", "+3%"), run.dir, f"{tag}-s{k}")
         if v.get("moteur") == "aucun":
@@ -782,7 +790,12 @@ def run_analyse(sujet: str | None = None, test: bool = False, heure: str | None 
         graine = random.randint(1, 10**6)
         v = produire(run, P, chs, graine)
         run.step("miniature")
-        m = miniatures.creer(P, chs, graine, Path(v["miniature"]), run)
+        fournie = foot.ROOT / "miniatures" / f"{script}.jpg"
+        if script and fournie.exists():                     # miniature choisie par le propriétaire : utilisée telle quelle
+            Path(v["miniature"]).write_bytes(fournie.read_bytes())
+            m = {"note": 100, "source": "fournie par le propriétaire"}
+        else:
+            m = miniatures.creer(P, chs, graine, Path(v["miniature"]), run)
         run.d["miniature"] = m
         q, meta = note_finale(v, ed), textes(P, D, v)
         if m["note"] < int(L.get("miniature_note_min", 95)):
