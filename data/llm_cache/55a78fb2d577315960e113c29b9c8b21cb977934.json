@@ -1,0 +1,211 @@
+{
+  "accroches_testees": [
+    "You are watching two different strikers play the exact same match.",
+    "Why does your striker vanish while the other hunts every ball?",
+    "Eighty minutes of running versus eighty minutes of waiting.",
+    "One player chases the ball, the other waits for a bus.",
+    "Carlos Tevez never stopped running, but your striker stopped trying."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+  "accroche": {
+    "petit": "Same ninety minutes,",
+    "grand": "two opposite worlds."
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different strikers play the exact same match.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.35,
+          "label": "CARLOS TEVEZ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One chases every lost ball like his rent is due.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.45,
+          "label": "THE WORKER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other stands waiting for a clean pass that never arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "celebre",
+          "puis": "court",
+          "vers": 0.55,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.57,
+          "de": 0,
+          "a": 0.6,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Watch the worker build a fortress while the waiter fades into gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.55,
+          "pose": "pousse",
+          "puis": "pose_brique",
+          "vers": 0.55,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "allonge",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.67,
+          "de": 0.6,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one wears your jersey on Sunday?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.35,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Carlos Tevez Hustle vs The Standing Statue",
+    "description": "Two players on the pitch: one chases every lost ball, the other waits for a clean pass. Send this to your striker.",
+    "hashtags": [
+      "#carlostevez",
+      "#manchestercity",
+      "#tactics",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "One builds a fortress, the other fades into gray. Tag that one teammate who never tracks back.",
+    "hashtags": [
+      "#carlostevez",
+      "#manchestercity",
+      "#football",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "The worker versus the waiter on every Sunday league pitch. Send this to the friend who stands still for ninety minutes.",
+    "hashtags": [
+      "#carlostevez",
+      "#football",
+      "#tactics",
+      "#soccer"
+    ]
+  }
+}

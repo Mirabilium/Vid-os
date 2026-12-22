@@ -1,0 +1,270 @@
+{
+  "id": "20261222-190433-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-22T19:04:33+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 2,
+  "gh_run_id": "51143493124",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T22:00:00+01:00",
+  "concept": {
+    "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+    "histoire": "Two players on the pitch: one chases every lost ball like Carlos Tevez at Manchester City, the other stands waiting for a clean pass. Watch the worker build a fortress of possession while the waiter fades into gray.",
+    "premiere_phrase": "You are watching two different strikers play the exact same ninety minutes.",
+    "recherche_wikipedia": [
+      "Carlos Tevez"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "85f24fd2ee0e"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You are watching two different strikers play the exact same ninety minutes.",
+      "Most strikers wait inside the box while one hunts every single loose ball.",
+      "Why does one forward build a fortress while the other fades into gray?",
+      "Every match features one ghost striker and one relentless runner.",
+      "You run eighty minutes for nothing while your striker waits for tap-ins."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+    "accroche": {
+      "petit": "Two strikers played",
+      "grand": "the exact same match."
+    },
+    "plans": [
+      {
+        "texte": "You are watching two different strikers play the exact same ninety minutes.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "court",
+            "vers": 0.35,
+            "label": "THE RUNNER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE STATUE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.35,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "foule": {
+          "n": 20,
+          "rouges": [
+            3,
+            11
+          ]
+        },
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One chases every lost ball across the entire pitch.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.35,
+            "pose": "court",
+            "vers": 0.55,
+            "label": "THE RUNNER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE STATUE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.55,
+            "de": 0,
+            "a": 1,
+            "vers": [
+              0.6,
+              0.4
+            ]
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "The other stands completely still waiting for a clean pass.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "vers": 0.27,
+            "label": "THE RUNNER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE STATUE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Watch the worker build a brick wall of pure possession.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE WORKER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE WAITER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.8
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "While the waiter slowly fades into absolute gray.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE WORKER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE WAITER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0.8,
+            "a": 1,
+            "gris": true
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "But here is the real question for your next match.",
+        "type": "texte",
+        "lignes": [
+          "ARE YOU BUILDING",
+          "OR JUST WAITING?"
+        ]
+      },
+      {
+        "texte": "Which one are you sending this to right now?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "vers": 0.5,
+            "label": "TAG YOUR MATE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "SEND"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Carlos Tevez Hustle vs The Standing Statue",
+      "description": "Two strikers on the pitch, but only one builds a fortress. Send this to your teammate who never tracks back.",
+      "hashtags": [
+        "#Tevez",
+        "#FootballTactics",
+        "#Striker"
+      ]
+    },
+    "tiktok": {
+      "description": "The Carlos Tevez hustle compared to the standing statue striker. Send this to the laziest player on your team.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#Strikers"
+      ]
+    },
+    "instagram": {
+      "description": "Worker or waiter? Watch how one striker builds a wall while the other fades. Tag your teammate who refuses to run.",
+      "hashtags": [
+        "#Tevez",
+        "#FootballAnalysis",
+        "#Soccer"
+      ]
+    },
+    "narration": "You are watching two different strikers play the exact same ninety minutes. One chases every lost ball across the entire pitch. The other stands completely still waiting for a clean pass. Watch the worker build a brick wall of pure possession. While the waiter slowly fades into absolute gray. But here is the real question for your next match. Which one are you sending this to right now?",
+    "look": "neon"
+  },
+  "refus": "89/100 au mieux"
+}

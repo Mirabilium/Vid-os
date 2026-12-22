@@ -1,0 +1,284 @@
+{
+  "accroches_testees": [
+    "Carlos Tevez ran like someone was chasing his childhood.",
+    "Why did Carlos Tevez sprint like his life depended on it?",
+    "He played every single minute like he was still on dirt.",
+    "Carlos Tevez never stopped running away from the Apache.",
+    "Ten miles of pure lungs on every single pitch."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Last Dance of the Street King",
+  "accroche": {
+    "petit": "He never stopped",
+    "grand": "running home."
+  },
+  "plans": [
+    {
+      "texte": "Carlos Tevez ran like someone was chasing his childhood.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "From dirt pitches in Fuerte Apache to millions watching.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Every sprint told a story of pure survival.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Trophies piled up.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Final · 2008",
+          "grand": "Won 1-0",
+          "coin": "his goal"
+        }
+      ]
+    },
+    {
+      "texte": "But the lungs start burning.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "One final match remains.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He leaves everything on the grass.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.6,
+          "prof": 0.3,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag the teammate who never tracks back.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "tevez",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Last Dance of Carlos Tevez",
+    "description": "He ran like someone was chasing his childhood. Watch the final sprint.",
+    "hashtags": [
+      "#Tevez",
+      "#Football",
+      "#Argentina"
+    ]
+  },
+  "tiktok": {
+    "description": "Carlos Tevez didn't just run on a football pitch. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#Tevez",
+      "#BocaJuniors",
+      "#StreetFootball"
+    ]
+  },
+  "instagram": {
+    "description": "The street king leaves it all behind. Send this to the friend who never stops running.",
+    "hashtags": [
+      "#Tevez",
+      "#Apache",
+      "#Football"
+    ]
+  }
+}
