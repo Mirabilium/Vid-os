@@ -12,8 +12,9 @@ Anonymat : jamais le prénom du propriétaire ici, écrire « propriétaire ».
 ## Ce qui tourne
 - 5 vidéos courtes par jour, EN LIGNE à 14h, 18h, 20h, 22h, minuit (Paris), fabriquées jusqu'à 5 h avant. TikTok + YouTube par Zernio, Instagram par Buffer.
 - 2 analyses longues par semaine (mercredi 18h30, dimanche 17h30) : `usine/longfoot.py`, plus de 8 min, 95/100 minimum, chaque fait prouvé par une citation.
-- 3 posts Instagram en images par jour (carrousels, débats, quiz) : `posts/<serie>.json` → images par `python -m usine.visuels posts/<serie>.json`,
-  puis envoi automatique par le poller (`usine/posts.py`, mémoire `data/posts.json`). Jamais de news. Les posts « youtube » se programment à la main dans YouTube (pas d'API).
+- 4 posts Instagram en images par jour (10h, 13h, 16h, 18h30) : avis, débats, souvenirs, « build your team », carrousels tactiques, histoires, quiz. JAMAIS de news.
+  `usine/posts_auto.py` écrit la suite tout seul (`data/posts/`), `usine/visuels.py` dessine, `usine/posts.py` envoie à Buffer (mémoire `data/posts.json`). Séries écrites à la main : `posts/`.
+- Posts YouTube : pas d'API. Les textes (plateforme « youtube » des mêmes séries) sont programmés dans YouTube par Claude, depuis le PC, tous les 2 jours. Limite YouTube : 7 créations par 24 h.
 - Auto-réparation et auto-réglage : `usine/soin.py` (aucun besoin de Claude).
 
 ## Où sont les choses

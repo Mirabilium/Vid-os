@@ -105,6 +105,9 @@ budget:
 posts_images:
   actif: true
   avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)
+  creneaux: ["10:00", "13:00", "16:00", "18:30"]   # 4 par jour, heure de Paris
+  ecriture_auto: true           # usine/posts_auto.py écrit la suite tout seul (POSTSAUTO), sans news
+  reserve: 14                   # moins de 14 posts Instagram d'avance (3 jours et demi) : 2 jours de plus sont écrits
 
 # Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
 foot:

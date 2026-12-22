@@ -18,17 +18,22 @@ import requests
 from . import buffer_api, notify
 from .core import CFG, DATA, ROOT, STOP_FILE, log, read_json, secret, write_json
 
-DOSSIER, ETAT = ROOT / "posts", DATA / "posts.json"
+DOSSIER, AUTO, ETAT = ROOT / "posts", DATA / "posts", DATA / "posts.json"      # séries écrites à la main / par posts_auto.py / mémoire
 FINIS = ("publiée", "échec", "raté", "incertain")
+
+
+def series() -> list[tuple[dict, Path]]:
+    return [(json.loads(f.read_text(encoding="utf-8")), f) for d in (DOSSIER, AUTO) for f in sorted(d.glob("*.json"))]
 
 
 def _tous() -> list[dict]:
     tz = ZoneInfo(CFG["publication"].get("fuseau", "Europe/Paris"))
     out = []
-    for f in sorted(DOSSIER.glob("*.json")):
-        s = json.loads(f.read_text(encoding="utf-8"))
-        with zipfile.ZipFile(f.with_suffix(".zip")) as z:
-            noms = z.namelist()
+    for s, f in series():
+        noms = []
+        if f.with_suffix(".zip").exists():
+            with zipfile.ZipFile(f.with_suffix(".zip")) as z:
+                noms = z.namelist()
         for p in s["posts"]:
             if p["plateforme"] == "instagram":
                 im = sorted((n for n in noms if n.startswith(p["id"] + "/") and n.endswith(".jpg")), key=lambda n: int(Path(n).stem))
@@ -67,7 +72,7 @@ def passage(now: dt.datetime | None = None) -> None:
     st = read_json(ETAT, {})
     for p in _tous():
         e = st.get(p["cle"], {})
-        if e.get("statut") in FINIS:
+        if e.get("statut") in FINIS or (not e and (now - p["t"]).days >= 2):
             continue
         reste = (p["t"] - now).total_seconds()
         if e.get("statut") == "envoi":                       # coupé pendant l'envoi : on ne sait pas, donc on ne recommence pas

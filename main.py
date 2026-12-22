@@ -173,6 +173,12 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return None
     if c in ("STATUS",):
         return cmd_status()
+    if c == "POSTSAUTO":                                    # écrit les posts des 2 jours suivants (images + textes)
+        if from_poller:
+            return "🗓 J'écris les prochains posts (10 min)." if dispatch_github("POSTSAUTO", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine.posts_auto import lancer
+        lancer()
+        return None
     if c == "POSTS":                                        # posts Instagram en images : où en est la série
         from usine.posts import resume
         return resume()
@@ -342,6 +348,9 @@ def poll():
     try:                                                  # posts Instagram en images (carrousels, débats, quiz)
         from usine.posts import passage
         passage()
+        from usine.posts_auto import besoin, noter_lancement
+        if besoin() and dispatch_github("POSTSAUTO", False, raw=True):       # moins de 3 jours d'avance : on écrit la suite
+            noter_lancement()
     except Exception as e:
         print(f"posts Instagram : {e}")
     try:                                                  # répare seul : renvois, créneaux vides, alertes

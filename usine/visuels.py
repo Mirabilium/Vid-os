@@ -22,7 +22,7 @@ F = (ROOT / "assets" / "fonts").resolve().as_uri()
 CSS = f"""@font-face{{font-family:A;src:url({F}/Anton-Regular.ttf)}}@font-face{{font-family:I;font-weight:600;src:url({F}/Inter_600SemiBold.ttf)}}
 @font-face{{font-family:I;font-weight:800;src:url({F}/Inter_800ExtraBold.ttf)}}
 *{{box-sizing:border-box;margin:0}}body{{width:var(--w);height:var(--h);background:{NUIT};color:{CRAIE};font:600 38px/1.36 I;overflow:hidden;position:relative}}
-.t{{font:400 118px/1.04 A;text-transform:uppercase;letter-spacing:.2px;text-wrap:balance}}.t em,.p em{{font-style:normal;color:{ROUGE}}}.p em{{color:{OR}}}
+.t{{font:400 118px/1.04 A;text-transform:uppercase;letter-spacing:.2px;text-wrap:balance}}.t em,.p em{{font-style:normal;color:var(--e,{ROUGE})}}.p em{{color:{OR}}}
 .bas{{position:absolute;left:72px;right:72px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font:600 25px I;color:#aeb4c2}}
 .bas b{{font:400 34px A;color:{CRAIE};letter-spacing:1px}}.tag{{font:400 36px/1 A;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--c);padding:13px 20px 15px;display:inline-block}}
 svg.f{{position:absolute;inset:0;width:100%;height:100%}}"""
@@ -38,9 +38,12 @@ def _bas(source: str, page: str = "", rubrique: str = "") -> str:
             f'<span>{html.escape(source)}</span>{f"<b>{page}</b>" if page else ""}</div>')
 
 
-def _terrain(sombre: float = .0) -> str:
+FONDS = {"vert": ("#0f4e2e", "#125a35"), "rouge": ("#b3121f", "#c41a28"), "bleu": ("#1546b8", "#1b51cd"), "nuit": ("#0d1220", "#111829")}
+
+
+def _terrain(sombre: float = .0, fond: str = "vert") -> str:
     """Pelouse vue du dessus, bandes de tonte et lignes à la craie : le décor commun à tous les posts."""
-    b = "".join(f'<rect x="0" y="{k * 150}" width="1080" height="150" fill="{"#125a35" if k % 2 else "#0f4e2e"}"/>' for k in range(9))
+    b = "".join(f'<rect x="0" y="{k * 150}" width="1080" height="150" fill="{FONDS[fond][k % 2]}"/>' for k in range(9))
     return (f'<svg class="f" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice">{b}<g fill="none" stroke="{CRAIE}" stroke-width="6" opacity=".5"><path d="M0 675H1080"/><circle cx="540" cy="675" r="190"/>'
             '<path d="M230-30V215H850V-30M390-30V60H690V-30M430 215a130 130 0 0 0 220 0M230 1380V1135H850V1380M430 1135a130 130 0 0 1 220 0"/></g>'
             f'<defs><radialGradient id="v" cx=".5" cy=".5" r=".78"><stop offset=".35" stop-color="{NUIT}" stop-opacity="{sombre}"/><stop offset="1" stop-color="{NUIT}" stop-opacity="{min(.95, sombre + .5)}"/></radialGradient></defs><rect width="1080" height="1350" fill="url(#v)"/></svg>'
@@ -105,9 +108,9 @@ def question(x, W, H):                                      # sondage ou quiz : 
     k, y = H / 1080, lambda v: v * H / 1080                  # noqa: E731
     place = {2: [(290, 660), (790, 660)], 3: [(540, 490), (270, 755), (810, 755)], 4: [(540, 415), (225, 610), (855, 610), (540, 805)]}[len(x["choix"])]
     r = 150 if k > 1.1 else 134
-    c = "".join(f'<div style="position:absolute;left:{a - 235}px;width:470px;top:{y(b) - r / 2}px;text-align:center"><span style="width:{r}px;height:{r}px;border-radius:50%;border:8px solid #fff;background:{[BLEU, ROUGE, "#c98f00", "#7a3cff"][i]};display:inline-grid;place-items:center;font:400 {r * .56:.0f}px/1 A;box-shadow:0 14px 30px #0009">{"ABCD"[i]}</span>'
+    c = "".join(f'<div style="position:absolute;left:{a - 235}px;width:470px;top:{y(b) - r / 2}px;text-align:center"><span data-b style="width:{r}px;height:{r}px;border-radius:50%;border:8px solid #fff;background:{[BLEU, ROUGE, "#c98f00", "#7a3cff"][i]};display:inline-grid;place-items:center;font:400 {r * .56:.0f}px/1 A;box-shadow:0 14px 30px #0009">{"ABCD"[i]}</span>'
                 f'<div style="font:400 {x.get("nom", 58)}px/1.05 A;text-transform:uppercase;margin-top:8px;text-shadow:0 4px 0 #000a,0 0 24px #000">{_t(o)}</div></div>' for i, ((a, b), o) in enumerate(zip(place, x["choix"])))
-    return _terrain(.12) + f'<div style="position:absolute;left:0;right:0;top:0;background:{NUIT}f0;padding:42px 60px 38px"><div class="t" style="font-size:{x.get("corps", 104)}px">{_t(x["titre"])}</div></div>{c}'
+    return _terrain(.12) + f'<div data-h style="position:absolute;left:0;right:0;top:0;background:{NUIT}f0;padding:42px 60px 38px"><div class="t" style="font-size:{x.get("corps", 104)}px">{_t(x["titre"])}</div></div>{c}'
 
 
 def duel(x, W, H):                                          # deux joueurs face à face, chaque ligne montre qui mène
@@ -134,7 +137,28 @@ def recit(x, W, H):                                         # histoire : le mail
             f'<div style="position:absolute;left:0;right:0;bottom:0;background:{NUIT}f2;padding:44px 72px 150px"><div class="t" style="font-size:{x.get("corps", 150)}px">{_t(x["titre"])}</div><p class="p" style="margin-top:20px;font-size:41px">{_t(x["texte"])}</p></div>')
 
 
-MODELES = {f.__name__: f for f in (couverture, tactique, choix, situation, fin, question, duel, classement, recit)}
+def ouverte(x, W, H):                                       # avis tranché, question ouverte, phrase à finir : le texte prend toute la page
+    f = x.get("fond", "vert")
+    return (_terrain(.05 if f != "vert" else .3, f) + f'<div style="position:absolute;left:72px;right:72px;top:{int(H * .13)}px;--e:{ROUGE if f in ("vert", "nuit") else OR}">'
+            f'<span class="tag" style="--c:{NUIT if f == "rouge" else ROUGE}">{_t(x["tag"])}</span><div class="t" style="font-size:{x.get("corps", 168)}px;margin-top:34px">{_t(x["titre"])}</div>'
+            f'<p class="p" style="margin-top:40px;font-size:48px">{_t(x["texte"])}</p></div>')
+
+
+def budget(x, W, H):                                        # « compose ton équipe avec 9 $ » : un prix par ligne, un choix par colonne
+    n = len(x["colonnes"])
+    g = f"display:grid;grid-template-columns:120px repeat({n},1fr);gap:10px;align-items:center"
+    t = "".join(f'<div style="text-align:center;font:400 38px A;text-transform:uppercase;color:{OR}">{_t(c)}</div>' for c in x["colonnes"])
+    li = "".join(f'<div style="{g};margin-top:12px"><span style="background:{ROUGE};height:122px;display:grid;place-items:center;font:400 66px A">${p}</span>'
+                 + "".join(f'<span style="background:{NUIT}d9;height:122px;display:grid;place-items:center;text-align:center;font:400 {x.get("nom", 44)}px/1.05 A;text-transform:uppercase">{_t(v)}</span>' for v in noms) + "</div>" for p, *noms in x["lignes"])
+    return (_terrain(.3) + f'<div data-h style="position:absolute;left:72px;right:72px;top:64px"><div class="t" style="font-size:{x.get("corps", 124)}px">{_t(x["titre"])}</div></div>'
+            f'<div data-b style="position:absolute;left:60px;right:60px;bottom:134px"><div style="{g}"><i></i>{t}</div>{li}</div>')
+
+
+DEFAUT = {"couverture": 132, "tactique": 98, "choix": 88, "situation": 112, "fin": 168, "question": 104, "classement": 132, "recit": 150, "ouverte": 168, "budget": 124}
+HORS = """()=>{const T=e=>e.getBoundingClientRect(),bas=T(document.querySelector('.bas')).top,h=document.querySelector('[data-h]');
+const o=[...document.querySelectorAll('.t,p,span,.tag')].filter(e=>{const r=T(e);return r.right>innerWidth-20||e.scrollWidth>e.clientWidth+4&&e.clientWidth>0||(!e.closest('.bas')&&r.bottom>bas)}).map(e=>e.textContent.slice(0,40));
+if(h)for(const b of document.querySelectorAll('[data-b]'))if(T(b).top<T(h).bottom+8)o.push('titre trop haut');return o}"""
+MODELES = {f.__name__: f for f in (ouverte, budget, couverture, tactique, choix, situation, fin, question, duel, classement, recit)}
 
 
 def rendre(post: dict, dossier: Path, br, script: dict | None = None) -> list[Path]:
@@ -150,15 +174,20 @@ def rendre(post: dict, dossier: Path, br, script: dict | None = None) -> list[Pa
             x["_img"] = plan(scene(script, *x["scene"]), eq, 1090, hs, br)
         page = f"{i + 1}/{len(post['pages'])}" if len(post["pages"]) > 1 else ""
         f = d / f"{i + 1}.html"
-        f.write_text(f'<!doctype html><meta charset=utf-8><style>:root{{--w:{W}px;--h:{H}px}}{CSS}</style><body>{MODELES[x["type"]](x, W, H)}{_bas(post["source"], page, post.get("rubrique", ""))}', encoding="utf-8")
-        pg = br.new_page(viewport={"width": W, "height": H})
-        pg.goto(f.resolve().as_uri())
-        pg.evaluate("document.fonts.ready.then(()=>1)")
         q = f.with_suffix(".jpg")
-        pg.screenshot(path=str(q), type="jpeg", quality=90)
-        hors = pg.evaluate("()=>[...document.querySelectorAll('.t,p,span,.tag')].filter(e=>{const r=e.getBoundingClientRect(),b=document.querySelector('.bas').getBoundingClientRect();return r.right>innerWidth-20||(!e.closest('.bas')&&r.bottom>b.top)}).map(e=>e.textContent.slice(0,40))")
+        pg = br.new_page(viewport={"width": W, "height": H})
+        for essai in range(8):                               # texte trop long : le titre rétrécit jusqu'à tenir dans sa zone
+            f.write_text(f'<!doctype html><meta charset=utf-8><style>:root{{--w:{W}px;--h:{H}px}}{CSS}</style><body>{MODELES[x["type"]](x, W, H)}{_bas(post["source"], page, post.get("rubrique", ""))}', encoding="utf-8")
+            pg.goto(f.resolve().as_uri())
+            pg.evaluate("document.fonts.ready.then(()=>1)")
+            hors = pg.evaluate(HORS) if x["type"] in DEFAUT else []
+            if not hors:
+                break
+            x["corps"] = int(x.get("corps", DEFAUT[x["type"]]) * .92)
+        pg.screenshot(path=str(q), type="jpeg", quality=88)
         if hors:
             print("DÉBORDE", post["id"], i + 1, hors)
+            post["deborde"] = True
         pg.close()
         f.unlink()
         out.append(q)
@@ -173,7 +202,7 @@ def main(argv):
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=studio._chrome(), args=studio.ARGS_2D)
         for x in serie["posts"]:
-            if len(argv) < 2 or x["id"] in argv[1:]:
+            if x.get("pages") and (len(argv) < 2 or x["id"] in argv[1:]):
                 print(x["id"], len(rendre(x, fic.with_suffix(""), b, script)), flush=True)
     with zipfile.ZipFile(fic.with_suffix(".zip"), "w", zipfile.ZIP_STORED) as z:      # une série = un seul fichier d'images
         for q in sorted(fic.with_suffix("").rglob("*.jpg")):
