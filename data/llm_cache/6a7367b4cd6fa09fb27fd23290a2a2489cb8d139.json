@@ -1,0 +1,25 @@
+{
+  "note": 7,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 1,
+      "detail": "Le texte 'in his entire' est tronqué en haut et manque de contexte."
+    },
+    {
+      "type": "texte_coupe",
+      "image": 2,
+      "detail": "Le texte 'corners to packed' arrive au milieu de la phrase et manque de lisibilité."
+    },
+    {
+      "type": "ecran_vide",
+      "image": 9,
+      "detail": "L'image finale est totalement noire, ce qui coupe net l'immersion."
+    }
+  ],
+  "conseils": [
+    "Assurez-vous que les phrases affichées à l'écran sont complètes et ne se coupent pas entre deux plans.",
+    "Évitez les écrans de fin totalement noirs pour maintenir l'engagement jusqu'à la dernière milliseconde.",
+    "Améliorez le contraste des sous-titres sur les décors clairs pour une meilleure lisibilité sur mobile."
+  ]
+}
