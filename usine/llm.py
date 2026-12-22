@@ -91,7 +91,10 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
         b = _thumb(ip)
         img_parts.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(b).decode()}})
     ih = hashlib.sha1("".join(p["inlineData"]["data"] for p in img_parts).encode()).hexdigest()
-    h = hashlib.sha1(f"{grounded}|{temperature}|{prompt}|{ih}".encode()).hexdigest()
+    # vidéos courtes : la mémoire ne sert qu'à reprendre LE MÊME essai. Partagée entre essais, elle resservait l'idée déjà refusée
+    # (22/12/2026 : 35 refus pour 12 sujets seulement).
+    essai = run.id if run is not None and run.d.get("foot") else ""
+    h = hashlib.sha1(f"{grounded}|{temperature}|{prompt}|{ih}{essai}".encode()).hexdigest()
     cpath = CACHE / f"{h}.json"
     if use_cache and cpath.exists():
         try:

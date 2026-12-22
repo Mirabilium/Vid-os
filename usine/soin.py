@@ -112,14 +112,16 @@ def sante(lancer) -> None:
             write_json(SOIN, d)
             notify.send(f"🩺 {', '.join(manuel)} : compte non connecté. Reconnecte-le (Zernio pour TikTok et YouTube, Buffer pour Instagram), puis PUBLIER {r['id']}")
             return
-    # créneaux lancés mais restés sans vidéo : une 2e chance tant qu'il n'est pas trop tard
+    # créneaux lancés mais restés sans vidéo : jusqu'à 4 relances, même un peu en retard (la vidéo sort alors aussitôt)
     cr = read_json(DATA / "creneaux.json", {})
     for iso, t_l in (cr.get("lances") or {}).items():
         t, tl = dt.datetime.fromisoformat(iso), dt.datetime.fromisoformat(t_l)
-        if (now - tl).total_seconds() < 115 * 60 or now > t + dt.timedelta(minutes=60) or fait.get("creneau-" + iso):
+        dernier = dt.datetime.fromisoformat(d.get("relances", {}).get(iso, t_l))
+        if (now - max(tl, dernier)).total_seconds() < 100 * 60 or now > t + dt.timedelta(hours=4) or fait.get("creneau-" + iso, 0) >= 4:
             continue
-        if not any(r.get("heure") == iso and any(v.get("statut") for v in (r.get("videos") or {}).values()) for r in runs):
-            fait["creneau-" + iso] = 1
+        if not any(r.get("heure") == iso and any(v.get("statut") for v in (r.get("videos") or {}).values()) for r in all_runs()):
+            fait["creneau-" + iso] = fait.get("creneau-" + iso, 0) + 1
+            d["relances"] = dict([*d.get("relances", {}).items(), (iso, now.isoformat())][-30:])
             write_json(SOIN, d)
             ok = lancer(f"AUTOFOOT {iso}")
             _note(f"créneau {iso} sans vidéo : relance {'faite' if ok else 'impossible'}")

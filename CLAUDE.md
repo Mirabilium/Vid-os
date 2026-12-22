@@ -15,6 +15,8 @@ Anonymat : jamais le prénom du propriétaire ici, écrire « propriétaire ».
 - 4 posts Instagram en images par jour (10h, 13h, 16h, 18h30) : avis, débats, souvenirs, « build your team », carrousels tactiques, histoires, quiz. JAMAIS de news.
   `usine/posts_auto.py` écrit la suite tout seul (`data/posts/`), `usine/visuels.py` dessine, `usine/posts.py` envoie à Buffer (mémoire `data/posts.json`). Séries écrites à la main : `posts/`.
 - Posts YouTube : pas d'API. Les textes (plateforme « youtube » des mêmes séries) sont programmés dans YouTube par Claude, depuis le PC, tous les 2 jours. Limite YouTube : 7 créations par 24 h.
+- 5 Shorts par jour MINIMUM, note 85 minimum (demande du propriétaire). Ordre : script du matin à 90 et plus, puis nouvel essai, puis réserve (`foot.reserve()`, 85 et plus,
+  10 scripts d'avance, complétée chaque matin), puis jusqu'à 4 relances par le poller. Jamais un fait non prouvé ni un défaut d'image pour remplir un créneau.
 - Auto-réparation et auto-réglage : `usine/soin.py` (aucun besoin de Claude).
 
 ## Où sont les choses

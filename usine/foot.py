@@ -345,12 +345,28 @@ JSON : {{"verdict":"…","faits_verifies":[{{"fait":"…","source":"A1"}}],"meca
     return d
 
 
+def sujets_rates(jours: int = 3) -> list[str]:
+    """Titres refusés ces derniers jours : ni la même idée, ni la même vedette en boucle."""
+    import datetime as dt
+    from .core import all_runs
+    lim = (dt.date.today() - dt.timedelta(days=jours)).strftime("%Y%m%d")
+    return list(dict.fromkeys(r["concept"]["titre"] for r in all_runs() if r.get("refus") and r.get("concept") and str(r.get("id", ""))[:8] >= lim))[-40:]
+
+
+def mots_uses(titres: list[str]) -> set[str]:
+    """Mots (noms surtout) déjà présents dans 2 titres ratés ou plus : « Tevez » revenait dans 6 idées sur 12."""
+    from collections import Counter
+    c = Counter(m for t in titres for m in {x.lower() for x in re.findall(r"[^\W\d_]{5,}", t)})
+    return {m for m, n in c.items() if n >= 2}
+
+
 def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
     look, sp = LOOKS[keyword], sport(keyword)
     impose = (f"\nSUJET IMPOSÉ PAR LE PATRON (obligatoire) : « {sujet} ». Les 6 concepts sont 6 angles de CE sujet "
               f"(garde son idée, rends-la la plus virale possible). Si le sujet mélange un vrai joueur et une situation "
               f"interdite par la règle ci-dessous, garde le joueur et remplace la situation par une équivalente autorisée.\n"
               f"{VRAIS_NOMS}") if sujet else ""
+    rates = [] if sujet else sujets_rates()
     prompt = f"""Tu es le rédacteur en chef d'une chaîne {"foot et basket (vidéo BASKET aujourd'hui)" if sp == "basket" else "foot"} anglophone (TikTok, Reels, Shorts) au style animé propre
 et reconnaissable. Format du jour : {keyword}.
 {ANGLES[keyword]}{impose}
@@ -358,6 +374,7 @@ et reconnaissable. Format du jour : {keyword}.
 {writer.recipe_guide()}
 {signaux(sp) if not sujet else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
+{"Idées refusées ces derniers jours (interdit de les reprendre, et change de joueur ET d'équipe) : " + json.dumps(rates, ensure_ascii=False) if rates else ""}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
 Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
 comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de l'envoyer à un ami, un débat possible
@@ -369,6 +386,10 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if isinstance(c, dict) and c.get("titre")
           and (sujet or fingerprint(c["titre"]) not in used)]
+    if rates:
+        rf, uses = {fingerprint(t) for t in rates}, mots_uses(rates)
+        neufs = [c for c in cs if fingerprint(c["titre"]) not in rf and not uses & {x.lower() for x in re.findall(r"[^\W\d_]{5,}", c["titre"])}]
+        cs = neufs or [c for c in cs if fingerprint(c["titre"]) not in rf]
     cs.sort(key=lambda c: -(c.get("potentiel_viral", 0) * 0.6 + c.get("clarte", 0) * 0.4))
     log.info("Concepts %s (%s) : %s", keyword, look, [c["titre"] for c in cs])
     return cs
@@ -862,9 +883,10 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         # déjà condamnée par les faits ou la note : inutile de fabriquer 10 min de vidéo, on passe à un autre sujet
         plafond = 55 + sum(int(ed.get(k, 0) or 0) for k in ("accroche", "scenario", "originalite"))
         non_source = ed.get("affirmations_non_sourcees") if base(keyword) in SOURCES_REQUISES else None
-        if run.d.get("auto") and not sujet and (non_source or ed.get("contenu_interdit") or plafond < CFG["qualite"]["seuil_publication"]):
+        if run.d.get("auto") and not sujet and (non_source or ed.get("contenu_interdit") or plafond < (run.d.get("secours") or CFG["qualite"]["seuil_publication"])):
             remember_critique(keyword, script, ed, {"score": plafond, "eliminatoire": ["affirmation non vérifiée"] if non_source else []})
             run.d["status"] = "done"
+            run.d["essai"] = {"ed": ed, "note": plafond, "sain": not non_source and not ed.get("contenu_interdit")}
             run.d["refus"] = f"{plafond}/100 au mieux" + (f", non prouvé : {non_source}" if non_source else "")
             run.save()
             log.info("Refusée avant rendu : %s", run.d["refus"])
@@ -875,6 +897,8 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             return run
         video = produce(run, keyword, script, random.randint(1, 10**6))
         q = evaluate(video, ed, keyword, facts)
+        if run.d.get("secours") and q["decision"] == "corriger" and not q["eliminatoire"] and q["score"] >= run.d["secours"]:
+            q["decision"] = "publier"                          # filet : créneau sinon vide (voir _filet)
         vu = soin.regard(video, script, run)                # l'IA regarde la vidéo finie, comme un spectateur
         run.d["regard"] = vu
         if vu["graves"]:
@@ -981,7 +1005,15 @@ def ecrire_stock() -> None:
         if run.d["status"] == "stock":
             ok += 1
             a_faire.pop(0)
-    notify.send(f"✍️ {ok}/{total} scripts du jour prêts ({essais} essais)." + (" Les autres créneaux seront écrits au dernier moment." if ok < total else ""))
+    but, extra = int(FC.get("reserve_scripts", 0)), 0
+    while len(reserve()) < but and extra < 14 and time.time() - debut < 82 * 60:      # scripts d'avance : aucun créneau vide même si Gemini lâche
+        libres = [k for k in LIBRES if k in LOOKS]
+        llm._ko.clear()
+        run = run_foot(libres[(extra + int(time.time() // 86400)) % len(libres)], False, auto=True, ecrire=True)
+        extra += 1
+        if run.d["status"] in ("stopped", "failed"):
+            break
+    notify.send(f"✍️ {ok}/{total} scripts du jour prêts ({essais} essais). Réserve : {len(reserve())}." + (" Les autres créneaux seront écrits au dernier moment." if ok < total else ""))
 
 
 def _en_stock(heure: str | None) -> Run | None:
@@ -991,13 +1023,77 @@ def _en_stock(heure: str | None) -> Run | None:
     return Run(d) if d else None
 
 
+LIBRES = ("MOTIVATION", "REMISE", "FICTION", "DELIRE", "BMOTIVATION", "BREMISE", "BWHATIF")      # formats sans fait à prouver : la réserve
+
+
+def _note_script(r: dict) -> int:
+    """Note du script d'un run non publié (0 = inutilisable : fait non prouvé, contenu interdit, déjà raté au montage)."""
+    if r.get("reserve_ko") or not r.get("script") or not r.get("concept") or r.get("test") or r.get("sujet") or r.get("keyword") not in LOOKS:
+        return 0
+    if any(v.get("statut") or v.get("post_id") for v in (r.get("videos") or {}).values()):
+        return 0
+    if r.get("status") == "stock":
+        return int((r.get("pret") or {}).get("note", 0)) if not r.get("heure") else 0          # un script du matin reste à son créneau
+    if r.get("essai"):
+        return int(r["essai"]["note"]) if r["essai"].get("sain") else 0
+    qas = [v["qa"] for v in (r.get("videos") or {}).values() if v.get("qa")]                       # runs d'avant la réserve
+    if qas:
+        return 0 if qas[0].get("eliminatoire") or (r.get("regard") or {}).get("graves") else int(qas[0].get("score", 0))
+    m = re.match(r"(\d+)/100", str(r.get("refus") or ""))
+    return int(m[1]) if m and "non prouvé" not in r["refus"] else 0
+
+
+def reserve() -> list[dict]:
+    """Scripts d'avance, du meilleur au moins bon : note ≥ `qualite.seuil_secours`, un seul par sujet, jamais un sujet déjà posté."""
+    import datetime as dt
+    from .core import all_runs
+    mini, lim = int(CFG["qualite"].get("seuil_secours", 0) or 0), (dt.date.today() - dt.timedelta(days=21)).strftime("%Y%m%d")
+    if not mini:
+        return []
+    deja, out = {fingerprint(v) for v in _titres_postes()}, {}
+    for r in all_runs():
+        n = _note_script(r) if r.get("foot") and str(r.get("id", ""))[:8] >= lim else 0
+        fp = fingerprint((r.get("concept") or {}).get("titre", ""))
+        if n >= mini and fp not in deja and n >= out.get(fp, (0, None))[0]:
+            out[fp] = (n, r)
+    return [r for n, r in sorted(out.values(), key=lambda x: (-x[0], x[1]["id"]))]
+
+
+def _titres_postes() -> list[str]:
+    from .core import all_runs, postee
+    return [r["concept"]["titre"] for r in all_runs() if (postee(r) or any(v.get("statut") for v in (r.get("videos") or {}).values())) and r.get("concept")]
+
+
+def _rang(heure: str) -> int:
+    """Place du créneau dans la journée : deux fabrications en parallèle ne prennent pas le même script de réserve."""
+    hs = FC.get("creneaux") or []
+    return hs.index(heure[11:16]) if heure[11:16] in hs else 0
+
+
+def _filet(heure: str | None, exclus: set[str]) -> Run | None:
+    """Créneau sinon vide : un script de la réserve."""
+    pool = [r for r in reserve() if r["id"] not in exclus]
+    if not pool or not heure:
+        return None
+    d = pool[_rang(heure) % len(pool)]
+    n = _note_script(d)
+    reste = max(0, n - 55 - 4)
+    ed = (d.get("pret") or {}).get("ed") or (d.get("essai") or {}).get("ed") or {"accroche": (reste + 1) // 2, "scenario": reste // 2, "originalite": 4, "critique": ""}
+    d.update(pret={"ed": ed, "note": n}, secours=int(CFG["qualite"]["seuil_secours"]), refus=None, videos={}, heure=heure)
+    return Run(d)
+
+
 def run_slot(heure: str | None) -> Run | None:
     """Créneau automatique : si la vidéo est refusée ou plante AVANT toute publication, on en refait une autre
     (autre format), sans jamais baisser le seuil de qualité. Dès qu'un envoi a été tenté, on s'arrête (pas de doublon)."""
     import time
     from . import llm
     debut, run, essais = time.time(), None, int(FC.get("essais_creneau", 3))
+    bons = set(CFG["llm"]["modeles"][:2])
     for n in range(1, essais + 1):
+        if not _en_stock(heure) and bons <= set(llm._epuises()) and reserve():
+            log.info("Bons modèles épuisés : réserve directement")
+            break
         llm._ko.clear()                                    # un modèle en panne tout à l'heure peut être revenu
         stock = _en_stock(heure)
         run = run_foot(stock.d["keyword"], False, resume=stock, auto=True, heure=heure) if stock else run_foot(rotation_pick(), False, auto=True, heure=heure)
@@ -1009,5 +1105,15 @@ def run_slot(heure: str | None) -> Run | None:
         notify.send(f"🔁 Créneau {heure or ''} : vidéo non publiable, j'en refais une autre ({n + 1}/{essais}).")
         if run.d["status"] == "failed":
             time.sleep(300)                                # panne passagère (Gemini 503…)
+    vus: set[str] = set()
+    while len(vus) < 4 and time.time() - debut < 75 * 60 and (r := _filet(heure, vus)):
+        vus.add(r.id)
+        notify.send(f"🛟 Créneau {heure} : script de réserve, {r.d['pret']['note']}/100.")
+        run = run_foot(r.d["keyword"], False, resume=r, auto=True, heure=heure)
+        if any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values()) or run.d["status"] == "stopped" or run.d.get("step") == "publication":
+            return run
+        if run.d["status"] == "done":                      # montage ou image pas au niveau : ce script ne resservira pas
+            run.d["reserve_ko"] = True
+            run.save()
     notify.send(f"⚠️ Créneau {heure or ''} : aucune vidéo au niveau, rien n'est publié.")
     return run
