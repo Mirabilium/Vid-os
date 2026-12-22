@@ -39,4 +39,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
 - 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
 - 2026-12-21 · BMOTIVATION · **The Empty Gym Debt** : Success is a payment plan where you pay the interest in private before you get the capital in public. Nobody sees the thousands of shots you take in the dark. (youtube, instagram)
+- 2026-12-22 · ANALYSE · **The Ghost Nine: how Luis Enrique's PSG won back-to-back Champions Leagues** : Dembélé leaves the striker position, nobody can mark him; Arsenal stop it by guarding spaces, and Luis Enrique wins by swapping the jobs. (youtube_long)
 <!-- videos-postees:fin -->
