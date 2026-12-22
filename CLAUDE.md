@@ -51,4 +51,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-22 · PROMO · **You're the centre-back. Dembélé walks away. What do you do?** : Bande-annonce de https://www.youtube.com/watch?v=Q0cFwWs2oOE (youtube, tiktok, instagram)
 - 2026-12-22 · FICTION · **The Last Dance of the Street King** : Carlos Tevez steps onto the pitch for one final match, running until his lungs burn like he is still playing on the dirt pitches of Apache. Every sprint tells a story of a boy who never forgot where he came from. (youtube, instagram)
 - 2026-12-22 · REMISE · **The Carlos Tevez Hustle vs The Standing Statue** : Two players on the pitch: one chases every lost ball like Carlos Tevez at Manchester City, the other stands waiting for a clean pass. Watch the worker build a fortress of possession while the waiter fades into gray. (youtube, instagram)
+- 2026-12-22 · MOTIVATION · **The Carlos Tevez Inheritance** : Comparing the relentless work rate of a legend like Carlos Tevez to your own training habits. It highlights how effort is the only currency that doesn't depreciate in football. (youtube, instagram)
 <!-- videos-postees:fin -->
