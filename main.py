@@ -147,6 +147,13 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         mots = text.split()
         extrait(mots[1], int(mots[2]) if len(mots) > 2 and mots[2].isdigit() else 2)
         return None
+    if "LONGPROMO" in (c, (parts[1:2] or [""])[0]):         # LONGPROMO psg <lien> : Short qui renvoie vers la vidéo longue
+        if from_poller:
+            return "📱 Short promo lancé." if dispatch_github(text, False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine.promo import lancer
+        mots = text.split()
+        lancer(mots[-2], mots[-1], c == "TEST")
+        return None
     if "LONGPRET" in (c, (parts[1:2] or [""])[0]):          # LONGPRET psg : script déjà écrit ; TEST LONGPRET psg : verdict seul
         if from_poller:
             return "🎬 C'est lancé." if dispatch_github(text, False, raw=True) else "❌ Impossible de lancer le workflow."

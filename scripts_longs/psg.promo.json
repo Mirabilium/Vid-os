@@ -1,0 +1,400 @@
+{
+ "titre": "You're the centre-back. Dembélé walks away. What do you do?",
+ "accroche": "You're the *defender*.\nWhat do you do?",
+ "carton": "How did Paris\nstill *win*?\nWatch the *full video*\non YouTube",
+ "description": "Follow him and you open the door. Stay and you're marking nobody. This is how Luis Enrique's PSG broke Europe twice.",
+ "tags": [
+  "PSG",
+  "Luis Enrique",
+  "Dembele",
+  "football tactics",
+  "Champions League"
+ ],
+ "equipes": {
+  "A": {
+   "nom": "PSG",
+   "couleur": "#0b2a5b"
+  },
+  "B": {
+   "nom": "Inter",
+   "couleur": "#f2c500"
+  }
+ },
+ "plans": [
+  {
+   "texte": "This is PSG's striker. Now watch him leave.",
+   "type": "terrain",
+   "ballon": "vit",
+   "mouvements": [
+    {
+     "id": "dem",
+     "a": [
+      33,
+      48
+     ]
+    }
+   ],
+   "fleches": [
+    {
+     "de": "dem",
+     "a": [
+      33,
+      48
+     ],
+     "style": "course"
+    }
+   ],
+   "pions": [
+    {
+     "id": "gk",
+     "equipe": "A",
+     "nom": "Donnarumma",
+     "n": 1,
+     "x": 34,
+     "y": 98
+    },
+    {
+     "id": "pac",
+     "equipe": "A",
+     "nom": "Pacho",
+     "n": 51,
+     "x": 25,
+     "y": 74
+    },
+    {
+     "id": "mar",
+     "equipe": "A",
+     "nom": "Marquinhos",
+     "n": 5,
+     "x": 43,
+     "y": 74
+    },
+    {
+     "id": "men",
+     "equipe": "A",
+     "nom": "Mendes",
+     "n": 25,
+     "x": 8,
+     "y": 58
+    },
+    {
+     "id": "hak",
+     "equipe": "A",
+     "nom": "Hakimi",
+     "n": 2,
+     "x": 60,
+     "y": 56
+    },
+    {
+     "id": "vit",
+     "equipe": "A",
+     "nom": "Vitinha",
+     "n": 17,
+     "x": 34,
+     "y": 61
+    },
+    {
+     "id": "rui",
+     "equipe": "A",
+     "nom": "Ruiz",
+     "n": 8,
+     "x": 22,
+     "y": 50
+    },
+    {
+     "id": "nev",
+     "equipe": "A",
+     "nom": "Neves",
+     "n": 87,
+     "x": 46,
+     "y": 50
+    },
+    {
+     "id": "kva",
+     "equipe": "A",
+     "nom": "Kvaratskhelia",
+     "n": 7,
+     "x": 9,
+     "y": 36
+    },
+    {
+     "id": "dem",
+     "equipe": "A",
+     "nom": "Dembélé",
+     "n": 10,
+     "x": 34,
+     "y": 31
+    },
+    {
+     "id": "dou",
+     "equipe": "A",
+     "nom": "Doué",
+     "n": 14,
+     "x": 58,
+     "y": 36
+    },
+    {
+     "id": "gkb",
+     "equipe": "B",
+     "nom": "Sommer",
+     "n": 1,
+     "x": 34,
+     "y": 5
+    },
+    {
+     "id": "pav",
+     "equipe": "B",
+     "nom": "Pavard",
+     "n": 28,
+     "x": 21,
+     "y": 24
+    },
+    {
+     "id": "ace",
+     "equipe": "B",
+     "nom": "Acerbi",
+     "n": 15,
+     "x": 34,
+     "y": 22
+    },
+    {
+     "id": "bas",
+     "equipe": "B",
+     "nom": "Bastoni",
+     "n": 95,
+     "x": 47,
+     "y": 24
+    },
+    {
+     "id": "dum",
+     "equipe": "B",
+     "nom": "Dumfries",
+     "n": 2,
+     "x": 8,
+     "y": 28
+    },
+    {
+     "id": "dim",
+     "equipe": "B",
+     "nom": "Dimarco",
+     "n": 32,
+     "x": 60,
+     "y": 28
+    },
+    {
+     "id": "bar",
+     "equipe": "B",
+     "nom": "Barella",
+     "n": 23,
+     "x": 23,
+     "y": 39
+    },
+    {
+     "id": "cal",
+     "equipe": "B",
+     "nom": "Çalhanoğlu",
+     "n": 20,
+     "x": 34,
+     "y": 41
+    },
+    {
+     "id": "mkh",
+     "equipe": "B",
+     "nom": "Mkhitaryan",
+     "n": 22,
+     "x": 45,
+     "y": 39
+    },
+    {
+     "id": "lau",
+     "equipe": "B",
+     "nom": "Lautaro",
+     "n": 10,
+     "x": 28,
+     "y": 55
+    },
+    {
+     "id": "thu",
+     "equipe": "B",
+     "nom": "Thuram",
+     "n": 9,
+     "x": 40,
+     "y": 55
+    }
+   ],
+   "focus": "dem"
+  },
+  {
+   "texte": "The defender behind him has 2 choices. Both of them are wrong.",
+   "type": "terrain",
+   "focus": "ace",
+   "etiquettes": [
+    {
+     "texte": "now what?",
+     "sur": "ace"
+    }
+   ],
+   "ballon": "vit"
+  },
+  {
+   "texte": "If he follows, he leaves a hole in the middle of the defence.",
+   "type": "terrain",
+   "mouvements": [
+    {
+     "id": "ace",
+     "a": [
+      34,
+      40
+     ]
+    }
+   ],
+   "fleches": [
+    {
+     "de": "ace",
+     "a": [
+      34,
+      40
+     ],
+     "style": "adverse"
+    }
+   ],
+   "zones": [
+    {
+     "x": 26,
+     "y": 12,
+     "w": 16,
+     "h": 14,
+     "couleur": "rouge",
+     "label": "HOLE"
+    }
+   ],
+   "ballon": "vit"
+  },
+  {
+   "texte": "If he stays, Paris have an extra man around the ball.",
+   "type": "terrain",
+   "mouvements": [
+    {
+     "id": "ace",
+     "a": [
+      34,
+      22
+     ]
+    }
+   ],
+   "liens": [
+    [
+     "vit",
+     "rui",
+     "dem",
+     "nev"
+    ]
+   ],
+   "ballon": "vit"
+  },
+  {
+   "texte": "Pause it there. You're the centre-back. You've got 1 second. What do you do?",
+   "type": "terrain",
+   "focus": "ace",
+   "etiquettes": [
+    {
+     "texte": "you",
+     "sur": "ace"
+    }
+   ],
+   "ballon": "vit",
+   "zones": [
+    {
+     "x": 26,
+     "y": 8,
+     "w": 16,
+     "h": 14,
+     "couleur": "rouge",
+     "label": "HOLE?"
+    }
+   ]
+  },
+  {
+   "texte": "Inter Milan never solved it. They lost the Champions League final 5-0.",
+   "type": "terrain",
+   "mouvements": [
+    {
+     "id": "kva",
+     "a": [
+      14,
+      30
+     ]
+    },
+    {
+     "id": "dou",
+     "a": [
+      53,
+      30
+     ]
+    }
+   ],
+   "ballon": "vit"
+  },
+  {
+   "texte": "A year later, Arsenal had a plan for it. And it almost worked.",
+   "type": "terrain",
+   "ballon": "vit",
+   "focus": "dem",
+   "mouvements": [
+    {
+     "id": "dem",
+     "a": [
+      34,
+      40
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "x": 20,
+     "y": 12,
+     "w": 28,
+     "h": 18,
+     "couleur": "rouge",
+     "label": "BLOCKED"
+    }
+   ]
+  },
+  {
+   "texte": "So how did Paris still win? Watch the full video on our YouTube channel.",
+   "type": "terrain",
+   "focus": "dem",
+   "mouvements": [
+    {
+     "id": "dem",
+     "a": [
+      33,
+      50
+     ]
+    }
+   ],
+   "ballon": "vit"
+  }
+ ],
+ "hashtags": {
+  "youtube": [
+   "#shorts",
+   "#PSG",
+   "#football"
+  ],
+  "tiktok": [
+   "#PSG",
+   "#LuisEnrique",
+   "#Dembele",
+   "#ChampionsLeague",
+   "#footballtactics"
+  ],
+  "instagram": [
+   "#PSG",
+   "#LuisEnrique",
+   "#Dembele",
+   "#ChampionsLeague",
+   "#footballtactics"
+  ]
+ }
+}
