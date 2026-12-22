@@ -1,0 +1,315 @@
+{
+  "id": "20261222-190258-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-22T19:02:58+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 1,
+  "gh_run_id": "51143493124",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T22:00:00+01:00",
+  "concept": {
+    "titre": "Carlos Tevez's Defensive Trap at Manchester City",
+    "histoire": "How Carlos Tevez weaponized his pressing in the 2010/11 season at Manchester City by cutting off the opponent's pivot, forcing predictable long balls straight to Vincent Kompany.",
+    "premiere_phrase": "Why was it impossible to play a simple pass through Manchester City's midfield during the twenty ten to eleven season?",
+    "recherche_wikipedia": [
+      "Carlos Tevez",
+      "2010-11 Manchester City F.C. season",
+      "Roberto Mancini"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 9,
+    "fingerprint": "9531522d4fcf"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Carlos Tevez was made club captain by manager Roberto Mancini on 18 August 2010. [A1]",
+      "Tevez ended the season as the team's top goalscorer with 21 goals in all competitions. [A1]",
+      "The 2010–11 season was Manchester City Football Club's 109th season of competitive football. [A3]",
+      "The Blues were managed by Roberto Mancini, who had been appointed midway through the previous season. [A3]",
+      "In the summer transfer window, the club spent £126 million on players, including Yaya Touré from Barcelona and David Silva from Valencia. [A3]",
+      "Carlos Tevez was a quick, tenacious, powerful, hard-working, dynamic and versatile forward, with a sturdy physique. [A1]",
+      "Due to his pace, strength, work-rate and stamina, Tevez was also extremely useful when possession is lost, and he excelled at pressing opponents. [A1]"
+    ],
+    "mecanisme": [
+      "The forward initiates a high defensive press from the front as soon as the opposing team attempts to build up play from their central defenders.",
+      "He specifically angles his run to block passing lanes toward the opponent's deep central midfielder or playmaker.",
+      "By cutting off this primary central pivot, the opponent is denied their standard short passing outlet through the middle of the pitch.",
+      "Deprived of short passing options under intense pressure, the opposing ball carrier panics and rushes a clearance or long ball.",
+      "The forced long ball travels directly into central defensive zones where the team's commanding central defender easily intercepts and wins the aerial duel."
+    ],
+    "composition": [
+      {
+        "nom": "Carlos Tevez",
+        "poste": "Forward",
+        "numero": 32
+      },
+      {
+        "nom": "Vincent Kompany",
+        "poste": "Centre-Back",
+        "numero": 4
+      },
+      {
+        "nom": "Yaya Touré",
+        "poste": "Midfielder",
+        "numero": 42
+      },
+      {
+        "nom": "David Silva",
+        "poste": "Midfielder",
+        "numero": 21
+      },
+      {
+        "nom": "Roberto Mancini",
+        "poste": "Manager",
+        "numero": null
+      }
+    ],
+    "nuances": "Do not claim that this exact tactical pressing mechanism was formally written out in the cited Wikipedia articles; rather, the articles confirm Tevez's exceptional work-rate, defensive pressing abilities, and leadership under manager Roberto Mancini during the 2010/11 season.",
+    "sources": [
+      {
+        "titre": "Carlos Tevez",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      },
+      {
+        "titre": "Carlos Tévez",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_T%C3%A9vez"
+      },
+      {
+        "titre": "2010–11 Manchester City F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Manchester_City_F.C._season"
+      },
+      {
+        "titre": "Pep Guardiola",
+        "url": "https://fr.wikipedia.org/wiki/Pep_Guardiola"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Why was it impossible to pass through City in 2010?",
+      "How did Tevez turn City into a defensive nightmare?",
+      "The secret behind Mancini's 2011 defensive trap.",
+      "Why did opponents constantly panic against City in 2010?",
+      "How Carlos Tevez forced opponents into direct errors."
+    ],
+    "type_accroche": "question",
+    "titre": "Carlos Tevez's Defensive Trap at Manchester City",
+    "accroche": {
+      "petit": "Why was passing",
+      "grand": "impossible against City?"
+    },
+    "plans": [
+      {
+        "texte": "Why was it impossible to play through City's midfield in 2010?",
+        "type": "terrain",
+        "titre": "THE IMPOSSIBLE PASS",
+        "pions": [],
+        "ballon": [
+          34.0,
+          80.0
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "The opponent tried to build from the back.",
+        "type": "terrain",
+        "titre": "THE BUILD-UP",
+        "mouvements": [],
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Tevez immediately initiated a high, aggressive press.",
+        "type": "terrain",
+        "titre": "THE TRIGGER",
+        "mouvements": [],
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "He angled his run to block the central pivot.",
+        "type": "terrain",
+        "titre": "CUTTING LANES",
+        "mouvements": [],
+        "fleches": [],
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "The pivot was now completely cut off.",
+        "type": "terrain",
+        "titre": "TRAPPED",
+        "zones": [
+          {
+            "x": 30,
+            "y": 60,
+            "w": 8,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "BLOCKED"
+          }
+        ],
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "The ball carrier panicked under this pressure.",
+        "type": "terrain",
+        "titre": "THE PANIC",
+        "focus": "Opp1",
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Short passing lanes disappeared instantly.",
+        "type": "terrain",
+        "titre": "NO OPTIONS",
+        "ballon": [
+          10.0,
+          80.0
+        ],
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Desperate, they forced a predictable long ball.",
+        "type": "terrain",
+        "titre": "THE LONG BALL",
+        "mouvements": [],
+        "fleches": [],
+        "ballon": [
+          34.0,
+          30.0
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Kompany waited in the perfect defensive zone.",
+        "type": "terrain",
+        "titre": "THE INTERCEPTOR",
+        "mouvements": [],
+        "ballon": [
+          34.0,
+          30.0
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Vincent Kompany easily won the aerial duel.",
+        "type": "terrain",
+        "titre": "BALL RECOVERY",
+        "ballon": [
+          34.0,
+          35.0
+        ],
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Tevez weaponized his intensity to simplify defending.",
+        "type": "terrain",
+        "titre": "TOTAL CONTROL",
+        "ballon": [
+          34.0,
+          35.0
+        ],
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Send this to the teammate who never presses.",
+        "type": "liste",
+        "items": [
+          "Tevez the engine",
+          "Kompany the rock",
+          "Perfect defensive trap"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "How Carlos Tevez Weaponized City's Press",
+      "description": "Discover how Carlos Tevez used his relentless work rate to funnel opponents into Vincent Kompany. A tactical breakdown of the 2010/11 Manchester City defense.",
+      "hashtags": [
+        "#ManCity",
+        "#Tevez",
+        "#TacticalAnalysis",
+        "#PremierLeague"
+      ]
+    },
+    "tiktok": {
+      "description": "How Carlos Tevez weaponized his press at Man City. Send this to the teammate who refuses to track back. #ManCity #Tevez #Tactics #Football",
+      "hashtags": [
+        "#ManCity",
+        "#Tevez",
+        "#Tactics",
+        "#Football"
+      ]
+    },
+    "instagram": {
+      "description": "The tactical trap that defined the 2010/11 Manchester City defense. Carlos Tevez cutting off the pivot, forcing long balls to Kompany. Tag a teammate who needs to see this. #ManCity #Tevez #Tactics #PremierLeague",
+      "hashtags": [
+        "#ManCity",
+        "#Tevez",
+        "#Tactics",
+        "#PremierLeague"
+      ]
+    },
+    "narration": "Why was it impossible to play through City's midfield in 2010? The opponent tried to build from the back. Tevez immediately initiated a high, aggressive press. He angled his run to block the central pivot. The pivot was now completely cut off. The ball carrier panicked under this pressure. Short passing lanes disappeared instantly. Desperate, they forced a predictable long ball. Kompany waited in the perfect defensive zone. Vincent Kompany easily won the aerial duel. Tevez weaponized his intensity to simplify defending. Send this to the teammate who never presses.",
+    "look": "tableau"
+  },
+  "refus": "79/100 au mieux, non prouvé : ['2010', 'Vincent Kompany', 'Tevez']"
+}

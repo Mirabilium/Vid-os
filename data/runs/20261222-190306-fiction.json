@@ -1,0 +1,271 @@
+{
+  "id": "20261222-190306-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-22T19:03:06+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 4,
+  "gh_run_id": "51143493124",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-22T22:00:00+01:00",
+  "concept": {
+    "titre": "The Last Dance of the Street King",
+    "histoire": "Carlos Tevez steps onto the pitch for one final match, running until his lungs burn like he is still playing on the dirt pitches of Apache. Every sprint tells a story of a boy who never forgot where he came from.",
+    "premiere_phrase": "Carlos Tevez didn't just run on a football pitch; he ran like someone was chasing his entire childhood.",
+    "recherche_wikipedia": [
+      "Carlos Tevez"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "4493371ce7ed"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Carlos Tevez ran like someone was chasing his childhood.",
+      "Why did Carlos Tevez sprint until his lungs burned?",
+      "Every sprint from Carlos Tevez told a brutal story.",
+      "Carlos Tevez treated every single match like absolute war.",
+      "He played every single minute like it was his last."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Last Dance of the Street King",
+    "accroche": {
+      "petit": "Apache street king",
+      "grand": ""
+    },
+    "plans": [
+      {
+        "texte": "Carlos Tevez didn't just run on a football pitch.",
+        "type": "pixel",
+        "decor": "rue_nuit",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "He ran like someone was chasing his entire childhood.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.3,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.3,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Every single sprint told a story of the dirt pitches.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "But here's the thing.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "He never forgot where he came from.",
+        "type": "pixel",
+        "decor": "trophees",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to your friend who refuses to track back.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "carlos",
+            "x": 0.6,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.6,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Last Dance of Carlos Tevez",
+      "description": "How Carlos Tevez brought street spirit to the biggest stages in world football.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#StreetFootball"
+      ]
+    },
+    "tiktok": {
+      "description": "He ran like his childhood was chasing him.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#Striker"
+      ]
+    },
+    "instagram": {
+      "description": "The ultimate street king. Send this to the teammate who never stops running.",
+      "hashtags": [
+        "#Tevez",
+        "#Football",
+        "#BocaJuniors"
+      ]
+    },
+    "narration": "Carlos Tevez didn't just run on a football pitch. He ran like someone was chasing his entire childhood. Every single sprint told a story of the dirt pitches. But here's the thing. He never forgot where he came from. Send this to your friend who refuses to track back.",
+    "look": "pixel"
+  },
+  "refus": "86/100 au mieux"
+}
