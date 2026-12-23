@@ -1,0 +1,230 @@
+{
+  "accroches_testees": [
+    "You can't build a winning team out of viral crossovers.",
+    "Why do your cleanest highlights always end in losses?",
+    "Eighty percent of your shots never touched a real net.",
+    "Stop chasing TikTok clips and set a real screen.",
+    "You post the ankle-breaker, your teammate builds the wall."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Highlight Collector vs The Bricklayer",
+  "accroche": {
+    "petit": "Viral highlights",
+    "grand": "Zero defense"
+  },
+  "plans": [
+    {
+      "texte": "You can't build a winning team out of viral crossovers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoots",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "HIGHLIGHT COLLECTOR",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE BRICKLAYER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One player hunts for edits while giving zero effort back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.35,
+          "label": "HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.65,
+          "de": 0,
+          "a": 1,
+          "texte": "CLIP"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The quiet teammate sets hard screens every single possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "SCREENER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": false,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He grabs dirty boards no algorithm will ever reward.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "saute",
+          "vers": 0.5,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.8,
+          "a": 0.2,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here's the thing about actual basketball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The scoreboard doesn't count view counts.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "THE STAR",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.72,
+          "label": "THE WINNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "0-1"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who's your favorite teammate that nobody notices?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOUR FRIEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Highlight Collector vs Bricklayer",
+    "description": "Some players chase clips while others build a real winning foundation on the court. Send this to your hardest-working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops",
+      "#teamwork"
+    ]
+  },
+  "tiktok": {
+    "description": "The highlight reel vs the actual win. Send this to the ultimate glue guy on your team.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#streetball",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "Views don't win games. Send this to the teammate who sets the hardest screens without ever asking for credit.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops",
+      "#gameday"
+    ]
+  }
+}

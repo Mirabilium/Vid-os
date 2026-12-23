@@ -1,0 +1,294 @@
+{
+  "accroches_testees": [
+    "You can't build a winning team out of viral crossovers.",
+    "Why does your TikTok teammate never play defense?",
+    "Highlight reels never win you actual games.",
+    "Zero defense gets you views, not championships.",
+    "Building a brick wall beats filming step-backs."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Highlight Collector vs The Bricklayer",
+  "accroche": {
+    "petit": "Viral crossovers",
+    "grand": "ZERO DEFENSE"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "texte": "You can't build a winning team out of viral crossovers.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "One player hunts for TikTok clips.",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "pose_brique",
+          "vers": 0.3,
+          "label": "THE BRICKLAYER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "While playing zero defense.",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "NO DEFENSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "The quiet teammate sets hard screens.",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "SET SCREEN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Grabbing dirty boards every single possession.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "DIRTY BOARDS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 1,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Building a real winning foundation.",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "FOUNDATION",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "One player wants the final shot.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "THE STAR",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "THE WORKER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "The other practices in silence.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "gris",
+          "vers": 0.27,
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "BUILDING",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Clout fades when the scoreboard turns on.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "ZERO RINGS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.9,
+          "a": 0.1,
+          "texte": "0-4"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Who are you passing to in crunch time?",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "YOUR TEAM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Highlight Hunter vs The Bricklayer",
+    "description": "TikTok clips don't win championships. Send this to your teammate who never sets screens.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#nba"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the teammate who only plays for TikTok clips. #basketball #hoops #ballislife #nba",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#nba"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to that one teammate who refuses to play defense. #basketball #hoops #ballislife #nba",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#nba"
+    ]
+  }
+}

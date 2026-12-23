@@ -1,0 +1,30 @@
+{
+  "note": 5,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 1,
+      "detail": "Le texte \"hostile away\" n'affiche qu'une partie de la phrase en haut de l'écran."
+    },
+    {
+      "type": "texte_coupe",
+      "image": 2,
+      "detail": "Le texte \"literal\" est tronqué au milieu de la phrase."
+    },
+    {
+      "type": "texte_coupe",
+      "image": 3,
+      "detail": "Le texte \"the entire\" est incomplet."
+    },
+    {
+      "type": "mineur : …",
+      "image": 4,
+      "detail": "Le gros plan change brusquement de style graphique sans transition fluide."
+    }
+  ],
+  "conseils": [
+    "Ensure complete subtitle phrases fit on screen without splitting awkward single words across consecutive cuts.",
+    "Maintain consistent character scaling and framing between wide shots and close-ups to preserve visual immersion.",
+    "Keep background crowd density balanced so text overlays remain fully legible."
+  ]
+}

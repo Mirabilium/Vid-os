@@ -1,0 +1,220 @@
+{
+  "accroches_testees": [
+    "You can't build a winning team out of viral crossovers.",
+    "Zero defense gets you views, but bricks win games.",
+    "Why do highlight hunters always lose in March?",
+    "TikTok clips never grabbed a crucial offensive rebound.",
+    "Your favorite bucket getter is losing your team games."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Highlight Collector vs The Bricklayer",
+  "accroche": {
+    "petit": "VIRAL CLIPS",
+    "grand": "ZERO DEFENSE"
+  },
+  "plans": [
+    {
+      "texte": "You can't build a winning team out of viral crossovers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "vers": 0.5,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While you hunt for ankle-breakers on TikTok.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "HUNTING CLIPS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "FYP"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your quiet teammate sets the screens.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pose_brique",
+          "vers": 0.4,
+          "label": "THE BRICKLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He grabs every dirty board in the paint.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "vers": 0.5,
+          "label": "DIRTY BOARDS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One player builds a real winning foundation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "vers": 0.5,
+          "label": "FOUNDATION",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other fades to grey.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one are you trusting in crunch time?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "vers": 0.27,
+          "label": "HIGHLIGHTS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "WINNING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Highlight Collector vs The Bricklayer",
+    "description": "Some players hunt for TikTok clips while playing zero defense. Others build the winning foundation.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#fundamentals"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag that teammate who only cares about highlights. Send this to your favorite bricklayer.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal battle between viral clips and actual winning plays. Send this to your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#teamwork"
+    ]
+  }
+}

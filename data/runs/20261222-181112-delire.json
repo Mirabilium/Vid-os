@@ -4,15 +4,133 @@
   "test": false,
   "created": "2026-12-22T18:11:12+00:00",
   "status": "done",
-  "step": "script (tour 4)",
-  "videos": {},
+  "step": "rendu pixel",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261222-181112-delire/foot-delire-769ecc63b26d.yt.mp4",
+      "duration": 23.551,
+      "qa": {
+        "score": 85,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 23.6,
+            "lufs": -14.3,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": " ; IMAGE : texte_coupe (image 1) : Le texte commence au milieu de la phrase ('like bad referees.') | texte_illisible (image 5) : Le texte se superpose au visage du personnage central."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "Carlos Tevez in the Colosseum",
+        "description": "Carlos Tevez takes on the Roman Empire. Would you build your team around him?\nEnjoyed it? Leave a like, subscribe, and try one of our long films next.\nFictional story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#Tevez",
+          "#Football",
+          "#Legend"
+        ],
+        "premier_commentaire": "Which one should we explain next?\n\nFull film on our channel: “How Luis Enrique's PSG Broke Europe Twice”"
+      },
+      "accroche": "Roman Gladiators",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "Carlos Tevez Fights the Roman Empire"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261222-181112-delire/foot-delire-769ecc63b26d.follow.mp4",
+      "duration": 23.551,
+      "qa": {
+        "score": 85,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 23.6,
+            "lufs": -14.3,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": " ; IMAGE : texte_coupe (image 1) : Le texte commence au milieu de la phrase ('like bad referees.') | texte_illisible (image 5) : Le texte se superpose au visage du personnage central."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "Tevez vs The Roman Empire",
+        "description": "Tevez vs The Roman Empire. Send this to the friend who refuses to track back.\nLiked it? Follow us. The long films are on YouTube: @mirabilium-k4t\nFictional story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#Tevez",
+          "#Football",
+          "#Soccer"
+        ],
+        "premier_commentaire": ""
+      },
+      "accroche": "Roman Gladiators",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "Carlos Tevez Fights the Roman Empire"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261222-181112-delire/foot-delire-769ecc63b26d.follow.mp4",
+      "duration": 23.551,
+      "qa": {
+        "score": 85,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 15,
+          "sous_titres": 10,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 23.6,
+            "lufs": -14.3,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": " ; IMAGE : texte_coupe (image 1) : Le texte commence au milieu de la phrase ('like bad referees.') | texte_illisible (image 5) : Le texte se superpose au visage du personnage central."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "Tevez vs The Roman Empire",
+        "description": "Tevez vs The Roman Empire. Who needs defense when you have grit? Send to your lazy teammate.\nLike it? Follow along. Full films on YouTube: @mirabilium-k4t\nFictional story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#Tevez",
+          "#Football",
+          "#Retro"
+        ],
+        "premier_commentaire": ""
+      },
+      "accroche": "Roman Gladiators",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "Carlos Tevez Fights the Roman Empire"
+    }
+  },
   "errors": [],
-  "llm_calls": 3,
+  "llm_calls": 4,
   "gh_run_id": "51132102029",
   "foot": true,
   "sujet": null,
   "auto": true,
-  "heure": "2026-12-23T00:00:00+01:00",
+  "heure": "2026-12-23T14:00:00+01:00",
   "concept": {
     "titre": "Carlos Tevez Fights the Roman Empire",
     "histoire": "Carlos Tevez gets sent off on a brutal away day at the Colosseum and simply out-runs the entire Praetorian Guard. Caesar tries to offer him a loan move, but Tevez refuses to track back on a Tuesday in Rome.",
@@ -254,5 +372,40 @@
     "narration": "Carlos Tevez ignores gladiators like bad referees. He just arrived at the Colosseum. The Praetorian Guard tried a high press. Tevez dribbled them with pure grit. Caesar offered a massive loan deal. But Carlos never tracks back. Not even on a Tuesday in Rome. He left the arena with the ball. The Empire is still chasing him. Classic Tevez.",
     "look": "pixel"
   },
-  "refus": "85/100 au mieux"
+  "refus": null,
+  "pret": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 13,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 85
+  },
+  "secours": 85,
+  "regard": {
+    "note": 5,
+    "graves": [
+      "texte_coupe (image 1) : Le texte commence au milieu de la phrase ('like bad referees.')",
+      "texte_illisible (image 5) : Le texte se superpose au visage du personnage central."
+    ],
+    "defauts": [
+      {
+        "type": "texte_coupe",
+        "image": 1,
+        "detail": "Le texte commence au milieu de la phrase ('like bad referees.')"
+      },
+      {
+        "type": "texte_illisible",
+        "image": 5,
+        "detail": "Le texte se superpose au visage du personnage central."
+      }
+    ],
+    "conseils": [
+      "Vérifier la synchronisation des sous-titres pour qu'ils s'affichent en entier sur chaque plan.",
+      "Positionner les textes dans la zone neutre en haut ou en bas pour éviter de masquer les personnages importants.",
+      "Varier les échelles de plans (zoom in/out) pour dynamiser l'action en pixel art."
+    ]
+  },
+  "reserve_ko": true
 }
