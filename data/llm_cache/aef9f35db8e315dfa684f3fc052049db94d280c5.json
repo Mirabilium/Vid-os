@@ -1,0 +1,278 @@
+{
+  "accroches_testees": [
+    "Three hundred dollar boots won't fix a two dollar first touch.",
+    "You bought limited edition boots for a Sunday league touch.",
+    "That expensive leather won't stop the ball bouncing off your shin.",
+    "You paid thirty percent extra for zero control.",
+    "Your boots cost more than your total seasonal output."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rental Boot Illusion",
+  "accroche": {
+    "petit": "PRICEY CLEATS",
+    "grand": "ZERO TOUCH"
+  },
+  "plans": [
+    {
+      "texte": "Three hundred dollar boots won't fix a two dollar first touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debute",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "You spend your entire paycheck on limited-edition leather.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pose_brique",
+          "vers": 0.5,
+          "label": "PAYCHECK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Unboxing boxes you cannot afford.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "HYPE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Walking onto the pitch like prime Ronaldo.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "ILLUSION",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then the first pass arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "attends",
+          "puis": "tressaille",
+          "vers": 0.5,
+          "label": "PASS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0.5,
+          "a": 0.2,
+          "texte": ""
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "And the ball bounces off your shin like concrete.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "BRICK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5,
+          "gris": false,
+          "texte": ""
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the hard truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "zoom"
+    },
+    {
+      "texte": "No brand will ever buy you a wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false,
+          "texte": ""
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.3,
+          "a": 0.6,
+          "texte": ""
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "The 2026 season waits for no one.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "TIME",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.8,
+          "texte": "2026"
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your teammate who blames his shoes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "Nice boots.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "LACE UP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rental Boot Illusion",
+    "description": "Stop blaming your cleats when your first touch needs work. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#firsttouch"
+    ]
+  },
+  "tiktok": {
+    "description": "Expensive boots won't fix a bad touch. Who needs to hear this? Tag your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#cleats"
+    ]
+  },
+  "instagram": {
+    "description": "Three hundred dollar boots won't fix a two dollar first touch. Send this to the teammate who always blames his gear.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training"
+    ]
+  }
+}

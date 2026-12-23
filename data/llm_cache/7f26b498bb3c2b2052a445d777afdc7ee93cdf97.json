@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Three hundred dollar boots won't fix a two dollar first touch.",
+    "You spent your whole paycheck on limited edition boots.",
+    "That expensive pair of boots won't help you trap a simple ball.",
+    "Your brand new boots look great, but your first touch is concrete.",
+    "Stop buying elite boots when your control is Sunday League worst."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rental Boot Illusion",
+  "accroche": {
+    "petit": "Three hundred dollar boots",
+    "grand": "won't fix your first touch."
+  },
+  "plans": [
+    {
+      "texte": "Three hundred dollar boots won't fix a two dollar first touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "vers": 0.5,
+          "label": "NEW BOOTS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.3
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You unbox the limited edition colorway.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "UNBOXING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You walk onto the pitch looking like a pro.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "vers": 0.7,
+          "label": "DRIP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then the midfielder pings a simple pass to your feet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "pousse",
+          "vers": 0.5,
+          "label": "PASS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.5,
+            0.4
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "And the ball bounces five meters away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "BRICK FOOT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.2,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the hard truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Gear hides lack of practice.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Spend that money on a wall instead.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "vers": 0.4,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.7,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your teammate who needs new feet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rental Boot Illusion",
+    "description": "Stop buying expensive boots when your first touch still bounces like concrete. Time to face the truth.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#firsttouch"
+    ]
+  },
+  "tiktok": {
+    "description": "Expensive boots won't save your terrible first touch. Send this to your worst teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#boots"
+    ]
+  },
+  "instagram": {
+    "description": "The gear won't save the touch. Send this to the teammate who blames his boots.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#firsttouch"
+    ]
+  }
+}

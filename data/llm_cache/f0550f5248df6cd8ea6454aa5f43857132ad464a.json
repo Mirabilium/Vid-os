@@ -1,0 +1,223 @@
+{
+  "accroches_testees": [
+    "Three hundred dollar boots won't fix a two dollar touch.",
+    "Your boots cost three hundred dollars. Your first touch costs games.",
+    "New cleats won't save your terrible first touch.",
+    "You bought pro boots for an amateur touch.",
+    "Stop blaming the turf for your awful control."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rental Boot Illusion",
+  "accroche": {
+    "petit": "Three hundred dollars",
+    "grand": "brick touch"
+  },
+  "plans": [
+    {
+      "texte": "Three hundred dollar boots won't fix a two dollar first touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "PRO CLEATS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You spend your entire paycheck on limited-edition leather.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.3,
+          "label": "PAYCHECK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Just to watch the ball bounce off your foot like concrete.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "FIRST TOUCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the hard truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "No limited drop can buy you basic technique.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "agenouille",
+          "vers": 0.6,
+          "label": "NO SKILL",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.4,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is saving your career from the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "THE BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "canape",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Fix your touch before your credit card.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TRAIN MORE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "IT ONLY COMES BACK…",
+        "BECAUSE YOU *FIRED IT.*"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Rental Boot Illusion",
+    "description": "Stop buying expensive boots when your first touch needs work. Send this to your teammate who cares more about gear than training.",
+    "hashtags": [
+      "#football",
+      "#firsttouch",
+      "#soccerdrills"
+    ]
+  },
+  "tiktok": {
+    "description": "Expensive boots won't fix a bad first touch. Tag your teammate who needs to see this.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#cleats"
+    ]
+  },
+  "instagram": {
+    "description": "New boots every month, same concrete touch. Send this to the teammate who spends too much on gear.",
+    "hashtags": [
+      "#football",
+      "#soccerplayer",
+      "#training"
+    ]
+  }
+}

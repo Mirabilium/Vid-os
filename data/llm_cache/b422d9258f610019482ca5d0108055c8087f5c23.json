@@ -1,0 +1,238 @@
+{
+  "accroches_testees": [
+    "Three hundred dollar boots won't fix a two dollar touch.",
+    "Your boots cost more than your actual technique.",
+    "Stop buying elite boots for your sunday league feet.",
+    "Expensive boots won't hide your heavy first touch.",
+    "New boots don't mean new skills."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rental Boot Illusion",
+  "accroche": {
+    "petit": "Three hundred dollar boots",
+    "grand": "Two dollar touch"
+  },
+  "plans": [
+    {
+      "texte": "Three hundred dollar boots won't fix a two dollar first touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.5,
+          "label": "PRO PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.2
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "You spend your entire paycheck on limited editions.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.8,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.2,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "But the ball still bounces off you like concrete.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5
+        }
+      ]
+    },
+    {
+      "texte": "The pitch doesn't care about your laces.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "THE PITCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "It only cares if you show up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.8,
+          "texte": "2027"
+        }
+      ]
+    },
+    {
+      "texte": "No scout is coming to the park for your gear.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SCOUT",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "They are looking for the player who never stops.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "THE GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0.5,
+          "a": 0.9
+        },
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "Stop renting the illusion. Start building the craft.",
+      "type": "texte",
+      "lignes": [
+        "STOP RENTING THE ILLUSION.",
+        "BUILD THE CRAFT."
+      ]
+    },
+    {
+      "texte": "Sell the boots. Keep the ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "ELITE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Stop Spending on Boots",
+    "description": "Are your boots better than your touch? Time to face the truth.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Stop buying the hype. Start working the touch. Send this to your teammate who cares more about his gear than his game.",
+    "hashtags": [
+      "#football",
+      "#soccertraining",
+      "#mindset",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "The expensive gear won't fix your first touch. Focus on the work, not the look. Tag the teammate who needs to hear this.",
+    "hashtags": [
+      "#footballtips",
+      "#soccerlife",
+      "#hardwork",
+      "#motivation"
+    ]
+  }
+}
