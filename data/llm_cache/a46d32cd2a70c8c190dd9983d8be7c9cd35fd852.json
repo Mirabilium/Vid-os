@@ -1,0 +1,285 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE BAIT IS SET",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guehi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "texte": "Look at this box, they're begging for the ball.",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "De Bruyne scans, he sees you *stepping forward* to close the lane.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "choc": "stepping forward",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "You bite. You chase the ball. That's the trap.",
+      "mouvements": [
+        {
+          "id": "mid-1",
+          "a": [
+            60,
+            35
+          ]
+        },
+        {
+          "id": "mid-3",
+          "a": [
+            60,
+            65
+          ]
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Now look at the space behind you. *Massive pockets*.",
+      "zones": [
+        {
+          "x": 65,
+          "y": 25,
+          "w": 10,
+          "h": 50,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "choc": "Massive pockets",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "You left your defensive block. You're exposed.",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. Does he pass to the wing? No.",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "He waits for your *defenders to collapse*.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            75,
+            40
+          ]
+        },
+        {
+          "id": "def-3",
+          "a": [
+            75,
+            60
+          ]
+        }
+      ],
+      "choc": "defenders to collapse",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland is watching. He's on your shoulder.",
+      "focus": "haaland",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "One quick turn, and he's *gone*.",
+      "choc": "gone",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you hold your position, you concede the middle.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you step, you lose the wings.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Why are you still standing there?",
+      "ballon": "haaland"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#333333"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE PROOF IN ACTION",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "texte": "Look at the 4-0 win. Haaland *scores a brace*. It just works.",
+      "ballon": [
+        80,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "focus": "semenyo",
+      "mouvements": [
+        {
+          "id": "semenyo",
+          "a": [
+            70,
+            75
+          ]
+        }
+      ],
+      "texte": "Semenyo and Guéhi joined in January. They *fit the system* perfectly.",
+      "ballon": [
+        70,
+        75
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "focus": "haaland",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            85,
+            50
+          ]
+        }
+      ],
+      "texte": "Haaland hits 100 goals in 111 games. *That's insane*.",
+      "ballon": [
+        85,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "focus": "foden",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            55,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "foden",
+          "a": "def-2",
+          "style": "danger"
+        }
+      ],
+      "texte": "You're the centre-back. Foden drops deep. *Do you follow?*",
+      "ballon": [
+        55,
+        30
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "texte": "Step up and you leave a gap. Cherki finds it. *Gone*.",
+      "ballon": [
+        65,
+        45
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Simple math.",
+        "Step up, get burned.",
+        "How do you defend that?"
+      ],
+      "texte": "It's simple math. You step up, you get burned. How do you defend that?"
+    }
+  ]
+}

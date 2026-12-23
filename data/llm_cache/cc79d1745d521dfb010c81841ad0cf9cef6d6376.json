@@ -1,0 +1,310 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "City",
+      "couleur": "#6CABDD"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4B0082"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE GRAVITY PULL",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "Look at Rodri. He's dropped between the centre-backs.",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "He dictates everything from here.",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            35,
+            50
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "The opponent's midfield is *panicking* now.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "They step up to stop him. Huge mistake.",
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "De Bruyne finds space behind them.",
+      "mouvements": [
+        {
+          "id": "de-bruyne",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "That's *insane* spatial awareness.",
+      "focus": "de-bruyne",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "The box pulls defenders inward. Tight.",
+      "zones": [
+        {
+          "x": 75,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Suddenly, the flanks? *Wide open*.",
+      "zones": [
+        {
+          "x": 70,
+          "y": 15,
+          "w": 10,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland sits on the shoulder.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            85,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you step, you lose the middle.",
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": [
+            70,
+            50
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Gone.",
+      "ballon": "haaland"
+    }
+  ]
+}

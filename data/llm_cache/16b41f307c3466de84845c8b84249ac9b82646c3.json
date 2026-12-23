@@ -1,0 +1,296 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4b2c61"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE GRAVITY BOX",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Rei",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "cherki",
+          "nom": "Che",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Sem",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "How do you stop a machine that *never* misses?",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "You’re the centre-back, and you see Rodri holding the ball.",
+      "focus": "rodri",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Your coach screams to push up, so you squeeze the space.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            70,
+            40
+          ]
+        },
+        {
+          "id": "def-3",
+          "a": [
+            70,
+            60
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "But now, look at the *massive* gap behind the midfield.",
+      "zones": [
+        {
+          "x": 45,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Pep’s 3-2-2-3 formation forces you into an impossible choice.",
+      "liens": [
+        [
+          "rodri",
+          "reijnders"
+        ],
+        [
+          "cherki",
+          "foden"
+        ]
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you stay, Rodri dictates. If you press, you’re *dead*.",
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "City drags your markers out, creating lanes for Haaland.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "They combine possession with intense pressing in the final third.",
+      "fleches": [
+        {
+          "de": "rodri",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "The structure holds, the trap closes, and you’re *gone*.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "cta": true,
+      "ballon": "haaland"
+    }
+  ]
+}

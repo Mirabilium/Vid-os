@@ -1,0 +1,313 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Man City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL LEGACY",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Ederson",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Dias",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Gvardiol",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Kovacic",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Bernardo",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Doku",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "2",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "4",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "5",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "3",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": "8",
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": "10",
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "W1",
+          "n": "11",
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": "9",
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "W2",
+          "n": "7",
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "Pep's ten-year reign is ending, but his *tactical legacy* remains.",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "The inverted box sucks opponents in. It's a trap.",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            40,
+            40
+          ]
+        },
+        {
+          "id": "mid-2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Defenders face *impossible choices* now.",
+      "focus": "de-bruyne",
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you mark the box, the wings *explode*.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            85,
+            30
+          ]
+        },
+        {
+          "id": "def-4",
+          "a": [
+            75,
+            80
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Rodri redefined the holding role. He's the *beating heart*.",
+      "focus": "rodri",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "But push too high? You're exposed.",
+      "zones": [
+        {
+          "x": 30,
+          "y": 10,
+          "w": 30,
+          "h": 80,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "ballon": "mid-2"
+    },
+    {
+      "type": "terrain",
+      "texte": "One bad touch? Gone.",
+      "ballon": "mid-2"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "The box baits pressure.",
+        "It forces defensive dilemmas.",
+        "Wide space is exploited."
+      ]
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Hit like for more.",
+        "Subscribe to stay sharp."
+      ],
+      "choc": "Subscribe to *stay sharp*."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "So, here's the question:",
+        "Can any manager build",
+        "a permanent *counter*?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#800080"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 7,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": 9,
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": 10,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "titre": "THE GRAVITY BOX",
+      "texte": "How does City break every high press?",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Look at Rodri and KDB. They're magnets.",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            45,
+            40
+          ]
+        },
+        {
+          "id": "mid-2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "focus": "rodri",
+      "titre": "THE BAIT"
+    },
+    {
+      "type": "terrain",
+      "texte": "The opponents *step up* to stop them. Gone.",
+      "mouvements": [
+        {
+          "id": "mid-1",
+          "a": [
+            55,
+            35
+          ]
+        },
+        {
+          "id": "mid-2",
+          "a": [
+            55,
+            50
+          ]
+        },
+        {
+          "id": "mid-3",
+          "a": [
+            55,
+            65
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 20,
+          "w": 15,
+          "h": 60,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "choc": "step up",
+      "titre": "THE TRAP"
+    },
+    {
+      "type": "terrain",
+      "texte": "They leave acres of grass behind. That's insane.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            60,
+            30
+          ]
+        },
+        {
+          "id": "de-bruyne",
+          "a": [
+            55,
+            40
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "rodri",
+          "de-bruyne",
+          "foden"
+        ]
+      ],
+      "titre": "THE HOLE"
+    },
+    {
+      "type": "terrain",
+      "texte": "Guardiola drags markers into impossible choices.",
+      "mouvements": [
+        {
+          "id": "fwd-2",
+          "a": [
+            65,
+            50
+          ]
+        },
+        {
+          "id": "stones",
+          "a": [
+            30,
+            50
+          ]
+        }
+      ],
+      "titre": "THE DILEMMA"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "cta": true,
+      "titre": "THE PROMISE"
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "So, how do they",
+        "*actually* do it?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "The Opposition",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE PROOF IN ACTION",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "See these new guys? Semenyo and Guéhi fit like a *glove*.",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Look at the 4-0 thrashing of Wolves. Haaland *demolishes* them.",
+      "faits": [
+        "F4"
+      ],
+      "focus": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "One hundred league goals in 111 games. That’s *pure math*.",
+      "faits": [
+        "F5"
+      ],
+      "focus": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "You're the center-back. Do you track Foden or cover the *pocket*?",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            65,
+            30
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 45,
+          "w": 10,
+          "h": 10,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Step up and you get burned. Stay back and he *scores* anyway.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Semenyo stretches the field. It’s *relentless* pressure.",
+      "mouvements": [
+        {
+          "id": "semenyo",
+          "a": [
+            85,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "semenyo",
+          "a": [
+            85,
+            70
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Guéhi locks the back. No room for counter-attacks. *Simple*.",
+      "mouvements": [
+        {
+          "id": "guéhi",
+          "a": [
+            30,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Why does it work? Because every player is a *threat*.",
+      "liens": [
+        [
+          "de-bruyne",
+          "haaland",
+          "foden"
+        ]
+      ]
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "HOW DO YOU *DEFEND* THAT?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE VACANT SPACE",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "texte": "See the gap? That's where City kills you.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland drops deep, dragging the *centre-back* right out.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            70,
+            50
+          ]
+        },
+        {
+          "id": "def-2",
+          "a": [
+            75,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Now, look at the wings. They're *wide open*.",
+      "zones": [
+        {
+          "x": 70,
+          "y": 10,
+          "w": 20,
+          "h": 25,
+          "couleur": "vert",
+          "label": "SPACE"
+        },
+        {
+          "x": 70,
+          "y": 70,
+          "w": 20,
+          "h": 25,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Foden exploits that space. He's *always moving*.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "De Bruyne finds him. That's Foden's bread and butter, like his 10 goals in 2026.",
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "foden",
+          "style": "passe"
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland is already there. He's hit 100 goals in 111 games.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Simple math. You step, you *lose the middle*.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            75,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Haaland drops.",
+        "Defender follows.",
+        "Foden attacks the gap.",
+        "That's how you score."
+      ],
+      "texte": "How do you stop that?"
+    }
+  ]
+}

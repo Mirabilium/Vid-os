@@ -1,0 +1,251 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE CHOICE",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "texte": "You're the centre-back. Look at the pitch. If you step up to stop Rodri, the space behind you is *wide open*.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            70,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DANGEROUS GAP",
+      "texte": "Wait. Don't move yet. If you stay deep to protect the line, you give Cherki time to *pick a pass*.",
+      "mouvements": [
+        {
+          "id": "cherki",
+          "a": [
+            55,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cherki",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "ballon": "cherki"
+    },
+    {
+      "type": "terrain",
+      "titre": "PRESSURE TRAP",
+      "texte": "City uses keepers and defenders to keep possession. That's *intense collective* pressure you're facing.",
+      "mouvements": [
+        {
+          "id": "bettinelli",
+          "a": [
+            30,
+            50
+          ]
+        }
+      ],
+      "ballon": "bettinelli"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE CHOICE",
+      "texte": "It's a trap. Step up and leave your line, or drop back and surrender the midfield. Which one?",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            75,
+            40
+          ]
+        },
+        {
+          "id": "def-3",
+          "a": [
+            75,
+            60
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    }
+  ]
+}

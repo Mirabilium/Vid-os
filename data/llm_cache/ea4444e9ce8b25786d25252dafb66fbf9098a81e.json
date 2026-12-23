@@ -1,0 +1,227 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CABDD"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4B0082"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE CHOICE",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        }
+      ],
+      "texte": "You're the center-back facing City. You're *stuck* in a nightmare.",
+      "ballon": [
+        35,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "If you step up to pressure Rodri, your defensive line is *exposed*.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            65,
+            40
+          ]
+        },
+        {
+          "id": "rodri",
+          "a": [
+            35,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": [
+        35,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "The space behind you is massive. Haaland *explodes* into it.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": [
+        35,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "But stay back? Then you give Reijnders or Cherki time to turn.",
+      "mouvements": [
+        {
+          "id": "cherki",
+          "a": [
+            60,
+            60
+          ]
+        }
+      ],
+      "ballon": [
+        50,
+        60
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "They pick a pass through your *lines* easily.",
+      "fleches": [
+        {
+          "de": "cherki",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "ballon": [
+        50,
+        60
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Guardiola uses keepers to bait you out. It's a calculated trap.",
+      "ballon": [
+        5,
+        50
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Step up: leave the line empty.",
+        "Drop back: concede the midfield.",
+        "The choice is yours."
+      ]
+    }
+  ]
+}

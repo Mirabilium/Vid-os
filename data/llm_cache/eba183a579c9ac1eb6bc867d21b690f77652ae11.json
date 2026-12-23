@@ -1,0 +1,313 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CAEE0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#9370DB"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE PRESSING TRAP",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guehi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "You're the center-back facing City.",
+      "ballon": "stones"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you push up to stop Rodri, you leave *acres of space*.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            50,
+            45
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "DANGER"
+        }
+      ],
+      "choc": "acres of *space*",
+      "ballon": "stones"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. Watch the defensive line.",
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": [
+            85,
+            35
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "stones"
+    },
+    {
+      "type": "terrain",
+      "texte": "You're torn between two *impossible choices*.",
+      "choc": "impossible *choices*",
+      "ballon": "stones"
+    },
+    {
+      "type": "terrain",
+      "texte": "Step up, and Haaland is gone.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "stones"
+    },
+    {
+      "type": "terrain",
+      "texte": "Stay back, and Rodri dictates.",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            45,
+            40
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Guardiola uses keepers to bypass your first wave.",
+      "ballon": "bettinelli"
+    },
+    {
+      "type": "terrain",
+      "texte": "It's a chess match you *always lose*.",
+      "choc": "always *lose*",
+      "ballon": "bettinelli"
+    },
+    {
+      "type": "terrain",
+      "texte": "Look at the midfield pivot.",
+      "liens": [
+        [
+          "rodri",
+          "reijnders"
+        ]
+      ],
+      "focus": "rodri",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "That's bait.",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Do you press them?",
+      "ballon": "rodri"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Commit to the press.",
+        "Get burned behind.",
+        "Watch them score."
+      ]
+    }
+  ]
+}

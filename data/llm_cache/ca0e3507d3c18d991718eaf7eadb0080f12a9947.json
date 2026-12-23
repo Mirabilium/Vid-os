@@ -1,0 +1,259 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL LEGACY",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "CM",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "AM",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "LW",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "texte": "The gravity box pulls everyone inside. *It's a trap.*",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "titre": "PRESSURE MAGNET",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            45,
+            40
+          ]
+        },
+        {
+          "id": "def-2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": "rodri",
+          "style": "adverse"
+        }
+      ],
+      "texte": "Rodri drags their midfield out. *Absolute chaos.*",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "titre": "IMPOSSIBLE CHOICES",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            85,
+            30
+          ]
+        },
+        {
+          "id": "def-1",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Foden isolates the defender. *He's gone.*",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING THE VOID",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": [
+            90,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "The space left behind is death. *Game over.*",
+      "ballon": "haaland"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Inverted box baits pressure.",
+        "Defenders face impossible choices.",
+        "Exploits space left behind."
+      ],
+      "texte": "This system defines the era."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Like if you love tactics.",
+        "Subscribe for more analysis.",
+        "Watch the full legacy breakdown."
+      ],
+      "cta": true
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINAL QUESTION",
+      "texte": "With Pep leaving, can anyone invent a permanent counter to the gravity box?"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE BAIT IS SET",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "mid-1",
+          "nom": "Mid",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "Mid",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "Mid",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "texte": "You're the midfielder. Look at the *central lanes*.",
+      "ballon": "de-bruyne",
+      "focus": "mid-2"
+    },
+    {
+      "type": "terrain",
+      "texte": "City keeps the ball. They press you *hard*.",
+      "mouvements": [
+        {
+          "id": "de-bruyne",
+          "a": [
+            55,
+            40
+          ]
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "De Bruyne has that vision. You *have to step*.",
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": [
+            55,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "You leave your spot. You're *abandoning the block*.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 40,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. The *trap is closed*.",
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland drops. The defenders follow him *straight inward*.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            75,
+            50
+          ]
+        },
+        {
+          "id": "mid-1",
+          "a": [
+            70,
+            45
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "And now? The wings are *wide open*.",
+      "zones": [
+        {
+          "x": 75,
+          "y": 20,
+          "w": 10,
+          "h": 20,
+          "couleur": "vert",
+          "label": "OPEN"
+        },
+        {
+          "x": 75,
+          "y": 80,
+          "w": 10,
+          "h": 20,
+          "couleur": "vert",
+          "label": "OPEN"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you step, you lose the middle. You're *gone*.",
+      "ballon": "haaland"
+    }
+  ]
+}

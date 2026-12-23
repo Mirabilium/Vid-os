@@ -1,0 +1,245 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#333333"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE LOW BLOCK",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "texte": "They park the bus. You're the centre-back, you don't *move an inch*.",
+      "ballon": [
+        80,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. Guardiola sees this.",
+      "focus": "de-bruyne",
+      "ballon": [
+        50,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "He shifts Foden *inside*.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            60,
+            45
+          ]
+        }
+      ],
+      "ballon": [
+        50,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "That's the false nine role.",
+      "faits": [
+        "F30"
+      ],
+      "focus": "foden",
+      "ballon": [
+        60,
+        45
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Now the defender is confused.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            70,
+            45
+          ]
+        }
+      ],
+      "ballon": [
+        60,
+        45
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Look at the gap behind.",
+      "zones": [
+        {
+          "x": 75,
+          "y": 35,
+          "w": 10,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": [
+        60,
+        45
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "De Bruyne *finds the pocket*.",
+      "faits": [
+        "F23"
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "foden",
+          "style": "passe"
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Gone.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland is waiting.",
+      "focus": "haaland",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "It's *simple math*, really.",
+      "ballon": [
+        90,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Step up and you get burned.",
+      "ballon": [
+        90,
+        50
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "How do you defend that?",
+      "ballon": [
+        90,
+        50
+      ]
+    }
+  ]
+}

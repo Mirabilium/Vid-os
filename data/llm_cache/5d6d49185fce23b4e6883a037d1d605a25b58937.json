@@ -1,0 +1,316 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#333333"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guehi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "2",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "4",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "5",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "3",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": "8",
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": "6",
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": "10",
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": "7",
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": "9",
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": "11",
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "The machine isn't *invincible*.",
+      "titre": "THE INEVITABLE FLAW",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "When Rodri goes down, the engine *stutters*.",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            35,
+            45
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Pep calls him *irreplaceable*.",
+      "focus": "rodri",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Without him, the gravity box loses its *anchor*.",
+      "zones": [
+        {
+          "x": 25,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Wait. What happens when De Bruyne is out?",
+      "focus": "de-bruyne",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Foden shifts *central*.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            50,
+            40
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "The shape changes but the *threat* remains.",
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Yet, counter-attacks find the *cracks*.",
+      "fleches": [
+        {
+          "de": "mid-1",
+          "a": [
+            50,
+            30
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mid-1"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "If you bypass the press, you're *in*.",
+      "zones": [
+        {
+          "x": 40,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "mid-1"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Is the system too *rigid*?",
+      "ballon": "mid-1"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "One bad touch, one *injury*.",
+      "ballon": "mid-1"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Find the pivot.",
+        "Exploit the transition.",
+        "Break the gravity."
+      ]
+    }
+  ]
+}

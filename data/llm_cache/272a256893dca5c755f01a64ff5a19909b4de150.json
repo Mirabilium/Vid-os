@@ -1,0 +1,278 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opposition",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE GRAVITY BOX",
+      "texte": "How do you stop a machine that always wins?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "titre": "THE TRAP",
+      "texte": "You're the center-back and Rodri is *begging* for pressure.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            50,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "course"
+        }
+      ],
+      "focus": "rodri",
+      "ballon": "rodri"
+    },
+    {
+      "titre": "THE DUALITY",
+      "texte": "Step up, and the space behind you vanishes.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 55,
+          "y": 20,
+          "w": 25,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "titre": "IMPOSSIBLE CHOICE",
+      "texte": "Guardiola's machine forces you into an *impossible* choice.",
+      "type": "terrain",
+      "liens": [
+        [
+          "cherki",
+          "mid-2"
+        ],
+        [
+          "reijnders",
+          "mid-3"
+        ]
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "titre": "THE GRAVITY",
+      "texte": "Drag the marker, open the lane.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cherki",
+          "a": [
+            60,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid-1",
+          "a": "cherki",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "titre": "THE EXECUTION",
+      "texte": "That's how they break the press.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "rodri",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "titre": "GONE",
+      "texte": "*Gone*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "titre": "THE PROMISE",
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "type": "terrain",
+      "cta": true,
+      "ballon": "haaland"
+    }
+  ]
+}

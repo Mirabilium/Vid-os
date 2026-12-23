@@ -1,0 +1,390 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#9333ea"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRAP IS SET",
+      "texte": "Look at *this* trap. How do they escape?",
+      "choc": "this *trap*",
+      "faits": [
+        "F8",
+        "F11"
+      ],
+      "ballon": "rodri",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 35,
+          "y": 80
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 42,
+          "y": 65
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 58,
+          "y": 65
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 58,
+          "y": 45
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 25,
+          "y": 25
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 75,
+          "y": 25
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 25,
+          "y": 35
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 42,
+          "y": 30
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 58,
+          "y": 30
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 75,
+          "y": 35
+        },
+        {
+          "id": "mid-1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid-2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 50,
+          "y": 52
+        },
+        {
+          "id": "mid-3",
+          "nom": "CM",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": 7,
+          "poste": "RW",
+          "x": 35,
+          "y": 68
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 70
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 65,
+          "y": 68
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            42,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rodri",
+          "a": "de-bruyne",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 35,
+          "w": 40,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PRESS STEPS UP",
+      "texte": "The midfield steps up to stop Rodri.",
+      "choc": "midfield *steps*",
+      "faits": [
+        "F11"
+      ],
+      "ballon": "rodri",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            50,
+            62
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "rodri",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 25,
+          "w": 40,
+          "h": 25,
+          "couleur": "vert",
+          "label": "ACRES"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "GRAVITY PULL",
+      "texte": "Guardiola's gravity box pulls every marker.",
+      "choc": "gravity *box*",
+      "faits": [
+        "F8"
+      ],
+      "ballon": "de-bruyne",
+      "mouvements": [
+        {
+          "id": "de-bruyne",
+          "a": [
+            50,
+            40
+          ]
+        },
+        {
+          "id": "def-2",
+          "a": [
+            42,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "def-2",
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "IMPOSSIBLE CHOICE",
+      "texte": "You're the centre-back facing this dilemma.",
+      "choc": "impossible *choice*",
+      "faits": [
+        "F8"
+      ],
+      "ballon": "de-bruyne",
+      "mouvements": [
+        {
+          "id": "def-3",
+          "a": [
+            55,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "haaland",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 15,
+          "w": 20,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "VOID"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "GONE",
+      "texte": "Gone.",
+      "choc": "*Gone*",
+      "faits": [
+        "F8"
+      ],
+      "ballon": "haaland",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            50,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "SUBSCRIBE",
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "choc": "like and *subscribe*",
+      "cta": true,
+      "faits": [
+        "F8"
+      ],
+      "ballon": "haaland",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            50,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "haaland",
+          "a": [
+            50,
+            5
+          ],
+          "style": "tir"
+        }
+      ]
+    }
+  ]
+}

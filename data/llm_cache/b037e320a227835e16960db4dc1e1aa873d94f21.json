@@ -1,0 +1,227 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CABDD"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE PROOF IN ACTION",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 75
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 48,
+          "y": 75
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 34,
+          "y": 55
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 60,
+          "y": 55
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 60,
+          "y": 40
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 15,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 55,
+          "y": 20
+        }
+      ],
+      "texte": "Look at this structure. That’s the *gravity box* in motion.",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "See Semenyo and Guéhi? They fit perfectly.",
+      "mouvements": [
+        {
+          "id": "semenyo",
+          "a": [
+            60,
+            25
+          ]
+        },
+        {
+          "id": "guéhi",
+          "a": [
+            20,
+            70
+          ]
+        }
+      ],
+      "focus": "semenyo"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "They don't just add depth, they *dismantle* rigid lines.",
+      "fleches": [
+        {
+          "de": "semenyo",
+          "a": [
+            60,
+            15
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "semenyo"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "Remember the 4-0 opening win? Haaland was *unstoppable*.",
+      "faits": [
+        "F4"
+      ],
+      "focus": "haaland"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "He hit 100 goals in just 111 games.",
+      "faits": [
+        "F5"
+      ],
+      "focus": "haaland"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "It's simple math. You step up, you *get burned*.",
+      "zones": [
+        {
+          "x": 25,
+          "y": 15,
+          "w": 20,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "texte": "How do you defend a ghost?",
+      "focus": "haaland"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE GRAVITY BOX",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "silva",
+          "nom": "Silva",
+          "n": 20,
+          "poste": "CM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": "",
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": "",
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": "",
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "Bernardo Silva is captain, but look at this box."
+    },
+    {
+      "type": "terrain",
+      "titre": "INVERTED CONTROL",
+      "mouvements": [
+        {
+          "id": "ait-nouri",
+          "a": [
+            35,
+            70
+          ]
+        }
+      ],
+      "texte": "Guardiola forces *inverted full-backs* inside."
+    },
+    {
+      "type": "terrain",
+      "titre": "CONDENSING SPACE",
+      "zones": [
+        {
+          "x": 30,
+          "y": 35,
+          "w": 25,
+          "h": 35,
+          "couleur": "vert",
+          "label": "THE BOX"
+        }
+      ],
+      "texte": "Ait-Nouri and the midfield condense the space."
+    },
+    {
+      "type": "terrain",
+      "titre": "MIDFIELDER TRAP",
+      "focus": "mid-2",
+      "texte": "You're the midfielder? You're *panicking* now."
+    },
+    {
+      "type": "terrain",
+      "titre": "POCKET OCCUPATION",
+      "mouvements": [
+        {
+          "id": "reijnders",
+          "a": [
+            50,
+            60
+          ]
+        },
+        {
+          "id": "cherki",
+          "a": [
+            50,
+            40
+          ]
+        }
+      ],
+      "texte": "Reijnders and Cherki occupy the pockets."
+    },
+    {
+      "type": "terrain",
+      "titre": "TRACKING DILEMMA",
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": "cherki",
+          "style": "danger"
+        }
+      ],
+      "texte": "Can you track them? *That's insane* pressure."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GRAVITY PULL",
+      "fleches": [
+        {
+          "de": "mid-1",
+          "a": [
+            55,
+            35
+          ]
+        },
+        {
+          "de": "mid-3",
+          "a": [
+            55,
+            65
+          ]
+        }
+      ],
+      "texte": "The box pulls defenders inward."
+    },
+    {
+      "type": "terrain",
+      "titre": "WIDE OPEN",
+      "zones": [
+        {
+          "x": 65,
+          "y": 10,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        },
+        {
+          "x": 65,
+          "y": 75,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Suddenly, the flanks? *Wide open*."
+    },
+    {
+      "type": "terrain",
+      "titre": "STRIKER POSITION",
+      "focus": "haaland",
+      "texte": "Haaland sits on the shoulder."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE CHOICE",
+      "texte": "If you step, you lose the middle."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE CONSEQUENCE",
+      "texte": "Gone."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Invert to overload.",
+        "Draw them inward.",
+        "Exploit the wings."
+      ],
+      "texte": "Which one do you choose?"
+    }
+  ]
+}

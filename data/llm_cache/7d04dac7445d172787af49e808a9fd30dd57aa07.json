@@ -1,0 +1,253 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CABDD"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING THE GAP",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        }
+      ],
+      "texte": "You're the center-back, staring at that *empty space* behind you.",
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland drops deep, dragging your marker *straight inward*.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            65,
+            50
+          ]
+        },
+        {
+          "id": "def-2",
+          "a": [
+            70,
+            50
+          ]
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "The trap is closed, and look at this, the wing is *wide open*.",
+      "zones": [
+        {
+          "x": 60,
+          "y": 15,
+          "w": 30,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "KDB feeds Foden, who scored 10 goals last season. That's *insane*.",
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "foden",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            85,
+            30
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "Haaland reaches 100 goals in 111 games. If you step, you're *gone*.",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Drag the markers.",
+        "Exploit the channels.",
+        "Finish with precision."
+      ]
+    }
+  ]
+}

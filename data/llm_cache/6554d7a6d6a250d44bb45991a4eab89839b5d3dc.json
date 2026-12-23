@@ -1,0 +1,311 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6CAEE0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE CHOICE",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guehi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": "",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": "",
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": "",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "RW",
+          "n": "",
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "n": "",
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "LW",
+          "n": "",
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "You're the centre-back, staring down City's high press."
+    },
+    {
+      "type": "terrain",
+      "texte": "Step up to stop the build-up, and you abandon your defensive line.",
+      "mouvements": [
+        {
+          "id": "def-2",
+          "a": [
+            70,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": "rodri",
+          "style": "danger"
+        }
+      ],
+      "focus": "def-2"
+    },
+    {
+      "type": "terrain",
+      "texte": "That leaves acres of grass behind *you*.",
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 25,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "choc": "acres of *grass*"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. Watch the midfielders.",
+      "liens": [
+        [
+          "rodri",
+          "de-bruyne",
+          "reijnders"
+        ]
+      ],
+      "focus": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you don't step, they control everything.",
+      "fleches": [
+        {
+          "de": "rodri",
+          "a": "de-bruyne",
+          "style": "passe"
+        }
+      ],
+      "choc": "control *everything*"
+    },
+    {
+      "type": "terrain",
+      "texte": "They drag your markers into a trap.",
+      "mouvements": [
+        {
+          "id": "mid-2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "focus": "mid-2"
+    },
+    {
+      "type": "terrain",
+      "texte": "Now the passing lane to Haaland is wide open.",
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": "haaland",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 45,
+          "w": 20,
+          "h": 10,
+          "couleur": "vert",
+          "label": "LANE"
+        }
+      ],
+      "choc": "wide *open*"
+    },
+    {
+      "type": "terrain",
+      "texte": "It's a nightmare for your depth management.",
+      "focus": "def-3"
+    },
+    {
+      "type": "terrain",
+      "texte": "Lose the midfield or lose the goal.",
+      "choc": "lose the *goal*"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Step up: line is exposed.",
+        "Stay back: midfield is lost.",
+        "The City machine wins."
+      ]
+    }
+  ]
+}

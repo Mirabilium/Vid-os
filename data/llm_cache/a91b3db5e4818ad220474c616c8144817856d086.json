@@ -1,0 +1,303 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Man City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#4d4d4d"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE INEVITABLE FLAW",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Betti",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guehi",
+          "nom": "Guehi",
+          "equipe": "A",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "equipe": "A",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Ait",
+          "equipe": "A",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "equipe": "A",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reij",
+          "equipe": "A",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "KDB",
+          "equipe": "A",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "equipe": "A",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "equipe": "A",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "equipe": "A",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "equipe": "A",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "equipe": "B",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 5,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "equipe": "B",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "mid-1",
+          "nom": "M1",
+          "equipe": "B",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 35
+        },
+        {
+          "id": "mid-2",
+          "nom": "M2",
+          "equipe": "B",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "mid-3",
+          "nom": "M3",
+          "equipe": "B",
+          "n": 10,
+          "poste": "CM",
+          "x": 65,
+          "y": 65
+        },
+        {
+          "id": "fwd-1",
+          "nom": "W1",
+          "equipe": "B",
+          "n": 7,
+          "poste": "RW",
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "fwd-2",
+          "nom": "ST",
+          "equipe": "B",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd-3",
+          "nom": "W2",
+          "equipe": "B",
+          "n": 11,
+          "poste": "LW",
+          "x": 50,
+          "y": 70
+        }
+      ],
+      "texte": "Even machines break. Look at Rodri.",
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Guardiola calls him *irreplaceable*.",
+      "focus": "rodri",
+      "mouvements": [
+        {
+          "id": "rodri",
+          "a": [
+            35,
+            45
+          ]
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Without him, the gravity box stalls.",
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "VULNERABLE"
+        }
+      ],
+      "ballon": "rodri"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. What if KDB drops?",
+      "mouvements": [
+        {
+          "id": "de-bruyne",
+          "a": [
+            40,
+            40
+          ]
+        }
+      ],
+      "ballon": "de-bruyne"
+    },
+    {
+      "type": "terrain",
+      "texte": "Pep shifts Foden *inside* the mess.",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            55,
+            40
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "It's all about flexible pieces.",
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "But bypass the press? *You're exposed*.",
+      "fleches": [
+        {
+          "de": "fwd-1",
+          "a": [
+            60,
+            30
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "fwd-1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Can they adapt under fire?",
+      "ballon": "fwd-1"
+    }
+  ]
+}

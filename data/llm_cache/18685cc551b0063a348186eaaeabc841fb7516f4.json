@@ -1,0 +1,188 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opposition",
+      "couleur": "#4b0082"
+    }
+  },
+  "plans": [
+    {
+      "texte": "How do you stop a machine that always wins?",
+      "type": "terrain",
+      "titre": "THE TACTICAL PROMISE",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "mid-2",
+          "nom": "Mid",
+          "n": 6,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        }
+      ],
+      "ballon": [
+        35,
+        40
+      ]
+    },
+    {
+      "texte": "You're the centre-back, and look at this: the *gravity box*.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 45,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "vert",
+          "label": "GRAVITY BOX"
+        }
+      ],
+      "choc": "gravity *box*"
+    },
+    {
+      "texte": "Opposing midfields keep stepping up to stop Rodri.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "mid-2",
+          "a": [
+            45,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "mid-2"
+    },
+    {
+      "texte": "That leaves acres of grass behind them.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "choc": "acres of *grass*"
+    },
+    {
+      "texte": "Pep's machine solves every press instantly.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            60,
+            30
+          ]
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "texte": "Dragging markers into *impossible* defensive choices.",
+      "type": "terrain",
+      "liens": [
+        [
+          "mid-2",
+          "foden",
+          "rodri"
+        ]
+      ],
+      "choc": "impossible"
+    },
+    {
+      "texte": "One pass, then he's gone.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland",
+      "choc": "he's *gone*"
+    },
+    {
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "type": "terrain",
+      "cta": true
+    }
+  ]
+}

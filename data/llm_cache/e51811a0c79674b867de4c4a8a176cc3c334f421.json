@@ -1,0 +1,249 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#4b2e83"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "PROVEN SYSTEM",
+      "pions": [
+        {
+          "id": "bettinelli",
+          "nom": "Bettinelli",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "guéhi",
+          "nom": "Guéhi",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "stones",
+          "nom": "Stones",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "ait-nouri",
+          "nom": "Aït-Nouri",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "rodri",
+          "nom": "Rodri",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 40
+        },
+        {
+          "id": "reijnders",
+          "nom": "Reijnders",
+          "n": 14,
+          "poste": "CM",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "de-bruyne",
+          "nom": "De Bruyne",
+          "n": 17,
+          "poste": "AM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cherki",
+          "nom": "Cherki",
+          "n": 10,
+          "poste": "AM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "foden",
+          "nom": "Foden",
+          "n": 47,
+          "poste": "RW",
+          "x": 70,
+          "y": 30
+        },
+        {
+          "id": "haaland",
+          "nom": "Haaland",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "semenyo",
+          "nom": "Semenyo",
+          "n": 42,
+          "poste": "LW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "gk-b",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "def-1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "def-2",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "def-3",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "def-4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        }
+      ],
+      "texte": "Look at the opening 4-0 win against Wolves; Haaland *scores a brace*.",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "New guys Semenyo and Guéhi? They just *fit in instantly*.",
+      "mouvements": [
+        {
+          "id": "semenyo",
+          "a": [
+            60,
+            70
+          ]
+        },
+        {
+          "id": "guéhi",
+          "a": [
+            30,
+            30
+          ]
+        }
+      ],
+      "ballon": "semenyo"
+    },
+    {
+      "type": "terrain",
+      "texte": "Then Haaland hits his 100th goal in 111 games against Fulham. *That's insane*.",
+      "focus": "haaland",
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "You're the centre-back, you see Foden drop deep. *Do you follow?*",
+      "mouvements": [
+        {
+          "id": "foden",
+          "a": [
+            60,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def-2",
+          "a": [
+            75,
+            40
+          ],
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 10,
+          "h": 10,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "ballon": "foden"
+    },
+    {
+      "type": "terrain",
+      "texte": "If you step up, De Bruyne finds the pocket. *Gone*.",
+      "mouvements": [
+        {
+          "id": "de-bruyne",
+          "a": [
+            65,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "de-bruyne",
+          "a": [
+            80,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "haaland"
+    },
+    {
+      "type": "terrain",
+      "texte": "It's simple math. Step up, get burned. *How do you defend that?*",
+      "mouvements": [
+        {
+          "id": "haaland",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "ballon": "haaland"
+    }
+  ]
+}
