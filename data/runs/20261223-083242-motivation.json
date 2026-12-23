@@ -8,7 +8,7 @@
   "videos": {
     "youtube": {
       "path": "/home/runner/work/Vid-os/Vid-os/work/20261223-083242-motivation/foot-motivation-8498630c51dd.yt.mp4",
-      "duration": 26.521,
+      "duration": 24.910999999999998,
       "qa": {
         "score": 85,
         "details": {
@@ -16,18 +16,18 @@
           "audio": 15,
           "montage": 15,
           "sous_titres": 10,
-          "accroche": 12,
-          "scenario": 15,
-          "originalite": 3,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
           "mesures": {
-            "duree_s": 26.5,
+            "duree_s": 24.9,
             "lufs": -14.9,
             "noir_s": 0
           }
         },
         "eliminatoire": [],
         "decision": "corriger",
-        "critique": "L'accroche est correcte mais manque d'impact visuel immédiat pour stopper le scroll sans le son. Le texte est percutant, mais le plan 1 est trop statique : il faut un mouvement de caméra ou une action plus dynamique dès la première seconde. Le scénario est bien structuré, mais le passage du plan 5 au plan 6 est un peu brusque. La chute est efficace. Pour améliorer : ajoutez un élément visuel de contraste plus fort entre le 'joueur avec chaussures chères' et le 'joueur qui travaille' dès le début."
+        "critique": " ; IMAGE : texte_coupe (image 7) : Le texte sur les côtés est tronqué et sort du cadre de l'écran. | texte_coupe (image 8) : Le texte d'accroche reste légèrement trop large par rapport aux marges."
       },
       "decision": "corriger",
       "meta": {
@@ -48,7 +48,7 @@
     },
     "tiktok": {
       "path": "/home/runner/work/Vid-os/Vid-os/work/20261223-083242-motivation/foot-motivation-8498630c51dd.follow.mp4",
-      "duration": 26.521,
+      "duration": 24.910999999999998,
       "qa": {
         "score": 85,
         "details": {
@@ -56,18 +56,18 @@
           "audio": 15,
           "montage": 15,
           "sous_titres": 10,
-          "accroche": 12,
-          "scenario": 15,
-          "originalite": 3,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
           "mesures": {
-            "duree_s": 26.5,
+            "duree_s": 24.9,
             "lufs": -14.9,
             "noir_s": 0
           }
         },
         "eliminatoire": [],
         "decision": "corriger",
-        "critique": "L'accroche est correcte mais manque d'impact visuel immédiat pour stopper le scroll sans le son. Le texte est percutant, mais le plan 1 est trop statique : il faut un mouvement de caméra ou une action plus dynamique dès la première seconde. Le scénario est bien structuré, mais le passage du plan 5 au plan 6 est un peu brusque. La chute est efficace. Pour améliorer : ajoutez un élément visuel de contraste plus fort entre le 'joueur avec chaussures chères' et le 'joueur qui travaille' dès le début."
+        "critique": " ; IMAGE : texte_coupe (image 7) : Le texte sur les côtés est tronqué et sort du cadre de l'écran. | texte_coupe (image 8) : Le texte d'accroche reste légèrement trop large par rapport aux marges."
       },
       "decision": "corriger",
       "meta": {
@@ -88,7 +88,7 @@
     },
     "instagram": {
       "path": "/home/runner/work/Vid-os/Vid-os/work/20261223-083242-motivation/foot-motivation-8498630c51dd.follow.mp4",
-      "duration": 26.521,
+      "duration": 24.910999999999998,
       "qa": {
         "score": 85,
         "details": {
@@ -96,18 +96,18 @@
           "audio": 15,
           "montage": 15,
           "sous_titres": 10,
-          "accroche": 12,
-          "scenario": 15,
-          "originalite": 3,
+          "accroche": 13,
+          "scenario": 13,
+          "originalite": 4,
           "mesures": {
-            "duree_s": 26.5,
+            "duree_s": 24.9,
             "lufs": -14.9,
             "noir_s": 0
           }
         },
         "eliminatoire": [],
         "decision": "corriger",
-        "critique": "L'accroche est correcte mais manque d'impact visuel immédiat pour stopper le scroll sans le son. Le texte est percutant, mais le plan 1 est trop statique : il faut un mouvement de caméra ou une action plus dynamique dès la première seconde. Le scénario est bien structuré, mais le passage du plan 5 au plan 6 est un peu brusque. La chute est efficace. Pour améliorer : ajoutez un élément visuel de contraste plus fort entre le 'joueur avec chaussures chères' et le 'joueur qui travaille' dès le début."
+        "critique": " ; IMAGE : texte_coupe (image 7) : Le texte sur les côtés est tronqué et sort du cadre de l'écran. | texte_coupe (image 8) : Le texte d'accroche reste légèrement trop large par rapport aux marges."
       },
       "decision": "corriger",
       "meta": {
@@ -128,12 +128,12 @@
     }
   },
   "errors": [],
-  "llm_calls": 9,
+  "llm_calls": 10,
   "gh_run_id": "51287390415",
   "foot": true,
   "sujet": null,
-  "auto": false,
-  "heure": null,
+  "auto": true,
+  "heure": "2026-12-24T00:00:00+01:00",
   "concept": {
     "titre": "The Rental Boot Illusion",
     "histoire": "Focuses on players who spend their entire paycheck on limited-edition boots while their first touch still looks like a brick bouncing off concrete.",
@@ -387,24 +387,39 @@
     "look": "neon"
   },
   "regard": {
-    "note": 8,
-    "graves": [],
+    "note": 6,
+    "graves": [
+      "texte_coupe (image 7) : Le texte sur les côtés est tronqué et sort du cadre de l'écran.",
+      "texte_coupe (image 8) : Le texte d'accroche reste légèrement trop large par rapport aux marges."
+    ],
     "defauts": [
       {
         "type": "texte_coupe",
         "image": 7,
-        "detail": "The text 'STOP RENTING THE ILLUSION' is partially cut off on the left side, affecting readability."
+        "detail": "Le texte sur les côtés est tronqué et sort du cadre de l'écran."
       },
       {
-        "type": "mineur : lisibilité",
-        "image": 5,
-        "detail": "The contrast between the grey 'SCOUT' label and the dark background is slightly low, making it harder to read quickly."
+        "type": "texte_coupe",
+        "image": 8,
+        "detail": "Le texte d'accroche reste légèrement trop large par rapport aux marges."
       }
     ],
     "conseils": [
-      "Ensure all text remains within the safe zone for mobile screens to avoid clipping during transitions.",
-      "Increase the contrast of secondary labels (like 'SCOUT' or 'THE PITCH') to ensure they pop against the dark background.",
-      "Maintain consistent text alignment across all frames to improve the visual rhythm and professional polish of the animation."
+      "Keep text within the safe margins of vertical screens to prevent clipping on the sides.",
+      "Ensure consistent framing and spacing for on-line kinetic typography in code-generated animations.",
+      "Maintain high visual contrast between characters and background throughout all frames."
     ]
-  }
+  },
+  "pret": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 13,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 85
+  },
+  "secours": 85,
+  "refus": null,
+  "reserve_ko": true
 }
