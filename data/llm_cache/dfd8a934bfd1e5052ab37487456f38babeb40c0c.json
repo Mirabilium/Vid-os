@@ -1,0 +1,280 @@
+{
+  "accroches_testees": [
+    "Most legends quit before the lights turn on",
+    "Nobody claps for the shots you take alone",
+    "Why do elite players train in absolute silence?",
+    "Your favorite player never posts their hardest workout",
+    "The gym is empty when real champions are made"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Gym Tax",
+  "accroche": {
+    "petit": "Most legends",
+    "grand": "QUIT IN THE DARK."
+  },
+  "plans": [
+    {
+      "texte": "Most legends quit before the lights turn on.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SILENT WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "NO CROWD",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "If you need an audience, you are just performing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.3,
+          "label": "PERFORMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 15,
+        "rouges": [
+          2,
+          7,
+          12
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The arena only sees the harvest.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "GLORY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Not the seed.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "agenouille",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "ROOTS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the truth.",
+      "type": "texte",
+      "lignes": [
+        "BUT HERE IS",
+        "THE TRUTH."
+      ]
+    },
+    {
+      "texte": "The scoreboard never lies about your habits.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "shoot",
+          "vers": 0.6,
+          "label": "HABITS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "2026"
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "earned"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Pay the shadow tax.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "TAX PAID",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Or stay ordinary.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "ORDINARY",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "ELITE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who is your hardest working teammate?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Gym Tax",
+    "description": "Elite players build their legacy in complete silence. Send this to the teammate who never stops working.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "If you only train when the lights are on, you are performing. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#motivation",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "Nobody claps for the shots you take alone. Send this to the co-worker or teammate who outworks everyone in silence.",
+    "hashtags": [
+      "#basketball",
+      "#legacy",
+      "#workethic"
+    ]
+  }
+}

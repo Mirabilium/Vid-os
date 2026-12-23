@@ -1,0 +1,269 @@
+{
+  "accroches_testees": [
+    "You missed ten thousand shots before the lights turned on.",
+    "Nobody claps for the shots you take alone.",
+    "The gym is empty because greatness hates an audience.",
+    "Your jump shot is broken in the dark.",
+    "Champions are built when the gym is pitch black."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Court Echo",
+  "accroche": {
+    "petit": "NOBODY CLAPS",
+    "grand": "FOR THE DARK SHOTS."
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SOLITARY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The arena lights are off.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SILENCE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The net whispers in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.6,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the world sleeps, you repeat.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "REPEAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the real test.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TEST",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every brick builds the foundation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "No cameras. No crowd.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "FOCUS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Only you and the rim.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "TARGET",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The game is paid for in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "PAYOFF",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag your shooter.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "SEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Court Echo",
+    "description": "Nobody claps for the shots you take alone. The real game is won in silence.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the shots you take alone. Send this to your hardest-working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The real game isn't won under the arena lights. Send this to the teammate who never stops shooting.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#training"
+    ]
+  }
+}

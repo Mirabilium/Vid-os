@@ -1,0 +1,315 @@
+{
+  "accroches_testees": [
+    "You have thirty seconds on the clock and you need a bucket to save your life: are you taking prime Steph Curry or prime Kyrie Irving?",
+    "Can two hundred eighty-eight threes in one season beat fifty-forty-ninety efficiency?",
+    "When a buzzer-beater from fifty-seven points meets four championships, who takes the last shot?",
+    "Two master ball-handlers, but only one wins the ultimate game.",
+    "Would you rather trust unmatched range or pure ankle-breaking craft?"
+  ],
+  "type_accroche": "question",
+  "titre": "Steph Curry vs Kyrie Irving",
+  "accroche": {
+    "petit": "Choose your closer:",
+    "grand": "CURRY OR KYRIE?"
+  },
+  "plans": [
+    {
+      "texte": "You have thirty seconds on the clock and you need a bucket to save your life.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "STEPH CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Are you taking prime Steph Curry or prime Kyrie Irving?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "KYRIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Curry secured four titles and two MVPs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CHAMPION",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "4",
+        "unite": "titles",
+        "label": "NBA rings"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He drained two hundred eighty-eight threes in a single season.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "RANGE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "288",
+        "unite": "threes",
+        "label": "record season"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "And he passed Ray Allen for the all-time three-point record.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "1st",
+        "unite": "all-time",
+        "label": "three-pointers"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the thing about Kyrie.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CRAFT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He claimed the championship in twenty-sixteen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CLUTCH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "2016",
+        "unite": "title",
+        "label": "champion"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He dropped fifty-seven points with a buzzer-beater.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "57 PTS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "57",
+        "unite": "points",
+        "label": "masterclass"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He joined the elite fifty-forty-ninety club.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "ELITE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "50",
+        "unite": "percent",
+        "label": "shooting split"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Then poured in sixty points against Orlando.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "60 PTS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "60",
+        "unite": "points",
+        "label": "career high"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Curry or Kyrie?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "KYRIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Steph Curry vs Kyrie Irving",
+    "description": "Prime Steph Curry or prime Kyrie Irving for one final bucket? Compare their stats and decide.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#NBA",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Two master ball-handlers, but only one shot to save your life. Who are you taking? Send this to your teammate.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#NBA",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "Range or craft? Four titles or fifty-seven points? Send this to the friend who claims Kyrie is unguardable.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#NBA",
+      "#Basketball"
+    ]
+  }
+}

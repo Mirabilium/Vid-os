@@ -1,0 +1,260 @@
+{
+  "id": "20261223-092447-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-23T09:24:47+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The 10-Point Line",
+    "histoire": "What if the NBA introduced a thirty-foot arc worth four points every single time? Teams would abandon the paint entirely and launch from the parking lot.",
+    "premiere_phrase": "What if the NBA added a four-point line twenty feet beyond the arc?",
+    "recherche_wikipedia": [
+      "Three-point field goal"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "cca6db09751a"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if the NBA added a four-point line?",
+      "What if the NBA moved the three-point line?",
+      "Could a four-point line destroy the NBA?",
+      "What if shots from distance were worth four?",
+      "Is the NBA ready for a four-point line?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Four-Point Line Experiment",
+    "accroche": {
+      "petit": "What if the NBA",
+      "grand": "added a four-point line?"
+    },
+    "plans": [
+      {
+        "texte": "What if the NBA added a four-point line?",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.0
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.5,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Teams would abandon the paint entirely.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.2,
+            "prof": 0.8,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Centers would never touch the ball again.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.7,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "triste",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "But here is the catch.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#1d2a6b",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "Players would launch from the parking lot.",
+        "type": "pixel",
+        "decor": "rue_nuit",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.1,
+            "prof": 0.9,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.9,
+          "taille": 0.5
+        },
+        "ballon": {
+          "de": [
+            0.1,
+            0.8
+          ],
+          "a": "but",
+          "t": 0.8,
+          "lob": true
+        }
+      },
+      {
+        "texte": "Defenses would just stay in the lobby.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.8,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "The game becomes a shooting contest.",
+        "type": "pixel",
+        "decor": "chambre",
+        "ecran": {
+          "grand": "100%",
+          "petit": "from deep",
+          "legende": "efficiency stats"
+        }
+      },
+      {
+        "texte": "Would you watch that disaster?",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Yes or no?",
+        "type": "texte",
+        "lignes": [
+          "YES",
+          "OR NO?"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "The Four-Point Line Experiment",
+      "description": "What happens if the NBA moves the line back for four points? A tactical look at a chaotic hypothetical.",
+      "hashtags": [
+        "#NBA",
+        "#Basketball",
+        "#WhatIf"
+      ]
+    },
+    "tiktok": {
+      "description": "What if the NBA added a four-point line? Send this to your favorite shooter.",
+      "hashtags": [
+        "#NBA",
+        "#Basketball",
+        "#Shooting"
+      ]
+    },
+    "instagram": {
+      "description": "Imagine a world with a four-point line. Would it ruin the game or make it better? Send this to a teammate who needs to practice his range.",
+      "hashtags": [
+        "#NBA",
+        "#Basketball",
+        "#Hypothetical"
+      ]
+    },
+    "narration": "What if the NBA added a four-point line? Teams would abandon the paint entirely. Centers would never touch the ball again. But here is the catch. Players would launch from the parking lot. Defenses would just stay in the lobby. The game becomes a shooting contest. Would you watch that disaster? Yes or no?",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche commence par une question classique ('What if...') qui demande un temps de lecture, et le visuel se contente d'un tir de loin sans effet de surprise immédiat (max 14 appliqué). Le scénario illustre bien les propos, mais le plan 6 introduit un joueur adverse sans transition logique claire avec le plan précédent, et la fin en 'Yes or no?' est un peu plate."
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

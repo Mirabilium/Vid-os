@@ -1,0 +1,263 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "Champions are built in the dark.",
+    "Silence is the loudest gym.",
+    "You only get better when nobody is watching.",
+    "The real game happens in total silence."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Court Echo",
+  "accroche": {
+    "petit": "NOBODY CLAPS",
+    "grand": "FOR THE SHOTS YOU TAKE ALONE."
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "texte": "Nobody claps for the shots you take alone.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SOLITARY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "The arena lights are off.",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "DARK GYM",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Everyone else is sleeping.",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.7,
+          "label": "RESTING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "But here is the real test.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "THE TEST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Sweat drops on the hardwood.",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "The net whispers back.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "ECHO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Pay for it in total silence.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.7,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "When the lights finally turn on...",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "ARENA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "...you are already ready.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "READY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Gym rat.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEGEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Court Echo",
+    "description": "Nobody claps for the shots you take alone. Send this to the teammate who never leaves the gym.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the shots you take alone. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "Nobody claps for the shots you take alone. Send this to the teammate who stays after practice.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#hoops"
+    ]
+  }
+}

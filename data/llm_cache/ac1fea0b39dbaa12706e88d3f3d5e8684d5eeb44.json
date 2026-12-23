@@ -1,0 +1,172 @@
+{
+  "accroches_testees": [
+    "Tommy DeVito was saving the Giants while you skipped reps.",
+    "You want the starting spot, but you can't even master the basics on the bench.",
+    "Nobody is coming to check your arm at the local park.",
+    "Your backup quarterback ego is ruining your career.",
+    "You practice like a superstar, but you play like a tourist."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tommy DeVito Reality Check",
+  "accroche": {
+    "petit": "Still waiting",
+    "grand": "for the call."
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debute",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "BENCHWARMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 50,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "You want the starting spot, but you refuse to master the basics."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "TOMMY DEVITO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        },
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact",
+      "texte": "While you complain about playing time, the backup is throwing against a brick wall."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "agenouille",
+          "vers": 0.5,
+          "label": "YOUR EGO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "You think talent is enough when nobody is watching."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.2,
+          "de": 50,
+          "a": 100,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "But here is the truth. The playbook does not care about your feelings."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "STARTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Earn the snap."
+    }
+  ],
+  "youtube": {
+    "titre": "The Tommy DeVito Mindset Check",
+    "description": "Stop complaining about playing time and start mastering the basics. Send this to your benched teammate.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Quarterback",
+      "#FootballMotivation"
+    ]
+  },
+  "tiktok": {
+    "description": "The backup quarterback mindset vs benchwarmer ego. Send this to the friend who never passes.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#QB1",
+      "#FootballMindset"
+    ]
+  },
+  "instagram": {
+    "description": "Talent without work ends on the bench. Send this to your teammate who needs a reality check.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#QuarterbackLife",
+      "#FootballTraining"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "accroches_testees": [
+    "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager.",
+    "Would you sub yourself off in the final minute of a final?",
+    "Fifteen years of sweat, and he walked away before lifting the cup.",
+    "He won the match, then gave his medal to the kid on the bench.",
+    "The captain who played ninety minutes just to quit right before the trophy."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Captain Who Substituted Himself Off",
+  "accroche": {
+    "petit": "Final minute.",
+    "grand": "He subbed himself."
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "One goal ahead in the final minute. The stadium is screaming your name."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      },
+      "texte": "Instead of lifting the trophy, you look at the bench."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "You call the fourth official. You hold up the board."
+    },
+    {
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "effet": "zoom",
+      "texte": "He was you, ten years ago, freezing on the sideline."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "Some memories matter more than metal."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "WHO",
+        "DOES THAT?"
+      ],
+      "texte": "Tag the teammate who would never do this."
+    }
+  ],
+  "youtube": {
+    "titre": "The Captain Who Substituted Himself Off",
+    "description": "Winning 1-0 in the final minute, the veteran captain made an unthinkable choice. Send this to your captain.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain",
+      "#story"
+    ]
+  },
+  "tiktok": {
+    "description": "He spent fifteen years for this moment, then gave it away. Send this to the most selfless player you know.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate sacrifice in the final minute. Send this to your teammate who never passes the ball.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  }
+}

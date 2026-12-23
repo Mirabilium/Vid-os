@@ -1,0 +1,315 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "The darkest gym builds the brightest stars.",
+    "Your hardest opponent is the empty gym.",
+    "Nobody sees the ten thousand missed shots.",
+    "Real trophies are won while everyone sleeps."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Court Echo",
+  "accroche": {
+    "petit": "DARK GYM",
+    "grand": "SILENT GRIND"
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "LATE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "vers": [
+            0.8,
+            0.7
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the world sleeps, greatness is forged in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "SILENT GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "3 AM"
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every extra rep builds a wall against failure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 0.8
+        }
+      ]
+    },
+    {
+      "texte": "No crowd. No lights. Just you and the rim.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "FOCUS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 10,
+        "rouges": []
+      }
+    },
+    {
+      "texte": "But here's the cold truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "AVERAGE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Ninety percent quit when nobody is watching.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "QUITTER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "90",
+        "unite": "%",
+        "label": "give up in dark"
+      }
+    },
+    {
+      "texte": "The stadium sees the result, never the cost.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "CHAMPION",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          2,
+          5,
+          12
+        ]
+      }
+    },
+    {
+      "texte": "You pay for victory before game day arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.6,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "So keep shooting until the dark feels like home.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.4,
+          "label": "OBSESSED",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.85,
+            0.7
+          ]
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Because when game time comes...",
+      "type": "texte",
+      "lignes": [
+        "THE LIGHTS DON'T MAKE YOU.",
+        "THEY JUST SHOW YOU."
+      ]
+    },
+    {
+      "texte": "Are you working late, or staying comfortable?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "COMFORTABLE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "canape",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Why Greatness Is Paid For In Silence",
+    "description": "The real work happens when the gym lights are off and no one is watching. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#BasketballMotivation",
+      "#WorkInSilence",
+      "#MambaMentality"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for late night reps. Tag your gym partner who needs this reminder.",
+    "hashtags": [
+      "#Basketball",
+      "#GymMotivation",
+      "#Mindset",
+      "#Hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The stadium only sees the result, never the cost. Send this to the teammate who is always the last one to leave the gym.",
+    "hashtags": [
+      "#BasketballTraining",
+      "#SilentGrind",
+      "#HardWork",
+      "#HoopMotivation"
+    ]
+  }
+}

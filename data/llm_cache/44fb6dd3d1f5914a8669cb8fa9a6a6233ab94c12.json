@@ -1,0 +1,230 @@
+{
+  "accroches_testees": [
+    "Your career is defined by one loss.",
+    "Losing four-one is a choice.",
+    "Blame the ref or check the tape.",
+    "Greatness lives in the post-game silence.",
+    "Most players blame; winners analyze."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tactical Blamer vs The Match Reviewer",
+  "accroche": {
+    "petit": "Losing four-one",
+    "grand": "is a choice"
+  },
+  "plans": [
+    {
+      "texte": "Losing four-one is a choice.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The Blamer heads for the exit.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.4,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "He screams at the ghost ref.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.4,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The Reviewer stays in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "REPLAY"
+        }
+      ]
+    },
+    {
+      "texte": "He studies every missed duel.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "But here is the turning point.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.2,
+          "a": 0.5,
+          "gris": false
+        }
+      ]
+    },
+    {
+      "texte": "One builds his own future.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.5,
+          "a": 0.8,
+          "gris": false
+        }
+      ]
+    },
+    {
+      "texte": "The other fades to gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Are you growing or complaining?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Grow or blame?",
+      "type": "texte",
+      "lignes": [
+        "GROW OR",
+        "BLAME?"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Blamer vs The Reviewer",
+    "description": "Two mindsets after a tough defeat. Which one do you choose?",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "After a loss, you either learn or you blame. Which one are you? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#development"
+    ]
+  },
+  "instagram": {
+    "description": "Two players, two reactions, two futures. Tag the teammate who always reviews the tape. #football #mentality #growth",
+    "hashtags": [
+      "#football",
+      "#mentality",
+      "#growth"
+    ]
+  }
+}

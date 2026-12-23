@@ -1,0 +1,305 @@
+{
+  "accroches_testees": [
+    "You cannot guard Stephen Curry with human barricades.",
+    "Stephen Curry scores when teammates become moving walls.",
+    "Why defenders crash into teammates guarding Stephen Curry.",
+    "The elevator screen creates a wide open Curry.",
+    "Curry turns teammates into a human trap."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Warriors Elevator Screen Explained",
+  "accroche": {
+    "petit": "Curry's secret weapon",
+    "grand": "The human barricade"
+  },
+  "plans": [
+    {
+      "texte": "You cannot guard Stephen Curry when teammates become a barricade.",
+      "type": "terrain",
+      "titre": "THE ELEVATOR",
+      "pions": [
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 32
+        },
+        {
+          "id": "k",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 35,
+          "y": 15
+        },
+        {
+          "id": "d",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 15,
+          "y": 15
+        },
+        {
+          "id": "g",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "p",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 25,
+          "y": 22
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Def",
+          "x": 25,
+          "y": 28
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c",
+          "a": [
+            25,
+            20
+          ]
+        }
+      ],
+      "ballon": "c",
+      "focus": "c"
+    },
+    {
+      "texte": "The shooter initiates movement toward the lane.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 25
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Def",
+          "x": 25,
+          "y": 26
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c",
+          "a": [
+            25,
+            18
+          ]
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "Two screeners set a physical barrier near the paint.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "k",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 22,
+          "y": 18
+        },
+        {
+          "id": "d",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 28,
+          "y": 18
+        }
+      ],
+      "fleches": [
+        {
+          "de": "k",
+          "a": "d",
+          "style": "ecran"
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "Curry bursts past, pulling the defender into traffic.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 16
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Def",
+          "x": 25,
+          "y": 19
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c",
+          "a": [
+            25,
+            8
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            25,
+            17
+          ]
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "Screeners close like sliding elevator doors.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "k",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 24,
+          "y": 17
+        },
+        {
+          "id": "d",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 26,
+          "y": 17
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "k",
+          "a": [
+            25,
+            17
+          ]
+        },
+        {
+          "id": "d",
+          "a": [
+            25,
+            17
+          ]
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "The trailing defender crashes into his own teammate.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Def",
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "k",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 24,
+          "y": 17
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "Curry is wide open for the jump shot.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 8
+        }
+      ],
+      "fleches": [
+        {
+          "de": "c",
+          "a": [
+            25,
+            5.25
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "c"
+    },
+    {
+      "texte": "Perfect spacing, simple trap.",
+      "type": "liste",
+      "items": [
+        "Initiate movement",
+        "Set the elevator",
+        "Punish the pursuit"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How the Warriors Elevator Screen Works",
+    "description": "An analysis of the Golden State Warriors' signature elevator screen. See how Stephen Curry uses teammates as a physical trap.",
+    "hashtags": [
+      "#GoldenStateWarriors",
+      "#StephenCurry",
+      "#NBAAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "How the Warriors run the elevator screen to free Curry. Send this to the teammate who never sets screens.",
+    "hashtags": [
+      "#Warriors",
+      "#StephenCurry",
+      "#NBABasketball"
+    ]
+  },
+  "instagram": {
+    "description": "The physics of the elevator screen. Why Stephen Curry is impossible to chase. Tag a teammate who needs to set better screens.",
+    "hashtags": [
+      "#Warriors",
+      "#StephenCurry",
+      "#BasketballIQ"
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "accroches_testees": [
+    "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+    "Nobody is coming to block for you on fourth down.",
+    "You missed the read and the blitz is already here.",
+    "Three seconds on the clock and the pocket just collapsed.",
+    "You built the wall, now watch it fall."
+  ],
+  "type_accroche": "defi",
+  "titre": "The Tommy DeVito Brick Wall",
+  "accroche": {
+    "petit": "THE POCKET",
+    "grand": "COLLAPSED."
+  },
+  "plans": [
+    {
+      "texte": "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.65,
+          "label": "BLITZ",
+          "couleur": "rouge",
+          "taille": 1.2
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save you from the sack.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.75,
+          "de": 0,
+          "a": 0,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You have to read the defense yourself.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "READ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The clock doesn't care about your excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "TIME",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0.2,
+          "a": 0.8,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Talent without work stays on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "agenouille",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the hard truth.",
+      "type": "texte",
+      "lignes": [
+        "NOBODY IS COMING.",
+        "READ THE BLITZ."
+      ]
+    },
+    {
+      "texte": "You know exactly what play to run. That is the problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Build your own wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.4,
+          "label": "BUILD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your quarterback.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "SNAP",
+          "couleur": "rouge",
+          "taille": 1.1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tommy DeVito Mindset",
+    "description": "Facing an impossible blitz with nowhere to run. Read the defense before the pocket collapses.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Quarterback",
+      "#Motivation",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody is coming to block for you. Read the blitz or get sacked. Send this to your quarterback.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Quarterback",
+      "#Football",
+      "#Motivation"
+    ]
+  },
+  "instagram": {
+    "description": "The pocket is collapsing and nobody is coming to save you. Tag your rookie quarterback who needs to see this.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Quarterback",
+      "#Football",
+      "#Mindset"
+    ]
+  }
+}

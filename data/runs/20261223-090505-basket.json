@@ -1,0 +1,441 @@
+{
+  "id": "20261223-090505-basket",
+  "keyword": "BASKET",
+  "test": false,
+  "created": "2026-12-23T09:05:05+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-23T14:00:00+01:00",
+  "concept": {
+    "titre": "The 2017 Warriors Elevator Screen",
+    "histoire": "How Golden State runs Stephen Curry through a closing double screen that shuts like an elevator door. The trailing defender crashes into his own teammate, leaving the greatest shooter alive wide open.",
+    "premiere_phrase": "You cannot guard Stephen Curry when his own teammates become a human barricade on the wing.",
+    "recherche_wikipedia": [
+      "2017 NBA Finals",
+      "Golden State Warriors",
+      "Stephen Curry"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 9,
+    "fingerprint": "9cb3ad84bd67"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "The Golden State Warriors defeated the Cleveland Cavaliers four games to one for their second title in three years, and fifth overall in the 2017 NBA Finals. [A1]",
+      "Kevin Durant was unanimously voted the NBA Finals Most Valuable Player, after averaging 35.2 points, 8.2 rebounds, and 5.4 assists. [A1]",
+      "The Warriors equaled their 2014-15 regular-season record of 67-15. [A1]",
+      "Stephen Curry was named the NBA's Most Valuable Player for the second straight season as a unanimous vote. [A3]",
+      "Steve Kerr signed a five-year deal to become the new head coach of the Golden State Warriors. [A3]"
+    ],
+    "mecanisme": [
+      "The shooter starts on the wing or perimeter, initiating movement toward the lane.",
+      "Two interior screeners set a staggered or side-by-side physical barrier near the paint.",
+      "The shooter bursts tightly past the first screen, drawing the trailing defender into heavy traffic.",
+      "The two screeners close their stance together like sliding elevator doors, completely cutting off the path of the pursuer.",
+      "The trailing defender crashes directly into his own teammate, leaving the shooter completely unguarded for a perimeter jumper."
+    ],
+    "composition": [
+      {
+        "nom": "Stephen Curry",
+        "poste": "Point Guard",
+        "numero": 30
+      },
+      {
+        "nom": "Klay Thompson",
+        "poste": "Shooting Guard",
+        "numero": 11
+      },
+      {
+        "nom": "Kevin Durant",
+        "poste": "Small Forward",
+        "numero": 35
+      },
+      {
+        "nom": "Draymond Green",
+        "poste": "Power Forward",
+        "numero": 23
+      },
+      {
+        "nom": "Zaza Pachulia",
+        "poste": "Center",
+        "numero": 27
+      }
+    ],
+    "nuances": "Do not claim that the elevator screen was invented exclusively in 2017, as Golden State utilized variations of this set under different alignments across multiple seasons during their championship runs.",
+    "sources": [
+      {
+        "titre": "2017 NBA Finals",
+        "url": "https://en.wikipedia.org/wiki/2017_NBA_Finals"
+      },
+      {
+        "titre": "Finales NBA 2017",
+        "url": "https://fr.wikipedia.org/wiki/Finales_NBA_2017"
+      },
+      {
+        "titre": "Golden State Warriors",
+        "url": "https://en.wikipedia.org/wiki/Golden_State_Warriors"
+      },
+      {
+        "titre": "Warriors de Golden State",
+        "url": "https://fr.wikipedia.org/wiki/Warriors_de_Golden_State"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "You cannot guard Stephen Curry with human barricades.",
+      "Stephen Curry scores when teammates become moving walls.",
+      "Why defenders crash into teammates guarding Stephen Curry.",
+      "The elevator screen creates a wide open Curry.",
+      "Curry turns teammates into a human trap."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Warriors Elevator Screen Explained",
+    "accroche": {
+      "petit": "Curry's secret weapon",
+      "grand": "The human barricade"
+    },
+    "plans": [
+      {
+        "texte": "You cannot guard Stephen Curry when teammates become a barricade.",
+        "type": "terrain",
+        "titre": "THE ELEVATOR",
+        "pions": [
+          {
+            "id": "c",
+            "equipe": "A",
+            "n": 30,
+            "nom": "Curry",
+            "x": 25.0,
+            "y": 32.0
+          },
+          {
+            "id": "k",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Thompson",
+            "x": 35.0,
+            "y": 15.0
+          },
+          {
+            "id": "d",
+            "equipe": "A",
+            "n": 35,
+            "nom": "Durant",
+            "x": 15.0,
+            "y": 15.0
+          },
+          {
+            "id": "g",
+            "equipe": "A",
+            "n": 23,
+            "nom": "Green",
+            "x": 25.0,
+            "y": 20.0
+          },
+          {
+            "id": "p",
+            "equipe": "A",
+            "n": 27,
+            "nom": "Pachulia",
+            "x": 25.0,
+            "y": 22.0
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Def",
+            "x": 25.0,
+            "y": 28.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c",
+            "a": [
+              25.0,
+              20.0
+            ]
+          }
+        ],
+        "ballon": "c",
+        "focus": "c",
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "The shooter initiates movement toward the lane.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "c",
+            "equipe": "A",
+            "n": 30,
+            "nom": "Curry",
+            "x": 25.0,
+            "y": 25.0
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Def",
+            "x": 25.0,
+            "y": 26.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c",
+            "a": [
+              25.0,
+              18.0
+            ]
+          }
+        ],
+        "ballon": "c",
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Two screeners set a physical barrier near the paint.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "k",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Thompson",
+            "x": 22.0,
+            "y": 18.0
+          },
+          {
+            "id": "d",
+            "equipe": "A",
+            "n": 35,
+            "nom": "Durant",
+            "x": 28.0,
+            "y": 18.0
+          }
+        ],
+        "fleches": [
+          {
+            "de": "k",
+            "a": "d",
+            "style": "ecran"
+          }
+        ],
+        "ballon": "c",
+        "mouvements": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Curry bursts past, pulling the defender into traffic.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "c",
+            "equipe": "A",
+            "n": 30,
+            "nom": "Curry",
+            "x": 25.0,
+            "y": 16.0
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Def",
+            "x": 25.0,
+            "y": 19.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c",
+            "a": [
+              25.0,
+              8.0
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              25.0,
+              17.0
+            ]
+          }
+        ],
+        "ballon": "c",
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Screeners close like sliding elevator doors.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "k",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Thompson",
+            "x": 24.0,
+            "y": 17.0
+          },
+          {
+            "id": "d",
+            "equipe": "A",
+            "n": 35,
+            "nom": "Durant",
+            "x": 26.0,
+            "y": 17.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "k",
+            "a": [
+              25.0,
+              17.0
+            ]
+          },
+          {
+            "id": "d",
+            "a": [
+              25.0,
+              17.0
+            ]
+          }
+        ],
+        "ballon": "c",
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "The trailing defender crashes into his own teammate.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Def",
+            "x": 25.0,
+            "y": 17.0
+          },
+          {
+            "id": "k",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Thompson",
+            "x": 24.0,
+            "y": 17.0
+          }
+        ],
+        "ballon": "c",
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Curry is wide open for the jump shot.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "c",
+            "equipe": "A",
+            "n": 30,
+            "nom": "Curry",
+            "x": 25.0,
+            "y": 8.0
+          }
+        ],
+        "fleches": [
+          {
+            "de": "c",
+            "a": [
+              25,
+              5.25
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "c",
+        "mouvements": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Perfect spacing, simple trap.",
+        "type": "liste",
+        "items": [
+          "Initiate movement",
+          "Set the elevator",
+          "Punish the pursuit"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "How the Warriors Elevator Screen Works",
+      "description": "An analysis of the Golden State Warriors' signature elevator screen. See how Stephen Curry uses teammates as a physical trap.",
+      "hashtags": [
+        "#GoldenStateWarriors",
+        "#StephenCurry",
+        "#NBAAnalysis"
+      ]
+    },
+    "tiktok": {
+      "description": "How the Warriors run the elevator screen to free Curry. Send this to the teammate who never sets screens.",
+      "hashtags": [
+        "#Warriors",
+        "#StephenCurry",
+        "#NBABasketball"
+      ]
+    },
+    "instagram": {
+      "description": "The physics of the elevator screen. Why Stephen Curry is impossible to chase. Tag a teammate who needs to set better screens.",
+      "hashtags": [
+        "#Warriors",
+        "#StephenCurry",
+        "#BasketballIQ"
+      ]
+    },
+    "narration": "You cannot guard Stephen Curry when teammates become a barricade. The shooter initiates movement toward the lane. Two screeners set a physical barrier near the paint. Curry bursts past, pulling the defender into traffic. Screeners close like sliding elevator doors. The trailing defender crashes into his own teammate. Curry is wide open for the jump shot. Perfect spacing, simple trap.",
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 11,
+      "originalite": 3,
+      "affirmations_non_sourcees": [
+        "35.2 points, 8.2 rebounds, and 5.4 assists",
+        "2017 NBA Finals",
+        "second title in three years",
+        "67-15 record"
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un titre et un texte à l'écran (« THE ELEVATOR ») qui font double emploi et demandent un contexte initial. Le scénario souffre de plans manquant de dynamisme textuel clair pour identifier immédiatement les rôles sans effort. Les statistiques et faits rajoutés sur les finales 2017 ne sont pas sourcés directement dans les faits fournis du prompt, ce qui constitue une affirmation non sourcée selon les règles strictes. L'ensemble reste propre mais manque de punch et de précision tactique immédiate. ; À CORRIGER : 35.2 points, 8.2 rebounds, and 5.4 assists | 2017 NBA Finals | second title in three years | 67-15 record"
+    },
+    "note": 80,
+    "sain": false
+  },
+  "refus": "80/100 au mieux, non prouvé : ['35.2 points, 8.2 rebounds, and 5.4 assists', '2017 NBA Finals', 'second title in three years', '67-15 record']"
+}

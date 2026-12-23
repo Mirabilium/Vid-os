@@ -1,0 +1,266 @@
+{
+  "id": "20261223-091639-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-23T09:16:39+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Goalkeeper Who Stopped Time",
+    "histoire": "Leo starts his career on a dusty local pitch where every penalty he saves literally freezes the stadium clock. He rides this impossible power all the way to a Champions League final, until he realizes the clock only stops for everyone else while he ages twice as fast.",
+    "premiere_phrase": "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+    "recherche_wikipedia": [
+      "Goalkeeper",
+      "Association football"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "0cd1b920ce88"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+      "Could one goalkeeper literally freeze time with a single save?",
+      "Leo's impossible penalty saves stopped the stadium clock every single time.",
+      "What happens when every save you make pauses the entire universe?",
+      "Zero goals conceded, but every save aged him twice as fast."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Goalkeeper Who Stopped Time",
+    "accroche": {
+      "petit": "Every penalty",
+      "grand": "Stops the clock"
+    },
+    "plans": [
+      {
+        "texte": "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "The local dusty pitch became a stage for impossible miracles.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Scouts rushed from every corner of the world to witness the frozen stadium.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "He signed for a giant club overnight.",
+        "type": "pixel",
+        "decor": "chambre",
+        "ecran": {
+          "grand": "10M",
+          "petit": "followers",
+          "legende": "leo signs big contract"
+        }
+      },
+      {
+        "texte": "Trophies piled up under endless roaring crowds.",
+        "type": "cartes",
+        "cartes": [
+          {
+            "haut": "Final · 2031",
+            "grand": "Won 1-0",
+            "coin": "clean sheet"
+          }
+        ]
+      },
+      {
+        "texte": "But here is the terrifying twist.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "The clock only stopped for everyone else.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "While Leo aged twice as fast.",
+        "type": "pixel",
+        "decor": "chambre",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "gris",
+            "maillot": "#e6603c",
+            "barbe": true
+          },
+          "expression": "triste"
+        }
+      },
+      {
+        "texte": "Send this to the friend who plays in goal.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Goalkeeper Who Stopped Time",
+      "description": "What happens when every penalty save freezes the clock but ages you twice as fast?",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#storytime"
+      ]
+    },
+    "tiktok": {
+      "description": "Every penalty save stopped the clock, but at a terrible price. Send this to your goalkeeper.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#story"
+      ]
+    },
+    "instagram": {
+      "description": "The goalkeeper who stopped time with every save. Send this to your teammate who refuses to concede.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "Every time Leo caught a penalty, the stadium clock stopped ticking completely. The local dusty pitch became a stage for impossible miracles. Scouts rushed from every corner of the world to witness the frozen stadium. He signed for a giant club overnight. Trophies piled up under endless roaring crowds. But here is the terrifying twist. The clock only stopped for everyone else. While Leo aged twice as fast. Send this to the friend who plays in goal.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 18,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est bonne mais le texte à l'écran répète un peu trop la voix off. Le scénario est bien ficelé avec une montée en tension efficace et une chute terrifiante bien amenée. Visuellement, la transition des cheveux noirs aux cheveux gris fonctionne parfaitement pour illustrer le vieillissement accéléré."
+    },
+    "note": 89,
+    "sain": true
+  },
+  "refus": "89/100 au mieux"
+}

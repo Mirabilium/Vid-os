@@ -1,0 +1,306 @@
+{
+  "accroches_testees": [
+    "What if the NBA added a four-point line twenty feet beyond the arc?",
+    "Could a thirty-foot four-point line destroy modern basketball?",
+    "Why would the NBA ever introduce a four-point shot?",
+    "What happens when every shot from the parking lot counts for four?",
+    "Can you imagine an NBA where nobody ever drives to the paint?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4-Point Line Experiment",
+  "accroche": {
+    "petit": "What if",
+    "grand": "4-POINT LINE"
+  },
+  "plans": [
+    {
+      "texte": "What if the NBA added a four-point line twenty feet beyond the arc?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Teams would instantly abandon the paint entirely.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single possession starts from the parking lot.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.8,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.8,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Center positions would become completely extinct overnight.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Coaches would draw plays in the concession stands.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the twist.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Games would finish with a score of two hundred to one.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Would you take the shot?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "What if the NBA had a 4-point line?",
+    "description": "What happens when basketball moves fifty feet away from the basket? Send this to your friend who only shoots deep threes.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#WhatIf"
+    ]
+  },
+  "tiktok": {
+    "description": "What if the NBA added a four-point line twenty feet beyond the arc? Send this to your teammate who never passes.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#Shooter"
+    ]
+  },
+  "instagram": {
+    "description": "The four-point line experiment changes basketball forever. Send this to the biggest shooter you know.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#Curry"
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "20261223-090754-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-23T09:07:54+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Infinite Range",
+    "histoire": "What if every single shot taken beyond half-court was automatically worth five points? Teams would completely abandon the paint, five seven-footers would launch prayers from the logo on every possession, and games would routinely finish with two hundred points.",
+    "premiere_phrase": "What if every single shot taken beyond half-court was automatically worth five points?",
+    "recherche_wikipedia": [
+      "Three-point field goal",
+      "Half-court line"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "02a46dfb796a"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if every single shot taken beyond half-court was automatically worth five points?",
+      "What if the logo shot was suddenly worth five points?",
+      "Why are NBA teams taking every shot from half-court?",
+      "What if NBA players completely abandoned the paint?",
+      "Can a five point shot break professional basketball?"
+    ],
+    "type_accroche": "question",
+    "titre": "The Five Point Shot",
+    "accroche": {
+      "petit": "What if",
+      "grand": "5-POINT SHOTS"
+    },
+    "plans": [
+      {
+        "texte": "What if every single shot taken beyond half-court was automatically worth five points?",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.2,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.8,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.2,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.4,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Teams would completely abandon the paint on every single possession.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Five seven-footers would just launch prayers from the logo all game.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "grand",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.5,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Passing the ball becomes totally illegal in your own half.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.4,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Games would routinely finish with over two hundred points.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to a friend who only shoots threes.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "What if logo shots were worth 5 points?",
+      "description": "What if every shot beyond half court was worth five points? Send this to your teammate who never passes.",
+      "hashtags": [
+        "#basketball",
+        "#nba",
+        "#whatif",
+        "#sports"
+      ]
+    },
+    "tiktok": {
+      "description": "What if every shot beyond half-court was worth five points? Tag your favorite shooter.",
+      "hashtags": [
+        "#basketball",
+        "#nba",
+        "#sports",
+        "#curry"
+      ]
+    },
+    "instagram": {
+      "description": "What if every shot beyond half-court was worth five points? Send this to the teammate who only takes logo shots.",
+      "hashtags": [
+        "#basketball",
+        "#nba",
+        "#ballislife",
+        "#sports"
+      ]
+    },
+    "narration": "What if every single shot taken beyond half-court was automatically worth five points? Teams would completely abandon the paint on every single possession. Five seven-footers would just launch prayers from the logo all game. Passing the ball becomes totally illegal in your own half. Games would routinely finish with over two hundred points. Send this to a friend who only shoots threes.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre un tir du milieu de terrain, ce qui est correct par rapport au texte, mais le texte à l'écran répète la voix off de manière paresseuse et demande un contexte ('What if...'), ce qui limite la note à 12 max. Le scénario est plutôt bien rythmé avec des twists absurdes ('Passing the ball becomes completely illegal'), mais le plan 5 (le coach) ne montre pas clairement ce qui est dit ('Games would routinely finish with two hundred points' est illustré par un coach statique sans rapport direct avec le score). Il faut synchroniser chaque action visuelle strictement avec l'affirmation de la narration."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

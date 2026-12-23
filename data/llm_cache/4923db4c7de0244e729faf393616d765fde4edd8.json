@@ -1,0 +1,272 @@
+{
+  "accroches_testees": [
+    "You just lost four-one, and your immediate reaction defines your entire career.",
+    "Why do some players improve after a brutal defeat while others stay stuck?",
+    "Four goals conceded exposes the exact difference between two mentalities.",
+    "You played ninety minutes and learned nothing from the loss.",
+    "Blaming the referee felt better than admitting your missed tackle."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tactical Blamer vs The Match Reviewer",
+  "accroche": {
+    "petit": "After a heavy defeat",
+    "grand": "YOUR REACTION DEFINES YOU"
+  },
+  "plans": [
+    {
+      "texte": "You just lost four-one, and your immediate reaction defines your entire career.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.35,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "assis",
+          "vers": 0.65,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "REPLAY"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One guy spends the car ride screaming about the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pousse",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other silently replays every single lost duel on his screen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "assis",
+          "puis": "debout",
+          "vers": 0.65,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.65,
+          "de": 0,
+          "a": 1,
+          "texte": "90 MIN"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch how differently they handle absolute failure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.5,
+          "gris": false,
+          "texte": "BUILD"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds an impenetrable wall of habit.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.5,
+          "a": 1,
+          "gris": false,
+          "texte": "SKILL"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the other slowly fades into absolute grey.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here's the thing about excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "THE TRUTH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "They burn fuel that belongs to your progress.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "PROGRESS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.4,
+          "texte": "LOST"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which seat are you taking on the ride home?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tactical Blamer vs The Match Reviewer",
+    "description": "How do you react after a heavy defeat? Two mindsets compared side by side.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#tactics",
+      "#improvement"
+    ]
+  },
+  "tiktok": {
+    "description": "Which teammate is taking the blamer seat tonight? Send this to your partner in crime.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#soccer",
+      "#player"
+    ]
+  },
+  "instagram": {
+    "description": "The tactical blamer or the match reviewer. Send this to the teammate who never stops talking about the referee.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#soccer",
+      "#training"
+    ]
+  }
+}

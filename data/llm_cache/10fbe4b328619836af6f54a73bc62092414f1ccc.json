@@ -1,0 +1,210 @@
+{
+  "accroches_testees": [
+    "You traded fifteen years of glory for a teenager.",
+    "Why did the captain sub himself off before victory?",
+    "He carried the team for fifteen years, then gave it away.",
+    "One minute left in the final and he benches himself.",
+    "Thirty seconds from the trophy, he walked off."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Captain Who Substituted Himself",
+  "accroche": {
+    "petit": "Final minute",
+    "grand": "He subbed himself off"
+  },
+  "plans": [
+    {
+      "texte": "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Winning one-nil in the final minute, you walk straight to the sideline.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your legs are burning from ten years on concrete city pitches.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The internet called you finished three seasons ago.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "2.4M",
+        "petit": "views",
+        "legende": "captain is washed"
+      }
+    },
+    {
+      "texte": "But here's the thing.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "You remember sitting on that exact bench as a kid, watching dreams fade.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "So you point at the rookie.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "He deserves to lift it first.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Final · 2024",
+          "grand": "Won 1-0",
+          "coin": "his choice"
+        }
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who would never sub himself off.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Captain Who Substituted Himself",
+    "description": "He had the win in his hands and gave it away. Would you do it?",
+    "hashtags": [
+      "#football",
+      "#captain",
+      "#story"
+    ]
+  },
+  "tiktok": {
+    "description": "Thirty seconds from the trophy, he walked off. Send this to your most selfish teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "The veteran captain who gave his final moment to a kid on the bench. Send this to a teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  }
+}

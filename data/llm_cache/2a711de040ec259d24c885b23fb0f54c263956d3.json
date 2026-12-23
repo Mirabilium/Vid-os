@@ -1,0 +1,232 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "The world ignores the work you do in silence.",
+    "Your greatest legacy is built when nobody watches.",
+    "Championships are won in the dark, not the light.",
+    "You aren't training if you only play for crowds."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Gym Tax",
+  "accroche": {
+    "petit": "Nobody claps",
+    "grand": "FOR YOUR SILENT WORK"
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "The crowd only sees the highlight reel.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CROWD",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          5,
+          15
+        ]
+      }
+    },
+    {
+      "texte": "But the trophy starts in the shadows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "Most legends quit before the lights turn on.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "LEGEND",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "92",
+        "unite": "%",
+        "label": "quit before"
+      }
+    },
+    {
+      "texte": "They perform for the applause.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "PERFORMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You build for the championship.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.8,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.2,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "That is the shadow gym tax.",
+      "type": "texte",
+      "lignes": [
+        "IT IS THE",
+        "SHADOW GYM TAX"
+      ]
+    },
+    {
+      "texte": "Do you want the glory?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "GLORY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "VOID",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Then pay the price in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "Clap yourself.",
+      "type": "texte",
+      "lignes": [
+        "CLAP",
+        "YOURSELF"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Gym Tax",
+    "description": "True legacy is built when no one is watching. Send this to the teammate who never stops working.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#mindset",
+      "#discipline"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the work you do alone. Send this to your gym partner.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "The shadow gym tax is real. Tag the teammate who stays after practice.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#focus"
+    ]
+  }
+}

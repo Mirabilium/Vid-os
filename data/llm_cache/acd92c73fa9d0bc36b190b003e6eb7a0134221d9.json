@@ -1,0 +1,307 @@
+{
+  "accroches_testees": [
+    "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+    "Can you win a Champions League final if time stops every time you save a penalty?",
+    "What happens when your saves freeze time but age you twice as fast?",
+    "Most goalkeepers try to guess the side, but Leo just froze the stadium.",
+    "Why did the greatest goalkeeper in history suddenly stop playing at twenty-five?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Stopped Time",
+  "accroche": {
+    "petit": "every penalty saved",
+    "grand": "freezes the clock"
+  },
+  "plans": [
+    {
+      "texte": "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Fans stayed frozen in mid air while he walked home alone.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Soon every scout in Europe noticed the impossible clean sheets.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He signed for the biggest club before his eighteenth birthday.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Trophies piled up as crowds cheered goals that never arrived.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then came the Champions League final under heavy rain.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The last penalty kick decided the entire tournament.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He caught the ball and time stopped for the entire stadium.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the catch.",
+      "type": "texte",
+      "lignes": [
+        "BUT HERE",
+        "IS THE CATCH."
+      ]
+    },
+    {
+      "texte": "The clock only stopped for everyone else while he aged twice as fast.",
+      "type": "pixel",
+      "decor": "chambre",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He lifted the cup as an old man at twenty-five.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag a friend who would trade their youth for one trophy.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Stopped Time",
+    "description": "What happens when your saves freeze time but age you twice as fast? Find out in this short fiction story.",
+    "hashtags": [
+      "#goalkeeper",
+      "#championsleague",
+      "#footballfiction",
+      "#storytime"
+    ]
+  },
+  "tiktok": {
+    "description": "He saved every penalty, but the price was his own youth. Send this to your favorite goalkeeper. #goalkeeper #footballfiction #storytime #soccer",
+    "hashtags": [
+      "#goalkeeper",
+      "#footballfiction",
+      "#storytime",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "He saved every penalty, but the clock only stopped for everyone else. Send this to the teammate who takes too long to shoot. #goalkeeper #footballfiction #storytime #soccer",
+    "hashtags": [
+      "#goalkeeper",
+      "#footballfiction",
+      "#storytime",
+      "#soccer"
+    ]
+  }
+}

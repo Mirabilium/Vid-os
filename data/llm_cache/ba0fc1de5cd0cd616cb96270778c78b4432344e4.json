@@ -1,0 +1,258 @@
+{
+  "accroches_testees": [
+    "Complaining on your phone doesn't count as extra conditioning.",
+    "Why do social media stats never show up in the fourth quarter?",
+    "You spent three hours posting rants instead of studying game tape.",
+    "Ninety percent of bench warmers blame the coach for their minutes.",
+    "Posting highlight clips won't fix your defensive footwork."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bench Press Reality",
+  "accroche": {
+    "petit": "Complaining online",
+    "grand": "Doesn't build minutes"
+  },
+  "plans": [
+    {
+      "texte": "Complaining on your phone doesn't count as extra conditioning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "PHONE WARRIOR",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "RANT"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "One rookie posts rants about zero playing time.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "SOCIAL VICTIM",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": "POST"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other stays after practice guarding the best scorer.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "GYM RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two mindsets standing face to face.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "BLAMES COACH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "DEMANDS TAPE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One builds a solid foundation with extra reps.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.5,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the other stagnates and fades to gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.3,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real question.",
+      "type": "texte",
+      "lignes": [
+        "BUT HERE IS",
+        "THE REAL QUESTION."
+      ]
+    },
+    {
+      "texte": "Guess who gets subbed in first?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "SUBBED FIRST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "porte",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Phone or gym?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "PHONE",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "GYM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Bench Press Reality",
+    "description": "Complaining online versus extra reps in the gym. Which mindset gets you on the court first?",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Complaining on your phone doesn't count as extra conditioning. Send this to that teammate who always blames the coach.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "Two attitudes on the bench: the complainer versus the worker. Tag your teammate who needs to stay after practice.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#training"
+    ]
+  }
+}

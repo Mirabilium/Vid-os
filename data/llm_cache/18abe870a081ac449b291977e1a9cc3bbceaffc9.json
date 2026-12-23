@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "You missed five hundred jumpers before breakfast today.",
+    "Ten thousand empty reps built your hardest night.",
+    "The arena lights are off while you keep shooting.",
+    "Silence pays the price for your next game-winner."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Court Echo",
+  "accroche": {
+    "petit": "NOBODY CLAPS",
+    "grand": "FOR THE SHOTS YOU TAKE ALONE"
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The gym is dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "MIDNIGHT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.2,
+          "texte": "03:00"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Everyone else is asleep.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.6,
+          "label": "THEY SLEEP",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real cost.",
+      "type": "texte",
+      "lignes": [
+        "THE REAL COST",
+        "IS PAID IN SILENCE"
+      ]
+    },
+    {
+      "texte": "Five hundred makes before you stop.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "shoot",
+          "vers": 0.4,
+          "label": "REPS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The net never lies to you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TRUTH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "When the arena lights finally turn on...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "GAMETIME",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "...you already lived this moment.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "READY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who needs the gym tonight?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Court Echo",
+    "description": "Nobody claps for the shots you take alone. Send this to your hardest-working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "The real game is won in silence. Send this to the teammate who never leaves the gym.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#bball",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "Nobody claps for the shots you take alone. Send this to that one teammate who needs to see it.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind",
+      "#hooper"
+    ]
+  }
+}

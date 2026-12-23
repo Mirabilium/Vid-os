@@ -1,0 +1,230 @@
+{
+  "accroches_testees": [
+    "Complaining on your phone doesn't count as extra conditioning.",
+    "Why do social media stars always sit on the bench?",
+    "Posting a workout reel doesn't earn fourth-quarter minutes.",
+    "Three hours on TikTok equals zero minutes on the court.",
+    "You post about being ready, but you leave practice early."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bench Press Reality",
+  "accroche": {
+    "petit": "Zero minutes played",
+    "grand": "MAX INFLUENCE"
+  },
+  "plans": [
+    {
+      "texte": "Complaining on your phone doesn't count as extra conditioning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "INFLUENCER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5,
+          "texte": "0 MIN"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "While one rookie types paragraphs about his lack of playing time,",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "GRIEVANCE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.3,
+          "de": 0,
+          "a": 0.5,
+          "texte": "EXPOSED"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "the other stays after practice to guard the star for free.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a brick wall of bad habits.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "BLAME",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other asks the coach for game film.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.72,
+          "label": "STUDY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.72,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the thing about fourth quarter rotations.",
+      "type": "texte",
+      "lignes": [
+        "FOURTH QUARTER",
+        "DOES NOT CARE."
+      ]
+    },
+    {
+      "texte": "Guess who gets subbed in first.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "SUB IN",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which one is you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "PHONE",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "GYM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Bench Press Reality",
+    "description": "Two rookies handle lack of minutes differently. Send this to your teammate who complains about playing time.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Complaining online doesn't earn minutes. Tag your teammate who needs to stay after practice.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "Screen time versus gym time. Send this to the person on your team who posts too much.",
+    "hashtags": [
+      "#basketball",
+      "#hardwork",
+      "#ballislife"
+    ]
+  }
+}

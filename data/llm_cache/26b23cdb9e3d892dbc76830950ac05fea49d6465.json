@@ -1,0 +1,305 @@
+{
+  "accroches_testees": [
+    "Your coach doesn't check your Instagram story for minutes.",
+    "Complaining on your phone doesn't count as extra conditioning.",
+    "Zero bench players ever tweet their way into rotations.",
+    "Post twenty stories or take twenty defensive reps tonight.",
+    "One rookie complained online while another guarded the starter."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bench Press Reality",
+  "accroche": {
+    "petit": "NO MINUTES?",
+    "grand": "EARN THEM."
+  },
+  "plans": [
+    {
+      "texte": "Your coach doesn't check your Instagram story for minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "ROOKIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.55,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "0",
+        "unite": "MIN",
+        "label": "ON COURT"
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Two rookies want the exact same spot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "TALKER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "One posts about locker room drama.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "TALKER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "EXCUSES"
+      }
+    },
+    {
+      "texte": "The other stays after practice guarding the top scorer.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "STAR",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.65,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "vers": [
+            0.8,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Complaining on your phone doesn't count as conditioning.",
+      "type": "texte",
+      "lignes": [
+        "TYPING IS NOT",
+        "CONDITIONING."
+      ]
+    },
+    {
+      "texte": "One builds a wall of excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "TALKER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ]
+    },
+    {
+      "texte": "The other gets cooked fifty times to get better.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.3,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "chiffre": {
+        "valeur": "50",
+        "unite": "REPS",
+        "label": "DEFENSE"
+      }
+    },
+    {
+      "texte": "Fourth quarter. Two minutes left. Down by three.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "COACH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          2,
+          5,
+          8
+        ]
+      },
+      "chiffre": {
+        "valeur": "2:00",
+        "unite": "LEFT",
+        "label": "GAME TIME"
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who gets subbed in first?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "TALKER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.72,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "The loud victim or the silent nightmare?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.4,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Basketball Bench Reality: How to Earn Playing Time",
+    "description": "Two rookies take completely different approaches to getting off the bench. Which mindset actually earns minutes when the game is on the line?",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#coaching"
+    ]
+  },
+  "tiktok": {
+    "description": "Two bench players with completely different mindsets. Who gets subbed in first? Send this to your favorite teammate.",
+    "hashtags": [
+      "#basketballmindset",
+      "#benchwarmer",
+      "#hooptok"
+    ]
+  },
+  "instagram": {
+    "description": "Playing time isn't given on social media, it's earned after practice. Send this to the teammate who needs to hear this.",
+    "hashtags": [
+      "#basketballtraining",
+      "#hoopglory",
+      "#bballmindset"
+    ]
+  }
+}

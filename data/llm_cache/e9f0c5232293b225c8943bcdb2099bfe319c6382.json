@@ -1,0 +1,232 @@
+{
+  "accroches_testees": [
+    "You want the starting spot while hating the bench.",
+    "Tommy DeVito never blinked in the cold lights.",
+    "Your backup quarterback ego is killing your grind.",
+    "You practice like a starter, you wait like a pro.",
+    "Nobody is coming to save you from the bench."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tommy DeVito Reality Check",
+  "accroche": {
+    "petit": "STAY READY",
+    "grand": "THE BACKUP MINDSET"
+  },
+  "plans": [
+    {
+      "texte": "You want the starting spot, but you skip the quiet work.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debute",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The career backup knows the playbook inside a dark room.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "QB2",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "While you complain on social media, he studies the blitz.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.25,
+          "label": "YOUR EGO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.75,
+          "label": "THE PRO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to pull you out of the shadows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "agenouille",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The clock doesn't care about your potential.",
+      "type": "scene",
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.7,
+          "texte": "2027"
+        }
+      ],
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.7,
+          "label": "TIME",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Talent without reps belongs on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.5,
+          "label": "BENCHWARMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "When your number gets called, will you fold?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "THE CALL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Tag the teammate who needs to wake up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "STEP UP",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tommy DeVito Reality Check",
+    "description": "Stop waiting for permission to work. The backup quarterback mindset explained.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#FootballMindset",
+      "#Quarterback",
+      "#Motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "Your backup QB ego is keeping you on the bench. Send this to your teammate.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#FootballMindset",
+      "#Quarterback",
+      "#HardWork"
+    ]
+  },
+  "instagram": {
+    "description": "The brutal truth about staying ready when nobody is watching. Send this to the friend who needs a reality check.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#FootballMindset",
+      "#Quarterback",
+      "#WorkEthic"
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "accroches_testees": [
+    "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager.",
+    "Fifteen years for one trophy, then you bench yourself for a kid.",
+    "Would you give your final match away to a rookie?",
+    "He carried the team for fifteen years, then stopped the clock.",
+    "One minute from glory, the captain did the unthinkable."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Captain Who Substituted Himself",
+  "accroche": {
+    "petit": "FIFTEEN YEARS.",
+    "grand": "SUBBED HIMSELF OFF."
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.0,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager."
+    },
+    {
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "The final whistle was almost ringing."
+    },
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "You started on cracked asphalt under a fading sun."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "Every promotion built your legend."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "But here is the catch."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "You saw him watching from the bench."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "sourire"
+      },
+      "texte": "He reminded you of your first day."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "So you called the referee over."
+    },
+    {
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Minute 89",
+          "grand": "Sub Off",
+          "coin": "Captain"
+        }
+      ],
+      "texte": "One tactical change changed everything."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "He lifted the trophy you chased."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "TRUE",
+        "CAPTAIN."
+      ],
+      "texte": "Pure ego."
+    }
+  ],
+  "youtube": {
+    "titre": "The Captain Who Substituted Himself Off",
+    "description": "Fifteen years for one dream, then he gave it away.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to the teammate who refuses to pass the ball.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "Would you do this for a rookie? Send this to your captain.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  }
+}

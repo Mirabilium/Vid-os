@@ -1,0 +1,235 @@
+{
+  "accroches_testees": [
+    "You need one bucket to save your life: are you calling Kobe or LeBron?",
+    "Could five rings ever beat ten finals appearances?",
+    "Who takes the final shot between Kobe and LeBron?",
+    "Can the ultimate isolation scorer stop the ultimate floor general?",
+    "Why does every clutch debate always end with Kobe or LeBron?"
+  ],
+  "type_accroche": "question",
+  "titre": "Kobe vs LeBron Prime Debate",
+  "accroche": {
+    "petit": "Save your life",
+    "grand": "KOBE OR LEBRON"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "KOBE BRYANT",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.72,
+          "label": "LEBRON JAMES",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "You need one bucket to save your life: are you calling Kobe or LeBron?"
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "KOBE BRYANT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "81",
+        "unite": "PTS",
+        "label": "career high"
+      },
+      "accent": true,
+      "effet": "impact",
+      "texte": "Kobe dropped eighty-one points in a single game."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "LEBRON JAMES",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "10",
+        "unite": "FINALS",
+        "label": "appearances"
+      },
+      "accent": true,
+      "effet": "impact",
+      "texte": "LeBron reached ten NBA Finals including eight straight trips."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "KOBE BRYANT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "5",
+        "unite": "RINGS",
+        "label": "championships"
+      },
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Kobe secured five NBA championships with the Lakers."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "marche",
+          "vers": 0.4,
+          "label": "LEBRON JAMES",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "33.6",
+        "unite": "PTS",
+        "label": "finals average"
+      },
+      "accent": true,
+      "effet": "zoom",
+      "texte": "LeBron averaged thirty-three point six points in a championship series."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "KOBE BRYANT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "32.4",
+        "unite": "PTS",
+        "label": "2009 finals"
+      },
+      "accent": true,
+      "effet": "impact",
+      "texte": "He posted thirty-two point four points during the two thousand nine finals."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debute",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "LEBRON JAMES",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "31",
+        "unite": "PTS",
+        "label": "elimination game"
+      },
+      "accent": true,
+      "effet": "impact",
+      "texte": "LeBron recorded a massive triple-double in an elimination game."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.72,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Kobe or LeBron?"
+    }
+  ],
+  "youtube": {
+    "titre": "Kobe Bryant vs LeBron James Prime Debate",
+    "description": "Comparing the primes of Kobe Bryant and LeBron James with verified stats. Send this to the biggest basketball fan you know.",
+    "hashtags": [
+      "#KobeBryant",
+      "#LeBronJames",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Kobe Bryant or LeBron James in their absolute prime? Send this to your teammate who never passes the ball.",
+    "hashtags": [
+      "#Kobe",
+      "#LeBron",
+      "#NBA"
+    ]
+  },
+  "instagram": {
+    "description": "Two different blueprints for total dominance. Kobe or LeBron? Send this to your friend who still debates this every single day.",
+    "hashtags": [
+      "#KobeBryant",
+      "#LeBronJames",
+      "#Basketball"
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "Champions are built when the gym lights are off.",
+    "You only practice when everyone is watching.",
+    "Real legends put in the work in total silence.",
+    "The crowd never sees the thousand missed shots."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Gym Tax",
+  "accroche": {
+    "petit": "Nobody claps",
+    "grand": "FOR THE SHOTS YOU TAKE ALONE."
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "vers": 0.5,
+          "label": "GHOST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.7,
+            0.3
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "If you only train when the lights are on...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "vers": 0.3,
+          "label": "PERFORMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "...you aren't training for the championship.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "PRETENDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "You're just performing for the crowd.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "CROWD PLEASER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Elite players build their legacy in complete silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "shoot",
+          "vers": 0.6,
+          "label": "ELITE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who stays after practice.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Gym Tax",
+    "description": "True greatness happens when no one is watching. Send this to your teammate who never leaves the court.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the shots you take alone. Who on your team is working in the dark?",
+    "hashtags": [
+      "#basketball",
+      "#mambatallion",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "Elite players build their legacy in complete silence. Send this to the hardest worker you know.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#hoops"
+    ]
+  }
+}

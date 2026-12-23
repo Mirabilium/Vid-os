@@ -1,0 +1,184 @@
+{
+  "accroches_testees": [
+    "Every time Leo caught a penalty, the stadium clock stopped.",
+    "He saved every penalty by freezing time itself.",
+    "His saves stopped the stadium clock completely.",
+    "Every penalty catch froze stadium time.",
+    "Stopping penalties froze the stadium clock."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Stopped Time",
+  "accroche": {
+    "petit": "TIME FROZE",
+    "grand": "EVERY SAVE"
+  },
+  "plans": [
+    {
+      "texte": "Every time Leo caught a penalty, the stadium clock stopped ticking completely.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Dusty local pitches turned into roaring arenas overnight.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Millions watched him freeze time on the biggest stage.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "90M",
+        "petit": "views",
+        "legende": "time stops again"
+      }
+    },
+    {
+      "texte": "He walked toward the Champions League final with zero goals conceded.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the terrifying catch.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The clock only stopped for everyone else.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Leo aged twice as fast with every single save.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "gris",
+          "maillot": "#e6603c",
+          "barbe": true
+        },
+        "expression": "triste"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Stopped Time",
+    "description": "He saved every penalty by freezing time, but paid a heavy price. Send this to your goalkeeper friend.",
+    "hashtags": [
+      "#goalkeeper",
+      "#championsleague",
+      "#footballfiction",
+      "#timestop"
+    ]
+  },
+  "tiktok": {
+    "description": "He stopped time with every save, until he realized the terrible cost. Send to your best keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#storytime",
+      "#fiction"
+    ]
+  },
+  "instagram": {
+    "description": "The goalkeeper who froze the clock with every save. Send this to the teammate who never lets anything past him.",
+    "hashtags": [
+      "#goalkeeper",
+      "#footballfiction",
+      "#championsleague",
+      "#soccer"
+    ]
+  }
+}

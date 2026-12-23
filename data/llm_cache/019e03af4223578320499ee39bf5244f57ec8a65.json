@@ -1,0 +1,825 @@
+{
+  "accroches_testees": [
+    "You cannot guard Stephen Curry when your own teammate is a barricade.",
+    "How do the Warriors run the elevator screen?",
+    "Stephen Curry scores every time they close the doors.",
+    "Why did the defender run straight into his teammate?",
+    "The 2017 Warriors mastered the ultimate illegal-looking screen."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Warriors Elevator Screen",
+  "accroche": {
+    "petit": "HUMAN BARRICADE",
+    "grand": "UNGUARDED"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Warriors",
+      "couleur": "#1d4fbf"
+    },
+    "B": {
+      "nom": "Defense",
+      "couleur": "#7a1030"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ELEVATOR",
+      "texte": "You cannot guard Stephen Curry when his own teammates become a human barricade on the wing.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 25,
+          "y": 14
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 42,
+          "y": 25
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 27,
+          "y": 15
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 23,
+          "y": 11
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            27,
+            13
+          ]
+        },
+        {
+          "id": "dg",
+          "a": [
+            28,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "c",
+          "style": "course"
+        }
+      ],
+      "ballon": "pf",
+      "focus": "pg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE START",
+      "texte": "The shooter starts on the wing, initiating movement toward the lane.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 27,
+          "y": 13
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 25,
+          "y": 14
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 28,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 27,
+          "y": 15
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 23,
+          "y": 11
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            13
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "c",
+          "style": "course"
+        }
+      ],
+      "ballon": "pf",
+      "focus": "pg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE BARRIER",
+      "texte": "Two interior screeners set a side-by-side physical barrier near the paint.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 24,
+          "y": 13
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 26,
+          "y": 13
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 16
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 27,
+          "y": 15
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 23,
+          "y": 11
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "sg",
+          "a": [
+            24,
+            12
+          ]
+        },
+        {
+          "id": "sf",
+          "a": [
+            26,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "sg",
+          "a": "sf",
+          "style": "ecran"
+        }
+      ],
+      "ballon": "pf",
+      "focus": "sg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE BURST",
+      "texte": "The shooter bursts tightly past the first screen, drawing the pursuer into heavy traffic.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 24,
+          "y": 12
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 26,
+          "y": 12
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 27,
+          "y": 15
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 23,
+          "y": 11
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            8
+          ]
+        },
+        {
+          "id": "dg",
+          "a": [
+            25,
+            11
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "c",
+          "style": "course"
+        }
+      ],
+      "ballon": "pf",
+      "focus": "pg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DOORS",
+      "texte": "The two screeners close their stance together like sliding elevator doors, cutting off the path.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 6
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 9
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 24,
+          "y": 9
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 26,
+          "y": 9
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "sg",
+          "a": [
+            25,
+            8
+          ]
+        },
+        {
+          "id": "sf",
+          "a": [
+            25,
+            8
+          ]
+        },
+        {
+          "id": "pg",
+          "a": [
+            25,
+            5.25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "sg",
+          "a": "sf",
+          "style": "ecran"
+        }
+      ],
+      "ballon": "pf",
+      "focus": "sg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE CRASH",
+      "texte": "The trailing defender crashes directly into his own teammate, leaving the shooter wide open.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 24,
+          "y": 8
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 26,
+          "y": 8
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pf",
+          "a": "pg",
+          "style": "passe"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE SHOT",
+      "texte": "Send this to your teammate who refuses to set a legal screen.",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Curry",
+          "x": 25,
+          "y": 25
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Thompson",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Durant",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Green",
+          "x": 5,
+          "y": 30
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Pachulia",
+          "x": 40,
+          "y": 5
+        },
+        {
+          "id": "dg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Guard",
+          "x": 24,
+          "y": 8
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Forward",
+          "x": 26,
+          "y": 8
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Forward",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            29
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "c",
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        25,
+        5.25
+      ],
+      "focus": "pg"
+    }
+  ],
+  "youtube": {
+    "titre": "How the 2017 Warriors Ran the Elevator Screen",
+    "description": "Discover how Golden State created open shots for Stephen Curry using the elevator screen.",
+    "hashtags": [
+      "#StephenCurry",
+      "#GoldenStateWarriors",
+      "#BasketballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How the Warriors trap defenders using the elevator screen.",
+    "hashtags": [
+      "#StephenCurry",
+      "#Warriors",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate basketball play breakdown. Send this to your friend who never sets a screen.",
+    "hashtags": [
+      "#StephenCurry",
+      "#Warriors",
+      "#BasketballAnalysis"
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "accroches_testees": [
+    "What if shots beyond half-court were worth five points?",
+    "Every half-court shot is suddenly worth five points.",
+    "Could five-point shots completely break basketball?",
+    "What if Stephen Curry played with five-point rules?",
+    "Teams stopped driving to the rim for five points."
+  ],
+  "type_accroche": "question",
+  "titre": "The Five Point Infinite Range",
+  "accroche": {
+    "petit": "What if",
+    "grand": "5 Points"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "What if every shot beyond half-court was worth five points?"
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Teams would completely abandon the paint."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.1,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "big",
+          "x": 0.15,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Five seven-footers would launch prayers from the logo."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Games would routinely finish with two hundred points."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#333333",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "But here is the twist."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.45,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Defense would start right at the opposite baseline."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "Passing the ball becomes completely illegal."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Send this to your friend who only shoots deep threes."
+    }
+  ],
+  "youtube": {
+    "titre": "What if half-court shots were worth 5 points?",
+    "description": "Exploring a ridiculous basketball rule change where deep shots are worth five points.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "What if every shot beyond half-court was automatically worth five points? Tag your favorite shooter.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#stephcurry"
+    ]
+  },
+  "instagram": {
+    "description": "What if every shot beyond half-court was worth five points? Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#sports"
+    ]
+  }
+}

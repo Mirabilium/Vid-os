@@ -1,0 +1,217 @@
+{
+  "accroches_testees": [
+    "Complaining on your phone doesn't count as extra conditioning.",
+    "Zero minutes played equals zero excuses posted.",
+    "Posting a sad story won't fix your jumper.",
+    "Your phone can't guard the best scorer.",
+    "Why the loudest rookie stays on the bench."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bench Press Reality",
+  "accroche": {
+    "petit": "Zero minutes played",
+    "grand": "Infinite excuses posted."
+  },
+  "plans": [
+    {
+      "texte": "Complaining on your phone doesn't count as extra conditioning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "ROOKIE A",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "0 MIN"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While you type essays about your coach, someone else stays after.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "ROOKIE A",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "ROOKIE B",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Guarding the team's best scorer for free.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "ROOKIE B",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a wall of actual reps.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "debute",
+          "vers": 0.5,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other fades into digital gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "TALKER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Guess who checks in first when the game is tight.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.3,
+          "label": "COACH",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "ROOKIE B",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Are you working for the rotation or just for the retweets?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Bench Press Reality",
+    "description": "Two rookies, two different mindsets when minutes get tight. Send this to your teammate who complains on social media.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Complaining online doesn't earn rotation minutes. Send this to the teammate who needs to stay after practice.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#rookie",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between asking for minutes and earning them. Send this to that one friend who posts too much.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#training",
+      "#hoops"
+    ]
+  }
+}

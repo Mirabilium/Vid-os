@@ -1,0 +1,816 @@
+{
+  "accroches_testees": [
+    "You cannot guard Stephen Curry when his teammates form a human barricade.",
+    "How did the 2017 Warriors turn teammates into human walls?",
+    "Your defense is completely helpless against the elevator screen.",
+    "Why do defenders always run straight into their own teammates?",
+    "Two massive screeners trap the greatest shooter alive."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Warriors Elevator Screen",
+  "accroche": {
+    "petit": "HUMAN BARRICADE",
+    "grand": "UNSTOPPABLE"
+  },
+  "plans": [
+    {
+      "texte": "You cannot guard Stephen Curry when teammates form a human barricade on the wing.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 30,
+          "y": 14
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 44,
+          "y": 23
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 23,
+          "y": 13
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 28,
+          "y": 15
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            33,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": [
+            33,
+            15
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "THE ELEVATOR",
+      "stats": [
+        {
+          "label": "Titles",
+          "valeur": "2017",
+          "unite": ""
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The shooter starts on the wing initiating movement toward the lane.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 33,
+          "y": 15
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 30,
+          "y": 14
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 34,
+          "y": 17
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 23,
+          "y": 13
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 28,
+          "y": 15
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            28,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": [
+            28,
+            12
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg"
+    },
+    {
+      "texte": "Two interior screeners set a physical barrier near the paint.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 28,
+          "y": 12
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 25,
+          "y": 14
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 27,
+          "y": 13
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 23,
+          "y": 8
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 28,
+          "y": 16
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "pf",
+          "a": [
+            25,
+            12
+          ],
+          "style": "ecran"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pf"
+    },
+    {
+      "texte": "The shooter bursts tightly past drawing the trailing defender into heavy traffic.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 25,
+          "y": 14
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 26,
+          "y": 13
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 23,
+          "y": 8
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 28,
+          "y": 16
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": [
+            25,
+            18
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg"
+    },
+    {
+      "texte": "The two screeners close their stance together like sliding elevator doors.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 25,
+          "y": 18
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 11
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 23,
+          "y": 8
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 28,
+          "y": 16
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pf",
+          "a": [
+            25,
+            12
+          ]
+        },
+        {
+          "id": "c",
+          "a": [
+            25,
+            12
+          ]
+        }
+      ],
+      "fleches": [],
+      "ballon": "pg",
+      "focus": "pf",
+      "etiquettes": [
+        {
+          "texte": "elevator",
+          "sur": "pf"
+        }
+      ]
+    },
+    {
+      "texte": "The trailing defender crashes directly into his own teammate.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 25,
+          "y": 22
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 24,
+          "y": 12
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 26,
+          "y": 12
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            26
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dbg",
+          "a": "db4",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "dbg",
+      "effet": "impact"
+    },
+    {
+      "texte": "The greatest shooter alive remains completely unguarded for a jumper.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 30,
+          "nom": "Stephen Curry",
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Klay Thompson",
+          "x": 38,
+          "y": 8
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": 35,
+          "nom": "Kevin Durant",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": 23,
+          "nom": "Draymond Green",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 27,
+          "nom": "Zaza Pachulia",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "dbg",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Defender",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "db2",
+          "equipe": "B",
+          "n": 2,
+          "nom": "Defender",
+          "x": 35,
+          "y": 9
+        },
+        {
+          "id": "db3",
+          "equipe": "B",
+          "n": 3,
+          "nom": "Defender",
+          "x": 18,
+          "y": 26
+        },
+        {
+          "id": "db4",
+          "equipe": "B",
+          "n": 4,
+          "nom": "Defender",
+          "x": 24,
+          "y": 12
+        },
+        {
+          "id": "db5",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 26,
+          "y": 12
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": [
+            25,
+            5.25
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 25,
+          "w": 10,
+          "h": 6,
+          "couleur": "vert",
+          "label": "WIDE OPEN"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "GREEN LIGHT"
+    },
+    {
+      "texte": "Send this to your friend who still tries to switch everything.",
+      "type": "liste",
+      "items": [
+        "Set the screen.",
+        "Close the doors.",
+        "Shoot and celebrate."
+      ]
+    }
+  ],
+  "equipes": {
+    "A": {
+      "nom": "Warriors",
+      "couleur": "#1d4fbf"
+    },
+    "B": {
+      "nom": "Defense",
+      "couleur": "#7a1030"
+    }
+  },
+  "youtube": {
+    "titre": "Inside the 2017 Warriors Elevator Screen",
+    "description": "Discover how Golden State trapped defenders using the famous elevator screen.",
+    "hashtags": [
+      "#StephenCurry",
+      "#GoldenStateWarriors",
+      "#BasketballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How the Warriors use elevator doors to get Curry wide open.",
+    "hashtags": [
+      "#StephenCurry",
+      "#Warriors",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate team play. Send this to a teammate who needs to set better screens.",
+    "hashtags": [
+      "#StephenCurry",
+      "#NBA",
+      "#BasketballAnalysis"
+    ]
+  }
+}

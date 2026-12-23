@@ -1,0 +1,212 @@
+{
+  "accroches_testees": [
+    "What if every half-court shot was worth five points?",
+    "Why did the NBA suddenly ban all layups?",
+    "Can five seven-footers break basketball forever?",
+    "What if the three-point line was moved to the parking lot?",
+    "How many points scored in a game with five-point shots?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Five-Point Shot",
+  "accroche": {
+    "petit": "What if shots beyond half-court",
+    "grand": "were worth five points?"
+  },
+  "plans": [
+    {
+      "texte": "What if every single shot taken beyond half-court was automatically worth five points?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shooter",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Teams completely abandon the paint.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.2,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Five giant players launch prayers from the logo on every possession.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "giant",
+          "x": 0.48,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.48,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Games routinely finish with two hundred points.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "scorer",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the catch.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Defense no longer exists.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.7,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your teammate who only shoots from deep.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "friend",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "What if half-court shots were worth 5 points?",
+    "description": "Discover what happens when basketball teams abandon the paint entirely.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "What if every shot from half-court was worth 5 points? Send this to your shooter.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#sports"
+    ]
+  },
+  "instagram": {
+    "description": "What if every shot from half-court was worth 5 points? Tag your favorite teammate.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

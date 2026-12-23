@@ -1,0 +1,192 @@
+{
+  "accroches_testees": [
+    "Nobody claps for the shots you take alone.",
+    "You only want the rings without the quiet gym.",
+    "Silence is the loudest sound in basketball.",
+    "Ninety percent quit before the lights turn on.",
+    "The crowd only sees the fourth quarter."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Gym Tax",
+  "accroche": {
+    "petit": "NOBODY CLAPS",
+    "grand": "FOR THE SHOTS ALONE"
+  },
+  "plans": [
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SILENT WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "vers": [
+            0.8,
+            0.3
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "If you only train when the lights are on...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "CROWD PLAYER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0,
+          "texte": "2024"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "...you are just performing for the crowd.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "SHOWMAN",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 15,
+        "rouges": [
+          2,
+          7,
+          12
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real shadow tax.",
+      "type": "texte",
+      "lignes": [
+        "THE SHADOW TAX",
+        "PAYS IN SILENCE."
+      ]
+    },
+    {
+      "texte": "Elite players build their legacy in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.4,
+          "label": "LEGACY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "escalier",
+          "x": 0.2,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who is your hardest working teammate?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Gym Tax in Basketball",
+    "description": "Elite players build their legacy in complete silence. Send this to the teammate who never stops working.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the shots you take alone. Who is your hardest working teammate?",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "The shadow tax always gets paid. Send this to your hardest working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#mindset"
+    ]
+  }
+}

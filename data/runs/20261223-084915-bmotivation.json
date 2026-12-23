@@ -1,0 +1,314 @@
+{
+  "id": "20261223-084915-bmotivation",
+  "keyword": "BMOTIVATION",
+  "test": false,
+  "created": "2026-12-23T08:49:15+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-23T14:00:00+01:00",
+  "concept": {
+    "titre": "The Empty Court Echo",
+    "histoire": "A solitary player shoots jumpers in a dark gym while everyone else sleeps. The real game isn't won under the arena lights; it's paid for in silence.",
+    "premiere_phrase": "Nobody claps for the shots you take alone.",
+    "recherche_wikipedia": [
+      "Dune (2021 film)"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "94afc077f180"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You missed ten thousand shots before the lights turned on.",
+      "Nobody claps for the shots you take alone.",
+      "The gym is empty because greatness hates an audience.",
+      "Your jump shot is broken in the dark.",
+      "Champions are built when the gym is pitch black."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Empty Court Echo",
+    "accroche": {
+      "petit": "NOBODY CLAPS",
+      "grand": "FOR THE DARK SHOTS."
+    },
+    "plans": [
+      {
+        "texte": "Nobody claps for the shots you take alone.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "SOLITARY",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          },
+          {
+            "type": "panier",
+            "x": 0.8,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The arena lights are off.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.3,
+            "label": "SILENCE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The net whispers in the dark.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "marche",
+            "puis": "debout",
+            "vers": 0.6,
+            "label": "GRIND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.4,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "While the world sleeps, you repeat.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pousse",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "REPEAT",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the real test.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "TEST",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Every brick builds the foundation.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "pose_brique",
+            "puis": "debout",
+            "vers": 0.4,
+            "label": "WORK",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.52,
+            "de": 0,
+            "a": 0.8,
+            "texte": ""
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "No cameras. No crowd.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "FOCUS",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Only you and the rim.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "TARGET",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.8,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The game is paid for in silence.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "celebre",
+            "vers": 0.5,
+            "label": "PAYOFF",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Tag your shooter.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.5,
+            "label": "SEND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Empty Court Echo",
+      "description": "Nobody claps for the shots you take alone. The real game is won in silence.",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "Nobody claps for the shots you take alone. Send this to your hardest-working teammate.",
+      "hashtags": [
+        "#basketball",
+        "#workethic",
+        "#hoops"
+      ]
+    },
+    "instagram": {
+      "description": "The real game isn't won under the arena lights. Send this to the teammate who never stops shooting.",
+      "hashtags": [
+        "#basketball",
+        "#grind",
+        "#training"
+      ]
+    },
+    "narration": "Nobody claps for the shots you take alone. The arena lights are off. The net whispers in the dark. While the world sleeps, you repeat. But here is the real test. Every brick builds the foundation. No cameras. No crowd. Only you and the rim. The game is paid for in silence. Tag your shooter.",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un texte à l'écran qui fait redondance avec la voix off sans apporter de valeur visuelle immédiate au premier plan. Le scénario monte bien en intensité thématique autour du travail invisible, mais le plan six montre une brique littérale qui casse un peu le ton cinématographique et sérieux de la chaîne."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

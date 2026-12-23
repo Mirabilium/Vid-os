@@ -1,0 +1,278 @@
+{
+  "id": "20261223-092234-bremise",
+  "keyword": "BREMISE",
+  "test": false,
+  "created": "2026-12-23T09:22:34+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Social Media Flex vs The Silent Gym Rat",
+    "histoire": "One player posts a gym selfie with a motivational caption before even touching a basketball. The other player is already dripping sweat on court four with no phone in sight.",
+    "premiere_phrase": "The hardest workers in the gym are usually the ones without their phones out.",
+    "recherche_wikipedia": [
+      "Basketball"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "07490b99a290"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "The hardest workers in the gym never touch their phones.",
+      "Why does the gym rat with zero followers always lock you down?",
+      "Phones out on court four usually mean zero defense.",
+      "Your favorite hooper spent forty minutes filming instead of shooting.",
+      "The loudest players in the gym always have the quietest jumpers."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Social Media Flex vs The Silent Gym Rat",
+    "accroche": {
+      "petit": "Zero phones.",
+      "grand": "Pure buckets."
+    },
+    "plans": [
+      {
+        "type": "scene",
+        "texte": "The hardest workers in the gym are usually the ones without their phones out.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "court",
+            "vers": 0.27,
+            "label": "SILENT RAT",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "FLEXER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.72,
+            "de": 0,
+            "a": 0.5,
+            "texte": "POST"
+          },
+          {
+            "type": "panier",
+            "x": 0.27,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "One player posts a motivational caption before touching a basketball.",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "assis",
+            "vers": 0.5,
+            "label": "FLEXER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "GRIND"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "The other is already dripping sweat on court four.",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "vers": 0.6,
+            "label": "SILENT RAT",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.7,
+            "de": 0,
+            "a": 1
+          },
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "vers": [
+              0.7,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "Two mindsets face off every single pickup run.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "vers": 0.27,
+            "label": "WANTS THE LAST SHOT",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "marche",
+            "vers": 0.72,
+            "label": "TRAINS FOR IT",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.8,
+            "gris": true
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "One builds a legacy, the other builds a brick wall.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "tete_basse",
+            "vers": 0.72,
+            "label": "STAGNANT",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "Who are you passing to when the game is on the line?",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "vers": 0.5,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.5,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Gym Rat vs Social Media Flex",
+      "description": "The hardest workers in the gym are usually the ones without their phones out. Send this to your teammate.",
+      "hashtags": [
+        "#basketball",
+        "#gymrat",
+        "#hoops",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "Tag that one teammate who loves taking selfies more than shooting jumpers. #basketball #gymrat #hoops #ballislife",
+      "hashtags": [
+        "#basketball",
+        "#gymrat",
+        "#hoops",
+        "#ballislife"
+      ]
+    },
+    "instagram": {
+      "description": "Which side are you on? Send this to the teammate who never puts their phone down. #basketball #gymrat #hoops #ballislife",
+      "hashtags": [
+        "#basketball",
+        "#gymrat",
+        "#hoops",
+        "#ballislife"
+      ]
+    },
+    "narration": "The hardest workers in the gym are usually the ones without their phones out. One player posts a motivational caption before touching a basketball. The other is already dripping sweat on court four. Two mindsets face off every single pickup run. One builds a legacy, the other builds a brick wall. Who are you passing to when the game is on the line?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle rate la note maximale car le texte 'Phones down means buckets up' fait un peu trop écho verbal direct à la voix off au premier plan, ce qui réduit l'effet de surprise pour le spectateur sans son. Le scénario est bien structuré avec une opposition claire entre les bosseurs et les accros aux réseaux, mais le plan 6 sur le 'FLEXER' avec 'EXCUSE' ralentit légèrement le rythme avant le final."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

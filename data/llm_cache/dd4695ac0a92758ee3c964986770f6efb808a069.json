@@ -1,0 +1,272 @@
+{
+  "accroches_testees": [
+    "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+    "Nobody is coming to save you from the sack.",
+    "You know the blitz is coming. Read it or break.",
+    "The pocket is collapsing and you are completely alone.",
+    "Three hundred pounds of defense is one second away."
+  ],
+  "type_accroche": "defi",
+  "titre": "The Tommy DeVito Brick Wall",
+  "accroche": {
+    "petit": "Face the blitz",
+    "grand": "NOBODY IS SAVING YOU"
+  },
+  "plans": [
+    {
+      "texte": "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to block for you on this play.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The clock is ticking down to zero.",
+      "type": "scene",
+      "figures": [],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.7,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You throw the ball against the brick wall over and over.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "marche",
+          "vers": 0.4,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the hard truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The city stadium lights are completely empty.",
+      "type": "scene",
+      "figures": [],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without work ends up sitting on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You already know the exact read.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "VISION",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Step up or get sacked.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "CLUTCH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who calls your blitz?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Read the Blitz",
+    "description": "Facing the hardest pressure alone on the field. Send this to your rookie quarterback.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#quarterback",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody is coming to save you from the blitz. Send this to your teammate who avoids pressure.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#rookie",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "The pocket collapses and you have to read the defense yourself. Send this to the teammate who needs to step up.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#quarterback",
+      "#mindset"
+    ]
+  }
+}

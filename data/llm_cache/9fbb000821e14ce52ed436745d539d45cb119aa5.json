@@ -1,0 +1,225 @@
+{
+  "accroches_testees": [
+    "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager.",
+    "Why did the captain sub himself off in the final minute?",
+    "Fifteen years for one trophy, then he gave it away.",
+    "He won the final without playing the last minute.",
+    "The most expensive substitution in football history."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Captain Who Substituted Himself Off",
+  "accroche": {
+    "petit": "Fifteen years...",
+    "grand": "SUBBED OFF"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You spent fifteen years carrying the armband, and thirty seconds before glory, you hand it to a teenager."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      },
+      "texte": "One goal up. Final minute of stoppage time."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "The fourth official holds the electronic board aloft."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "Your number flashes in glowing red lights."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      },
+      "texte": "The kid on the bench cannot believe his eyes."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "You walk straight to him and wrap the band around his arm."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      },
+      "texte": "He whispered thanks with tears in his eyes."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact",
+      "texte": "You sit alone on the cold bench as the final whistle blows."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "He lifts the trophy you bled for."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "NO",
+        "REGRETS."
+      ],
+      "texte": "Genius or absolute madness?"
+    }
+  ],
+  "youtube": {
+    "titre": "The Captain Who Substituted Himself Off",
+    "description": "Winning in the final minute, the veteran captain made a shocking choice. Send this to your most selfless teammate.",
+    "hashtags": [
+      "#football",
+      "#captain",
+      "#soccerstory"
+    ]
+  },
+  "tiktok": {
+    "description": "Fifteen years of hard work handed over in a single second. Send this to the best teammate you know.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "When the captain gives his final moment away to the next generation. Send this to your captain.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  }
+}

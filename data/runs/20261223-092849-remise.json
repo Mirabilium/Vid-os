@@ -1,0 +1,426 @@
+{
+  "id": "20261223-092849-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-23T09:28:49+00:00",
+  "status": "stock",
+  "step": "script prêt",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 5,
+  "gh_run_id": "51287394714",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Instagram Influencer vs The Silent Academy Grinder",
+    "histoire": "One young winger spends two hours posting aesthetic training clips with motivational quotes. The other is in a muddy academy pitch working on his weak foot in the freezing rain.",
+    "premiere_phrase": "Your feed is full of highlights, but your stats sheet is completely empty.",
+    "recherche_wikipedia": [
+      "Association football",
+      "Youth academy"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "c690e1fb1e4f"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Your feed is full of highlights, but your stats sheet is completely empty.",
+      "You spend hours editing clips while your rival quietly masters his weak foot.",
+      "Why does your aesthetic training never translate on matchday?",
+      "Two hours on TikTok, zero minutes on your first touch.",
+      "You have ten thousand followers and zero defensive awareness."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Instagram Influencer vs The Silent Academy Grinder",
+    "accroche": {
+      "petit": "Your feed has highlights,",
+      "grand": "your stats have zero."
+    },
+    "plans": [
+      {
+        "type": "scene",
+        "texte": "Your feed is full of highlights, but your stats sheet is completely empty.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "puis": "pose_brique",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.8,
+            "texte": "LKES"
+          },
+          {
+            "type": "ballon",
+            "x": 0.72,
+            "vers": [
+              0.85,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "One films aesthetics in the sun.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.27,
+            "de": 0,
+            "a": 1,
+            "texte": "REC"
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "The other kicks mud in the freezing rain.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.72,
+            "vers": [
+              0.85,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "You post motivational quotes.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.27,
+            "de": 0,
+            "a": 1,
+            "texte": "MINDSET"
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "He hits a thousand passes against the wall.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 1,
+            "texte": "WALL"
+          },
+          {
+            "type": "ballon",
+            "x": 0.72,
+            "vers": [
+              0.84,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "But here is the brutal reality check.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "The algorithm forgets you by Sunday.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "allonge",
+            "puis": "allonge",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.27,
+            "de": 0,
+            "a": 0.1,
+            "texte": "0"
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "The scout remembers the player on the pitch.",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "allonge",
+            "puis": "allonge",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "celebre",
+            "puis": "celebre",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.72,
+            "de": 0,
+            "a": 1,
+            "texte": "SCOUT"
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "type": "scene",
+        "texte": "Are you building a legacy or an audience?",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "allonge",
+            "puis": "allonge",
+            "vers": 0.27,
+            "label": "INFLUENCER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "type": "scene",
+        "texte": "Send this to your teammate who films too much.",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.5,
+            "label": "SEND TO HIM",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Instagram Influencer vs The Academy Grinder",
+      "description": "Are you building a football legacy or just an audience? Send this to your teammate who films too much.",
+      "hashtags": [
+        "#football",
+        "#training",
+        "#mentality"
+      ]
+    },
+    "tiktok": {
+      "description": "Your feed is full of highlights, but your stats are empty. Send this to that one teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#grind"
+      ]
+    },
+    "instagram": {
+      "description": "Legacy over likes. Send this to your teammate who spends more time editing than training.",
+      "hashtags": [
+        "#football",
+        "#training",
+        "#mindset"
+      ]
+    },
+    "narration": "Your feed is full of highlights, but your stats sheet is completely empty. One films aesthetics in the sun. The other kicks mud in the freezing rain. You post motivational quotes. He hits a thousand passes against the wall. But here is the brutal reality check. The algorithm forgets you by Sunday. The scout remembers the player on the pitch. Are you building a legacy or an audience? Send this to your teammate who films too much.",
+    "look": "neon"
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 19,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est percutante et tape directement dans l'ego de la cible visée dès les premières secondes. Le contraste visuel entre l'influenceur et le grinder est parfaitement respecté tout au long du storyboard. Le rythme des plans s'accélère bien avec le texte. Rien à redire, c'est du solide pour la chaîne."
+    },
+    "note": 96
+  }
+}

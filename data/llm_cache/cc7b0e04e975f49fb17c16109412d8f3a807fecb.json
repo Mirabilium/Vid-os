@@ -1,0 +1,324 @@
+{
+  "accroches_testees": [
+    "You just lost four-one, and your immediate reaction defines your entire career.",
+    "Four goals conceded, zero self-awareness, infinite excuses.",
+    "Why do some players improve after a loss while others blame the ref?",
+    "Your post-match reaction exposes your hidden ceiling.",
+    "One hundred percent of bad matches are someone else's fault to him."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tactical Blamer vs The Match Reviewer",
+  "accroche": {
+    "petit": "Four-one loss",
+    "grand": "Who are you?"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "texte": "You just lost four-one, and your immediate reaction defines your entire career.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "90min"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "The ride home starts with noise.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "He yells at the referee for thirty minutes straight.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "frappe",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Meanwhile, the other opens his phone in total silence.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "frappe",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "CLIP 14"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Every missed duel gets replayed twice.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "DUEL LOST"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "One builds an invisible brick wall of absolute data.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6,
+          "texte": "DATA"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "The other builds nothing and slowly turns to grey.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.6,
+          "a": 1.0,
+          "texte": "GROWTH"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "But here is the brutal truth about your next fixture.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Who are you texting right now?",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.72,
+          "label": "THE REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tactical Blamer vs The Match Reviewer",
+    "description": "Two players leave the pitch after a heavy defeat. Which mindset defines your career?",
+    "hashtags": [
+      "#football",
+      "#tactics",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "You just lost four-one. Are you blaming the ref or checking your phone? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tactics",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Two players, two totally different reactions after a heavy defeat. Send this to the teammate who always blames the referee.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tactics",
+      "#mindset"
+    ]
+  }
+}

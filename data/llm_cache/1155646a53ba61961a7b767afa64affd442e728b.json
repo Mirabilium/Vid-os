@@ -1,0 +1,263 @@
+{
+  "accroches_testees": [
+    "The hardest workers in the gym are usually the ones without their phones out.",
+    "Why do your favorite highlights never happen in the fourth quarter?",
+    "Three hours on the feed, three minutes on the court.",
+    "You post the workout before you even touch a basketball.",
+    "Silent players own the floor while loud ones own the screen."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Social Media Flex vs The Silent Gym Rat",
+  "accroche": {
+    "petit": "Phones out,",
+    "grand": "Games out."
+  },
+  "plans": [
+    {
+      "texte": "The hardest workers in the gym are usually the ones without their phones out.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SILENT RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You post a motivational selfie before your shoes even touch the hardwood.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "FLEXER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "POST"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Meanwhile, court four is already soaked in sweat before sunrise.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One wants the game-winning shot when the lights are brightest.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "CLUTCH",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other trained for it every single day in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "BLAME",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "TAPE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a wall of habits that actually holds up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.4,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other fades out until their screen goes completely dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": "OFF"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which player are you trusting with the final possession?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.27,
+          "label": "LOUD",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "SILENT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Social Media Flex vs The Silent Gym Rat",
+    "description": "Are you working for the game or working for the algorithm? Send this to your teammate who never stops posting.",
+    "hashtags": [
+      "#basketball",
+      "#gymrat",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the teammate who takes five photos before every single workout. Silent gym rats only.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#gymrat",
+      "#workethic"
+    ]
+  },
+  "instagram": {
+    "description": "Loud captions or silent reps? Send this to your favorite hooper who lives in the gym.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#training",
+      "#grind"
+    ]
+  }
+}

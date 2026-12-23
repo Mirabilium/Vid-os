@@ -1,0 +1,224 @@
+{
+  "accroches_testees": [
+    "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+    "Nobody is coming to save you from the blitz.",
+    "You threw three interceptions because you refused to read the zone.",
+    "That giant defensive wall is not moving for your feelings.",
+    "You know exactly why you are still sitting on the bench."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tommy DeVito Brick Wall",
+  "accroche": {
+    "petit": "Three hundred pounds",
+    "grand": "OF PURE PRESSURE"
+  },
+  "plans": [
+    {
+      "texte": "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to block for you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "recule",
+          "puis": "prepare",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "The pocket collapses in two seconds flat.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "agenouille",
+          "vers": 0.45,
+          "label": "SACK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "You panic and look for an easy escape route.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "LOST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "But here is the harsh truth.",
+      "type": "texte",
+      "lignes": [
+        "THE DEFENSE",
+        "KNOWS YOUR READS."
+      ]
+    },
+    {
+      "texte": "You memorize the playbook every single night.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "STUDY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5,
+          "texte": "2026"
+        }
+      ]
+    },
+    {
+      "texte": "Yet you still freeze under real pressure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "PRESSURE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The clock keeps ticking toward zero.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "CLOCK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.5,
+          "a": 1,
+          "texte": "2027"
+        }
+      ]
+    },
+    {
+      "texte": "You either read the blitz or you end up on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "STARTER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Who takes the sack?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Facing the Brick Wall",
+    "description": "When the blitz comes and nobody is there to save you.",
+    "hashtags": [
+      "#football",
+      "#quarterback",
+      "#motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to your quarterback who always holds the ball too long.",
+    "hashtags": [
+      "#football",
+      "#rookies",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "Tag the teammate who needs to read the blitz faster. Send this to your pocket passer.",
+    "hashtags": [
+      "#nfl",
+      "#quarterback",
+      "#mindset"
+    ]
+  }
+}

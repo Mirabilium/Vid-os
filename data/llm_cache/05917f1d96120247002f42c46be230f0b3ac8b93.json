@@ -1,0 +1,321 @@
+{
+  "accroches_testees": [
+    "Your feed is full of highlights, but your stats sheet is completely empty.",
+    "Two hours editing clips won't fix your weak foot.",
+    "Why do you spend more time posting than practicing?",
+    "Your highlights get views while your stats stay zero.",
+    "Posting aesthetic training clips doesn't win games."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Instagram Influencer vs The Silent Academy Grinder",
+  "accroche": {
+    "petit": "Your feed has highlights,",
+    "grand": "your stats have zero."
+  },
+  "plans": [
+    {
+      "texte": "Your feed is full of highlights, but your stats sheet is completely empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "INFLUENCER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.72,
+          "label": "GRINDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.8
+        },
+        {
+          "type": "ballon",
+          "x": 0.72,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One spends two hours posting aesthetic clips with motivational quotes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "INFLUENCER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "99k"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other is on a muddy pitch working on his weak foot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "GRINDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "vers": [
+            0.8,
+            0.4
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One waits for the perfect moment while the other starts now.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "WAITING",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.75,
+          "label": "STARTING",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.1,
+          "gris": true
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One builds an empire of views.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CLOUT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.9,
+          "texte": "VIEWS"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other builds an empire of skill.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.5,
+          "label": "SKILL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.9
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Algorithms fade.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "FADING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.2,
+          "texte": "0"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Fundamentals remain.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "SOLID",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which one are you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "INFLUENCER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.72,
+          "label": "GRINDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Instagram Influencer vs The Silent Grinder",
+    "description": "Feed full of highlights or stats sheet full of work? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Feed full of highlights or stats sheet full of work? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Feed full of highlights or stats sheet full of work? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mindset",
+      "#soccer"
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "accroches_testees": [
+    "The hardest workers in the gym are usually without phones.",
+    "Most hoopers spend more time filming than actually hooping.",
+    "Three hours in the gym and zero sweat on the jersey.",
+    "Your favorite Instagram scorer cannot guard a cone.",
+    "The loudest players in the gym always shoot twenty percent."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Social Media Flex vs The Silent Gym Rat",
+  "accroche": {
+    "petit": "Three hours filming",
+    "grand": "ZERO SWEAT ON COURT"
+  },
+  "plans": [
+    {
+      "texte": "The hardest workers in the gym are usually the ones without their phones out.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "PHONE HOOPER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.3,
+          "de": 0.5,
+          "a": 0.6,
+          "texte": "REC"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One player posts a motivational caption before even touching a basketball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "CAPTION KING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0.4,
+          "a": 0.5,
+          "texte": "GRIND"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other player is already dripping sweat on court four with no phone in sight.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "SILENT RAT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two entirely different mindsets sharing the same hardwood.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "WANTS LAST SHOT",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "TRAINS FOR IT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One builds a wall of bricks while the other keeps stacking fundamentals.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "gris",
+          "vers": 0.3,
+          "label": "BLAMES COACH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "pointe",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "WATCHES FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the real question.",
+      "type": "texte",
+      "lignes": [
+        "WHO ARE YOU",
+        "WHEN THE CAMERAS OFF?"
+      ]
+    },
+    {
+      "texte": "Tag your teammate who needs to put the phone away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "YOUR FRIEND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Social Media Flex vs The Silent Gym Rat",
+    "description": "Are you working for the clip or working for the game? Send this to your teammate who films too much.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Camera roll full of highlights or actual work on the court? Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#hoopetok",
+      "#gymrat",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between the flex and the work. Send this to the teammate who takes twenty photos before stretching.",
+    "hashtags": [
+      "#basketball",
+      "#basketballtraining",
+      "#basket",
+      "#grind"
+    ]
+  }
+}

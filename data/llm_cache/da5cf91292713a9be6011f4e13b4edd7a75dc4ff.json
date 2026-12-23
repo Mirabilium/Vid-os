@@ -1,0 +1,221 @@
+{
+  "accroches_testees": [
+    "You need one bucket to save your life: Kobe or LeBron?",
+    "Eighty-one points in a single game: is Kobe the ultimate scorer?",
+    "Ten Finals appearances: does LeBron hold the greatest legacy?",
+    "Five rings against ten Finals: who are you taking?",
+    "The greatest isolation scorer or the ultimate floor general?"
+  ],
+  "type_accroche": "question",
+  "titre": "Kobe Bryant vs LeBron James: The Ultimate Debate",
+  "accroche": {
+    "petit": "You need one bucket",
+    "grand": "KOBE OR LEBRON?"
+  },
+  "plans": [
+    {
+      "texte": "You need one bucket to save your life: are you calling Kobe or LeBron?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Kobe Bryant captured five rings through pure isolation mastery.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "5"
+        }
+      ]
+    },
+    {
+      "texte": "He dropped eighty-one points in one night against Toronto.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "81",
+        "unite": "pts",
+        "label": "single game"
+      }
+    },
+    {
+      "texte": "In two thousand and nine, he dominated every metric.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "But LeBron redefined longevity and total court control.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "He reached ten NBA Finals, including eight straight.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "10 Finals"
+        }
+      ]
+    },
+    {
+      "texte": "He stands alone as the all-time leading scorer.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "One elimination game, one triple-double to survive.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "So, for that final bucket, who are you picking?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "KOBE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "LEBRON",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Kobe vs LeBron: Who takes the final shot?",
+    "description": "Two legends, two different approaches to greatness. Who are you taking to win the game?",
+    "hashtags": [
+      "#KobeBryant",
+      "#LeBronJames",
+      "#NBA",
+      "#BasketballDebate"
+    ]
+  },
+  "tiktok": {
+    "description": "Kobe or LeBron? Send this to the teammate who can't stop arguing about the GOAT. #KobeBryant #LeBronJames #NBA #Basketball",
+    "hashtags": [
+      "#KobeBryant",
+      "#LeBronJames",
+      "#NBA",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "One bucket on the line. Who are you choosing? Tag your teammate who needs to see this. #KobeBryant #LeBronJames #NBA #Basketball",
+    "hashtags": [
+      "#KobeBryant",
+      "#LeBronJames",
+      "#NBA",
+      "#Basketball"
+    ]
+  }
+}

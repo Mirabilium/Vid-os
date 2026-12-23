@@ -1,0 +1,309 @@
+{
+  "accroches_testees": [
+    "You have thirty seconds on the clock and you need a bucket to save your life.",
+    "Prime Steph Curry or prime Kyrie Irving?",
+    "Two thousand three hundred made threes isn't even fair.",
+    "Can fifty-seven points in San Antonio beat four rings?",
+    "Who is the greatest shot-creator in NBA history?"
+  ],
+  "type_accroche": "defi",
+  "titre": "Steph Curry vs Kyrie Irving",
+  "accroche": {
+    "petit": "NEED A BUCKET?",
+    "grand": "CURRY OR KYRIE"
+  },
+  "plans": [
+    {
+      "texte": "You have thirty seconds on the clock and you need a bucket to save your life.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "THE CLOCK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "30",
+        "unite": "sec",
+        "label": "left"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Are you taking prime Steph Curry or prime Kyrie Irving?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Curry secured four titles and two MVP awards.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "4",
+        "unite": "titles",
+        "label": "championships"
+      },
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He passed Ray Allen for the all-time three-point record.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.8,
+          "de": 0.5,
+          "a": 0.8
+        }
+      ],
+      "chiffre": {
+        "valeur": "1",
+        "unite": "all-time",
+        "label": "leader"
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Kyrie answered with a championship in twenty sixteen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "2016",
+        "unite": "year",
+        "label": "title"
+      },
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "And dropped fifty-seven points against San Antonio.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "57",
+        "unite": "pts",
+        "label": "career high"
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Curry made twenty-eighty-eight threes in a single season.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "288",
+        "unite": "threes",
+        "label": "record"
+      },
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Kyrie joined the elite fifty-forty-ninety club.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "50",
+        "unite": "%",
+        "label": "club"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Range or handles?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Curry or Kyrie?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.72,
+          "label": "KYRIE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Prime Steph Curry vs Prime Kyrie Irving",
+    "description": "Two master ball-handlers, two different ways to break a defense. Send this to your point guard.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#Basketball",
+      "#NBA"
+    ]
+  },
+  "tiktok": {
+    "description": "Need a bucket to save your life? Steph Curry or Kyrie Irving? Send this to the biggest hoops fan you know.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#Basketball",
+      "#NBA"
+    ]
+  },
+  "instagram": {
+    "description": "Range or pure craft. Who are you taking in their prime? Send this to your teammate who thinks he handles like Kyrie.",
+    "hashtags": [
+      "#StephCurry",
+      "#KyrieIrving",
+      "#Basketball",
+      "#NBA"
+    ]
+  }
+}

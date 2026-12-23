@@ -1,0 +1,318 @@
+{
+  "accroches_testees": [
+    "When the heavens opened up with literal thunderbolts, most referees would suspend the match.",
+    "Prime Ronaldo once tried to nutmeg a Gorgon during a district match.",
+    "You cannot yellow card Mount Olympus for time-wasting.",
+    "Can a referee book Zeus for a thunderstorm?",
+    "Why did prime Ronaldo never look the referee in the eyes?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Referee Who Blew the Whistle on Zeus",
+  "accroche": {
+    "petit": "When the heavens",
+    "grand": "opened up with thunderbolts."
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "When the heavens opened up with literal thunderbolts, most referees would suspend the match."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ron",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Not Dave. He pulled out his pocket book."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "And whistled Zeus for excessive time-wasting."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "zeus",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e5c158",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blanc",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Mount Olympus immediately obeyed the disciplinary code."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#2d8a4e",
+          "short": "#1b1f2a",
+          "peau": "verte",
+          "cheveux": "vert",
+          "numero": true
+        },
+        {
+          "id": "att",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Meanwhile, the striker kept dribbling past Medusa."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "att",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Without ever looking her in the eyes."
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "gk",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#3273dc",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Because he never lifts his head when he shoots."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Send this to your friend who still argues with the referee."
+    }
+  ],
+  "youtube": {
+    "titre": "The Referee Who Blew the Whistle on Zeus",
+    "description": "When Mount Olympus wastes time during a thunderstorm, amateur referees take matters into their own hands.",
+    "hashtags": [
+      "#football",
+      "#referee",
+      "#mythology"
+    ]
+  },
+  "tiktok": {
+    "description": "When you yellow card Zeus for time wasting during a storm.",
+    "hashtags": [
+      "#football",
+      "#referee",
+      "#zeus"
+    ]
+  },
+  "instagram": {
+    "description": "Sending this to the teammate who argues with every single whistle. Tag yours below.",
+    "hashtags": [
+      "#football",
+      "#referee",
+      "#soccer"
+    ]
+  }
+}

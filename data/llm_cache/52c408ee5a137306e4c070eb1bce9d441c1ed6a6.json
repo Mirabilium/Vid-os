@@ -1,0 +1,196 @@
+{
+  "accroches_testees": [
+    "You are staring at a three-hundred-pound linebacker who wants to ruin your career.",
+    "Nobody is coming to save you from the sack.",
+    "You know exactly what the blitz is, and that is the problem.",
+    "The pocket is collapsing and you are holding the ball too long.",
+    "Your rookie season ends right here if you do not read the wall."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tommy DeVito Brick Wall",
+  "accroche": {
+    "petit": "Three hundred pounds",
+    "grand": "NOBODY IS SAVING YOU"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.9
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "You are staring at a three-hundred-pound linebacker who wants to ruin your career."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact",
+      "texte": "Nobody is coming to save you from the sack."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.5,
+          "label": "BLITZ",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "You have to read the wall yourself."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.6,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "impact",
+      "texte": "The talent without discipline finishes on the bench."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "TOMMY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "You know exactly what to do. That is the real problem."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "debout",
+          "vers": 0.8,
+          "label": "NEXT SNAP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Stop waiting for the miracle."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "PASS IT",
+        "OR GET SACKED."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Tommy DeVito Brick Wall",
+    "description": "Facing impossible odds when nobody is coming to save you. Send this to your quarterback.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Quarterback",
+      "#Motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "When the blitz is coming and nobody is saving you. Send this to your pocket passer teammate.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#NFL",
+      "#Quarterback"
+    ]
+  },
+  "instagram": {
+    "description": "The hard truth about reading the blitz alone. Send this to the teammate who holds the ball too long.",
+    "hashtags": [
+      "#TommyDeVito",
+      "#Football",
+      "#Mindset"
+    ]
+  }
+}
