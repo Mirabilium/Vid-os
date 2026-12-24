@@ -4,15 +4,133 @@
   "test": false,
   "created": "2026-12-24T09:30:09+00:00",
   "status": "done",
-  "step": "script (tour 4)",
-  "videos": {},
+  "step": "rendu pixel",
+  "videos": {
+    "youtube": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261224-093009-bwhatif/foot-bwhatif-8f9c4b93b525.yt.mp4",
+      "duration": 18.791,
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 9,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 15,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 18.8,
+            "lufs": -14.9,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "What If Minnesota Drafted Curry?",
+        "description": "The 2009 NBA draft changed everything. See how the Wolves would have dominated.\nLike, subscribe, and watch our full films on the channel.\nHypothetical story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#NBA",
+          "#StephCurry",
+          "#Timberwolves"
+        ],
+        "premier_commentaire": "Which one should we explain next?"
+      },
+      "accroche": "Steph Curry joined",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "What If Minnesota Drafted Steph Curry in 2009?"
+    },
+    "tiktok": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261224-093009-bwhatif/foot-bwhatif-8f9c4b93b525.follow.mp4",
+      "duration": 18.791,
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 9,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 15,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 18.8,
+            "lufs": -14.9,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "The Timberwolves Dynasty That Never Was",
+        "description": "Minnesota's dynasty would have been legendary. Send this to a Wolves fan.\nFollow and like for more. Full films on YouTube: @mirabilium-k4t\nHypothetical story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#NBA",
+          "#Curry",
+          "#Basketball"
+        ],
+        "premier_commentaire": ""
+      },
+      "accroche": "Steph Curry joined",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "What If Minnesota Drafted Steph Curry in 2009?"
+    },
+    "instagram": {
+      "path": "/home/runner/work/Vid-os/Vid-os/work/20261224-093009-bwhatif/foot-bwhatif-8f9c4b93b525.follow.mp4",
+      "duration": 18.791,
+      "qa": {
+        "score": 80,
+        "details": {
+          "visuel": 15,
+          "audio": 15,
+          "montage": 9,
+          "sous_titres": 10,
+          "accroche": 12,
+          "scenario": 15,
+          "originalite": 4,
+          "mesures": {
+            "duree_s": 18.8,
+            "lufs": -14.9,
+            "noir_s": 0
+          }
+        },
+        "eliminatoire": [],
+        "decision": "corriger",
+        "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur."
+      },
+      "decision": "corriger",
+      "meta": {
+        "titre": "The Timberwolves Dynasty That Never Was",
+        "description": "Could Minnesota have built a dynasty? Tag a friend who needs to see this.\nLeave a like, follow for the next one, and see our full films on YouTube: @mirabilium-k4t\nHypothetical story, animated with code. Voice generated with AI.",
+        "hashtags": [
+          "#NBAHistory",
+          "#Curry",
+          "#Wolves"
+        ],
+        "premier_commentaire": ""
+      },
+      "accroche": "Steph Curry joined",
+      "format": "short",
+      "type_accroche": "paradoxe",
+      "sujet": "What If Minnesota Drafted Steph Curry in 2009?"
+    }
+  },
   "errors": [],
-  "llm_calls": 8,
+  "llm_calls": 9,
   "gh_run_id": "51555837508",
   "foot": true,
   "sujet": null,
   "auto": true,
-  "heure": "2026-12-24T14:00:00+01:00",
+  "heure": "2026-12-25T00:00:00+01:00",
   "concept": {
     "titre": "What If Minnesota Drafted Steph Curry in 2009?",
     "histoire": "The Timberwolves draft Steph Curry instead of missing on him twice in 2009. The 3-point revolution starts in Minnesota, erasing the Golden State dynasty and changing NBA history forever.",
@@ -232,10 +350,40 @@
       "atteinte_personne_reelle": false,
       "orthographe_ok": true,
       "contenu_interdit": false,
-      "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur."
+      "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur. ; IMAGE : Ensure consistent character scale and framing between shots to maintain visual continuity. | Add semi-transparent background overlays behind subtitles to guarantee perfect readability against busy backgrounds."
     },
     "note": 86,
     "sain": true
   },
-  "refus": "86/100 au mieux"
+  "refus": null,
+  "pret": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop classique pour un fil de réseau social sans le son : le texte répète la voix et le plan de départ manque d'un visuel choc immédiat. Le scénario est bien rythmé mais la transition vers l'espace et les paniers géants arrive un peu trop brutalement. Il faut soigner la lisibilité visuelle dès la première seconde pour retenir l'utilisateur. ; IMAGE : Ensure consistent character scale and framing between shots to maintain visual continuity. | Add semi-transparent background overlays behind subtitles to guarantee perfect readability against busy backgrounds."
+    },
+    "note": 86
+  },
+  "secours": 85,
+  "regard": {
+    "note": 8,
+    "graves": [],
+    "defauts": [
+      {
+        "type": "texte_illisible",
+        "image": 1,
+        "detail": "The text 'in 2009?' is placed directly over a complex crowd pattern, reducing contrast and legibility."
+      }
+    ],
+    "conseils": [
+      "Ensure consistent character scale and framing between shots to maintain visual continuity.",
+      "Add semi-transparent background overlays behind subtitles to guarantee perfect readability against busy backgrounds."
+    ]
+  },
+  "reserve_ko": true
 }

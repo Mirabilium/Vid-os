@@ -1,0 +1,20 @@
+{
+  "note": 5,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 1,
+      "detail": "Le début de la phrase est coupé ou absent sur l'image."
+    },
+    {
+      "type": "ecran_vide",
+      "image": 9,
+      "detail": "L'écran est totalement noir, aucune information visuelle."
+    }
+  ],
+  "conseils": [
+    "Ensure all generated subtitles fit completely within the vertical safe zones to avoid text cutoff.",
+    "Eliminate black frames at the end of the video to maintain viewer engagement until the very last second.",
+    "Vary the character framing more between shots to enhance visual dynamism on mobile screens."
+  ]
+}
