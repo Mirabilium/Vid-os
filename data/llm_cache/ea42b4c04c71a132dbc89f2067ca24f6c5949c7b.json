@@ -1,0 +1,276 @@
+{
+  "accroches_testees": [
+    "Big Dave never looked Medusa in the eyes.",
+    "Prime Ronaldo once dribbled past an ancient Roman legion.",
+    "How did a district team beat actual aliens using a corner routine?",
+    "The referee spent forty minutes trying to whistle Zeus for handball.",
+    "Thanos was definitely offside during the snap."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Avengers Doomsday VAR Review",
+  "accroche": {
+    "petit": "VAR check",
+    "grand": "Thanos was offside"
+  },
+  "plans": [
+    {
+      "texte": "The entire universe is fading away, but the referee insists on checking the monitor.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Prime Ronaldo ignored Gorgon completely because he never lifts his head when shooting.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.3,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "A stray clearance accidentally sent the central defender straight into ancient Rome.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "def",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.2,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Meanwhile, the goalkeeper calmly blocked a rogue meteorite with a textbook clearance.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "GK",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "roux",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.5
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.9
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The local district team somehow won possession against an invading alien mothership.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "team",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#008000",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Even Zeus received a yellow card for simulation inside the six-yard box.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "zeus",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your teammate who still argues about offsides in interdimensional matches.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "end",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Avengers Doomsday VAR Review",
+    "description": "Checking if Thanos was offside during the snap. Send this to your teammate.",
+    "hashtags": [
+      "#avengers",
+      "#var",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When the referee checks VAR during an Avengers crossover match. Tag your teammate.",
+    "hashtags": [
+      "#avengers",
+      "#var",
+      "#football",
+      "#funny"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate VAR review. Send this to the friend who knows all the rules.",
+    "hashtags": [
+      "#avengers",
+      "#var",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

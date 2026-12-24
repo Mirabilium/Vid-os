@@ -1,0 +1,501 @@
+{
+  "accroches_testees": [
+    "Defending against Lionel Messi with ten men sounds completely impossible.",
+    "How Roberto Di Matteo stopped prime Barcelona with ten men.",
+    "Ten Chelsea players against Messi for forty-five long minutes.",
+    "Why nobody could break Roberto Di Matteo's 2012 low block.",
+    "Surviving against prime Barcelona with a red card at Camp Nou."
+  ],
+  "type_accroche": "defi",
+  "titre": "How Chelsea's 2012 Low Block Stopped Barcelona",
+  "accroche": {
+    "petit": "TEN MEN",
+    "grand": "THE REDOUBT"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Chelsea",
+      "couleur": "#034694"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE CAMP NOU REDOUBT",
+      "texte": "Defending against Lionel Messi with ten men sounds completely impossible.",
+      "pions": [
+        {
+          "id": "b_gk",
+          "nom": "Čech",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b_lb",
+          "nom": "Cole",
+          "equipe": "B",
+          "n": 3,
+          "x": 12,
+          "y": 20
+        },
+        {
+          "id": "b_cb1",
+          "nom": "Cahill",
+          "equipe": "B",
+          "n": 24,
+          "x": 26,
+          "y": 20
+        },
+        {
+          "id": "b_cb2",
+          "nom": "Terry",
+          "equipe": "B",
+          "n": 26,
+          "x": 42,
+          "y": 20
+        },
+        {
+          "id": "b_rb",
+          "nom": "Ivanović",
+          "equipe": "B",
+          "n": 2,
+          "x": 56,
+          "y": 20
+        },
+        {
+          "id": "b_lm",
+          "nom": "Mata",
+          "equipe": "B",
+          "n": 10,
+          "x": 16,
+          "y": 30
+        },
+        {
+          "id": "b_cm1",
+          "nom": "Lampard",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 30
+        },
+        {
+          "id": "b_dm",
+          "nom": "Mikel",
+          "equipe": "B",
+          "n": 12,
+          "x": 36,
+          "y": 29
+        },
+        {
+          "id": "b_cm2",
+          "nom": "Meireles",
+          "equipe": "B",
+          "n": 16,
+          "x": 44,
+          "y": 30
+        },
+        {
+          "id": "b_rm",
+          "nom": "Ramires",
+          "equipe": "B",
+          "n": 7,
+          "x": 52,
+          "y": 30
+        },
+        {
+          "id": "b_cf",
+          "nom": "Drogba",
+          "equipe": "B",
+          "n": 11,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "a_gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 96
+        },
+        {
+          "id": "a_cb1",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 66
+        },
+        {
+          "id": "a_cb2",
+          "equipe": "A",
+          "n": 14,
+          "x": 44,
+          "y": 66
+        },
+        {
+          "id": "a_rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "a_dm",
+          "equipe": "A",
+          "n": 16,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "a_cm1",
+          "equipe": "A",
+          "n": 6,
+          "x": 24,
+          "y": 44
+        },
+        {
+          "id": "a_cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 44,
+          "y": 42
+        },
+        {
+          "id": "a_lw",
+          "equipe": "A",
+          "n": 23,
+          "x": 8,
+          "y": 32
+        },
+        {
+          "id": "a_cf",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 34
+        },
+        {
+          "id": "a_rw",
+          "equipe": "A",
+          "n": 9,
+          "x": 60,
+          "y": 32
+        }
+      ],
+      "ballon": "a_dm",
+      "focus": "a_cf"
+    },
+    {
+      "type": "terrain",
+      "titre": "TERRY DISMISSED",
+      "texte": "After John Terry was sent off, Chelsea built a fortress.",
+      "mouvements": [
+        {
+          "id": "b_cb2",
+          "a": [
+            66,
+            2
+          ]
+        },
+        {
+          "id": "b_cb1",
+          "a": [
+            30,
+            19
+          ]
+        },
+        {
+          "id": "b_rb",
+          "a": [
+            46,
+            19
+          ]
+        }
+      ],
+      "focus": "b_cb2",
+      "ballon": "a_dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "COLLAPSE TO 18-YARD LINE",
+      "texte": "The back line collapsed directly onto the eighteen-yard line.",
+      "mouvements": [
+        {
+          "id": "b_lb",
+          "a": [
+            16,
+            18
+          ]
+        },
+        {
+          "id": "b_cb1",
+          "a": [
+            28,
+            18
+          ]
+        },
+        {
+          "id": "b_rb",
+          "a": [
+            42,
+            18
+          ]
+        },
+        {
+          "id": "b_rm",
+          "a": [
+            54,
+            18
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 14,
+          "y": 16,
+          "w": 42,
+          "h": 5,
+          "couleur": "rouge",
+          "label": "NO DEPTH"
+        }
+      ],
+      "ballon": "a_dm"
+    },
+    {
+      "type": "terrain",
+      "titre": "CHOKING INTERIOR LANES",
+      "texte": "Wide midfielders squeezed inside, forming a narrow secondary line of four.",
+      "mouvements": [
+        {
+          "id": "b_lm",
+          "a": [
+            22,
+            25
+          ]
+        },
+        {
+          "id": "b_cm1",
+          "a": [
+            29,
+            25
+          ]
+        },
+        {
+          "id": "b_dm",
+          "a": [
+            37,
+            25
+          ]
+        },
+        {
+          "id": "b_cm2",
+          "a": [
+            45,
+            25
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "b_lm",
+          "b_cm1",
+          "b_dm",
+          "b_cm2"
+        ]
+      ],
+      "ballon": "a_cm1"
+    },
+    {
+      "type": "terrain",
+      "titre": "DOUBLING THE WIDE FLANK",
+      "texte": "Wide, the fullback held the box while the winger doubled.",
+      "mouvements": [
+        {
+          "id": "a_cm1",
+          "a": [
+            10,
+            32
+          ]
+        },
+        {
+          "id": "b_lb",
+          "a": [
+            15,
+            20
+          ]
+        },
+        {
+          "id": "b_lm",
+          "a": [
+            11,
+            28
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a_cm1",
+          "a": "a_lw",
+          "style": "passe"
+        }
+      ],
+      "ballon": "a_lw"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE AUXILIARY DESTROYER",
+      "texte": "Didier Drogba retreated deep into midfield, disrupting the opponent's playmaker.",
+      "mouvements": [
+        {
+          "id": "b_cf",
+          "a": [
+            34,
+            46
+          ]
+        },
+        {
+          "id": "a_dm",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b_cf",
+          "a": "a_dm",
+          "style": "danger"
+        }
+      ],
+      "focus": "b_cf",
+      "ballon": "a_lw"
+    },
+    {
+      "type": "terrain",
+      "titre": "COMMANDING THE SIX-YARD BOX",
+      "texte": "Čech and his center backs commanded the six-yard box ruthlessly.",
+      "fleches": [
+        {
+          "de": "a_lw",
+          "a": [
+            30,
+            8
+          ],
+          "style": "passe"
+        },
+        {
+          "de": "b_cb1",
+          "a": [
+            62,
+            14
+          ],
+          "style": "course"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b_gk",
+          "a": [
+            32,
+            6
+          ]
+        },
+        {
+          "id": "b_cb1",
+          "a": [
+            30,
+            8
+          ]
+        }
+      ],
+      "ballon": [
+        62,
+        14
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DIAGONAL CLEARANCE",
+      "texte": "They bypassed build-up entirely, launching diagonal clearances into open space.",
+      "pions": [
+        {
+          "id": "b_rm",
+          "nom": "Ramires",
+          "equipe": "B",
+          "n": 7,
+          "x": 58,
+          "y": 35
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            62,
+            14
+          ],
+          "a": "b_rm",
+          "style": "tir"
+        },
+        {
+          "de": "b_rm",
+          "a": [
+            52,
+            70
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "b_rm"
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE-TWO AGGREGATE",
+      "texte": "Roberto Di Matteo won the aggregate semi-final three to two.",
+      "stats": [
+        {
+          "label": "Aggregate",
+          "valeur": "3–2",
+          "unite": ""
+        }
+      ],
+      "ballon": "b_rm"
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL MASTERCLASS?",
+      "texte": "Was this the greatest defensive block in Champions League history?",
+      "focus": "b_gk"
+    }
+  ],
+  "youtube": {
+    "titre": "Chelsea 2012 Low Block vs Barcelona Explained",
+    "description": "How Roberto Di Matteo organized a ten-man bunker to eliminate defending champions Barcelona 3-2 on aggregate. Discover the exact tactical spacing behind Chelsea's historic 2012 low block.",
+    "hashtags": [
+      "#ChelseaFC",
+      "#ChampionsLeague",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How ten-man Chelsea shut down prime Barcelona in 2012. Tactical masterclass or pure survival?",
+    "hashtags": [
+      "#chelseafc",
+      "#ucl",
+      "#footballtactics"
+    ]
+  },
+  "instagram": {
+    "description": "How Roberto Di Matteo engineered an impenetrable ten-man block against Barcelona in 2012. Send this to the defender who always rushes out of position.",
+    "hashtags": [
+      "#Chelsea",
+      "#UCL2012",
+      "#DefensiveTactics"
+    ]
+  }
+}

@@ -1,0 +1,2076 @@
+{
+  "accroches_testees": [
+    "Bale was pushed off the grass and still scored.",
+    "Bale ran outside the touchline to win a trophy.",
+    "Running off the pitch shouldn't give you a goal.",
+    "What happens when a player sprints off the field?",
+    "Gareth Bale took a shortcut outside the lines."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Out-of-Bounds Sprint",
+  "accroche": {
+    "petit": "OUT OF BOUNDS",
+    "grand": "BALE'S INSANE SPRINT"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#10b981"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#8b5cf6"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Bale was pushed off the grass and still scored.",
+      "type": "terrain",
+      "titre": "OUT OF BOUNDS SPRINT",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 8,
+          "y": 55,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 52,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "focus": "A11",
+      "ballon": "A11",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            6,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "In the eighty-fifth minute of the final, the score was tied one-one.",
+      "type": "terrain",
+      "titre": "COPA DEL REY FINAL",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 6,
+          "y": 48,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 48,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": "A11",
+      "stats": [
+        {
+          "label": "Time",
+          "valeur": "85'",
+          "unite": ""
+        },
+        {
+          "label": "Score",
+          "valeur": "1-1",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Ronaldo missed the match due to knee and thigh injuries.",
+      "type": "terrain",
+      "titre": "CRISTIANO INJURED",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 6,
+          "y": 48,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 48,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": "A11",
+      "etiquettes": [
+        {
+          "texte": "Out Injured",
+          "sur": "A9"
+        }
+      ]
+    },
+    {
+      "texte": "Bale picked up the ball inside his own half.",
+      "type": "terrain",
+      "titre": "OWN HALF RECEIPT",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 5,
+          "y": 52,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 10,
+          "y": 48,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": "A11",
+      "focus": "A11"
+    },
+    {
+      "texte": "He pushed it past Marc Bartra along the touchline.",
+      "type": "terrain",
+      "titre": "THE SHOVE",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 4,
+          "y": 46,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 6,
+          "y": 42,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": [
+        3,
+        28
+      ],
+      "fleches": [
+        {
+          "de": "A11",
+          "a": [
+            3,
+            28
+          ],
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "B15",
+          "a": [
+            3,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Forced entirely off the grass, Bale kept sprinting.",
+      "type": "terrain",
+      "titre": "OFF THE PITCH",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": -3,
+          "y": 32,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 4,
+          "y": 32,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": [
+        3,
+        24
+      ],
+      "zones": [
+        {
+          "x": -5,
+          "y": 20,
+          "w": 6,
+          "h": 30,
+          "couleur": "vert",
+          "label": "TRACK"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            -3,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "He ran outside the line and blew past Bartra.",
+      "type": "terrain",
+      "titre": "OUTSIDE SPEED",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": -2,
+          "y": 18,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 6,
+          "y": 22,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": [
+        3,
+        14
+      ],
+      "fleches": [
+        {
+          "de": "A11",
+          "a": [
+            3,
+            14
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "Bale cut back inside straight into the penalty area.",
+      "type": "terrain",
+      "titre": "CUTTING INSIDE",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 18,
+          "y": 10,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 16,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 24,
+          "y": 12
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": "A11",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            28,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "From six yards out, he slotted it left-footed past the keeper.",
+      "type": "terrain",
+      "titre": "THE WINNING GOAL",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 30,
+          "y": 7,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 32,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 16,
+          "y": 12,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 26,
+          "y": 9
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": [
+        34,
+        1
+      ],
+      "fleches": [
+        {
+          "de": "A11",
+          "a": [
+            34,
+            1
+          ],
+          "style": "tir"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Real Madrid won two-one for their nineteenth cup title.",
+      "type": "terrain",
+      "titre": "19TH CUP TITLE",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 2,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 30,
+          "y": 2,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 16,
+          "y": 12,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 26,
+          "y": 9
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": [
+        34,
+        1
+      ],
+      "stats": [
+        {
+          "label": "Real Madrid",
+          "valeur": "2-1",
+          "unite": "FCB"
+        }
+      ]
+    },
+    {
+      "texte": "Send this to the winger who needs extra track.",
+      "type": "terrain",
+      "titre": "SEND TO A FRIEND",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 8,
+          "y": 55,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 52,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "focus": "A11",
+      "ballon": "A11"
+    },
+    {
+      "texte": "Was this pure speed or terrible defending?",
+      "type": "terrain",
+      "titre": "SPEED OR DEFENDING?",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 8,
+          "y": 55,
+          "nom": "Bale"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 28,
+          "y": 60
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 48
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 12,
+          "y": 52,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 8,
+          "y": 35
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 45
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 42,
+          "y": 45
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 62
+        },
+        {
+          "id": "B4",
+          "equipe": "B",
+          "n": 4,
+          "x": 25,
+          "y": 58
+        }
+      ],
+      "ballon": "A11",
+      "liens": [
+        [
+          "A11",
+          "B15"
+        ]
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Gareth Bale Sprint vs Barcelona 2014",
+    "description": "How Gareth Bale ran outside the touchline to win the 2014 Copa del Rey Final for Real Madrid. A breakdown of the famous sprint past Marc Bartra.",
+    "hashtags": [
+      "#GarethBale",
+      "#RealMadrid",
+      "#ElClasico"
+    ]
+  },
+  "tiktok": {
+    "description": "Gareth Bale literally ran off the pitch to score against Barcelona in 2014! Speed or bad defense?",
+    "hashtags": [
+      "#GarethBale",
+      "#RealMadrid",
+      "#ElClasico",
+      "#FootballShorts"
+    ]
+  },
+  "instagram": {
+    "description": "Gareth Bale ran off the pitch entirely and still scored the winning goal. Send this to the winger who needs extra track!",
+    "hashtags": [
+      "#GarethBale",
+      "#RealMadrid",
+      "#CopaDelRey",
+      "#FootballTactics"
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "accroches_testees": [
+    "The goalkeeper is staring right at you, but you blink first.",
+    "You always miss when you think too much.",
+    "Your eyes give away the corner before your boot even touches the ball.",
+    "The best strikers in the world share one terrifying blank stare.",
+    "They never look at the keeper until the net ripples."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Stare",
+  "accroche": {
+    "petit": "THE KEEPER IS WAITING",
+    "grand": "YOU BLINK FIRST"
+  },
+  "plans": [
+    {
+      "texte": "The goalkeeper is staring right at you, but you blink first.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your eyes reveal the exact corner you are terrified of.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "PANIC",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Ice in the veins means zero expression before the impact.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "STRIKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to save your missed chances at the local pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.8,
+          "label": "ALONE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.85,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The clock keeps ticking toward twenty twenty seven.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TIME",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.7,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Stop looking at the keeper. Stare right through him.",
+      "type": "texte",
+      "lignes": [
+        "STOP LOOKING AT THE KEEPER.",
+        "STARE RIGHT THROUGH HIM."
+      ]
+    },
+    {
+      "texte": "Send this to the teammate who always panics one on one.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "CLUTCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Stare",
+    "description": "Master the one on one with absolute composure.",
+    "hashtags": [
+      "#striker",
+      "#football",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag that teammate who always panics in front of an empty net.",
+    "hashtags": [
+      "#striker",
+      "#football",
+      "#finishing",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "The goalkeeper is waiting. Send this to your striker friend who needs to see this.",
+    "hashtags": [
+      "#striker",
+      "#football",
+      "#soccer",
+      "#mindset"
+    ]
+  }
+}

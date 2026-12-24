@@ -1,0 +1,237 @@
+{
+  "accroches_testees": [
+    "Thanos was clearly offside during the snap.",
+    "The referee spent forty minutes checking the VAR.",
+    "Why is Thanos sweating before the final snap?",
+    "The universe is fading, but the game continues.",
+    "Thanos is offside, yet the ref keeps checking."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Avengers Doomsday VAR Review",
+  "accroche": {
+    "petit": "Thanos is snapping",
+    "grand": "But he's offside"
+  },
+  "plans": [
+    {
+      "texte": "The universe is fading, but the referee insists on VAR.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#000000",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Thanos just snapped, yet the match is paused.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "thanos",
+          "x": 0.2,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#7a2a96",
+          "short": "#000000",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The linesman flagged a clear offside on the Gauntlet.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "linesman",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Prime Ronaldo never looks up, so he avoids Medusa.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "cr7",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.7,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Big Dave just tackled a meteor in the box.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#00ff00",
+          "short": "#000000",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The referee is now reviewing a foul by Zeus.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "zeus",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#ffffff",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The VAR monitor shows he touched the grass.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "gris",
+          "maillot": "#000000",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "But the offside call remains the biggest mystery.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#000000",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Forty minutes later, the game is still frozen.",
+      "type": "pixel",
+      "decor": "stade",
+      "ecran": {
+        "grand": "40:00",
+        "petit": "VAR CHECK",
+        "legende": "Still checking"
+      }
+    },
+    {
+      "texte": "Send this to a friend who hates VAR.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#000000",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Offside or not?",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "thanos",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#7a2a96",
+          "short": "#000000",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Avengers Doomsday VAR Review",
+    "description": "Thanos gets caught by the referee in the biggest match of the century. Was he offside when he snapped?",
+    "hashtags": [
+      "#Avengers",
+      "#VAR",
+      "#FootballParody"
+    ]
+  },
+  "tiktok": {
+    "description": "Thanos vs the referee. The longest VAR check in history. Is it offside?",
+    "hashtags": [
+      "#Avengers",
+      "#Football",
+      "#VAR"
+    ]
+  },
+  "instagram": {
+    "description": "Thanos vs the referee. Tag a teammate who complains about VAR as much as this ref. Offside or not?",
+    "hashtags": [
+      "#Avengers",
+      "#Football",
+      "#VAR"
+    ]
+  }
+}

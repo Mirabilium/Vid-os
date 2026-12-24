@@ -1,0 +1,357 @@
+{
+  "id": "20261224-092811-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-24T09:28:11+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51547021388",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Clint Eastwood Stare",
+    "histoire": "Translating the ice-cold composure of Clint Eastwood into a striker facing a one-on-one with the goalkeeper.",
+    "premiere_phrase": "The goalkeeper is staring right at you, but you blink first.",
+    "recherche_wikipedia": [
+      "Clint Eastwood",
+      "Gran Torino"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "a755eb8303b4"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "The goalkeeper is staring right at you, but you blink first.",
+      "You know exactly where to shoot. That is the real problem.",
+      "Nobody is coming to save you at the local pitch tonight.",
+      "Raw talent without execution ends up sitting on the bench.",
+      "Cold composure separates a casual striker from a legend."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Clint Eastwood Stare in Football",
+    "accroche": {
+      "petit": "The goalkeeper waits.",
+      "grand": "YOU BLINK FIRST."
+    },
+    "plans": [
+      {
+        "texte": "The goalkeeper is staring right at you, but you blink first.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "frappe",
+            "vers": 0.3,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "bouge",
+            "vers": 0.7,
+            "label": "KEEPER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "You had time to choose a corner.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "doute",
+            "puis": "debout",
+            "vers": 0.4,
+            "label": "STRIKER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.4,
+            "de": 0,
+            "a": 0,
+            "texte": "2026",
+            "vers": [
+              0.7,
+              0.5
+            ]
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Instead, panic took over your mind.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "assis",
+            "vers": 0.5,
+            "label": "PANIC",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Nobody is coming to help you out.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "marche",
+            "puis": "debout",
+            "vers": 0.6,
+            "label": "SOLO",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The clock keeps ticking down.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "TIME",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0.2,
+            "a": 0.8,
+            "texte": "2027"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "But here is the absolute truth.",
+        "type": "texte",
+        "lignes": [
+          "THE ABSOLUTE TRUTH",
+          "ABOUT YOUR GAME"
+        ]
+      },
+      {
+        "texte": "You practice shooting against the wall for hours.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.3,
+            "label": "GRIND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Yet you rush when it actually matters.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "agenouille",
+            "vers": 0.5,
+            "label": "RUSH",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Ice-cold composure beats raw speed every single time.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "pousse",
+            "vers": 0.6,
+            "label": "ICE",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "assis",
+            "vers": 0.7,
+            "label": "KEEPER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Own the duel.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "bras_leves",
+            "puis": "celebre",
+            "vers": 0.5,
+            "label": "LEGEND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.5,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Who blinks first?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.3,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.7,
+            "label": "KEEPER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Clint Eastwood Stare in Football",
+      "description": "Master your composure in front of the goal. Send this to your striker teammate who always rushes.",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#motivation"
+      ]
+    },
+    "tiktok": {
+      "description": "When the goalkeeper stares right at you. Send this to the teammate who always rushes.",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#mindset"
+      ]
+    },
+    "instagram": {
+      "description": "Ice-cold composure in a one-on-one. Tag your main striker who needs to see this.",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#training"
+      ]
+    },
+    "narration": "The goalkeeper is staring right at you, but you blink first. You had time to choose a corner. Instead, panic took over your mind. Nobody is coming to help you out. The clock keeps ticking down. But here is the absolute truth. You practice shooting against the wall for hours. Yet you rush when it actually matters. Ice-cold composure beats raw speed every single time. Own the duel. Who blinks first?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop faible pour stopper le scroll sans le son, on ne comprend pas immédiatement l'enjeu du duel face au gardien. Le scénario monte en intensité mais certains plans manquent de clarté visuelle. Améliores l'impact des premières secondes avec une action plus percutante."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

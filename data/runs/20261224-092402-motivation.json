@@ -1,0 +1,308 @@
+{
+  "id": "20261224-092402-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-24T09:24:02+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "51547021388",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-24T20:00:00+01:00",
+  "concept": {
+    "titre": "The Unforgiven 90th Minute",
+    "histoire": "A striker misses an open goal in the final minute, but instead of blaming bad luck, he stays on the pitch alone to shoot one thousand more times against the empty net.",
+    "premiere_phrase": "You missed the easiest shot of your life and now the entire stadium is silent.",
+    "recherche_wikipedia": [
+      "Unforgiven",
+      "Gran Torino"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "9d976331282f"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You missed the easiest shot of your life and now the entire stadium is silent.",
+      "Ten thousand hours of practice vanished in one single missed tap-in.",
+      "Nobody is coming to unlock the training ground after midnight.",
+      "You missed the open goal and your career changed in one second.",
+      "The empty net doesn't care about your excuses or your bad luck."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Unforgiven 90th Minute",
+    "accroche": {
+      "petit": "THE STADIUM",
+      "grand": "IS SILENT."
+    },
+    "plans": [
+      {
+        "texte": "You missed the easiest shot of your life and the stadium went completely dead.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "agenouille",
+            "puis": "agenouille",
+            "vers": 0.5,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.7,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Everyone already left the pitch.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "marche",
+            "puis": "marche",
+            "vers": 0.1,
+            "label": "TEAMMATES",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Nobody is coming to save you.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "ALONE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "You drop the ball on the grass.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pousse",
+            "puis": "pousse",
+            "vers": 0.5,
+            "label": "START",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "vers": [
+              0.8,
+              0.5
+            ]
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One thousand shots against the empty net.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.5,
+            "label": "GRIND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "1000",
+          "unite": "shots",
+          "label": "remaining"
+        },
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The clock keeps turning.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "TIME",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0.2,
+            "a": 0.8,
+            "texte": "2027"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Talent without work ends on the bench.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.5,
+            "label": "BENCH",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "You know exactly what to do.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.5,
+            "label": "FOCUS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "That is the real problem.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.5,
+            "label": "TRUTH",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Keep shooting.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.5,
+            "label": "AGAIN",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Unforgiven 90th Minute",
+      "description": "When the stadium goes silent after a missed chance, the real work starts in the dark. Send this to your striker.",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#motivation"
+      ]
+    },
+    "tiktok": {
+      "description": "When you miss the open goal in the final minute. Send this to the teammate who never passes.",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#training"
+      ]
+    },
+    "instagram": {
+      "description": "The 90th-minute miss that changes everything. Send this to your hardest-working teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#grind"
+      ]
+    },
+    "narration": "You missed the easiest shot of your life and the stadium went completely dead. Everyone already left the pitch. Nobody is coming to save you. You drop the ball on the grass. One thousand shots against the empty net. The clock keeps turning. Talent without work ends on the bench. You know exactly what to do. That is the real problem. Keep shooting.",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop classique avec un joueur agenouillé face au but, le texte et l'image font un peu redondant et on est limite par le plafond de 14. En revanche, le scénario monte bien en intensité jusqu'à la chute, et chaque plan illustre directement le propos. La couleur rouge sur le dernier plan renforce bien l'impact final."
+    },
+    "note": 87,
+    "sain": true
+  },
+  "refus": "87/100 au mieux"
+}

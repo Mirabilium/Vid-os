@@ -1,0 +1,204 @@
+{
+  "accroches_testees": [
+    "The goalkeeper is staring right at you, but you blink first.",
+    "You know exactly where to shoot, and that is your only problem.",
+    "Ten yards from the goal line, your brain goes completely blank.",
+    "Clint Eastwood would score this penalty without changing his heart rate.",
+    "The hardest duel on the pitch is the one inside your head."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clint Eastwood Stare",
+  "accroche": {
+    "petit": "THE KEEPER IS WAITING",
+    "grand": "YOU BLINK FIRST."
+  },
+  "plans": [
+    {
+      "texte": "The goalkeeper is staring right at you, but you blink first.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly where to put the ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "STRIKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "That hesitation is costing you every single Sunday.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "PANIC",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Clint Eastwood never checked if anyone was watching.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "ICE COLD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The clock keeps ticking toward your next missed chance.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "2026",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0.2,
+          "a": 0.7,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save you at the local pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "puis": "debout",
+          "vers": 0.6,
+          "label": "SOLO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "It only comes back because you fired it.",
+      "type": "texte",
+      "lignes": [
+        "IT ONLY COMES BACK…",
+        "BECAUSE YOU FIRED IT."
+      ]
+    },
+    {
+      "texte": "Next time, stare back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "FINISH IT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clint Eastwood Stare",
+    "description": "Stop overthinking your one-on-ones. Send this to your striker who always hesitates.",
+    "hashtags": [
+      "#striker",
+      "#football",
+      "#motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "The goalkeeper is waiting. Send this to your teammate who misses every penalty under pressure.",
+    "hashtags": [
+      "#striker",
+      "#football",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Ice-cold composure in front of the goal. Tag the friend who needs to see this before the weekend match.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#motivation"
+    ]
+  }
+}

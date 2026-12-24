@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "You missed the easiest shot of your life and now the entire stadium is silent.",
+    "Nobody is coming to save you after the final whistle blows.",
+    "Ten thousand hours of practice vanished in one single missed tap-in.",
+    "You know exactly why you missed that open goal.",
+    "The empty net is waiting and your excuses ran out."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Unforgiven 90th Minute",
+  "accroche": {
+    "petit": "THE STADIUM IS SILENT",
+    "grand": "YOU MISSED THE OPEN GOAL"
+  },
+  "plans": [
+    {
+      "texte": "You missed the easiest shot of your life and now the entire stadium is silent.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to unlock the training ground for you tonight.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "ALONE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "porte",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what went wrong. That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "THE TRUTH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without repetition ends up on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.2,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The psychologists call it the threshold of absolute obsession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "FOCUS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.75,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "So you stay on the pitch until the lights go out.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "STRIKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0.4,
+          "a": 0.8,
+          "texte": "1000"
+        },
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One thousand more shots against the empty net.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "bras_leves",
+          "vers": 0.4,
+          "label": "RELOAD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Will you run back or run away?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "YOUR CALL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Unforgiven 90th Minute",
+    "description": "When you miss the open goal in the final minute, excuses stop and the real work begins. Send this to your striker.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#motivation",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody is coming to save you after the final whistle blows. Send this to the teammate who needs to stay after practice.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#motivation",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "One missed shot changes everything, unless you stay to take one thousand more. Send this to your teammate who never stops shooting.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#motivation",
+      "#grind"
+    ]
+  }
+}

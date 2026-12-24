@@ -1,0 +1,388 @@
+{
+  "accroches_testees": [
+    "If you press Ryan Gravenberch, Liverpool scores in seconds.",
+    "Pressing Arne Slot's Liverpool double pivot is a lethal trap.",
+    "One step forward against Liverpool ruins your whole defense.",
+    "Why no team can press Arne Slot's build-up structure.",
+    "Stepping out on Ryan Gravenberch creates a four-on-three break."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Pressing Arne Slot's Liverpool is a Trap",
+  "accroche": {
+    "petit": "SLOT'S PRESS TRAP",
+    "grand": "DON'T STEP UP"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#c8102e"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "SLOT'S BUILD-UP TRAP",
+      "pions": [
+        {
+          "id": "gk_a",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 96
+        },
+        {
+          "id": "vvd",
+          "equipe": "A",
+          "nom": "Virgil van Dijk",
+          "n": 4,
+          "x": 24,
+          "y": 82
+        },
+        {
+          "id": "cb_a",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 82
+        },
+        {
+          "id": "rg",
+          "equipe": "A",
+          "nom": "Ryan Gravenberch",
+          "n": 38,
+          "x": 34,
+          "y": 72
+        },
+        {
+          "id": "mac",
+          "equipe": "A",
+          "nom": "Alexis Mac Allister",
+          "n": 10,
+          "x": 26,
+          "y": 55
+        },
+        {
+          "id": "cj",
+          "equipe": "A",
+          "nom": "Curtis Jones",
+          "n": 17,
+          "x": 42,
+          "y": 50
+        },
+        {
+          "id": "lb_a",
+          "equipe": "A",
+          "n": 26,
+          "x": 8,
+          "y": 70
+        },
+        {
+          "id": "rb_a",
+          "equipe": "A",
+          "n": 66,
+          "x": 60,
+          "y": 70
+        },
+        {
+          "id": "lw_a",
+          "equipe": "A",
+          "n": 7,
+          "x": 12,
+          "y": 30
+        },
+        {
+          "id": "st_a",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "salah",
+          "equipe": "A",
+          "nom": "Mohamed Salah",
+          "n": 11,
+          "x": 56,
+          "y": 28
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "lb_b",
+          "equipe": "B",
+          "n": 3,
+          "x": 10,
+          "y": 22
+        },
+        {
+          "id": "cb1_b",
+          "equipe": "B",
+          "n": 4,
+          "x": 26,
+          "y": 20
+        },
+        {
+          "id": "cb2_b",
+          "equipe": "B",
+          "n": 5,
+          "x": 42,
+          "y": 20
+        },
+        {
+          "id": "rb_b",
+          "equipe": "B",
+          "n": 2,
+          "x": 58,
+          "y": 22
+        },
+        {
+          "id": "cm1_b",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 48
+        },
+        {
+          "id": "cm2_b",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "lw_b",
+          "equipe": "B",
+          "n": 11,
+          "x": 12,
+          "y": 70
+        },
+        {
+          "id": "st_b",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 68
+        },
+        {
+          "id": "rw_b",
+          "equipe": "B",
+          "n": 7,
+          "x": 56,
+          "y": 70
+        }
+      ],
+      "ballon": "rg",
+      "texte": "If you press Ryan Gravenberch, Liverpool scores in seconds."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL DEFENDERS SPLIT",
+      "mouvements": [
+        {
+          "id": "vvd",
+          "a": [
+            14,
+            84
+          ]
+        },
+        {
+          "id": "cb_a",
+          "a": [
+            54,
+            84
+          ]
+        }
+      ],
+      "ballon": "rg",
+      "texte": "Under Arne Slot, Virgil van Dijk and his partner split wide."
+    },
+    {
+      "type": "terrain",
+      "titre": "TEMPORARY THREE-MAN BACKLINE",
+      "mouvements": [
+        {
+          "id": "rg",
+          "a": [
+            34,
+            85
+          ]
+        }
+      ],
+      "ballon": "rg",
+      "texte": "Ryan Gravenberch drops between them to form a three-man backline."
+    },
+    {
+      "type": "terrain",
+      "titre": "BAITING THE MIDFIELDER",
+      "mouvements": [
+        {
+          "id": "cm1_b",
+          "a": [
+            32,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            32,
+            48
+          ],
+          "a": [
+            32,
+            70
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": "rg",
+      "texte": "This deep positioning baits the opponent's central midfielder to jump high."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL SPACE OPENS",
+      "zones": [
+        {
+          "x": 22,
+          "y": 48,
+          "w": 24,
+          "h": 20,
+          "couleur": "vert",
+          "label": "FREE SPACE"
+        }
+      ],
+      "ballon": "rg",
+      "texte": "The moment he steps out, a massive central corridor opens."
+    },
+    {
+      "type": "terrain",
+      "titre": "VERTICAL LINE-BREAKER",
+      "fleches": [
+        {
+          "de": "rg",
+          "a": "mac",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mac",
+      "texte": "Gravenberch fires a sharp vertical pass straight through that gap."
+    },
+    {
+      "type": "terrain",
+      "titre": "RECEIVING BETWEEN LINES",
+      "focus": "mac",
+      "mouvements": [
+        {
+          "id": "mac",
+          "a": [
+            28,
+            44
+          ]
+        }
+      ],
+      "ballon": "mac",
+      "texte": "Alexis Mac Allister receives completely free between the opponent's lines."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING THE BACKLINE",
+      "mouvements": [
+        {
+          "id": "mac",
+          "a": [
+            30,
+            36
+          ]
+        },
+        {
+          "id": "cj",
+          "a": [
+            44,
+            32
+          ]
+        },
+        {
+          "id": "salah",
+          "a": [
+            54,
+            25
+          ]
+        }
+      ],
+      "ballon": "mac",
+      "texte": "He turns forward instantly with Curtis Jones and Mohamed Salah advancing."
+    },
+    {
+      "type": "terrain",
+      "titre": "4 v 3 OVERLOAD",
+      "zones": [
+        {
+          "x": 16,
+          "y": 18,
+          "w": 44,
+          "h": 24,
+          "couleur": "vert",
+          "label": "4 v 3 BREAK"
+        }
+      ],
+      "ballon": "mac",
+      "texte": "Liverpool now explodes into a lethal four-on-three numerical overload."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE DILEMMA",
+      "mouvements": [
+        {
+          "id": "mac",
+          "a": [
+            34,
+            28
+          ]
+        }
+      ],
+      "ballon": "mac",
+      "texte": "If you stay deep, they build up; if you press, you get destroyed."
+    },
+    {
+      "type": "terrain",
+      "titre": "STEP UP OR DROP OFF?",
+      "ballon": "rg",
+      "texte": "Would you step up or drop off?"
+    }
+  ],
+  "youtube": {
+    "titre": "Arne Slot Liverpool Trap: Why Pressing Gravenberch Fails",
+    "description": "How Arne Slot uses Ryan Gravenberch and Alexis Mac Allister in build-up to bait mid-block midfielders and trigger vertical 4v3 breaks. Full tactical breakdown of Liverpool's double pivot scheme.",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#ArneSlot",
+      "#TacticalAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Why pressing Arne Slot's Liverpool double pivot is a complete trap. Send this to a coach!",
+    "hashtags": [
+      "#Liverpool",
+      "#ArneSlot",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "How Ryan Gravenberch and Alexis Mac Allister bait opposition midfielders under Arne Slot. Send this to a friend who always steps out of position!",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#ArneSlot",
+      "#TacticalBreakdown"
+    ]
+  }
+}

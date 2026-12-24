@@ -1,0 +1,291 @@
+{
+  "accroches_testees": [
+    "If you step up on Ryan Gravenberch, Liverpool scores in six seconds.",
+    "Why does every opponent fall into Arne Slot's exact pressing trap?",
+    "When Ryan Gravenberch drops deep, your entire midfield structure breaks.",
+    "How does Liverpool exploit the exact moment you try to press them?",
+    "Arne Slot engineered the most punishing pressing trap in the Premier League."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Pressing Arne Slot's Liverpool is a Trap",
+  "accroche": {
+    "petit": "If you step up",
+    "grand": "Liverpool scores instantly"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#c8102e"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#6500b0"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRAP",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 80,
+          "nom": "Virgil van Dijk"
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 68,
+          "nom": "Ryan Gravenberch"
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 50,
+          "nom": "Alexis Mac Allister"
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 17,
+          "x": 52,
+          "y": 50,
+          "nom": "Curtis Jones"
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "n": 11,
+          "x": 58,
+          "y": 30,
+          "nom": "Mohamed Salah"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "bcm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 42
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            34,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            14,
+            75
+          ],
+          "style": "passe"
+        },
+        {
+          "de": "cb2",
+          "a": [
+            54,
+            75
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 75,
+          "w": 28,
+          "h": 15,
+          "couleur": "vert",
+          "label": "BUILD-UP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "dropping deep",
+          "sur": "dm"
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "bcm",
+          "a": [
+            34,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "bcm",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 40,
+          "w": 16,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "THE BAIT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "jumping out",
+          "sur": "bcm"
+        }
+      ],
+      "ballon": "dm"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            34,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "dm",
+          "a": "cm1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 24,
+          "y": 38,
+          "w": 20,
+          "h": 15,
+          "couleur": "vert",
+          "label": "FREE SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "completely free",
+          "sur": "cm1"
+        }
+      ],
+      "ballon": "cm1"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            34,
+            25
+          ]
+        },
+        {
+          "id": "rw",
+          "a": [
+            48,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "rw",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 15,
+          "w": 28,
+          "h": 20,
+          "couleur": "vert",
+          "label": "4V3 BREAK"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "unhindered turn",
+          "sur": "cm1"
+        }
+      ],
+      "ballon": "rw"
+    }
+  ],
+  "youtube": {
+    "titre": "Why Pressing Arne Slot's Liverpool is a Trap",
+    "description": "Discover the exact tactical mechanism behind Liverpool's deadly build-up trap under Arne Slot.",
+    "hashtags": [
+      "#Liverpool",
+      "#ArneSlot",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "How Ryan Gravenberch and Alexis Mac Allister break every press.",
+    "hashtags": [
+      "#Liverpool",
+      "#Gravenberch",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "The exact pressing trap that caught every opponent off guard. Send this to a friend who always presses too high.",
+    "hashtags": [
+      "#Liverpool",
+      "#Slot",
+      "#MacAllister",
+      "#Football"
+    ]
+  }
+}

@@ -1,0 +1,1101 @@
+{
+  "accroches_testees": [
+    "Look at the paint right now: nobody is standing in it.",
+    "Mark Daigneault cleared the paint to break modern NBA defense.",
+    "How do you guard five shooters when nobody protects the rim?",
+    "Shai Gilgeous-Alexander attacks an empty floor every single possession.",
+    "The Thunder started twenty-four and one using this five-out trap."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 5-Out Nightmare: Daigneault's Drive-and-Kick Trap",
+  "accroche": {
+    "petit": "NO BIG MAN",
+    "grand": "EMPTY PAINT TRAP"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Thunder",
+      "couleur": "#ef6c00"
+    },
+    "B": {
+      "nom": "Defense",
+      "couleur": "#5e35b1"
+    }
+  },
+  "plans": [
+    {
+      "titre": "5-OUT SPACING",
+      "texte": "Look at the paint right now: nobody is standing in it.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 30
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 27
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 44,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            22
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            25,
+            19
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": [
+            25,
+            22
+          ],
+          "style": "dribble"
+        }
+      ],
+      "zones": [
+        {
+          "x": 17,
+          "y": 0,
+          "w": 16,
+          "h": 19,
+          "couleur": "vert",
+          "label": "EMPTY PAINT"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    },
+    {
+      "texte": "Oklahoma City clears both blocks completely before Shai Gilgeous-Alexander drives downhill.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 22
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 19
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 44,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            13
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            25,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": [
+            25,
+            13
+          ],
+          "style": "dribble"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    },
+    {
+      "texte": "The opposing rim protector faces a brutal choice.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 44,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d5",
+          "a": [
+            28,
+            9
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d5",
+          "a": [
+            28,
+            9
+          ],
+          "style": "course"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Help Rim?",
+          "sur": "d5"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "d5"
+    },
+    {
+      "texte": "Help on the drive, or leave a forty-percent shooter open.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 28,
+          "y": 9
+        }
+      ],
+      "mouvements": [],
+      "zones": [
+        {
+          "x": 42,
+          "y": 2,
+          "w": 8,
+          "h": 10,
+          "couleur": "vert",
+          "label": "WIDE OPEN"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a5"
+    },
+    {
+      "texte": "When the center steps up, Shai kicks it to the open corner.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 28,
+          "y": 9
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d5",
+          "a": [
+            38,
+            7
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": "a5",
+          "style": "passe"
+        }
+      ],
+      "ballon": "a5",
+      "focus": "a5"
+    },
+    {
+      "texte": "The defense tries closing out late, triggering an extra swing pass.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 16
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 38,
+          "y": 7
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "a5",
+          "a": "a3",
+          "style": "passe"
+        }
+      ],
+      "ballon": "a3",
+      "focus": "a3"
+    },
+    {
+      "texte": "Ajay Mitchell catches in rhythm and drains the open jumper.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 39,
+          "y": 16
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 6,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 38,
+          "y": 7
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "a3",
+          "a": [
+            25,
+            5.25
+          ],
+          "style": "tir"
+        }
+      ],
+      "effet": "impact",
+      "ballon": [
+        25,
+        5.25
+      ],
+      "focus": "a3"
+    },
+    {
+      "texte": "Even with Jalen Williams missing forty-nine games, this spacing wrecked defenses.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 26
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 5,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [],
+      "stats": [
+        {
+          "label": "REGULAR SEASON",
+          "valeur": "64-18",
+          "unite": ""
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a2"
+    },
+    {
+      "texte": "Daigneault's scheme carried Oklahoma City to a sixty-four win season.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 26
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 5,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 45,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": [
+            25,
+            20
+          ],
+          "style": "dribble"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    },
+    {
+      "texte": "Protect the rim, or surrender the corner three?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 5,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 30,
+          "y": 10
+        }
+      ],
+      "mouvements": [],
+      "liens": [
+        [
+          "a1",
+          "d5"
+        ]
+      ],
+      "ballon": "a1",
+      "focus": "d5"
+    },
+    {
+      "texte": "Which choice would your coach make?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Shooter",
+          "x": 3,
+          "y": 7
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Corner Big",
+          "x": 47,
+          "y": 7
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "nom": "Guard",
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "nom": "Wing Def",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "nom": "Wing Def 2",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "nom": "Corner Def",
+          "x": 5,
+          "y": 8
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "nom": "Center",
+          "x": 30,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": [
+            25,
+            12
+          ],
+          "style": "dribble"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    }
+  ],
+  "youtube": {
+    "titre": "OKC 5-Out Offense: Daigneault's Unstoppable Trap",
+    "description": "An analytical breakdown of Mark Daigneault's 5-out offense with Shai Gilgeous-Alexander and the Oklahoma City Thunder. Learn how emptying the paint forces opposing centers into impossible defensive decisions.",
+    "hashtags": [
+      "#OKCThunder",
+      "#ShaiGilgeousAlexander",
+      "#NBABasketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Mark Daigneault's 5-Out offense creates an impossible choice for NBA centers. Drop or contest?",
+    "hashtags": [
+      "#OKCThunder",
+      "#SGA",
+      "#BasketballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "How do you stop Shai Gilgeous-Alexander when the paint is completely empty? Send this to your teammate who refuses to stretch the floor.",
+    "hashtags": [
+      "#ThunderUp",
+      "#ShaiGilgeousAlexander",
+      "#NBAAnalysis"
+    ]
+  }
+}

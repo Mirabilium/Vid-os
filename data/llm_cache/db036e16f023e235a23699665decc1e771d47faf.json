@@ -1,0 +1,980 @@
+{
+  "accroches_testees": [
+    "You are defending your own penalty box against Lionel Messi with ten men for an entire half.",
+    "Can ten men survive a whole half defending against Lionel Messi?",
+    "Stopping Messi at Camp Nou with ten men sounds impossible.",
+    "Defending your penalty box against Barcelona with ten men takes madness.",
+    "How do you park an unbreakable redoubt at Camp Nou with ten men?"
+  ],
+  "type_accroche": "defi",
+  "titre": "The 2012 Chelsea Low Block",
+  "accroche": {
+    "petit": "DEFENDING WITH TEN MEN",
+    "grand": "AGAINST LIONEL MESSI"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Chelsea",
+      "couleur": "#1d3f8f"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "texte": "You are defending your own penalty box against Lionel Messi with ten men for an entire half.",
+      "titre": "THE REDOUBT",
+      "ballon": [
+        34,
+        15
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Čech",
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "nom": "Cole",
+          "x": 18,
+          "y": 80
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "nom": "Cahill",
+          "x": 28,
+          "y": 82
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "nom": "Terry",
+          "x": 40,
+          "y": 82
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Ivanović",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "nom": "Mikel",
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "nom": "Meireles",
+          "x": 24,
+          "y": 68
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "nom": "Lampard",
+          "x": 44,
+          "y": 68
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Ramires",
+          "x": 56,
+          "y": 65
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Mata",
+          "x": 12,
+          "y": 65
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Drogba",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "bgk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 25
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 3,
+          "x": 48,
+          "y": 25
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 10,
+          "nom": "Messi",
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            28,
+            90
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            40,
+            90
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            28,
+            90
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "The defensive unit collapses deep into its own defensive third, sitting directly on the line to completely squeeze vertical space.",
+      "titre": "THE COLLAPSE",
+      "ballon": [
+        34,
+        32
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 28,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 78
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 24,
+          "y": 78
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 44,
+          "y": 78
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 56,
+          "y": 78
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 12,
+          "y": 78
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 35
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "dm",
+          "a": [
+            34,
+            82
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 80,
+          "w": 48,
+          "h": 15,
+          "couleur": "vert",
+          "label": "COMPRESSED"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Wide midfielders squeeze inside toward central screening midfielders, forming an ultra narrow secondary line.",
+      "titre": "NARROW BLOCK",
+      "ballon": [
+        34,
+        32
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 28,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 78
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 26,
+          "y": 78
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 78
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 48,
+          "y": 78
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 78
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rm",
+          "a": [
+            48,
+            78
+          ]
+        },
+        {
+          "id": "lm",
+          "a": [
+            20,
+            78
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "lm",
+          "cm1",
+          "cm2"
+        ],
+        [
+          "cm1",
+          "cm2",
+          "rm"
+        ]
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "When the ball goes wide, the fullback holds station while the tracking midfielder doubles the ball carrier.",
+      "titre": "DOUBLE UP",
+      "ballon": [
+        58,
+        45
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 28,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 38,
+          "y": 78
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 30,
+          "y": 78
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 44,
+          "y": 78
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 52,
+          "y": 78
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 78
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "bign",
+          "equipe": "B",
+          "n": 7,
+          "x": 58,
+          "y": 45
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rm",
+          "a": [
+            52,
+            72
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rm",
+          "a": "rb",
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "The remaining ten men adjust into a rigid bunker, refusing to step out and forcing opponents to circulate possession harmlessly.",
+      "titre": "RIGID BUNKER",
+      "ballon": [
+        62,
+        35
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 28,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 35,
+          "y": 80
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 28,
+          "y": 80
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 80
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            28,
+            90
+          ]
+        }
+      ],
+      "focus": "cb1"
+    },
+    {
+      "type": "terrain",
+      "texte": "The lone center forward retreats all the way into his own half to operate as an auxiliary midfield destroyer.",
+      "titre": "DEEP FORWARD",
+      "ballon": [
+        34,
+        40
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 28,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 80
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 26,
+          "y": 80
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 80
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Drogba",
+          "x": 34,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cf",
+          "a": [
+            34,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cf",
+          "a": [
+            34,
+            65
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Central defenders and the goalkeeper continuously command the six yard box against aerial deliveries.",
+      "titre": "BOX CONTROL",
+      "ballon": [
+        34,
+        88
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Čech",
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "nom": "Cahill",
+          "x": 30,
+          "y": 90
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "nom": "Terry",
+          "x": 38,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 80
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 26,
+          "y": 80
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 80
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Drogba",
+          "x": 34,
+          "y": 65
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "gk",
+          "a": [
+            34,
+            94
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 24,
+          "y": 85,
+          "w": 20,
+          "h": 14,
+          "couleur": "vert",
+          "label": "SIX YARD BOX"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Upon regaining the ball, the back line avoids build up combinations and immediately sends long clearances into vacated space.",
+      "titre": "LONG CLEARANCE",
+      "ballon": [
+        30,
+        85
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 24,
+          "x": 30,
+          "y": 85
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 26,
+          "x": 38,
+          "y": 90
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 18,
+          "y": 90
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 50,
+          "y": 90
+        },
+        {
+          "id": "dm",
+          "equipe": "A",
+          "n": 12,
+          "x": 34,
+          "y": 80
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 16,
+          "x": 26,
+          "y": 80
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 80
+        },
+        {
+          "id": "rm",
+          "equipe": "A",
+          "n": 7,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "lm",
+          "equipe": "A",
+          "n": 10,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            30,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            34,
+            20
+          ],
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "type": "liste",
+      "texte": "Send this to the friend who still thinks parking the bus takes no coaching.",
+      "items": [
+        "Collapse deep into defensive third.",
+        "Narrow secondary midfield line.",
+        "Clear long into vacated space."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 2012 Chelsea Low Block",
+    "description": "How Roberto Di Matteo parked an unbreakable redoubt at Camp Nou with ten men.",
+    "hashtags": [
+      "#Chelsea",
+      "#Tactics",
+      "#ChampionsLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "How Chelsea defended with ten men against Messi at Camp Nou in 2012.",
+    "hashtags": [
+      "#Chelsea",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "How Chelsea defended with ten men against Messi at Camp Nou. Send this to a teammate who loves masterclass defending.",
+    "hashtags": [
+      "#Chelsea",
+      "#Tactics",
+      "#ChampionsLeague"
+    ]
+  }
+}

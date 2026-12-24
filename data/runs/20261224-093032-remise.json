@@ -1,0 +1,295 @@
+{
+  "id": "20261224-093032-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-24T09:30:32+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "51547021388",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The 'Next Rep' mindset vs The 'Good Enough' trap",
+    "histoire": "A player finishing a session does five more sprints, while his peer walks to the car after the team drill ends.",
+    "premiere_phrase": "The difference between you and them isn't talent; it’s what you do when the coach stops watching.",
+    "recherche_wikipedia": [
+      "High-performance sports",
+      "Motivation"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "1d2323f7ca15"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You stop practicing when the coach walks away.",
+      "Five extra sprints decide who starts next week.",
+      "Talent gets you noticed, but the next rep keeps you there.",
+      "Why do some players improve while others stay the same?",
+      "The workout ends when everyone else goes home."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Next Rep Mindset vs The Good Enough Trap",
+    "accroche": {
+      "petit": "THE REAL WORK",
+      "grand": "STARTS WHEN COACH LEAVES"
+    },
+    "plans": [
+      {
+        "texte": "The difference between you and them isn't talent.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "marche",
+            "vers": 0.27,
+            "label": "GOOD ENOUGH",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "court",
+            "vers": 0.72,
+            "label": "NEXT REP",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "It is what you do when nobody watches.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "vers": 0.27,
+            "label": "WALKING AWAY",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "court",
+            "vers": 0.72,
+            "label": "EXTRA SPRINTS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 0.5,
+            "gris": false
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "One player walks to the car right away.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "marche",
+            "vers": 0.8,
+            "label": "DONE FOR THE DAY",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "porte",
+            "x": 0.85,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The other stays for five more sprints.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "court",
+            "vers": 0.7,
+            "label": "FIVE MORE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.7,
+            "vers": [
+              0.85,
+              0.5
+            ]
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Comfort feels good in the short term.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "canape",
+            "vers": 0.5,
+            "label": "COMFORT",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Stagnation creeps in silently.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "vers": 0.5,
+            "label": "NO CHANGE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "While progress stacks brick by brick.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "pose_brique",
+            "vers": 0.4,
+            "label": "BUILDING",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.52,
+            "de": 0,
+            "a": 0.8,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Saturday proves who stayed after practice.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "vers": 0.27,
+            "label": "BENCH",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "celebre",
+            "vers": 0.72,
+            "label": "STARTER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Which side are you on?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "vers": 0.5,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Next Rep Mindset",
+      "description": "The difference between staying average and leveling up comes down to one daily choice. Send this to a teammate who needs to see it.",
+      "hashtags": [
+        "#mindset",
+        "#training",
+        "#basketball",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "Which side are you choosing today? Tag your teammate.",
+      "hashtags": [
+        "#mindset",
+        "#training",
+        "#athlete",
+        "#workrate"
+      ]
+    },
+    "instagram": {
+      "description": "The trap is feeling comfortable. Send this to the hardest worker you know.",
+      "hashtags": [
+        "#mindset",
+        "#gameday",
+        "#athlete",
+        "#hustle"
+      ]
+    },
+    "narration": "The difference between you and them isn't talent. It is what you do when nobody watches. One player walks to the car right away. The other stays for five more sprints. Comfort feels good in the short term. Stagnation creeps in silently. While progress stacks brick by brick. Saturday proves who stayed after practice. Which side are you on?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre immédiatement l'opposition entre deux profils ('GOOD ENOUGH' vs 'NEXT REP'), ce qui capte l'œil sans le son, mais le texte répète un peu trop directement la voix off. Le scénario est bien rythmé et monte en puissance jusqu'à la chute, chaque plan illustrant parfaitement le propos sur l'éthique de travail."
+    },
+    "note": 88,
+    "sain": true
+  },
+  "refus": "88/100 au mieux"
+}

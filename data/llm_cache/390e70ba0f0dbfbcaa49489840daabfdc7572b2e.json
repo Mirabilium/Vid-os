@@ -1,0 +1,217 @@
+{
+  "accroches_testees": [
+    "When the tactical setup finally collapses, the only thing left on the pitch is pure instinct.",
+    "What happens when the greatest playmaker misses every single pass?",
+    "Two tactical masterminds face off in a match where every substitution ends an era.",
+    "Why did the ultimate striker suddenly refuse to shoot?",
+    "Every single shot he took went straight into the top corner."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Secret Stage of Doomsday",
+  "accroche": {
+    "petit": "When the setup",
+    "grand": "collapses completely"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "When the tactical setup finally collapses, pure instinct takes over."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Two rivals enter the final knockout stage."
+    },
+    {
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "10M",
+        "petit": "views",
+        "legende": "tactical masterclass"
+      },
+      "texte": "Every substitution feels like the end of an era."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "But here is the catch."
+    },
+    {
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "One mistake rewrites the entire match."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Who subs off?"
+    }
+  ],
+  "youtube": {
+    "titre": "The Secret Stage of Doomsday",
+    "description": "When tactical setups collapse, only pure instinct remains on the pitch. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#tactics",
+      "#football",
+      "#gaming"
+    ]
+  },
+  "tiktok": {
+    "description": "When tactical setups collapse completely. Send this to your teammate who refuses to defend.",
+    "hashtags": [
+      "#tactics",
+      "#football",
+      "#gaming"
+    ]
+  },
+  "instagram": {
+    "description": "When tactical setups collapse completely. Send this to your teammate who refuses to defend.",
+    "hashtags": [
+      "#tactics",
+      "#football",
+      "#gaming"
+    ]
+  }
+}

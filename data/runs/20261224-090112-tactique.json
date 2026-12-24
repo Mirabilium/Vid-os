@@ -1,0 +1,659 @@
+{
+  "id": "20261224-090112-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-24T09:01:12+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51547021388",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-24T20:00:00+01:00",
+  "concept": {
+    "titre": "The 2012 Chelsea Low Block",
+    "histoire": "How Roberto Di Matteo's ten men parked an unbreakable redoubt against Barcelona at Camp Nou in two thousand twelve without conceding space.",
+    "premiere_phrase": "You are defending your own penalty box against Lionel Messi with ten men for an entire half.",
+    "recherche_wikipedia": [
+      "2012 UEFA Champions League Final",
+      "Chelsea F.C. in European football",
+      "Roberto Di Matteo"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "ab5464148a1b"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "Chelsea knocked out defending champions Barcelona 3–2 on aggregate in the semi-finals to reach the 2012 Champions League final. [A1]",
+      "Chelsea captain John Terry was sent off in the semi-final, triggering an automatic suspension for the final. [A1]",
+      "Roberto Di Matteo managed Chelsea during their 2012 European campaign. [A1]",
+      "Chelsea players Branislav Ivanović, Raul Meireles, and Ramires picked up bookings in the semi-finals that ruled them out of the final. [A1]",
+      "Chelsea reached the 2012 final by eliminating Napoli, Benfica, and defending champions Barcelona during the knockout stage. [A1]",
+      "Chelsea won their first Champions League title in 2012, becoming the first London club to lift the trophy. [A1]",
+      "Chelsea's defensive resilience carried into the final against Bayern Munich, where they survived facing twenty corners and thirty-five shots. [A1]"
+    ],
+    "mecanisme": [
+      "The defensive unit collapses deep into its own defensive third, sitting directly on the eighteen-yard line to completely squeeze the vertical pocket between the back line and the midfield.",
+      "The wide midfielders squeeze inside toward the two central screening midfielders, forming an ultra-narrow secondary line of four to choke off interior passing routes through the half-spaces.",
+      "When the opposing side works the ball out wide, the fullback holds station at the edge of the penalty box while the tracking wide midfielder doubles the ball carrier, taking away cutback passing lanes.",
+      "Following the dismissal of the central defender, the remaining ten men adjust into a rigid defensive bunker, refusing to step out and forcing the opponent into circulating possession harmlessly outside the block.",
+      "The lone center forward retreats all the way into his own defensive half to operate as an auxiliary midfield destroyer, disrupting the opponent's deep playmaker and contesting second balls.",
+      "The central defenders and the goalkeeper continuously command the six-yard box against aerial deliveries, clearing direct crosses toward the wide touchlines to reset the defensive structure.",
+      "Upon regaining the ball, the back line avoids build-up combinations and immediately sends long, diagonal clearances into the vacated space behind the opponent's aggressively high defensive line."
+    ],
+    "composition": [
+      {
+        "nom": "Petr Čech",
+        "poste": "Goalkeeper",
+        "numero": 1
+      },
+      {
+        "nom": "Branislav Ivanović",
+        "poste": "Right Back",
+        "numero": 2
+      },
+      {
+        "nom": "Gary Cahill",
+        "poste": "Center Back",
+        "numero": 24
+      },
+      {
+        "nom": "John Terry",
+        "poste": "Center Back",
+        "numero": 26
+      },
+      {
+        "nom": "Ashley Cole",
+        "poste": "Left Back",
+        "numero": 3
+      },
+      {
+        "nom": "John Obi Mikel",
+        "poste": "Defensive Midfield",
+        "numero": 12
+      },
+      {
+        "nom": "Raul Meireles",
+        "poste": "Central Midfield",
+        "numero": 16
+      },
+      {
+        "nom": "Frank Lampard",
+        "poste": "Central Midfield",
+        "numero": 8
+      },
+      {
+        "nom": "Ramires",
+        "poste": "Right Midfield",
+        "numero": 7
+      },
+      {
+        "nom": "Juan Mata",
+        "poste": "Left Midfield",
+        "numero": 10
+      },
+      {
+        "nom": "Didier Drogba",
+        "poste": "Center Forward",
+        "numero": 11
+      }
+    ],
+    "nuances": "The provided encyclopedia articles confirm the match outcome, the 3–2 aggregate scoreline against Barcelona, Di Matteo's tenure, and John Terry's dismissal, but they focus primarily on the subsequent final against Bayern Munich. The tactical specifics of the Camp Nou low block (such as Drogba playing as a quasi-left back or the exact positioning of the midfield shield) are established historical football realities rather than details recorded in these particular text excerpts.",
+    "sources": [
+      {
+        "titre": "2012 UEFA Champions League final",
+        "url": "https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final"
+      },
+      {
+        "titre": "Finale de la Ligue des champions de l'UEFA 2011-2012",
+        "url": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l%27UEFA_2011-2012"
+      },
+      {
+        "titre": "Chelsea F.C. in international football",
+        "url": "https://en.wikipedia.org/wiki/Chelsea_F.C._in_international_football"
+      },
+      {
+        "titre": "Chelsea Football Club",
+        "url": "https://fr.wikipedia.org/wiki/Chelsea_Football_Club"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "You are defending your box against Messi with ten men.",
+      "Ten men against prime Barcelona at Camp Nou.",
+      "How do ten men stop thirty-five shots?",
+      "Parking the bus against Barcelona was an exact science.",
+      "Why nobody could break Di Matteo's ten-man bunker."
+    ],
+    "type_accroche": "defi",
+    "titre": "The 2012 Chelsea Low Block",
+    "accroche": {
+      "petit": "TEN MEN",
+      "grand": "CAMP NOU BUNKER"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Barcelona",
+        "couleur": "#a50044"
+      },
+      "B": {
+        "nom": "Chelsea",
+        "couleur": "#034694"
+      }
+    },
+    "plans": [
+      {
+        "texte": "You are defending your own penalty box against Lionel Messi with ten men.",
+        "type": "terrain",
+        "titre": "THE TEN MAN REDOUBT",
+        "pions": [
+          {
+            "id": "b_gk",
+            "nom": "Čech",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "b_rb",
+            "nom": "Ivanović",
+            "equipe": "B",
+            "n": 2,
+            "x": 54.0,
+            "y": 14.0
+          },
+          {
+            "id": "b_cb1",
+            "nom": "Cahill",
+            "equipe": "B",
+            "n": 24,
+            "x": 42.0,
+            "y": 12.0
+          },
+          {
+            "id": "b_lb",
+            "nom": "Cole",
+            "equipe": "B",
+            "n": 3,
+            "x": 14.0,
+            "y": 14.0
+          },
+          {
+            "id": "b_rm",
+            "nom": "Ramires",
+            "equipe": "B",
+            "n": 7,
+            "x": 48.0,
+            "y": 20.0
+          },
+          {
+            "id": "b_dm",
+            "nom": "Mikel",
+            "equipe": "B",
+            "n": 12,
+            "x": 38.0,
+            "y": 19.0
+          },
+          {
+            "id": "b_cm1",
+            "nom": "Lampard",
+            "equipe": "B",
+            "n": 8,
+            "x": 30.0,
+            "y": 19.0
+          },
+          {
+            "id": "b_cm2",
+            "nom": "Meireles",
+            "equipe": "B",
+            "n": 16,
+            "x": 22.0,
+            "y": 20.0
+          },
+          {
+            "id": "b_lm",
+            "nom": "Mata",
+            "equipe": "B",
+            "n": 10,
+            "x": 16.0,
+            "y": 24.0
+          },
+          {
+            "id": "b_cf",
+            "nom": "Drogba",
+            "equipe": "B",
+            "n": 11,
+            "x": 34.0,
+            "y": 27.0
+          },
+          {
+            "id": "a_gk",
+            "nom": "Valdés",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 92.0
+          },
+          {
+            "id": "a_cb1",
+            "nom": "Piqué",
+            "equipe": "A",
+            "n": 3,
+            "x": 24.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_cb2",
+            "nom": "Mascherano",
+            "equipe": "A",
+            "n": 14,
+            "x": 44.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_dm",
+            "nom": "Busquets",
+            "equipe": "A",
+            "n": 16,
+            "x": 34.0,
+            "y": 42.0
+          },
+          {
+            "id": "a_cm1",
+            "nom": "Xavi",
+            "equipe": "A",
+            "n": 6,
+            "x": 26.0,
+            "y": 32.0
+          },
+          {
+            "id": "a_cm2",
+            "nom": "Iniesta",
+            "equipe": "A",
+            "n": 8,
+            "x": 42.0,
+            "y": 32.0
+          },
+          {
+            "id": "a_rw",
+            "nom": "Cuenca",
+            "equipe": "A",
+            "n": 39,
+            "x": 58.0,
+            "y": 22.0
+          },
+          {
+            "id": "a_cf",
+            "nom": "Messi",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 23.0
+          },
+          {
+            "id": "a_lw",
+            "nom": "Alexis",
+            "equipe": "A",
+            "n": 9,
+            "x": 10.0,
+            "y": 22.0
+          }
+        ],
+        "ballon": "a_cm1",
+        "zones": [
+          {
+            "x": 10,
+            "y": 8,
+            "w": 48,
+            "h": 16,
+            "couleur": "vert",
+            "label": "COMPACT BUNKER"
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "After John Terry saw red, Roberto Di Matteo locked down Camp Nou.",
+        "type": "terrain",
+        "titre": "TERRY RED CARD",
+        "focus": "b_cb1",
+        "liens": [
+          [
+            "b_lb",
+            "b_cb1",
+            "b_rb"
+          ],
+          [
+            "b_lm",
+            "b_cm2",
+            "b_cm1",
+            "b_dm",
+            "b_rm"
+          ]
+        ],
+        "mouvements": [
+          {
+            "id": "b_cb1",
+            "a": [
+              34.0,
+              12.0
+            ]
+          },
+          {
+            "id": "b_rb",
+            "a": [
+              50.0,
+              13.0
+            ]
+          },
+          {
+            "id": "b_lb",
+            "a": [
+              18.0,
+              13.0
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Chelsea collapsed deep, suffocating every central pocket.",
+        "type": "terrain",
+        "titre": "SQUEEZE THE POCKET",
+        "ballon": "a_dm",
+        "mouvements": [
+          {
+            "id": "b_dm",
+            "a": [
+              36.0,
+              17.0
+            ]
+          },
+          {
+            "id": "b_cm1",
+            "a": [
+              32.0,
+              17.0
+            ]
+          },
+          {
+            "id": "a_cf",
+            "a": [
+              34.0,
+              18.0
+            ]
+          }
+        ],
+        "zones": [
+          {
+            "x": 24,
+            "y": 14,
+            "w": 20,
+            "h": 7,
+            "couleur": "rouge",
+            "label": "NO SPACE"
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Wide midfielders squeezed narrow to choke the interior channels.",
+        "type": "terrain",
+        "titre": "NARROW MIDFIELD",
+        "mouvements": [
+          {
+            "id": "b_rm",
+            "a": [
+              42.0,
+              18.0
+            ]
+          },
+          {
+            "id": "b_lm",
+            "a": [
+              26.0,
+              18.0
+            ]
+          }
+        ],
+        "liens": [
+          [
+            "b_lm",
+            "b_cm2",
+            "b_cm1",
+            "b_dm",
+            "b_rm"
+          ]
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "When Barcelona circulated wide, Cole held firm while Mata doubled back.",
+        "type": "terrain",
+        "titre": "WIDE DOUBLE TEAM",
+        "ballon": "a_lw",
+        "fleches": [
+          {
+            "de": "a_cm1",
+            "a": "a_lw",
+            "style": "passe"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "b_lb",
+            "a": [
+              14.0,
+              16.0
+            ]
+          },
+          {
+            "id": "b_lm",
+            "a": [
+              12.0,
+              19.0
+            ]
+          }
+        ],
+        "zones": [
+          {
+            "x": 6,
+            "y": 14,
+            "w": 14,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "LOCKED"
+          }
+        ],
+        "pions": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Didier Drogba dropped all the way into midfield as a destroyer.",
+        "type": "terrain",
+        "titre": "DROGBA DESTROYER",
+        "focus": "b_cf",
+        "ballon": "a_dm",
+        "mouvements": [
+          {
+            "id": "b_cf",
+            "a": [
+              34.0,
+              34.0
+            ]
+          },
+          {
+            "id": "a_dm",
+            "a": [
+              34.0,
+              38.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "b_cf",
+            "a": "a_dm",
+            "style": "danger"
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Crosses into the box were swallowed by Petr Čech.",
+        "type": "terrain",
+        "titre": "AERIAL DOMINANCE",
+        "ballon": "b_gk",
+        "fleches": [
+          {
+            "de": "a_rw",
+            "a": [
+              34,
+              8
+            ],
+            "style": "passe"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "b_gk",
+            "a": [
+              34.0,
+              8.0
+            ]
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "On the turnover, they bypassed buildup with immediate diagonal clearances.",
+        "type": "terrain",
+        "titre": "CLEAR OVER TOP",
+        "ballon": "b_rm",
+        "fleches": [
+          {
+            "de": "b_gk",
+            "a": "b_rm",
+            "style": "passe"
+          },
+          {
+            "de": "b_rm",
+            "a": [
+              52,
+              60
+            ],
+            "style": "course"
+          }
+        ],
+        "zones": [
+          {
+            "x": 40,
+            "y": 50,
+            "w": 26,
+            "h": 25,
+            "couleur": "vert",
+            "label": "VACATED SPACE"
+          }
+        ],
+        "pions": [],
+        "mouvements": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Chelsea knocked out Barcelona three-two on aggregate.",
+        "type": "terrain",
+        "titre": "FINAL WHISTLE",
+        "stats": [
+          {
+            "label": "Aggregate",
+            "valeur": "3-2",
+            "unite": ""
+          }
+        ],
+        "focus": "b_cf",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Masterclass or pure luck?",
+        "type": "terrain",
+        "titre": "TACTICS OR LUCK?",
+        "focus": "b_gk",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "youtube": {
+      "titre": "Chelsea 2012 Low Block Against Barcelona",
+      "description": "How Roberto Di Matteo organized ten men to eliminate Barcelona at Camp Nou. Here is the exact defensive geometry behind Chelsea's 2012 triumph.",
+      "hashtags": [
+        "#ChelseaFC",
+        "#ChampionsLeague",
+        "#Tactics"
+      ]
+    },
+    "tiktok": {
+      "description": "How Chelsea parked the ultimate ten-man redoubt at Camp Nou in 2012. Tactical masterclass or pure luck?",
+      "hashtags": [
+        "#Chelsea",
+        "#Barcelona",
+        "#FootballTactics"
+      ]
+    },
+    "instagram": {
+      "description": "Ten men against prime Barcelona at Camp Nou. Here is how Roberto Di Matteo structured Chelsea's 2012 low block. Send this to the defender who never steps out.",
+      "hashtags": [
+        "#ChelseaFC",
+        "#TacticalAnalysis",
+        "#UCL2012"
+      ]
+    },
+    "narration": "You are defending your own penalty box against Lionel Messi with ten men. After John Terry saw red, Roberto Di Matteo locked down Camp Nou. Chelsea collapsed deep, suffocating every central pocket. Wide midfielders squeezed narrow to choke the interior channels. When Barcelona circulated wide, Cole held firm while Mata doubled back. Didier Drogba dropped all the way into midfield as a destroyer. Crosses into the box were swallowed by Petr Čech. On the turnover, they bypassed buildup with immediate diagonal clearances. Chelsea knocked out Barcelona three-two on aggregate. Masterclass or pure luck?",
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 9,
+      "originalite": 3,
+      "affirmations_non_sourcees": [
+        "3-2 on aggregate",
+        "2012 Champions League final"
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche souffre d'un manque d'impact visuel direct et pose une situation déjà connue sans surprendre immédiatement le spectateur silencieux. Sur le plan du scénario, la précision est pénalisée car certains mouvements manquent de clarté contextuelle sur l'espace exact libéré. Enfin, attention à bien inclure uniquement les faits sourcés dans le texte concernant les scores et dates précis. ; À CORRIGER : 3-2 on aggregate | 2012 Champions League final"
+    },
+    "note": 79,
+    "sain": false
+  },
+  "refus": "79/100 au mieux, non prouvé : ['3-2 on aggregate', '2012 Champions League final']"
+}

@@ -1,0 +1,219 @@
+{
+  "accroches_testees": [
+    "You stop practicing when the coach looks away.",
+    "Most players train until the coach leaves.",
+    "The workout only starts when everyone goes home.",
+    "Talent stops working the second the session ends.",
+    "Ten more minutes separates the starters from the bench."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Next Rep Mindset vs The Good Enough Trap",
+  "accroche": {
+    "petit": "Coach is gone.",
+    "grand": "THE REAL WORK STARTS."
+  },
+  "plans": [
+    {
+      "texte": "The difference between you and them isn't talent; it’s what you do when the coach stops watching.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.27,
+          "label": "GOOD ENOUGH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "vers": 0.72,
+          "label": "NEXT REP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "One walks straight to the car.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.35,
+          "label": "GOOD ENOUGH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "NEXT REP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other demands five more sprints.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "assis",
+          "vers": 0.35,
+          "label": "GOOD ENOUGH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "vers": 0.85,
+          "label": "NEXT REP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Watch the brick wall rise for the builder.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "vers": 0.27,
+          "label": "GOOD ENOUGH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "NEXT REP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the other quietly fades to gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "GOOD ENOUGH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "NEXT REP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.6,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the brutal truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "90",
+        "unite": "%",
+        "label": "stop early"
+      },
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "Who left the gym first today?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "YOU?",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Next Rep Mindset",
+    "description": "The difference between staying on the bench and starting. Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you putting in extra work when the coach leaves? Send this to your lazy teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "The trap of doing just enough. Send this to the teammate who always leaves first.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#athlete"
+    ]
+  }
+}

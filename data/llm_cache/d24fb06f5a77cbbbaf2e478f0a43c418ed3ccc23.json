@@ -1,0 +1,243 @@
+{
+  "accroches_testees": [
+    "You missed an open goal and now the stadium is dead silent.",
+    "Missing the easiest shot of your life makes the stadium go silent.",
+    "How do you walk off the pitch after missing an open goal?",
+    "That open goal miss stays in your head forever.",
+    "Ten thousand hours vanish into one missed tap-in."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Unforgiven 90th Minute",
+  "accroche": {
+    "petit": "Open goal miss.",
+    "grand": "Now the stadium goes dead silent."
+  },
+  "plans": [
+    {
+      "texte": "You missed the easiest shot of your life and the stadium went dead silent.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "agenouille",
+          "vers": 0.2,
+          "label": "STRIKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save you at the deserted training ground.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "SOLO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The ball keeps coming back because you refuse to leave.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "vers": 0.3,
+          "label": "REPEAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two thousand six turns into two thousand seven without a single day off.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.5,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.75,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the brutal truth about absolute obsession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "FOCUS",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "vers": 0.7,
+          "label": "ELITE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without relentless repetition ends up sitting on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You already know exactly what you need to fix.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who still refuses to stay after practice.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "bras_leves",
+          "vers": 0.3,
+          "label": "FINAL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "celebre",
+          "vers": 0.7,
+          "label": "PARTNER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Unforgiven 90th Minute",
+    "description": "When the easiest shot of your life misses, the real work begins alone. Send this to your teammate who never stays late.",
+    "hashtags": [
+      "#striker",
+      "#footballtraining",
+      "#mindset",
+      "#soccertraining"
+    ]
+  },
+  "tiktok": {
+    "description": "The easiest shot you will ever miss changes everything. Send this to the teammate who stays after practice.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "When the stadium goes silent after the final whistle, the lonely reps begin. Tag your teammate who needs to see this.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#grind",
+      "#soccer"
+    ]
+  }
+}

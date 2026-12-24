@@ -1,0 +1,470 @@
+{
+  "accroches_testees": [
+    "If you step up on Ryan Gravenberch, Liverpool scores in six seconds.",
+    "Arne Slot designed a pressing trap that broke the Premier League.",
+    "Step up on Liverpool's midfield, and your defense collapses instantly.",
+    "Ryan Gravenberch's deep movement creates an unstoppable four-on-three break.",
+    "Why pressing Arne Slot's double pivot is complete suicide."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Pressing Arne Slot's Liverpool is a Trap",
+  "accroche": {
+    "petit": "PRESS GRAVENBERCH?",
+    "grand": "INSTANT GOAL"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#c8102e"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "If you step up on Ryan Gravenberch, Liverpool scores in six seconds.",
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "pions": [
+        {
+          "id": "a_gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 96
+        },
+        {
+          "id": "a_vvd",
+          "equipe": "A",
+          "n": 4,
+          "nom": "Virgil van Dijk",
+          "x": 24,
+          "y": 85
+        },
+        {
+          "id": "a_konate",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 85
+        },
+        {
+          "id": "a_robbo",
+          "equipe": "A",
+          "n": 26,
+          "x": 8,
+          "y": 70
+        },
+        {
+          "id": "a_trent",
+          "equipe": "A",
+          "n": 66,
+          "x": 60,
+          "y": 70
+        },
+        {
+          "id": "a_grav",
+          "equipe": "A",
+          "n": 38,
+          "nom": "Ryan Gravenberch",
+          "x": 34,
+          "y": 78
+        },
+        {
+          "id": "a_mac",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Alexis Mac Allister",
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "a_jones",
+          "equipe": "A",
+          "n": 17,
+          "nom": "Curtis Jones",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "a_salah",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Mohamed Salah",
+          "x": 58,
+          "y": 32
+        },
+        {
+          "id": "a_diaz",
+          "equipe": "A",
+          "n": 7,
+          "x": 10,
+          "y": 32
+        },
+        {
+          "id": "a_nunez",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 28
+        },
+        {
+          "id": "b_gk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b_cb1",
+          "equipe": "B",
+          "n": 4,
+          "x": 26,
+          "y": 18
+        },
+        {
+          "id": "b_cb2",
+          "equipe": "B",
+          "n": 5,
+          "x": 42,
+          "y": 18
+        },
+        {
+          "id": "b_lb",
+          "equipe": "B",
+          "n": 3,
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "b_rb",
+          "equipe": "B",
+          "n": 2,
+          "x": 58,
+          "y": 20
+        },
+        {
+          "id": "b_cm1",
+          "equipe": "B",
+          "n": 8,
+          "x": 30,
+          "y": 52
+        },
+        {
+          "id": "b_cm2",
+          "equipe": "B",
+          "n": 6,
+          "x": 42,
+          "y": 50
+        },
+        {
+          "id": "b_lm",
+          "equipe": "B",
+          "n": 11,
+          "x": 10,
+          "y": 45
+        },
+        {
+          "id": "b_rm",
+          "equipe": "B",
+          "n": 7,
+          "x": 58,
+          "y": 45
+        },
+        {
+          "id": "b_st1",
+          "equipe": "B",
+          "n": 9,
+          "x": 28,
+          "y": 72
+        },
+        {
+          "id": "b_st2",
+          "equipe": "B",
+          "n": 10,
+          "x": 40,
+          "y": 72
+        }
+      ],
+      "ballon": "a_grav",
+      "mouvements": [
+        {
+          "id": "a_vvd",
+          "a": [
+            14,
+            84
+          ]
+        },
+        {
+          "id": "a_grav",
+          "a": [
+            34,
+            88
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            24,
+            85
+          ],
+          "a": [
+            14,
+            84
+          ],
+          "style": "course"
+        },
+        {
+          "de": [
+            34,
+            78
+          ],
+          "a": [
+            34,
+            88
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "Arne Slot's build-up splits Van Dijk wide to form a temporary back three.",
+      "type": "terrain",
+      "titre": "TEMPORARY BACK 3",
+      "ballon": "a_grav",
+      "focus": "a_grav",
+      "liens": [
+        [
+          "a_vvd",
+          "a_grav",
+          "a_konate"
+        ]
+      ]
+    },
+    {
+      "texte": "This deep positioning lures the opponent's central midfielder out of position.",
+      "type": "terrain",
+      "titre": "PRESSING BAIT",
+      "ballon": "a_grav",
+      "mouvements": [
+        {
+          "id": "b_cm1",
+          "a": [
+            32,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            30,
+            52
+          ],
+          "a": [
+            32,
+            70
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 46,
+          "w": 22,
+          "h": 18,
+          "couleur": "rouge",
+          "label": "OPEN LANE"
+        }
+      ]
+    },
+    {
+      "texte": "The moment he jumps out, a massive central corridor opens up.",
+      "type": "terrain",
+      "titre": "PASSING CORRIDOR",
+      "ballon": "a_grav",
+      "fleches": [
+        {
+          "de": "a_grav",
+          "a": "a_mac",
+          "style": "danger"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "FREE SPACE",
+          "sur": "a_mac"
+        }
+      ]
+    },
+    {
+      "texte": "Gravenberch fires a firm vertical pass straight through the pressing line.",
+      "type": "terrain",
+      "titre": "LINE BREAK",
+      "ballon": "a_mac",
+      "fleches": [
+        {
+          "de": "a_grav",
+          "a": "a_mac",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a_mac",
+          "a": [
+            28,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Alexis Mac Allister receives completely free between the lines on a half-turn.",
+      "type": "terrain",
+      "titre": "HALF-TURN",
+      "ballon": "a_mac",
+      "focus": "a_mac",
+      "mouvements": [
+        {
+          "id": "a_mac",
+          "a": [
+            30,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Suddenly, Liverpool attacks four defenders with four forward runners.",
+      "type": "terrain",
+      "titre": "4V3 BREAK",
+      "ballon": "a_mac",
+      "mouvements": [
+        {
+          "id": "a_mac",
+          "a": [
+            32,
+            34
+          ]
+        },
+        {
+          "id": "a_jones",
+          "a": [
+            44,
+            30
+          ]
+        },
+        {
+          "id": "a_salah",
+          "a": [
+            54,
+            24
+          ]
+        },
+        {
+          "id": "a_nunez",
+          "a": [
+            34,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "The exposed center-back must step up, leaving Mohamed Salah unmarked wide.",
+      "type": "terrain",
+      "titre": "DEFENSIVE DILEMMA",
+      "ballon": "a_salah",
+      "mouvements": [
+        {
+          "id": "b_cb1",
+          "a": [
+            28,
+            26
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a_mac",
+          "a": "a_salah",
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "texte": "Salah cuts inside to finish the break before the midfield can recover.",
+      "type": "terrain",
+      "titre": "RAPID FINISH",
+      "ballon": [
+        34,
+        4
+      ],
+      "mouvements": [
+        {
+          "id": "a_salah",
+          "a": [
+            42,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            42,
+            14
+          ],
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ]
+    },
+    {
+      "texte": "Sit deep, or jump early? How would you stop this trap?",
+      "type": "terrain",
+      "titre": "THE PARADOX",
+      "ballon": "a_grav",
+      "liens": [
+        [
+          "a_vvd",
+          "a_grav",
+          "a_mac"
+        ]
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Liverpool Tactical Trap: Why Pressing Arne Slot Fails",
+    "description": "Discover how Arne Slot uses Ryan Gravenberch and Alexis Mac Allister to bait opponent pressing blocks and exploit central corridors.",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why pressing Arne Slot's Liverpool double pivot is an absolute trap. Send this to a coach!",
+    "hashtags": [
+      "#Liverpool",
+      "#FootballTactics",
+      "#ArneSlot"
+    ]
+  },
+  "instagram": {
+    "description": "How Ryan Gravenberch drops into the backline to trigger rapid 4v3 counter-attacks. Tag a midfielder who needs to see this!",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#TacticalAnalysis",
+      "#PremierLeague"
+    ]
+  }
+}

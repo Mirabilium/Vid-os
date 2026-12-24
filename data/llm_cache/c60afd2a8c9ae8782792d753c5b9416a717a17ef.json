@@ -1,0 +1,1258 @@
+{
+  "accroches_testees": [
+    "Oklahoma City empties the paint before Shai Gilgeous-Alexander even drives.",
+    "Look at the paint right now: nobody is standing inside it.",
+    "How did OKC start 24 and 1 without a big man on the block?",
+    "Mark Daigneault created an unguardable drive and kick system in 2026.",
+    "Defenders hate this one spacing tweak by Mark Daigneault."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 5-Out Nightmare: Mark Daigneault's Drive-and-Kick",
+  "accroche": {
+    "petit": "OKC 5-OUT",
+    "grand": "DRIVE & KICK TRAP"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Thunder",
+      "couleur": "#007ac1"
+    },
+    "B": {
+      "nom": "Defense",
+      "couleur": "#7a1030"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Oklahoma City empties the paint before Shai Gilgeous-Alexander even drives.",
+      "type": "terrain",
+      "titre": "5-OUT NIGHTMARE",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 33
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            29
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            25,
+            26
+          ]
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    },
+    {
+      "texte": "Five players stand behind the arc, pulling defenders away.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 26
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "zones": [
+        {
+          "x": 17,
+          "y": 0,
+          "w": 16,
+          "h": 19,
+          "couleur": "vert",
+          "label": "EMPTY PAINT"
+        }
+      ],
+      "ballon": "a1"
+    },
+    {
+      "texte": "Shai attacks downhill from the top of the key.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 29
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 26
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            25,
+            17
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            23,
+            19
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": "c",
+          "style": "dribble"
+        }
+      ],
+      "ballon": "a1",
+      "focus": "a1"
+    },
+    {
+      "texte": "The opposing rim protector faces a brutal dilemma.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b4",
+          "a": "c",
+          "style": "danger"
+        },
+        {
+          "de": "b4",
+          "a": "a4",
+          "style": "adverse"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "rim protector",
+          "sur": "b4"
+        }
+      ],
+      "ballon": "a1"
+    },
+    {
+      "texte": "Step up to contest Shai, or stay on the corner?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "zones": [
+        {
+          "x": 37,
+          "y": 0,
+          "w": 13,
+          "h": 14,
+          "couleur": "vert",
+          "label": "OPEN CORNER"
+        }
+      ],
+      "ballon": "a1"
+    },
+    {
+      "texte": "The center drops into the lane to protect the rim.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 43,
+          "y": 10
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b4",
+          "a": [
+            29,
+            11
+          ]
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "help defense: center steps up",
+          "sur": "b4"
+        }
+      ],
+      "ballon": "a1"
+    },
+    {
+      "texte": "Shai fires a kick-out pass straight to the vacant corner.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 29,
+          "y": 11
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": "a4",
+          "style": "passe"
+        }
+      ],
+      "ballon": "a4"
+    },
+    {
+      "texte": "The unmonitored corner shooter gets a wide-open rhythm shot.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 29,
+          "y": 11
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a4",
+          "a": "c",
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        25,
+        5.25
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "If the defender scrambles out, an extra swing pass punishes them.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 29,
+          "y": 11
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 38,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b5",
+          "a": [
+            44,
+            13
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a4",
+          "a": "a5",
+          "style": "passe"
+        }
+      ],
+      "ballon": "a5"
+    },
+    {
+      "texte": "Mark Daigneault's system forces impossible choices every single possession.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 29,
+          "y": 11
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 44,
+          "y": 13
+        }
+      ],
+      "stats": [
+        {
+          "label": "2025-26 Start",
+          "valeur": "24-1",
+          "unite": ""
+        }
+      ],
+      "ballon": "a5"
+    },
+    {
+      "texte": "Who stops this 5-out attack when the center leaves the paint?",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "nom": "Shai Gilgeous-Alexander",
+          "poste": "Guard",
+          "numero": null,
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "nom": "Ajay Mitchell",
+          "poste": "Guard",
+          "numero": null,
+          "x": 8,
+          "y": 22
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "nom": "Jalen Williams",
+          "poste": "Forward",
+          "numero": null,
+          "x": 3,
+          "y": 10
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 47,
+          "y": 10
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 23,
+          "y": 19
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 11,
+          "y": 20
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "nom": "Forward",
+          "poste": "Forward",
+          "numero": null,
+          "x": 6,
+          "y": 10
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "nom": "Center",
+          "poste": "Center",
+          "numero": null,
+          "x": 29,
+          "y": 11
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "nom": "Guard",
+          "poste": "Guard",
+          "numero": null,
+          "x": 44,
+          "y": 13
+        }
+      ],
+      "ballon": "a5"
+    }
+  ],
+  "youtube": {
+    "titre": "OKC Thunder 5-Out Scheme Tactical Breakdown",
+    "description": "How Mark Daigneault uses five-out spacing to force impossible choices on rim protectors. Shai Gilgeous-Alexander exploits weak-side help for open corner shots.",
+    "hashtags": [
+      "#OKCThunder",
+      "#ShaiGilgeousAlexander",
+      "#MarkDaigneault",
+      "#NBATactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How do you defend OKC's 5-out offense when Shai Gilgeous-Alexander drives?",
+    "hashtags": [
+      "#Thunder",
+      "#SGA",
+      "#NBABasketball",
+      "#BasketballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "Mark Daigneault's 5-out drive-and-kick trap leaves opposing centers helpless. Send this to a coach who needs better spacing!",
+    "hashtags": [
+      "#OKCThunder",
+      "#ShaiGilgeousAlexander",
+      "#BasketballBreakdown",
+      "#NBAPlayoffs"
+    ]
+  }
+}

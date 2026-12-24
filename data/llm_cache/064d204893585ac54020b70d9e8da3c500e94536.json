@@ -1,0 +1,804 @@
+{
+  "accroches_testees": [
+    "If you step up on Ryan Gravenberch, Liverpool scores in six seconds.",
+    "Why do teams keep walking into Arne Slot's pressing trap?",
+    "Pressing Ryan Gravenberch is the easiest way to concede.",
+    "When Ryan Gravenberch drops deep, midfielders panic instantly.",
+    "Why nobody could stop Liverpool's deadly build-up trap."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Pressing Arne Slot's Liverpool is a Trap",
+  "accroche": {
+    "petit": "THE DEADLY PRESS",
+    "grand": "SIX SECONDS TO SCORE"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#c8102E"
+    },
+    "B": {
+      "nom": "Pressing Opponent",
+      "couleur": "#41748d"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "ballon": "38",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 18,
+          "y": 75
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 50,
+          "y": 75
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "38",
+          "a": [
+            34,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "38",
+          "a": "4",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 45,
+          "w": 16,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "dropping deep",
+          "sur": "38"
+        }
+      ],
+      "texte": "If you step up on Ryan Gravenberch, Liverpool scores in six seconds."
+    },
+    {
+      "type": "terrain",
+      "titre": "SPLITTING WIDE",
+      "ballon": "4",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 18,
+          "y": 75
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 50,
+          "y": 75
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "4",
+          "a": [
+            10,
+            80
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            58,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "4",
+          "a": "38",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 70,
+          "w": 48,
+          "h": 20,
+          "couleur": "vert",
+          "label": "BUILD-UP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "center-backs split",
+          "sur": "4"
+        }
+      ],
+      "texte": "Central defenders split wide to start the build-up."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TRAP SPRINGS",
+      "ballon": "38",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "op_cm",
+          "a": [
+            34,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "op_cm",
+          "a": "38",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 42,
+          "w": 16,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "PRESS"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "midfielder jumps",
+          "sur": "op_cm"
+        }
+      ],
+      "texte": "The opposition central midfielder steps right out of the block."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE HUGE GAP",
+      "ballon": "38",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 26,
+          "y": 45,
+          "w": 16,
+          "h": 15,
+          "couleur": "vert",
+          "label": "OPEN SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "massive gap",
+          "sur": "10"
+        }
+      ],
+      "texte": "That jump opens a gaping central passing lane."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE VERTICAL BALL",
+      "ballon": "10",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "10",
+          "a": [
+            34,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "38",
+          "a": "10",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 45,
+          "w": 16,
+          "h": 15,
+          "couleur": "vert",
+          "label": "BETWEEN LINES"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "vertical pass",
+          "sur": "10"
+        }
+      ],
+      "texte": "Alexis Mac Allister receives the ball completely free."
+    },
+    {
+      "type": "terrain",
+      "titre": "FOUR AGAINST THREE",
+      "ballon": "10",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 48
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "10",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "10",
+          "a": "11",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 20,
+          "w": 48,
+          "h": 30,
+          "couleur": "vert",
+          "label": "4V3 BREAK"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "turn and attack",
+          "sur": "10"
+        }
+      ],
+      "texte": "He turns instantly to launch a four-on-three break."
+    },
+    {
+      "type": "terrain",
+      "titre": "SEND IT",
+      "ballon": "11",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "4",
+          "nom": "Virgil van Dijk",
+          "equipe": "A",
+          "n": 4,
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 80
+        },
+        {
+          "id": "38",
+          "nom": "Ryan Gravenberch",
+          "equipe": "A",
+          "n": 38,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "10",
+          "nom": "Alexis Mac Allister",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 35
+        },
+        {
+          "id": "17",
+          "nom": "Curtis Jones",
+          "equipe": "A",
+          "n": 17,
+          "x": 18,
+          "y": 30
+        },
+        {
+          "id": "11",
+          "nom": "Mohamed Salah",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "op_cm",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "op_dm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 25
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "11",
+          "a": [
+            60,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "11",
+          "a": [
+            60,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 0,
+          "w": 28,
+          "h": 20,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "send to your midfield partner",
+          "sur": "11"
+        }
+      ],
+      "texte": "Send this to the teammate who always falls for the trap."
+    }
+  ],
+  "youtube": {
+    "titre": "Why Pressing Liverpool's Trap Fails",
+    "description": "See how Arne Slot uses Ryan Gravenberch to set the ultimate build-up trap.",
+    "hashtags": [
+      "#Liverpool",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why pressing Arne Slot's Liverpool is a massive trap. Send to your midfield partner.",
+    "hashtags": [
+      "#Liverpool",
+      "#Tactics",
+      "#Gravenberch"
+    ]
+  },
+  "instagram": {
+    "description": "How Arne Slot turned pressing into Liverpool's deadliest weapon. Send this to your teammate who always jumps out of position.",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#Tactics",
+      "#MacAllister"
+    ]
+  }
+}

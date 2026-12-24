@@ -1,0 +1,503 @@
+{
+  "accroches_testees": [
+    "In 2014, Gareth Bale sprinted off the pitch to win.",
+    "What happens when a player runs completely outside the lines?",
+    "Gareth Bale once ran off the pitch to score.",
+    "Without Cristiano Ronaldo, Real Madrid needed someone to step up.",
+    "In the eighty-fifth minute, Gareth Bale broke football's boundaries."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2014 Bale Sprint: Running Off the Pitch",
+  "accroche": {
+    "petit": "OUT OF BOUNDS",
+    "grand": "BALE'S ICONIC SPRINT"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Real Madrid",
+      "couleur": "#ffffff"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "texte": "In 2014, Gareth Bale sprinted off the pitch to win.",
+      "type": "terrain",
+      "titre": "OFF THE TOUCHLINE",
+      "pions": [
+        {
+          "id": "A1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98,
+          "nom": "Casillas"
+        },
+        {
+          "id": "A15",
+          "equipe": "A",
+          "n": 15,
+          "x": 58,
+          "y": 75,
+          "nom": "Carvajal"
+        },
+        {
+          "id": "A3",
+          "equipe": "A",
+          "n": 3,
+          "x": 42,
+          "y": 80,
+          "nom": "Pepe"
+        },
+        {
+          "id": "A4",
+          "equipe": "A",
+          "n": 4,
+          "x": 26,
+          "y": 80,
+          "nom": "Ramos"
+        },
+        {
+          "id": "A5",
+          "equipe": "A",
+          "n": 5,
+          "x": 10,
+          "y": 75,
+          "nom": "Coentrão"
+        },
+        {
+          "id": "A14",
+          "equipe": "A",
+          "n": 14,
+          "x": 23,
+          "y": 65,
+          "nom": "Alonso"
+        },
+        {
+          "id": "A19",
+          "equipe": "A",
+          "n": 19,
+          "x": 45,
+          "y": 65,
+          "nom": "Modrić"
+        },
+        {
+          "id": "A22",
+          "equipe": "A",
+          "n": 22,
+          "x": 55,
+          "y": 45,
+          "nom": "Di María"
+        },
+        {
+          "id": "A23",
+          "equipe": "A",
+          "n": 23,
+          "x": 34,
+          "y": 50,
+          "nom": "Isco"
+        },
+        {
+          "id": "A11",
+          "equipe": "A",
+          "n": 11,
+          "x": 8,
+          "y": 54,
+          "nom": "Bale"
+        },
+        {
+          "id": "A9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 38,
+          "nom": "Benzema"
+        },
+        {
+          "id": "B1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Pinto"
+        },
+        {
+          "id": "B22",
+          "equipe": "B",
+          "n": 22,
+          "x": 58,
+          "y": 30,
+          "nom": "Alves"
+        },
+        {
+          "id": "B15",
+          "equipe": "B",
+          "n": 15,
+          "x": 15,
+          "y": 48,
+          "nom": "Bartra"
+        },
+        {
+          "id": "B14",
+          "equipe": "B",
+          "n": 14,
+          "x": 30,
+          "y": 25,
+          "nom": "Mascherano"
+        },
+        {
+          "id": "B18",
+          "equipe": "B",
+          "n": 18,
+          "x": 10,
+          "y": 30,
+          "nom": "Alba"
+        },
+        {
+          "id": "B16",
+          "equipe": "B",
+          "n": 16,
+          "x": 34,
+          "y": 35,
+          "nom": "Busquets"
+        },
+        {
+          "id": "B6",
+          "equipe": "B",
+          "n": 6,
+          "x": 46,
+          "y": 45,
+          "nom": "Xavi"
+        },
+        {
+          "id": "B8",
+          "equipe": "B",
+          "n": 8,
+          "x": 22,
+          "y": 45,
+          "nom": "Iniesta"
+        },
+        {
+          "id": "B9",
+          "equipe": "B",
+          "n": 9,
+          "x": 55,
+          "y": 60,
+          "nom": "Alexis"
+        },
+        {
+          "id": "B10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 55,
+          "nom": "Messi"
+        },
+        {
+          "id": "B11",
+          "equipe": "B",
+          "n": 11,
+          "x": 11,
+          "y": 60,
+          "nom": "Neymar"
+        }
+      ],
+      "ballon": "A11",
+      "focus": "A11"
+    },
+    {
+      "texte": "Real Madrid faced Barcelona without top scorer Cristiano Ronaldo.",
+      "type": "terrain",
+      "titre": "EL CLÁSICO FINAL",
+      "focus": "A11",
+      "zones": [
+        {
+          "x": 2,
+          "y": 40,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "LEFT FLANK"
+        }
+      ]
+    },
+    {
+      "texte": "Ángel Di María scored early, but Marc Bartra equalized.",
+      "type": "terrain",
+      "titre": "MATCH TIED 1-1",
+      "mouvements": [
+        {
+          "id": "B15",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            50,
+            4
+          ],
+          "a": [
+            34,
+            12
+          ],
+          "style": "passe"
+        }
+      ]
+    },
+    {
+      "texte": "Then came the eighty-fifth minute.",
+      "type": "terrain",
+      "titre": "85TH MINUTE",
+      "focus": "A11",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            6,
+            53
+          ]
+        },
+        {
+          "id": "B15",
+          "a": [
+            12,
+            50
+          ]
+        }
+      ],
+      "ballon": "A11"
+    },
+    {
+      "texte": "Bale picked up the ball inside his own half.",
+      "type": "terrain",
+      "titre": "OWN HALF RECEIPT",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            5,
+            52
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "A11",
+          "a": [
+            4,
+            42
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "A11"
+    },
+    {
+      "texte": "He pushed it past Bartra, who forced him off.",
+      "type": "terrain",
+      "titre": "FORCED OFF GRASS",
+      "mouvements": [
+        {
+          "id": "B15",
+          "a": [
+            3,
+            45
+          ]
+        },
+        {
+          "id": "A11",
+          "a": [
+            -2,
+            44
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "B15",
+          "a": "A11",
+          "style": "adverse"
+        }
+      ],
+      "ballon": [
+        4,
+        35
+      ]
+    },
+    {
+      "texte": "Bale sprinted completely outside the touchline.",
+      "type": "terrain",
+      "titre": "OUTSIDE BOUNDARIES",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            -2,
+            22
+          ]
+        },
+        {
+          "id": "B15",
+          "a": [
+            6,
+            26
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            -2,
+            44
+          ],
+          "a": [
+            -2,
+            22
+          ],
+          "style": "course"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Pitch",
+          "valeur": "OUT",
+          "unite": ""
+        }
+      ],
+      "ballon": [
+        4,
+        20
+      ]
+    },
+    {
+      "texte": "He cut back inside and drove into the area.",
+      "type": "terrain",
+      "titre": "CUTTING BACK IN",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            18,
+            12
+          ]
+        },
+        {
+          "id": "B15",
+          "a": [
+            15,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            -2,
+            22
+          ],
+          "a": [
+            18,
+            12
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "A11"
+    },
+    {
+      "texte": "Six yards out, Bale slotted it left-footed past the goalkeeper.",
+      "type": "terrain",
+      "titre": "THE WINNING GOAL",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            30,
+            8
+          ]
+        },
+        {
+          "id": "B1",
+          "a": [
+            32,
+            6
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            30,
+            8
+          ],
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Real Madrid won two to one for their nineteenth title.",
+      "type": "terrain",
+      "titre": "19TH CUP TITLE",
+      "mouvements": [
+        {
+          "id": "A11",
+          "a": [
+            45,
+            15
+          ]
+        }
+      ],
+      "focus": "A11"
+    },
+    {
+      "texte": "In 2014, Gareth Bale sprinted off the pitch to win.",
+      "type": "terrain",
+      "titre": "UNSTOPPABLE SPEED",
+      "focus": "A11"
+    }
+  ],
+  "youtube": {
+    "titre": "Gareth Bale Sprint 2014 Copa del Rey Final",
+    "description": "How Gareth Bale ran outside the touchline to beat Marc Bartra and score the winning goal for Real Madrid in the 2014 Copa del Rey Final.",
+    "hashtags": [
+      "#RealMadrid",
+      "#GarethBale",
+      "#ElClasico",
+      "#CopaDelRey"
+    ]
+  },
+  "tiktok": {
+    "description": "Gareth Bale ran completely off the pitch to win the 2014 Copa del Rey Final! ⚡️ Real Madrid vs Barcelona tactics broken down.",
+    "hashtags": [
+      "#GarethBale",
+      "#RealMadrid",
+      "#ElClasico",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "In the 85th minute of the 2014 Copa del Rey Final, Gareth Bale went off the grass to score an iconic winner against Barcelona. Send this to the winger who relies pure speed! 💨",
+    "hashtags": [
+      "#Bale",
+      "#RealMadrid",
+      "#CopaDelRey",
+      "#FootballAnalysis"
+    ]
+  }
+}

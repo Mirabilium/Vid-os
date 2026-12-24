@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "You blink first when the keeper stares right into your soul.",
+    "The goalkeeper is staring right at you, but you blink first.",
+    "Ice in your veins stops working when the goal opens up.",
+    "Clint Eastwood never flinched, but you missed the open net.",
+    "You look away the second the goalkeeper stands his ground."
+  ],
+  "type_accroche": "defi",
+  "titre": "The Clint Eastwood Stare in Football",
+  "accroche": {
+    "petit": "THE GOALKEEPER",
+    "grand": "STARES YOU DOWN"
+  },
+  "plans": [
+    {
+      "texte": "The goalkeeper is staring right at you, but you blink first.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        },
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Ice-cold composure isn't a gift. It's a choice under pressure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "STRIKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Clint Eastwood never blinked in the standoff.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEGEND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You check your watch. The clock doesn't care about your excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.6,
+          "label": "CLOCK",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0.2,
+          "a": 0.9,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save you on the Sunday league pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "ALONE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.2,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The ball hits the wall. It only comes back because you fired it.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "WORK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.3,
+          "a": 0.7,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Next time, stare back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "FOCUS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who blinks first?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "KEEPER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clint Eastwood Stare in Football",
+    "description": "Translate ice-cold composure into your next one-on-one. Send this to your striker.",
+    "hashtags": [
+      "#strikers",
+      "#footballmotivation",
+      "#clinteastwood"
+    ]
+  },
+  "tiktok": {
+    "description": "The goalkeeper is staring right at you. Who blinks first? Send this to your teammate who always misses.",
+    "hashtags": [
+      "#striker",
+      "#footballmindset",
+      "#matchday"
+    ]
+  },
+  "instagram": {
+    "description": "Ice-cold composure under pressure. Send this to the teammate who needs to lock in before Sunday.",
+    "hashtags": [
+      "#footballtraining",
+      "#mindset",
+      "#strikerlife"
+    ]
+  }
+}

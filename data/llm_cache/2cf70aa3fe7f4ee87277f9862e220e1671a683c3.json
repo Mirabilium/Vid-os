@@ -1,0 +1,267 @@
+{
+  "accroches_testees": [
+    "You missed the easiest shot of your life.",
+    "The stadium is silent because you missed.",
+    "Ninety minutes played, one chance, total silence.",
+    "They will never forget that missed open goal.",
+    "The easiest shot of your life is gone."
+  ],
+  "type_accroche": "enjeu",
+  "titre": "The Unforgiven 90th Minute",
+  "accroche": {
+    "petit": "You missed",
+    "grand": "THE OPEN GOAL"
+  },
+  "plans": [
+    {
+      "texte": "You missed the easiest shot of your life.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11
+        ]
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Now the entire stadium is silent.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Everyone else went home.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "allonge",
+          "puis": "marche",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "frappe",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0.4,
+          "a": 0.8,
+          "texte": "BANG"
+        }
+      ]
+    },
+    {
+      "texte": "You do not leave until you fix it.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.2,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.1,
+          "a": 0.2,
+          "texte": "2026"
+        }
+      ]
+    },
+    {
+      "texte": "One thousand shots, zero excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.2,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "1000",
+        "unite": "shots",
+        "label": "goal"
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The circle turns, the pressure mounts.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.2,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.8,
+          "a": 1,
+          "texte": "2027"
+        }
+      ]
+    },
+    {
+      "texte": "Talent without work ends on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "doute",
+          "vers": 0.2,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "RIVAL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You know exactly what to do.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "pousse",
+          "vers": 0.8,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "That is the problem.",
+      "type": "texte",
+      "lignes": [
+        "START NOW",
+        "OR STAY SILENT."
+      ]
+    },
+    {
+      "texte": "Go fix your mistake.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "pousse",
+          "puis": "frappe",
+          "vers": 0.8,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Unforgiven 90th Minute",
+    "description": "One missed shot defines your season or fuels your legacy. You choose the path.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "90th minute. Empty net. No one is watching. Fix it. Send this to someone who needs to hear it.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#discipline"
+    ]
+  },
+  "instagram": {
+    "description": "The stadium is empty, but the work isn't. Tag your teammate who stays late to practice. Send this to them now.",
+    "hashtags": [
+      "#football",
+      "#grind",
+      "#mentality"
+    ]
+  }
+}

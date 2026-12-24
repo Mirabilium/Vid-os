@@ -1,0 +1,339 @@
+{
+  "accroches_testees": [
+    "Was Thanos actually offside when he snapped his fingers?",
+    "Why did the VAR referee spend forty minutes on Thanos?",
+    "The universe is fading, yet the referee checks for a foul.",
+    "Half the universe vanished because of an illegal handball.",
+    "Thanos received a yellow card for entering the penalty box."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Avengers Doomsday VAR Review",
+  "accroche": {
+    "petit": "UNIVERSE FADING",
+    "grand": "VAR CHECK"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "The entire universe is fading away, but the referee insists on checking the monitor."
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "thanos",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#6a1b9a",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "He is reviewing whether Thanos committed a studs-up tackle with the Infinity Gauntlet."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "player",
+          "x": 0.3,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Meanwhile, prime Ronaldo refuses to pass the ball even to Doctor Strange."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#2e7d32",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "roux",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "A district striker easily beats Medusa because he never lifts his head up to look at her."
+    },
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#b71c1c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "A clumsy sliding tackle accidentally sends the right-back straight into ancient Rome."
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#ffeb3b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "The goalkeeper calmly catches a falling meteorite like a routine cross."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "zeus",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#0288d1",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Then the referee blows his whistle to book Zeus for excessive thunder."
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "After forty minutes, he rules the snap offside."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Send this to the friend who still blames the referee."
+    }
+  ],
+  "youtube": {
+    "titre": "The Avengers Doomsday VAR Review",
+    "description": "When the universe ends but the referee insists on checking the monitor.",
+    "hashtags": [
+      "#Avengers",
+      "#VAR",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Thanos was definitely offside during the snap.",
+    "hashtags": [
+      "#Avengers",
+      "#VAR",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to the teammate who always complains about the referee. Offside or goal?",
+    "hashtags": [
+      "#Avengers",
+      "#VAR",
+      "#Football"
+    ]
+  }
+}

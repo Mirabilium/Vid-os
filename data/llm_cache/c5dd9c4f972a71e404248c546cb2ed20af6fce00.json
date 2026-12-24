@@ -1,0 +1,478 @@
+{
+  "accroches_testees": [
+    "You are defending your box against Messi with ten men.",
+    "Ten men against prime Barcelona at Camp Nou.",
+    "How do ten men stop thirty-five shots?",
+    "Parking the bus against Barcelona was an exact science.",
+    "Why nobody could break Di Matteo's ten-man bunker."
+  ],
+  "type_accroche": "defi",
+  "titre": "The 2012 Chelsea Low Block",
+  "accroche": {
+    "petit": "TEN MEN",
+    "grand": "CAMP NOU BUNKER"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Chelsea",
+      "couleur": "#034694"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You are defending your own penalty box against Lionel Messi with ten men.",
+      "type": "terrain",
+      "titre": "THE TEN MAN REDOUBT",
+      "pions": [
+        {
+          "id": "b_gk",
+          "nom": "Čech",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b_rb",
+          "nom": "Ivanović",
+          "equipe": "B",
+          "n": 2,
+          "x": 54,
+          "y": 14
+        },
+        {
+          "id": "b_cb1",
+          "nom": "Cahill",
+          "equipe": "B",
+          "n": 24,
+          "x": 42,
+          "y": 12
+        },
+        {
+          "id": "b_lb",
+          "nom": "Cole",
+          "equipe": "B",
+          "n": 3,
+          "x": 14,
+          "y": 14
+        },
+        {
+          "id": "b_rm",
+          "nom": "Ramires",
+          "equipe": "B",
+          "n": 7,
+          "x": 48,
+          "y": 20
+        },
+        {
+          "id": "b_dm",
+          "nom": "Mikel",
+          "equipe": "B",
+          "n": 12,
+          "x": 38,
+          "y": 19
+        },
+        {
+          "id": "b_cm1",
+          "nom": "Lampard",
+          "equipe": "B",
+          "n": 8,
+          "x": 30,
+          "y": 19
+        },
+        {
+          "id": "b_cm2",
+          "nom": "Meireles",
+          "equipe": "B",
+          "n": 16,
+          "x": 22,
+          "y": 20
+        },
+        {
+          "id": "b_lm",
+          "nom": "Mata",
+          "equipe": "B",
+          "n": 10,
+          "x": 16,
+          "y": 24
+        },
+        {
+          "id": "b_cf",
+          "nom": "Drogba",
+          "equipe": "B",
+          "n": 11,
+          "x": 34,
+          "y": 27
+        },
+        {
+          "id": "a_gk",
+          "nom": "Valdés",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 92
+        },
+        {
+          "id": "a_cb1",
+          "nom": "Piqué",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "a_cb2",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "n": 14,
+          "x": 44,
+          "y": 55
+        },
+        {
+          "id": "a_dm",
+          "nom": "Busquets",
+          "equipe": "A",
+          "n": 16,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "a_cm1",
+          "nom": "Xavi",
+          "equipe": "A",
+          "n": 6,
+          "x": 26,
+          "y": 32
+        },
+        {
+          "id": "a_cm2",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "n": 8,
+          "x": 42,
+          "y": 32
+        },
+        {
+          "id": "a_rw",
+          "nom": "Cuenca",
+          "equipe": "A",
+          "n": 39,
+          "x": 58,
+          "y": 22
+        },
+        {
+          "id": "a_cf",
+          "nom": "Messi",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 23
+        },
+        {
+          "id": "a_lw",
+          "nom": "Alexis",
+          "equipe": "A",
+          "n": 9,
+          "x": 10,
+          "y": 22
+        }
+      ],
+      "ballon": "a_cm1",
+      "zones": [
+        {
+          "x": 10,
+          "y": 8,
+          "w": 48,
+          "h": 16,
+          "couleur": "vert",
+          "label": "COMPACT BUNKER"
+        }
+      ]
+    },
+    {
+      "texte": "After John Terry saw red, Roberto Di Matteo locked down Camp Nou.",
+      "type": "terrain",
+      "titre": "TERRY RED CARD",
+      "focus": "b_cb1",
+      "liens": [
+        [
+          "b_lb",
+          "b_cb1",
+          "b_rb"
+        ],
+        [
+          "b_lm",
+          "b_cm2",
+          "b_cm1",
+          "b_dm",
+          "b_rm"
+        ]
+      ],
+      "mouvements": [
+        {
+          "id": "b_cb1",
+          "a": [
+            34,
+            12
+          ]
+        },
+        {
+          "id": "b_rb",
+          "a": [
+            50,
+            13
+          ]
+        },
+        {
+          "id": "b_lb",
+          "a": [
+            18,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Chelsea collapsed deep, suffocating every central pocket.",
+      "type": "terrain",
+      "titre": "SQUEEZE THE POCKET",
+      "ballon": "a_dm",
+      "mouvements": [
+        {
+          "id": "b_dm",
+          "a": [
+            36,
+            17
+          ]
+        },
+        {
+          "id": "b_cm1",
+          "a": [
+            32,
+            17
+          ]
+        },
+        {
+          "id": "a_cf",
+          "a": [
+            34,
+            18
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 24,
+          "y": 14,
+          "w": 20,
+          "h": 7,
+          "couleur": "rouge",
+          "label": "NO SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Wide midfielders squeezed narrow to choke the interior channels.",
+      "type": "terrain",
+      "titre": "NARROW MIDFIELD",
+      "mouvements": [
+        {
+          "id": "b_rm",
+          "a": [
+            42,
+            18
+          ]
+        },
+        {
+          "id": "b_lm",
+          "a": [
+            26,
+            18
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "b_lm",
+          "b_cm2",
+          "b_cm1",
+          "b_dm",
+          "b_rm"
+        ]
+      ]
+    },
+    {
+      "texte": "When Barcelona circulated wide, Cole held firm while Mata doubled back.",
+      "type": "terrain",
+      "titre": "WIDE DOUBLE TEAM",
+      "ballon": "a_lw",
+      "fleches": [
+        {
+          "de": "a_cm1",
+          "a": "a_lw",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b_lb",
+          "a": [
+            14,
+            16
+          ]
+        },
+        {
+          "id": "b_lm",
+          "a": [
+            12,
+            19
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 6,
+          "y": 14,
+          "w": 14,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "LOCKED"
+        }
+      ]
+    },
+    {
+      "texte": "Didier Drogba dropped all the way into midfield as a destroyer.",
+      "type": "terrain",
+      "titre": "DROGBA DESTROYER",
+      "focus": "b_cf",
+      "ballon": "a_dm",
+      "mouvements": [
+        {
+          "id": "b_cf",
+          "a": [
+            34,
+            34
+          ]
+        },
+        {
+          "id": "a_dm",
+          "a": [
+            34,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b_cf",
+          "a": "a_dm",
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "texte": "Crosses into the box were swallowed by Petr Čech.",
+      "type": "terrain",
+      "titre": "AERIAL DOMINANCE",
+      "ballon": "b_gk",
+      "fleches": [
+        {
+          "de": "a_rw",
+          "a": [
+            34,
+            8
+          ],
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b_gk",
+          "a": [
+            34,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "On the turnover, they bypassed buildup with immediate diagonal clearances.",
+      "type": "terrain",
+      "titre": "CLEAR OVER TOP",
+      "ballon": "b_rm",
+      "fleches": [
+        {
+          "de": "b_gk",
+          "a": "b_rm",
+          "style": "passe"
+        },
+        {
+          "de": "b_rm",
+          "a": [
+            52,
+            60
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 50,
+          "w": 26,
+          "h": 25,
+          "couleur": "vert",
+          "label": "VACATED SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Chelsea knocked out Barcelona three-two on aggregate.",
+      "type": "terrain",
+      "titre": "FINAL WHISTLE",
+      "stats": [
+        {
+          "label": "Aggregate",
+          "valeur": "3-2",
+          "unite": ""
+        }
+      ],
+      "focus": "b_cf"
+    },
+    {
+      "texte": "Masterclass or pure luck?",
+      "type": "terrain",
+      "titre": "TACTICS OR LUCK?",
+      "focus": "b_gk"
+    }
+  ],
+  "youtube": {
+    "titre": "Chelsea 2012 Low Block Against Barcelona",
+    "description": "How Roberto Di Matteo organized ten men to eliminate Barcelona at Camp Nou. Here is the exact defensive geometry behind Chelsea's 2012 triumph.",
+    "hashtags": [
+      "#ChelseaFC",
+      "#ChampionsLeague",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "How Chelsea parked the ultimate ten-man redoubt at Camp Nou in 2012. Tactical masterclass or pure luck?",
+    "hashtags": [
+      "#Chelsea",
+      "#Barcelona",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "Ten men against prime Barcelona at Camp Nou. Here is how Roberto Di Matteo structured Chelsea's 2012 low block. Send this to the defender who never steps out.",
+    "hashtags": [
+      "#ChelseaFC",
+      "#TacticalAnalysis",
+      "#UCL2012"
+    ]
+  }
+}
