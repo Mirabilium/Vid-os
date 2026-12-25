@@ -1,0 +1,20 @@
+{
+  "note": 8,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 1,
+      "detail": "Le texte sur l'image 1 est trop près du bord supérieur et légèrement rogné par l'interface du lecteur."
+    },
+    {
+      "type": "mineur : …",
+      "image": 6,
+      "detail": "Le personnage est un peu trop petit sur l'image 6, ce qui nuit légèrement à la lisibilité de l'action sur mobile."
+    }
+  ],
+  "conseils": [
+    "Keep subtitles strictly within the safe vertical center zone to avoid overlapping with phone UI elements.",
+    "Maintain a consistent scale for the main character across all scenes to maximize visual continuity.",
+    "Increase contrast on dark UI overlays so they pop instantly on small mobile screens."
+  ]
+}
