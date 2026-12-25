@@ -1,0 +1,328 @@
+{
+  "id": "20261225-092920-bdebat",
+  "keyword": "BDEBAT",
+  "test": false,
+  "created": "2026-12-25T09:29:20+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51763046849",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-25T14:00:00+01:00",
+  "concept": {
+    "titre": "1996 Chicago Bulls vs 2017 Golden State Warriors",
+    "histoire": "The debate over the greatest single-season team in basketball history: Michael Jordan's 72-win defensive juggernaut versus Steph Curry and Kevin Durant's 16-1 playoff shooting powerhouse.",
+    "premiere_phrase": "The 1996 Bulls held opponents to just ninety-two points per game, but the 2017 Warriors posted a historic one-hundred-twenty-two offensive rating in the postseason.",
+    "recherche_wikipedia": [
+      "1995–96 Chicago Bulls season",
+      "2016–17 Golden State Warriors season"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "aee55d8e50b0"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "The 1995–96 Chicago Bulls set an NBA record at the time by finishing the regular season with a 72–10 record and winning the NBA championship. [A1]",
+      "Michael Jordan led the NBA in scoring with 30.4 points per game in 1995–96 while also recording 6.6 rebounds, 4.3 assists, and 2.2 steals per game to win the regular season MVP. [A1]",
+      "The 1995–96 Bulls achieved both the best team offensive rating and the best team defensive rating in the NBA. [A1]",
+      "Michael Jordan and Scottie Pippen were both selected to the All-NBA First Team and NBA All-Defensive First Team, with Dennis Rodman also making the All-Defensive First Team. [A1]",
+      "The 2016–17 Golden State Warriors finished the regular season with a 67–15 record and established the best playoff record in NBA history by going 16–1. [A3]",
+      "Golden State formed a core of four All-Stars by acquiring Kevin Durant during the off-season to play alongside Stephen Curry, Klay Thompson, and Draymond Green. [A3]",
+      "Stephen Curry hit 324 three-pointers during the regular season and set an NBA single-game record by making 13 three-pointers against New Orleans. [A3]",
+      "The Warriors became the first team in NBA history to start the postseason 15–0, setting a streak for the most consecutive playoff wins. [A3]"
+    ],
+    "mecanisme": [
+      "Bulls: Elite perimeter defenders apply relentless ball pressure at the point of attack to force turnovers and generate quick transition baskets.",
+      "Warriors: Unprecedented three-point shooting range stretches opposing defenses past the arc, creating wide-open drive-and-kick lanes across the floor.",
+      "Bulls: Dominant board-crashing forwards secure defensive rebounds to suppress second-chance scoring opportunities for opponents.",
+      "Warriors: Rapid ball movement and unselfish perimeter passing exploit defensive rotations until an open corner shooter is located.",
+      "Bulls: Mid-range isolation scoring and baseline wing cuts punish rim-protecting defenders in half-court execution.",
+      "Warriors: High-versatility defensive switching neutralizes individual isolation plays to spark immediate high-tempo counter-attacks."
+    ],
+    "composition": [],
+    "nuances": "Direct head-to-head comparisons across eras remain hypothetical due to significant shifts in officiating rules, defensive hand-checking regulations, pace of play, and three-point shooting volume between 1996 and 2017.",
+    "sources": [
+      {
+        "titre": "1995–96 Chicago Bulls season",
+        "url": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Chicago_Bulls_season"
+      },
+      {
+        "titre": "Michael Jordan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Jordan"
+      },
+      {
+        "titre": "2016–17 Golden State Warriors season",
+        "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Golden_State_Warriors_season"
+      },
+      {
+        "titre": "Warriors de Golden State",
+        "url": "https://fr.wikipedia.org/wiki/Warriors_de_Golden_State"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Seventy-two wins versus sixteen and one.",
+      "Which team rules basketball history?",
+      "Can anyone stop the 1996 Bulls?",
+      "Were the 2017 Warriors unbeatable?",
+      "The ultimate debate starts right now."
+    ],
+    "type_accroche": "chiffre",
+    "titre": "1996 Bulls vs 2017 Warriors",
+    "accroche": {
+      "petit": "SEVENTY-TWO WINS",
+      "grand": "VERSUS SIXTEEN AND ONE"
+    },
+    "plans": [
+      {
+        "texte": "Seventy-two wins for the Bulls.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "1996 BULLS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "72",
+          "unite": "wins",
+          "label": "regular season"
+        },
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Jordan led scoring every single night.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "M. JORDAN",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "30.4",
+          "unite": "ppg",
+          "label": "scoring leader"
+        },
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Defensive rating dominated the entire league.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "DEFENSE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "#1",
+          "unite": "rank",
+          "label": "defensive rating"
+        },
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Three stars locked down the defensive first team.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.3,
+            "label": "JORDAN",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "PIPPEN",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.7,
+            "label": "RODMAN",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "But the Warriors built a four star core.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "2017 WARRIORS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": "DURANT"
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Curry drained three hundred twenty four triples.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "S. CURRY",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "324",
+          "unite": "threes",
+          "label": "regular season"
+        },
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "Then they swept through the postseason.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "PLAYOFFS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "16-1",
+          "unite": "record",
+          "label": "postseason"
+        },
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Bulls or Warriors?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.27,
+            "label": "1996 BULLS",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "2017 WARRIORS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "1996 Bulls vs 2017 Warriors",
+      "description": "Comparing the two greatest teams in NBA history. Send this to the friend who always argues about basketball eras.",
+      "hashtags": [
+        "#Bulls",
+        "#Warriors",
+        "#Jordan",
+        "#Curry"
+      ]
+    },
+    "tiktok": {
+      "description": "The ultimate basketball debate: 1996 Bulls or 2017 Warriors? Send this to your teammate right now.",
+      "hashtags": [
+        "#Bulls",
+        "#Warriors",
+        "#Jordan",
+        "#Curry"
+      ]
+    },
+    "instagram": {
+      "description": "Seventy-two wins against sixteen and one. Who takes the crown? Send this to your most stubborn basketball friend.",
+      "hashtags": [
+        "#Bulls",
+        "#Warriors",
+        "#Jordan",
+        "#Curry"
+      ]
+    },
+    "narration": "Seventy-two wins for the Bulls. Jordan led scoring every single night. Defensive rating dominated the entire league. Three stars locked down the defensive first team. But the Warriors built a four star core. Curry drained three hundred twenty four triples. Then they swept through the postseason. Bulls or Warriors?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 9,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop faible car le texte à l'écran répète la voix ('72 wins') et ne montre pas assez d'action immédiate. Le scénario pèche par un léger déséquilibre dans le traitement des Warriors par rapport aux Bulls, et certaines stats (comme les 324 paniers à trois points) manquent de contextualisation percutante. Il faut rendre les visuels plus dynamiques et éviter la simple redondance texte/voix dès le premier plan."
+    },
+    "note": 79,
+    "sain": true
+  },
+  "refus": "79/100 au mieux"
+}

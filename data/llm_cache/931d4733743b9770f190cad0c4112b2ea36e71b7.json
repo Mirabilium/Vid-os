@@ -1,0 +1,309 @@
+{
+  "accroches_testees": [
+    "Seventy-two regular season wins, or sixteen and one?",
+    "Who wins between Jordan's Bulls and Curry's Warriors?",
+    "Nobody can agree on basketball's ultimate team.",
+    "Can any modern superteam stop Jordan's Bulls?",
+    "Two dynasties, but only one greatest team ever."
+  ],
+  "type_accroche": "chiffre",
+  "titre": "1996 Bulls vs 2017 Warriors: The Ultimate Debate",
+  "accroche": {
+    "petit": "GREATEST TEAM",
+    "grand": "1996 VS 2017"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "texte": "Seventy-two regular season wins, or sixteen and one?",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "1996 BULLS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "2017 WARRIORS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Nineteen ninety-six Chicago finished seventy-two and ten.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "label": "CHICAGO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "72-10",
+        "unite": "",
+        "label": "REGULAR SEASON"
+      },
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Jordan led the league with thirty point four points.",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "label": "JORDAN",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.8,
+            0.2
+          ]
+        },
+        {
+          "type": "panier",
+          "x": 0.8
+        }
+      ],
+      "chiffre": {
+        "valeur": "30.4",
+        "unite": "PPG",
+        "label": "SCORING TITLE"
+      }
+    },
+    {
+      "type": "scene",
+      "texte": "They held the NBA's best offensive and defensive rating.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "label": "BULLS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "NO. 1",
+        "unite": "",
+        "label": "OFFENSE & DEFENSE"
+      },
+      "accent": true
+    },
+    {
+      "type": "scene",
+      "texte": "Plus, Jordan, Pippen, and Rodman made All-Defensive First Team.",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "debout",
+          "label": "JORDAN",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "label": "PIPPEN",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "debout",
+          "label": "RODMAN",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "3",
+        "unite": "",
+        "label": "ALL-DEFENSE FIRST TEAM"
+      }
+    },
+    {
+      "type": "scene",
+      "texte": "But the twenty-seventeen Warriors brought four All-Stars.",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "label": "DURANT",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.6,
+          "pose": "debout",
+          "label": "THOMPSON",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "debout",
+          "label": "GREEN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "4",
+        "unite": "",
+        "label": "ALL-STARS"
+      },
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Curry sank three hundred twenty-four three-pointers.",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "label": "CURRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.85,
+            0.2
+          ]
+        },
+        {
+          "type": "panier",
+          "x": 0.85
+        }
+      ],
+      "chiffre": {
+        "valeur": "324",
+        "unite": "THREES",
+        "label": "REGULAR SEASON"
+      }
+    },
+    {
+      "type": "scene",
+      "texte": "And Golden State started the playoffs fifteen and zero.",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.6,
+          "label": "WARRIORS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "15-0",
+        "unite": "",
+        "label": "PLAYOFF START"
+      },
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "They took the title going sixteen and one.",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "celebre",
+          "label": "CHAMPIONS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.65
+        }
+      ],
+      "chiffre": {
+        "valeur": "16-1",
+        "unite": "",
+        "label": "BEST PLAYOFF RECORD"
+      },
+      "accent": true
+    },
+    {
+      "type": "scene",
+      "texte": "Ninety-six Bulls or seventeen Warriors?",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "1996 BULLS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "2017 WARRIORS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "?",
+        "unite": "",
+        "label": "YOUR PICK"
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "1996 Bulls vs 2017 Warriors: Who Wins?",
+    "description": "Chicago's 72-10 dominance faces Golden State's historic 16-1 playoff run. Which team takes a seven-game series?",
+    "hashtags": [
+      "#NBA",
+      "#Bulls",
+      "#Warriors"
+    ]
+  },
+  "tiktok": {
+    "description": "1996 Chicago Bulls vs 2017 Golden State Warriors. Seventy-two wins or sixteen and one: who wins a seven-game series?",
+    "hashtags": [
+      "#NBA",
+      "#Bulls",
+      "#Warriors"
+    ]
+  },
+  "instagram": {
+    "description": "Chicago's 72-win juggernaut or Oakland's 16-1 postseason powerhouse. Send this to the friend who always debates historic NBA teams.",
+    "hashtags": [
+      "#NBA",
+      "#ChicagoBulls",
+      "#GoldenStateWarriors"
+    ]
+  }
+}
