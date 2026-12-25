@@ -263,6 +263,14 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine.demarrage import a_la_main
         notify.send(a_la_main(n))
         return None
+    if c == "FICHIER" and len(parts) > 1:                 # FICHIER messi : vidéo longue déjà montée, déposée sur la branche envoi-messi
+        nom = parts[1].lower()
+        if from_poller:
+            ok = dispatch_github(f"FICHIER {nom}", False, raw=True)
+            return "📤 Envoi de la vidéo lancé." if ok else "❌ Impossible de lancer le workflow."
+        from usine.fichier import publier
+        notify.send(publier(nom))
+        return None
     if c in ("PUBLIER", "PUBLISH"):                       # poste une vidéo restée en kit manuel / échec
         args = [p.lower() for p in parts[1:]]
         force = any(a in ("force", "forcer") for a in args)
@@ -354,6 +362,13 @@ def poll():
             auto_slots()
     except Exception as e:                                # jamais bloquant pour le poller
         print(f"créneaux auto : {e}")
+    try:                                                  # vidéo longue déposée toute montée (data/envois.json)
+        from usine.fichier import a_lancer
+        nom = a_lancer()
+        if nom and not dispatch_github(f"FICHIER {nom}", False, raw=True):
+            notify.send(f"❌ Envoi « {nom} » : workflow non lancé. Écris FICHIER {nom} pour réessayer.")
+    except Exception as e:
+        print(f"envois : {e}")
     try:                                                  # posts Instagram en images (carrousels, débats, quiz)
         from usine.posts import passage
         passage()
