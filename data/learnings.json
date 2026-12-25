@@ -1,7 +1,19 @@
 {
-  "maj": "2026-12-24T06:29:31+00:00",
-  "nb_videos": 3,
+  "maj": "2026-12-25T06:33:52+00:00",
+  "nb_videos": 5,
   "theme": {
+    "DELIRE": {
+      "n": 2,
+      "note": -0.186,
+      "ecart": 0.488,
+      "fiable": false
+    },
+    "BMOTIVATION": {
+      "n": 1,
+      "note": -0.012,
+      "ecart": 1.0,
+      "fiable": false
+    },
     "TACTIQUE": {
       "n": 1,
       "note": 0.111,
@@ -13,23 +25,23 @@
       "note": 0.0,
       "ecart": 1.0,
       "fiable": false
-    },
-    "DELIRE": {
-      "n": 1,
-      "note": -0.238,
-      "ecart": 1.0,
-      "fiable": false
     }
   },
   "direction": {
     "documentaire": {
-      "n": 3,
-      "note": -0.085,
-      "ecart": 0.584,
+      "n": 5,
+      "note": -0.067,
+      "ecart": 0.459,
       "fiable": true
     }
   },
   "plat": {
+    "instagram": {
+      "n": 2,
+      "note": -0.006,
+      "ecart": 0.036,
+      "fiable": false
+    },
     "youtube": {
       "n": 3,
       "note": -0.085,
@@ -39,47 +51,59 @@
   },
   "format": {
     "short": {
-      "n": 3,
-      "note": -0.085,
-      "ecart": 0.584,
+      "n": 5,
+      "note": -0.067,
+      "ecart": 0.459,
       "fiable": true
     }
   },
   "duree": {
-    "30": {
+    "45": {
       "n": 2,
-      "note": -0.102,
-      "ecart": 0.7,
+      "note": 0.004,
+      "ecart": 0.011,
       "fiable": false
     },
-    "45": {
-      "n": 1,
-      "note": 0.0,
-      "ecart": 1.0,
-      "fiable": false
+    "30": {
+      "n": 3,
+      "note": -0.093,
+      "ecart": 0.579,
+      "fiable": true
     }
   },
   "look": {
+    "pixel": {
+      "n": 2,
+      "note": -0.186,
+      "ecart": 0.488,
+      "fiable": false
+    },
+    "neon": {
+      "n": 2,
+      "note": -0.01,
+      "ecart": 0.025,
+      "fiable": false
+    },
     "tableau": {
       "n": 1,
       "note": 0.111,
       "ecart": 1.0,
       "fiable": false
-    },
-    "neon": {
-      "n": 1,
-      "note": 0.0,
-      "ecart": 1.0,
-      "fiable": false
-    },
-    "pixel": {
-      "n": 1,
-      "note": -0.238,
-      "ecart": 1.0,
-      "fiable": false
     }
   },
   "type_accroche": {
+    "DELIRE": {
+      "n": 1,
+      "note": 0.006,
+      "ecart": 1.0,
+      "fiable": false
+    },
+    "BMOTIVATION": {
+      "n": 1,
+      "note": -0.012,
+      "ecart": 1.0,
+      "fiable": false
+    },
     "question": {
       "n": 1,
       "note": 0.111,
@@ -99,10 +123,15 @@
       "fiable": false
     }
   },
-  "accroches_top": [],
+  "accroches_top": [
+    "INSANE SAVE",
+    "for the dark shots."
+  ],
   "titres_top": [
     "The Third Man Run Explained : How Top Teams Break Pressing",
+    "The Goalkeeper Who Caught a Meteor",
     "The Striker Who Never Missed (Because He Never Shot)",
+    "The Empty Gym Debt",
     "Sunday League Striker vs Medusa (He Never Looks Up)"
   ],
   "accroches_flop": []
