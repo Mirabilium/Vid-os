@@ -1,0 +1,232 @@
+{
+  "accroches_testees": [
+    "The whistle blew ten minutes ago, but one of you is still losing.",
+    "Ten minutes after the buzzer, only one of you is sweating.",
+    "You missed the game-winner, but your teammate missed the mirror.",
+    "The final score was final, yet you are still fighting the ref.",
+    "Two players lost tonight, but only one is building."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Post-Loss Silence vs The Blame Game",
+  "accroche": {
+    "petit": "The final whistle blew.",
+    "grand": "YOU ARE STILL LOSING."
+  },
+  "plans": [
+    {
+      "texte": "The whistle blew ten minutes ago, but one of you is still losing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.72,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One watches his missed passes in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "REWATCHING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other spends the whole bus ride blaming the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "COMPLAINING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaine",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One brick goes up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.35,
+          "label": "BUILDING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.47,
+          "de": 0.2,
+          "a": 0.5,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other fades to grey.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "doute",
+          "puis": "allonge",
+          "vers": 0.65,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.77,
+          "de": 0.5,
+          "a": 0.5,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which seat are you taking on the ride home?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "YOUR CHOICE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "canape",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your teammate who never stops talking about the refs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Post-Loss Silence vs The Blame Game",
+    "description": "Two players lose the same game, but handle the defeat completely differently. Which one are you?",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training",
+      "#sports"
+    ]
+  },
+  "tiktok": {
+    "description": "The final whistle blew ten minutes ago, but one of you is still losing. Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#athlete",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "The post-loss silence or the blame game. Which side are you on? Send this to your teammate who always blames the refs.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#sports",
+      "#growth"
+    ]
+  }
+}

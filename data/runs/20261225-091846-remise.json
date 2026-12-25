@@ -1,0 +1,337 @@
+{
+  "id": "20261225-091846-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-25T09:18:46+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-25T22:00:00+01:00",
+  "concept": {
+    "titre": "The Post-Loss Silence vs The Blame Game",
+    "histoire": "Two teammates walk off after a brutal defeat; one re-watches his missed passes in the locker room, the other spends the entire bus ride complaining about the referee.",
+    "premiere_phrase": "The whistle blew ten minutes ago, but one of you is still losing.",
+    "recherche_wikipedia": [
+      "Sports psychology",
+      "Association football"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "07fdaf96f059"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "The whistle blew ten minutes ago, but one of you is still losing.",
+      "Two players leave the court, but only one is replaying the loss.",
+      "Your teammate is blaming the refs while you are rewatching the tape.",
+      "You lost the game, but your excuses started before the tip-off.",
+      "The final buzzer sounds, yet your teammate is already arguing with ghosts."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Post-Loss Silence vs The Blame Game",
+    "accroche": {
+      "petit": "THE FINAL BUZZER",
+      "grand": "TWO DIFFERENT DEFEATS"
+    },
+    "plans": [
+      {
+        "texte": "The whistle blew ten minutes ago, but one of you is still losing.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "marche",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "marche",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "While your point guard screams at the refs in the parking lot.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "pointe",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.72,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "You are sitting in a quiet locker room reviewing every missed rotation.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "doute",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.27,
+            "de": 0.2,
+            "a": 0.8,
+            "texte": "2026"
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "One player collects excuses like trading cards.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.4,
+            "gris": false
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "The other stacks actual bricks on a wall that never stops growing.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0.4,
+            "a": 0.8,
+            "gris": false
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the brutal math of the scoreboard.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "vers": 0.5,
+            "label": "THE GAP",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "84",
+          "unite": "%",
+          "label": "remain average"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Excuses burn fuel instantly and leave you stranded on empty.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "allonge",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0.8,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "Quiet accountability is the only currency that compounds over time.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "bras_leves",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "allonge",
+            "vers": 0.72,
+            "label": "THE BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 1,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "Which teammate are you texting this to right now?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "vers": 0.5,
+            "label": "TAG YOUR PARTNER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Post-Loss Silence vs The Blame Game",
+      "description": "Two players face defeat completely differently. Which one is your teammate?",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "Send this to the teammate who never stops complaining about the refs. #basketball #mindset #training",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "instagram": {
+      "description": "The post-loss silence hits different than the blame game. Send this to your shooting guard who needs to see it. #basketball #mindset #training",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "narration": "The whistle blew ten minutes ago, but one of you is still losing. While your point guard screams at the refs in the parking lot. You are sitting in a quiet locker room reviewing every missed rotation. One player collects excuses like trading cards. The other stacks actual bricks on a wall that never stops growing. But here is the brutal math of the scoreboard. Excuses burn fuel instantly and leave you stranded on empty. Quiet accountability is the only currency that compounds over time. Which teammate are you texting this to right now?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle rate la note maximale car le texte à l'écran répète la voix off de manière trop redondante dès la première seconde. De plus, le passage soudain d'un contexte basket ('point guard') à une métaphore de construction de mur ('stacks actual bricks') crée une confusion lexicale inutile pour une chaîne dédiée au football. Le rythme visuel fonctionne mais le scénario manque de rigueur thématique."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

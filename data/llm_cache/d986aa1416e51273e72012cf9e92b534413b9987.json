@@ -1,0 +1,232 @@
+{
+  "accroches_testees": [
+    "You are the winger when your team wins possession.",
+    "Why do you freeze while the ball moves?",
+    "Every counter attack exposes your invisible feet.",
+    "You watch the ball instead of building the path.",
+    "Ninety percent of wingers become statues in transition."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Runner vs The Ball Watcher",
+  "accroche": {
+    "petit": "You win possession,",
+    "grand": "YOU TURN TO STONE."
+  },
+  "plans": [
+    {
+      "texte": "You win possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "court",
+          "vers": 0.4,
+          "label": "SHADOW RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a path.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.47,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other turns into a statue.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The play dies instantly.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "allonge",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "DEAD PLAY",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.72,
+          "de": 1,
+          "a": 0
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You enter the blind spot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.7,
+          "label": "RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Or you just watch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one are you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag your static winger.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.65,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Runner vs The Ball Watcher",
+    "description": "Are you building the attack in transition or turning into a statue? Send this to your static teammate.",
+    "hashtags": [
+      "#winger",
+      "#tactics",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "Which winger are you in transition? Send this to the teammate who never makes the run.",
+    "hashtags": [
+      "#winger",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Two types of wingers during a counter attack. Send this to your static co-teammate.",
+    "hashtags": [
+      "#winger",
+      "#tactics",
+      "#football"
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "accroches_testees": [
+    "Max never let a ball past his gloves, but his team never scored.",
+    "He signed a dark contract to never concede another goal.",
+    "What if your team was mathematically banned from ever scoring?",
+    "Every game ends zero-zero when you sign the keeper's contract.",
+    "He stopped every single shot by trading away his team's goals."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper's Contract",
+  "accroche": {
+    "petit": "Never conceded.",
+    "grand": "Never scored."
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          [
+            0.45,
+            0.7
+          ]
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Max never let a ball past his gloves, but his team never scored a goal in open play."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "He signed a midnight pact under the stadium lights."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "*ZERO*",
+        "CONCEDED."
+      ],
+      "texte": "Zero goals allowed for five straight seasons."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "But his strikers watched every shot sail wide on purpose."
+    },
+    {
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Match 38",
+          "grand": "0 - 0",
+          "coin": "Again"
+        }
+      ],
+      "texte": "Every single league match ended in a scoreless draw."
+    },
+    {
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "But here is the catch no one expected."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          [
+            0.4,
+            0.6
+          ]
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "They reached every final through endless penalty shootouts."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom",
+      "texte": "He lifted the trophy without ever winning a normal match."
+    },
+    {
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "100%",
+        "petit": "clean sheet",
+        "legende": "unbeatable legend"
+      },
+      "texte": "Send this to the friend who always blames the striker."
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Never Conceded",
+    "description": "What happens when a goalkeeper signs a deal to never let a goal in, but his team can never score?",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#fiction"
+    ]
+  },
+  "tiktok": {
+    "description": "He never conceded a single goal, but his teammates were banned from scoring. Send to your goalie friend.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#story"
+    ]
+  },
+  "instagram": {
+    "description": "Zero goals conceded, zero goals scored. Send this to your striker friend who misses everything.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

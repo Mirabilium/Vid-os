@@ -1,0 +1,276 @@
+{
+  "id": "20261225-092635-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-25T09:26:35+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 3,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Sunday League vs Extraterrestres",
+    "histoire": "A pub team of chain-smoking defenders faces an alien mothership invasion by treating an interstellar death ray like an incoming cross from a terrible winger.",
+    "premiere_phrase": "The alien mothership hovered over the municipal pitch demanding Earth's surrender, but our right-back simply assumed it was a really high tactical drone.",
+    "recherche_wikipedia": [
+      "International Space Station"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "1163ff0d4967"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "The alien mothership hovered over the municipal pitch.",
+      "Can a Sunday league right-back stop an interstellar death ray?",
+      "Three chain-smoking defenders faced an alien invasion.",
+      "Earth was saved by a terrible winger's cross.",
+      "Prime defenders stopped an alien mothership with headers."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Sunday League vs Extraterrestres",
+    "accroche": {
+      "petit": "Alien mothership",
+      "grand": "Sunday league defense"
+    },
+    "plans": [
+      {
+        "texte": "The alien mothership hovered over the municipal pitch demanding surrender, but our right-back assumed it was just a tactical drone.",
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Big Dave never looked up before hitting a clearance.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.3,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "He treated the interstellar death ray like an incoming cross from a terrible winger.",
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.4,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.8,
+            0.2
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "With zero hesitation, he met it with a textbook forehead smash.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "The mothership suffered immediate structural failure.",
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Send this to your teammate who still cannot cross.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Sunday League vs Extraterrestres",
+      "description": "When an alien mothership attacks, a Sunday league defender just treats it like a bad cross.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#parody"
+      ]
+    },
+    "tiktok": {
+      "description": "When aliens invade but your right-back never looks up before clearing.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#funny"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to your teammate who clears everything out of bounds. Sunday league logic at its finest.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "The alien mothership hovered over the municipal pitch demanding surrender, but our right-back assumed it was just a tactical drone. Big Dave never looked up before hitting a clearance. He treated the interstellar death ray like an incoming cross from a terrible winger. With zero hesitation, he met it with a textbook forehead smash. The mothership suffered immediate structural failure. Send this to your teammate who still cannot cross.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {},
+    "note": 55,
+    "sain": true
+  },
+  "refus": "55/100 au mieux"
+}

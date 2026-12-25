@@ -1,0 +1,367 @@
+{
+  "id": "20261225-083932-bdebat",
+  "keyword": "BDEBAT",
+  "test": false,
+  "created": "2026-12-25T08:39:32+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-25T14:00:00+01:00",
+  "concept": {
+    "titre": "Lakers vs 76ers: The Ultimate Clash",
+    "histoire": "Two historic franchises face off in an epic debate over legacy and dominance. Which team truly defines basketball greatness across generations?",
+    "premiere_phrase": "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten.",
+    "recherche_wikipedia": [
+      "Los Angeles Lakers",
+      "Philadelphia 76ers"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "1a876950caa9"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "The Los Angeles Lakers have won 17 NBA championships in franchise history, second only to the Boston Celtics. [A1]",
+      "During the 1971–72 season, the Lakers won 33 consecutive games, setting the record for the longest winning streak in major American professional team sports. [A1]",
+      "In Game 6 of the 1980 NBA Finals, rookie Magic Johnson started at center for the injured Kareem Abdul-Jabbar, recording 42 points, 15 rebounds, and 7 assists to secure the title. [A1]",
+      "Prior to the 1999–2000 season, the Lakers hired Phil Jackson as head coach, who implemented the triangle offense alongside assistant Tex Winter. [A1]",
+      "The Philadelphia 76ers franchise has won three NBA championships, claiming titles in 1955 as the Syracuse Nationals, in 1967, and in 1983. [A3]",
+      "The 1966–67 Philadelphia 76ers set a regular season winning record at the time by finishing with 68 victories and 13 losses. [A4]",
+      "In the 2000–01 season, the 76ers reached the NBA Finals with a roster featuring the league MVP, Coach of the Year, Defensive Player of the Year, and Sixth Man of the Year. [A3]",
+      "Wilt Chamberlain led the 76ers to the 1967 title while winning regular season MVP with averages of 24.1 points, 24.2 rebounds, and 7.8 assists per game. [A4]"
+    ],
+    "mecanisme": [
+      "The Western Conference franchise executes a high-speed transition game driven by open-court playmaking following defensive rebounds.",
+      "The Eastern Conference franchise counters by establishing a patient offensive structure combined with aggressive perimeter pressure.",
+      "The Los Angeles offense transitions into half-court sets by structuring triple-threat geometric spacing around post options.",
+      "The Philadelphia roster anchors its system around dominant interior rim protection and opportunistic individual perimeter defense.",
+      "The Lakers coaching staff enforces operational discipline through structured early morning shooting sessions ahead of matchdays.",
+      "The 76ers management constructs playoff rosters by acquiring defensive specialists through key mid-season trades."
+    ],
+    "composition": [],
+    "nuances": "While the Los Angeles Lakers possess a substantial advantage in total championships won (17 to 3) and consistent finals appearances across multiple decades, the Philadelphia 76ers feature single-season teams—such as the 1966–67 and 1982–83 rosters—statistically recognized among the most dominant in professional basketball history.",
+    "sources": [
+      {
+        "titre": "Los Angeles Lakers",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+      },
+      {
+        "titre": "Lakers de Los Angeles",
+        "url": "https://fr.wikipedia.org/wiki/Lakers_de_Los_Angeles"
+      },
+      {
+        "titre": "Philadelphia 76ers",
+        "url": "https://en.wikipedia.org/wiki/Philadelphia_76ers"
+      },
+      {
+        "titre": "76ers de Philadelphie",
+        "url": "https://fr.wikipedia.org/wiki/76ers_de_Philadelphie"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten.",
+      "Seventeen championships or sixty-eight wins in a single season?",
+      "Can seventeen rings beat the most dominant single season ever?",
+      "Los Angeles stacked titles, but Philadelphia built ultimate dominance.",
+      "Which franchise truly defined basketball greatness across generations?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Lakers vs 76ers: The Ultimate Clash",
+    "accroche": {
+      "petit": "LAKERS VS 76ERS",
+      "grand": "ULTIMATE DYNASTY DEBATE"
+    },
+    "plans": [
+      {
+        "texte": "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "shoot",
+            "vers": 0.35,
+            "label": "LAKERS",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "pousse",
+            "vers": 0.65,
+            "label": "76ERS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.9,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "foule": {
+          "n": 20,
+          "rouges": [
+            2,
+            7,
+            14
+          ]
+        },
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The Lakers boast seventeen NBA championships in franchise history.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "bras_leves",
+            "label": "LA LAKERS",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.7,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "17",
+          "unite": "TITLES",
+          "label": "NBA Titles"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "They set the record with thirty-three consecutive wins.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "court",
+            "puis": "shoot",
+            "vers": 0.6,
+            "label": "1971-72 SQUAD",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.65,
+            "de": 0,
+            "a": 1,
+            "vers": [
+              0.85,
+              0.8
+            ]
+          }
+        ],
+        "chiffre": {
+          "valeur": "33",
+          "unite": "STREAK",
+          "label": "Consecutive Wins"
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Rookie Magic Johnson once dropped forty-two points starting at center.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "celebre",
+            "label": "MAGIC JOHNSON",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "42",
+          "unite": "PTS",
+          "label": "Game 6 Finals"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "But Philadelphia counters with unbelievable peak dominance.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "doute",
+            "label": "LAKERS",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "bras_leves",
+            "puis": "celebre",
+            "label": "PHILLY",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Their nineteen sixty-six team finished sixty-eight and thirteen.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "debout",
+            "label": "1966-67 76ERS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "68-13",
+          "unite": "REC",
+          "label": "Regular Season"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Wilt Chamberlain led them averaging twenty-four point two rebounds.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "bras_leves",
+            "puis": "shoot",
+            "label": "WILT CHAMBERLAIN",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "24.2",
+          "unite": "RPG",
+          "label": "1967 Season"
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Their two thousand one squad won four individual season awards.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "bras_leves",
+            "label": "2001 76ERS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "4",
+          "unite": "AWARDS",
+          "label": "MVP, DPOY, COTY, 6MOY"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Seventeen rings or peak dominance?",
+        "type": "texte",
+        "lignes": [
+          "17 RINGS OR",
+          "PEAK DOMINANCE?"
+        ]
+      },
+      {
+        "texte": "Lakers or 76ers?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "pointe",
+            "label": "LAKERS",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "pointe",
+            "label": "76ERS",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "Lakers vs 76ers: Ultimate Franchise Clash",
+      "description": "Seventeen titles across eras or unstoppable single-season peaks? We weigh the verified facts between Los Angeles and Philadelphia.",
+      "hashtags": [
+        "#NBA",
+        "#Lakers",
+        "#76ers"
+      ]
+    },
+    "tiktok": {
+      "description": "Lakers vs 76ers: 17 titles vs peak dominance. Which historic franchise truly rules basketball history?",
+      "hashtags": [
+        "#NBA",
+        "#Lakers",
+        "#76ers"
+      ]
+    },
+    "instagram": {
+      "description": "Lakers legacy or 76ers peak dominance? Send this to your favorite hoop debate partner.",
+      "hashtags": [
+        "#NBA",
+        "#Lakers",
+        "#76ers"
+      ]
+    },
+    "narration": "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten. The Lakers boast seventeen NBA championships in franchise history. They set the record with thirty-three consecutive wins. Rookie Magic Johnson once dropped forty-two points starting at center. But Philadelphia counters with unbelievable peak dominance. Their nineteen sixty-six team finished sixty-eight and thirteen. Wilt Chamberlain led them averaging twenty-four point two rebounds. Their two thousand one squad won four individual season awards. Seventeen rings or peak dominance? Lakers or 76ers?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche reste générique et manque d'impact immédiat ('history gets rewritten' convient à n'importe quel choc historique). En revanche, la structure du scénario est excellente : le comparatif 'succès historiques vs pic de domination' est équilibré, parfaitement illustré plan par plan et appuyé sur des chiffres exacts sans aucun remplissage."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

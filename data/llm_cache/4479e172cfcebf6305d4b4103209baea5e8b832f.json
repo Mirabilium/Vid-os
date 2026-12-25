@@ -1,0 +1,298 @@
+{
+  "accroches_testees": [
+    "Every keeper dives to guess, but Leo just stood completely still.",
+    "He never dived once in his entire professional career.",
+    "Strikers panicked because this goalkeeper refused to move.",
+    "A concrete street cage built the coldest keeper in history.",
+    "He won the championship penalty shootout without even moving."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Refused to Dive",
+  "accroche": {
+    "petit": "NO DIVING",
+    "grand": "FROZEN LEGEND"
+  },
+  "plans": [
+    {
+      "texte": "Every keeper dives to guess, but Leo just stood completely still.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.8,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He learned on concrete cages where diving meant bloody knees.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "So he trained his body to never flinch.",
+      "type": "pixel",
+      "decor": "gros_plan",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "In the pros, strikers expected him to pick a side.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.8,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "striker",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.2,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    },
+    {
+      "texte": "But when Leo stared without moving, panic set in.",
+      "type": "pixel",
+      "decor": "gros_plan",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Top forwards kept blasting shots directly into his chest.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.8,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": [
+          0.5,
+          0.3
+        ],
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Until the European final, against the coldest penalty taker alive.",
+      "type": "texte",
+      "lignes": [
+        "*EURO FINAL*",
+        "90TH MINUTE"
+      ]
+    },
+    {
+      "texte": "Ninety-ninth minute. The striker sprinted, froze, and chipped it down the middle.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.2,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1d2a6b",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": [
+          0.5,
+          0.4
+        ],
+        "t": 0.5,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Leo didn't bite. He caught the ball standing up.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.8,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to the keeper who refuses to dive.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Would you dive or stand your ground?",
+      "type": "pixel",
+      "decor": "gros_plan",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Refused to Dive",
+    "description": "What happens when a goalkeeper refuses to dive on penalties? Leo trained on street concrete to master the mind game.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "The goalkeeper who never dived in his entire career. Would you stay standing?",
+    "hashtags": [
+      "#footballstories",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "instagram": {
+    "description": "He learned to play on concrete, so he trained himself never to flinch. Send this to your team's goalkeeper!",
+    "hashtags": [
+      "#football",
+      "#goalkeepers",
+      "#penalties"
+    ]
+  }
+}

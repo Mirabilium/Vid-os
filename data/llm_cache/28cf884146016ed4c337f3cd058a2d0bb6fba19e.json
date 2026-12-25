@@ -1,0 +1,192 @@
+{
+  "accroches_testees": [
+    "You lost by two because someone played hero ball.",
+    "The game ended, but the real work just started.",
+    "Most players blame the ref, winners hit the gym.",
+    "One guy is shouting, the other is shooting.",
+    "Why do you blame your teammates for missed shots?"
+  ],
+  "type_accroche": "enjeu",
+  "titre": "The Last Shot Chaser vs The Gym Rat",
+  "accroche": {
+    "petit": "You lost by two,",
+    "grand": "because you played hero."
+  },
+  "plans": [
+    {
+      "texte": "You lost by two because someone played hero ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "HERO BALLER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "GYM RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "One guy is busy blaming the coaching staff.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.27,
+          "label": "HERO BALLER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The other is back in the dark, shooting free throws.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "GYM RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.5,
+          "texte": "LEVEL 1"
+        }
+      ]
+    },
+    {
+      "texte": "But here is the thing about being a hero.",
+      "type": "texte",
+      "lignes": [
+        "IT ONLY COMES BACK...",
+        "BECAUSE YOU FIRED IT."
+      ]
+    },
+    {
+      "texte": "The gym rat builds a legacy, brick by brick.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "GYM RAT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.5,
+          "a": 1,
+          "texte": "LEGACY"
+        }
+      ]
+    },
+    {
+      "texte": "The chaser just fades into the gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "HERO BALLER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Are you building or are you fading?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Tag your teammate.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Hero Ball vs The Gym Rat",
+    "description": "Are you the player who blames the coach, or the one putting in the work? Tag your teammate who needs to hear this.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#hoops",
+      "#grind"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you the hero or the worker? Send this to your teammate who never stops shooting.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mentalgame"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between a stat sheet and a legacy. Send this to your teammate who needs to get back in the gym.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#hustle"
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "accroches_testees": [
+    "Max never let a ball past his gloves, but his team never scored.",
+    "He signed a contract to never concede, at a terrible cost.",
+    "Zero goals conceded. Zero goals scored. Every game went to penalties.",
+    "Could you win every match if your team wasn't allowed to score?",
+    "He became the greatest goalkeeper alive by dooming his own attack."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper's Contract",
+  "accroche": {
+    "petit": "THE PRICE",
+    "grand": "OF PERFECTION"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Max never let a ball past his gloves, but his team never scored a single goal."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "He signed a secret deal. Clean sheets forever."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "The catch? His teammates were cursed to never score in open play."
+    },
+    {
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Match 01",
+          "grand": "Draw 0-0",
+          "coin": "Saved"
+        }
+      ],
+      "texte": "Every single match ended nil-nil."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "But here is the twist. They survived through infinite penalty shootouts."
+    },
+    {
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "Trophies piled up. The stadium cheered his name."
+    },
+    {
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "triste"
+      },
+      "texte": "Yet his strikers never smiled again."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "Perfection is a lonely cage."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "SEND TO",
+        "YOUR KEEPER"
+      ],
+      "texte": "Tag your wall."
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Never Conceded",
+    "description": "He signed a deal to never let a goal in, but his team could never score.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#storytime"
+    ]
+  },
+  "tiktok": {
+    "description": "Clean sheets forever, but at what cost? Send this to your goalkeeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#fiction"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate defensive sacrifice. Send this to the best shot-stopper you know.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

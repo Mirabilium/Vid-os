@@ -1,0 +1,279 @@
+{
+  "accroches_testees": [
+    "Why do elite midfielders look behind before every pass?",
+    "You lose the ball because you look too late.",
+    "De Bruyne scans the field four times every five seconds.",
+    "Average midfielders watch the ball, masterminds map the pitch.",
+    "The tackle hits you before your eyes find a teammate."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Pre-Scanning vs Reactionary Midfielders",
+  "accroche": {
+    "petit": "BEFORE THE PASS",
+    "grand": "PRE-SCANNING VS REACTION"
+  },
+  "plans": [
+    {
+      "texte": "Average midfielders watch the ball, masterminds map the pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.35,
+          "label": "PRE-SCANNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "REACTIONARY",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Two midfielders face the exact same high-pressure pass.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SCANNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "REACTIONARY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "One scans three times before the pass even arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "3 HEAD TURNS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "3",
+        "unite": "SCANS",
+        "label": "BEFORE TOUCH"
+      },
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.27,
+          "de": 0,
+          "a": 1,
+          "texte": "VISION"
+        }
+      ]
+    },
+    {
+      "texte": "He already maps his exit route.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "court",
+          "vers": 0.4,
+          "label": "EXIT MAPPED",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 0.5
+        }
+      ]
+    },
+    {
+      "texte": "One touch, and pressure completely vanishes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.45,
+          "label": "ESCAPED",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0.5,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "The reactionary midfielder looks only after receiving.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "LATE VISION",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "By then, the defender's tackle lands.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "puis": "allonge",
+          "vers": 0.72,
+          "label": "TACKLED",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaine",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "He freezes, loses it, and blames everyone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "NO PLAN",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "One constructs, the other stagnates completely.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "puis": "bras_leves",
+          "vers": 0.27,
+          "label": "BUILDING",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "agenouille",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ]
+    },
+    {
+      "texte": "Which midfielder are you tagging right now?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "Pre-Scanning vs Reactionary Midfielders",
+    "description": "Why elite central midfielders check their shoulder before the ball arrives. Learn how pre-scanning turns high pressure into open space.",
+    "hashtags": [
+      "#footballiq",
+      "#midfieldanalysis",
+      "#tacticalbreakdown"
+    ]
+  },
+  "tiktok": {
+    "description": "The difference between elite vision and getting tackled instantly. Are you scanning before receiving?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#midfielder",
+      "#tactics"
+    ]
+  },
+  "instagram": {
+    "description": "Pre-scanning maps your exit before the ball even lands. Send this to the teammate who always gets tackled from behind.",
+    "hashtags": [
+      "#footballskills",
+      "#midfieldmaestro",
+      "#soccercoaching"
+    ]
+  }
+}

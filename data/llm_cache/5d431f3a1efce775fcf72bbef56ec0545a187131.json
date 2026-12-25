@@ -1,0 +1,492 @@
+{
+  "accroches_testees": [
+    "Fifteen seconds decided forty-four years of waiting.",
+    "United thought they won the league at Sunderland.",
+    "Eighty-six points each, decided by eight goals.",
+    "Down two-one in stoppage time, City needed magic.",
+    "Fifteen seconds after United finished, Agüero struck."
+  ],
+  "type_accroche": "chiffre",
+  "titre": "The 15 Seconds That Decided the 2012 Premier League",
+  "accroche": {
+    "petit": "MAY 13, 2012",
+    "grand": "86 POINTS TIED"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Man City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "QPR",
+      "couleur": "#002b66"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Fifteen seconds decided forty-four years of waiting.",
+      "type": "terrain",
+      "titre": "FINAL DAY DRAMA",
+      "pions": [
+        {
+          "id": "agk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "alb",
+          "equipe": "A",
+          "n": 22,
+          "x": 8,
+          "y": 62
+        },
+        {
+          "id": "acb1",
+          "equipe": "A",
+          "n": 4,
+          "x": 26,
+          "y": 68
+        },
+        {
+          "id": "acb2",
+          "equipe": "A",
+          "n": 6,
+          "x": 42,
+          "y": 68
+        },
+        {
+          "id": "arb",
+          "equipe": "A",
+          "n": 5,
+          "x": 60,
+          "y": 62
+        },
+        {
+          "id": "adm",
+          "equipe": "A",
+          "n": 42,
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "acm1",
+          "equipe": "A",
+          "n": 21,
+          "x": 20,
+          "y": 42
+        },
+        {
+          "id": "acm2",
+          "equipe": "A",
+          "n": 7,
+          "x": 48,
+          "y": 42
+        },
+        {
+          "id": "alw",
+          "equipe": "A",
+          "n": 11,
+          "x": 12,
+          "y": 26
+        },
+        {
+          "id": "ast1",
+          "equipe": "A",
+          "n": 16,
+          "nom": "Agüero",
+          "x": 30,
+          "y": 20
+        },
+        {
+          "id": "ast2",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Džeko",
+          "x": 40,
+          "y": 18
+        },
+        {
+          "id": "bgk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "blb",
+          "equipe": "B",
+          "n": 3,
+          "x": 12,
+          "y": 14
+        },
+        {
+          "id": "bcb1",
+          "equipe": "B",
+          "n": 5,
+          "x": 26,
+          "y": 12
+        },
+        {
+          "id": "bcb2",
+          "equipe": "B",
+          "n": 6,
+          "x": 42,
+          "y": 12
+        },
+        {
+          "id": "brb",
+          "equipe": "B",
+          "n": 2,
+          "x": 56,
+          "y": 14
+        },
+        {
+          "id": "blm",
+          "equipe": "B",
+          "n": 7,
+          "x": 18,
+          "y": 24
+        },
+        {
+          "id": "bdm",
+          "equipe": "B",
+          "n": 4,
+          "x": 34,
+          "y": 22
+        },
+        {
+          "id": "brm",
+          "equipe": "B",
+          "n": 8,
+          "x": 50,
+          "y": 24
+        },
+        {
+          "id": "bcf",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 36
+        }
+      ],
+      "ballon": "acm2",
+      "focus": "ast1",
+      "zones": [
+        {
+          "x": 18,
+          "y": 6,
+          "w": 32,
+          "h": 16,
+          "couleur": "rouge",
+          "label": "BOX"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Both Manchester clubs entered locked on eighty-six points.",
+      "type": "terrain",
+      "titre": "TIED AT THE TOP",
+      "mouvements": [
+        {
+          "id": "acm2",
+          "a": [
+            44,
+            38
+          ]
+        },
+        {
+          "id": "adm",
+          "a": [
+            34,
+            42
+          ]
+        }
+      ],
+      "stats": [
+        {
+          "label": "Points",
+          "valeur": "86",
+          "unite": "pts"
+        }
+      ],
+      "ballon": "acm2"
+    },
+    {
+      "texte": "United won one-nil at Sunderland with Rooney.",
+      "type": "terrain",
+      "titre": "SUNDERLAND 0-1 UNITED",
+      "zones": [
+        {
+          "x": 2,
+          "y": 80,
+          "w": 64,
+          "h": 22,
+          "couleur": "vert",
+          "label": "UNITED PROVISIONAL CHAMPIONS"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Rooney",
+          "valeur": "1-0",
+          "unite": "FT"
+        }
+      ],
+      "ballon": "acm2"
+    },
+    {
+      "texte": "Meanwhile, City trailed two-one against QPR late.",
+      "type": "terrain",
+      "titre": "CITY 1-2 QPR",
+      "mouvements": [
+        {
+          "id": "bcb1",
+          "a": [
+            28,
+            10
+          ]
+        },
+        {
+          "id": "bcb2",
+          "a": [
+            40,
+            10
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 8,
+          "w": 28,
+          "h": 12,
+          "couleur": "rouge",
+          "label": "LOW BLOCK"
+        }
+      ],
+      "focus": "ast2",
+      "ballon": "acm2"
+    },
+    {
+      "texte": "In stoppage time, Edin Džeko headed the equalizer.",
+      "type": "terrain",
+      "titre": "91:14 EQUALIZER",
+      "fleches": [
+        {
+          "de": "acm2",
+          "a": "ast2",
+          "style": "passe"
+        },
+        {
+          "de": "ast2",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "ast2",
+          "a": [
+            36,
+            12
+          ]
+        },
+        {
+          "id": "bcb2",
+          "a": [
+            38,
+            11
+          ]
+        }
+      ],
+      "ballon": "ast2",
+      "effet": "impact"
+    },
+    {
+      "texte": "Two-two. Still not enough for the trophy.",
+      "type": "terrain",
+      "titre": "STILL SECOND",
+      "mouvements": [
+        {
+          "id": "ast1",
+          "a": [
+            32,
+            22
+          ]
+        },
+        {
+          "id": "acm1",
+          "a": [
+            24,
+            30
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 8,
+          "w": 48,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "MUST WIN"
+        }
+      ],
+      "ballon": "acm1"
+    },
+    {
+      "texte": "United's final whistle blew in Sunderland.",
+      "type": "terrain",
+      "titre": "WHISTLE BLOWN",
+      "fleches": [
+        {
+          "de": "acm1",
+          "a": "ast1",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "ast1",
+          "a": [
+            34,
+            18
+          ]
+        }
+      ],
+      "ballon": "ast1"
+    },
+    {
+      "texte": "Fifteen seconds later, Sergio Agüero charged inside.",
+      "type": "terrain",
+      "titre": "93:20 ATTACK",
+      "mouvements": [
+        {
+          "id": "ast1",
+          "a": [
+            36,
+            10
+          ]
+        },
+        {
+          "id": "bcb1",
+          "a": [
+            30,
+            9
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "ast1",
+          "a": [
+            36,
+            10
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "ast1",
+      "ballon": "ast1"
+    },
+    {
+      "texte": "He fired City to a three-two victory.",
+      "type": "terrain",
+      "titre": "AGUEROOO!",
+      "fleches": [
+        {
+          "de": "ast1",
+          "a": [
+            33,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "bgk",
+          "a": [
+            32,
+            6
+          ]
+        }
+      ],
+      "ballon": [
+        33,
+        2
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "City clinched their first title in forty-four years.",
+      "type": "terrain",
+      "titre": "CHAMPIONS",
+      "zones": [
+        {
+          "x": 14,
+          "y": 2,
+          "w": 40,
+          "h": 30,
+          "couleur": "vert",
+          "label": "TITLE WON"
+        }
+      ],
+      "ballon": [
+        33,
+        2
+      ]
+    },
+    {
+      "texte": "Sixty-four goal difference beat United's fifty-six.",
+      "type": "liste",
+      "items": [
+        "Points: Tied on 86",
+        "Man City GD: +64",
+        "Man United GD: +56"
+      ]
+    },
+    {
+      "texte": "Was this the craziest title finish ever?",
+      "type": "terrain",
+      "titre": "GREATEST FINISH?",
+      "focus": "ast1",
+      "ballon": [
+        33,
+        2
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How 15 Seconds Decided the 2012 Premier League",
+    "description": "Manchester City and Manchester United finished level on eighty-six points on May 13, 2012. Here is how stoppage time turned the title race in fifteen seconds.",
+    "hashtags": [
+      "#PremierLeague",
+      "#ManchesterCity",
+      "#Aguero"
+    ]
+  },
+  "tiktok": {
+    "description": "15 seconds after United's whistle blew, Sergio Agüero struck. Was 2012 the best title race finish in football history?",
+    "hashtags": [
+      "#PremierLeague",
+      "#ManCity",
+      "#Aguero"
+    ]
+  },
+  "instagram": {
+    "description": "Locked on eighty-six points, Manchester City needed two stoppage-time goals to secure their first title in forty-four years. Send this to a United fan.",
+    "hashtags": [
+      "#PremierLeague",
+      "#ManCity",
+      "#Aguero",
+      "#FootballHistory"
+    ]
+  }
+}

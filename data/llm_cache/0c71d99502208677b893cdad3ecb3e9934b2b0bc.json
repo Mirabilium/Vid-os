@@ -1,0 +1,239 @@
+{
+  "accroches_testees": [
+    "You just lost by twenty.",
+    "Why do you replay the loss?",
+    "The whistle blew ten minutes ago.",
+    "Your teammate is still arguing.",
+    "Ten minutes after the buzzer."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Post-Loss Silence vs The Blame Game",
+  "accroche": {
+    "petit": "TEN MINUTES AFTER",
+    "grand": "THE GAME IS OVER"
+  },
+  "plans": [
+    {
+      "texte": "The whistle blew ten minutes ago, but one of you is still losing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.27,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One walks back to review his own missed passes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.45,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0,
+          "a": 0.3,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other spends the entire bus ride blaming the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "ref was blind"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every missed call becomes a permanent excuse.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "chiffre": {
+        "valeur": "0",
+        "unite": "progress",
+        "label": "growth"
+      },
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the builder stacks mistakes into a foundation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "GROWING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.4,
+          "de": 0.3,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here's the exact moment your habits split.",
+      "type": "texte",
+      "lignes": [
+        "TWO PLAYERS.",
+        "ONE DIRECTION."
+      ]
+    },
+    {
+      "texte": "One of you wants to win tomorrow.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.6,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other just wants to feel right today.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which one are you texting right now?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Post-Loss Silence vs The Blame Game",
+    "description": "Two teammates walk off after a tough loss, but only one is actually preparing for the next game. Tag your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#teammates"
+    ]
+  },
+  "tiktok": {
+    "description": "One re-watches his missed passes, the other blames the ref. Send this to your teammate who never stops complaining.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#competitor"
+    ]
+  },
+  "instagram": {
+    "description": "The post-loss silence hits different when you are building instead of blaming. Send this to your teammate who needs to see it.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#mindset"
+    ]
+  }
+}

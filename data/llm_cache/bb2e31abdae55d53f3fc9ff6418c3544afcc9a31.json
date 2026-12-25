@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Everybody wants the game-winning buzzer-beater, but nobody wants the gym at four.",
+    "Why does your favorite scorer vanish in the fourth quarter?",
+    "Ninety percent of players quit before the arena lights even turn off.",
+    "You post workout clips, but your jumper still hits iron.",
+    "The hardest shot in basketball isn't a three-pointer, it's walking into an empty gym."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Jumper",
+  "accroche": {
+    "petit": "GLORY WANTS",
+    "grand": "NO SWEAT"
+  },
+  "plans": [
+    {
+      "texte": "Everybody wants the game-winning buzzer-beater, but nobody wants to be in the gym at four in the morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.7,
+            0.3
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two players leave the arena after a tough loss.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.4,
+          "label": "STAR 1",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "STAR 2",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One goes straight to social media to complain.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other goes to a dark gym.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He fixes his mechanics alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.4,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.7,
+            0.4
+          ]
+        },
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody claps for the shots you take by yourself.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "SILENCE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.2,
+          "texte": "SOLO"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who blames the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Jumper",
+    "description": "Who are you when the lights go out? Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Two players lose. One complains, the other works. Which one are you?",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The silent hours build the loudest players. Send this to the friend who needs to wake up early.",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#ballislife"
+    ]
+  }
+}

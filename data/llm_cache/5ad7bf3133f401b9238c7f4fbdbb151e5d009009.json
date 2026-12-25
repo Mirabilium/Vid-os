@@ -1,0 +1,332 @@
+{
+  "accroches_testees": [
+    "If you only play when people watch, you love attention.",
+    "Nobody claps for the shots you take alone.",
+    "Real killers practice when the gym is completely silent.",
+    "Do you love basketball, or do you love applause?",
+    "Ninety percent of players quit without an audience."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Basketball Mindset: The Silent Swish",
+  "accroche": {
+    "petit": "SILENT WORK",
+    "grand": "VALIDATION VS GAME"
+  },
+  "plans": [
+    {
+      "texte": "If you only play when people watch, you love attention.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "APPLAUSE SEEKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          1,
+          5,
+          10
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The loudest gym won't fix a weak jump shot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "WEAK FORM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 15,
+        "rouges": [
+          2,
+          8
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody claps for the shots you take at 5 AM.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.2,
+          "label": "SOLO WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "05:00"
+        },
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "0",
+        "unite": "claps",
+        "label": "AUDIENCE"
+      },
+      "accent": false
+    },
+    {
+      "texte": "True mastery makes zero noise.",
+      "type": "texte",
+      "lignes": [
+        "SILENT MASTERY",
+        "NO AUDIENCE NEEDED"
+      ]
+    },
+    {
+      "texte": "Chasing applause turns dedicated players into performers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.3,
+          "label": "PERFORMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.6,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "But here is the truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "THE RECKONING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Empty bleachers reveal who actually loves the game.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "marche",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "PURE LOVE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 0,
+        "rouges": []
+      },
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "FOCUS"
+      },
+      "accent": false
+    },
+    {
+      "texte": "The netless rim doesn't lie to you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SWISH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.75,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.75,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.75,
+            0.4
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Stop shooting for their eyes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "RESET",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Fall in love with the silent work.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.3,
+          "label": "GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "Are you a player or a performer?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.72,
+          "label": "PERFORMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Basketball Mindset: Stop Playing For Validation",
+    "description": "Basketball shooting motivation and private court grind. Do you practice for the game or for the crowd?",
+    "hashtags": [
+      "#basketballmindset",
+      "#hooptraining",
+      "#bmotivation"
+    ]
+  },
+  "tiktok": {
+    "description": "Basketball shooting practice dynamic. Do you love the game or just the crowd cheering?",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to that teammate who only tries when the bleachers are full.",
+    "hashtags": [
+      "#basketballmindset",
+      "#grindin-silence",
+      "#hoopslife"
+    ]
+  }
+}

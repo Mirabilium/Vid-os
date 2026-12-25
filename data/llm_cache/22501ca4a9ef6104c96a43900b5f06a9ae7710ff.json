@@ -1,0 +1,208 @@
+{
+  "accroches_testees": [
+    "You stop running the second your teammate passes.",
+    "Most wingers turn into statues during counterattacks.",
+    "You are the winger watching the ball move.",
+    "Why do you stop sprinting when the ball leaves your foot?",
+    "You create zero paths when your team wins possession."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Runner vs The Ball Watcher",
+  "accroche": {
+    "petit": "You stop running",
+    "grille": "WHEN POSSESSION CHANGES"
+  },
+  "plans": [
+    {
+      "texte": "You are the winger when your team wins possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.27,
+          "label": "BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "vers": 0.8,
+          "label": "PATH BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.5,
+          "a": 0.7,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a path to the goal while the play unfolds.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "PATH BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.4,
+          "gris": false,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other turns into a statue as the game dies.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "PATH BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.2,
+          "gris": true,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real transition trap.",
+      "type": "texte",
+      "lignes": [
+        "THE TRANSITION TRAP",
+        "YOU ALREADY LOST"
+      ]
+    },
+    {
+      "texte": "You wait for the perfect moment that never arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "croise",
+          "vers": 0.5,
+          "label": "THE WAITER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.3,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Prime wingers run into the blind spot instantly.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "vers": 0.8,
+          "label": "BLIND SPOT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag the teammate who never makes the run.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "TAG YOUR WINGER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Shadow Runner vs Ball Watcher",
+    "description": "Are you building paths or turning into a statue during transition? Send this to your winger.",
+    "hashtags": [
+      "#soccer",
+      "#tactics",
+      "#winger",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you building paths or turning into a statue? Send this to your winger. Tag them now. #soccer #tactics #winger #football"
+  },
+  "instagram": {
+    "description": "Are you building paths or turning into a statue during transition? Send this to the winger who never makes the run. #soccer #tactics #winger #football"
+  }
+}

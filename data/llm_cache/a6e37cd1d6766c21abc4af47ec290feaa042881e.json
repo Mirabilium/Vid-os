@@ -1,0 +1,246 @@
+{
+  "accroches_testees": [
+    "Everybody wants the buzzer-beater but hates the morning gym.",
+    "The 4 AM Jumper is not for everyone.",
+    "Most players lose the game before it even starts.",
+    "Why do some legends train while others complain?",
+    "Your jump shot is only as good as your 4 AM."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Jumper",
+  "accroche": {
+    "petit": "Everybody wants the ring,",
+    "grand": "nobody wants the morning."
+  },
+  "plans": [
+    {
+      "texte": "Everybody wants the ring, nobody wants the morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "THE DREAMER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The buzzer-beater feels great on social media.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "THE PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "POST"
+        }
+      ]
+    },
+    {
+      "texte": "But the game is lost in the comments section.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assise",
+          "puis": "assise",
+          "vers": 0.27,
+          "label": "THE COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "While one builds excuses, the other builds muscle.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.72,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "It is four in the morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.4,
+          "a": 0.4,
+          "texte": "04:00"
+        }
+      ]
+    },
+    {
+      "texte": "The gym is cold and pitch black.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Nobody claps for the shots taken alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "SWISH"
+        }
+      ]
+    },
+    {
+      "texte": "Hard work is a lonely profession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Yet it is the only way to the top.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "WIN"
+        }
+      ]
+    },
+    {
+      "texte": "Which one are you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Jumper: Why most fail",
+    "description": "True greatness happens when no one is watching. Send this to a teammate who needs to hear it.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to your teammate who complains about the loss but skips practice. Which one are you?",
+    "hashtags": [
+      "#basketball",
+      "#mentality",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "The arena doesn't lie. The gym doesn't lie. Send this to the person who needs to see it.",
+    "hashtags": [
+      "#basketball",
+      "#hustle",
+      "#mindset"
+    ]
+  }
+}

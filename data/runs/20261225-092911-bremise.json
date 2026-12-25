@@ -1,0 +1,34 @@
+{
+  "id": "20261225-092911-bremise",
+  "keyword": "BREMISE",
+  "test": false,
+  "created": "2026-12-25T09:29:11+00:00",
+  "status": "failed",
+  "step": "script (tour 2)",
+  "videos": {},
+  "errors": [
+    {
+      "t": "2026-12-25T09:35:20+00:00",
+      "msg": "LLMError: Aucun modèle Gemini n'a répondu: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)"
+    }
+  ],
+  "llm_calls": 3,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Last Shot Chaser vs The Gym Rat",
+    "histoire": "Two players after a buzzer-beater loss. One complains about who took the final shot while the other is already back on the court shooting free throws in the dark.",
+    "premiere_phrase": "You lost by two points because someone decided to play hero ball instead of making the extra pass.",
+    "recherche_wikipedia": [
+      "Los Angeles Lakers",
+      "Philadelphia 76ers"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "34d5200441c8"
+  },
+  "facts": {}
+}

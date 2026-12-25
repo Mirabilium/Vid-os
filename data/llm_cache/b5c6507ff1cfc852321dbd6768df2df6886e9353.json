@@ -1,0 +1,205 @@
+{
+  "accroches_testees": [
+    "Everybody wants the game-winning buzzer-beater.",
+    "Why do you still blame your point guard?",
+    "Four AM in the gym changes everything.",
+    "Nobody claps for the shots you take alone.",
+    "You missed the last shot because you scrolled instead."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Jumper",
+  "accroche": {
+    "petit": "Everybody wants the buzzer-beater",
+    "grand": "NOBODY WANTS FOUR AM"
+  },
+  "plans": [
+    {
+      "texte": "Everybody wants the game-winning buzzer-beater, but nobody wants to be in the gym at four in the morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8
+        },
+        {
+          "type": "ballon",
+          "x": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two players leave the arena after a tough loss.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "marche",
+          "puis": "tete_basse",
+          "vers": 0.35,
+          "label": "PLAYER A",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.65,
+          "label": "PLAYER B",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "porte",
+          "x": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One goes straight to social media to complain about his teammates.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "pousse",
+          "vers": 0.5,
+          "label": "PLAYER A",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5
+        },
+        {
+          "type": "canape",
+          "x": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While the other goes to a dark, empty gym to fix his mechanics.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "PLAYER B",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8
+        },
+        {
+          "type": "ballon",
+          "x": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "SILENCE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who needs to stay after practice.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOUR FRIEND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.2
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Jumper",
+    "description": "Two players after a loss. One picks up his phone, the other picks up a basketball.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training",
+      "#hustle"
+    ]
+  },
+  "tiktok": {
+    "description": "Everybody wants the glory, nobody wants the dark gym. Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#workethic",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between blaming and building. Send this to that one friend who needs to hear it.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training",
+      "#focus"
+    ]
+  }
+}

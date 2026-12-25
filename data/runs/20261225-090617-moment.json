@@ -1,0 +1,642 @@
+{
+  "id": "20261225-090617-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-25T09:06:17+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-25T22:00:00+01:00",
+  "concept": {
+    "titre": "93:20: The Balotelli Fall that Paralyzed QPR",
+    "histoire": "With seconds left on the clock in 2012, Manchester City's title dreams hinge on a desperate box entry. Mario Balotelli slips to the turf while sliding the ball forward, freezing two centre-backs who wait for a whistle while Sergio Agüero attacks the open lane.",
+    "premiere_phrase": "At ninety-three minutes and twenty seconds, a striker falling over created the one-yard window that won the Premier League.",
+    "recherche_wikipedia": [
+      "2011–12 Manchester City F.C. season",
+      "Sergio Agüero",
+      "Mario Balotelli"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "22db9e096fc0"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "The Balotelli Fall that Paralyzed QPR",
+    "faits_verifies": [
+      "Manchester City and Manchester United were locked on eighty-six points at the top of the table going into the final day of the season on May 13, 2012. [A2]",
+      "Manchester United secured a 1-0 win away at Sunderland thanks to a Wayne Rooney goal. [A2]",
+      "Manchester City trailed 2-1 at home against Queens Park Rangers late in the match. [A1]",
+      "Edin Džeko scored an equalizing goal in stoppage time to make it 2-2 against Queens Park Rangers. [A2]",
+      "Sergio Agüero scored the winning goal for Manchester City to defeat Queens Park Rangers 3-2. [A1]",
+      "Manchester City clinched their first league title in forty-four years on goal difference. [A1]",
+      "City's title-winning goal against QPR occurred fifteen seconds after the final whistle blew in Manchester United's match at Sunderland. [A1]",
+      "Manchester United finished as runners-up, level on points but losing the title on goal difference, sixty-four to fifty-six. [A2]",
+      "(anecdote) Manchester City's home kit featured a soundwave graphic on the front inspired by the club's anthem, Blue Moon. [A1]",
+      "(anecdote) Manchester United's Ryan Giggs broke Sir Bobby Charlton's record for the most starts on January 4, 2012, making his 757th start. [A2]"
+    ],
+    "anecdotes": [
+      "Manchester City's home kit featured a soundwave graphic on the front inspired by the club's anthem, Blue Moon. [A1]",
+      "Manchester United's Ryan Giggs broke Sir Bobby Charlton's record for the most starts on January 4, 2012, making his 757th start. [A2]"
+    ],
+    "personnages": [
+      {
+        "nom": "Sergio Agüero",
+        "etiquette": "title-winning goalscorer"
+      },
+      {
+        "nom": "Edin Džeko",
+        "etiquette": "stoppage-time equalizer"
+      },
+      {
+        "nom": "Wayne Rooney",
+        "etiquette": "sunderland matchwinner"
+      }
+    ],
+    "citations": [],
+    "nuances": "The specific detail of Mario Balotelli slipping while sliding the ball forward and freezing two center-backs is not mentioned in the text, though the dramatic comeback and Agüero's decisive role are fully documented.",
+    "archives": [
+      "Manchester City 2012 Premier League trophy celebration",
+      "Sergio Aguero Manchester City 2012",
+      "Etihad Stadium Manchester City fans 2012",
+      "Manchester United Premier League 2012"
+    ],
+    "sources": [
+      {
+        "titre": "2011–12 Manchester City F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Manchester_City_F.C._season"
+      },
+      {
+        "titre": "2011–12 Manchester United F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Manchester_United_F.C._season"
+      },
+      {
+        "titre": "Pep Guardiola",
+        "url": "https://fr.wikipedia.org/wiki/Pep_Guardiola"
+      }
+    ],
+    "articles_images": [
+      "Mancini_Nasri_Aguero.JPG",
+      "Josep_Guardiola_2023-10-04_Fußball,_Männer,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2797_(cropped).jpg"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Manchester United won the league for fifteen seconds.",
+      "Fifteen seconds decided forty-four years of league history.",
+      "Manchester City trailed QPR in stoppage time in 2012.",
+      "Eighty-six points each came down to fifteen frantic seconds.",
+      "City almost threw away forty-four years of waiting."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "93:20: The Fifteen Seconds That Decided the Title",
+    "accroche": {
+      "petit": "MAY 13, 2012",
+      "grand": "86 POINTS EACH"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Manchester City",
+        "couleur": "#6CABDD"
+      },
+      "B": {
+        "nom": "QPR",
+        "couleur": "#1D428A"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Manchester United won the league for fifteen seconds.",
+        "type": "terrain",
+        "titre": "MAY 13, 2012",
+        "ballon": "cm1",
+        "focus": "st2",
+        "pions": [
+          {
+            "id": "gk_a",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 96.0
+          },
+          {
+            "id": "cb1_a",
+            "equipe": "A",
+            "n": 4,
+            "x": 26.0,
+            "y": 55.0
+          },
+          {
+            "id": "cb2_a",
+            "equipe": "A",
+            "n": 6,
+            "x": 42.0,
+            "y": 55.0
+          },
+          {
+            "id": "lb_a",
+            "equipe": "A",
+            "n": 3,
+            "x": 10.0,
+            "y": 42.0
+          },
+          {
+            "id": "rb_a",
+            "equipe": "A",
+            "n": 2,
+            "x": 58.0,
+            "y": 42.0
+          },
+          {
+            "id": "cm1",
+            "equipe": "A",
+            "n": 42,
+            "x": 30.0,
+            "y": 32.0
+          },
+          {
+            "id": "cm2",
+            "equipe": "A",
+            "n": 18,
+            "x": 38.0,
+            "y": 32.0
+          },
+          {
+            "id": "lw_a",
+            "equipe": "A",
+            "n": 8,
+            "x": 14.0,
+            "y": 20.0
+          },
+          {
+            "id": "rw_a",
+            "equipe": "A",
+            "n": 7,
+            "x": 54.0,
+            "y": 20.0
+          },
+          {
+            "id": "st1",
+            "equipe": "A",
+            "nom": "Džeko",
+            "n": 10,
+            "x": 30.0,
+            "y": 14.0
+          },
+          {
+            "id": "st2",
+            "equipe": "A",
+            "nom": "Agüero",
+            "n": 16,
+            "x": 40.0,
+            "y": 16.0
+          },
+          {
+            "id": "gk_b",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "rb_b",
+            "equipe": "B",
+            "n": 2,
+            "x": 52.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb1_b",
+            "equipe": "B",
+            "n": 4,
+            "x": 40.0,
+            "y": 10.0
+          },
+          {
+            "id": "cb2_b",
+            "equipe": "B",
+            "n": 5,
+            "x": 28.0,
+            "y": 10.0
+          },
+          {
+            "id": "lb_b",
+            "equipe": "B",
+            "n": 3,
+            "x": 16.0,
+            "y": 12.0
+          },
+          {
+            "id": "dm_b",
+            "equipe": "B",
+            "n": 8,
+            "x": 34.0,
+            "y": 20.0
+          },
+          {
+            "id": "rm_b",
+            "equipe": "B",
+            "n": 7,
+            "x": 48.0,
+            "y": 24.0
+          },
+          {
+            "id": "lm_b",
+            "equipe": "B",
+            "n": 11,
+            "x": 20.0,
+            "y": 24.0
+          }
+        ],
+        "zones": [
+          {
+            "x": 20,
+            "y": 6,
+            "w": 28,
+            "h": 12,
+            "couleur": "rouge",
+            "label": "QPR BOX"
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Both Manchester clubs were tied on eighty-six points.",
+        "type": "terrain",
+        "titre": "LEVEL ON POINTS",
+        "ballon": "cm1",
+        "stats": [
+          {
+            "label": "Points",
+            "valeur": "86",
+            "unite": "pts"
+          }
+        ],
+        "fleches": [
+          {
+            "de": "cm1",
+            "a": "lw_a",
+            "style": "passe"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "lw_a",
+            "a": [
+              12.0,
+              14.0
+            ]
+          },
+          {
+            "id": "lb_b",
+            "a": [
+              14.0,
+              11.0
+            ]
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "At Sunderland, Wayne Rooney scored to win one-nil.",
+        "type": "terrain",
+        "titre": "SUNDERLAND 0-1 UNITED",
+        "ballon": "lw_a",
+        "stats": [
+          {
+            "label": "United live",
+            "valeur": "89",
+            "unite": "pts"
+          }
+        ],
+        "fleches": [
+          {
+            "de": "lw_a",
+            "a": "st1",
+            "style": "passe"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "st1",
+            "a": [
+              30.0,
+              11.0
+            ]
+          },
+          {
+            "id": "cb2_b",
+            "a": [
+              29.0,
+              9.0
+            ]
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Meanwhile, City trailed QPR two-one late at home.",
+        "type": "terrain",
+        "titre": "CITY 1-2 QPR",
+        "ballon": "cb2_b",
+        "zones": [
+          {
+            "x": 22,
+            "y": 6,
+            "w": 24,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "LOW BLOCK"
+          }
+        ],
+        "fleches": [
+          {
+            "de": "cb2_b",
+            "a": "dm_b",
+            "style": "adverse"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "dm_b",
+            "a": [
+              34.0,
+              18.0
+            ]
+          }
+        ],
+        "pions": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "United’s final whistle blew with the trophy secured.",
+        "type": "terrain",
+        "titre": "WHISTLE BLOWN",
+        "ballon": "cm2",
+        "focus": "cm2",
+        "mouvements": [
+          {
+            "id": "cm2",
+            "a": [
+              36.0,
+              24.0
+            ]
+          },
+          {
+            "id": "dm_b",
+            "a": [
+              35.0,
+              17.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "cm2",
+            "a": "st1",
+            "style": "passe"
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "But in stoppage time, Edin Džeko scored to make it two-two.",
+        "type": "terrain",
+        "titre": "91:14 DŽEKO",
+        "ballon": [
+          34.0,
+          4.0
+        ],
+        "focus": "st1",
+        "fleches": [
+          {
+            "de": "st1",
+            "a": [
+              34,
+              4
+            ],
+            "style": "tir"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "st1",
+            "a": [
+              31.0,
+              8.0
+            ]
+          },
+          {
+            "id": "gk_b",
+            "a": [
+              33.0,
+              5.0
+            ]
+          }
+        ],
+        "effet": "impact",
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "City still needed one more goal to claim the title.",
+        "type": "terrain",
+        "titre": "NEED ONE MORE",
+        "ballon": "cm1",
+        "mouvements": [
+          {
+            "id": "cm1",
+            "a": [
+              32.0,
+              22.0
+            ]
+          },
+          {
+            "id": "st2",
+            "a": [
+              38.0,
+              14.0
+            ]
+          },
+          {
+            "id": "cb1_b",
+            "a": [
+              39.0,
+              9.0
+            ]
+          },
+          {
+            "id": "st1",
+            "a": [
+              31.0,
+              9.8
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "cm1",
+            "a": "st2",
+            "style": "passe"
+          }
+        ],
+        "zones": [
+          {
+            "x": 34,
+            "y": 6,
+            "w": 12,
+            "h": 10,
+            "couleur": "vert",
+            "label": "GAP"
+          }
+        ],
+        "pions": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Then, Sergio Agüero struck to win three-two.",
+        "type": "terrain",
+        "titre": "93:20 AGÜERO",
+        "ballon": [
+          35.0,
+          3.0
+        ],
+        "focus": "st2",
+        "fleches": [
+          {
+            "de": "st2",
+            "a": [
+              35,
+              3
+            ],
+            "style": "tir"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "st2",
+            "a": [
+              36.0,
+              8.0
+            ]
+          },
+          {
+            "id": "cb1_b",
+            "a": [
+              37.0,
+              8.0
+            ]
+          },
+          {
+            "id": "gk_b",
+            "a": [
+              34.0,
+              5.0
+            ]
+          }
+        ],
+        "effet": "impact",
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "It arrived fifteen seconds after United’s game ended.",
+        "type": "terrain",
+        "titre": "+15 SECONDS",
+        "ballon": [
+          35.0,
+          3.0
+        ],
+        "stats": [
+          {
+            "label": "Gap",
+            "valeur": "15",
+            "unite": "sec"
+          }
+        ],
+        "focus": "st2",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "City won their first title in forty-four years on goal difference: sixty-four to fifty-six.",
+        "type": "texte",
+        "lignes": [
+          "*44 YEARS*",
+          "GOAL DIFFERENCE",
+          "*64 TO 56*"
+        ]
+      },
+      {
+        "texte": "Was this the greatest Premier League ending ever?",
+        "type": "liste",
+        "items": [
+          "91:14 Džeko equalizer",
+          "93:20 Agüero winner",
+          "15 seconds after United"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "Agüero 93:20: The 15 Seconds That Shocked the World",
+      "description": "Manchester United celebrated the Premier League title for exactly fifteen seconds in 2012. Here is how Manchester City flipped history at the final whistle.",
+      "hashtags": [
+        "#ManchesterCity",
+        "#PremierLeague",
+        "#Aguero"
+      ]
+    },
+    "tiktok": {
+      "description": "United had won the title for fifteen seconds until 93:20 happened. Greatest finish in league history?",
+      "hashtags": [
+        "#ManchesterCity",
+        "#Aguero",
+        "#PremierLeague"
+      ]
+    },
+    "instagram": {
+      "description": "United were champions for fifteen seconds until Manchester City made history. Send this to a friend who remembers where they were at 93:20.",
+      "hashtags": [
+        "#ManchesterCity",
+        "#Aguero",
+        "#PremierLeague"
+      ]
+    },
+    "narration": "Manchester United won the league for fifteen seconds. Both Manchester clubs were tied on eighty-six points. At Sunderland, Wayne Rooney scored to win one-nil. Meanwhile, City trailed QPR two-one late at home. United’s final whistle blew with the trophy secured. But in stoppage time, Edin Džeko scored to make it two-two. City still needed one more goal to claim the title. Then, Sergio Agüero struck to win three-two. It arrived fifteen seconds after United’s game ended. City won their first title in forty-four years on goal difference: sixty-four to fifty-six. Was this the greatest Premier League ending ever?",
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche verbale est percutante et pose un paradoxe immédiat ('won the league for fifteen seconds'), mais le premier plan visuel reste totalement figé (aucune flèche ni mouvement sur le terrain), ce qui limite l'impact pour un utilisateur qui scroll sans le son. Le déroulé narratif est très rythmé et colle parfaitement aux plans tactiques. L'histoire est ultra-connue, mais l'angle chronologique resserré sur les 15 secondes d'écart maintient une bonne tension."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

@@ -1,0 +1,275 @@
+{
+  "accroches_testees": [
+    "You are the winger when your team wins possession.",
+    "Prime wingers choose between running or watching.",
+    "Ninety percent of wingers freeze when the ball moves.",
+    "Why does your winger turn into a statue on counters?",
+    "Every counter-attack exposes two entirely different players."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shadow Runner vs The Ball Watcher",
+  "accroche": {
+    "petit": "Counter-attack exposed:",
+    "grand": "RUN OR WATCH."
+  },
+  "plans": [
+    {
+      "texte": "You are the winger when your team wins possession.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.35,
+          "label": "THE SHADOW RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THE BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One attacks the blind spot instantly.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.45,
+          "label": "THE SHADOW RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.6,
+            0.5
+          ]
+        },
+        {
+          "type": "mur",
+          "x": 0.49,
+          "de": 0.8,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other treats the ball like a monument.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.2,
+          "a": 0.2,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real difference.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "pousse",
+          "puis": "pointe",
+          "vers": 0.45,
+          "label": "THE SHADOW RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "THE BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "84",
+        "unite": "%",
+        "label": "attacks space"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a path to the goal.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "pointe",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "THE SHADOW RUNNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "escalier",
+          "x": 0.55,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other turns into a statue as the play dies.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "agenouille",
+          "vers": 0.72,
+          "label": "THE BALL WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaine",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which winger are you passing to?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.35,
+          "label": "THE SHADOW",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.65,
+          "pose": "agenouille",
+          "puis": "agenouille",
+          "vers": 0.65,
+          "label": "THE STATUE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shadow Runner vs The Ball Watcher",
+    "description": "Two wingers in transition play: one attacks space while the other watches. Which one is your teammate?",
+    "hashtags": [
+      "#winger",
+      "#tactics",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "Every team has both players. Send this to the winger who never runs.",
+    "hashtags": [
+      "#winger",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal struggle on every counter-attack. Tag your favorite ball watcher.",
+    "hashtags": [
+      "#winger",
+      "#football",
+      "#tactics"
+    ]
+  }
+}

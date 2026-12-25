@@ -1,0 +1,424 @@
+{
+  "accroches_testees": [
+    "Fifteen seconds decided forty-four years of agony.",
+    "United won their match before City stole the trophy.",
+    "Eighty-six points each came down to goal difference.",
+    "Trailing late in stoppage time, City needed two goals.",
+    "Most teams surrender when trailing in stoppage time."
+  ],
+  "type_accroche": "chiffre",
+  "titre": "The 15 Seconds That Decided the Premier League",
+  "accroche": {
+    "petit": "15 SECONDS",
+    "grand": "44 YEARS OVER"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Manchester City",
+      "couleur": "#6cabdd"
+    },
+    "B": {
+      "nom": "Queens Park Rangers",
+      "couleur": "#002f6c"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Fifteen seconds decided forty-four years of agony.",
+      "type": "terrain",
+      "titre": "MAY 13, 2012",
+      "pions": [
+        {
+          "id": "agk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "arb",
+          "equipe": "A",
+          "n": 5,
+          "x": 58,
+          "y": 62
+        },
+        {
+          "id": "acb1",
+          "equipe": "A",
+          "n": 4,
+          "x": 42,
+          "y": 68
+        },
+        {
+          "id": "acb2",
+          "equipe": "A",
+          "n": 6,
+          "x": 26,
+          "y": 68
+        },
+        {
+          "id": "alb",
+          "equipe": "A",
+          "n": 22,
+          "x": 10,
+          "y": 62
+        },
+        {
+          "id": "acm1",
+          "equipe": "A",
+          "n": 42,
+          "x": 30,
+          "y": 50
+        },
+        {
+          "id": "acm2",
+          "equipe": "A",
+          "n": 18,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "arw",
+          "equipe": "A",
+          "n": 7,
+          "x": 56,
+          "y": 32
+        },
+        {
+          "id": "acam",
+          "equipe": "A",
+          "n": 21,
+          "x": 34,
+          "y": 35
+        },
+        {
+          "id": "adzeko",
+          "nom": "Džeko",
+          "equipe": "A",
+          "n": 10,
+          "x": 24,
+          "y": 18
+        },
+        {
+          "id": "aaguero",
+          "nom": "Agüero",
+          "equipe": "A",
+          "n": 16,
+          "x": 44,
+          "y": 20
+        },
+        {
+          "id": "bgk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "brb",
+          "equipe": "B",
+          "n": 2,
+          "x": 54,
+          "y": 14
+        },
+        {
+          "id": "bcb1",
+          "equipe": "B",
+          "n": 5,
+          "x": 40,
+          "y": 12
+        },
+        {
+          "id": "bcb2",
+          "equipe": "B",
+          "n": 6,
+          "x": 28,
+          "y": 12
+        },
+        {
+          "id": "blb",
+          "equipe": "B",
+          "n": 3,
+          "x": 14,
+          "y": 14
+        },
+        {
+          "id": "brm",
+          "equipe": "B",
+          "n": 7,
+          "x": 56,
+          "y": 26
+        },
+        {
+          "id": "bcm1",
+          "equipe": "B",
+          "n": 4,
+          "x": 38,
+          "y": 24
+        },
+        {
+          "id": "bcm2",
+          "equipe": "B",
+          "n": 8,
+          "x": 30,
+          "y": 24
+        },
+        {
+          "id": "blm",
+          "equipe": "B",
+          "n": 11,
+          "x": 12,
+          "y": 26
+        },
+        {
+          "id": "bst",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 38
+        }
+      ],
+      "ballon": "acam",
+      "focus": "aaguero"
+    },
+    {
+      "texte": "Both Manchester giants entered the final day locked on eighty-six points.",
+      "type": "texte",
+      "lignes": [
+        "*86* POINTS EACH",
+        "FINAL DAY SHOWDOWN"
+      ]
+    },
+    {
+      "texte": "United sealed a one-nil victory at Sunderland behind Wayne Rooney.",
+      "type": "terrain",
+      "titre": "RIVAL RESULT",
+      "stats": [
+        {
+          "label": "Rooney Goal",
+          "valeur": "1-0",
+          "unite": "FINAL"
+        }
+      ]
+    },
+    {
+      "texte": "Meanwhile, City trailed two-one at home against Queens Park Rangers.",
+      "type": "terrain",
+      "titre": "CITY TRAILING 1-2",
+      "zones": [
+        {
+          "x": 18,
+          "y": 8,
+          "w": 32,
+          "h": 16,
+          "couleur": "rouge",
+          "label": "QPR BLOCK"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "bcb1",
+          "a": [
+            38,
+            10
+          ]
+        },
+        {
+          "id": "bcb2",
+          "a": [
+            30,
+            10
+          ]
+        }
+      ],
+      "ballon": "acam"
+    },
+    {
+      "texte": "Stoppage time arrived.",
+      "type": "texte",
+      "lignes": [
+        "*90+* MINUTES",
+        "TITLE SLIPPING AWAY"
+      ]
+    },
+    {
+      "texte": "Edin Džeko struck first, hammering home the equalizer for two-two.",
+      "type": "terrain",
+      "titre": "DŽEKO 2-2",
+      "fleches": [
+        {
+          "de": "acam",
+          "a": "adzeko",
+          "style": "passe"
+        },
+        {
+          "de": "adzeko",
+          "a": [
+            32,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "adzeko",
+          "a": [
+            30,
+            8
+          ]
+        },
+        {
+          "id": "bgk",
+          "a": [
+            31,
+            5
+          ]
+        }
+      ],
+      "ballon": "adzeko",
+      "focus": "adzeko",
+      "effet": "impact"
+    },
+    {
+      "texte": "But a draw still handed United the crown on points.",
+      "type": "terrain",
+      "titre": "STILL NOT ENOUGH",
+      "zones": [
+        {
+          "x": 20,
+          "y": 6,
+          "w": 28,
+          "h": 14,
+          "couleur": "rouge",
+          "label": "MUST SCORE"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "aaguero",
+          "a": [
+            40,
+            16
+          ]
+        }
+      ],
+      "ballon": "acm1"
+    },
+    {
+      "texte": "Sunderland's final whistle blew. United celebrated as champions.",
+      "type": "texte",
+      "lignes": [
+        "WHISTLE BLOWN",
+        "*UNITED* CHAMPIONS?"
+      ]
+    },
+    {
+      "texte": "Exactly fifteen seconds later, Sergio Agüero broke into the box.",
+      "type": "terrain",
+      "titre": "93:20 ATTACK",
+      "mouvements": [
+        {
+          "id": "aaguero",
+          "a": [
+            38,
+            8
+          ]
+        },
+        {
+          "id": "bcb1",
+          "a": [
+            37,
+            7
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "acm2",
+          "a": "aaguero",
+          "style": "passe"
+        },
+        {
+          "de": "aaguero",
+          "a": [
+            38,
+            8
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "aaguero",
+      "focus": "aaguero"
+    },
+    {
+      "texte": "Agüero smashed it home to make it three-two!",
+      "type": "terrain",
+      "titre": "AGÜEROOOOO!",
+      "fleches": [
+        {
+          "de": "aaguero",
+          "a": [
+            36,
+            1
+          ],
+          "style": "tir"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "bgk",
+          "a": [
+            34,
+            3
+          ]
+        }
+      ],
+      "ballon": [
+        36,
+        1
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "City clinched the title on goal difference, sixty-four to fifty-six.",
+      "type": "liste",
+      "items": [
+        "Points level: 86 each",
+        "Goal difference: +64 to +56",
+        "First title in 44 years"
+      ]
+    },
+    {
+      "texte": "Was this the greatest Premier League finish ever?",
+      "type": "terrain",
+      "titre": "THE GREATEST EVER?",
+      "focus": "aaguero"
+    }
+  ],
+  "youtube": {
+    "titre": "How 15 Seconds Decided the 2012 Premier League",
+    "description": "Manchester City and Manchester United finished level on 86 points in 2012. Here is how stoppage time decided the title on goal difference.",
+    "hashtags": [
+      "#ManchesterCity",
+      "#Aguero",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "How 15 seconds changed 44 years of football history. Was 93:20 the greatest finale ever?",
+    "hashtags": [
+      "#football",
+      "#mancity",
+      "#premierleague"
+    ]
+  },
+  "instagram": {
+    "description": "Fifteen seconds after Manchester United's match ended, Sergio Agüero struck. Send this to a friend who remembers 93:20.",
+    "hashtags": [
+      "#premierleague",
+      "#mancity",
+      "#aguero"
+    ]
+  }
+}

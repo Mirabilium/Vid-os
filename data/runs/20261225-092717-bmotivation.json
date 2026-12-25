@@ -1,0 +1,291 @@
+{
+  "id": "20261225-092717-bmotivation",
+  "keyword": "BMOTIVATION",
+  "test": false,
+  "created": "2026-12-25T09:27:17+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The 4 AM Jumper",
+    "histoire": "Two players leave the arena after a tough loss. One goes straight to social media to complain about his teammates, while the other goes to a dark, empty gym to fix his mechanics.",
+    "premiere_phrase": "Everybody wants the game-winning buzzer-beater, but nobody wants to be in the gym at four in the morning.",
+    "recherche_wikipedia": [
+      "Basketball"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "876246696312"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Everybody wants the buzzer-beater but hates the morning gym.",
+      "The 4 AM Jumper is not for everyone.",
+      "Most players lose the game before it even starts.",
+      "Why do some legends train while others complain?",
+      "Your jump shot is only as good as your 4 AM."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 4 AM Jumper",
+    "accroche": {
+      "petit": "Everybody wants the ring,",
+      "grand": "nobody wants the morning."
+    },
+    "plans": [
+      {
+        "texte": "Everybody wants the ring, nobody wants the morning.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "THE DREAMER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "The buzzer-beater feels great on social media.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "celebre",
+            "vers": 0.5,
+            "label": "THE PLAYER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": "POST"
+          }
+        ]
+      },
+      {
+        "texte": "But the game is lost in the comments section.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assise",
+            "puis": "assise",
+            "vers": 0.27,
+            "label": "THE COMPLAINER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "While one builds excuses, the other builds muscle.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.27,
+            "label": "THE COMPLAINER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "marche",
+            "puis": "marche",
+            "vers": 0.72,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "It is four in the morning.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0.4,
+            "a": 0.4,
+            "texte": "04:00"
+          }
+        ]
+      },
+      {
+        "texte": "The gym is cold and pitch black.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "Nobody claps for the shots taken alone.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.8,
+            "de": 0,
+            "a": 1,
+            "texte": "SWISH"
+          }
+        ]
+      },
+      {
+        "texte": "Hard work is a lonely profession.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "marche",
+            "puis": "marche",
+            "vers": 0.5,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "Yet it is the only way to the top.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "bras_leves",
+            "puis": "bras_leves",
+            "vers": 0.5,
+            "label": "THE GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "WIN"
+          }
+        ]
+      },
+      {
+        "texte": "Which one are you?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.3,
+            "label": "COMPLAINER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.7,
+            "label": "GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "The 4 AM Jumper: Why most fail",
+      "description": "True greatness happens when no one is watching. Send this to a teammate who needs to hear it.",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#grind"
+      ]
+    },
+    "tiktok": {
+      "description": "Send this to your teammate who complains about the loss but skips practice. Which one are you?",
+      "hashtags": [
+        "#basketball",
+        "#mentality",
+        "#grind"
+      ]
+    },
+    "instagram": {
+      "description": "The arena doesn't lie. The gym doesn't lie. Send this to the person who needs to see it.",
+      "hashtags": [
+        "#basketball",
+        "#hustle",
+        "#mindset"
+      ]
+    },
+    "narration": "Everybody wants the ring, nobody wants the morning. The buzzer-beater feels great on social media. But the game is lost in the comments section. While one builds excuses, the other builds muscle. It is four in the morning. The gym is cold and pitch black. Nobody claps for the shots taken alone. Hard work is a lonely profession. Yet it is the only way to the top. Which one are you?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre juste 'THE DREAMER' debout sans action marquante pour un spectateur sans son, ce qui pèse lourdement sur la note (plafonnée à 14 max selon les règles). Le scénario est bien ficelé avec un contraste net entre le joueur des réseaux et le travailleur de l'ombre, et chaque plan illustre correctement le propos. Il faut dynamiser le premier plan pour captiver immédiatement l'attention du feed."
+    },
+    "note": 87,
+    "sain": true
+  },
+  "refus": "87/100 au mieux"
+}

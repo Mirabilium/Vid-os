@@ -1,0 +1,278 @@
+{
+  "accroches_testees": [
+    "Every keeper dives to guess, but Leo stood completely still.",
+    "Strikers panic when a goalkeeper refuses to move.",
+    "Most goalkeepers dive, but Leo never moved a muscle.",
+    "What if a goalkeeper never dived a single time?",
+    "He stopped every penalty by standing completely still."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Refused to Dive",
+  "accroche": {
+    "petit": "NEVER DIVED",
+    "grand": "THE FROZEN KEEPER"
+  },
+  "plans": [
+    {
+      "texte": "Every keeper dives to guess, but Leo stood completely still.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "In street cages, diving meant bloody knees.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      }
+    },
+    {
+      "texte": "So he trained his eyes to never flinch.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "In the pros, strikers panicked at his frozen stare.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "striker",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.2,
+          "action": "court",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "They overthought their shots and missed completely.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": [
+          0.85,
+          0.3
+        ],
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "European final. 90th minute. Penalty kick.",
+      "type": "texte",
+      "lignes": [
+        "90TH MINUTE",
+        "PENALTY KICK"
+      ]
+    },
+    {
+      "texte": "The world's coldest striker chipped a slow Panenka.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker_star",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.2,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": [
+          0.5,
+          0.3
+        ],
+        "t": 0.8,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Leo stayed standing and caught it mid-air.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.4
+        ],
+        "a": [
+          0.5,
+          0.25
+        ],
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He won the cup without diving once.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Send this to your team's penalty taker.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Refused to Dive",
+    "description": "Leo learned to play on concrete, where diving meant pain. In the pros, his refusal to move broke every striker's mind.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "What happens when a goalkeeper refuses to dive? Send this to your penalty taker.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "instagram": {
+    "description": "He won a European final without touching the grass once. Send this to your team's penalty taker.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  }
+}

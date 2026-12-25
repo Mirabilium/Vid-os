@@ -1,0 +1,217 @@
+{
+  "accroches_testees": [
+    "Max never let a ball past his gloves.",
+    "He signed a contract to never concede a goal.",
+    "Max kept every clean sheet but paid a price.",
+    "His team never scored, but he never lost.",
+    "The goalkeeper who sold his team's goals."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper's Contract",
+  "accroche": {
+    "petit": "A perfect wall.",
+    "grand": "Zero goals allowed."
+  },
+  "plans": [
+    {
+      "texte": "Max never let a ball pass his gloves.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "But his team never scored a goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He made a deal for total dominance.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Every game ended in a draw.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "League Match",
+          "grand": "0-0",
+          "coin": "Full time"
+        }
+      ]
+    },
+    {
+      "texte": "Then came the infinite penalty shootouts.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He saves everything. Nobody ever scores.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "A trophy cabinet full of zeros.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Would you trade glory for silence?",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Clean sheet.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Never Conceded",
+    "description": "Max made a deal that changed football forever. Would you pay the price for perfection?",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#fiction",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "The goalkeeper who never conceded, but at what cost? Send this to your striker who can't score.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#storytime",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Max never let a ball pass his gloves, but his team never scored. Would you take this deal? Tag your teammate who needs to finish their chances.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#soccerlife",
+      "#keeper"
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "accroches_testees": [
+    "Max never let a ball past his gloves, but his team never scored.",
+    "He signed a deal to never concede, at a brutal cost.",
+    "Every game ended zero-zero until penalties decided the fate.",
+    "Could you win a trophy without ever scoring in open play?",
+    "His clean sheets broke every record, but his teammates starved."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper's Contract",
+  "accroche": {
+    "petit": "Zero goals",
+    "grand": "Infinite clean sheets"
+  },
+  "plans": [
+    {
+      "texte": "Max never let a ball past his gloves, but his team never scored a goal in open play.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He signed a pact under the floodlights. Absolute defense in exchange for total silence.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every single match dragged into a scoreless draw. Ninety minutes of pure agony.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Match · 38",
+          "grand": "0 - 0",
+          "coin": "Full Time"
+        }
+      ]
+    },
+    {
+      "texte": "But here is the twist. They always survived through endless penalty shootouts.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Trophies piled up. The world called him a defensive genius.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Yet his strikers forgot how to celebrate. They just stood there in disbelief.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to the friend who blames the referee when his team fails to score.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "max",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Never Conceded",
+    "description": "He made a deal to never let a ball in, but his team paid the ultimate price.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "When you want clean sheets so badly that nobody on your team can score.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to your friend who thinks defense wins everything.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

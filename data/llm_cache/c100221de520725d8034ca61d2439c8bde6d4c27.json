@@ -1,0 +1,227 @@
+{
+  "accroches_testees": [
+    "The whistle blew ten minutes ago, but one of you is still losing.",
+    "Why do you still blame the ref after the bus ride ends?",
+    "Your missed shots aren't haunting your teammate right now.",
+    "Ten minutes after the buzzer, you are still playing the game.",
+    "The game ended hours ago, but your excuses are still running."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Post-Loss Silence vs The Blame Game",
+  "accroche": {
+    "petit": "The final whistle blew",
+    "grand": "YOU ARE STILL LOSING."
+  },
+  "plans": [
+    {
+      "texte": "The whistle blew ten minutes ago, but one of you is still losing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.27,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "vers": 0.72,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One walks off in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "tete_basse",
+          "vers": 0.45,
+          "label": "",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other starts yelling about the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "pointe",
+          "vers": 0.65,
+          "label": "",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You review the missed passes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "REPLAY"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He rewrites history on the bus.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "THEM",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real difference.",
+      "type": "texte",
+      "lignes": [
+        "BUT HERE IS",
+        "THE REAL DIFFERENCE."
+      ]
+    },
+    {
+      "texte": "One builds a brick wall of reps.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pose_brique",
+          "vers": 0.35,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.47,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other fades into gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "doute",
+          "vers": 0.65,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.77,
+          "de": 0,
+          "a": 0.2,
+          "gris": true,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which seat are you taking tonight?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "vers": 0.72,
+          "label": "EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Post-Loss Silence vs The Blame Game",
+    "description": "Two players walk off after a tough defeat. Which mindset defines your locker room?",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you re-watching your mistakes or blaming the ref? Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "The post-loss silence hits different when you actually put in the work. Send this to the teammate who always blames the referee.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  }
+}

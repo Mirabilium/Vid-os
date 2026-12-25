@@ -1,0 +1,275 @@
+{
+  "id": "20261225-092307-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-25T09:23:07+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51756614535",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Keeper's Contract",
+    "histoire": "A goalkeeper signs a deal where he never concedes, but in exchange, his teammates are forbidden from ever scoring. He wins every game zero-zero, relying on infinite penalty shootouts.",
+    "premiere_phrase": "Max never let a ball past his gloves, but his team never scored a goal in open play.",
+    "recherche_wikipedia": [
+      "Avengers: Secret Wars",
+      "Elizabeth Debicki"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "67d1aa2bd8cc"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Max never let a ball past his gloves, but his team never scored.",
+      "He signed a dark contract to never concede another goal.",
+      "What if your team was mathematically banned from ever scoring?",
+      "Every game ends zero-zero when you sign the keeper's contract.",
+      "He stopped every single shot by trading away his team's goals."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Keeper's Contract",
+    "accroche": {
+      "petit": "Never conceded.",
+      "grand": "Never scored."
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            [
+              0.45,
+              0.7
+            ]
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact",
+        "texte": "Max never let a ball past his gloves, but his team never scored a goal in open play."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom",
+        "texte": "He signed a midnight pact under the stadium lights."
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*ZERO*",
+          "CONCEDED."
+        ],
+        "texte": "Zero goals allowed for five straight seasons."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact",
+        "texte": "But his strikers watched every shot sail wide on purpose."
+      },
+      {
+        "type": "cartes",
+        "cartes": [
+          {
+            "haut": "Match 38",
+            "grand": "0 - 0",
+            "coin": "Again"
+          }
+        ],
+        "texte": "Every single league match ended in a scoreless draw."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom",
+        "texte": "But here is the catch no one expected."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.4,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            [
+              0.4,
+              0.6
+            ]
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact",
+        "texte": "They reached every final through endless penalty shootouts."
+      },
+      {
+        "type": "pixel",
+        "decor": "trophees",
+        "personnages": [
+          {
+            "id": "max",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom",
+        "texte": "He lifted the trophy without ever winning a normal match."
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "ecran": {
+          "grand": "100%",
+          "petit": "clean sheet",
+          "legende": "unbeatable legend"
+        },
+        "texte": "Send this to the friend who always blames the striker."
+      }
+    ],
+    "youtube": {
+      "titre": "The Keeper Who Never Conceded",
+      "description": "What happens when a goalkeeper signs a deal to never let a goal in, but his team can never score?",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#fiction"
+      ]
+    },
+    "tiktok": {
+      "description": "He never conceded a single goal, but his teammates were banned from scoring. Send to your goalie friend.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#story"
+      ]
+    },
+    "instagram": {
+      "description": "Zero goals conceded, zero goals scored. Send this to your striker friend who misses everything.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "Max never let a ball past his gloves, but his team never scored a goal in open play. He signed a midnight pact under the stadium lights. Zero goals allowed for five straight seasons. But his strikers watched every shot sail wide on purpose. Every single league match ended in a scoreless draw. But here is the catch no one expected. They reached every final through endless penalty shootouts. He lifted the trophy without ever winning a normal match. Send this to the friend who always blames the striker.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre un arrêt classique dans un quartier, ce qui est correct mais manque d'un peu de punch immédiat pour retenir l'utilisateur sans le son. Le scénario est bien ficelé et progresse logiquement avec le concept des tirs au but. Attention à bien synchroniser le texte et les plans pour éviter les redondances. ; RELECTURE : accroche trop lente (18 mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension"
+    },
+    "note": 86,
+    "sain": true
+  },
+  "refus": "86/100 au mieux"
+}

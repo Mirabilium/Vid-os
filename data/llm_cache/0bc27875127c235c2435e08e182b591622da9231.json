@@ -1,0 +1,323 @@
+{
+  "accroches_testees": [
+    "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten.",
+    "Seventeen titles versus three, but which franchise truly rules basketball?",
+    "Thirty-three straight wins or a sixty-eight win juggernaut?",
+    "Can Philadelphia ever truly outshine the legacy of Los Angeles?",
+    "Which historic powerhouse actually defines basketball greatness?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Lakers vs 76ers: The Ultimate Clash",
+  "accroche": {
+    "petit": "SEVENTEEN TITLES",
+    "grand": "OR SIXTY-EIGHT WINS?"
+  },
+  "plans": [
+    {
+      "texte": "When Los Angeles meets Philadelphia on the hardwood, history gets rewritten.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "LAKERS",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "76ERS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The Lakers claimed seventeen championships across the decades.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.3,
+          "label": "LAKERS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": "17"
+        }
+      ],
+      "chiffre": {
+        "valeur": "17",
+        "unite": "titles",
+        "label": "championships"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While Philadelphia secured three historic titles of their own.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "76ERS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "3"
+        }
+      ],
+      "chiffre": {
+        "valeur": "3",
+        "unite": "titles",
+        "label": "championships"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "In nineteen seventy-two, LA strung together thirty-three straight wins.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "LAKERS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "33",
+        "unite": "wins",
+        "label": "streak"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But in sixty-seven, the Philly squad set the bar with sixty-eight victories.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.4,
+          "label": "76ERS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "68",
+        "unite": "wins",
+        "label": "record"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Rookie Magic Johnson stepped in at center scoring forty-two points in the finals.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "MAGIC",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "42",
+        "unite": "PTS",
+        "label": "Game 6"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Wilt Chamberlain dominated with twenty-four points and twenty-four boards for the title.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "WILT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "24.2",
+        "unite": "TRB",
+        "label": "average"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Dynasty rings or single season dominance?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "LAKERS",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "76ERS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your friend who still argues about basketball greatness.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "SHARE"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Lakers or Sixers?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "LAKERS",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "76ERS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Lakers vs 76ers: The Ultimate Clash",
+    "description": "Seventeen championships versus historical dominance. Which franchise defines basketball greatness?",
+    "hashtags": [
+      "#Lakers",
+      "#76ers",
+      "#NBA",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Dynasty rings or record-breaking seasons? Tag your teammate who needs to settle this debate.",
+    "hashtags": [
+      "#Lakers",
+      "#76ers",
+      "#NBA",
+      "#History"
+    ]
+  },
+  "instagram": {
+    "description": "Two historic franchises facing off over legacy and dominance. Send this to the friend who always defends your team.",
+    "hashtags": [
+      "#Lakers",
+      "#76ers",
+      "#NBA",
+      "#Basketball"
+    ]
+  }
+}

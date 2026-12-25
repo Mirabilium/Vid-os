@@ -1,0 +1,295 @@
+{
+  "accroches_testees": [
+    "Every keeper dives to guess. Leo never moved.",
+    "He saved fifty penalties without diving once.",
+    "Asphalt cages taught Leo never to touch the floor.",
+    "Strikers panicked because this goalkeeper stood frozen.",
+    "What happens when a keeper refuses to dive?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Refused to Dive",
+  "accroche": {
+    "petit": "ZERO DIVES",
+    "grand": "THE STATUE"
+  },
+  "plans": [
+    {
+      "texte": "Every keeper dives to guess. Leo never moved.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#107dac",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": [
+          0.5,
+          0.2
+        ],
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He grew up on asphalt where diving tore your knees apart.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.48,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#107dac",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.7
+        ],
+        "a": [
+          0.48,
+          0.4
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "So Leo learned to read eyes, not hips.",
+      "type": "pixel",
+      "decor": "quartier",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#107dac",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "In the pros, superstars suddenly faced an unblinking wall.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#107dac",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "rival",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e11d48",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "They hesitated. Overthought. Blasted it wide.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Matchday 12",
+          "grand": "Missed Target",
+          "coin": "Panicked"
+        },
+        {
+          "haut": "Matchday 26",
+          "grand": "Hit Crossbar",
+          "coin": "Hesitated"
+        },
+        {
+          "haut": "Semi-Final",
+          "grand": "Saved Standing",
+          "coin": "0 Dives"
+        }
+      ]
+    },
+    {
+      "texte": "Ninety-fourth minute. European final.",
+      "type": "pixel",
+      "decor": "pluie",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "noir",
+          "maillot": "#f59e0b",
+          "barbe": true
+        },
+        "expression": "colere"
+      }
+    },
+    {
+      "texte": "Their top penalty specialist stepped up with ice in his veins.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "rival",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#f59e0b",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": [
+          0.5,
+          0.3
+        ],
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "A delicate chip floating right down the middle.",
+      "type": "pixel",
+      "decor": "pluie",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#107dac",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    },
+    {
+      "texte": "Leo caught it standing on his feet.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#107dac",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.3
+        ],
+        "a": [
+          0.5,
+          0.2
+        ],
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Would you have moved, or stayed ice cold?",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#107dac",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Refused to Dive",
+    "description": "Leo learned to keep goal on concrete where diving meant shredded skin. When a penalty shootout reached European glory, his frozen gaze broke the deadliest strikers.",
+    "hashtags": [
+      "#Goalkeeper",
+      "#PenaltyShootout",
+      "#FootballStory"
+    ]
+  },
+  "tiktok": {
+    "description": "He saved penalties without ever leaving his feet. Would you dive or stay ice cold?",
+    "hashtags": [
+      "#Goalkeeper",
+      "#Penalty",
+      "#StreetFootball"
+    ]
+  },
+  "instagram": {
+    "description": "He stopped Europe's top penalty taker without flinching once. Send this to the keeper on your squad who dives before the ball is even struck.",
+    "hashtags": [
+      "#Goalkeepers",
+      "#Panenka",
+      "#SundayLeague"
+    ]
+  }
+}
