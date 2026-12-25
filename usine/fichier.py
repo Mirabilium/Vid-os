@@ -8,12 +8,14 @@ import hashlib
 import json
 import re
 import subprocess
+import time
 import uuid
 from pathlib import Path
 
 from . import notify
-from .core import DATA, ROOT, Run, all_runs, read_json, write_json
+from .core import DATA, ROOT, Run, all_runs, log, read_json, write_json
 
+PAUSE_PROMO = 60                                          # minutes entre la vidéo et le Short promo
 FILE = DATA / "envois.json"                               # {"messi": {"statut": "a_lancer"}}
 
 
@@ -63,6 +65,18 @@ def recuperer(nom: str, dest: Path) -> tuple[Path, Path, dict]:
     return video, mini, fiche
 
 
+def _sauver() -> None:
+    try:
+        _git("config", "user.name", "usine-bot")
+        _git("config", "user.email", "usine-bot@users.noreply.github.com")
+        _git("add", "data/")
+        _git("commit", "-qm", "vidéo longue en ligne")
+        _git("pull", "-q", "--rebase", "-X", "theirs")
+        _git("push", "-q")
+    except subprocess.CalledProcessError as e:
+        log.warning("état non poussé : %s", (e.stderr or b"")[-200:])
+
+
 def promo(nom: str, lien: str) -> str:
     """Short promo YouTube + TikTok + Instagram, tout de suite après la mise en ligne."""
     m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", lien or "")
@@ -100,6 +114,9 @@ def publier(nom: str) -> str:
         run.save()
         if x["statut"] == "publiée":
             subprocess.run(["git", "push", "-q", "origin", "--delete", f"envoi-{nom}"], cwd=ROOT, capture_output=True, timeout=120)
+            notify.send(f"✅ En ligne : {f['titre']}\n{x['post_url']}\n📱 Le Short promo part dans 1 h environ.")
+            _sauver()                                     # l'état est sur GitHub tout de suite, pas seulement à la fin du run
+            time.sleep(60 * PAUSE_PROMO)
             pub = promo(nom, x["post_url"])
             return f"✅ En ligne : {f['titre']}\n{x['post_url']}{pub}"
         return f"⏳ {f['titre']} : {x['statut']} {x.get('publish_error') or ''}".strip()
