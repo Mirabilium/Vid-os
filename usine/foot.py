@@ -5,7 +5,7 @@ petites histoires, humour). Six commandes, trois looks animés en 2D par le code
   MOMENT     un vrai moment de foot décortiqué (vérifié sur Wikipédia), replay en pions + chiffres (tableau)
   MOTIVATION motivation par le foot : silhouette lumineuse, projecteur, gros texte rouge      (look néon)
   REMISE     remise en question : deux attitudes face à face, une gagne, l'autre s'éteint      (look néon)
-  FICTION    histoire fictive de joueur (le gars qui ne rate jamais, celui qui a raté LE penalty) (pixel)
+  FICTION    histoire fictive de joueur (celui qui a raté LE penalty, celui qui revient jouer dans son quartier) (pixel)
   DELIRE     mini histoire absurde et drôle (un attaquant face à Méduse…) avec un joueur inventé    (pixel)
 
 BASKET (30 % des créneaux auto, config foot.part_basket) : mêmes looks, demi-terrain NBA.
@@ -95,11 +95,12 @@ reste vague (« les psychologues l'appellent… ») et n'invente aucun chiffre."
 « Le joueur qui accuse l'arbitre vs celui qui revoit son match », « Talentueux vs travailleur »). On montre les deux
 côte à côte, l'un construit (mur de briques qui monte), l'autre stagne puis s'éteint (devient gris). Le spectateur doit
 se reconnaître et se sentir visé, sans être insulté. Fin : une question qui fait réfléchir.""",
-    "FICTION": """Histoire FICTIVE de joueur inventé, émouvante, avec un concept fort en une phrase :
-« Et si chaque tir que tu prenais rentrait ? », « Les deux ont raté le penalty en finale. Un seul a abandonné »,
-« Le gardien qui n'a jamais encaissé de but », « Il a refusé le PSG pour rester avec ses potes ». Arc : départ
-modeste (city stade, coucher de soleil) → montée (vues, club, trophées) → twist ou prix à payer → fin qui touche ou
-retourne. Personnage inventé par défaut (prénom simple) ; un vrai joueur seulement si le sujet imposé le nomme (règle VRAIS_NOMS).""",
+    "FICTION": """Histoire FICTIVE de joueur inventé : une situation HUMAINE qu'on comprend en 2 secondes (un échec, un choix, une
+promesse, un retour). Exemples de ressort, à ne pas recopier : « Il a refusé un grand club pour rester avec ses potes », « Le
+remplaçant qui n'est jamais entré ». Commence PAR le moment du choix, puis un avant et un après, 3 décors au plus (quartier, bus,
+vestiaire, stade, chambre), gros plan sur le visage au moment du choix. La dernière image répond à la première : même lieu, autre
+homme. Chaque étape est un geste qu'on VOIT, pas une phrase abstraite. Aucun pouvoir magique (règle SANS_MAGIE). Personnage inventé
+par défaut (prénom simple) ; un vrai joueur seulement si le sujet imposé le nomme (règle VRAIS_NOMS).""",
     "DELIRE": """Mini histoire absurde et drôle, racontée très sérieusement : un attaquant inventé face à Méduse,
 un défenseur envoyé dans la Rome antique, un gardien qui arrête une météorite, une équipe de district contre des
 extraterrestres, un arbitre qui siffle Zeus. Le comique vient du sérieux de la narration et d'un détail foot
@@ -117,7 +118,7 @@ Chaque terme (drop coverage, short roll, weak side…) est expliqué en 5 mots."
 idées face à face (« Prime Shaq ou prime Giannis ? », « Le tir à 3 a-t-il tué le jeu poste bas ? »). Les deux côtés ont droit à leur
 MEILLEUR argument, à tour de rôle, avec des chiffres vérifiés. Deux silhouettes face à face avec leur nom en label, gros chiffres.
 On ne tranche pas à la place du public : dernière phrase = question simple à deux réponses. Respect total des deux joueurs.""",
-    "BWHATIF": """« ET SI… » basket, clairement hypothétique (« What if Curry had been drafted by Minnesota ? », « Et si chaque tir rentrait ? »,
+    "BWHATIF": """« ET SI… » basket, clairement hypothétique (« What if Curry had been drafted by Minnesota ? »,
 « Et si le panier montait de 30 cm par saison ? »). La 1re phrase commence par « What if ». Chaîne de conséquences : une
 cause → 3 ou 4 effets de plus en plus gros → un retournement → une chute. Tout ce qui est imaginé est dit au conditionnel (would, could) ;
 jamais une fausse info présentée comme vraie.""",
@@ -128,6 +129,18 @@ monte, chute qui frappe. Aucune statistique ni citation inventée.""",
 « Celui qui accuse le coach vs celui qui demande la vidéo »). Côte à côte, l'un construit (mur de briques), l'autre stagne puis
 s'éteint (gris). Le spectateur se reconnaît sans être insulté. Fin : une question qui fait réfléchir.""",
 }
+
+SANS_MAGIE = """INTERDIT, refusé par le propriétaire : le pouvoir magique déclenché par un geste (« chaque tir arrête le temps », « chaque arrêt
+efface un souvenir », « chaque but lui coûte une année », « tous ses tirs rentrent »), la malédiction, le pacte, le prix à payer surnaturel."""
+_GESTE = r"(?:every|each)\s+(?:\w+\s+){0,2}(?:shot|save|goal|penalty|kick|strike|touch|dunk|basket|tackle|pass)"
+_MAGIE = re.compile(_GESTE + r"[^.!?]{0,90}\b(?:stop\w*|froze|freez\w*|eras\w*|steal\w*|cost\w*|delet\w*|memor\w*|time|years?|goes in|went in)\b"
+                    r"|stopp?(?:ed|s|ing)?\s+time|time (?:stops|stood still|freezes)|eras\w+ (?:a|his|her|one|your) memor|never miss(?:es|ed)?\b", re.I)
+
+
+def idee_magique(c: dict | None) -> bool:
+    """Vrai si le concept repose sur un pouvoir déclenché par un geste (idée refusée par le propriétaire le 23/12/2026)."""
+    return bool(_MAGIE.search(" . ".join(str((c or {}).get(k, "")) for k in ("titre", "histoire", "premiere_phrase"))))
+
 
 VRAIS_NOMS = """VRAIS JOUEURS / CLUBS : on peut les nommer (analyse, parodie absurde, « et si… »). Règles strictes :
 - Parodie évidente et bon enfant : la situation est clairement impossible (Méduse, Rome antique, extraterrestres),
@@ -234,11 +247,16 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 - Fin : une chute qui frappe ou fait rire, puis une dernière phrase courte qui fait commenter (deux camps honnêtes, réponse en
   2 mots) ET qui s'enchaîne naturellement avec la 1re phrase quand la vidéo repart en boucle. Rien après. Jamais « like and subscribe ».
 - Une raison de l'envoyer à UN ami précis (le coéquipier qui ne passe jamais, celui qui défend ce joueur, le coach).
-- 28 à 48 secondes au total. Chaque phrase qu'on peut enlever sans perdre le sens est enlevée."""
+- RÉTENTION (5 à 10 % seulement vont au bout aujourd'hui, c'est LE problème à régler) : 14 à 22 secondes au total (28 au plus pour
+  TACTIQUE, MOMENT et DEBAT). UNE seule situation, un seul retournement, zéro contexte avant l'action : on entre au moment où ça bascule
+  (le tir part, le carton sort), l'explication vient après. Interdit : raconter une carrière, une liste d'étapes, une morale en deux phrases.
+- Mots 1 à 3 = un sujet concret + un verbe d'action ou un « you ». La question posée doit rester SANS réponse jusqu'aux 4 dernières secondes.
+- La dernière phrase s'arrête net et sa suite logique est la 1re phrase : relue en boucle, la vidéo doit sembler sans fin.
+- Chaque phrase qu'on peut enlever sans perdre le sens est enlevée."""
 
 # Mots max par look pour rester sous foot.duree (62 s) : mesuré sur les vidéos réelles, pauses comprises
 # (neon ≈ 1,65 mot/s, pixel ≈ 2,2, tableau ≈ 2,15 à 2,4). Au-delà : -6 en montage, donc jamais publiée.
-MOTS_MAX = {"neon": 80, "pixel": 104, "tableau": 118}   # visé ≈ 48 s : une vidéo courte est plus souvent vue en entier
+MOTS_MAX = {"neon": 36, "pixel": 48, "tableau": 62}   # visé ≈ 22 s (28 s en tableau) : c'est la part de la vidéo vue qui fait la diffusion
 
 
 def limite_mots(look: str) -> int:
@@ -250,7 +268,7 @@ def trop_long(keyword: str, script: dict) -> str | None:
     if n <= maxi:
         return None
     return (f"TROP LONG : {n} mots, maximum {maxi}. Raccourcis le milieu (garde l'accroche et la chute), "
-            f"vise {maxi - 10} mots au total.")
+            f"vise {maxi - 5} mots au total.")
 
 
 # ------------------------------------------------------------------ éditorial
@@ -370,6 +388,7 @@ def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
     prompt = f"""Tu es le rédacteur en chef d'une chaîne {"foot et basket (vidéo BASKET aujourd'hui)" if sp == "basket" else "foot"} anglophone (TikTok, Reels, Shorts) au style animé propre
 et reconnaissable. Format du jour : {keyword}.
 {ANGLES[keyword]}{impose}
+{SANS_MAGIE if look != "tableau" else ""}
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
 {signaux(sp) if not sujet else ""}
@@ -385,7 +404,7 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
     data = ask(prompt, run=run, temperature=0.95)
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if isinstance(c, dict) and c.get("titre")
-          and (sujet or fingerprint(c["titre"]) not in used)]
+          and (sujet or (fingerprint(c["titre"]) not in used and not (look != "tableau" and idee_magique(c))))]
     if rates:
         rf, uses = {fingerprint(t) for t in rates}, mots_uses(rates)
         neufs = [c for c in cs if fingerprint(c["titre"]) not in rf and not uses & {x.lower() for x in re.findall(r"[^\W\d_]{5,}", c["titre"])}]
@@ -434,7 +453,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {writer.recipe_guide()}
 {schema(keyword)}
 {fix}
-Écris la vidéo complète : 10 à 18 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
+Écris la vidéo complète : 6 à 11 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
 LÉGENDES : 1re ligne = les mots que les gens tapent dans la recherche (joueur, équipe, idée), en phrase naturelle. Puis une question.
 TikTok ≤ 150 caractères. Instagram : finit par une invitation naturelle à l'envoyer à quelqu'un. YouTube : titre ≤ 50 caractères, mot-clé
 au début, sans dévoiler la réponse. Hashtags : 3 ou 4, précis (joueur, équipe, sujet), jamais #fyp ni #viral. Rien de trompeur.
@@ -701,7 +720,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
         for w, tk in zip(words, toks):
             w["w"] = tk
     plans = timeline(script, words, total)
-    hook_d = 2.0 if script["accroche"].get("grand") else 0
+    hook_d = 1.5 if script["accroche"].get("grand") else 0
     plan = {"look": look, "seed": seed, "plans": plans, "words": words,
             "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
             "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
@@ -745,7 +764,7 @@ def evaluate(video: dict, editorial: dict, keyword: str, facts: dict) -> dict:
         elim.append("voix absente (mode hors-ligne)")
     dur = float(info["format"]["duration"])
     blk = black_seconds(video["path"])
-    det["visuel"] = 15 - (6 if blk > 0.5 and video["look"] != "neon" else 0) - (4 if video["plans"] < 8 else 0)
+    det["visuel"] = 15 - (6 if blk > 0.5 and video["look"] != "neon" else 0) - (4 if video["plans"] < 5 else 0)
     lufs, _ = loudness(video["path"])
     det["audio"] = 15 - (5 if not -17 <= lufs <= -11 else 0) - (15 if video["moteur_voix"] == "aucun" else 0)
     lo, hi = FC.get("duree", [30, 62])
@@ -855,8 +874,8 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         for r in range(0 if pret else tours):
             run.step(f"script (tour {r + 1})")
             script = write(keyword, concept, facts, run, critique)
-            if len(script["plans"]) < 8:
-                critique = "Il faut 10 à 18 plans, chacun avec sa phrase."
+            if len(script["plans"]) < 5:
+                critique = "Il faut 6 à 11 plans, chacun avec sa phrase."
                 continue
             long = trop_long(keyword, script)
             if long and r < tours - 1:
@@ -1032,6 +1051,8 @@ def _note_script(r: dict) -> int:
         return 0
     if any(v.get("statut") or v.get("post_id") for v in (r.get("videos") or {}).values()):
         return 0
+    if base(r["keyword"]) in ("FICTION", "DELIRE", "MOTIVATION", "REMISE") and idee_magique(r["concept"]):
+        return 0
     if r.get("status") == "stock":
         return int((r.get("pret") or {}).get("note", 0)) if not r.get("heure") else 0          # un script du matin reste à son créneau
     if r.get("essai"):
@@ -1056,7 +1077,12 @@ def reserve() -> list[dict]:
         fp = fingerprint((r.get("concept") or {}).get("titre", ""))
         if n >= mini and fp not in deja and n >= out.get(fp, (0, None))[0]:
             out[fp] = (n, r)
-    return [r for n, r in sorted(out.values(), key=lambda x: (-x[0], x[1]["id"]))]
+    # les anciens scripts trop longs (écrits avant la règle des 22 s) ne servent qu'en dernier recours
+    def trop(r):
+        sc, k = r.get("script") or {}, r.get("keyword") or r.get("theme") or ""
+        n = sum(len(str(p.get("texte") or "").split()) for p in sc.get("plans") or [])
+        return n > 1.3 * limite_mots(LOOKS.get(k, "tableau"))
+    return [r for n, r in sorted(out.values(), key=lambda x: (trop(x[1]), -x[0], x[1]["id"]))]
 
 
 def _titres_postes() -> list[str]:

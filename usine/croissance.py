@@ -52,18 +52,18 @@ def sans_appel(texte: str) -> str:
     return texte.strip()
 
 
-BADGE_S, Y_BADGE = 3.0, 1165      # au-dessus du panneau de sous-titres, dans la zone sûre d'Instagram
+BADGE_S, Y_BADGE = 2.0, 1165      # au-dessus du panneau de sous-titres, dans la zone sûre d'Instagram
 
 
 def badge(video: str, plateforme: str, duree: float) -> str:
-    """Bandeau animé sur les 3 dernières secondes : LIKE + SUBSCRIBE (ou FOLLOW) et où sont les vidéos longues. En cas de souci : vidéo d'origine."""
+    """Bandeau animé de 2 s aux deux tiers de la vidéo, jamais sur la fin : un bandeau final annonce « c'est fini » et fait partir avant la boucle."""
     src, yt = Path(video), plateforme == "youtube"
     out = src.with_name(f"{src.stem}.{'yt' if yt else 'follow'}.mp4")
     if out.exists():
         return str(out)
-    t0, f = max(0.0, duree - BADGE_S), (ROOT / "assets" / "fonts").as_posix()
+    t0, f = max(2.0, duree * 0.62), (ROOT / "assets" / "fonts").as_posix()
     y = f"{Y_BADGE}+max(0\\,1-(t-{t0:.2f})/0.25)*60"
-    a = f"enable='gte(t,{t0:.2f})'"
+    a = f"enable='between(t,{t0:.2f},{t0 + BADGE_S:.2f})'"
     txt = lambda t, police, taille, coul, x, dy: f"drawtext=fontfile={f}/{police}:text='{t}':fontsize={taille}:fontcolor={coul}:x={x}:y={y}+{dy}:{a}"   # noqa: E731
     vf = ",".join([f"drawbox=x=90:y={Y_BADGE}:w=900:h=150:color=0x07090f@0.88:t=fill:{a}", f"drawbox=x=90:y={Y_BADGE}:w=12:h=150:color=0xff2b40:t=fill:{a}",
                    txt("LIKE + SUBSCRIBE" if yt else "LIKE + FOLLOW", "Anton-Regular.ttf", 66, "white", "(w-text_w)/2", 14),

@@ -822,6 +822,7 @@ function drawAccroche(t) {
     ctx.fillText((a.petit || "").toUpperCase(), 0, -lines.length * 75 - 70);
     ctx.font = `150px Anton`; const col = cfg.look === "neon" ? "#ff2e4d" : "#ffcf4a"; ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 30;
     const mw = Math.max(...lines.map((l) => ctx.measureText(l).width), 1); if (mw > W * 0.9) ctx.font = `${Math.floor(150 * W * 0.9 / mw)}px Anton`;
+    if (cfg.look === "pixel") { ctx.shadowBlur = 0; ctx.lineJoin = "round"; ctx.lineWidth = 34; ctx.strokeStyle = "#0b0d16"; lines.forEach((l, i) => ctx.strokeText(l, 0, 10 + (i - (lines.length - 1) / 2) * 150)); }   // contour net : lisible sur le public
     lines.forEach((l, i) => ctx.fillText(l, 0, 10 + (i - (lines.length - 1) / 2) * 150));
   }
   ctx.restore();
@@ -861,6 +862,18 @@ window.init = async (c) => {
   try { await document.fonts.load(`800 40px InterX`); } catch (e) {}
   return true;
 };
+// Caméra des scènes pixel : jamais plus de ~1,5 s sur le même cadre (gros sur le héros, large, serré côté but).
+// 1re image de la vidéo = le héros en gros, déjà en action : c'est elle qui décide si on reste ou si on balaie.
+function cadrePixel(p, u, d, idx) {
+  if (p.gros_plan || p.ecran || !(p.type === "pixel" || p.type == null || !["texte", "cartes", "liste", "scene", "terrain"].includes(p.type))) return null;
+  const c = (p.personnages || [])[0]; if (!c) return null;
+  const n = Math.max(1, Math.round(d / 1.5)), i = Math.min(n - 1, Math.floor(u / (d / n))), v = u - i * d / n, L = d / n;
+  const k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1)), x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * W;
+  const y = (Math.round(ph() * 0.58) + 12 + (c.prof ?? 0.5) * 100 - 14 * (c.taille || 2)) / ph() * H;
+  const zs = idx === 0 ? [2.5, 1.3, 1.8] : [1.12, 1.75, 1.35], z = zs[i % 3] * (1 + 0.05 * v / L) + 0.10 * Math.exp(-v * 12);
+  const cx = clamp(x, W / 2 / z, W - W / 2 / z), cy = clamp(y, H * 0.62 / z, H - H * 0.38 / z);
+  return { z, cx, cy };                                  // le héros reste sous les sous-titres (62 % de la hauteur)
+}
 window.frame = (t) => {
   let idx = 0;
   for (let i = 0; i < plans.length; i++) if (t >= plans[i].s) idx = i;
@@ -871,7 +884,9 @@ window.frame = (t) => {
   let z = 1 + (p.effet === "zoom" ? 0.08 : 0.025) * clamp(u / Math.max(0.5, p.e - p.s), 0, 1);
   if (p.effet === "impact" && u < 0.35) { const a = (0.35 - u) * 40; ctx.translate(Math.sin(t * 90) * a, Math.cos(t * 70) * a); z += 0.05 * (0.35 - u); }
   if (cfg.look === "tableau" && p.type === "terrain") z = 1;      // la caméra du terrain gère déjà le zoom
-  ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2);
+  const cp = cfg.look === "pixel" ? cadrePixel(p, u, Math.max(0.3, p.e - p.s), idx) : null;
+  if (cp) { ctx.translate(W / 2, H * 0.62); ctx.scale(cp.z, cp.z); ctx.translate(-cp.cx, -cp.cy); }
+  else { ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2); }
   drawPlan(p, t, idx);
   ctx.restore();
   const next = plans[idx + 1];
@@ -884,7 +899,7 @@ window.frame = (t) => {
     if (cfg.look === "neon") { ctx.translate(W / 2, H / 2); ctx.scale(1 + 0.12 * k, 1 + 0.12 * k); ctx.translate(-W / 2, -H / 2); }
     ctx.drawImage(snap, 0, 0); ctx.restore();
   }
-  if (p.effet === "impact" && u < 0.12) { ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.12)})`; ctx.fillRect(0, 0, W, H); }
+  if (idx > 0 && p.effet === "impact" && u < 0.12) { ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.12)})`; ctx.fillRect(0, 0, W, H); }
   drawSigle();
   if (!(cfg.accroche && t < (cfg.accroche.duree || 2.2) && cfg.look !== "tableau")) drawCaptions(t, p);
   drawAccroche(t);

@@ -113,8 +113,8 @@ posts_images:
 # Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
 foot:
   fps: 30
-  duree: [22, 62]               # secondes acceptées par la QA
-  duree_visee: 48               # durée visée : plus court = plus souvent vu en entier (réglage automatique du nombre de mots)
+  duree: [12, 40]               # secondes acceptées par la QA
+  duree_visee: 22               # durée visée : plus court = plus souvent vu en entier (réglage automatique du nombre de mots)
   debit: {tableau: "+6%", neon: "-4%", pixel: "+4%"}
   voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
