@@ -64,4 +64,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-24 · MOMENT · **The 2014 Bale Sprint: Running Off the Pitch to Win** : In the 85th minute of the 2014 Copa del Rey Final against Barcelona, Gareth Bale pushed the ball down the left wing. Forced off the grass by Marc Bartra, Bale ran outside the touchline entirely before cutting back inside to score. (youtube, instagram)
 - 2026-12-24 · MOTIVATION · **The Unforgiven 90th Minute** : A striker misses an open goal in the final minute, but instead of blaming bad luck, he stays on the pitch alone to shoot one thousand more times against the empty net. (youtube, instagram)
 - 2026-12-25 · REMISE · **The Pre-Scan Midfielder vs The Reactionary Midfielder** : Two central midfielders receive the exact same pass under press. One turns his head three times before the ball arrives to map his exit, while the other only looks around after receiving and gets tackled instantly. (youtube, instagram)
+- 2026-12-25 · ANALYSE · **How Messi Made Barça, Then Broke It** :  (youtube_long)
 <!-- videos-postees:fin -->
