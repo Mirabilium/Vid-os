@@ -70,4 +70,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-25 · BMOTIVATION · **The 4 AM Jumper** : Two players leave the arena after a tough loss. One goes straight to social media to complain about his teammates, while the other goes to a dark, empty gym to fix his mechanics. (youtube, instagram)
 - 2026-12-25 · ANALYSE · **How Messi Made Barça, Then Broke It** :  (youtube_long)
 - 2026-12-25 · PROMO · **You're the Real Madrid defender. Messi walks away. What do you do?** : Bande-annonce de https://www.youtube.com/watch?v=j3Y2Zh6Bva4 (youtube, tiktok, instagram)
+- 2026-12-26 · MOTIVATION · **The N'Golo Kanté Tracking Rule vs The Jogging Winger** : Two wingers lose the ball on the attack. One stands with his hands on his hips watching the counter-attack unfold, while the other sprints back 70 yards to make a goal-line clearance like N'Golo Kanté. Real talent isn't measured when the ball is at your feet,  (youtube, instagram)
 <!-- videos-postees:fin -->
