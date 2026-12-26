@@ -1,0 +1,138 @@
+{
+  "accroches_testees": [
+    "Sixty thousand fans scream your name only because nobody was watching this morning.",
+    "The stadium only knows your name because of what you did when it was empty.",
+    "Nobody is coming to check if you did your extra sprints this morning.",
+    "You want sixty thousand cheering? Try running alone in the dark first.",
+    "Your match performance is just a receipt for your empty-pitch hours."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tuesday Morning Standard",
+  "accroche": {
+    "petit": "EMPTY PITCH",
+    "grand": "LOUD STADIUM"
+  },
+  "plans": [
+    {
+      "texte": "Sixty thousand fans scream your name only because nobody was watching this morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "bras_leves",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The stadium roar is just a receipt for the silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "DAWN SPRINT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You cannot fake the extra reps when the lights turn on.",
+      "type": "texte",
+      "lignes": [
+        "NO SHORTCUTS.",
+        "JUST REPS."
+      ]
+    },
+    {
+      "texte": "So whose jersey are you earning right now?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE IDLE",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "puis": "bras_leves",
+          "vers": 0.72,
+          "label": "THE WORK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tuesday Morning Standard",
+    "description": "The direct link between private work and public glory. Send this to your hardest-working teammate.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Sixty thousand fans only scream because of what you did alone. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#workrate",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "The stadium roar is just a receipt for the silence. Send this to the teammate who never stops running.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training",
+      "#soccer"
+    ]
+  }
+}

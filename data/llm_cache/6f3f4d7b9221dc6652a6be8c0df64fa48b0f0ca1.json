@@ -1,0 +1,448 @@
+{
+  "accroches_testees": [
+    "Why does Barcelona's high line never get punished?",
+    "Real Madrid got caught offside twelve times here.",
+    "How can a defensive line stand this high and win?",
+    "Hansi Flick plays a defensive line forty yards from goal.",
+    "Why nobody can score against Barcelona's high line."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Barcelona's High Line Never Gets Punished",
+  "accroche": {
+    "petit": "BARCELONA HIGH LINE",
+    "grand": "NEVER PUNISHED?"
+  },
+  "equipes": {
+    "A": {
+      "nom": "FC Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE HIGH LINE",
+      "texte": "Why does Barcelona's high line never get punished?",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 92,
+          "nom": "García"
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 58,
+          "nom": "Koundé"
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 2,
+          "x": 42,
+          "y": 56,
+          "nom": "Cubarsí"
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 26,
+          "y": 56,
+          "nom": "Martínez"
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 10,
+          "y": 58,
+          "nom": "Balde"
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 17,
+          "x": 40,
+          "y": 46,
+          "nom": "Casadó"
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 28,
+          "y": 46,
+          "nom": "Pedri"
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "n": 19,
+          "x": 56,
+          "y": 35,
+          "nom": "Yamal"
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "n": 20,
+          "x": 34,
+          "y": 35,
+          "nom": "Olmo"
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "n": 11,
+          "x": 12,
+          "y": 35,
+          "nom": "Raphinha"
+        },
+        {
+          "id": "st",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 25,
+          "nom": "Lewandowski"
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 8
+        },
+        {
+          "id": "rb_b",
+          "equipe": "B",
+          "n": 2,
+          "x": 58,
+          "y": 25
+        },
+        {
+          "id": "cb1_b",
+          "equipe": "B",
+          "n": 3,
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "cb2_b",
+          "equipe": "B",
+          "n": 4,
+          "x": 26,
+          "y": 22
+        },
+        {
+          "id": "lb_b",
+          "equipe": "B",
+          "n": 5,
+          "x": 10,
+          "y": 25
+        },
+        {
+          "id": "cm1_b",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 38
+        },
+        {
+          "id": "cm2_b",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 40
+        },
+        {
+          "id": "rw_b",
+          "equipe": "B",
+          "n": 7,
+          "x": 58,
+          "y": 52
+        },
+        {
+          "id": "st_b",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 54
+        },
+        {
+          "id": "lw_b",
+          "equipe": "B",
+          "n": 11,
+          "x": 10,
+          "y": 52
+        }
+      ],
+      "focus": "cb1",
+      "ligne_hj": true,
+      "ballon": "cm2_b"
+    },
+    {
+      "type": "terrain",
+      "titre": "COMPRESS SPACE",
+      "texte": "When opponents enter the middle third, Barcelona pushes up.",
+      "mouvements": [
+        {
+          "id": "st",
+          "a": [
+            34,
+            33
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            42,
+            54
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            26,
+            54
+          ]
+        },
+        {
+          "id": "rb",
+          "a": [
+            58,
+            56
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            10,
+            56
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 5,
+          "y": 48,
+          "w": 58,
+          "h": 12,
+          "couleur": "vert",
+          "label": "COMPRESSED"
+        }
+      ],
+      "ballon": "cm2_b"
+    },
+    {
+      "type": "terrain",
+      "titre": "BLOCKING LANES",
+      "texte": "Marc Casadó and Pedri block ground passes, forcing long balls.",
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            38,
+            44
+          ]
+        },
+        {
+          "id": "cm2",
+          "a": [
+            28,
+            42
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "cm1",
+          "cm2"
+        ]
+      ],
+      "fleches": [
+        {
+          "de": "cm2_b",
+          "a": [
+            34,
+            52
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 42,
+          "w": 28,
+          "h": 6,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "ballon": "cm2_b"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "texte": "The midfielder raises his head to launch it deep.",
+      "focus": "cm2_b",
+      "fleches": [
+        {
+          "de": "cm2_b",
+          "a": [
+            34,
+            68
+          ],
+          "style": "danger"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "st_b",
+          "a": [
+            34,
+            62
+          ]
+        }
+      ],
+      "ballon": "cm2_b"
+    },
+    {
+      "type": "terrain",
+      "titre": "BODY LANGUAGE",
+      "texte": "That head lift is the trigger.",
+      "etiquettes": [
+        {
+          "texte": "HEAD LIFT",
+          "sur": "cm2_b"
+        }
+      ],
+      "focus": "cm2_b",
+      "effet": "impact",
+      "ballon": "cm2_b"
+    },
+    {
+      "type": "terrain",
+      "titre": "OFFSIDE TRAP",
+      "texte": "Cubarsí and Martínez step forward, trapping attackers offside.",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            42,
+            48
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            26,
+            48
+          ]
+        },
+        {
+          "id": "rb",
+          "a": [
+            58,
+            50
+          ]
+        },
+        {
+          "id": "lb",
+          "a": [
+            10,
+            50
+          ]
+        },
+        {
+          "id": "st_b",
+          "a": [
+            34,
+            65
+          ]
+        }
+      ],
+      "ligne_hj": true,
+      "zones": [
+        {
+          "x": 5,
+          "y": 52,
+          "w": 58,
+          "h": 18,
+          "couleur": "rouge",
+          "label": "OFFSIDE"
+        }
+      ],
+      "ballon": [
+        34,
+        62
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "12 TIMES CAUGHT",
+      "texte": "Real Madrid got caught offside twelve times here.",
+      "stats": [
+        {
+          "label": "Offsides",
+          "valeur": "12",
+          "unite": "game"
+        }
+      ],
+      "focus": "cb1",
+      "ballon": [
+        34,
+        65
+      ]
+    },
+    {
+      "type": "liste",
+      "titre": "GENIUS OR MADNESS?",
+      "texte": "Would your team risk playing this line?",
+      "items": [
+        "Screen middle lanes",
+        "Read head lift trigger",
+        "Step up instantly"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Barcelona Offside Trap Tactical Breakdown",
+    "description": "How Hansi Flick uses body language triggers to trap opposition forwards offside repeatedly.",
+    "hashtags": [
+      "#Barcelona",
+      "#Tactics",
+      "#HansiFlick",
+      "#OffsideTrap"
+    ]
+  },
+  "tiktok": {
+    "description": "Why Hansi Flick's high line never gets punished at Barcelona.",
+    "hashtags": [
+      "#Barcelona",
+      "#FootballTactics",
+      "#Cubarsi",
+      "#Flick"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to a defender who always retreats instead of stepping up.",
+    "hashtags": [
+      "#BarcelonaTactics",
+      "#PauCubarsi",
+      "#OffsideTrap",
+      "#FCBarcelona"
+    ]
+  }
+}

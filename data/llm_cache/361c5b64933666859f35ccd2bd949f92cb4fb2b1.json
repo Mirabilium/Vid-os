@@ -1,0 +1,202 @@
+{
+  "accroches_testees": [
+    "Nobody is coming to check if you did your extra sprints this morning.",
+    "Sixty thousand fans only see the goal you scored alone in the dark.",
+    "You are terrified that someone else is training harder right now.",
+    "Your match performance is just a receipt for your private mornings.",
+    "What did you do when the entire world was asleep?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tuesday Morning Standard",
+  "accroche": {
+    "petit": "NOBODY IS WATCHING",
+    "grand": "THE REAL GAME"
+  },
+  "plans": [
+    {
+      "texte": "Nobody is coming to check if you did your extra sprints this morning.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "court",
+          "vers": 0.7,
+          "label": "GHOST WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The stadium lights are off.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "SILENCE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.2,
+          "texte": "05:00"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Sixty thousand fans only cheer for the result of your silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "MATCHDAY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11,
+          17
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the exact truth.",
+      "type": "texte",
+      "lignes": [
+        "THE SCORELINE",
+        "NEVER LIES."
+      ]
+    },
+    {
+      "texte": "Your legs remember every single skipped rep.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "EXPOSED",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "So hit the wall again.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "BUILD IT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who skipped today?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "RIVAL",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tuesday Morning Standard",
+    "description": "The direct link between private work and matchday performance. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody is coming to check. Send this to the teammate who needs to see it.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "The scoreline is just a receipt for your private mornings. Send this to your training partner.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#motivation"
+    ]
+  }
+}

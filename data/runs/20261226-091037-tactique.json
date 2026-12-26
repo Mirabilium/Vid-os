@@ -1,0 +1,522 @@
+{
+  "id": "20261226-091037-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-26T09:10:37+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51926200602",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-26T14:00:00+01:00",
+  "concept": {
+    "titre": "Why the highest defensive line in Europe never gets punished",
+    "histoire": "In the 2025/26 season, Hansi Flick's Barcelona holds a backline 45 yards out from their goal, inviting opponents to play long balls behind them. The moment the opposition midfielder raises his head, Pau Cubarsí steps forward instead of retreating, trapping strikers in an offside trap over ten times a match.",
+    "premiere_phrase": "You are looking at a defensive line standing almost at the halfway line, and nobody can score against it.",
+    "recherche_wikipedia": [
+      "2025–26 FC Barcelona season",
+      "Hansi Flick"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 9,
+    "fingerprint": "ef40337bb983"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "Hansi Flick implemented a tactical system at FC Barcelona featuring a high defensive line, coordinated pressing, and an aggressive offside trap starting in May 2024. [A3]",
+      "In a match against Real Madrid on 26 October 2024, Barcelona caught their opponents offside 12 times during a 4–0 victory. [A3]",
+      "Real Madrid forward Kylian Mbappé was caught offside eight times individually in a single match against Flick's Barcelona line. [A3]",
+      "FC Barcelona won the 2025–26 La Liga title, securing their 29th league championship following a 2–0 victory over Real Madrid. [A1]",
+      "Hansi Flick extended his managerial contract with FC Barcelona through 30 June 2028 after winning back-to-back league titles. [A1]",
+      "Flick traditionally favors a 4–2–3–1 formation designed to keep passing lanes short and recover possession rapidly after turnovers. [A3]",
+      "Lamine Yamal finished second in the 2025 Ballon d'Or voting and won the Kopa Trophy for the second consecutive year. [A2]",
+      "During the 2025–26 season, FC Barcelona reached the quarter-finals of the UEFA Champions League and the semi-finals of the Copa del Rey. [A1]"
+    ],
+    "mecanisme": [
+      "When out of possession in the middle third, the team maintains an extremely high defensive line to compress space while the forward line applies immediate pressure on the ball-carrier.",
+      "The double pivot screens central passing lanes, restricting ground options and enticing opposition midfielders into attempting long vertical passes over the top.",
+      "As the opposing passer raises his head and prepares to strike the ball, the backline reads this body language trigger as a signal to step forward rather than retreat.",
+      "The central defenders synchronize their forward movement collectively right before the pass is released, eliminating space behind them.",
+      "The opposing attackers making runs into open space are caught beyond the last defender, repeatedly triggering offside flags."
+    ],
+    "composition": [
+      {
+        "nom": "Joan García",
+        "poste": "Goalkeeper",
+        "numero": null
+      },
+      {
+        "nom": "Jules Koundé",
+        "poste": "Right-Back",
+        "numero": null
+      },
+      {
+        "nom": "Pau Cubarsí",
+        "poste": "Center-Back",
+        "numero": null
+      },
+      {
+        "nom": "Iñigo Martínez",
+        "poste": "Center-Back",
+        "numero": null
+      },
+      {
+        "nom": "Alejandro Balde",
+        "poste": "Left-Back",
+        "numero": null
+      },
+      {
+        "nom": "Pedri",
+        "poste": "Central Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Marc Casadó",
+        "poste": "Central Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Lamine Yamal",
+        "poste": "Right Winger",
+        "numero": null
+      },
+      {
+        "nom": "Dani Olmo",
+        "poste": "Attacking Midfielder",
+        "numero": null
+      },
+      {
+        "nom": "Raphinha",
+        "poste": "Left Winger",
+        "numero": null
+      },
+      {
+        "nom": "Robert Lewandowski",
+        "poste": "Striker",
+        "numero": null
+      }
+    ],
+    "nuances": "While Hansi Flick's high line and aggressive offside trap are highly effective at neutralizing long balls, the strategy carries inherent high risk. If front-line pressing fails to disrupt the passer's vision or if the defensive line mistimes its forward step, opponents can exploit the vast open space behind the backline on quick counter-attacks.",
+    "sources": [
+      {
+        "titre": "2025–26 FC Barcelona season",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Barcelona_season"
+      },
+      {
+        "titre": "Lamine Yamal",
+        "url": "https://fr.wikipedia.org/wiki/Lamine_Yamal"
+      },
+      {
+        "titre": "Hansi Flick",
+        "url": "https://en.wikipedia.org/wiki/Hansi_Flick"
+      },
+      {
+        "titre": "Hansi Flick",
+        "url": "https://fr.wikipedia.org/wiki/Hansi_Flick"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Why can nobody beat Barcelona's insane high line?",
+      "Standing at midfield is impossible, yet Barcelona never concedes.",
+      "How does Hansi Flick trap every striker in Europe?",
+      "Mbappé was caught offside eight times by this exact trick.",
+      "This suicidal defensive line won Barcelona another league title."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Why Barcelona's High Line Never Gets Punished",
+    "accroche": {
+      "petit": "HIGH LINE",
+      "grand": "OFFSIDE TRAP"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Barcelona",
+        "couleur": "#004d98"
+      },
+      "B": {
+        "nom": "Opponent",
+        "couleur": "#ffffff"
+      }
+    },
+    "plans": [
+      {
+        "type": "terrain",
+        "titre": "THE HALFWAY LINE",
+        "texte": "Why can nobody beat Barcelona's insane high line?",
+        "pions": [
+          {
+            "id": "a_gk",
+            "equipe": "A",
+            "n": 1,
+            "nom": "Joan García",
+            "x": 34.0,
+            "y": 96.0
+          },
+          {
+            "id": "a_lb",
+            "equipe": "A",
+            "nom": "Balde",
+            "x": 10.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_cb1",
+            "equipe": "A",
+            "nom": "Iñigo",
+            "x": 26.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_cb2",
+            "equipe": "A",
+            "nom": "Cubarsí",
+            "x": 42.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_rb",
+            "equipe": "A",
+            "nom": "Koundé",
+            "x": 58.0,
+            "y": 55.0
+          },
+          {
+            "id": "a_dm1",
+            "equipe": "A",
+            "nom": "Casadó",
+            "x": 28.0,
+            "y": 44.0
+          },
+          {
+            "id": "a_dm2",
+            "equipe": "A",
+            "nom": "Pedri",
+            "x": 40.0,
+            "y": 44.0
+          },
+          {
+            "id": "a_am",
+            "equipe": "A",
+            "nom": "Olmo",
+            "x": 34.0,
+            "y": 34.0
+          },
+          {
+            "id": "a_lw",
+            "equipe": "A",
+            "nom": "Raphinha",
+            "x": 12.0,
+            "y": 28.0
+          },
+          {
+            "id": "a_rw",
+            "equipe": "A",
+            "nom": "Yamal",
+            "x": 56.0,
+            "y": 28.0
+          },
+          {
+            "id": "a_st",
+            "equipe": "A",
+            "nom": "Lewandowski",
+            "x": 34.0,
+            "y": 22.0
+          },
+          {
+            "id": "b_gk",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "b_cb1",
+            "equipe": "B",
+            "x": 26.0,
+            "y": 18.0
+          },
+          {
+            "id": "b_cb2",
+            "equipe": "B",
+            "x": 42.0,
+            "y": 18.0
+          },
+          {
+            "id": "b_cm",
+            "equipe": "B",
+            "x": 34.0,
+            "y": 38.0
+          },
+          {
+            "id": "b_st",
+            "equipe": "B",
+            "x": 34.0,
+            "y": 52.0
+          }
+        ],
+        "ligne_hj": true,
+        "focus": "a_cb2",
+        "zones": [
+          {
+            "x": 8,
+            "y": 58,
+            "w": 52,
+            "h": 36,
+            "couleur": "vert",
+            "label": "MASSIVE SPACE"
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "SCREENING PASSES",
+        "texte": "Flick compresses space, with Casadó and Pedri screening inside.",
+        "mouvements": [
+          {
+            "id": "a_dm1",
+            "a": [
+              31.0,
+              42.0
+            ]
+          },
+          {
+            "id": "a_dm2",
+            "a": [
+              37.0,
+              42.0
+            ]
+          }
+        ],
+        "liens": [
+          [
+            "a_dm1",
+            "a_dm2"
+          ]
+        ],
+        "zones": [
+          {
+            "x": 24,
+            "y": 36,
+            "w": 20,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "BLOCKED"
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE BAIT",
+        "texte": "This forces opponents into desperate long balls over the top.",
+        "ballon": "b_cm",
+        "fleches": [
+          {
+            "de": "b_cm",
+            "a": [
+              34,
+              75
+            ],
+            "style": "danger"
+          }
+        ],
+        "focus": "b_cm",
+        "pions": [],
+        "mouvements": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE TRIGGER",
+        "texte": "When the passer looks up, Cubarsí doesn't drop back.",
+        "mouvements": [
+          {
+            "id": "b_st",
+            "a": [
+              34.0,
+              54.2
+            ]
+          }
+        ],
+        "focus": "a_cb2",
+        "etiquettes": [
+          {
+            "texte": "STEPS UP",
+            "sur": "a_cb2"
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "type": "terrain",
+        "titre": "STEPPING FORWARD",
+        "texte": "The entire backline steps forward together in one motion.",
+        "mouvements": [
+          {
+            "id": "a_lb",
+            "a": [
+              10.0,
+              50.0
+            ]
+          },
+          {
+            "id": "a_cb1",
+            "a": [
+              26.0,
+              50.0
+            ]
+          },
+          {
+            "id": "a_cb2",
+            "a": [
+              42.0,
+              50.0
+            ]
+          },
+          {
+            "id": "a_rb",
+            "a": [
+              58.0,
+              50.0
+            ]
+          },
+          {
+            "id": "b_st",
+            "a": [
+              34.0,
+              51.7
+            ]
+          }
+        ],
+        "liens": [
+          [
+            "a_lb",
+            "a_cb1",
+            "a_cb2",
+            "a_rb"
+          ]
+        ],
+        "ligne_hj": true,
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "OFFSIDE TRAP",
+        "texte": "The striker sprints into open grass, already caught offside.",
+        "ballon": [
+          34.0,
+          68.0
+        ],
+        "fleches": [
+          {
+            "de": "b_cm",
+            "a": [
+              34,
+              68
+            ],
+            "style": "passe"
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "b_st",
+            "a": [
+              34.0,
+              62.0
+            ]
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "OFFSIDE",
+            "sur": "b_st"
+          }
+        ],
+        "ligne_hj": true,
+        "effet": "impact",
+        "pions": [],
+        "zones": []
+      },
+      {
+        "type": "terrain",
+        "titre": "12 OFFSIDES",
+        "texte": "Madrid got flagged twelve times in one match. Genius or suicidal?",
+        "stats": [
+          {
+            "label": "Offsides forced",
+            "valeur": "12",
+            "unite": "flags"
+          }
+        ],
+        "focus": "a_cb2",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "youtube": {
+      "titre": "Barcelona's High Line Explained",
+      "description": "How Hansi Flick uses a coordinated offside trap to punish vertical attackers. Watch how Cubarsi steps up to catch strikers behind the line.",
+      "hashtags": [
+        "#FCBarcelona",
+        "#HansiFlick",
+        "#Tactics"
+      ]
+    },
+    "tiktok": {
+      "description": "Why Barcelona's high line never gets punished under Hansi Flick. Would you play this against Mbappé?",
+      "hashtags": [
+        "#barcelona",
+        "#footballtactics",
+        "#cubarsi"
+      ]
+    },
+    "instagram": {
+      "description": "Hansi Flick built the most aggressive offside trap in Europe. Send this to the defender who always drops deep too early.",
+      "hashtags": [
+        "#barca",
+        "#flick",
+        "#footballanalysis"
+      ]
+    },
+    "narration": "Why can nobody beat Barcelona's insane high line? Flick compresses space, with Casadó and Pedri screening inside. This forces opponents into desperate long balls over the top. When the passer looks up, Cubarsí doesn't drop back. The entire backline steps forward together in one motion. The striker sprints into open grass, already caught offside. Madrid got flagged twelve times in one match. Genius or suicidal?",
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 17,
+      "originalite": 4,
+      "affirmations_non_sourcees": [
+        "Joan García est placé dans l'équipe du FC Barcelone (a_gk) alors qu'il évolue au RCD Espanyol et n'a jamais gardé les cages du Barça lors de cette période."
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle est trop passive au scroll (aucun mouvement de pion ni animation au premier plan, ce qui plafonne la note à 14/20 maximum). Remplacez immédiatement Joan García par Iñaki Peña ou Ter Stegen dans la composition du Barça. Sur le plan scénaristique, le découpage est excellent : l'enchaînement déclencheur corporel -> montée de la ligne -> hors-jeu matérialisé par les animations est d'une grande clarté tactique. ; À CORRIGER : Joan García est placé dans l'équipe du FC Barcelone (a_gk) alors qu'il évolue au RCD Espanyol et n'a jamais gardé les cages du Barça lors de cette période."
+    },
+    "note": 89,
+    "sain": false
+  },
+  "refus": "89/100 au mieux, non prouvé : [\"Joan García est placé dans l'équipe du FC Barcelone (a_gk) alors qu'il évolue au RCD Espanyol et n'a jamais gardé les cages du Barça lors de cette période.\"]"
+}

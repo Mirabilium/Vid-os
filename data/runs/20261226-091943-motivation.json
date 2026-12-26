@@ -1,0 +1,192 @@
+{
+  "id": "20261226-091943-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-26T09:19:43+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51926200602",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-26T14:00:00+01:00",
+  "concept": {
+    "titre": "The Tuesday Morning Standard",
+    "histoire": "The direct link between what you do when nobody is watching and how you perform when sixty thousand fans are screaming your name.",
+    "premiere_phrase": "Nobody is coming to check if you did your extra sprints this morning.",
+    "recherche_wikipedia": [
+      "Association football"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "801bbacaafd4"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Nobody is coming to check if you did your extra sprints.",
+      "Sixty thousand fans scream your name, but who trained in the dark?",
+      "Your idol never skips the morning wall pass.",
+      "You already know why your touch failed tonight.",
+      "Three extra sprints decide your entire season."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Tuesday Morning Standard",
+    "accroche": {
+      "petit": "NOBODY IS COMING",
+      "grand": "THE EXTRA SPRINTS"
+    },
+    "plans": [
+      {
+        "texte": "Nobody is coming to check if you did your extra sprints this morning.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "court",
+            "vers": 0.7,
+            "label": "YOU",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.75,
+            "de": 0,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Sixty thousand fans only see the stadium lights.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "bras_leves",
+            "puis": "bras_leves",
+            "vers": 0.5,
+            "label": "MATCHDAY",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "foule": {
+          "n": 30,
+          "rouges": [
+            3,
+            12,
+            21
+          ]
+        },
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "The direct link is built when the room is pitch black.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "tete_basse",
+            "puis": "frappe",
+            "vers": 0.6,
+            "label": "SILENT WORK",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.6,
+            "vers": [
+              0.8,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "It only comes back because you fired it.",
+        "type": "texte",
+        "lignes": [
+          "IT ONLY COMES BACK…",
+          "BECAUSE YOU FIRED IT."
+        ]
+      },
+      {
+        "texte": "Send this to the teammate who needs to hear it.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.5,
+            "label": "YOUR PARTNER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Tuesday Morning Standard",
+      "description": "The direct link between what you do when nobody is watching and matchday.",
+      "hashtags": [
+        "#football",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "Nobody is coming to check your work. Send this to your teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#motivation"
+      ]
+    },
+    "instagram": {
+      "description": "The direct link between the silent hours and sixty thousand fans screaming your name. Send this to your teammate who needs to wake up earlier.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#mindset"
+      ]
+    },
+    "narration": "Nobody is coming to check if you did your extra sprints this morning. Sixty thousand fans only see the stadium lights. The direct link is built when the room is pitch black. It only comes back because you fired it. Send this to the teammate who needs to hear it.",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop classique et demande du contexte. Le texte à l'écran répète la voix sur certains plans, ce qui manque d'originalité. La montée en puissance est correcte mais le dernier plan (« Send this to the teammate ») est un appel à l'action générique qui casse un peu la dynamique de la chute."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

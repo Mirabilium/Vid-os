@@ -1,0 +1,458 @@
+{
+  "accroches_testees": [
+    "You are looking at a defensive line standing almost at the halfway line, and nobody can score against it.",
+    "Why does this high defensive line never get punished?",
+    "How does Barcelona play an offside trap at the halfway line?",
+    "Why are strikers always offside against Hansi Flick?",
+    "How did Barcelona catch Real Madrid offside twelve times?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Barcelona's High Defensive Line",
+  "accroche": {
+    "petit": "HIGH LINE",
+    "grand": "ZERO GOALS"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "texte": "You are looking at a defensive line standing almost at the halfway line, and nobody can score against it.",
+      "titre": "THE HALFWAY LINE",
+      "ballon": "cm2",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Joan García",
+          "poste": "Goalkeeper",
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "nom": "Alejandro Balde",
+          "poste": "Left-Back",
+          "x": 8,
+          "y": 60
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Pau Cubarsí",
+          "poste": "Center-Back",
+          "x": 26,
+          "y": 60
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "nom": "Iñigo Martínez",
+          "poste": "Center-Back",
+          "x": 42,
+          "y": 60
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 4,
+          "nom": "Jules Koundé",
+          "poste": "Right-Back",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Marc Casadó",
+          "poste": "Central Midfielder",
+          "x": 28,
+          "y": 75
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "nom": "Pedri",
+          "poste": "Central Midfielder",
+          "x": 40,
+          "y": 75
+        },
+        {
+          "id": "am",
+          "equipe": "A",
+          "n": 10,
+          "nom": "Dani Olmo",
+          "poste": "Attacking Midfielder",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "n": 11,
+          "nom": "Raphinha",
+          "poste": "Left Winger",
+          "x": 12,
+          "y": 35
+        },
+        {
+          "id": "rw",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Lamine Yamal",
+          "poste": "Right Winger",
+          "x": 56,
+          "y": 35
+        },
+        {
+          "id": "st",
+          "equipe": "A",
+          "n": 9,
+          "nom": "Robert Lewandowski",
+          "poste": "Striker",
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "poste": "Goalkeeper",
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "df1",
+          "equipe": "B",
+          "n": 2,
+          "poste": "Defender",
+          "x": 15,
+          "y": 20
+        },
+        {
+          "id": "df2",
+          "equipe": "B",
+          "n": 4,
+          "poste": "Defender",
+          "x": 28,
+          "y": 20
+        },
+        {
+          "id": "df3",
+          "equipe": "B",
+          "n": 5,
+          "poste": "Defender",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": 3,
+          "poste": "Defender",
+          "x": 53,
+          "y": 20
+        },
+        {
+          "id": "dm1",
+          "equipe": "B",
+          "n": 6,
+          "poste": "Midfielder",
+          "x": 28,
+          "y": 35
+        },
+        {
+          "id": "dm2",
+          "equipe": "B",
+          "n": 8,
+          "poste": "Midfielder",
+          "x": 40,
+          "y": 35
+        },
+        {
+          "id": "am1",
+          "equipe": "B",
+          "n": 10,
+          "poste": "Midfielder",
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "fw1",
+          "equipe": "B",
+          "n": 7,
+          "poste": "Striker",
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "fw2",
+          "equipe": "B",
+          "n": 9,
+          "poste": "Striker",
+          "x": 40,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cm2",
+          "a": [
+            40,
+            78
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "cm2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 55,
+          "w": 48,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "COMPRESSED SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "High Line",
+          "sur": "cb1"
+        }
+      ],
+      "ligne_hj": true,
+      "focus": "cb1"
+    },
+    {
+      "type": "terrain",
+      "texte": "The double pivot blocks central lanes, forcing the midfielder to look over the top.",
+      "titre": "SCREENING LANES",
+      "ballon": "am1",
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            30,
+            48
+          ]
+        },
+        {
+          "id": "cm2",
+          "a": [
+            38,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am1",
+          "a": "fw1",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 24,
+          "y": 42,
+          "w": 20,
+          "h": 12,
+          "couleur": "vert",
+          "label": "BLOCKED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Double Pivot",
+          "sur": "cm2"
+        }
+      ],
+      "focus": "am1"
+    },
+    {
+      "type": "terrain",
+      "texte": "As the opponent raises his head to strike, the backline reads his body language.",
+      "titre": "THE TRIGGER",
+      "ballon": "am1",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            26,
+            57
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            42,
+            57
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "am1",
+          "a": "cb1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 52,
+          "w": 28,
+          "h": 8,
+          "couleur": "vert",
+          "label": "STEP UP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Head Up",
+          "sur": "am1"
+        }
+      ],
+      "focus": "cb1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Pau Cubarsí steps forward instantly, eliminating all space behind him.",
+      "titre": "STEPPING FORWARD",
+      "ballon": "am1",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            26,
+            52
+          ]
+        },
+        {
+          "id": "cb2",
+          "a": [
+            42,
+            52
+          ]
+        },
+        {
+          "id": "fw1",
+          "a": [
+            28,
+            54
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            26,
+            52
+          ],
+          "style": "course"
+        }
+      ],
+      "ligne_hj": true,
+      "focus": "cb1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Strikers running into open space are caught miles offside every single time.",
+      "titre": "TRAPPED OFFSIDE",
+      "ballon": "am1",
+      "mouvements": [
+        {
+          "id": "fw1",
+          "a": [
+            28,
+            51
+          ]
+        },
+        {
+          "id": "fw2",
+          "a": [
+            40,
+            51
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 45,
+          "w": 28,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "OFFSIDE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Flag Up",
+          "sur": "fw1"
+        }
+      ],
+      "ligne_hj": true,
+      "focus": "fw1"
+    },
+    {
+      "type": "liste",
+      "texte": "Send this to a friend who keeps playing everyone onside.",
+      "items": [
+        "Hold high line.",
+        "Read head up.",
+        "Step together."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Why Barcelona's High Line Never Fails",
+    "description": "Discover how Hansi Flick mastered the offside trap at FC Barcelona.",
+    "hashtags": [
+      "#Barcelona",
+      "#HansiFlick",
+      "#Tactics",
+      "#Cubarsi"
+    ]
+  },
+  "tiktok": {
+    "description": "How Barcelona catches every striker offside. Send to your defender friend.",
+    "hashtags": [
+      "#Barcelona",
+      "#HansiFlick",
+      "#Cubarsi",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The exact mechanics behind Barcelona's unbeatable defensive line. Send this to your center-back.",
+    "hashtags": [
+      "#Barcelona",
+      "#HansiFlick",
+      "#Cubarsi",
+      "#FootballTactics"
+    ]
+  }
+}

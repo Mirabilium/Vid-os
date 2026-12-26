@@ -1,0 +1,408 @@
+{
+  "accroches_testees": [
+    "Barcelona defends forty-five yards away from goal.",
+    "Why does nobody punish Barcelona's suicidal high line?",
+    "Hansi Flick is breaking football with one trick.",
+    "Mbappé was caught offside eight times by this.",
+    "This defensive line stands at the halfway line."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why Barcelona's High Line Never Gets Punished",
+  "accroche": {
+    "petit": "FLICK'S TRAP",
+    "grand": "45 YARDS OUT"
+  },
+  "plans": [
+    {
+      "texte": "Barcelona defends forty-five yards away from goal.",
+      "type": "terrain",
+      "titre": "THE HIGH LINE",
+      "pions": [
+        {
+          "id": "jg",
+          "equipe": "A",
+          "nom": "Joan García",
+          "n": 1,
+          "x": 34,
+          "y": 92
+        },
+        {
+          "id": "jk",
+          "equipe": "A",
+          "nom": "Koundé",
+          "n": 23,
+          "x": 56,
+          "y": 56
+        },
+        {
+          "id": "pc",
+          "equipe": "A",
+          "nom": "Cubarsí",
+          "n": 2,
+          "x": 41,
+          "y": 55
+        },
+        {
+          "id": "im",
+          "equipe": "A",
+          "nom": "Iñigo",
+          "n": 5,
+          "x": 27,
+          "y": 55
+        },
+        {
+          "id": "ab",
+          "equipe": "A",
+          "nom": "Balde",
+          "n": 3,
+          "x": 12,
+          "y": 56
+        },
+        {
+          "id": "mc",
+          "equipe": "A",
+          "nom": "Casadó",
+          "n": 17,
+          "x": 28,
+          "y": 45
+        },
+        {
+          "id": "pe",
+          "equipe": "A",
+          "nom": "Pedri",
+          "n": 8,
+          "x": 40,
+          "y": 45
+        },
+        {
+          "id": "do",
+          "equipe": "A",
+          "nom": "Dani Olmo",
+          "n": 20,
+          "x": 34,
+          "y": 36
+        },
+        {
+          "id": "ly",
+          "equipe": "A",
+          "nom": "Yamal",
+          "n": 19,
+          "x": 54,
+          "y": 34
+        },
+        {
+          "id": "ra",
+          "equipe": "A",
+          "nom": "Raphinha",
+          "n": 11,
+          "x": 14,
+          "y": 34
+        },
+        {
+          "id": "rl",
+          "equipe": "A",
+          "nom": "Lewandowski",
+          "n": 9,
+          "x": 34,
+          "y": 24
+        },
+        {
+          "id": "bgk",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 8
+        },
+        {
+          "id": "brb",
+          "equipe": "B",
+          "n": 2,
+          "x": 54,
+          "y": 22
+        },
+        {
+          "id": "bcb1",
+          "equipe": "B",
+          "n": 3,
+          "x": 42,
+          "y": 20
+        },
+        {
+          "id": "bcb2",
+          "equipe": "B",
+          "n": 4,
+          "x": 26,
+          "y": 20
+        },
+        {
+          "id": "blb",
+          "equipe": "B",
+          "n": 5,
+          "x": 14,
+          "y": 22
+        },
+        {
+          "id": "bdm",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 44
+        },
+        {
+          "id": "bcm",
+          "equipe": "B",
+          "n": 8,
+          "x": 24,
+          "y": 42
+        },
+        {
+          "id": "brw",
+          "equipe": "B",
+          "n": 7,
+          "x": 52,
+          "y": 48
+        },
+        {
+          "id": "blw",
+          "equipe": "B",
+          "n": 11,
+          "x": 16,
+          "y": 48
+        },
+        {
+          "id": "bst",
+          "equipe": "B",
+          "n": 9,
+          "x": 36,
+          "y": 52
+        }
+      ],
+      "ligne_hj": true,
+      "ballon": "bdm",
+      "zones": [
+        {
+          "x": 10,
+          "y": 58,
+          "w": 48,
+          "h": 28,
+          "couleur": "rouge",
+          "label": "45 YARDS SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Pedri and Casadó screen every central pass.",
+      "type": "terrain",
+      "titre": "BLOCK CHANNELS",
+      "ballon": "bdm",
+      "liens": [
+        [
+          "mc",
+          "pe"
+        ]
+      ],
+      "mouvements": [
+        {
+          "id": "pe",
+          "a": [
+            37,
+            44
+          ]
+        },
+        {
+          "id": "mc",
+          "a": [
+            31,
+            44
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 41,
+          "w": 16,
+          "h": 7,
+          "couleur": "vert",
+          "label": "CENTRAL WALL"
+        }
+      ]
+    },
+    {
+      "texte": "That baits midfielders into hitting long balls.",
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "ballon": "bdm",
+      "focus": "bdm",
+      "fleches": [
+        {
+          "de": "bdm",
+          "a": [
+            36,
+            74
+          ],
+          "style": "danger"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "bst",
+          "a": [
+            36,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "When the passer looks up, Cubarsí steps forward.",
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "ballon": "bdm",
+      "focus": "pc",
+      "mouvements": [
+        {
+          "id": "pc",
+          "a": [
+            41,
+            51
+          ]
+        },
+        {
+          "id": "im",
+          "a": [
+            27,
+            51
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pc",
+          "a": [
+            41,
+            50
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "texte": "The entire backline pushes up together.",
+      "type": "terrain",
+      "titre": "SYNCHRONIZED STEP",
+      "ballon": "bdm",
+      "ligne_hj": true,
+      "mouvements": [
+        {
+          "id": "jk",
+          "a": [
+            56,
+            51
+          ]
+        },
+        {
+          "id": "ab",
+          "a": [
+            12,
+            51
+          ]
+        }
+      ],
+      "liens": [
+        [
+          "ab",
+          "im",
+          "pc",
+          "jk"
+        ]
+      ]
+    },
+    {
+      "texte": "Attackers sprint behind, but they're already offside.",
+      "type": "terrain",
+      "titre": "OFFSIDE TRAP",
+      "ballon": [
+        36,
+        68
+      ],
+      "ligne_hj": true,
+      "mouvements": [
+        {
+          "id": "bst",
+          "a": [
+            36,
+            62
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 52,
+          "w": 28,
+          "h": 14,
+          "couleur": "rouge",
+          "label": "OFFSIDE"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Madrid got caught twelve times in one match.",
+      "type": "terrain",
+      "titre": "12 OFFSIDES",
+      "ballon": "jg",
+      "stats": [
+        {
+          "label": "Offsides forced",
+          "valeur": "12",
+          "unite": "vs RM"
+        }
+      ]
+    },
+    {
+      "texte": "Can anyone actually break Flick's suicide line?",
+      "type": "terrain",
+      "titre": "UNBEATEN TRAP",
+      "ballon": "jg",
+      "focus": "pc",
+      "ligne_hj": true
+    }
+  ],
+  "equipes": {
+    "A": {
+      "nom": "FC Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "youtube": {
+    "titre": "Why Barcelona's High Line Never Gets Punished",
+    "description": "Hansi Flick sets Barcelona's defensive line 45 yards away from goal. Here is the exact trigger Pau Cubarsí uses to trap strikers offside every week.",
+    "hashtags": [
+      "#FCBarcelona",
+      "#HansiFlick",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Why nobody can score against Barcelona's high line. Could your striker beat Flick's trap?",
+    "hashtags": [
+      "#Barcelona",
+      "#Flick",
+      "#Tactics"
+    ]
+  },
+  "instagram": {
+    "description": "The secret behind Hansi Flick's 45-yard defensive line at Barcelona. Send this to the defender who always drops too deep.",
+    "hashtags": [
+      "#Barca",
+      "#Cubarsi",
+      "#FlickTactics"
+    ]
+  }
+}
