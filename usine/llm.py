@@ -77,12 +77,13 @@ _ko: dict[str, int] = {}   # échecs (délai dépassé / 5xx) par modèle pendan
 
 
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
-        images: list[str] | None = None, timeout: int = 90, leger: bool = False) -> dict:
+        images: list[str] | None = None, timeout: int = 90, leger: bool = False, langue: bool = True) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits).
-    leger=True : tâche simple, on garde le petit quota des meilleurs modèles pour écrire et juger."""
+    leger=True : tâche simple, on garde le petit quota des meilleurs modèles pour écrire et juger.
+    langue=False : n'impose pas l'anglais (réponse dans la langue du commentaire)."""
     from .lang import directive
-    prompt = prompt + directive()          # langue des vidéos (anglais) : règle ajoutée à chaque appel
+    prompt = prompt + (directive() if langue else "")          # langue des vidéos (anglais) : règle ajoutée à chaque appel
     key = secret("GEMINI_API_KEY")
     if not key:
         raise LLMError("GEMINI_API_KEY manquante (voir docs/API_CONFIGURATION.md)")

@@ -23,7 +23,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
         "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
         "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
-        "PUBLIER [id] [FORCE], ETUDE, AUDIT, COMMENTAIRES, POSTS")
+        "PUBLIER [id] [FORCE], ETUDE, AUDIT, COMMENTAIRES, REPONSES [ON|OFF], POSTS")
 
 
 def cmd_status() -> str:
@@ -214,6 +214,16 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         except Exception as e:
             print(f"leçons : {e}")
         return None
+    if c == "REPONSES":                                    # réponses aux commentaires sous NOS vidéos ; REPONSES OFF / ON pour couper ou remettre
+        from usine import reponses
+        if parts[1:2] and parts[1] in ("ON", "OFF"):
+            return reponses.commande(parts[1])
+        if from_poller:
+            return "💬 Je regarde les commentaires." if dispatch_github("REPONSES", False, raw=True) else "❌ Impossible de lancer le workflow."
+        txt = reponses.repondre()
+        if txt:
+            notify.send(txt)
+        return None
     if c == "COMMENTAIRES":                                # commentaires prêts à copier sous les vidéos des grosses chaînes
         if from_poller:
             return "💬 Je cherche, ça arrive dans 5 min." if dispatch_github("COMMENTAIRES", False, raw=True) else "❌ Impossible de lancer le workflow."
@@ -394,6 +404,12 @@ def poll():
             noter_lancement()
     except Exception as e:
         print(f"posts Instagram : {e}")
+    try:                                                  # commentaires reçus sous nos vidéos : réponse par l'IA dans le grand workflow
+        from usine.reponses import besoin as commentaires_neufs
+        if commentaires_neufs():
+            dispatch_github("REPONSES", False, raw=True)
+    except Exception as e:
+        print(f"réponses : {e}")
     try:                                                  # répare seul : renvois, créneaux vides, alertes
         from usine.soin import sante
         sante(lambda cmd: dispatch_github(cmd, False, raw=True))

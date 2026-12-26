@@ -91,3 +91,31 @@ def test_commentaires(tmp_path, monkeypatch):
     assert "youtu.be/a" in x and "youtu.be/e" not in x and "NFL" not in x and "Petit" not in x and "Yamal &lt;3" in x and "q=Lamine%20Yamal" in x
     assert not c.du_jour()                                # une seule fois par jour
     assert not c.valide("see https://x.y for my take on this") and not c.valide("nice")
+
+
+def test_reponses(tmp_path, monkeypatch):
+    from usine import notify, reponses as r
+    monkeypatch.setattr(r, "FILE", tmp_path / "r.json")
+    monkeypatch.setattr(r, "secret", lambda k: "CLE")
+    monkeypatch.setattr(r.time, "sleep", lambda s: None)
+    monkeypatch.setattr(notify, "send", lambda t: None)
+    T = lambda m: (dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=m)).isoformat()  # noqa: E731
+    K = lambda i, m, age=60, moi=False, rep=(): {"id": i, "message": m, "createdTime": T(age), "from": {"isOwner": moi}, "replies": list(rep), "canReply": True}  # noqa: E731
+    coms = [K("a", "Ronaldo clears"), K("b", "are you a bot?"), K("c", "our first comment", moi=True), K("d", "too fresh", age=2), K("e", "old", age=99999),
+            K("f", "nah", rep=[K("f1", "why not?", 50, True)]), K("g", "wrong tho", rep=[K("g1", "how so?", 50, True), K("g2", "messi was 21", 40)]), K("h", "nice")]
+    P = {"id": "vid", "platform": "youtube", "accountId": "acc", "commentCount": 12, "permalink": "https://youtu.be/vid"}
+    monkeypatch.setattr(r, "_get", lambda u, **p: {"comments": coms} if u.endswith("/vid") else {"data": [P], "meta": {}})
+    dit = {"Ronaldo clears": "clears who, his own trophy cabinet?", "messi was 21": "fair, 21 it is", "nice": "Thanks for watching!"}
+    monkeypatch.setattr(r, "rediger", lambda c, L, t: [{"n": i, "action": "repondre", "texte": dit[x["texte"]]} for i, x in enumerate(L)])
+    envois = []
+    monkeypatch.setattr(r, "envoyer", lambda p, x, t: envois.append((x["racine"], t)) or True)
+    assert r.besoin() and not r.besoin()
+    m = r.repondre()
+    assert envois == [("a", "clears who, his own trophy cabinet?"), ("g", "fair, 21 it is")] and "are you a bot?" in m.split("À toi")[1]
+    r.repondre()
+    assert len(envois) == 2                                   # jamais deux fois au même
+    for faux in ("As an AI, I love it", "I was at the stadium that night", "I'm not a bot lol", "great point mate", "check my channel", "https://a.b", ""):
+        assert r.propre(faux, []) is None
+    assert r.propre("clears who, his trophy cabinet?", ["clears who, his own trophy cabinet?"]) is None
+    assert r.propre("honestly — yamal does it better", []) == "honestly, yamal does it better"
+    assert "coupées" in r.commande("OFF") and not r.besoin() and "coupées" in r.repondre()

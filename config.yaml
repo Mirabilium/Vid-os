@@ -103,6 +103,10 @@ budget:
   max_eur_par_mois: 10.00
 
 # Posts Instagram en images (usine/posts.py, séries dans posts/) : programmés tout seuls dans Buffer. Commande Telegram : POSTS
+reponses:                       # réponses automatiques aux commentaires sous nos vidéos (usine/reponses.py)
+  actif: true                   # ou REPONSES OFF / ON sur Telegram
+  max_jour: 20
+
 posts_images:
   actif: true
   avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)
