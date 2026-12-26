@@ -23,6 +23,7 @@ import json
 import random
 import re
 import subprocess
+import zlib
 import uuid
 import wave
 from pathlib import Path
@@ -190,7 +191,7 @@ Types de plan :
    "gris":true = éteint ; place-le à x + 0.12 de la silhouette qui construit), porte, canape, cercle (anneau du temps,
    "de"/"a" = remplissage, "texte" = année), escalier, trophee, table, telephone, chaine (boulet au pied).
    Duel « remise en question » : 2 figures à x 0.27 et 0.72 avec label, l'une finit en "gris".
-- {"type":"texte","lignes":["IT ONLY COMES BACK…","BECAUSE YOU *FIRED IT.*"]} : carton (1 ou 2 max par vidéo).""",
+- {"type":"texte","lignes":["<3 à 5 mots de TON histoire>","<la suite, *mot fort* entre étoiles>"]} : carton (1 ou 2 max par vidéo).""",
     "pixel": """PLANS (look « pixel art » propre et coloré, comme un jeu rétro ; sous-titres en haut sur fond sombre).
 Types de plan :
 - {"type":"pixel", "decor":"quartier|stade|pluie|vestiaire|chambre|temple|espace|trophees|rue_nuit",
@@ -429,6 +430,27 @@ def schema(keyword: str) -> str:
     return SCHEMA_BASKET if look == "tableau" else SCHEMA[look] + "\n" + BASKET_VISUEL[look]
 
 
+# ------------------------------------------------------------------ compteur : une vidéo sur quatre est une montée en 3 cas, repérée à l'écran
+AVEC_COMPTEUR = ("TACTIQUE", "MOTIVATION", "REMISE", "DELIRE")
+COMPTEUR = """COMPTEUR (obligatoire pour CETTE vidéo, remplace la règle « une seule situation ») : 3 cas très courts du même problème, du plus banal au
+plus fort. La 1re phrase annonce le dernier sans le décrire (« The third one ends careers. »). Le n° 3 arrive dans le dernier tiers et bat vraiment les 2 autres.
+À la racine du JSON : "compteur":3. Sur chaque plan qui montre un cas : "etape":1, 2 ou 3 (dans l'ordre, aucun oublié ; pas d'etape sur le plan d'accroche)."""
+
+
+def veut_compteur(keyword: str, concept: dict) -> bool:
+    """Tirage fixe par sujet (le même à chaque réécriture) : 1 vidéo sur 4, pour comparer avec et sans dans le bilan."""
+    return base(keyword) in AVEC_COMPTEUR and zlib.crc32(str(concept.get("titre", "")).encode()) % 4 == 0
+
+
+def compteur_valide(d: dict) -> int:
+    """Nombre de cas si le compteur est cohérent (1, 2, 3… dans l'ordre, tous présents), sinon 0 : jamais un compteur faux à l'écran."""
+    try:
+        n, vus = int(d.get("compteur") or 0), [int(p["etape"]) for p in d["plans"] if p.get("etape")]
+    except (TypeError, ValueError):
+        return 0
+    return n if 3 <= n <= 5 and vus == sorted(vus) and set(vus) == set(range(1, n + 1)) else 0
+
+
 def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = None) -> dict:
     look = LOOKS[keyword]
     fix = f"\nCorrige impérativement :\n{critique}\n" if critique else ""
@@ -460,6 +482,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {chr(10).join("- " + x for x in lessons()[1].get(keyword, []))}
 {writer.recipe_guide()}
 {schema(keyword)}
+{COMPTEUR if veut_compteur(keyword, concept) else ""}
 {fix}
 Écris la vidéo complète : 6 à 11 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
 LÉGENDES : 1re ligne = les mots que les gens tapent dans la recherche (joueur, équipe, idée), en phrase naturelle. Puis une question.
@@ -491,6 +514,10 @@ def normalize(d: dict, look: str) -> dict:
     a = d.get("accroche") if isinstance(d.get("accroche"), dict) else {}
     d["accroche"] = {"petit": str(a.get("petit", ""))[:40], "grand": str(a.get("grand", ""))[:40]}
     d["narration"] = " ".join(p["texte"] for p in plans)
+    d["compteur"] = compteur_valide(d)
+    if not d["compteur"]:
+        for p in plans:
+            p.pop("etape", None)
     d["look"] = look
     return d
 
@@ -731,7 +758,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     hook_d = 1.5 if script["accroche"].get("grand") else 0
     plan = {"look": look, "seed": seed, "plans": plans, "words": words,
             "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
-            "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
+            "compteur": script.get("compteur") or 0, "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
     spath = run.dir / f"{tag}.sfx.wav"
     _wav(spath, sfx(plans, look, total, seed) * 32767 * 0.5)
     from .music import for_theme

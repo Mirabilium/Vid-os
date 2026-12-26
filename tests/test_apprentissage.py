@@ -62,3 +62,14 @@ def test_tiktok_sans_lien():
     x = sans_lien("Messi walks away.\n\n▶️ Watch the full video on YouTube (@mirabilium-k4t): https://www.youtube.com/watch?v=abc\nSources: https://en.wikipedia.org/x https://a.b\nLike and follow.\n\n#Messi")
     assert "http" not in x and "@mirabilium-k4t)" in x and "Sources" not in x and x.endswith("#Messi")
     assert sans_lien("Which side? \nTag them.") == "Which side?\nTag them."
+
+
+def test_compteur():
+    from usine import foot
+    P = lambda *e: {"compteur": 3, "plans": [{"texte": "a b", "type": "scene", **({"etape": x} if x else {})} for x in e]}  # noqa: E731
+    assert foot.normalize(P(0, 1, 2, 2, 3), "neon")["compteur"] == 3
+    for faux in (P(0, 1, 3, 2), P(0, 1, 2), P(0, 0), {"plans": [{"texte": "a", "type": "scene", "etape": 1}]}):
+        d = foot.normalize(faux, "neon")
+        assert d["compteur"] == 0 and not any("etape" in p for p in d["plans"])
+    n = sum(foot.veut_compteur("TACTIQUE", {"titre": f"Sujet {i}"}) for i in range(400))
+    assert 70 < n < 130 and not any(foot.veut_compteur("MOMENT", {"titre": f"Sujet {i}"}) for i in range(50))

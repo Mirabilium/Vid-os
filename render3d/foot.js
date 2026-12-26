@@ -777,7 +777,9 @@ function drawTexte(p, u, d) {                         // carton plein écran : �
   if (look === "pixel") { const r = rng(9); for (let i = 0; i < 90; i++) { ctx.fillStyle = `rgba(255,220,120,${0.2 + r() * 0.5})`; ctx.fillRect(Math.floor(r() * W / 6) * 6, Math.floor(r() * H / 6) * 6, 6, 6); } }
   const lines = p.lignes || [p.texte_ecran || ""];
   ctx.save(); ctx.textAlign = "center"; ctx.textBaseline = "middle";
-  const size = p.taille || 150;
+  let size = p.taille || 150;
+  ctx.font = `${size}px Anton`;                       // la ligne la plus longue tient dans l'écran, même au pic du rebond
+  { const mw = Math.max(1, ...lines.map((l) => segs(l.toUpperCase()).reduce((n, q) => n + ctx.measureText(q.t).width, 0))); if (mw > W * 0.84) size = Math.floor(size * W * 0.84 / mw); }
   lines.forEach((ln, i) => {
     const k = back((u - i * 0.25) / 0.35); if (k <= 0) return;
     ctx.save(); ctx.translate(W / 2, H * 0.42 + (i - (lines.length - 1) / 2) * size * 1.05); ctx.scale(k, k);
@@ -804,6 +806,23 @@ function drawCartes(p, u, d) {                        // fiches empilées : « F
     ctx.textAlign = "left"; ctx.font = `86px Anton`; ctx.fillStyle = "#ffffff"; ctx.fillText((c.grand || "").toUpperCase(), W * 0.16, y + 140);
     ctx.restore();
   });
+}
+// Compteur « 3 cas » : les ronds se remplissent, le dernier reste « ? » jusqu'à ce qu'il arrive (on veut le voir).
+function drawCompteur(t, idx) {
+  const n = cfg.compteur | 0; if (n < 2) return;
+  let k = 0, t0 = 0; for (let i = 0; i <= idx; i++) { const e = cfg.plans[i].etape | 0; if (e > k) { k = e; t0 = cfg.plans[i].s; } }
+  const col = cfg.look === "tableau" ? ACC : cfg.look === "neon" ? "#ff2e4d" : "#ffcf4a", R = 34, pas = 112, y = H * 0.085, x0 = W / 2 - (n - 1) * pas / 2;
+  ctx.save(); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineWidth = 6;
+  ctx.fillStyle = "rgba(6,8,16,0.72)"; ctx.beginPath(); ctx.roundRect(x0 - R - 26, y - R - 18, (n - 1) * pas + 2 * R + 52, 2 * R + 36, R + 18); ctx.fill();
+  for (let i = 1; i <= n; i++) {
+    const x = x0 + (i - 1) * pas, plein = i <= k, neuf = i === k ? 1 + 0.45 * Math.max(0, 1 - (t - t0) / 0.3) : 1;
+    if (i < n) { ctx.strokeStyle = i < k ? col : "rgba(255,255,255,0.25)"; ctx.beginPath(); ctx.moveTo(x + R + 6, y); ctx.lineTo(x + pas - R - 6, y); ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(x, y, R * neuf, 0, 7); ctx.fillStyle = plein ? col : "rgba(20,24,38,0.95)"; ctx.fill();
+    ctx.strokeStyle = plein ? "#fff" : "rgba(255,255,255,0.45)"; ctx.stroke();
+    ctx.font = `${Math.floor(42 * neuf)}px Anton`; ctx.fillStyle = plein ? (cfg.look === "neon" ? "#fff" : "#0a0d16") : "rgba(255,255,255,0.75)";
+    ctx.fillText(!plein && i === n ? "?" : String(i), x, y + 3);
+  }
+  ctx.restore();
 }
 function drawAccroche(t) {
   const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return;
@@ -902,6 +921,7 @@ window.frame = (t) => {
   if (idx > 0 && p.effet === "impact" && u < 0.12) { ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.12)})`; ctx.fillRect(0, 0, W, H); }
   drawSigle();
   if (!(cfg.accroche && t < (cfg.accroche.duree || 2.2) && cfg.look !== "tableau")) drawCaptions(t, p);
+  drawCompteur(t, idx);
   drawAccroche(t);
   return canvas.toDataURL("image/jpeg", 0.9);
 };

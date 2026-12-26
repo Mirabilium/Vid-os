@@ -167,6 +167,7 @@ def _samples() -> list[dict]:
             rows.append({"plat": _platform(plat), "format": "long" if plat == "youtube_long" else "short",
                          "theme": theme, "direction": direction, "vues": vu, "engagement": inter / max(vu, 1),
                          "look": (r.get("script") or {}).get("look") or v.get("format_video") or r.get("format_video") or ("conversation" if r.get("conversation") else "studio"),
+                         "compteur": "avec compteur" if (r.get("script") or {}).get("compteur") else "sans compteur",
                          "premiere_phrase": str((((r.get("script") or {}).get("plans") or [{}])[0] or {}).get("texte", ""))[:160],
                          "type_accroche": v.get("type_accroche", ""), "rythme": v.get("rythme"),
                          "sujet": v.get("sujet") or (r.get("concept") or {}).get("titre", ""),
