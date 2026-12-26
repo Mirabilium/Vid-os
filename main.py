@@ -23,7 +23,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
         "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
         "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
-        "PUBLIER [id] [FORCE], ETUDE, AUDIT, POSTS")
+        "PUBLIER [id] [FORCE], ETUDE, AUDIT, COMMENTAIRES, POSTS")
 
 
 def cmd_status() -> str:
@@ -198,6 +198,8 @@ def handle(text: str, from_poller: bool = False) -> str | None:
     if c == "STATSQUIET":                                  # chaque matin : stats + étude des gagnantes
         stats.refresh()
         from usine import niche
+        from usine import commentaires
+        commentaires.du_jour()                             # à poster à la main : jamais envoyés par l'usine
         niche.etudier()                                    # ce qui explose chez les autres chaînes foot (tous les 3 jours, si la clé YouTube existe)
         etude = stats.study_winners()
         if etude:
@@ -211,6 +213,13 @@ def handle(text: str, from_poller: bool = False) -> str | None:
                 notify.send(b)
         except Exception as e:
             print(f"leçons : {e}")
+        return None
+    if c == "COMMENTAIRES":                                # commentaires prêts à copier sous les vidéos des grosses chaînes
+        if from_poller:
+            return "💬 Je cherche, ça arrive dans 5 min." if dispatch_github("COMMENTAIRES", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import commentaires
+        if not commentaires.du_jour(force=True):
+            notify.send("💬 Rien trouvé cette fois (clé YouTube, quota de l'IA ou aucune vidéo adaptée).")
         return None
     if c == "AUDIT":                                       # bilan de mes posts, comparés à la médiane du compte
         from usine import audit, niche

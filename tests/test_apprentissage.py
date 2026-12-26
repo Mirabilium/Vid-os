@@ -73,3 +73,21 @@ def test_compteur():
         assert d["compteur"] == 0 and not any("etape" in p for p in d["plans"])
     n = sum(foot.veut_compteur("TACTIQUE", {"titre": f"Sujet {i}"}) for i in range(400))
     assert 70 < n < 130 and not any(foot.veut_compteur("MOMENT", {"titre": f"Sujet {i}"}) for i in range(50))
+
+
+def test_commentaires(tmp_path, monkeypatch):
+    from usine import commentaires as c, llm, notify
+    monkeypatch.setattr(c, "FILE", tmp_path / "c.json")
+    monkeypatch.setattr(c, "secret", lambda k: "CLE")
+    S = lambda i, t, ch: {"id": {"videoId": i}, "snippet": {"title": t, "channelTitle": ch, "channelId": ch, "description": "d"}}  # noqa: E731
+    R = [S("a", "Messi &amp; Yamal <3", "Gros"), S("b", "NFL touchdown", "Gros2"), S("c", "Petit club", "Petit"), S("d", "Autre du même", "Gros"), S("e", "Final talk", "Gros3")]
+    monkeypatch.setattr(c.niche, "_get", lambda route, **p: R if route == "search" else [{"id": i, "statistics": {"subscriberCount": 5000 if i == "Petit" else 900000}} for i in p["id"].split(",")])
+    monkeypatch.setattr(llm, "ask", lambda *a, **k: {"commentaires": [{"n": 0, "texte": "Yamal at 19 looks calmer than Messi ever did, fight me."}, {"n": 1, "texte": "Check out my channel for more football analysis"}],
+                                                      "sujets": [{"recherche": "Lamine Yamal", "commentaire": "Best winger alive right now, or are we rushing it?"}]})
+    env = []
+    monkeypatch.setattr(notify, "_api", lambda m, **k: env.append(k))
+    assert c.du_jour() and len(env) == 1
+    x = env[0]["text"]
+    assert "youtu.be/a" in x and "youtu.be/e" not in x and "NFL" not in x and "Petit" not in x and "Yamal &lt;3" in x and "q=Lamine%20Yamal" in x
+    assert not c.du_jour()                                # une seule fois par jour
+    assert not c.valide("see https://x.y for my take on this") and not c.valide("nice")
