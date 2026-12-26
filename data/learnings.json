@@ -1,16 +1,46 @@
 {
-  "maj": "2026-12-25T06:33:52+00:00",
-  "nb_videos": 5,
+  "maj": "2026-12-26T06:17:34+00:00",
+  "nb_videos": 12,
   "theme": {
     "DELIRE": {
-      "n": 2,
-      "note": -0.186,
-      "ecart": 0.488,
-      "fiable": false
+      "n": 3,
+      "note": -0.248,
+      "ecart": 0.328,
+      "fiable": true
     },
     "BMOTIVATION": {
       "n": 1,
-      "note": -0.012,
+      "note": -0.067,
+      "ecart": 1.0,
+      "fiable": false
+    },
+    "MOMENT": {
+      "n": 1,
+      "note": 0.086,
+      "ecart": 1.0,
+      "fiable": false
+    },
+    "REMISE": {
+      "n": 3,
+      "note": 0.19,
+      "ecart": 0.587,
+      "fiable": true
+    },
+    "PROMO": {
+      "n": 1,
+      "note": -0.04,
+      "ecart": 1.0,
+      "fiable": false
+    },
+    "FICTION": {
+      "n": 1,
+      "note": 0.02,
+      "ecart": 1.0,
+      "fiable": false
+    },
+    "MOTIVATION": {
+      "n": 1,
+      "note": 0.239,
       "ecart": 1.0,
       "fiable": false
     },
@@ -19,28 +49,22 @@
       "note": 0.111,
       "ecart": 1.0,
       "fiable": false
-    },
-    "REMISE": {
-      "n": 1,
-      "note": 0.0,
-      "ecart": 1.0,
-      "fiable": false
     }
   },
   "direction": {
     "documentaire": {
-      "n": 5,
-      "note": -0.067,
-      "ecart": 0.459,
+      "n": 12,
+      "note": 0.07,
+      "ecart": 0.56,
       "fiable": true
     }
   },
   "plat": {
     "instagram": {
-      "n": 2,
-      "note": -0.006,
-      "ecart": 0.036,
-      "fiable": false
+      "n": 9,
+      "note": 0.129,
+      "ecart": 0.525,
+      "fiable": true
     },
     "youtube": {
       "n": 3,
@@ -51,42 +75,54 @@
   },
   "format": {
     "short": {
-      "n": 5,
-      "note": -0.067,
-      "ecart": 0.459,
+      "n": 12,
+      "note": 0.07,
+      "ecart": 0.56,
       "fiable": true
     }
   },
   "duree": {
     "45": {
       "n": 2,
-      "note": 0.004,
-      "ecart": 0.011,
+      "note": -0.04,
+      "ecart": 0.099,
       "fiable": false
     },
     "30": {
       "n": 3,
-      "note": -0.093,
-      "ecart": 0.579,
+      "note": -0.129,
+      "ecart": 0.571,
+      "fiable": true
+    },
+    "15": {
+      "n": 7,
+      "note": 0.202,
+      "ecart": 0.542,
       "fiable": true
     }
   },
   "look": {
     "pixel": {
-      "n": 2,
-      "note": -0.186,
-      "ecart": 0.488,
-      "fiable": false
+      "n": 4,
+      "note": -0.201,
+      "ecart": 0.378,
+      "fiable": true
     },
     "neon": {
-      "n": 2,
-      "note": -0.01,
-      "ecart": 0.025,
-      "fiable": false
+      "n": 5,
+      "note": 0.228,
+      "ecart": 0.597,
+      "fiable": true
     },
     "tableau": {
+      "n": 2,
+      "note": 0.158,
+      "ecart": 0.05,
+      "fiable": false
+    },
+    "studio": {
       "n": 1,
-      "note": 0.111,
+      "note": -0.04,
       "ecart": 1.0,
       "fiable": false
     }
@@ -94,14 +130,26 @@
   "type_accroche": {
     "DELIRE": {
       "n": 1,
-      "note": 0.006,
+      "note": -0.05,
       "ecart": 1.0,
       "fiable": false
     },
     "BMOTIVATION": {
       "n": 1,
-      "note": -0.012,
+      "note": -0.067,
       "ecart": 1.0,
+      "fiable": false
+    },
+    "paradoxe": {
+      "n": 7,
+      "note": 0.218,
+      "ecart": 0.526,
+      "fiable": true
+    },
+    "": {
+      "n": 2,
+      "note": -0.223,
+      "ecart": 0.397,
       "fiable": false
     },
     "question": {
@@ -109,30 +157,26 @@
       "note": 0.111,
       "ecart": 1.0,
       "fiable": false
-    },
-    "paradoxe": {
-      "n": 1,
-      "note": 0.0,
-      "ecart": 1.0,
-      "fiable": false
-    },
-    "": {
-      "n": 1,
-      "note": -0.238,
-      "ecart": 1.0,
-      "fiable": false
     }
   },
   "accroches_top": [
-    "INSANE SAVE",
-    "for the dark shots."
+    "the exact same match.",
+    "HUNTED THE BALL",
+    "one genius.",
+    "HE NEVER MISSED"
   ],
   "titres_top": [
+    "The Carlos Tevez Hustle vs The Standing Statue",
+    "The Carlos Tevez Inheritance",
     "The Third Man Run Explained : How Top Teams Break Pressing",
-    "The Goalkeeper Who Caught a Meteor",
-    "The Striker Who Never Missed (Because He Never Shot)",
-    "The Empty Gym Debt",
-    "Sunday League Striker vs Medusa (He Never Looks Up)"
+    "Maradona's 1986 Geometry",
+    "The Player Who Never Missed",
+    "The Striker Who Never Missed (Because He Never Shot)"
   ],
-  "accroches_flop": []
+  "accroches_flop": [
+    "INSANE SAVE",
+    "for the dark shots.",
+    "Roman Gladiators"
+  ],
+  "correlation_qualite_perf": -0.51
 }
