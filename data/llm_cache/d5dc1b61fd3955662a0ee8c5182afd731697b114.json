@@ -1,0 +1,403 @@
+{
+  "accroches_testees": [
+    "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+    "How does Arsenal block every single goalkeeper on corners?",
+    "Why is stopping an Arsenal corner impossible for keepers?",
+    "What stops keepers from catching Arsenal corner kicks?",
+    "Why do goalkeepers freeze during Arsenal corners?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Keeper Trap: Arsenal's Corner Routine",
+  "accroche": {
+    "petit": "Arsenal corner",
+    "grand": "THE KEEPER TRAP"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "raya",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "white",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 12,
+          "nom": "White"
+        },
+        {
+          "id": "gabriel",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 8,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "saliba",
+          "equipe": "A",
+          "n": 2,
+          "x": 28,
+          "y": 8,
+          "nom": "Saliba"
+        },
+        {
+          "id": "timber",
+          "equipe": "A",
+          "n": 12,
+          "x": 20,
+          "y": 30,
+          "nom": "Timber"
+        },
+        {
+          "id": "rice",
+          "equipe": "A",
+          "n": 41,
+          "x": 50,
+          "y": 40,
+          "nom": "Rice"
+        },
+        {
+          "id": "odegaard",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 45,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "saka",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 30,
+          "nom": "Saka"
+        },
+        {
+          "id": "havertz",
+          "equipe": "A",
+          "n": 29,
+          "x": 34,
+          "y": 25,
+          "nom": "Havertz"
+        },
+        {
+          "id": "martinelli",
+          "equipe": "A",
+          "n": 11,
+          "x": 10,
+          "y": 40,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "gyokeres",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 35,
+          "nom": "Gyökeres"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "GK"
+        },
+        {
+          "id": "def1",
+          "equipe": "B",
+          "n": 3,
+          "x": 30,
+          "y": 10,
+          "nom": "Def"
+        },
+        {
+          "id": "def2",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 10,
+          "nom": "Def"
+        },
+        {
+          "id": "def3",
+          "equipe": "B",
+          "n": 2,
+          "x": 24,
+          "y": 12,
+          "nom": "Def"
+        },
+        {
+          "id": "def4",
+          "equipe": "B",
+          "n": 4,
+          "x": 44,
+          "y": 12,
+          "nom": "Def"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            65,
+            5
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "saka",
+          "a": [
+            34,
+            8
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 25,
+          "y": 2,
+          "w": 18,
+          "h": 10,
+          "couleur": "rouge",
+          "label": "SIX YARD BOX"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Inswinger",
+          "sur": "saka"
+        }
+      ],
+      "ballon": "saka",
+      "titre": "THE INSWINGER",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "white",
+          "a": [
+            34,
+            4
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "white",
+          "a": "gk2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 2,
+          "w": 4,
+          "h": 4,
+          "couleur": "rouge",
+          "label": "PINNED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Blocking keeper",
+          "sur": "white"
+        }
+      ],
+      "ballon": [
+        65,
+        5
+      ],
+      "titre": "THE GOAL LINE BLOCK",
+      "focus": "white"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "saliba",
+          "a": [
+            28,
+            8
+          ]
+        },
+        {
+          "id": "timber",
+          "a": [
+            38,
+            8
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "saliba",
+          "a": [
+            28,
+            8
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 22,
+          "y": 6,
+          "w": 24,
+          "h": 8,
+          "couleur": "vert",
+          "label": "BACK POST"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Aerial threat",
+          "sur": "saliba"
+        }
+      ],
+      "ballon": [
+        50,
+        6
+      ],
+      "titre": "BACK POST THREAT",
+      "focus": "saliba"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            34,
+            7
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            7
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 5,
+          "w": 8,
+          "h": 6,
+          "couleur": "vert",
+          "label": "FREE HEADER"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Timed run",
+          "sur": "gabriel"
+        }
+      ],
+      "ballon": [
+        38,
+        6
+      ],
+      "titre": "THE TIMED RUN",
+      "focus": "gabriel"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "flèches": [
+        {
+          "de": [
+            34,
+            6
+          ],
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 2,
+          "w": 4,
+          "h": 3,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Uncontested header",
+          "sur": "gabriel"
+        }
+      ],
+      "ballon": "gabriel",
+      "titre": "THE FINISH",
+      "focus": "gabriel",
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Arsenal's Keeper Trap Explained",
+    "description": "How Nicolas Jover designed Arsenal's corner routine to trap goalkeepers and unlock free headers.",
+    "hashtags": [
+      "#Arsenal",
+      "#Gabriel",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why no goalkeeper can stop Arsenal from scoring corners. Send this to a teammate.",
+    "hashtags": [
+      "#Arsenal",
+      "#Gabriel",
+      "#SetPiece",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The exact corner routine that destroyed the Premier League. Send this to your set-piece coach.",
+    "hashtags": [
+      "#Arsenal",
+      "#Gabriel",
+      "#Jover",
+      "#Tactics"
+    ]
+  }
+}

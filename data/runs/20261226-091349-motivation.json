@@ -1,0 +1,238 @@
+{
+  "id": "20261226-091349-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-26T09:13:49+00:00",
+  "status": "stock",
+  "step": "script prêt",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 4,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Rodri Scanning Habit vs The Ball-Watcher",
+    "histoire": "Two midfielders receive a pass under heavy pressure. One scans his shoulders three times before the ball arrives, while the other watches only the leather.",
+    "premiere_phrase": "You are watching two different midfielders receive the exact same press.",
+    "recherche_wikipedia": [
+      "Rodri",
+      "Association football tactics"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "c6d1584ca1ea"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You are watching two different midfielders receive the exact same press.",
+      "One midfielder scans his shoulders while the other watches only the ball.",
+      "Why does one midfielder always have time and you don't?",
+      "You already know why you lost the ball under pressure.",
+      "Two players take the same pass under pressure."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Rodri Scanning Habit vs The Ball-Watcher",
+    "accroche": {
+      "petit": "SAME PRESS.",
+      "grand": "TWO DIFFERENT FUTURES."
+    },
+    "plans": [
+      {
+        "texte": "You are watching two different midfielders receive the exact same press.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "court",
+            "vers": 0.4,
+            "label": "SCANNER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.7,
+            "label": "WATCHER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "de": 0.2,
+            "a": 0.5,
+            "vers": [
+              0.6,
+              0.5
+            ]
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One scans his shoulders three times before the ball arrives.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "court",
+            "puis": "frappe",
+            "vers": 0.5,
+            "label": "RODRI",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.3,
+            "de": 0.5,
+            "a": 0.5,
+            "vers": [
+              0.7,
+              0.5
+            ]
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "The other watches only the leather and gets trapped instantly.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "agenouille",
+            "vers": 0.5,
+            "label": "TRAPPED",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 0.8,
+            "gris": true
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Vision isn't a gift. It's a habit you refuse to build.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "pointe",
+            "vers": 0.3,
+            "label": "HABIT",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.7,
+            "de": 0,
+            "a": 0.7,
+            "texte": "2026"
+          }
+        ],
+        "chiffre": {
+          "valeur": "3",
+          "unite": "scans",
+          "label": "per play"
+        },
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Stop watching the ball. Start scanning your next pass.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pousse",
+            "puis": "bras_leves",
+            "vers": 0.6,
+            "label": "YOU",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.8,
+            "de": 0,
+            "a": 0.5
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Rodri Scanning Habit",
+      "description": "Why elite midfielders scan before receiving the ball under pressure. Tag your teammate who needs to see this.",
+      "hashtags": [
+        "#midfielder",
+        "#football",
+        "#soccer",
+        "#tactics"
+      ]
+    },
+    "tiktok": {
+      "description": "Stop staring at the leather. Send this to the teammate who holds the ball too long.",
+      "hashtags": [
+        "#midfield",
+        "#soccer",
+        "#football",
+        "#training"
+      ]
+    },
+    "instagram": {
+      "description": "The exact habit separating press-resistant midfielders from ball-watchers. Send this to your central midfielder.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#rodri",
+        "#midfield"
+      ]
+    },
+    "narration": "You are watching two different midfielders receive the exact same press. One scans his shoulders three times before the ball arrives. The other watches only the leather and gets trapped instantly. Vision isn't a gift. It's a habit you refuse to build. Stop watching the ball. Start scanning your next pass.",
+    "look": "neon"
+  },
+  "pret": {
+    "ed": {
+      "accroche": 15,
+      "scenario": 17,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est solide car elle oppose directement deux profils visuels dès la première seconde, évitant le piège de la simple redondance texte/voix. Le scénario monte en puissance avec une vraie progression pédagogique sur la vision périphérique. Attention toutefois à bien ancrer la mention de Rodri dans un contexte purement tactique pour éviter toute ambiguïté."
+    },
+    "note": 91
+  }
+}

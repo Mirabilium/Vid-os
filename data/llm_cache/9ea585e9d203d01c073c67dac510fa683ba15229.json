@@ -1,0 +1,203 @@
+{
+  "accroches_testees": [
+    "You are watching two different fullbacks receive the ball under pressure.",
+    "Trent Alexander-Arnold never plays the safe sideways pass.",
+    "One fullback kills the momentum while the other drills a fifty-yard switch.",
+    "Why does one fullback build attacks while the other hides?",
+    "Two fullbacks face the exact same pressing trap."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Trent Alexander-Arnold vs Safe Fullback",
+  "accroche": {
+    "petit": "Two fullbacks",
+    "grand": "ZERO progress"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different fullbacks receive the exact same press.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "THE DRILLER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "THE SAFE PASS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.5,
+          "a": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One hunts open space before the pressure even arrives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.35,
+          "label": "THE DRILLER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other instantly hands the momentum back to the center-back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "THE SAFE PASS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the real difference.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "VISION",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Risk creates attack.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "frappe",
+          "vers": 0.27,
+          "label": "PROGRESSION",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.27,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Safety kills the game.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "vers": 0.72,
+          "label": "STAGNATION",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which fullback are you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "YOUR CHOICE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Trent Alexander-Arnold vs Safe Pass Fullbacks",
+    "description": "Why one fullback builds attacks while the other kills momentum under pressure. Send this to your safest teammate.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballTactics",
+      "#Playmaker",
+      "#SoccerAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Two fullbacks, completely different mindsets under pressure. Send this to the teammate who never plays forward. #FootballTactics #TrentAlexanderArnold #SoccerAnalysis #Playmaker",
+    "hashtags": [
+      "#FootballTactics",
+      "#TrentAlexanderArnold",
+      "#SoccerAnalysis",
+      "#Playmaker"
+    ]
+  },
+  "instagram": {
+    "description": "Risk or safety? Two fullbacks facing the exact same press. Send this to your fullback who loves the sideways pass. #FootballTactics #TrentAlexanderArnold #SoccerAnalysis #Playmaker",
+    "hashtags": [
+      "#FootballTactics",
+      "#TrentAlexanderArnold",
+      "#SoccerAnalysis",
+      "#Playmaker"
+    ]
+  }
+}

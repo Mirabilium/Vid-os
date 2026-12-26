@@ -1,0 +1,149 @@
+{
+  "accroches_testees": [
+    "What if two basketballs were in play?",
+    "Two basketballs, one court, total chaos.",
+    "Imagine two basketballs moving at once.",
+    "NBA games with two balls would end.",
+    "Double the balls, double the madness."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "What if the NBA used two basketballs?",
+  "accroche": {
+    "petit": "Double the balls",
+    "grand": "Double the chaos"
+  },
+  "plans": [
+    {
+      "texte": "Two basketballs on one court changes everything.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Fast breaks would happen every single second.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player2",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Defensive communication would completely collapse.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Referees would lose their minds.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Would you watch this constant madness?",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "100%",
+        "petit": "chaos",
+        "legende": "Two balls game"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "What if the NBA used two basketballs?",
+    "description": "Imagine if the NBA doubled the balls on the court. Would it be pure chaos or better basketball?",
+    "hashtags": [
+      "#nba",
+      "#basketball",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "Two basketballs, zero defense. Send this to a teammate who can't handle the pressure.",
+    "hashtags": [
+      "#nba",
+      "#hoops",
+      "#basketball"
+    ]
+  },
+  "instagram": {
+    "description": "Two basketballs, zero defense. Tag the teammate who would lose it first.",
+    "hashtags": [
+      "#nba",
+      "#basketball",
+      "#hoops"
+    ]
+  }
+}

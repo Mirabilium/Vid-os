@@ -1,0 +1,194 @@
+{
+  "id": "20261226-090116-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-26T09:01:16+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-26T20:00:00+01:00",
+  "concept": {
+    "titre": "What if every team played with two basketballs simultaneously?",
+    "histoire": "What if dual balls were in play at the same exact time on the hardwood? Fast breaks would double in frequency and defensive communication would completely collapse.",
+    "premiere_phrase": "What if two separate basketballs were thrown onto the court at the exact same second?",
+    "recherche_wikipedia": [
+      "Basketball"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "0ccd274303f3"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if two basketballs were in play?",
+      "Two basketballs, one court, total chaos.",
+      "Imagine two basketballs moving at once.",
+      "NBA games with two balls would end.",
+      "Double the balls, double the madness."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "What if the NBA used two basketballs?",
+    "accroche": {
+      "petit": "Double the balls",
+      "grand": "Double the chaos"
+    },
+    "plans": [
+      {
+        "texte": "Two basketballs on one court changes everything.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "player1",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.3,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        }
+      },
+      {
+        "texte": "Fast breaks would happen every single second.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "player2",
+            "x": 0.7,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.7,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        }
+      },
+      {
+        "texte": "Defensive communication would completely collapse.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#1d2a6b",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "Referees would lose their minds.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "ref",
+            "x": 0.5,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "tombe",
+            "maillot": "#ffffff",
+            "short": "#000000",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "Would you watch this constant madness?",
+        "type": "pixel",
+        "decor": "chambre",
+        "ecran": {
+          "grand": "100%",
+          "petit": "chaos",
+          "legende": "Two balls game"
+        }
+      }
+    ],
+    "youtube": {
+      "titre": "What if the NBA used two basketballs?",
+      "description": "Imagine if the NBA doubled the balls on the court. Would it be pure chaos or better basketball?",
+      "hashtags": [
+        "#nba",
+        "#basketball",
+        "#whatif"
+      ]
+    },
+    "tiktok": {
+      "description": "Two basketballs, zero defense. Send this to a teammate who can't handle the pressure.",
+      "hashtags": [
+        "#nba",
+        "#hoops",
+        "#basketball"
+      ]
+    },
+    "instagram": {
+      "description": "Two basketballs, zero defense. Tag the teammate who would lose it first.",
+      "hashtags": [
+        "#nba",
+        "#basketball",
+        "#hoops"
+      ]
+    },
+    "narration": "Two basketballs on one court changes everything. Fast breaks would happen every single second. Defensive communication would completely collapse. Referees would lose their minds. Would you watch this constant madness?",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 14,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche rate les 20 car le texte à l'écran répète la voix off, ce qui enlève l'effet de surprise pour quelqu'un qui scrolle sans le son. Le scénario est bien rythmé et illustre directement chaque propos, mais il faut absolument désynchroniser le texte affiché de la narration pour capter l'attention dès la première seconde."
+    },
+    "note": 88,
+    "sain": true
+  },
+  "refus": "88/100 au mieux"
+}

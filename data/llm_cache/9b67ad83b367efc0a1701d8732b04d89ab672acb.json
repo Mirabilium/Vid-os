@@ -1,0 +1,219 @@
+{
+  "accroches_testees": [
+    "What if every corner three was worth four points?",
+    "Why are NBA teams abandoning the paint entirely?",
+    "Could four points in the corner break basketball?",
+    "What happens when the corner three becomes a four?",
+    "How does a four-point corner empty the paint?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Julian Strawther Corner Pocket",
+  "accroche": {
+    "petit": "Corner threes",
+    "grand": "Worth four points?"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.85,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.85,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "What if the corner three was suddenly worth four points?"
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player2",
+          "x": 0.82,
+          "prof": 0.35,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "player3",
+          "x": 0.88,
+          "prof": 0.35,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Teams would completely abandon the paint to crowd the wings."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player4",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "The entire key would turn into an empty ghost town."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player5",
+          "x": 0.15,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "roux",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Ten players would fight for the exact same tile."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player6",
+          "x": 0.85,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.85,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "And big men would learn to shoot from the parking lot."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player7",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Who takes the last shot?"
+    }
+  ],
+  "youtube": {
+    "titre": "What If Corner Threes Were Worth Four Points?",
+    "description": "Imagine an NBA where the corner three is suddenly worth four points and the paint is completely empty. Send this to your teammate who refuses to step inside the arc.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#JulianStrawther",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "What if every corner three was worth four points? Send this to your friend who only shoots from the logo.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#Strawther",
+      "#Sports"
+    ]
+  },
+  "instagram": {
+    "description": "What if the corner three was worth four points? Every team would crowd the exact same spot. Send this to your shooting coach.",
+    "hashtags": [
+      "#NBA",
+      "#Basketball",
+      "#BWHATIF",
+      "#Hoops"
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "accroches_testees": [
+    "You are watching two different point guards play the final two minutes.",
+    "One player waits for the cameras while the other shoots in total darkness.",
+    "Do you want the spotlight or do you want the ring?",
+    "Twenty thousand shots fall before anyone ever knows your name.",
+    "Why does only one guard point at his wrist when the game ends?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Damian Lillard Wrist Tap vs The Silent Worker",
+  "accroche": {
+    "petit": "CLUTCH MOMENTS",
+    "grand": "THE WRIST TAP"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different point guards play the final two minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.3,
+          "label": "THE SHOWMAN",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "THE WORKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One waits for the flashing lights to point at his wrist.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "STAGE TIME",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other takes twenty thousand silent jumpers before the gym turns on.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "DARK GYM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "texte",
+      "lignes": [
+        "NOBODY CLAPS",
+        "FOR THE SHOTS ALONE."
+      ]
+    },
+    {
+      "texte": "Wrist tap or empty gym?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.3,
+          "label": "WRIST",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "SILENCE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Damian Lillard Wrist Tap vs The Silent Worker",
+    "description": "Comparing clutch moments to invisible gym work. Send this to your hardest-working teammate.",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#clutch",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "The wrist tap only happens because of the dark gym. Send this to the hardest worker you know.",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#workethic",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "One waits for the camera, the other shoots in the dark. Send this to your shooter friend.",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#ballislife",
+      "#grind"
+    ]
+  }
+}

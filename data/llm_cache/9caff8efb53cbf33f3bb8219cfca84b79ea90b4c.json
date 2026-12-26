@@ -1,0 +1,169 @@
+{
+  "accroches_testees": [
+    "What if two basketballs were in play?",
+    "Two basketballs, one court, total chaos.",
+    "Imagine playing basketball with two balls simultaneously.",
+    "Defensive communication collapses when two balls appear.",
+    "Double the balls, double the broken ankles."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Two Basketballs, One Court",
+  "accroche": {
+    "petit": "What if...",
+    "grand": "Two Basketballs"
+  },
+  "plans": [
+    {
+      "texte": "What if two basketballs entered the court?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Defenses would simply vanish.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "def",
+          "x": 0.6,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Fast breaks would double instantly.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player2",
+          "x": 0.2,
+          "prof": 0.4,
+          "vers": 0.9,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "But who tracks the second ball?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#000000",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Total scoring madness, right?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "hero",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Send this to your confused teammate.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "hero",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "What if basketball had two balls?",
+    "description": "Imagine the chaos on the hardwood with two balls in play. Would defenses survive?",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "Imagine playing with two balls simultaneously. Tag a teammate who would lose their mind.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#nba"
+    ]
+  },
+  "instagram": {
+    "description": "Two basketballs, zero defensive communication. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

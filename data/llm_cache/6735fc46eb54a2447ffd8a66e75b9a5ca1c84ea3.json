@@ -1,0 +1,178 @@
+{
+  "accroches_testees": [
+    "Why do scouts turn away when you lose possession?",
+    "Two wingers lose the ball, but only one gets signed.",
+    "Scouts don't judge your talent when you have the ball.",
+    "What do you do the second you lose possession?",
+    "N'Golo Kanté never watched a counter-attack happen."
+  ],
+  "type_accroche": "question",
+  "titre": "The N'Golo Kanté Tracking Rule Explained",
+  "accroche": {
+    "petit": "SCOUTS ARE",
+    "grand": "WATCHING THIS"
+  },
+  "plans": [
+    {
+      "texte": "Why do scouts turn away when you lose possession?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "doute",
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "assis",
+          "puis": "assis",
+          "label": "SCOUT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Because losing the ball isn't your mistake.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "frappe",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "TURNOVER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.85,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Walking back is.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "marche",
+          "puis": "tete_basse",
+          "label": "JOGGER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Kanté didn't sprint seventy yards for glory.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.8,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.2,
+          "label": "KANTÉ RULE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He ran because talent means nothing without effort.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "bras_leves",
+          "label": "CLEARANCE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "WORK RATE"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which winger are you when you lose the ball?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "label": "LAZY WINGER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "KANTÉ MENTALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Kanté Rule Every Winger Needs to Learn",
+    "description": "Real football talent isn't measured when the ball is at your feet. It's measured by how fast you track back when you lose it.",
+    "hashtags": [
+      "#Kante",
+      "#FootballMotivation",
+      "#WingerTips"
+    ]
+  },
+  "tiktok": {
+    "description": "How fast do you sprint back when you lose possession? Send this to your winger right now.",
+    "hashtags": [
+      "#football",
+      "#kante",
+      "#footballmotivation"
+    ]
+  },
+  "instagram": {
+    "description": "Scouts don't care if you lose the ball. They care what you do next. Send this to the winger on your team who never tracks back.",
+    "hashtags": [
+      "#FootballMindset",
+      "#KanteRule",
+      "#FootballIQ"
+    ]
+  }
+}

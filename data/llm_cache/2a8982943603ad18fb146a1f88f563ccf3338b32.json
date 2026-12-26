@@ -1,0 +1,530 @@
+{
+  "accroches_testees": [
+    "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+    "How does Arsenal block every single Premier League goalkeeper?",
+    "Why is defending Arsenal corners mathematically impossible?",
+    "What makes Arsenal's corner routine unstoppable?",
+    "Why do goalkeepers completely freeze against Arsenal?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Keeper Trap: Arsenal's Corner Routine",
+  "accroche": {
+    "petit": "Arsenal's corner trap",
+    "grand": "UNSTOPPABLE"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRAP",
+      "ballon": [
+        50,
+        15
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Raya",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Gabriel",
+          "x": 52,
+          "y": 12
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Saliba",
+          "x": 60,
+          "y": 8
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 4,
+          "nom": "White",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "id": "gk_op",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "df_op",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 48,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "df1",
+          "a": [
+            50,
+            5
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "df1",
+          "a": [
+            50,
+            5
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 45,
+          "y": 3,
+          "w": 10,
+          "h": 5,
+          "couleur": "rouge",
+          "label": "TRAPPED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Pinned",
+          "sur": "df1"
+        }
+      ],
+      "texte": "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE BLOCK",
+      "ballon": [
+        50,
+        15
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Raya",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Gabriel",
+          "x": 52,
+          "y": 12
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Saliba",
+          "x": 60,
+          "y": 8
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 4,
+          "nom": "White",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "gk_op",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 50,
+          "y": 4
+        },
+        {
+          "id": "df_op",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 48,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "gk_op",
+          "a": [
+            50,
+            7
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "df1",
+          "a": "gk_op",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 46,
+          "y": 4,
+          "w": 8,
+          "h": 4,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Physical screen",
+          "sur": "df1"
+        }
+      ],
+      "texte": "Ben White positions himself directly on the goal line."
+    },
+    {
+      "type": "terrain",
+      "titre": "BACK POST",
+      "ballon": [
+        50,
+        15
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Raya",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Gabriel",
+          "x": 52,
+          "y": 12
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Saliba",
+          "x": 60,
+          "y": 8
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 4,
+          "nom": "White",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "gk_op",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "id": "df_op",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 58,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb2",
+          "a": [
+            62,
+            8
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "cb2",
+          "a": [
+            62,
+            8
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 5,
+          "w": 12,
+          "h": 8,
+          "couleur": "vert",
+          "label": "DECOY"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Aerial threat",
+          "sur": "cb2"
+        }
+      ],
+      "texte": "Two aerial threats occupy the back post."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE RUN",
+      "ballon": [
+        50,
+        15
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Raya",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Gabriel",
+          "x": 52,
+          "y": 18
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Saliba",
+          "x": 62,
+          "y": 8
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 4,
+          "nom": "White",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "gk_op",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "id": "df_op",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 52,
+          "y": 15
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            52,
+            10
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "cb1",
+          "a": [
+            52,
+            10
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 8,
+          "w": 10,
+          "h": 8,
+          "couleur": "vert",
+          "label": "6-YARD BOX"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Timed run",
+          "sur": "cb1"
+        }
+      ],
+      "texte": "Gabriel times his run perfectly into the danger zone."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE HEADER",
+      "ballon": [
+        52,
+        10
+      ],
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": 22,
+          "nom": "Raya",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 6,
+          "nom": "Gabriel",
+          "x": 52,
+          "y": 10
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Saliba",
+          "x": 62,
+          "y": 8
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 4,
+          "nom": "White",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "gk_op",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 50,
+          "y": 6
+        },
+        {
+          "id": "df_op",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 51,
+          "y": 12
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            52,
+            5
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": [
+            50,
+            15
+          ],
+          "a": [
+            52,
+            10
+          ],
+          "style": "passe"
+        },
+        {
+          "de": "cb1",
+          "a": [
+            52,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 2,
+          "w": 8,
+          "h": 6,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Uncontested",
+          "sur": "cb1"
+        }
+      ],
+      "texte": "He meets the cross completely uncontested to score."
+    }
+  ],
+  "youtube": {
+    "titre": "How Arsenal's Corner Routine Works",
+    "description": "An analysis of Nicolas Jover's set-piece design and the keeper trap.",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "The exact corner routine that traps every Premier League goalkeeper. Send this to a teammate.",
+    "hashtags": [
+      "#Arsenal",
+      "#Gabriel",
+      "#SetPiece"
+    ]
+  },
+  "instagram": {
+    "description": "How Nicolas Jover engineered Arsenal's corner routine. Send this to the best defender you know.",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#Football"
+    ]
+  }
+}

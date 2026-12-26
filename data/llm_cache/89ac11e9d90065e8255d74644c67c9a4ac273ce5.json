@@ -1,0 +1,221 @@
+{
+  "accroches_testees": [
+    "Dirk or KD with everything on the line?",
+    "Who takes the final shot to win it?",
+    "Can anyone contest these two unguardable icons?",
+    "Dirk shot fifty-one percent from mid-range in 2011.",
+    "Two seven-foot scorers broke every defensive scheme."
+  ],
+  "type_accroche": "question",
+  "titre": "Peak Dirk 2011 vs Peak KD 2017",
+  "accroche": {
+    "petit": "FINAL SHOT",
+    "grand": "DIRK OR KD?"
+  },
+  "plans": [
+    {
+      "texte": "Dirk or KD with everything on the line?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "label": "2011 DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "label": "2017 KD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Dirk shot fifty-one percent from mid-range in 2011.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "51",
+        "unite": "%",
+        "label": "mid-range 2011"
+      },
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.85,
+            0.8
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He led Dallas to their only NBA championship.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.65,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "KD achieved a 50-40-90 Finals slash.",
+      "type": "texte",
+      "lignes": [
+        "KD 2017 FINALS",
+        "*50 - 40 - 90 CLUB*"
+      ]
+    },
+    {
+      "texte": "Durant shot 55.5 percent from the field.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.45,
+          "pose": "shoot",
+          "label": "KD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "55.5",
+        "unite": "%",
+        "label": "field goal Finals"
+      },
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Both won Finals MVP with unguardable jumpers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "celebre",
+          "label": "KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who takes the last shot?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "KD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Dirk 2011 vs KD 2017: Who Gets the Final Shot?",
+    "description": "Two seven-foot champions with unguardable mid-range weapons face off. Which legendary playoff run would you trust with the game on the line?",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBADebate"
+    ]
+  },
+  "tiktok": {
+    "description": "Peak Dirk Nowitzki 2011 or Peak Kevin Durant 2017. Who takes the final shot?",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBAFinals"
+    ]
+  },
+  "instagram": {
+    "description": "Dirk in 2011 or KD in 2017 for one possession to win the title. Send this to a friend and settle the debate.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBAPlayoffs"
+    ]
+  }
+}

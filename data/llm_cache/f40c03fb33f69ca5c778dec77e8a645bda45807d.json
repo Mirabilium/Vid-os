@@ -1,0 +1,197 @@
+{
+  "accroches_testees": [
+    "Down by one with five seconds left: are you giving the ball to 2011 Dirk or 2017 KD?",
+    "Two seven-foot shot creators who broke traditional basketball defenses with unguardable jump shots.",
+    "Can you stop a seven-foot shooter who never misses from mid-range?",
+    "Dirk Nowitzki shot fifty-one percent from mid-range during his legendary run.",
+    "Kevin Durant scored thirty-five points per game in the Finals."
+  ],
+  "type_accroche": "question",
+  "titre": "Dirk 2011 vs KD 2017",
+  "accroche": {
+    "petit": "FIVE SECONDS LEFT",
+    "grand": "DIRK OR KD?"
+  },
+  "plans": [
+    {
+      "texte": "Down by one with five seconds left: are you giving the ball to 2011 Dirk or 2017 KD?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.27,
+          "label": "2011 DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "2017 KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Dirk shot fifty-one percent from mid-range during his legendary twenty eleven playoff run.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.35,
+          "label": "2011 RUN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "51",
+        "unite": "%",
+        "label": "mid-range"
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Durant answered with thirty-five points per game in the twenty seventeen Finals.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.35,
+          "label": "2017 FINALS",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "35.2",
+        "unite": "ppg",
+        "label": "scoring"
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Both broke traditional defenses with unguardable jump shots.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who takes the final shot?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.27,
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.72,
+          "label": "KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Dirk 2011 vs KD 2017",
+    "description": "Comparing the peak offensive runs of Dirk Nowitzki and Kevin Durant. Drop your pick in the comments.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBA",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Down by one with five seconds left: Dirk or KD? Send this to a basketball fan who knows the game.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBADebate",
+      "#Hoops"
+    ]
+  },
+  "instagram": {
+    "description": "Two unstoppable seven-footers at their absolute peak. Who are you trusting with the game? Send this to your teammate.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBADebate",
+      "#Basketball"
+    ]
+  }
+}

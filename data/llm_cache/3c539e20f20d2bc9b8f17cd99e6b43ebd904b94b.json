@@ -1,0 +1,116 @@
+{
+  "accroches_testees": [
+    "This is the exact second a penalty taker realizes he has already lost the mental battle.",
+    "Why do strikers always miss against the same defender in the wall?",
+    "You are watching two players stare down a direct free kick.",
+    "He hasn't moved an inch in three years.",
+    "Can a single stare block a rocket into the top corner?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clint Eastwood Stare in the Defensive Wall",
+  "accroche": {
+    "petit": "Mental battle",
+    "grand": "ALREADY LOST"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "This is the exact second a penalty taker realizes he has already lost the mental battle."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      },
+      "texte": "He refuses to blink while the entire stadium holds its breath."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact",
+      "texte": "Send this to the teammate who cracks under pressure."
+    }
+  ],
+  "youtube": {
+    "titre": "The Defensive Wall Stare",
+    "description": "How one defender wins the psychological duel before the ball is even kicked. Who is your coldest teammate?",
+    "hashtags": [
+      "#freepass",
+      "#football",
+      "#defender",
+      "#mindgames"
+    ]
+  },
+  "tiktok": {
+    "description": "When the wall stares right through your soul. Tag that one friend who always misses.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#defenders",
+      "#clinteastwood"
+    ]
+  },
+  "instagram": {
+    "description": "Absolute silence in the penalty box. Send this to the friend who overthinks every single set piece.",
+    "hashtags": [
+      "#football",
+      "#soccerlife",
+      "#freekick",
+      "#mindset"
+    ]
+  }
+}

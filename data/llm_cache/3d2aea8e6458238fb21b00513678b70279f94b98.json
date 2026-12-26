@@ -1,0 +1,216 @@
+{
+  "accroches_testees": [
+    "You are watching two different guards play the exact same opening quarter.",
+    "Why does one guard hunt highlights while the other builds the wall?",
+    "Two guards start the game, but only one is playing basketball.",
+    "Are you the step-back hero or the screen builder?",
+    "Most guards want the logo shot before the first whistle."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Shot Clock Hero vs Brick Wall Builder",
+  "accroche": {
+    "petit": "Two guards",
+    "grand": "SAME QUARTER"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different guards play the exact same opening quarter.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts step-back isolation clips for the timeline.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "court",
+          "vers": 0.35,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "vers": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other sets five bruising screens nobody will ever share.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "doute",
+          "vers": 0.35,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "By halftime, the solo artist fades to gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "assis",
+          "vers": 0.35,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which one are you trusting in the fourth?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "assis",
+          "vers": 0.35,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Shot Clock Hero vs Brick Wall Builder",
+    "description": "Two guards, two completely different mindsets in the first quarter. Send this to your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#bball",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the guard who always demands the last shot. #basketball #pointguard #hoops #ballislife",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#hoops",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The highlight hunter versus the screen builder. Send this to the teammate who never sets a screen. #basketball #pointguard #hoops #ballislife",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#hoops",
+      "#ballislife"
+    ]
+  }
+}

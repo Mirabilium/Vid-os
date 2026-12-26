@@ -1,0 +1,211 @@
+{
+  "accroches_testees": [
+    "You are watching two different guards play the exact same opening quarter.",
+    "One guard hunts step-backs while the other sets five bruising screens.",
+    "Why does one guard shine for social media and the other vanish?",
+    "Two guards start the game, but only one builds a wall.",
+    "Are you the isolation hero or the first-quarter builder?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shot Clock Hero vs The First-Quarter Builder",
+  "accroche": {
+    "petit": "TWO GUARDS",
+    "grand": "EXACT SAME QUARTER"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pousse",
+          "vers": 0.72,
+          "label": "FIRST-QUARTER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You are watching two different guards play the exact same opening quarter."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        },
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "puis": "marche",
+          "vers": 0.75,
+          "label": "FIRST-QUARTER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "One hunts step-backs for the internet."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "pose_brique",
+          "puis": "pousse",
+          "vers": 0.78,
+          "label": "FIRST-QUARTER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.78,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "The other sets five bruising screens nobody clips."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.78,
+          "pose": "bras_leves",
+          "puis": "debout",
+          "vers": 0.78,
+          "label": "FIRST-QUARTER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        },
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "Which one asks for the game tape first?"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shot Clock Hero vs The First-Quarter Builder",
+    "description": "Two guards, two completely different approaches to the opening quarter. Send this to your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#tactics",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag your favorite isolation guard who never sets a screen. Two mindsets on the same floor.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops",
+      "#gameday"
+    ]
+  },
+  "instagram": {
+    "description": "The highlight hunter vs the brick wall builder. Send this to the teammate who only shoots step-backs.",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#basketballtraining",
+      "#hoopstv"
+    ]
+  }
+}

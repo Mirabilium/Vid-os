@@ -1,0 +1,501 @@
+{
+  "accroches_testees": [
+    "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+    "How do Arsenal lock goalkeepers inside their own net?",
+    "Why is escaping an Arsenal corner kick completely impossible?",
+    "What makes Arsenal corners impossible for goalkeepers to claim?",
+    "How does Nicolas Jover turn every Arsenal corner into a trap?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Keeper Trap: Arsenal's Corner Routine",
+  "accroche": {
+    "petit": "Why nobody stops",
+    "grand": "Arsenal corners"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Arsenal",
+      "couleur": "#e0202b"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+      "type": "terrain",
+      "titre": "THE CORNER TRAP",
+      "ballon": [
+        34,
+        2
+      ],
+      "pions": [
+        {
+          "id": "raya",
+          "equipe": "A",
+          "n": 22,
+          "x": 34,
+          "y": 98,
+          "nom": "Raya"
+        },
+        {
+          "id": "white",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 6,
+          "nom": "White"
+        },
+        {
+          "id": "gabriel",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 3,
+          "nom": "Gabriel"
+        },
+        {
+          "id": "saliba",
+          "equipe": "A",
+          "n": 2,
+          "x": 30,
+          "y": 3,
+          "nom": "Saliba"
+        },
+        {
+          "id": "timber",
+          "equipe": "A",
+          "n": 12,
+          "x": 28,
+          "y": 50,
+          "nom": "Timber"
+        },
+        {
+          "id": "rice",
+          "equipe": "A",
+          "n": 41,
+          "x": 50,
+          "y": 50,
+          "nom": "Rice"
+        },
+        {
+          "id": "odegaard",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 55,
+          "nom": "Ødegaard"
+        },
+        {
+          "id": "saka",
+          "equipe": "A",
+          "n": 7,
+          "x": 65,
+          "y": 20,
+          "nom": "Saka"
+        },
+        {
+          "id": "havertz",
+          "equipe": "A",
+          "n": 29,
+          "x": 36,
+          "y": 45,
+          "nom": "Havertz"
+        },
+        {
+          "id": "martinelli",
+          "equipe": "A",
+          "n": 11,
+          "x": 10,
+          "y": 20,
+          "nom": "Martinelli"
+        },
+        {
+          "id": "gyokeres",
+          "equipe": "A",
+          "n": 9,
+          "x": 48,
+          "y": 40,
+          "nom": "Gyökeres"
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "def1",
+          "equipe": "B",
+          "n": 5,
+          "x": 36,
+          "y": 5
+        },
+        {
+          "id": "def2",
+          "equipe": "B",
+          "n": 4,
+          "x": 42,
+          "y": 5
+        },
+        {
+          "id": "def3",
+          "equipe": "B",
+          "n": 3,
+          "x": 30,
+          "y": 5
+        },
+        {
+          "id": "def4",
+          "equipe": "B",
+          "n": 2,
+          "x": 50,
+          "y": 10
+        },
+        {
+          "id": "mid1",
+          "equipe": "B",
+          "n": 8,
+          "x": 45,
+          "y": 30
+        },
+        {
+          "id": "mid2",
+          "equipe": "B",
+          "n": 6,
+          "x": 35,
+          "y": 30
+        },
+        {
+          "id": "mid3",
+          "equipe": "B",
+          "n": 10,
+          "x": 25,
+          "y": 30
+        },
+        {
+          "id": "fwd1",
+          "equipe": "B",
+          "n": 9,
+          "x": 40,
+          "y": 60
+        },
+        {
+          "id": "fwd2",
+          "equipe": "B",
+          "n": 11,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "id": "fwd3",
+          "equipe": "B",
+          "n": 7,
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            65,
+            2
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "saka",
+          "a": [
+            34,
+            2
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 2,
+          "w": 8,
+          "h": 6,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "The Corner",
+          "sur": "saka"
+        }
+      ],
+      "focus": "white"
+    },
+    {
+      "texte": "The corner taker places the ball for an inswinger from the flank.",
+      "type": "terrain",
+      "titre": "INSWINGER",
+      "ballon": [
+        65,
+        2
+      ],
+      "mouvements": [
+        {
+          "id": "saka",
+          "a": [
+            62,
+            2
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "saka",
+          "a": [
+            34,
+            4
+          ],
+          "style": "passe"
+        }
+      ],
+      "focus": "saka"
+    },
+    {
+      "texte": "Ben White positions himself directly on the goal line to physically impede the goalkeeper.",
+      "type": "terrain",
+      "titre": "THE BLOCK",
+      "ballon": [
+        34,
+        4
+      ],
+      "mouvements": [
+        {
+          "id": "white",
+          "a": [
+            34,
+            4
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "white",
+          "a": "gk2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 3,
+          "w": 4,
+          "h": 4,
+          "couleur": "rouge",
+          "label": "LINE"
+        }
+      ],
+      "focus": "white"
+    },
+    {
+      "texte": "Two aerial threats occupy positions on the back post to draw defenders away.",
+      "type": "terrain",
+      "titre": "BACK POST",
+      "ballon": [
+        34,
+        4
+      ],
+      "mouvements": [
+        {
+          "id": "saliba",
+          "a": [
+            32,
+            2
+          ]
+        },
+        {
+          "id": "havertz",
+          "a": [
+            36,
+            2
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "saliba",
+          "a": [
+            32,
+            2
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 28,
+          "y": 2,
+          "w": 12,
+          "h": 6,
+          "couleur": "vert",
+          "label": "POST"
+        }
+      ],
+      "focus": "saliba"
+    },
+    {
+      "texte": "Gabriel times his run toward the six-yard box as the delivery swings in.",
+      "type": "terrain",
+      "titre": "THE RUN",
+      "ballon": [
+        34,
+        3
+      ],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            34,
+            6
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            6
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 4,
+          "w": 6,
+          "h": 6,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "focus": "gabriel"
+    },
+    {
+      "texte": "The goalkeeper is trapped and completely unable to claim the cross.",
+      "type": "terrain",
+      "titre": "TRAPPED",
+      "ballon": [
+        34,
+        4
+      ],
+      "mouvements": [
+        {
+          "id": "gk2",
+          "a": [
+            34,
+            4
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "white",
+          "a": "gk2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 33,
+          "y": 3,
+          "w": 3,
+          "h": 3,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "focus": "gk2"
+    },
+    {
+      "texte": "Gabriel meets the cross uncontested to head the ball into the net.",
+      "type": "terrain",
+      "titre": "GOAL",
+      "ballon": [
+        34,
+        5
+      ],
+      "mouvements": [
+        {
+          "id": "gabriel",
+          "a": [
+            34,
+            5
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "gabriel",
+          "a": [
+            34,
+            3
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 2,
+          "w": 6,
+          "h": 6,
+          "couleur": "vert",
+          "label": "NET"
+        }
+      ],
+      "focus": "gabriel"
+    },
+    {
+      "texte": "Send this to a friend who still concedes at the near post.",
+      "type": "liste",
+      "items": [
+        "Pin the keeper.",
+        "Clear the space.",
+        "Header home."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Arsenal's Keeper Trap Corner Routine",
+    "description": "Discover how Nicolas Jover and Arsenal trap goalkeepers on set pieces. See the exact tactical breakdown.",
+    "hashtags": [
+      "#Arsenal",
+      "#SetPiece",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Why every goalkeeper is helpless against Arsenal's corner routine. Send to a teammate! #Arsenal #Tactics #SetPiece #PremierLeague",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#SetPiece",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "How Nicolas Jover designed the ultimate corner trap. Send this to a teammate who needs better set pieces! #Arsenal #Tactics #SetPiece #PremierLeague",
+    "hashtags": [
+      "#Arsenal",
+      "#Tactics",
+      "#SetPiece",
+      "#PremierLeague"
+    ]
+  }
+}

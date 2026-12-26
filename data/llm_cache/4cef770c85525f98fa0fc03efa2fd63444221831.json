@@ -1,0 +1,841 @@
+{
+  "accroches_testees": [
+    "You think you have an open jumper because the big man is in drop coverage.",
+    "Guards always misread this drop coverage against the San Antonio Spurs.",
+    "Why does every pull-up jumper against Victor Wembanyama get erased?",
+    "You assume the midrange is open when the center drops back.",
+    "That open pull-up jumper is actually a blocked shot waiting to happen."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Victor Wembanyama Drop Coverage Paradox",
+  "accroche": {
+    "petit": "Open jumper?",
+    "grand": "Think again."
+  },
+  "plans": [
+    {
+      "texte": "You think you have an open jumper because the big man is in drop coverage.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 32
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 14
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 25,
+          "y": 28
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 10,
+          "y": 25
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 26
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            26
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "d5",
+          "style": "dribble"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "drop coverage",
+          "sur": "d5"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "THE DROP",
+      "stats": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "The opposing guard uses a high ball screen to initiate the offensive possession.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 26
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 27,
+          "y": 27
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 22,
+          "y": 25
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 20,
+          "y": 26
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "sg",
+          "a": [
+            25,
+            25
+          ]
+        },
+        {
+          "id": "pg",
+          "a": [
+            25,
+            22
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "sg",
+          "a": "pg",
+          "style": "ecran"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "high ball screen",
+          "sur": "sg"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "sg",
+      "titre": "THE SCREEN",
+      "stats": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "The dropping big man retreats deep toward the paint to protect the rim.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 22
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 28,
+          "y": 23
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 26,
+          "y": 21
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d5",
+          "a": [
+            25,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d5",
+          "a": "25,5.25",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 17,
+          "y": 0,
+          "w": 16,
+          "h": 19,
+          "couleur": "vert",
+          "label": "PAINT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "rim protection",
+          "sur": "d5"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "d5",
+      "titre": "THE RETREAT",
+      "stats": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "The ball handler perceives an open pocket of space in the midrange area.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 25,
+          "y": 18
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 30,
+          "y": 22
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 26,
+          "y": 19
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            17
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "25,17",
+          "style": "dribble"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 15,
+          "w": 10,
+          "h": 8,
+          "couleur": "vert",
+          "label": "MIDRANGE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "open pocket",
+          "sur": "pg"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "THE READ",
+      "stats": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "The defender fails to account for the extraordinary wingspan and recovery speed.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 13
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 30,
+          "y": 22
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 26,
+          "y": 16
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "d5",
+          "a": [
+            25,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "d5",
+          "a": "pg",
+          "style": "danger"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "8-foot wingspan",
+          "sur": "d5"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "d5",
+      "titre": "THE RECOVERY",
+      "stats": [
+        {
+          "label": "Blocks",
+          "valeur": "3.6",
+          "unite": "per game"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The shot is unexpectedly blocked from behind as the defensive anchor erases separation.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Guard",
+          "x": 25,
+          "y": 17
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 16
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 25,
+          "y": 15
+        },
+        {
+          "id": "sg",
+          "equipe": "A",
+          "n": null,
+          "nom": "Shooter",
+          "x": 30,
+          "y": 22
+        },
+        {
+          "id": "sf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Winger",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "pf",
+          "equipe": "A",
+          "n": null,
+          "nom": "Forward",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": null,
+          "nom": "Center",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "id": "dg2",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 26,
+          "y": 16
+        },
+        {
+          "id": "dg3",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 26
+        },
+        {
+          "id": "df4",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "id": "df5",
+          "equipe": "B",
+          "n": null,
+          "nom": "Defender",
+          "x": 38,
+          "y": 11
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "25,5.25",
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 23,
+          "y": 14,
+          "w": 4,
+          "h": 4,
+          "couleur": "rouge",
+          "label": "BLOCKED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "erased",
+          "sur": "d5"
+        }
+      ],
+      "ballon": [
+        25,
+        17
+      ],
+      "focus": "d5",
+      "titre": "THE BLOCK",
+      "stats": [],
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your teammate who still thinks that midrange pull-up is open.",
+      "type": "liste",
+      "items": [
+        "Read the drop.",
+        "Spot the length.",
+        "Pass instead."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Victor Wembanyama Drop Coverage Paradox",
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man, only to realize Wembanyama's wingspan erases the space.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man, only to realize Wembanyama's wingspan erases the space from three feet behind. Send this to your teammate.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball",
+      "#Defense"
+    ]
+  },
+  "instagram": {
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man, only to realize Wembanyama's wingspan erases the space from three feet behind. Send this to your teammate who takes bad pull-ups.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball",
+      "#NBALessons"
+    ]
+  },
+  "equipes": {
+    "A": {
+      "nom": "Offense",
+      "couleur": "#c2410c"
+    },
+    "B": {
+      "nom": "Spurs",
+      "couleur": "#7c2d12"
+    }
+  },
+  "liens": [
+    [
+      "pg",
+      "d5"
+    ],
+    [
+      "sg",
+      "pg"
+    ]
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "accroches_testees": [
+    "What if two basketballs were on the court at once?",
+    "Every team should play with two basketballs simultaneously.",
+    "Can you defend two basketballs at the exact same second?",
+    "Why two basketballs completely break modern NBA defense.",
+    "Two basketballs on the hardwood changes everything instantly."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "What If Every Team Played With Two Basketballs?",
+  "accroche": {
+    "petit": "Dual balls",
+    "grand": "Total chaos"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#d93838",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Two separate basketballs on the hardwood change math instantly."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player2",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#385dd9",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Fast breaks double in pure frequency."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player3",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.4,
+          "action": "garde",
+          "maillot": "#d93838",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Defensive communication collapses on impact."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player4",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#385dd9",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Send this to your point guard."
+    }
+  ],
+  "youtube": {
+    "titre": "What If NBA Teams Played With Two Basketballs?",
+    "description": "What happens when you drop two basketballs on the court at the exact same second? Pure chaos.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "Dual basketballs break the entire game instantly. Tag your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#sports"
+    ]
+  },
+  "instagram": {
+    "description": "Two basketballs on the hardwood changes everything. Send this to your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

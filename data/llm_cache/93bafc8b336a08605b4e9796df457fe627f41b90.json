@@ -1,0 +1,188 @@
+{
+  "accroches_testees": [
+    "You are watching a striker who has never conceded a goal to a fighter.",
+    "Why does Cedric Doumbé leave strikers completely lost on the pitch?",
+    "How does a kickboxer lock down an entire football defense?",
+    "Can an MMA legend completely freeze a striker without making a tackle?",
+    "You are watching a fighter defend without ever touching the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Cedric Doumbé Lockdown",
+  "accroche": {
+    "petit": "Never conceded",
+    "grand": "The ultimate lockdown"
+  },
+  "plans": [
+    {
+      "texte": "You are watching a striker who has never conceded a goal to a fighter.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "doumbe",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "In MMA you look for the opening.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "doumbe",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "In football Doumbé just talks you into a tactical breakdown.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "doumbe",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Until you completely forget which way is your goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "doumbe",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your friend who talks too much on the pitch.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Cedric Doumbé Football Lockdown",
+    "description": "When a striker meets a kickboxer in a charity match. Send this to your teammate.",
+    "hashtags": [
+      "#CedricDoumbe",
+      "#Football",
+      "#MMA"
+    ]
+  },
+  "tiktok": {
+    "description": "When Cedric Doumbé takes over the defense. Send this to your striker friend.",
+    "hashtags": [
+      "#CedricDoumbe",
+      "#Football",
+      "#Striker"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate tactical breakdown. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#CedricDoumbe",
+      "#Football",
+      "#Lockdown"
+    ]
+  }
+}

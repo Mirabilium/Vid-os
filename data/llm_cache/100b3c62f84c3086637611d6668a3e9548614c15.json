@@ -1,0 +1,198 @@
+{
+  "accroches_testees": [
+    "You take three touches when defenders give you half.",
+    "Cédric Doumbé lands his knockout in one frame.",
+    "One extra touch turns your masterclass into a block.",
+    "You are watching a striker waste his only millisecond.",
+    "Elite finishers do not shoot, they meet the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Cedric Doumbe Knockout Frame in Football",
+  "accroche": {
+    "petit": "MILLIMETER TIMING",
+    "grand": "ZERO EXTRA TOUCHES"
+  },
+  "plans": [
+    {
+      "texte": "You take three touches when defenders give you half.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "EXTRA TOUCHES",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.6,
+          "label": "DEFENSE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Cédric Doumbé lands his knockout in one frame.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "ONE-SECOND KO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "0.01s"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "A wall builds the second you hesitate.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "HESITATION",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.45,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "World-class strikers don't adjust their feet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "FIRST TOUCH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.85,
+            0.5
+          ]
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "They pull the trigger before space opens.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "NO SETUP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "TIMING"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "If you wait for perfection...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "TOO LATE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false
+    }
+  ],
+  "youtube": {
+    "titre": "Striker Timing: The One-Frame Knockout Rule",
+    "description": "Comparing elite football finishing timing to counter-strike knockouts. Learn why zero setup touch creates unstoppable shots.",
+    "hashtags": [
+      "#FootballStriker",
+      "#StrikerMindset",
+      "#FootballTraining"
+    ]
+  },
+  "tiktok": {
+    "description": "Why taking extra touches in the box ruins your finishing timing.",
+    "hashtags": [
+      "#footballanalysis",
+      "#strikers",
+      "#footballtactics"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between elite strikers and average finishers comes down to milliseconds. Send this to the winger who always takes one extra touch.",
+    "hashtags": [
+      "#footballskills",
+      "#strikertraining",
+      "#finishing"
+    ]
+  }
+}

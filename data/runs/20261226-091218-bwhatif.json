@@ -1,0 +1,333 @@
+{
+  "id": "20261226-091218-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-26T09:12:18+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Victor Wembanyama Drop Coverage",
+    "histoire": "Two shot blockers defend the rim against a driving guard. One waits near the restricted area, while the other contests a shot from three feet outside the paint.",
+    "premiere_phrase": "What if your rim protector could block a jump shot from the dotted line without taking a single step?",
+    "recherche_wikipedia": [
+      "Victor Wembanyama"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "378fa83d0fc0"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if Victor Wembanyama could block your shot from half court?",
+      "How does a seven-foot-four center guard the entire three-point line?",
+      "Can two defenders cover forty feet of hardwood alone?",
+      "Why is Wembanyama's drop coverage breaking modern offenses?",
+      "What stops an unstoppable rim protector from swallowing every drive?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Victor Wembanyama Drop Coverage",
+    "accroche": {
+      "petit": "WEMBY EFFECT",
+      "grand": "HALF-COURT REACH"
+    },
+    "plans": [
+      {
+        "texte": "What if your rim protector could block a jump shot from the dotted line without taking a single step?",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "wemby",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Guards drive expecting space.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "guard",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.3,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Instead they find two giants.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "wemby1",
+            "x": 0.4,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          },
+          {
+            "id": "wemby2",
+            "x": 0.6,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "One waits at the rim.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "wemby1",
+            "x": 0.5,
+            "prof": 0.8,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.8
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "The clone contests three feet out.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "wemby2",
+            "x": 0.5,
+            "prof": 0.4,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.4
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Math says passing is smarter.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "guard",
+            "x": 0.4,
+            "prof": 0.3,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.3
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to your friend who still drives left.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "wemby",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Wembanyama Drop Coverage",
+      "description": "What happens when two rim protectors guard the same paint.",
+      "hashtags": [
+        "#wembanyama",
+        "#nba",
+        "#basketball",
+        "#defense"
+      ]
+    },
+    "tiktok": {
+      "description": "Drop coverage just evolved into an impossible wall.",
+      "hashtags": [
+        "#wembanyama",
+        "#nba",
+        "#defense",
+        "#basketball"
+      ]
+    },
+    "instagram": {
+      "description": "Double the wingspan, zero escape for the guard. Tag your teammate who refuses to pass out.",
+      "hashtags": [
+        "#wembanyama",
+        "#nba",
+        "#spurs",
+        "#basketball"
+      ]
+    },
+    "narration": "What if your rim protector could block a jump shot from the dotted line without taking a single step? Guards drive expecting space. Instead they find two giants. One waits at the rim. The clone contests three feet out. Math says passing is smarter. Send this to your friend who still drives left.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop longue et pose une question alambiquée au lieu de capter l'œil immédiatement sans le son. Le visuel du premier plan manque de dynamisme pour stopper le scroll. Le scénario illustre bien le concept du clone mais la synchronisation entre le texte et les plans de pixels est perfectible. ; RELECTURE : accroche trop lente (19 mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension"
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

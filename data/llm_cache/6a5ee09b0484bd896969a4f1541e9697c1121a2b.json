@@ -1,0 +1,162 @@
+{
+  "accroches_testees": [
+    "Down by one with five seconds left: are you giving the ball to 2011 Dirk or 2017 KD?",
+    "Can you stop a seven-foot jump shooter who never misses?",
+    "Two seven-foot shot creators faced the ultimate defensive trap.",
+    "Who takes the final shot between Dirk and KD?",
+    "Fifty-one percent from mid-range or a fifty-forty-ninety finals MVP?"
+  ],
+  "type_accroche": "defi",
+  "titre": "Peak Dirk vs Peak KD",
+  "accroche": {
+    "petit": "FIVE SECONDS LEFT",
+    "grand": "DIRK OR KD?"
+  },
+  "plans": [
+    {
+      "texte": "Down by one with five seconds left: are you giving the ball to 2011 Dirk or 2017 KD?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "vers": 0.27,
+          "label": "2011 DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "vers": 0.72,
+          "label": "2017 KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "Dirk shot fifty-one percent from mid-range during his legendary title run.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "2011 DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "51",
+        "unite": "%",
+        "label": "mid-range"
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Durant answered with thirty-five points per game and fifty-forty-ninety efficiency.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "celebre",
+          "vers": 0.7,
+          "label": "2017 KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "35.2",
+        "unite": "PPG",
+        "label": "finals MVP"
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Both broke traditional defenses. Who takes the last shot?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "vers": 0.27,
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "vers": 0.72,
+          "label": "KD",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "Peak Dirk vs Peak KD",
+    "description": "Comparing the peak scoring runs of Dirk Nowitzki and Kevin Durant with verified stats.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBA"
+    ]
+  },
+  "tiktok": {
+    "description": "Who are you taking for the final shot: 2011 Dirk or 2017 KD? Send this to a basketball fan.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "Two seven-foot shot creators at their absolute peak. Tag the friend who picks Dirk.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBA"
+    ]
+  }
+}

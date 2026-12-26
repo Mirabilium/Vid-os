@@ -1,0 +1,285 @@
+{
+  "accroches_testees": [
+    "What if your rim protector could block a jump shot from the dotted line without taking a single step?",
+    "Can two seven-footers guard the exact same three feet of floor space at once?",
+    "Why does driving against Wembanyama look like walking into a trapdoor?",
+    "What stops every single guard from scoring inside the paint?",
+    "How does a drop coverage swallow a fast break before it starts?"
+  ],
+  "type_accroche": "question",
+  "titre": "The Victor Wembanyama Drop Coverage Explained",
+  "accroche": {
+    "petit": "RIM PROTECTION",
+    "grand": "NO SPACE"
+  },
+  "plans": [
+    {
+      "texte": "What if your rim protector could block a jump shot from the dotted line without taking a single step?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby",
+          "x": 0.5,
+          "prof": 0.3,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Two giants wait near the paint, doubling your panic.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby1",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "wemby2",
+          "x": 0.55,
+          "prof": 0.3,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The first defender hugs the restricted area like a shadow.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby1",
+          "x": 0.48,
+          "prof": 0.2,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.48,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the second one contests your pull up three feet outside.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby2",
+          "x": 0.52,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.52,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Suddenly, passing lanes just vanish completely.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby1",
+          "x": 0.45,
+          "prof": 0.3,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Physics would simply break down entirely.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "guard",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.2,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Who scores on this?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "guard",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.2,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Victor Wembanyama Drop Coverage",
+    "description": "What if your rim protector could block a jump shot from the dotted line without taking a single step?",
+    "hashtags": [
+      "#wembanyama",
+      "#nba",
+      "#defense"
+    ]
+  },
+  "tiktok": {
+    "description": "What if your rim protector could block a jump shot from the dotted line without taking a single step? Send this to your teammate who refuses to pass against length.",
+    "hashtags": [
+      "#wembanyama",
+      "#spurs",
+      "#basketball"
+    ]
+  },
+  "instagram": {
+    "description": "What if your rim protector could block a jump shot from the dotted line without taking a single step? Send this to your teammate who drives straight into double teams.",
+    "hashtags": [
+      "#wembanyama",
+      "#nba",
+      "#defense"
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": "20261226-091441-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-26T09:14:41+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Trent Alexander-Arnold Blind Diagonal vs The Safe Sideways Pass",
+    "histoire": "Two fullbacks facing the same build-up situation. One drills a fifty-yard switch into space, the other plays it safe to the center-back and kills the momentum.",
+    "premiere_phrase": "You are watching two different fullbacks receive the ball under pressure.",
+    "recherche_wikipedia": [
+      "Trent Alexander-Arnold"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "85609a92b2d5"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You are watching two different fullbacks receive the ball.",
+      "One fullback drills a fifty-yard switch into space.",
+      "Why does one fullback build attacks while the other kills them?",
+      "You pass backward under pressure while they break lines.",
+      "Trent Alexander-Arnold sees space before the ball arrives."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Trent Alexander-Arnold vs The Safe Pass",
+    "accroche": {
+      "petit": "Same pressure.",
+      "grand": "DIFFERENT FATE."
+    },
+    "plans": [
+      {
+        "texte": "You are watching two fullbacks face the exact same press.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "vers": 0.72,
+            "label": "THE COWARD",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "One drills fifty yards into space.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "frappe",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.27,
+            "vers": [
+              0.45,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The wall rises as momentum builds.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "vers": 0.27,
+            "label": "THE BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.8,
+            "texte": "PROGRESS"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The other plays safe to the center-back.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.72,
+            "pose": "doute",
+            "vers": 0.72,
+            "label": "THE COWARD",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.72,
+            "vers": [
+              0.6,
+              0.5
+            ],
+            "de": 0,
+            "a": 0.5
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "And the attack simply dies.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.72,
+            "pose": "tete_basse",
+            "vers": 0.72,
+            "label": "THE COWARD",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 0.2,
+            "gris": true,
+            "texte": "DEAD"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Which one are you on Sunday?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "vers": 0.27,
+            "label": "BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "vers": 0.72,
+            "label": "SAFE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "Trent Alexander-Arnold vs The Safe Pass",
+      "description": "Two fullbacks facing the same build-up situation. Send this to your teammate who never plays forward.",
+      "hashtags": [
+        "#TrentAlexanderArnold",
+        "#FootballTactics",
+        "#Playmaker"
+      ]
+    },
+    "tiktok": {
+      "description": "Two fullbacks facing the exact same press. Send this to your teammate who always passes backward.",
+      "hashtags": [
+        "#TrentAlexanderArnold",
+        "#FootballAnalysis",
+        "#Soccer"
+      ]
+    },
+    "instagram": {
+      "description": "One drills the switch, the other kills the momentum. Send this to your fullback who refuses to take risks.",
+      "hashtags": [
+        "#TrentAlexanderArnold",
+        "#FootballTactics",
+        "#SoccerIQ"
+      ]
+    },
+    "narration": "You are watching two fullbacks face the exact same press. One drills fifty yards into space. The wall rises as momentum builds. The other plays safe to the center-back. And the attack simply dies. Which one are you on Sunday?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 14,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre bien les deux profils dès le départ, mais le texte à l'écran répète la voix off, ce qui bloque la note à 14 maximum selon les règles. Le scénario est bien rythmé et monte en puissance avec le contraste entre le 'builder' et le 'coward'. Les visuels appuient parfaitement chaque phrase."
+    },
+    "note": 89,
+    "sain": true
+  },
+  "refus": "89/100 au mieux"
+}

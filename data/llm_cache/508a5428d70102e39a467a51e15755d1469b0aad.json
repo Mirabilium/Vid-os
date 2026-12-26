@@ -1,0 +1,177 @@
+{
+  "accroches_testees": [
+    "What if Victor Wembanyama could block your jumper without stepping?",
+    "Why can Wembanyama block three pointers from the paint?",
+    "How does Wembanyama block shots without moving his feet?",
+    "What if a seven footer never had to contest your shot?",
+    "Can you score when the rim protector is ten feet away?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Victor Wembanyama Drop Coverage",
+  "accroche": {
+    "petit": "BLOCK JUMPERS",
+    "grand": "WITHOUT STEPPING"
+  },
+  "plans": [
+    {
+      "texte": "What if your rim protector could block a jump shot without taking a single step?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#c9b037",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He just stands in the paint and teleports his arm.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "wemby",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#c9b037",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Guards panic and throw the ball backward.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "guard",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your friend who still tries floaters.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "guard",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Wembanyama Drop Coverage",
+    "description": "What if your rim protector could block shots without moving?",
+    "hashtags": [
+      "#wembanyama",
+      "#spurs",
+      "#basketball",
+      "#nba"
+    ]
+  },
+  "tiktok": {
+    "description": "When drop coverage goes too far. Send this to your guard friend.",
+    "hashtags": [
+      "#wembanyama",
+      "#spurs",
+      "#basketball",
+      "#nba"
+    ]
+  },
+  "instagram": {
+    "description": "Drop coverage level infinity. Send this to your friend who loves floaters.",
+    "hashtags": [
+      "#wembanyama",
+      "#spurs",
+      "#basketball",
+      "#nba"
+    ]
+  }
+}

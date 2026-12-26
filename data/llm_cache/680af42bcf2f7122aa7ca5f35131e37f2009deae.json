@@ -1,0 +1,194 @@
+{
+  "accroches_testees": [
+    "You are watching two different midfielders receive the exact same press.",
+    "One midfielder scans three times before the ball arrives while the other watches only the leather.",
+    "Why does one midfielder always have time and the other is always trapped?",
+    "You already know which midfielder stays on the bench.",
+    "The ball hasn't arrived yet, but one player already lost."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rodri Scanning Habit vs The Ball-Watcher",
+  "accroche": {
+    "petit": "SAME PRESS",
+    "grand": "TWO REALITIES"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different midfielders receive the exact same press.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.35,
+          "label": "SCANNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "court",
+          "vers": 0.75,
+          "label": "WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One head is on a swivel before the pass even leaves.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "debout",
+          "vers": 0.4,
+          "label": "3 HEAD TURNS",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other is staring right at the leather.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.75,
+          "pose": "doute",
+          "vers": 0.75,
+          "label": "BLIND EYES",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.75,
+          "de": 0.5,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the brutal truth about your game.",
+      "type": "texte",
+      "lignes": [
+        "BRUTAL TRUTH",
+        "NO EXCUSES"
+      ]
+    },
+    {
+      "texte": "Nobody is coming to fix your habits at the city pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "seul",
+          "vers": 0.5,
+          "label": "EMPTY STADIUM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You already know why you lose the ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who plays central midfield?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "SCANNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "agenouille",
+          "vers": 0.72,
+          "label": "WATCHER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rodri Scanning Habit vs The Ball-Watcher",
+    "description": "Why do some midfielders always have time while others panic? Send this to your central midfielder.",
+    "hashtags": [
+      "#Rodri",
+      "#Midfielder",
+      "#FootballAnalysis",
+      "#SoccerDrills"
+    ]
+  },
+  "tiktok": {
+    "description": "Stop staring at the ball and start scanning before it arrives. Send this to the teammate who never looks over his shoulder. #Rodri #Midfielder #FootballTactics",
+    "hashtags": [
+      "#Rodri",
+      "#Midfielder",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "The exact difference between a press-resistant midfielder and a ball-watcher. Send this to your central midfielder who needs to scan more.",
+    "hashtags": [
+      "#Rodri",
+      "#Midfielder",
+      "#FootballAnalysis",
+      "#SoccerIQ"
+    ]
+  }
+}

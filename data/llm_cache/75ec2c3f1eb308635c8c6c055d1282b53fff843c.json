@@ -1,0 +1,343 @@
+{
+  "accroches_testees": [
+    "You think you have an open jumper because the big man is in drop coverage.",
+    "Why do guards think this midrange shot is open against a drop?",
+    "That open pull-up jumper is a trap against drop coverage.",
+    "You believe the midrange is open when the big man drops.",
+    "Guards always misread this exact drop coverage spacing."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Victor Wembanyama Drop Coverage Paradox",
+  "accroche": {
+    "petit": "OPEN MIDRANGE",
+    "grand": "INSTANTLY ERASED"
+  },
+  "equipes": {
+    "A": {
+      "nom": "San Antonio Spurs",
+      "couleur": "#c4ced4"
+    },
+    "B": {
+      "nom": "Opposing Guard",
+      "couleur": "#1d428a"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Guard",
+          "x": 25,
+          "y": 32
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 12
+        },
+        {
+          "id": "def",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 25,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            27
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": "def",
+          "style": "dribble"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "drop coverage",
+          "sur": "def"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "THE TRAP",
+      "stats": [],
+      "effet": "impact",
+      "texte": "You think you have an open jumper because the big man is in drop coverage."
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Guard",
+          "x": 25,
+          "y": 27
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 8
+        },
+        {
+          "id": "def",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 25,
+          "y": 14
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "def",
+          "a": [
+            25,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def",
+          "a": "c",
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "paint protection",
+          "sur": "def"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "def",
+      "titre": "THE RETREAT",
+      "stats": [],
+      "effet": "impact",
+      "texte": "The dropping big man retreats deep toward the paint."
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Guard",
+          "x": 25,
+          "y": 22
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 6
+        },
+        {
+          "id": "def",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 25,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "pg",
+          "a": [
+            25,
+            19
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "pg",
+          "a": [
+            25,
+            19
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "open pocket",
+          "sur": "pg"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "pg",
+      "titre": "THE PULL-UP",
+      "stats": [],
+      "effet": "impact",
+      "texte": "The ball handler perceives an open pocket in the midrange."
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Guard",
+          "x": 25,
+          "y": 19
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 6
+        },
+        {
+          "id": "def",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 25,
+          "y": 8
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c",
+          "a": [
+            25,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "c",
+          "a": "pg",
+          "style": "danger"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "eight foot wingspan",
+          "sur": "c"
+        }
+      ],
+      "ballon": "pg",
+      "focus": "c",
+      "titre": "THE RECOVERY",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Extraordinary wingspan erases the space from three feet behind."
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "pg",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Guard",
+          "x": 25,
+          "y": 19
+        },
+        {
+          "id": "c",
+          "equipe": "A",
+          "n": 1,
+          "nom": "Victor Wembanyama",
+          "x": 25,
+          "y": 16
+        },
+        {
+          "id": "def",
+          "equipe": "B",
+          "n": 5,
+          "nom": "Defender",
+          "x": 25,
+          "y": 12
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "c",
+          "a": [
+            25,
+            5.25
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "blocked shot",
+          "sur": "c"
+        }
+      ],
+      "ballon": [
+        25,
+        5.25
+      ],
+      "focus": "c",
+      "titre": "THE TRAP",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Send this to the teammate who still thinks that midrange shot is open."
+    }
+  ],
+  "youtube": {
+    "titre": "The Victor Wembanyama Drop Coverage Paradox",
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man, only to realize Wembanyama's wingspan erases the space.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man. Send this to your point guard.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball"
+    ]
+  },
+  "instagram": {
+    "description": "Why guards think they have an open midrange pull-up against a dropping big man. Send this to your point guard.",
+    "hashtags": [
+      "#Wembanyama",
+      "#Spurs",
+      "#Basketball"
+    ]
+  }
+}

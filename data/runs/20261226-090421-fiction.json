@@ -1,0 +1,210 @@
+{
+  "id": "20261226-090421-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-26T09:04:21+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Clint Eastwood Stare in the Defensive Wall",
+    "histoire": "A defender stands motionless in the wall during a direct free kick, locking eyes with the penalty taker until the opponent loses his nerve and sails the shot over.",
+    "premiere_phrase": "This is the exact second a penalty taker realizes he has already lost the mental battle.",
+    "recherche_wikipedia": [
+      "Clint Eastwood"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "9d85be93cf88"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Most defenders panic, but he just watches.",
+      "Why does this penalty taker look terrified?",
+      "He wins the duel before the ball moves.",
+      "Could one stare stop a perfect free kick?",
+      "The secret wall tactic nobody talks about."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Clint Eastwood Defensive Stare",
+    "accroche": {
+      "petit": "Mental battle",
+      "grand": "Won instantly"
+    },
+    "plans": [
+      {
+        "texte": "This penalty taker has already lost.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "He stands motionless in the wall.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Locking eyes with the striker.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "determine"
+        }
+      },
+      {
+        "texte": "The opponent feels the pressure.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "rival",
+            "x": 0.8,
+            "prof": 0.6,
+            "vers": 0.4,
+            "action": "triste",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Panic ruins his focus.",
+        "type": "pixel",
+        "decor": "stade",
+        "ballon": {
+          "de": [
+            0.8,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        }
+      },
+      {
+        "texte": "He blasts it over.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "This penalty taker has already lost.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "The Clint Eastwood Defensive Wall Strategy",
+      "description": "How a simple stare wins the mental battle. Send this to the teammate who never flinches.",
+      "hashtags": [
+        "#football",
+        "#tactics",
+        "#defense"
+      ]
+    },
+    "tiktok": {
+      "description": "The art of the stare down. Send to a teammate who needs to toughen up.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#mindset"
+      ]
+    },
+    "instagram": {
+      "description": "The ultimate defensive wall hack. Tag the teammate who freezes under pressure.",
+      "hashtags": [
+        "#football",
+        "#defensive",
+        "#sports"
+      ]
+    },
+    "narration": "This penalty taker has already lost. He stands motionless in the wall. Locking eyes with the striker. The opponent feels the pressure. Panic ruins his focus. He blasts it over. This penalty taker has already lost.",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche souffre d'une redondance directe entre la première phrase de la voix off et le texte du premier plan qui répètent exactement la même chose. De plus, le plan d'ouverture montre un personnage immobile qui 'garde', ce qui manque de dynamisme visuel immédiat pour stopper le scroll. Le scénario est correct et suit bien la narration, mais la fin reboucle sur la même phrase sans vraie valeur ajoutée. ; RELECTURE : redite (même formulation deux fois) : « this penalty taker has already »"
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

@@ -1,0 +1,200 @@
+{
+  "accroches_testees": [
+    "Down one, five seconds left: 2011 Dirk or 2017 KD?",
+    "Who takes the final shot: 2011 Dirk or 2017 KD?",
+    "Two seven-foot legends, but only one gets the ball.",
+    "Is 2011 Dirk Nowitzki more unguardable than 2017 KD?",
+    "Down by one with five seconds left: Dirk or Durant?"
+  ],
+  "type_accroche": "question",
+  "titre": "Peak Dirk (2011) vs Peak KD (2017)",
+  "accroche": {
+    "petit": "FINAL SHOT",
+    "grand": "DIRK OR KD?"
+  },
+  "plans": [
+    {
+      "texte": "Down one, five seconds left: 2011 Dirk or 2017 KD?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "shoot",
+          "label": "DIRK 2011",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "label": "KD 2017",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Dirk carried Dallas to their only championship in twenty-eleven.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "label": "DIRK NOWITZKI",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.6
+        }
+      ],
+      "chiffre": {
+        "valeur": "1",
+        "unite": "RING",
+        "label": "DALLAS MAVERICKS"
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He shot fifty-one percent from mid-range that postseason.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "label": "MID-RANGE GOD",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.85,
+            0.4
+          ]
+        },
+        {
+          "type": "panier",
+          "x": 0.85
+        }
+      ],
+      "chiffre": {
+        "valeur": "51",
+        "unite": "%",
+        "label": "MID-RANGE FG"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But Durant joined the fifty-forty-ninety club in the Finals.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "label": "KEVIN DURANT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85
+        }
+      ],
+      "chiffre": {
+        "valeur": "50-40-90",
+        "unite": "CLUB",
+        "label": "2017 FINALS"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "KD averaged thirty-five point two points for the ring.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "celebre",
+          "label": "FINALS MVP",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "35.2",
+        "unite": "PPG",
+        "label": "2017 FINALS"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who gets your final possession?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "label": "DIRK",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "label": "KD",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Peak Dirk (2011) vs Peak KD (2017)",
+    "description": "Two 7-foot shot creators who broke defenses with unguardable jumpers. Who takes your final shot?",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBADebate"
+    ]
+  },
+  "tiktok": {
+    "description": "2011 Dirk Nowitzki or 2017 Kevin Durant for the final shot?",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#BasketballDebate"
+    ]
+  },
+  "instagram": {
+    "description": "Down one with five seconds left: 2011 Dirk or 2017 KD? Send this to your favorite hoop buddy.",
+    "hashtags": [
+      "#DirkNowitzki",
+      "#KevinDurant",
+      "#NBAPlayoffs"
+    ]
+  }
+}

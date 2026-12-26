@@ -1,0 +1,265 @@
+{
+  "id": "20261226-085309-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-26T08:53:09+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-26T20:00:00+01:00",
+  "concept": {
+    "titre": "The Julian Strawther Corner Pocket",
+    "histoire": "What if every corner three-pointer was worth four points? Teams would completely abandon the paint to crowd the wings.",
+    "premiere_phrase": "What if the corner three was suddenly worth four points?",
+    "recherche_wikipedia": [
+      "Julian Strawther",
+      "Basketball"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "548d2a31f7c2"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if every corner three was suddenly worth four points?",
+      "Every corner three is now worth four points.",
+      "Teams completely abandoned the paint for the corner.",
+      "You are watching every NBA team crowd the exact same two spots.",
+      "The corner three just broke basketball forever."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Julian Strawther Corner Pocket",
+    "accroche": {
+      "petit": "Corner threes",
+      "grand": "Worth four points"
+    },
+    "plans": [
+      {
+        "texte": "The corner three is suddenly worth four points.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "julian",
+            "x": 0.85,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.8,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.85,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Teams immediately abandoned the paint.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "player1",
+            "x": 0.15,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          },
+          {
+            "id": "player2",
+            "x": 0.85,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Ten players crowded both wings.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "p1",
+            "x": 0.88,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          },
+          {
+            "id": "p2",
+            "x": 0.82,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Even centers refuse to set screens inside.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "center",
+            "x": 0.9,
+            "prof": 0.55,
+            "vers": 0.5,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "tres_foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Coaches drew plays entirely off the sideline.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "coach",
+            "x": 0.85,
+            "prof": 0.7,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Would you shoot from the parking lot?",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "julian2",
+            "x": 0.85,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.8,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "What if the corner three was worth four points?",
+      "description": "Every team completely abandons the paint in this tactical alternate reality.",
+      "hashtags": [
+        "#JulianStrawther",
+        "#Basketball",
+        "#Nuggets"
+      ]
+    },
+    "tiktok": {
+      "description": "Tag the friend who only shoots from the corner.",
+      "hashtags": [
+        "#JulianStrawther",
+        "#Basketball",
+        "#NBA"
+      ]
+    },
+    "instagram": {
+      "description": "When the corner three becomes a four-point line. Send this to your sharp shooter teammate.",
+      "hashtags": [
+        "#JulianStrawther",
+        "#Basketball",
+        "#Nuggets"
+      ]
+    },
+    "narration": "The corner three is suddenly worth four points. Teams immediately abandoned the paint. Ten players crowded both wings. Even centers refuse to set screens inside. Coaches drew plays entirely off the sideline. Would you shoot from the parking lot?",
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre un tir dès le premier plan mais manque d'un choc immédiat sans le son pour retenir le spectateur. Le scénario illustre bien chaque phrase avec une progression logique vers le tir du parking. Attention à bien synchroniser les actions des personnages pour renforcer le rythme."
+    },
+    "note": 87,
+    "sain": true
+  },
+  "refus": "87/100 au mieux"
+}

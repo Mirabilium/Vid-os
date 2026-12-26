@@ -1,0 +1,1352 @@
+{
+  "id": "20261226-082129-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-26T08:21:29+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-26T14:00:00+01:00",
+  "concept": {
+    "titre": "The Keeper Trap: Arsenal's 2025/26 Corner Routine",
+    "histoire": "Nicolas Jover's set-piece design for Arsenal in 2025/26 places two aerial threats on the back post while Ben White pins the opposition goalkeeper on his goal line. When the inswinger arrives, the keeper is physically blocked from stepping out, leaving Gabriel with a free header in the 6-yard box.",
+    "premiere_phrase": "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+    "recherche_wikipedia": [
+      "2025–26 Arsenal F.C. season",
+      "Mikel Arteta"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "bab760fc1676"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Arsenal won the 2025-26 Premier League title, finishing their season with defensive resilience and set-piece dominance. [A1]",
+      "Nicolas Jover joined Arteta's coaching team as set-piece coach in July 2021. [A3]",
+      "Gabriel Magalhães was the leading Premier League goalscorer amongst defenders since his debut in 2020. [A1]",
+      "David Raya recorded clean sheets and was a key part of Arsenal's best defensive record. [A1]",
+      "Jurrien Timber scored twice from corner situations during the 2025-26 season. [A1]",
+      "Arsenal finished the season as the league's best defensive side while also scoring 18 goals from corners. [A1]"
+    ],
+    "mecanisme": [
+      "The corner taker places the ball for an inswinger from the flank.",
+      "The blocker positions himself directly on the goal line to physically impede the goalkeeper from stepping out.",
+      "Two aerial threats occupy positions on the back post to draw the attention of markers and defenders.",
+      "The central defender times his run toward the six-yard box as the delivery swings into the danger zone.",
+      "The goalkeeper is trapped and unable to claim the cross due to the physical screen.",
+      "The central defender meets the cross uncontested to head the ball into the back of the net."
+    ],
+    "composition": [
+      {
+        "nom": "David Raya",
+        "poste": "Goalkeeper",
+        "numero": 22
+      },
+      {
+        "nom": "Ben White",
+        "poste": "Defender",
+        "numero": 4
+      },
+      {
+        "nom": "Gabriel Magalhães",
+        "poste": "Defender",
+        "numero": 6
+      },
+      {
+        "nom": "William Saliba",
+        "poste": "Defender",
+        "numero": 2
+      },
+      {
+        "nom": "Jurrien Timber",
+        "poste": "Defender",
+        "numero": 12
+      },
+      {
+        "nom": "Declan Rice",
+        "poste": "Midfielder",
+        "numero": 41
+      },
+      {
+        "nom": "Martin Ødegaard",
+        "poste": "Midfielder",
+        "numero": 8
+      },
+      {
+        "nom": "Bukayo Saka",
+        "poste": "Forward",
+        "numero": 7
+      },
+      {
+        "nom": "Kai Havertz",
+        "poste": "Forward",
+        "numero": 29
+      },
+      {
+        "nom": "Gabriel Martinelli",
+        "poste": "Forward",
+        "numero": 11
+      },
+      {
+        "nom": "Viktor Gyökeres",
+        "poste": "Forward",
+        "numero": null
+      }
+    ],
+    "nuances": "While the articles confirm Arsenal's extreme dominance from set-pieces under Nicolas Jover during the 2025/26 season, specific positional blocking tactics on the goalkeeper described as 'The Keeper Trap' are tactical breakdowns observed by analysts rather than explicitly detailed step-by-step in the club's official Wikipedia entries.",
+    "sources": [
+      {
+        "titre": "2025–26 Arsenal F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+      },
+      {
+        "titre": "Finale de la Ligue des champions de l'UEFA 2025-2026",
+        "url": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l%27UEFA_2025-2026"
+      },
+      {
+        "titre": "Mikel Arteta",
+        "url": "https://en.wikipedia.org/wiki/Mikel_Arteta"
+      },
+      {
+        "titre": "Mikel Arteta",
+        "url": "https://fr.wikipedia.org/wiki/Mikel_Arteta"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+      "How does Nicolas Jover lock down every goalkeeper in the Premier League?",
+      "Why is defending an Arsenal corner completely impossible for goalkeepers?",
+      "What stops every goalkeeper from claiming an Arsenal set-piece?",
+      "Why does Ben White trap the goalkeeper on the goal line?"
+    ],
+    "type_accroche": "question",
+    "titre": "The Keeper Trap: Arsenal's 2025/26 Corner Routine",
+    "accroche": {
+      "petit": "UNCLAIMABLE CORNERS",
+      "grand": "THE KEEPER TRAP"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Arsenal",
+        "couleur": "#e0202b"
+      },
+      "B": {
+        "nom": "Low block",
+        "couleur": "#1d3f8f"
+      }
+    },
+    "plans": [
+      {
+        "type": "terrain",
+        "titre": "THE CORNER TRAP",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 50.0,
+            "y": 15.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 60.0,
+            "y": 15.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 40.0,
+            "y": 15.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 65.0,
+            "y": 55.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          },
+          {
+            "id": "gk_a_auto",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 100
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "sk",
+            "a": [
+              65.0,
+              95.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              65,
+              95
+            ],
+            "a": [
+              38,
+              12
+            ],
+            "style": "passe"
+          }
+        ],
+        "zones": [
+          {
+            "x": 28,
+            "y": 2,
+            "w": 12,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "6-YARD BOX"
+          }
+        ],
+        "ballon": [
+          65.0,
+          95.0
+        ],
+        "focus": "sk",
+        "texte": "Why can't a single goalkeeper in Europe claim an Arsenal corner kick?",
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE INSWINGER",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 50.0,
+            "y": 15.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 60.0,
+            "y": 15.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 40.0,
+            "y": 15.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 65.0,
+            "y": 95.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "sk",
+            "a": [
+              62.0,
+              90.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              65,
+              95
+            ],
+            "a": [
+              38,
+              12
+            ],
+            "style": "passe"
+          }
+        ],
+        "ballon": [
+          62.0,
+          90.0
+        ],
+        "focus": "sk",
+        "texte": "The corner taker places the ball for an inswinger from the flank.",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE GOAL LINE PIN",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 50.0,
+            "y": 15.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 60.0,
+            "y": 15.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 40.0,
+            "y": 15.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 62.0,
+            "y": 90.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "wi",
+            "a": [
+              34.0,
+              12.8
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "wi",
+            "a": "gk2",
+            "style": "course"
+          }
+        ],
+        "ballon": [
+          62.0,
+          90.0
+        ],
+        "focus": "wi",
+        "texte": "The blocker positions himself directly on the goal line to physically impede the goalkeeper.",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "BACK POST THREATS",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 50.0,
+            "y": 15.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 60.0,
+            "y": 15.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 40.0,
+            "y": 15.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 62.0,
+            "y": 90.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "sa",
+            "a": [
+              62.0,
+              18.0
+            ]
+          },
+          {
+            "id": "ti",
+            "a": [
+              56.0,
+              18.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "sa",
+            "a": [
+              62,
+              18
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": [
+          62.0,
+          90.0
+        ],
+        "focus": "sa",
+        "texte": "Two aerial threats occupy positions on the back post to draw defenders.",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE TIMED RUN",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 50.0,
+            "y": 15.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 62.0,
+            "y": 18.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 56.0,
+            "y": 18.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 62.0,
+            "y": 90.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "ga",
+            "a": [
+              42.0,
+              12.8
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "ga",
+            "a": [
+              42,
+              10
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": [
+          50.0,
+          50.0
+        ],
+        "focus": "ga",
+        "texte": "The central defender times his run toward the six-yard box.",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE TRAPPED KEEPER",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 12.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 42.0,
+            "y": 12.8
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 62.0,
+            "y": 18.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 56.0,
+            "y": 18.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 62.0,
+            "y": 90.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 6.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "gk2",
+            "a": [
+              34.0,
+              6.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "wi",
+            "a": "gk2",
+            "style": "danger"
+          }
+        ],
+        "ballon": [
+          42.0,
+          10.0
+        ],
+        "focus": "gk2",
+        "texte": "The goalkeeper is trapped and unable to claim the cross due to the physical screen.",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "UNCONTESTED HEADER",
+        "pions": [
+          {
+            "id": "ra",
+            "equipe": "A",
+            "n": 22,
+            "nom": "David Raya",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "wi",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Ben White",
+            "x": 34.0,
+            "y": 10.8
+          },
+          {
+            "id": "ga",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Gabriel Magalhães",
+            "x": 42.0,
+            "y": 8.0
+          },
+          {
+            "id": "sa",
+            "equipe": "A",
+            "n": 2,
+            "nom": "William Saliba",
+            "x": 62.0,
+            "y": 18.0
+          },
+          {
+            "id": "ti",
+            "equipe": "A",
+            "n": 12,
+            "nom": "Jurrien Timber",
+            "x": 56.0,
+            "y": 18.0
+          },
+          {
+            "id": "ri",
+            "equipe": "A",
+            "n": 41,
+            "nom": "Declan Rice",
+            "x": 34.0,
+            "y": 45.0
+          },
+          {
+            "id": "oe",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Martin Ødegaard",
+            "x": 55.0,
+            "y": 40.0
+          },
+          {
+            "id": "sk",
+            "equipe": "A",
+            "n": 7,
+            "nom": "Bukayo Saka",
+            "x": 62.0,
+            "y": 90.0
+          },
+          {
+            "id": "ha",
+            "equipe": "A",
+            "n": 29,
+            "nom": "Kai Havertz",
+            "x": 45.0,
+            "y": 30.0
+          },
+          {
+            "id": "ma",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Gabriel Martinelli",
+            "x": 20.0,
+            "y": 50.0
+          },
+          {
+            "id": "gy",
+            "equipe": "A",
+            "n": 9,
+            "nom": "Viktor Gyökeres",
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Goalkeeper",
+            "x": 34.0,
+            "y": 6.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 5,
+            "nom": "Defender",
+            "x": 32.0,
+            "y": 12.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 6,
+            "nom": "Defender",
+            "x": 38.0,
+            "y": 12.0
+          },
+          {
+            "id": "rb",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Defender",
+            "x": 60.0,
+            "y": 12.0
+          },
+          {
+            "id": "lb",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Defender",
+            "x": 20.0,
+            "y": 12.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "ga",
+            "a": [
+              42.0,
+              6.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "ga",
+            "a": [
+              34,
+              2
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": [
+          34.0,
+          2.0
+        ],
+        "focus": "ga",
+        "texte": "The central defender meets the cross uncontested to head the ball into the net.",
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "youtube": {
+      "titre": "The Keeper Trap: Arsenal's Corner Routine",
+      "description": "Discover how Nicolas Jover and Arsenal use Ben White to trap goalkeepers and unlock set-pieces.",
+      "hashtags": [
+        "#Arsenal",
+        "#NicolasJover",
+        "#Gabriel",
+        "#Tactics"
+      ]
+    },
+    "tiktok": {
+      "description": "How Arsenal's corner routine leaves goalkeepers completely trapped on the goal line. Send this to an Arsenal fan.",
+      "hashtags": [
+        "#Arsenal",
+        "#BenWhite",
+        "#Gabriel",
+        "#PremierLeague"
+      ]
+    },
+    "instagram": {
+      "description": "The exact corner routine that makes Arsenal unstoppable from set-pieces. Send this to a teammate who takes corners.",
+      "hashtags": [
+        "#Arsenal",
+        "#NicolasJover",
+        "#Gabriel",
+        "#SetPieces"
+      ]
+    },
+    "narration": "Why can't a single goalkeeper in Europe claim an Arsenal corner kick? The corner taker places the ball for an inswinger from the flank. The blocker positions himself directly on the goal line to physically impede the goalkeeper. Two aerial threats occupy positions on the back post to draw defenders. The central defender times his run toward the six-yard box. The goalkeeper is trapped and unable to claim the cross due to the physical screen. The central defender meets the cross uncontested to head the ball into the net.",
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 11,
+      "originalite": 4,
+      "affirmations_non_sourcees": [
+        "Arsenal won the 2025-26 Premier League title",
+        "Nicolas Jover joined Arteta's coaching team as set-piece coach in July 2021",
+        "Gabriel Magalhães was the leading Premier League goalscorer amongst defenders since his debut in 2020",
+        "David Raya recorded clean sheets and was a key part of Arsenal's best defensive record",
+        "Jurrien Timber scored twice from corner situations during the 2025-26 season",
+        "Arsenal finished the season as the league's best defensive side while also scoring 18 goals from corners"
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche nécessite un contexte et le texte à l'écran répète la voix, ce qui plafonne la note initiale. Le scénario est bien rythmé mais manque de précision sur l'espace exact et l'identité des joueurs lors de certains déplacements. Les faits statistiques non sourcés doivent être retirés pour garantir la rigueur tactique. ; À CORRIGER : Arsenal won the 2025-26 Premier League title | Nicolas Jover joined Arteta's coaching team as set-piece coach in July 2021 | Gabriel Magalhães was the leading Premier League goalscorer amongst defenders since his debut in 2020 | David Raya recorded clean sheets and was a key part of Arsenal's best defensive record | Jurrien Timber scored twice from corner situations during the 2025-26 season | Arsenal finished the season as the league's best defensive side while also scoring 18 goals from corners"
+    },
+    "note": 82,
+    "sain": false
+  },
+  "refus": "82/100 au mieux, non prouvé : ['Arsenal won the 2025-26 Premier League title', \"Nicolas Jover joined Arteta's coaching team as set-piece coach in July 2021\", 'Gabriel Magalhães was the leading Premier League goalscorer amongst defenders since his debut in 2020', \"David Raya recorded clean sheets and was a key part of Arsenal's best defensive record\", 'Jurrien Timber scored twice from corner situations during the 2025-26 season', \"Arsenal finished the season as the league's best defensive side while also scoring 18 goals from corners\"]"
+}

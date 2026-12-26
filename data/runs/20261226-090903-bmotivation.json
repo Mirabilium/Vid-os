@@ -1,0 +1,239 @@
+{
+  "id": "20261226-090903-bmotivation",
+  "keyword": "BMOTIVATION",
+  "test": false,
+  "created": "2026-12-26T09:09:03+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "51921022658",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Damian Lillard Wrist Tap vs The Silent Quarter",
+    "histoire": "Comparing two guards in the clutch. One waits for the final shot to point at his wrist for the cameras, the other takes twenty thousand silent jumpers before the gym lights turn on.",
+    "premiere_phrase": "You are watching two different point guards play the final two minutes.",
+    "recherche_wikipedia": [
+      "Damian Lillard",
+      "Clutch (sports)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "2875f852a9c0"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You are watching two different point guards play the final two minutes.",
+      "Why does one guard wait for cameras while the other shoots in the dark?",
+      "Only one of these two guards practiced when the gym lights were off.",
+      "Which point guard actually wants the final shot when nobody is watching?",
+      "Can you guess which guard practiced twenty thousand times before sunrise?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Damian Lillard Wrist Tap vs The Silent Quarter",
+    "accroche": {
+      "petit": "WRIST TAP",
+      "grand": "VS SILENT WORK"
+    },
+    "plans": [
+      {
+        "texte": "You are watching two different point guards play the final two minutes.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "debout",
+            "puis": "pointe",
+            "vers": 0.27,
+            "label": "CAMERA GUARD",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.72,
+            "label": "SILENT WORK",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.72,
+            "de": 0,
+            "a": 1,
+            "texte": "2027"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "One waits for the final shot to point at his wrist.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "celebre",
+            "vers": 0.5,
+            "label": "CAMERA",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.72,
+            "de": 1,
+            "a": 1,
+            "texte": "CLUTCH"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The other takes thousands of silent jumpers before the gym lights turn on.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "DARK GYM",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.5,
+            "de": 0,
+            "a": 0,
+            "texte": "DAWN"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Nobody claps for the shots you take alone.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "EMPTY GYM",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Wrist tap or silent gym?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.27,
+            "label": "TAP",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "shoot",
+            "puis": "shoot",
+            "vers": 0.72,
+            "label": "SILENT",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.72,
+            "de": 1,
+            "a": 1,
+            "texte": "CHOOSE"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Damian Lillard Wrist Tap vs The Silent Quarter",
+      "description": "Comparing two guards in the clutch. One waits for cameras while the other works in the dark.",
+      "hashtags": [
+        "#damianlillard",
+        "#clutch",
+        "#basketball",
+        "#mindset"
+      ]
+    },
+    "tiktok": {
+      "description": "Wrist tap or silent work in the dark? Send this to your teammate who stays after practice.",
+      "hashtags": [
+        "#damianlillard",
+        "#clutch",
+        "#basketball",
+        "#ballislife"
+      ]
+    },
+    "instagram": {
+      "description": "Comparing two guards in the clutch. One points at his wrist, the other shoots in silence. Send this to the hardest worker on your team.",
+      "hashtags": [
+        "#damianlillard",
+        "#clutch",
+        "#basketball",
+        "#workethic"
+      ]
+    },
+    "narration": "You are watching two different point guards play the final two minutes. One waits for the final shot to point at his wrist. The other takes thousands of silent jumpers before the gym lights turn on. Nobody claps for the shots you take alone. Wrist tap or silent gym?",
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche car le texte à l'écran répète trop directement la voix off sans apporter de valeur visuelle immédiate au premier plan. Le scénario est bien structuré avec une opposition claire entre le joueur spectaculaire et le travailleur silencieux, mais la montée en puissance manque de punch dans les plans intermédiaires. La chute est correcte."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

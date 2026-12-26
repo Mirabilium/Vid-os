@@ -1,0 +1,224 @@
+{
+  "accroches_testees": [
+    "You are watching two different fullbacks receive the ball under pressure.",
+    "One fullback kills the attack while the other builds it.",
+    "Why do elite fullbacks choose opposite passes under pressure?",
+    "Fifty yards of space or a safe sideways pass?",
+    "You are holding your team back with one safe pass."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Trent Alexander-Arnold vs Safe Fullback",
+  "accroche": {
+    "petit": "SAME PRESSURE",
+    "grand": "DIFFERENT FATE"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different fullbacks receive the ball under pressure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.27,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "One drills a fifty-yard switch into open space.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "frappe",
+          "vers": 0.4,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.27,
+          "vers": [
+            0.8,
+            0.3
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other plays it safe to the center-back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "vers": 0.4,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.72,
+          "vers": [
+            0.6,
+            0.6
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "One builds a wall that climbs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "vers": 0.27,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ]
+    },
+    {
+      "texte": "The other goes completely gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        }
+      ]
+    },
+    {
+      "texte": "Which fullback are you on Saturday?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "bras_leves",
+          "vers": 0.27,
+          "label": "THE DAREDEVIL",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "agenouille",
+          "vers": 0.72,
+          "label": "THE SAFE BET",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "Trent Alexander-Arnold vs Safe Sideways Pass",
+    "description": "Two fullbacks facing the same build-up situation under intense pressure. Which player mindset defines your game?",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballTactics",
+      "#Fullback",
+      "#SoccerAnalysis"
+    ]
+  },
+  "tiktok": {
+    "description": "Two fullbacks, two completely different outcomes under pressure. Send this to your fullback who only plays safe passes.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballTactics",
+      "#Fullback",
+      "#SoccerDrills"
+    ]
+  },
+  "instagram": {
+    "description": "Build the attack or kill the momentum. Tag your teammate who always plays the safe sideways pass.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballTactics",
+      "#Fullback",
+      "#SoccerIQ"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "accroches_testees": [
+    "Most defenders panic, but he just watches.",
+    "Why does this penalty taker look terrified?",
+    "He wins the duel before the ball moves.",
+    "Could one stare stop a perfect free kick?",
+    "The secret wall tactic nobody talks about."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clint Eastwood Defensive Stare",
+  "accroche": {
+    "petit": "Mental battle",
+    "grand": "Won instantly"
+  },
+  "plans": [
+    {
+      "texte": "This penalty taker has already lost.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He stands motionless in the wall.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Locking eyes with the striker.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "The opponent feels the pressure.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "rival",
+          "x": 0.8,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Panic ruins his focus.",
+      "type": "pixel",
+      "decor": "stade",
+      "ballon": {
+        "de": [
+          0.8,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "He blasts it over.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "This penalty taker has already lost.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Clint Eastwood Defensive Wall Strategy",
+    "description": "How a simple stare wins the mental battle. Send this to the teammate who never flinches.",
+    "hashtags": [
+      "#football",
+      "#tactics",
+      "#defense"
+    ]
+  },
+  "tiktok": {
+    "description": "The art of the stare down. Send to a teammate who needs to toughen up.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate defensive wall hack. Tag the teammate who freezes under pressure.",
+    "hashtags": [
+      "#football",
+      "#defensive",
+      "#sports"
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "accroches_testees": [
+    "Two guards start the same opening quarter with opposite goals.",
+    "One guard hunts isolation highlights while the other builds brick walls.",
+    "Why does the flashy guard fade while the screener finishes games?",
+    "Can five off-shore screens beat a step-back social media clip?",
+    "You are watching two different guards play the exact same quarter."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shot Clock Hero vs The Builder",
+  "accroche": {
+    "petit": "TWO GUARDS",
+    "grand": "ONE QUARTER"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different guards play the exact same opening quarter.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts step-back isolation highlights for the algorithm.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.5,
+          "gris": false
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "The other sets five bruising screens nobody will ever clip.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "By the fourth quarter, the builder stands tall while the star goes quiet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "Which guard are you trusting when the game gets tight?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "vers": 0.72,
+          "label": "SCREEN BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Shot Clock Hero vs The Builder",
+    "description": "Comparing the social media isolation guard to the relentless off-ball screener.",
+    "hashtags": [
+      "#basketball",
+      "#tactics",
+      "#nba",
+      "#guard"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to the teammate who refuses to set screens. #basketball #guard #hoops",
+    "#hashtags": [
+      "#basketball",
+      "#guard",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "Two guards, two completely different mindsets in the first quarter. Send this to your point guard. #basketball #tactics #nba #hoops",
+    "hashtags": [
+      "#basketball",
+      "#tactics",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

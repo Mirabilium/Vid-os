@@ -1,0 +1,164 @@
+{
+  "accroches_testees": [
+    "You are watching two fullbacks receive the exact same pass.",
+    "One fullback launches the attack while the other kills it.",
+    "Why does your fullback always take the safe sideways pass?",
+    "Trent Alexander-Arnold sees space where others see pressure.",
+    "You pass backward under pressure, but elite fullbacks don't."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Trent Alexander-Arnold vs Safe Pass Fullback",
+  "accroche": {
+    "petit": "SAME PRESSURE",
+    "grand": "TWO FUTURES"
+  },
+  "plans": [
+    {
+      "texte": "You are watching two fullbacks receive the exact same pressure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "SAFE PASS",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "frappe",
+          "vers": 0.72,
+          "label": "TRENT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.5,
+          "a": 0.5,
+          "texte": "PRESS"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One drills a fifty yard switch into open space.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "TRENT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.72,
+          "vers": [
+            0.9,
+            0.3
+          ],
+          "de": 0,
+          "a": 1,
+          "texte": "SWITCH"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other plays it safe and immediately kills the momentum.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "SAFE PASS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": true,
+          "texte": "DEAD"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which one starts your team's attack?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "SAFE",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "TRENT",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Trent Alexander-Arnold vs Safe Pass Fullback",
+    "description": "Two fullbacks facing identical build-up pressure make completely different choices. Send this to your fullback.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#Liverpool",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "One breaks the press, the other kills the attack. Send this to the teammate who only passes sideways.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballTactics",
+      "#Soccer",
+      "#Playmaker"
+    ]
+  },
+  "instagram": {
+    "description": "The diagonal switch vs the safe sideways pass. Send this to your team's right back.",
+    "hashtags": [
+      "#TrentAlexanderArnold",
+      "#FootballAnalysis",
+      "#PremierLeague",
+      "#Tactics"
+    ]
+  }
+}

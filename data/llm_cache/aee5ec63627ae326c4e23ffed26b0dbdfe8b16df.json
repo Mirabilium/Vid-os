@@ -1,0 +1,221 @@
+{
+  "accroches_testees": [
+    "This is the exact second a penalty taker realizes he has already lost the mental battle.",
+    "How does a defender stop a penalty without touching the ball?",
+    "You are watching the most terrifying stare in football history.",
+    "He never moved an inch during the direct free kick.",
+    "The striker looked at the wall and saw a statue."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clint Eastwood Stare in the Defensive Wall",
+  "accroche": {
+    "petit": "Mental battle",
+    "grand": "Zero movement"
+  },
+  "plans": [
+    {
+      "texte": "This is the exact second a penalty taker realizes he has already lost the mental battle.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He stands motionless in the defensive wall.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Locking eyes with the opponent.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Until the shooter loses his nerve completely.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "And sails the shot way over the bar.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your friend who always panics in the wall.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clint Eastwood Stare in the Defensive Wall",
+    "description": "How to win a psychological duel before the free kick even happens. Watch the exact second the striker loses.",
+    "hashtags": [
+      "#football",
+      "#freepk",
+      "#defender"
+    ]
+  },
+  "tiktok": {
+    "description": "When the wall stares back and wins the game without touching the ball. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#wall"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate mental lockdown in the defensive wall. Send this to the most intense defender you know.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#defense"
+    ]
+  }
+}

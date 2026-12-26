@@ -1,0 +1,207 @@
+{
+  "accroches_testees": [
+    "What if two basketballs were in play at once?",
+    "Can you defend two balls simultaneously?",
+    "Every NBA team needs two basketballs.",
+    "What happens when you add a second basketball?",
+    "Two basketballs change every fast break forever."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "What If Every Team Played With Two Basketballs?",
+  "accroche": {
+    "petit": "Two balls",
+    "grand": "Total chaos"
+  },
+  "plans": [
+    {
+      "texte": "What if two separate basketballs were in play at the exact same second?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Fast breaks would instantly double in frequency.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Defensive communication would completely collapse.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.2,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Referees would need extra eyes just to keep score.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#000000",
+          "short": "#000000",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Would you pass or shoot both?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "What If Every Team Played With Two Basketballs?",
+    "description": "What happens when you add a second basketball to the NBA? Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#whatif"
+    ]
+  },
+  "tiktok": {
+    "description": "What if two separate basketballs were in play at once? Tag your point guard.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#sports"
+    ]
+  },
+  "instagram": {
+    "description": "Dual balls on the hardwood change everything. Send this to your teammate who needs two balls to score.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

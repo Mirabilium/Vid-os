@@ -1,0 +1,209 @@
+{
+  "accroches_testees": [
+    "You are watching two different guards play the exact same opening quarter.",
+    "Why does one guard hunt highlights while the other builds a wall?",
+    "Two guards step on the court, but only one is playing basketball.",
+    "One guard wants social media clips, the other wants a win.",
+    "Are you the isolation hero or the brick wall screener?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Shot Clock Hero vs The First-Quarter Builder",
+  "accroche": {
+    "petit": "Two guards.",
+    "grand": "SAME QUARTER."
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different guards play the exact same opening quarter.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "ISO HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts for step back highlights for social media clout.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "shoot",
+          "puis": "doute",
+          "vers": 0.35,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "CLIP"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other sets five bruising screens that nobody clips.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.65,
+          "label": "SCREEN SETTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.77,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the catch when the defense adjusts.",
+      "type": "texte",
+      "lignes": [
+        "DEFENSE ADJUSTS.",
+        "WHO WINS?"
+      ]
+    },
+    {
+      "texte": "One guy fades into the background.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "COLD",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other owns the entire floor.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "WINNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which guard are you running with?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Shot Clock Hero vs First-Quarter Builder",
+    "description": "Two guards start the game with completely opposite mindsets. Which one is your teammate?",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#hoops",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag your favorite shot clock hero or brick wall screener.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hooper",
+      "#pointguard"
+    ]
+  },
+  "instagram": {
+    "description": "Spot the difference between the highlight hunter and the brick wall builder. Send this to your favorite point guard.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#gameday"
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "accroches_testees": [
+    "What if the corner three was suddenly worth four points?",
+    "Why are NBA teams completely abandoning the paint?",
+    "What happens when the corner three becomes a four-pointer?",
+    "Can a corner shot completely break NBA tactics?",
+    "Why is every player rushing to the exact same spot?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Four Point Corner Trap",
+  "accroche": {
+    "petit": "CORNER THREE",
+    "grand": "NOW WORTH FOUR"
+  },
+  "plans": [
+    {
+      "texte": "What if the corner three was suddenly worth four points?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player1",
+          "x": 0.85,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.85,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Teams would completely abandon the paint to crowd the wings.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player2",
+          "x": 0.9,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "player3",
+          "x": 0.88,
+          "prof": 0.25,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Ten players fighting for one single square inch.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player4",
+          "x": 0.92,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Good luck scoring when nobody guards the rim.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player5",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "roux",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your friend who only shoots threes.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "player6",
+          "x": 0.85,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "What if the corner three was worth four points?",
+    "description": "NBA tactics would change forever if the corner three was worth four points. Send this to your favorite shooter.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#tactics",
+      "#sports"
+    ]
+  },
+  "tiktok": {
+    "description": "What if the corner three was worth four points? Tag a shooter who would never leave this spot.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#sports",
+      "#simulation"
+    ]
+  },
+  "instagram": {
+    "description": "What if the corner three was worth four points? Send this to your teammate who refuses to shoot layups.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#ballislife",
+      "#basketballtactics"
+    ]
+  }
+}

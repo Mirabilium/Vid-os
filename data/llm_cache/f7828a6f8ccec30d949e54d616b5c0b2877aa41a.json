@@ -1,0 +1,188 @@
+{
+  "accroches_testees": [
+    "You are watching two different point guards play the final two minutes.",
+    "One player waits for the cameras before pointing at his wrist.",
+    "Do you want the spotlight or do you want the work?",
+    "Twenty thousand silent jumpers happen before the gym lights turn on.",
+    "Nobody claps for the shots you take alone."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Damian Lillard Wrist Tap vs The Silent Quarter",
+  "accroche": {
+    "petit": "Two point guards.",
+    "grand": "ONE FINAL SHOT."
+  },
+  "plans": [
+    {
+      "texte": "You are watching two different point guards play the final two minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.27,
+          "label": "THE SHOWMAN",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "THE WORKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One waits for the final shot to point at his wrist for the cameras.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "WRIST TAP",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The other takes thousands of silent jumpers before the gym lights even turn on.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "SILENT WORK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "texte",
+      "lignes": [
+        "NOBODY CLAPS",
+        "FOR THE SHOTS ALONE."
+      ]
+    },
+    {
+      "texte": "Wrist tap or empty gym?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "SHOW",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.72,
+          "label": "WORK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You are watching two different point guards play the final two minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CHOOSE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Damian Lillard vs The Silent Worker",
+    "description": "Comparing clutch moments to empty gym workouts. Which guard are you?",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#clutch",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Wrist tap or empty gym? Send this to your teammate who only shoots when people are watching.",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#mindset",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "Wrist tap or empty gym? Send this to your teammate who lives for the spotlight.",
+    "hashtags": [
+      "#damianlillard",
+      "#basketball",
+      "#clutch",
+      "#training"
+    ]
+  }
+}
