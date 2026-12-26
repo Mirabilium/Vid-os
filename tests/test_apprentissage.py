@@ -119,3 +119,21 @@ def test_reponses(tmp_path, monkeypatch):
     assert r.propre("clears who, his trophy cabinet?", ["clears who, his own trophy cabinet?"]) is None
     assert r.propre("honestly — yamal does it better", []) == "honestly, yamal does it better"
     assert "coupées" in r.commande("OFF") and not r.besoin() and "coupées" in r.repondre()
+
+
+def test_triple(monkeypatch):
+    from usine import foot
+    P = lambda *t, **k: foot.normalize({"triple": True, "plans": [{"texte": x, "type": "scene"} for x in t], **k}, "neon")  # noqa: E731
+    bon = ["You're marking Messi.", "One move is forbidden.", "Watch who tries it.", "He drops deep.", "You follow him.", "Goal behind you."]
+    d = P(*bon, promesse="who tries it")
+    assert d["triple"] and foot.defaut_triple(d, "neon") is None
+    assert not P("This one is far too long for a hook", *bon[1:])["triple"] and not P(*bon[:5])["triple"]
+    assert "TRIPLE ACCROCHE ABSENTE" in foot.defaut_triple(P(*bon[:5]), "neon")
+    S = [{"titre": f"Sujet {i}"} for i in range(600)]
+    n = [foot.veut_triple("REMISE", c) for c in S]
+    assert 100 < sum(n) < 210 and not any(foot.veut_triple("REMISE", c) and foot.veut_compteur("REMISE", c) for c in S)
+    vu = []
+    monkeypatch.setattr(foot, "ask", lambda p, **k: vu.append(p) or {"accroche": 18, "scenario": 18, "originalite": 4, "critique": "", "promesse_tenue": False})
+    monkeypatch.setattr(foot.scriptlint, "lint", lambda *a, **k: {"graves": []})
+    e = foot.judge("REMISE", d, {}, None)
+    assert e["scenario"] == 12 and "PROMESSE NON TENUE" in e["critique"] and "who tries it" in vu[0]

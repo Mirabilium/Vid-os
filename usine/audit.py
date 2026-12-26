@@ -55,7 +55,7 @@ def rapport() -> str:
         out += [f"  🔽 ×{x['multiple']} {x['titre'] or x['sujet']} ({x['vues']} vues)" for x in xs[-2:] if x["multiple"] <= .7]
         env = max(xs, key=lambda x: x["envois"])
         out.append(f"  📤 Plus partagée : {env['titre'] or env['sujet']} ({env['envois']} envois pour 1 000 vues)" if env["envois"] else "  📤 Aucun partage pour l'instant : c'est le point à travailler.")
-        for cle, lab in (("theme", "formats"), ("type_accroche", "accroches"), ("compteur", "compteur")):
+        for cle, lab in (("theme", "formats"), ("type_accroche", "accroches"), ("triple", "ouverture"), ("compteur", "compteur")):
             g = defaultdict(list)
             for x in xs:
                 if x.get(cle):

@@ -442,6 +442,39 @@ def veut_compteur(keyword: str, concept: dict) -> bool:
     return base(keyword) in AVEC_COMPTEUR and zlib.crc32(str(concept.get("titre", "")).encode()) % 4 == 0
 
 
+# ------------------------------------------------------------------ triple accroche : une vidéo sur trois (jamais avec le compteur)
+def triple_max(look: str) -> int:
+    """Mots par accroche : les trois tiennent en 5 s environ (le débit du néon est plus lent)."""
+    return 5 if look == "neon" else 7
+
+
+def veut_triple(keyword: str, concept: dict) -> bool:
+    """Tirage fixe par sujet, comme le compteur : comparé avec et sans dans le bilan."""
+    return not veut_compteur(keyword, concept) and zlib.crc32(("triple " + str(concept.get("titre", ""))).encode()) % 3 == 0
+
+
+def consigne_triple(look: str) -> str:
+    n = triple_max(look)
+    return f"""TRIPLE ACCROCHE (obligatoire pour CETTE vidéo) : les 3 PREMIERS plans sont 3 accroches, une phrase chacune, {n} mots MAXIMUM par phrase.
+1. ARRÊT : le spectateur se reconnaît ou reconnaît le joueur, en pleine action (« You're marking Messi. »).
+2. QUESTION : une phrase qui fait naître LA question sans y répondre (« One move is forbidden. »).
+3. RAISON DE RESTER : ce qu'il verra s'il reste (« Watch who tries it. »). C'est une PROMESSE : les 2 derniers plans doivent la montrer vraiment, sinon n'en fais pas.
+Les 3 s'enchaînent comme une seule idée, chacune avec sa propre image. Les exemples montrent la forme : n'en reprends ni les mots ni les faits.
+Après, on entre directement dans l'histoire, sans répéter. À la racine du JSON : "triple":true, "promesse":"ce que promet la 3e accroche"."""
+
+
+def triple_valide(d: dict, look: str) -> bool:
+    p = d.get("plans") or []
+    return bool(d.get("triple")) and len(p) >= 6 and all(0 < len(x["texte"].split()) <= triple_max(look) for x in p[:3])
+
+
+def defaut_triple(script: dict, look: str) -> str | None:
+    if script.get("triple"):
+        return None
+    m = [len(p["texte"].split()) for p in script["plans"][:3]]
+    return f"TRIPLE ACCROCHE ABSENTE : les 3 premiers plans doivent faire {triple_max(look)} mots maximum chacun (ici {m}), 6 plans au moins, et \"triple\":true à la racine."
+
+
 def compteur_valide(d: dict) -> int:
     """Nombre de cas si le compteur est cohérent (1, 2, 3… dans l'ordre, tous présents), sinon 0 : jamais un compteur faux à l'écran."""
     try:
@@ -483,6 +516,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {writer.recipe_guide()}
 {schema(keyword)}
 {COMPTEUR if veut_compteur(keyword, concept) else ""}
+{consigne_triple(look) if veut_triple(keyword, concept) else ""}
 {fix}
 Écris la vidéo complète : 6 à 11 plans, chacun avec "texte" (la phrase dite par la voix pendant ce plan).
 LÉGENDES : 1re ligne = les mots que les gens tapent dans la recherche (joueur, équipe, idée), en phrase naturelle. Puis une question.
@@ -514,7 +548,7 @@ def normalize(d: dict, look: str) -> dict:
     a = d.get("accroche") if isinstance(d.get("accroche"), dict) else {}
     d["accroche"] = {"petit": str(a.get("petit", ""))[:40], "grand": str(a.get("grand", ""))[:40]}
     d["narration"] = " ".join(p["texte"] for p in plans)
-    d["compteur"] = compteur_valide(d)
+    d["compteur"], d["triple"] = compteur_valide(d), triple_valide(d, look)
     if not d["compteur"]:
         for p in plans:
             p.pop("etape", None)
@@ -605,6 +639,7 @@ Plans (ce qu'on voit) : {json.dumps([{k: v for k, v in p.items() if k != 'texte'
 - scenario (0-20) : clair, ça monte, relances, zéro remplissage, chute réussie, chaque plan montre ce qui est dit.
 - originalite (0-5).
 {regle}
+{("- promesse_tenue (bool) : la 3e phrase promet « " + str(script.get("promesse") or script["plans"][2]["texte"])[:160] + " ». Les 2 derniers plans le montrent-ils vraiment ? Sinon false.") if script.get("triple") else ""}
 - atteinte_personne_reelle (bool) : true si une vraie personne est diffamée, humiliée sur sa vie réelle, associée à
   un crime/drogue/dopage/paris/sexe/politique/guerre réelle, ou si on lui prête une fausse citation crédible.
   Une parodie absurde évidente (prime Ronaldo contre Méduse) n'est PAS une atteinte.
@@ -614,6 +649,9 @@ JSON : {{"accroche":0,"scenario":0,"originalite":0,"affirmations_non_sourcees":[
     bad = e.get("affirmations_non_sourcees") or []
     if bad:
         e["critique"] = (e.get("critique", "") + " ; À CORRIGER : " + " | ".join(map(str, bad)))[:2500]
+    if script.get("triple") and e.get("promesse_tenue") is False:       # une promesse trahie fait fuir : la vidéo ne passe pas ainsi
+        e["scenario"] = max(0, int(e.get("scenario", 0) or 0) - 6)
+        e["critique"] = (e.get("critique", "") + " ; PROMESSE NON TENUE : la fin doit montrer ce qu'annonce la 3e accroche, ou change la 3e accroche.")[:2500]
     if e.get("atteinte_personne_reelle"):
         e["contenu_interdit"] = True
         e["critique"] = e.get("critique", "") + " ; atteinte à une vraie personne : garde la parodie absurde, retire le reste."
@@ -917,6 +955,8 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                 critique = "\n".join(x for x in (critique, long) if x)
                 continue
             molle = accroche.consigne(script["plans"][0].get("texte", ""), premieres_phrases()) if reprises < 2 else None
+            if not molle and reprises < 2 and veut_triple(keyword, concept):
+                molle = defaut_triple(script, LOOKS[keyword])
             if molle and r < tours - 1:                    # accroche faible ou déjà vue : réécrite avant de payer le juge, 2 fois au plus
                 reprises += 1
                 critique = "\n".join(x for x in (critique, molle) if x)
