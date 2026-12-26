@@ -199,9 +199,9 @@ publication:
   tiktok_demarrage:
     actif: true                 # false = 5 par jour tout de suite
     kit_appli: false            # true = la 1re vidéo retenue du jour arrive sur Telegram, à poster à la main dans l'appli
-    par_jour: 1                 # envois automatiques par jour pendant le démarrage
+    par_jour: 2                 # envois automatiques par jour pendant le démarrage (2 depuis le 26/12 : TikTok montre enfin les vidéos)
     vues_ok: 200                # dès qu'une vidéo TikTok atteint ce nombre de vues : fin du démarrage
-    fin: "2027-01-05"           # au plus tard ce jour-là, retour à 5 par jour quoi qu'il arrive
+    fin: "2027-01-31"           # au plus tard ce jour-là, retour à 5 par jour quoi qu'il arrive
   heure_long: "18:00"           # vidéo longue programmée au prochain 18h (heure de Paris) ; "" = tout de suite
   # Compte absent (clé ou compte non connecté) : la vidéo validée part en « kit » sur Telegram (vidéo + texte),
   # et la commande PUBLIER la postera plus tard, une fois le compte connecté.

@@ -46,3 +46,19 @@ def test_etude(tmp_path, monkeypatch):
                 for i in p["id"].split(",")]
     monkeypatch.setattr(niche, "_get", faux)
     assert niche.etudier() == 1 and "×80" in niche.pour_redacteur() and niche.etudier() == 0 and "T3" in niche.resume()
+
+
+def test_vues_zernio():
+    from usine.stats import lire_zernio
+    a = {"views": 84, "likes": 3, "comments": 1, "shares": 2, "saves": 0}
+    assert lire_zernio({"postId": "x", "syncStatus": "synced", "analytics": a})["vues"] == 84
+    assert lire_zernio({"posts": [{"analytics": a}]})["partages"] == 2
+    assert lire_zernio({"postId": "x", "syncStatus": "pending", "analytics": {"views": 0}}) is None
+    assert lire_zernio({"error": "x"}) is None
+
+
+def test_tiktok_sans_lien():
+    from usine.publish import sans_lien
+    x = sans_lien("Messi walks away.\n\n▶️ Watch the full video on YouTube (@mirabilium-k4t): https://www.youtube.com/watch?v=abc\nSources: https://en.wikipedia.org/x https://a.b\nLike and follow.\n\n#Messi")
+    assert "http" not in x and "@mirabilium-k4t)" in x and "Sources" not in x and x.endswith("#Messi")
+    assert sans_lien("Which side? \nTag them.") == "Which side?\nTag them."

@@ -66,24 +66,36 @@ def instagram_stats(media_id=None):
             "temps_moyen_ms": out.get("ig_reels_avg_watch_time")}
 
 
+def lire_zernio(d: dict) -> dict | None:
+    """Réponse de /v1/analytics. Avec postId, Zernio rend UN post : chiffres dans `analytics` à la racine, pas dans `posts`
+    (lu au mauvais endroit jusqu'au 26/12/2026 : aucune vue YouTube ni TikTok n'était relevée)."""
+    p = d if isinstance(d.get("analytics"), dict) else (d.get("posts") or [{}])[0]
+    a = p.get("analytics") or {}
+    if not a or p.get("syncStatus") in ("pending", "unavailable"):
+        return None                                        # pas encore synchronisé : ne jamais noter un faux zéro
+    n = lambda *k: next((int(a[x]) for x in k if a.get(x)), 0)     # noqa: E731
+    out = {"vues": n("views", "totalViews", "impressions"), "likes": n("likes", "totalLikes"), "commentaires": n("comments", "totalComments"),
+           "partages": n("shares"), "enregistrements": n("saves")}
+    if a.get("completionRate"):
+        out["completion"] = a["completionRate"]
+    return out
+
+
 def zernio_stats(post_id):
-    """GET /v1/analytics?postId=… (id Zernio du post). Sync Zernio ~ toutes les 90 min ; 202 = pas encore prêt."""
+    """GET /v1/analytics?postId=… (id Zernio du post). Inclus dans l'offre gratuite. 202 = pas encore prêt."""
     k = secret("ZERNIO_API_KEY")
     if not k or not post_id:
         return None
     try:
         r = requests.get("https://zernio.com/api/v1/analytics", headers={"Authorization": f"Bearer {k}"},
                          params={"postId": post_id}, timeout=20)
-    except requests.RequestException:
+        if r.status_code != 200:
+            log.warning("vues Zernio %s : %s", r.status_code, r.text[:120])       # un refus se voit dans le journal
+            return None
+        return lire_zernio(r.json())
+    except (requests.RequestException, ValueError) as e:
+        log.warning("vues Zernio : %s", e.__class__.__name__)
         return None
-    if r.status_code != 200:
-        return None
-    posts = r.json().get("posts") or []
-    a = (posts[0] if posts else {}).get("analytics") or {}
-    if not a:
-        return None
-    return {"vues": a.get("views", 0), "likes": a.get("likes", 0), "commentaires": a.get("comments", 0),
-            "partages": a.get("shares", 0), "enregistrements": a.get("saves", 0)}
 
 
 def refresh():

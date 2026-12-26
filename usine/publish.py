@@ -11,6 +11,7 @@ Règles :
 from __future__ import annotations
 
 import datetime as dt
+import re
 import time
 import uuid
 from pathlib import Path
@@ -115,11 +116,23 @@ def _caption(meta: dict) -> str:
     return f"{meta.get('description', '')}\n\n{tags}".strip()
 
 
+def sans_lien(t: str) -> str:
+    """TikTok : aucune adresse web dans la légende (non cliquable, et nos 3 vidéos avec lien y ont fait 0 vue, contre ~80 sans lien, au 26/12/2026)."""
+    out = []
+    for x in t.split("\n"):
+        y = re.sub(r"\s*:?\s*https?://\S+", "", x).rstrip()
+        if y != x.rstrip() and re.fullmatch(r"\W*(sources?|liens?|links?)?\W*", y, re.I):
+            continue                                       # ligne qui ne servait qu'au lien
+        out.append(y)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
+
 def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     """Crée le post. Renvoie {"url"} si publié, {"post_id", "statut"} s'il est programmé ou encore en traitement."""
     entry: dict = {"platform": platform, "accountId": account_id(platform)}
     media: dict = {"type": "video", "url": video_url}
-    body: dict = {"content": _caption(meta)[:5000], "mediaItems": [media], "platforms": [entry]}
+    texte = sans_lien(_caption(meta)) if platform == "tiktok" else _caption(meta)
+    body: dict = {"content": texte[:5000], "mediaItems": [media], "platforms": [entry]}
     if meta.get("programmer"):
         body["scheduledFor"] = meta["programmer"]
         body["timezone"] = P.get("fuseau", "Europe/Paris")
