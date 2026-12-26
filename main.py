@@ -23,7 +23,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
         "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
         "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
-        "PUBLIER [id] [FORCE], ETUDE, POSTS")
+        "PUBLIER [id] [FORCE], ETUDE, AUDIT, POSTS")
 
 
 def cmd_status() -> str:
@@ -45,6 +45,9 @@ def cmd_stats() -> str:
         lessons_update()
     except Exception as e:
         print(f"leçons : {e}")
+    from usine import audit, niche
+    niche.etudier()
+    notify.send("\n\n".join(x for x in (audit.rapport(), niche.resume()) if x))      # message à part : Telegram coupe à 4 000 signes
     from usine.bilan import rapport
     return (rapport() + "\n\n" + f"Stats mises à jour ({n} vidéos).\n" + stats.report()
             + (f"\n\n{etude}" if etude else ""))
@@ -194,6 +197,8 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         return cmd_stats()
     if c == "STATSQUIET":                                  # chaque matin : stats + étude des gagnantes
         stats.refresh()
+        from usine import niche
+        niche.etudier()                                    # ce qui explose chez les autres chaînes foot (tous les 3 jours, si la clé YouTube existe)
         etude = stats.study_winners()
         if etude:
             notify.send(etude)
@@ -207,6 +212,9 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         except Exception as e:
             print(f"leçons : {e}")
         return None
+    if c == "AUDIT":                                       # bilan de mes posts, comparés à la médiane du compte
+        from usine import audit, niche
+        return "\n\n".join(x for x in (audit.rapport(), niche.resume()) if x)
     if c in ("ETUDE", "GAGNANTES"):                        # forcer l'étude des gagnantes maintenant
         if from_poller:
             ok = dispatch_github("ETUDE", False, raw=True)

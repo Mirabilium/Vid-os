@@ -29,8 +29,8 @@ from pathlib import Path
 
 import numpy as np
 
-from . import croissance, demarrage, lang, notify, scriptlint, soin, sources, studio, terrain, writer
-from .core import CFG, THEMES, Run, Stopped, fingerprint, log, recent_titles, used_topics
+from . import accroche, croissance, demarrage, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
+from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
 
@@ -263,6 +263,13 @@ def limite_mots(look: str) -> int:
     return soin.mots_max(look, MOTS_MAX[look])                # se règle seul sur le débit de voix mesuré
 
 
+def premieres_phrases(n: int = 25) -> list[str]:
+    """Premières phrases des dernières vidéos en ligne (pour ne pas rejouer la même accroche)."""
+    out = [str(((r.get("script") or {}).get("plans") or [{}])[0].get("texte") or "") for r in all_runs()
+           if any(v.get("post_url") for v in (r.get("videos") or {}).values())]
+    return [x for x in out if x][-n:]
+
+
 def trop_long(keyword: str, script: dict) -> str | None:
     n, maxi = sum(len(str(p.get("texte") or "").split()) for p in script["plans"]), limite_mots(LOOKS[keyword])
     if n <= maxi:
@@ -392,6 +399,7 @@ et reconnaissable. Format du jour : {keyword}.
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
 {signaux(sp) if not sujet else ""}
+{niche.pour_redacteur() if not sujet and sp != "basket" else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 {"Idées refusées ces derniers jours (interdit de les reprendre, et change de joueur ET d'équipe) : " + json.dumps(rates, ensure_ascii=False) if rates else ""}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
@@ -866,7 +874,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             else:
                 raise LLMError("Aucun concept n'a passé la vérification.")
         concept, facts = run.d["concept"], run.d.get("facts") or {}
-        critique, script, ed = None, None, {}
+        critique, script, ed, reprises = None, None, {}, 0
         tours = int(FC.get("tours", 4))
         pret = run.d.get("pret")                           # script déjà écrit et jugé à 9 h : aucun appel à l'IA ici
         if pret:
@@ -880,6 +888,11 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             long = trop_long(keyword, script)
             if long and r < tours - 1:
                 critique = "\n".join(x for x in (critique, long) if x)
+                continue
+            molle = accroche.consigne(script["plans"][0].get("texte", ""), premieres_phrases()) if reprises < 2 else None
+            if molle and r < tours - 1:                    # accroche faible ou déjà vue : réécrite avant de payer le juge, 2 fois au plus
+                reprises += 1
+                critique = "\n".join(x for x in (critique, molle) if x)
                 continue
             soucis = terrain.controle(script, sport(keyword)) if LOOKS[keyword] == "tableau" else []
             if base(keyword) in SOURCES_REQUISES and facts.get("faits_verifies"):       # chiffres absents des faits : repérés sans IA

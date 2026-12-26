@@ -1,0 +1,48 @@
+"""Hors ligne : bilan, étude de la niche (fausse API), filtre d'accroches."""
+import datetime as dt
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from usine import accroche, niche  # noqa: E402
+
+
+def test_accroche():
+    assert accroche.defauts("In this video we look at football")
+    assert accroche.defauts("Football is a beautiful game played everywhere")
+    assert accroche.defauts("You are leading the Champions League final in injury time, and you take off your best target man.")
+    assert accroche.defauts("Nobody ever claps for the shots you take when the gym lights are off.", ["Nobody claps for the shots you take alone."])
+    for ok in ("Five England players, one ball, and a genius.", "Bale was pushed off the grass and still scored.", "This is Messi. Watch where he goes.",
+               "He never missed a single shot in his entire career.", "You missed the easiest shot of your life and the stadium went completely dead."):
+        assert not accroche.defauts(ok, ["Every keeper dives to guess. Leo never moved."]), ok
+
+
+def test_classement():
+    now = dt.datetime(2026, 12, 26, tzinfo=dt.timezone.utc)
+    v = lambda c, vues, j=10, d=30: {"titre": f"{c}{vues}", "chaine": c, "date": (now - dt.timedelta(days=j)).isoformat(), "vues": vues, "duree": d}  # noqa: E731
+    L = [v("petite", 2000) for _ in range(9)] + [v("petite", 50000)] + [v("grosse", 900000) for _ in range(9)] + [v("grosse", 1000000)] + [v("neuve", 99999, j=0)] * 9
+    top = niche.classer(L, now)
+    assert [x["titre"] for x in top] == ["petite50000"] and top[0]["multiple"] == 25.0
+    assert niche.duree("PT1H2M3S") == 3723 and niche.duree("PT58S") == 58 and niche.duree("P0D") == 0
+
+
+def test_etude(tmp_path, monkeypatch):
+    monkeypatch.setattr(niche, "FILE", tmp_path / "n.json")
+    monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
+    monkeypatch.setattr(niche, "secret", lambda k: None)
+    assert niche.etudier() == 0 and niche.pour_redacteur() == ""
+    monkeypatch.setattr(niche, "secret", lambda k: "CLE")
+    d = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=5)).strftime("%Y-%m-%dT00:00:00Z")
+
+    def faux(route, **p):
+        if route == "search":
+            return [{"snippet": {"channelId": "c1"}}]
+        if route == "channels":
+            return [{"contentDetails": {"relatedPlaylists": {"uploads": "u1"}}}]
+        if route == "playlistItems":
+            return [{"contentDetails": {"videoId": str(i)}} for i in range(12)]
+        return [{"snippet": {"title": f"T{i}", "channelTitle": "C", "publishedAt": d}, "statistics": {"viewCount": 80000 if i == "3" else 1000}, "contentDetails": {"duration": "PT30S"}}
+                for i in p["id"].split(",")]
+    monkeypatch.setattr(niche, "_get", faux)
+    assert niche.etudier() == 1 and "×80" in niche.pour_redacteur() and niche.etudier() == 0 and "T3" in niche.resume()
