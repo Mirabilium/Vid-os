@@ -1,0 +1,170 @@
+{
+  "accroches_testees": [
+    "What if Shaq shot eighty-five percent?",
+    "Shaq with Curry's touch breaks basketball.",
+    "Eighty-five percent Shaq averages fifty points.",
+    "Fouling Shaq was your only escape.",
+    "You can't hack an eighty-five shooter."
+  ],
+  "type_accroche": "question",
+  "titre": "What If Shaq Shot 85% Free Throws?",
+  "accroche": {
+    "petit": "UNSTOPPABLE MONSTER",
+    "grand": "52 PPG UNLOCKED"
+  },
+  "plans": [
+    {
+      "texte": "What if Shaq shot eighty-five percent?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        },
+        {
+          "id": "defender",
+          "x": 0.35,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d428a",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.3
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Hack-a-Shaq becomes instant tactical suicide.",
+      "type": "pixel",
+      "decor": "parquet",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "gris",
+          "maillot": "#1d428a",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Every starting center fouls out by halftime.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "rival_center",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d428a",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Shaq cruises to fifty-two points a night.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Season Average",
+          "grand": "52.4 PPG",
+          "coin": "85.2% FT"
+        },
+        {
+          "haut": "Finals Record",
+          "grand": "8 Rings",
+          "coin": "Unstoppable"
+        }
+      ]
+    },
+    {
+      "texte": "Rival coaches simply forfeit before tip-off.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Could any modern team survive...",
+      "type": "pixel",
+      "decor": "parquet",
+      "gros_plan": {
+        "perso": {
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "maillot": "#fdb927",
+          "barbe": true
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "What If Shaq Shot 85% Free Throws?",
+    "description": "If Shaquille O'Neal conquered the charity stripe, NBA history would look completely broken. Would any defense ever stand a chance?",
+    "hashtags": [
+      "#Shaq",
+      "#NBA",
+      "#Lakers"
+    ]
+  },
+  "tiktok": {
+    "description": "What if Shaq shot 85% from the free throw line? Hack-a-Shaq vanishes instantly.",
+    "hashtags": [
+      "#Shaq",
+      "#NBABasketball",
+      "#LakersNation"
+    ]
+  },
+  "instagram": {
+    "description": "What if Shaquille O'Neal shot 85% from the line? The entire league breaks. Send this to a friend who still debates the GOAT.",
+    "hashtags": [
+      "#Shaq",
+      "#NBAParody",
+      "#Lakers"
+    ]
+  }
+}

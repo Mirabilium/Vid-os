@@ -1,0 +1,183 @@
+{
+  "accroches_testees": [
+    "What if Shaq hit eighty-five percent free throws?",
+    "What if Shaq shot free throws like Steph Curry?",
+    "What if Shaquille O'Neal never missed free throws?",
+    "What if nobody could ever foul Shaquille O'Neal?",
+    "What if Shaq hit eighty-five percent from the line?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "What If Shaq Shot 85% Free Throws?",
+  "accroche": {
+    "petit": "WHAT IF SHAQ",
+    "grand": "NEVER MISSED?"
+  },
+  "plans": [
+    {
+      "texte": "What if Shaq hit eighty-five percent from the line?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Hack-a-Shaq would instantly vanish forever.",
+      "type": "texte",
+      "lignes": [
+        "HACK-A-SHAQ",
+        "BANISHED"
+      ]
+    },
+    {
+      "texte": "Defenders would have to contest every brutal dunk.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        },
+        {
+          "id": "defender",
+          "x": 0.52,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Every rival center fouls out before halftime.",
+      "type": "pixel",
+      "decor": "parquet",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "pleure"
+      }
+    },
+    {
+      "texte": "He averages fifty points a game effortlessly.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Alternate Season",
+          "grand": "50.4 PPG",
+          "coin": "85% FT"
+        }
+      ]
+    },
+    {
+      "texte": "Opponents forfeit before tip-off.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Is Shaq the absolute greatest ever?",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "What If Shaq Shot 85 Percent Free Throws",
+    "description": "What if Shaquille O'Neal shot free throws like Steph Curry? Here is how NBA history changes.",
+    "hashtags": [
+      "#NBA",
+      "#Shaq",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "What if Shaquille O'Neal hit 85% free throws? Send this to your friend who bricks every free throw.",
+    "hashtags": [
+      "#nba",
+      "#shaq",
+      "#basketball"
+    ]
+  },
+  "instagram": {
+    "description": "What if Shaquille O'Neal hit 85% free throws? Send this to the teammate who always bricks free throws.",
+    "hashtags": [
+      "#nba",
+      "#shaq",
+      "#basketball"
+    ]
+  }
+}

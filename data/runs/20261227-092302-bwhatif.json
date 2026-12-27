@@ -1,0 +1,246 @@
+{
+  "id": "20261227-092302-bwhatif",
+  "keyword": "BWHATIF",
+  "test": false,
+  "created": "2026-12-27T09:23:02+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52087446381",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T14:00:00+01:00",
+  "concept": {
+    "titre": "What if Shaquille O'Neal shot 85 percent from the free-throw line?",
+    "histoire": "If Shaq shot free throws like Steph Curry, the Hack-a-Shaq rule would never exist. Defenders would be forced to contest his dunks directly, leading to every center in the league fouling out by halftime and Shaq averaging fifty points a game.",
+    "premiere_phrase": "What if Shaquille O'Neal had shot eighty-five percent from the free-throw line?",
+    "recherche_wikipedia": [
+      "Shaquille O'Neal",
+      "Hack-a-Shaq"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "6f76dc952d2c"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "What if Shaq shot eighty-five percent from the line?",
+      "Imagine Shaq hitting every single free throw.",
+      "Could Shaq actually shoot eighty-five percent?",
+      "Shaq from the line changed the entire league.",
+      "What if Shaq never missed a free throw?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "What if Shaquille O'Neal shot 85 percent from the line?",
+    "accroche": {
+      "petit": "SHAQ FROM DEEP",
+      "grand": ""
+    },
+    "plans": [
+      {
+        "texte": "What if Shaquille O'Neal shot eighty-five percent from the line?",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "The hack-a-shaq rule disappears instantly.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Defenders must contest every single dunk.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.4,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Every center in the league fouls out by halftime.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tombe",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "He averages fifty points a game effortlessly.",
+        "type": "pixel",
+        "decor": "trophees",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Send this to your friend who still defends Hack-a-Shaq.",
+        "type": "pixel",
+        "decor": "parquet",
+        "personnages": [
+          {
+            "id": "shaq",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "What if Shaq shot 85 percent?",
+      "description": "Shaquille O'Neal with a jumper changes basketball history forever.",
+      "hashtags": [
+        "#Shaq",
+        "#NBA",
+        "#Basketball",
+        "#WhatIf"
+      ]
+    },
+    "tiktok": {
+      "description": "What if Shaq shot 85 percent from the free-throw line? Send this to your big man.",
+      "hashtags": [
+        "#Shaq",
+        "#NBA",
+        "#Basketball",
+        "#Curry"
+      ]
+    },
+    "instagram": {
+      "description": "What if Shaq shot 85 percent from the free-throw line? Send this to your center who refuses to shoot free throws.",
+      "hashtags": [
+        "#Shaq",
+        "#NBA",
+        "#Basketball",
+        "#Lakers"
+      ]
+    },
+    "narration": "What if Shaquille O'Neal shot eighty-five percent from the line? The hack-a-shaq rule disappears instantly. Defenders must contest every single dunk. Every center in the league fouls out by halftime. He averages fifty points a game effortlessly. Send this to your friend who still defends Hack-a-Shaq.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche échoue à capter l'attention sans le son car le texte à l'écran répète la voix off mot pour mot. De plus, au plan quatre, la couleur du maillot change inexplicablement (passage au bleu et blanc avec peau claire), ce qui brise la cohérence visuelle du personnage de Shaq. Il faut harmoniser le design de Shaq sur tous les plans et diversifier le texte incrusté pour qu'il ne soit pas un simple copier-coller de la narration."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

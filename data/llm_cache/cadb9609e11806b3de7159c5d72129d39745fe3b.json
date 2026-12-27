@@ -1,0 +1,145 @@
+{
+  "accroches_testees": [
+    "What if Shaquille O'Neal shot eighty-five percent free throws?",
+    "Imagine Shaquille O'Neal shooting free throws like Steph Curry.",
+    "What if fouls gave Shaq automatic free points every game?",
+    "Imagine every foul on Shaq giving him instant points.",
+    "What if Hack-a-Shaq was completely impossible to play?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "What If Shaq Shot 85% Free Throws?",
+  "accroche": {
+    "petit": "THE UNSTOPPABLE ERA",
+    "grand": "85% SHAQ FREE THROWS"
+  },
+  "plans": [
+    {
+      "texte": "What if Shaquille O'Neal shot eighty-five percent free throws?",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The Hack-a-Shaq strategy vanishes instantly.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": true
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Defenders are forced to contest his dunks directly.",
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        },
+        {
+          "id": "defender",
+          "x": 0.48,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#006bb6",
+          "short": "#006bb6",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every center fouls out, and Shaq averages fifty.",
+      "type": "pixel",
+      "decor": "trophees",
+      "personnages": [
+        {
+          "id": "shaq",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#fdb927",
+          "short": "#552583",
+          "peau": "tres_foncee",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "What If Shaq Shot 85% Free Throws?",
+    "description": "If Shaquille O'Neal could shoot free throws, NBA history would look completely different. Would anyone survive defending him?",
+    "hashtags": [
+      "#Shaq",
+      "#NBAHistory",
+      "#Basketball"
+    ]
+  },
+  "tiktok": {
+    "description": "Shaq with an 85% free throw percentage breaks basketball completely. Who fouls out first?",
+    "hashtags": [
+      "#shaq",
+      "#nbatiktok",
+      "#whatif"
+    ]
+  },
+  "instagram": {
+    "description": "Shaq knocking down 85% from the line changes everything. Send this to the friend who still missed free throws in high school.",
+    "hashtags": [
+      "#shaquilleoneal",
+      "#nbareels",
+      "#hoops"
+    ]
+  }
+}
