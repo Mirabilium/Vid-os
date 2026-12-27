@@ -130,6 +130,9 @@ foot:
   scripts_matin: true           # tous les scripts du jour écrits juste après 9 h, quand le quota des bons modèles Gemini est rechargé
   essais_creneau: 5             # vidéo refusée par la QA ou en panne : on en refait une autre, pour ne pas laisser le créneau vide
   part_basket: 0.3              # 3 vidéos auto sur 10 en basket, 7 en foot
+  basket_pause_jusqu_au: "2027-01-10"   # d'ici là, que du foot : une chaîne plus nette pour trouver son public
+  part_reel: 0.5                # moitié des vidéos sur de vrais joueurs et de vrais matchs, le reste en humour, motivation et histoires
+  creneau_serie: "18:00"        # série quotidienne « What do you do? » (scripts_series/), écrite et vérifiée à la main
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 

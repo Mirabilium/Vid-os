@@ -514,6 +514,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {lessons()[0]}
 {chr(10).join("- " + x for x in lessons()[1].get(keyword, []))}
 {writer.recipe_guide()}
+{niche.constructions() if sport(keyword) != "basket" else ""}
 {schema(keyword)}
 {COMPTEUR if veut_compteur(keyword, concept) else ""}
 {consigne_triple(look) if veut_triple(keyword, concept) else ""}
@@ -795,7 +796,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     plans = timeline(script, words, total)
     hook_d = 1.5 if script["accroche"].get("grand") else 0
     plan = {"look": look, "seed": seed, "plans": plans, "words": words,
-            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
+            "accroche": {**script["accroche"], "duree": hook_d} if hook_d else None, "sigle": script.get("sigle") or SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
             "compteur": script.get("compteur") or 0, "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
     spath = run.dir / f"{tag}.sfx.wav"
     _wav(spath, sfx(plans, look, total, seed) * 32767 * 0.5)
@@ -882,6 +883,14 @@ JSON : {{"format":"…","raison":"…"}}""", run=run, temperature=0.2, leger=Tru
     return f if f in LOOKS else "DELIRE"
 
 
+def part_basket() -> float:
+    """Part du basket, à 0 pendant la pause (`basket_pause_jusqu_au`)."""
+    import datetime as dt
+    if dt.date.today().isoformat() < str(FC.get("basket_pause_jusqu_au") or ""):
+        return 0.0
+    return float(FC.get("part_basket", 0.3))
+
+
 def rotation_pick() -> str:
     """Créneau automatique. Sur une fenêtre glissante de 10 vidéos auto (2 jours), chaque format passe au moins une
     fois : un format absent des 9 dernières est prioritaire (le plus ancien d'abord). Sinon, tirage de Thompson sur
@@ -893,9 +902,18 @@ def rotation_pick() -> str:
     auto = [r for r in all_runs() if r.get("foot") and r.get("auto") and r.get("keyword") in LOOKS]
     # part du basket (30 %) comptée sur les vidéos réellement envoyées, jamais deux basket trop proches
     postees = [sport(r["keyword"]) for r in auto if r.get("status") == "stock" or any(v.get("statut") for v in (r.get("videos") or {}).values())]
-    quota = round(fen * float(FC.get("part_basket", 0.3)))
+    quota = round(fen * part_basket())
     sp = "basket" if postees[-(fen - 1):].count("basket") < quota and "basket" not in postees[-2:] else "foot"
     cands = [k for k in THEMES if k in LOOKS and sport(k) == sp]
+    if sp == "foot":                                     # vrai football (joueurs et matchs réels) : part visée sur les vidéos envoyées, jamais deux essais réels de suite
+        reels = [k for k in cands if base(k) in ("TACTIQUE", "MOMENT")]
+        envoyees = [r["keyword"] in reels for r in auto if r.get("status") == "stock" or any(v.get("statut") for v in (r.get("videos") or {}).values())][-8:]
+        dernier = next((r for r in reversed(auto) if not r.get("serie")), None)
+        if reels and sum(envoyees) < 8 * float(FC.get("part_reel", 0)) and not (dernier and dernier["keyword"] in reels):
+            vus = [r["keyword"] for r in auto if r["keyword"] in reels and not r.get("serie")]
+            return min(reels, key=lambda k: max([i for i, x in enumerate(vus) if x == k], default=-1))
+        if dernier and dernier["keyword"] in reels and FC.get("part_reel"):
+            cands = [k for k in cands if k not in reels] or cands
     recent = [r["keyword"] for r in auto if sport(r["keyword"]) == sp][-(fen - 1 if sp == "foot" else 7):]
     missing = [k for k in cands if k not in recent]
     if missing:
@@ -1024,7 +1042,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             desc = (pm.get("description") or "") + "\n" + croissance.suivre(p, run.id) + ("\n" + lang.t("sources") + liens if src else "")
             meta = {"titre": pm.get("titre") or script.get("titre", ""), "description": desc + "\n" + mention,
                     "hashtags": pm.get("hashtags") or [],
-                    "premier_commentaire": croissance.commentaire(run.id, sport(keyword)) if p == "youtube" else ""}
+                    "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else ""}
             run.d["videos"][p] = {"path": croissance.badge(video["path"], p, video["duration"]), "duration": video["duration"], "qa": q, "decision": q["decision"],
                                   "meta": meta, "accroche": script["accroche"].get("grand", ""), "format": "short",
                                   "type_accroche": script.get("type_accroche") or keyword, "sujet": concept["titre"]}
@@ -1084,6 +1102,50 @@ def creneaux_a_ecrire() -> list[str]:
     return sorted(out)
 
 
+SERIE = ROOT / "scripts_series" / "what_do_you_do.json"
+
+
+def episodes_restants() -> list[dict]:
+    """Épisodes de la série « What do you do? » jamais envoyés ni refusés après montage. Les faits ont été vérifiés à la main."""
+    from .core import all_runs, read_json
+    vus = {r.get("episode") for r in all_runs() if r.get("episode") and r.get("status") != "failed"}
+    return [e for e in read_json(SERIE, {}).get("episodes", []) if e["id"] not in vus]
+
+
+def serie_run(heure: str | None) -> Run | None:
+    """Le prochain épisode, prêt à fabriquer, pour le créneau quotidien de la série. Aucun appel à l'IA pour l'écrire."""
+    import datetime as dt
+    if not heure or dt.datetime.fromisoformat(heure).strftime("%H:%M") != FC.get("creneau_serie"):
+        return None
+    reste = episodes_restants()
+    if not reste:
+        return None
+    e = reste[0]
+    script = script_episode(e)
+    if len(reste) <= 3:
+        notify.send(f"🎬 Série « What do you do? » : il reste {len(reste) - 1} épisode(s) après celui-ci. Demande-en d'autres à Claude.")
+    run = Run.new("MOMENT", False)
+    run.d.update(keyword="MOMENT", foot=True, auto=True, heure=heure, serie="What do you do?", episode=e["id"], script=script,
+                 concept={"titre": e["titre"], "histoire": " ".join(e["faits"]), "fingerprint": fingerprint(e["titre"])},
+                 facts={"verdict": "vrai", "faits_verifies": e["faits"], "sources": [{"url": u} for u in e["sources"]]},
+                 pret={"ed": {"accroche": 18, "scenario": 18, "originalite": 4, "critique": ""}, "note": 95}, status="stock")
+    run.save()
+    return run
+
+
+def script_episode(e: dict) -> dict:
+    """Épisode écrit à la main → script du look « tableau », au format des autres vidéos."""
+    d = json.loads(json.dumps(e))
+    texte = f"{d['description']}\n\n{d['question']}"
+    s = normalize({"titre": d["titre"], "plans": d["plans"], "equipes": d["equipes"], "accroche": {"petit": d["petit"], "grand": "What do you do?"},
+                   "youtube": {"titre": d["titre"], "description": texte, "hashtags": d["hashtags"]},
+                   "tiktok": {"titre": d["titre"], "description": f"{d['titre']}\n{d['question']}", "hashtags": d["hashtags"]},
+                   "instagram": {"titre": d["titre"], "description": f"{d['titre']}\n{re.sub(r'https?://[^ ]+', '', texte).strip()}", "hashtags": d["hashtags"]}}, "tableau")
+    s.update(sigle="What do you do?", question=d["question"].replace("👇", "").strip(), type_accroche="serie_que_fais_tu")
+    terrain.controle(s)
+    return s
+
+
 def ecrire_stock() -> None:
     """SCRIPTS, chaque matin après 9 h (quota Gemini rechargé) : un script validé par créneau du jour.
     S'arrête dès que les deux bons modèles sont épuisés : les petits modèles écrivent sous le seuil et gâchent les essais."""
@@ -1092,6 +1154,10 @@ def ecrire_stock() -> None:
     bons, debut, ok, essais = set(CFG["llm"]["modeles"][:2]), time.time(), 0, 0
     a_faire = creneaux_a_ecrire()
     total = len(a_faire)
+    for h in list(a_faire):
+        if serie_run(h):
+            a_faire.remove(h)
+            ok += 1
     while a_faire and essais < total * 3 and time.time() - debut < 75 * 60:
         if bons <= set(llm._epuises()):
             log.info("Bons modèles épuisés : arrêt de l'écriture (%s/%s)", ok, total)
@@ -1106,7 +1172,7 @@ def ecrire_stock() -> None:
             a_faire.pop(0)
     but, extra = int(FC.get("reserve_scripts", 0)), 0
     while len(reserve()) < but and extra < 14 and time.time() - debut < 82 * 60:      # scripts d'avance : aucun créneau vide même si Gemini lâche
-        libres = [k for k in LIBRES if k in LOOKS]
+        libres = [k for k in LIBRES if k in LOOKS and (part_basket() or sport(k) == "foot")]
         llm._ko.clear()
         run = run_foot(libres[(extra + int(time.time() // 86400)) % len(libres)], False, auto=True, ecrire=True)
         extra += 1
@@ -1179,6 +1245,8 @@ def _rang(heure: str) -> int:
 def _filet(heure: str | None, exclus: set[str]) -> Run | None:
     """Créneau sinon vide : un script de la réserve."""
     pool = [r for r in reserve() if r["id"] not in exclus]
+    if not part_basket():                                  # pause basket : seulement s'il ne reste rien d'autre
+        pool = [r for r in pool if sport(r.get("keyword") or "") == "foot"] or pool
     if not pool or not heure:
         return None
     d = pool[_rang(heure) % len(pool)]
@@ -1197,11 +1265,11 @@ def run_slot(heure: str | None) -> Run | None:
     debut, run, essais = time.time(), None, int(FC.get("essais_creneau", 3))
     bons = set(CFG["llm"]["modeles"][:2])
     for n in range(1, essais + 1):
-        if not _en_stock(heure) and bons <= set(llm._epuises()) and reserve():
+        stock = _en_stock(heure) or (serie_run(heure) if n == 1 else None)
+        if not stock and bons <= set(llm._epuises()) and reserve():
             log.info("Bons modèles épuisés : réserve directement")
             break
         llm._ko.clear()                                    # un modèle en panne tout à l'heure peut être revenu
-        stock = _en_stock(heure)
         run = run_foot(stock.d["keyword"], False, resume=stock, auto=True, heure=heure) if stock else run_foot(rotation_pick(), False, auto=True, heure=heure)
         envoye = any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values())
         if envoye or run.d["status"] == "stopped" or run.d.get("step") == "publication":

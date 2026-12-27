@@ -249,7 +249,8 @@ drawTerrain = function (p, u, d, t) {
   for (const z of p.zones || []) if (z.label && u > 0.35) { const [x, y] = proj(cm, +z.x + z.w / 2, +z.y + (LAND() ? z.h / 2 : 0)); plaque(z.label.toUpperCase(), clamp(x, 150, W - 150), y, LAND() ? 28 : 32, z.couleur === "rouge" ? "#ff4444" : GOLD, z.couleur === "rouge" ? "#fff" : INK, easeOut((u - 0.35) / 0.3)); }
   for (const e of p.etiquettes || []) {
     const ke = back((u - 0.3) / 0.35), q = res(e.sur || [e.x, e.y], true); if (ke <= 0 || !q) continue; const [x, y] = proj(cm, q[0], q[1]);
-    const Y = y - rayon(cm) * 2.5; ctx.save(); ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(x - 13, Y + 14); ctx.lineTo(x + 13, Y + 14); ctx.lineTo(x, Y + 38); ctx.fill(); ctx.restore();
+    const o = typeof e.sur === "string" && p._end[e.sur]; const Y = y - rayon(cm) * 2.5 - (o && o.eq === "B" && o.nom ? sz * 1.35 : 0); ctx.save();   // au-dessus du nom d'un adversaire, jamais dessus
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(x - 13, Y + 14); ctx.lineTo(x + 13, Y + 14); ctx.lineTo(x, Y + 38); ctx.fill(); ctx.restore();
     ctx.save(); ctx.translate(x, Y); ctx.scale(ke, ke); plaque(String(e.texte), 0, 0, LAND() ? 30 : 34, INK, GOLD); ctx.restore();
   }
   if (p.type === "terrain") { p.stats ? bandeau(p, u, t, p.stats) : bandeau(p, u, t); if (p.cta) abonne(u); }

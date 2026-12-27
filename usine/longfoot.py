@@ -31,7 +31,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import foot, miniatures, notify, rythme, soin, sources, studio, terrain, voixlongue
+from . import foot, miniatures, niche, notify, rythme, soin, sources, studio, terrain, voixlongue
 from .core import CFG, Run, Stopped, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -130,6 +130,8 @@ qu'un fan de 15 ans comprend et qu'un coach respecte. {fam}
 {foot.ANGLES['TACTIQUE']}
 {_vues()}
 {foot.signaux('foot') if not sujet else ''}
+{niche.pour_redacteur(6, 'long') if not sujet else ''}
+{niche.constructions('long', 3)}
 Déjà faits : {json.dumps(recent_titles(), ensure_ascii=False)}
 Un bon sujet : une équipe, un coach ou un joueur que tout le monde connaît, un mystère à résoudre (« pourquoi personne n'y arrivait ? »), un
 mécanisme qu'on peut dessiner en 10 étapes, et beaucoup d'articles Wikipédia détaillés (saison du club, coach, joueurs clés, finale).

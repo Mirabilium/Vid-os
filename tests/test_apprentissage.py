@@ -29,6 +29,7 @@ def test_classement():
 
 def test_etude(tmp_path, monkeypatch):
     monkeypatch.setattr(niche, "FILE", tmp_path / "n.json")
+    monkeypatch.setattr(niche, "regarder", lambda top: 0)
     monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
     monkeypatch.setattr(niche, "secret", lambda k: None)
     assert niche.etudier() == 0 and niche.pour_redacteur() == ""
@@ -42,7 +43,7 @@ def test_etude(tmp_path, monkeypatch):
             return [{"contentDetails": {"relatedPlaylists": {"uploads": "u1"}}}]
         if route == "playlistItems":
             return [{"contentDetails": {"videoId": str(i)}} for i in range(12)]
-        return [{"snippet": {"title": f"T{i}", "channelTitle": "C", "publishedAt": d}, "statistics": {"viewCount": 80000 if i == "3" else 1000}, "contentDetails": {"duration": "PT30S"}}
+        return [{"id": i, "snippet": {"title": f"T{i}", "channelTitle": "C", "publishedAt": d}, "statistics": {"viewCount": 80000 if i == "3" else 1000}, "contentDetails": {"duration": "PT30S"}}
                 for i in p["id"].split(",")]
     monkeypatch.setattr(niche, "_get", faux)
     assert niche.etudier() == 1 and "×80" in niche.pour_redacteur() and niche.etudier() == 0 and "T3" in niche.resume()
@@ -137,3 +138,73 @@ def test_triple(monkeypatch):
     monkeypatch.setattr(foot.scriptlint, "lint", lambda *a, **k: {"graves": []})
     e = foot.judge("REMISE", d, {}, None)
     assert e["scenario"] == 12 and "PROMESSE NON TENUE" in e["critique"] and "who tries it" in vu[0]
+
+
+def test_constructions(tmp_path, monkeypatch):
+    from usine import llm
+    monkeypatch.setattr(niche, "CONSTRUCTIONS", tmp_path / "c.json")
+    top = [{"id": f"s{i}", "titre": f"T{i}", "multiple": 9.0 - i, "duree": 30, "format": "short"} for i in range(4)] + [{"id": "L", "titre": "Long", "multiple": 5.0, "duree": 600, "format": "long"},
+          {"id": "XL", "titre": "XL", "multiple": 4.0, "duree": 5000, "format": "long"}]
+    vu = []
+
+    def faux(p, **k):
+        vu.append((k["video"][-3:], k["fps"]))
+        if k["video"].endswith("s1"):
+            raise llm.LLMError("quota")
+        return {"ouverture": "un ballon part", "rythme": "1 s", "relances": ["4 s : question", "9 s"], "fin": "boucle", "mecanisme": "réponse retenue https://spam.x @bob", "limite": ""}
+    monkeypatch.setattr(llm, "ask", faux)
+    assert niche.regarder(top) == 2 and [v[0] for v in vu] == ["=s0", "=s1", "v=L"] and vu[0][1] == 4 and vu[2][1] == 0.5
+    x = niche.constructions("short")
+    assert "réponse retenue" in x and "spam" not in x and "bob" not in x and "4 s : question ; 9 s" in x and "×9.0" in x
+    assert "600 s" in niche.constructions("long") and niche.constructions("autre") == ""
+    vu.clear()
+    niche.regarder(top)
+    assert "=s0" not in [v[0] for v in vu]                    # jamais deux fois la même
+
+
+def test_ask_video(monkeypatch, tmp_path):
+    from usine import llm
+    env = []
+
+    class R:
+        status_code, text = 200, ""
+
+        def json(self):
+            return {"candidates": [{"content": {"parts": [{"text": '{"ok": 1}'}]}}]}
+    monkeypatch.setattr(llm, "secret", lambda k: "CLE")
+    monkeypatch.setattr(llm, "CACHE", tmp_path)
+    monkeypatch.setattr(llm, "spend", lambda *a: None)
+    monkeypatch.setattr(llm.requests, "post", lambda u, **k: env.append(k["json"]) or R())
+    monkeypatch.setitem(llm.CFG["llm"], "pause_entre_appels_s", 0)
+    assert llm.ask("x", video="https://www.youtube.com/watch?v=a", fps=4, use_cache=False) == {"ok": 1}
+    assert {"fileData": {"fileUri": "https://www.youtube.com/watch?v=a"}, "videoMetadata": {"fps": 4}} in env[0]["contents"][0]["parts"] and env[0]["generationConfig"]["mediaResolution"] == "MEDIA_RESOLUTION_LOW"
+    llm.ask("x", use_cache=False)
+    assert "mediaResolution" not in env[1]["generationConfig"] and len(env[1]["contents"][0]["parts"]) == 1
+
+
+def test_serie_que_fais_tu(monkeypatch):
+    """Série écrite à la main : épisodes complets, un seul par jour à son heure, jamais deux fois."""
+    from usine import core, foot
+    eps = foot.read_json(foot.SERIE, {})["episodes"] if hasattr(foot, "read_json") else core.read_json(foot.SERIE, {})["episodes"]
+    assert len({e["id"] for e in eps}) == len(eps) >= 10
+    for e in eps:
+        s = foot.script_episode(e)
+        n = len(s["narration"].split())
+        assert 6 <= len(s["plans"]) <= 9 and 50 <= n <= 85 and e["sources"] and e["question"], e["id"]
+        assert all(x.startswith("seulement") and "pions" in x for x in foot.terrain.controle(s)), e["id"]      # gros plan voulu : pas les 22 joueurs
+        assert len(s["youtube"]["titre"]) <= 100 and "http" not in s["tiktok"]["description"] + s["instagram"]["description"]
+    monkeypatch.setattr(core, "all_runs", lambda *a: [{"episode": eps[0]["id"], "status": "done"}])
+    assert foot.episodes_restants()[0]["id"] == eps[1]["id"]
+    assert foot.serie_run("2026-12-28T14:00:00+01:00") is None and foot.serie_run(None) is None
+
+
+def test_pause_basket(monkeypatch):
+    from usine import core, foot
+    monkeypatch.setitem(foot.FC, "basket_pause_jusqu_au", "2999-01-01")
+    monkeypatch.setattr(core, "all_runs", lambda *a: [])
+    assert foot.part_basket() == 0 and foot.sport(foot.rotation_pick()) == "foot"
+    reel = {"keyword": "TACTIQUE", "foot": True, "auto": True, "status": "done", "videos": {}}
+    monkeypatch.setattr(core, "all_runs", lambda *a: [reel])
+    assert foot.base(foot.rotation_pick()) not in ("TACTIQUE", "MOMENT")          # jamais deux essais réels de suite
+    monkeypatch.setitem(foot.FC, "basket_pause_jusqu_au", "2020-01-01")
+    assert foot.part_basket() == 0.3

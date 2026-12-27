@@ -77,10 +77,12 @@ _ko: dict[str, int] = {}   # échecs (délai dépassé / 5xx) par modèle pendan
 
 
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
-        images: list[str] | None = None, timeout: int = 90, leger: bool = False, langue: bool = True) -> dict:
+        images: list[str] | None = None, timeout: int = 90, leger: bool = False, langue: bool = True,
+        video: str | None = None, fps: float = 1.0) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits).
     leger=True : tâche simple, on garde le petit quota des meilleurs modèles pour écrire et juger.
+    video : adresse d'une vidéo YouTube PUBLIQUE, regardée par Gemini lui-même (image et son ; rien n'est téléchargé ici). 8 h par jour en gratuit.
     langue=False : n'impose pas l'anglais (réponse dans la langue du commentaire)."""
     from .lang import directive
     prompt = prompt + (directive() if langue else "")          # langue des vidéos (anglais) : règle ajoutée à chaque appel
@@ -92,6 +94,9 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
         b = _thumb(ip)
         img_parts.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(b).decode()}})
     ih = hashlib.sha1("".join(p["inlineData"]["data"] for p in img_parts).encode()).hexdigest()
+    if video:
+        img_parts.append({"fileData": {"fileUri": video}, "videoMetadata": {"fps": fps}})
+        ih += video
     # vidéos courtes : la mémoire ne sert qu'à reprendre LE MÊME essai. Partagée entre essais, elle resservait l'idée déjà refusée
     # (22/12/2026 : 35 refus pour 12 sujets seulement).
     essai = run.id if run is not None and run.d.get("foot") else ""
@@ -107,7 +112,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
             raise LLMError("Plafond d'appels IA atteint pour cette vidéo (protection quota).")
     def build_body(with_search: bool) -> dict:
         b = {"contents": [{"role": "user", "parts": [{"text": prompt}] + img_parts}],
-             "generationConfig": {"temperature": temperature}}
+             "generationConfig": {"temperature": temperature, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if video else {})}}
         if with_search:
             b["tools"] = [{"google_search": {}}]
         else:

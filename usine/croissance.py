@@ -86,9 +86,9 @@ def derniere_longue() -> str | None:
     return None
 
 
-def commentaire(cle: str, sport: str) -> str:
+def commentaire(cle: str, sport: str, question: str = "") -> str:
     """1er commentaire d'un Short : une question, et la vidéo longue quand elle existe (foot seulement)."""
-    q = _choix(["Agree or not? Tell us why.", "What would you have done?", "Who does this better than anyone?", "Which one should we explain next?"], cle + "q")
+    q = question or _choix(["Agree or not? Tell us why.", "What would you have done?", "Who does this better than anyone?", "Which one should we explain next?"], cle + "q")
     t = derniere_longue() if sport == "foot" else None
     return q + (f"\n\nFull film on our channel: “{t}”" if t else "")
 
