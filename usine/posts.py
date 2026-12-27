@@ -70,6 +70,7 @@ def passage(now: dt.datetime | None = None) -> None:
         return
     now = now or dt.datetime.now(dt.timezone.utc)
     st = read_json(ETAT, {})
+    relever(st, now)
     for p in _tous():
         e = st.get(p["cle"], {})
         if e.get("statut") in FINIS or (not e and (now - p["t"]).days >= 2):
@@ -135,6 +136,34 @@ def _suivre(p: dict, e: dict, age_h: float) -> None:
         notify.send(f"❌ Post Instagram « {titre} » refusé : {e['erreur']}")
     elif b.get("status") == "sent" and age_h > 6:
         e.update(statut="publiée")
+
+
+def relever(st: dict, now: dt.datetime) -> bool:
+    """Un relevé par post, 3 jours après sa sortie (Buffer gratuit : appels comptés). Un seul par passage."""
+    for p in _tous():
+        e = st.get(p["cle"], {})
+        if e.get("statut") == "publiée" and not e.get("vu") and 72 <= (now - p["t"]).total_seconds() / 3600 < 14 * 24:
+            e["vu"] = True
+            try:
+                e["stats"] = buffer_api.stats(e["post_id"])
+            except (buffer_api.BufferError, requests.RequestException) as err:
+                log.warning("vues du post %s : %s", p["cle"], err)
+            st[p["cle"]] = e
+            write_json(ETAT, st)
+            return True
+    return False
+
+
+def lecons() -> str:
+    """Nos propres résultats Instagram, pour orienter les prochains posts (à partir de 6 relevés)."""
+    st = read_json(ETAT, {})
+    l = [(int(s.get("partages", 0)) * 5 + int(s.get("enregistrements", 0)) * 3 + int(s.get("likes", 0)) + int(s.get("commentaires", 0)), int(s.get("vues", 0)), p["pages"][0]["titre"].replace("*", ""))
+         for p in _tous() if (s := st.get(p["cle"], {}).get("stats")) and s.get("vues")]
+    if len(l) < 6:
+        return ""
+    l.sort(key=lambda x: (-x[0], -x[1]))
+    f = lambda x: f"“{x[2]}” ({x[1]} views)"   # noqa: E731
+    return "OUR OWN INSTAGRAM RESULTS. Worked best: " + "; ".join(map(f, l[:3])) + ". Worked worst: " + "; ".join(map(f, l[-3:])) + ". Do more of the first kind, never copy a title.\n"
 
 
 def resume() -> str:

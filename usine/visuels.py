@@ -13,7 +13,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from . import foot, studio
+from . import dessins, foot, studio
 from .core import ROOT
 
 ROUGE, CRAIE, NUIT, OR, BLEU = "#ff2b40", "#f4f1e8", "#07090f", "#ffd21f", "#2f6fff"
@@ -42,7 +42,29 @@ def _bas(source: str, page: str = "", rubrique: str = "") -> str:
 FONDS = {"vert": ("#0f4e2e", "#125a35"), "rouge": ("#b3121f", "#c41a28"), "bleu": ("#1546b8", "#1b51cd"), "nuit": ("#0d1220", "#111829")}
 
 
+def _decor(fond: str) -> str:
+    """Décors hors du terrain, pour varier sans perdre notre patte : tableau à la craie, mur de la rue, tribune de nuit."""
+    import random
+    r, bas = random.Random(fond), f'<div style="position:absolute;left:0;right:0;bottom:0;height:106px;background:{NUIT}"></div>'
+    if fond == "craie":
+        s = '<rect width="1080" height="1350" fill="#1d2b2a"/>' + "".join(f'<path d="M{r.randint(-100, 900)} {r.randint(0, 1240)}q{r.randint(100, 300)} {r.randint(-60, 60)} {r.randint(300, 600)} {r.randint(-40, 40)}" stroke="#fff" stroke-width="{r.randint(30, 90)}" opacity=".025" fill="none"/>' for _ in range(16)) \
+            + '<g fill="none" stroke="#f4f1e8" stroke-width="7" opacity=".3" stroke-linecap="round" stroke-dasharray="26 14"><path d="M90 1090C260 940 330 1130 500 960M860 640C1010 760 900 900 1000 1050"/></g><g fill="none" stroke="#f4f1e8" stroke-width="8" opacity=".34" stroke-linecap="round"><path d="M90 760l56 56M146 760l-56 56M930 560l56 56M986 560l-56 56M120 1000a34 34 0 1 0 1 0"/></g>'
+    elif fond == "rue":
+        s = '<rect width="1080" height="1350" fill="#7a3b2e"/>' + "".join(f'<rect x="{x * 180 - (90 if y % 2 else 0)}" y="{y * 62}" width="172" height="54" rx="4" fill="{r.choice(["#8a4535", "#944c3a", "#803f31", "#8f4a3c"])}"/>' for y in range(19) for x in range(7)) \
+            + '<rect y="1080" width="1080" height="270" fill="#3b3f47"/><path d="M150 1080V600H930V1080" fill="none" stroke="#f4f1e8" stroke-width="16" opacity=".5"/><rect width="1080" height="1350" fill="url(#o)"/><defs><linearGradient id="o" x2="0" y2="1"><stop stop-color="#07090f" stop-opacity=".72"/><stop offset=".5" stop-color="#07090f" stop-opacity=".12"/></linearGradient></defs>'
+    else:                                                   # tribune de nuit
+        s = '<rect width="1080" height="1350" fill="#0b1026"/>' + "".join(f'<circle cx="{x * 44 + (22 if y % 2 else 0)}" cy="{470 + y * 40}" r="17" fill="{r.choice(["#26356e", "#1c2857", "#34458a", "#7a2338", "#a88a2c"])}"/>' for y in range(15) for x in range(26)) \
+            + '<g fill="#fff"><path d="M0 0L420 1080H120Z" opacity=".07"/><path d="M1080 0L660 1080H960Z" opacity=".07"/></g><rect y="1050" width="1080" height="300" fill="#14613a"/><path d="M0 1064H1080" stroke="#f4f1e8" stroke-width="8" opacity=".6"/>'
+    return f'<svg class="f" viewBox="0 0 1080 1350">{s}</svg>{bas}'
+
+
 def _terrain(sombre: float = .0, fond: str = "vert") -> str:
+    if fond not in FONDS:
+        return _decor(fond)
+    return _pelouse(sombre, fond)
+
+
+def _pelouse(sombre: float, fond: str) -> str:
     """Pelouse vue du dessus, bandes de tonte et lignes à la craie : le décor commun à tous les posts."""
     b = "".join(f'<rect x="0" y="{k * 150}" width="1080" height="150" fill="{FONDS[fond][k % 2]}"/>' for k in range(9))
     return (f'<svg class="f" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice">{b}<g fill="none" stroke="{CRAIE}" stroke-width="6" opacity=".5"><path d="M0 675H1080"/><circle cx="540" cy="675" r="190"/>'
@@ -105,6 +127,43 @@ def fin(x, W, H):                                           # dernière page : r
     return (_terrain(.2) + f'<div style="position:absolute;left:72px;right:72px;top:300px">{_tag(x)}<div class="t" style="font-size:{x.get("corps", 168)}px;margin-top:30px">{_t(x["titre"])}</div><p class="p" style="margin-top:34px;font-size:46px">{_t(x["texte"])}</p></div>')
 
 
+def nouvelle(x, W, H):                                      # annonce d'une vidéo longue : sa miniature entière + son titre
+    return (_terrain(.35) + f'<div style="position:absolute;left:72px;right:72px;top:86px"><span class="tag" style="--c:{ROUGE};font-size:64px;padding:18px 28px 22px">New video</span></div>'
+            f'<img src="{x["_img"]}" style="position:absolute;left:36px;top:240px;width:1008px;height:567px;object-fit:cover;border:8px solid {CRAIE};box-shadow:0 24px 60px #000b">'
+            f'<div style="position:absolute;left:72px;right:72px;top:860px"><div class="t" style="font-size:{x.get("corps", 96)}px">{_t(x["titre"])}</div><p class="p" style="margin-top:22px;font-size:44px">Watch it now on YouTube. <em>Link in bio.</em></p></div>')
+
+
+def dessin(x, W, H):                                        # titre en haut, personnages dessinés en bas : couverture ou page de carrousel
+    f = x.get("fond", "vert")
+    sol = f'<ellipse cx="540" cy="1190" rx="640" ry="90" fill="{NUIT}" opacity=".28"/>'
+    num = f'<div style="position:absolute;right:56px;top:34px;font:400 190px/1 A;color:{CRAIE};opacity:.2">{x["n"]}</div>' if x.get("n") else ""
+    sc = "".join(dessins.but(*o["but"]) for o in x.get("objets", []) if "but" in o) + "".join(dessins.joueur(**{"x": 540, "y": 1180, "k": 1.12, **p}) for p in x.get("persos", [])) \
+        + "".join(dessins.maillot(**o["maillot"]) for o in x.get("objets", []) if "maillot" in o) + "".join(dessins.ballon(*o["ballon"]) for o in x.get("objets", []) if "ballon" in o)
+    bulle = "".join(f'<div style="position:absolute;left:{b[0]}px;top:{b[1]}px;background:#fff;color:{NUIT};border:8px solid {NUIT};border-radius:30px;padding:14px 26px 18px;font:400 50px/1.05 A;max-width:{b[3] if len(b) > 3 else 380}px;text-transform:uppercase">{_t(b[2])}</div>' for b in x.get("bulles", []))
+    return (_terrain(.05 if f != "vert" else .18, f) + num + f'<svg class="f" viewBox="0 0 1080 1350">{sol}{sc}</svg>{bulle}'
+            f'<div style="position:absolute;left:72px;right:72px;top:{66 if x.get("tag") else 74}px;--e:{OR if f in ("rouge", "bleu", "rue") else ROUGE}">{_tag({**x, "tag_c": NUIT if f == "rouge" else ROUGE})}<div class="t" data-h style="font-size:{x.get("corps", 128)}px;margin-top:{22 if x.get("tag") else 0}px">{_t(x["titre"])}</div>'
+            + (f'<p class="p" data-h2 style="margin-top:18px;font-size:44px;text-shadow:0 2px 12px #0008">{_t(x["texte"])}</p>' if x.get("texte") else "") + "</div>"
+            + f'<i data-b style="position:absolute;left:540px;top:{x.get("haut", 520)}px;width:1px;height:1px"></i>')
+
+
+def chiffre(x, W, H):                                       # deux joueurs, un seul chiffre par page, le score monte en glissant
+    (na, va, ca, ta), (nb, vb, cb, tb) = x["a"], x["b"]
+    c = lambda nom, v, coul, num, cx, g: (f'<div style="position:absolute;left:{cx - 250}px;width:500px;top:760px;text-align:center"><div class="t" style="font-size:210px;color:{OR if g else CRAIE}">{v}</div><div class="t" style="font-size:62px;margin-top:4px">{_t(nom)}</div></div>')   # noqa: E731
+    return (_terrain(.2) + f'<svg class="f" viewBox="0 0 1080 1350">{dessins.maillot(290, 570, 1.18, ca, ta)}{dessins.maillot(790, 570, 1.18, cb, tb)}</svg>'
+            f'<div style="position:absolute;left:0;right:0;top:0;background:{NUIT}f0;padding:46px 60px 40px;text-align:center"><div class="t" style="font-size:{x.get("corps", 116)}px">{_t(x["titre"])}</div></div>'
+            + c(na, va, ca, ta, 290, va > vb) + c(nb, vb, cb, tb, 790, vb > va)
+            + f'<div style="position:absolute;left:290px;right:290px;top:1112px;background:{ROUGE};text-align:center;font:400 70px/1 A;padding:14px 0 20px">{x["score"]}</div>')
+
+
+def equipe(x, W, H):                                        # un choix d'équipe : un maillot par joueur, prix, total
+    n = len(x["joueurs"])
+    cx = [540 + (i - (n - 1) / 2) * 325 for i in range(n)]
+    return (_terrain(.15) + '<svg class="f" viewBox="0 0 1080 1350">' + "".join(dessins.maillot(a, 660 if i % 2 else 730, 1.02, j[2], j[3], j[4] if len(j) > 4 else "") for i, (a, j) in enumerate(zip(cx, x["joueurs"]))) + "</svg>"
+            f'<div style="position:absolute;left:0;right:0;top:0;background:{NUIT}f0;padding:46px 60px 40px"><div class="t" style="font-size:{x.get("corps", 124)}px">{_t(x["titre"])}</div></div>'
+            + "".join(f'<div style="position:absolute;left:{a - 160:.0f}px;width:320px;top:{800 if i % 2 else 870}px;text-align:center"><div class="t" style="font-size:54px">{_t(j[0])}</div><div class="t" style="font-size:74px;color:{OR}">{_t(j[1])}</div></div>' for i, (a, j) in enumerate(zip(cx, x["joueurs"])))
+            + f'<p class="p" style="position:absolute;left:72px;right:72px;top:1090px;text-align:center;font-size:48px">{_t(x["texte"])}</p>')
+
+
 def question(x, W, H):                                      # sondage ou quiz : chaque réponse est un joueur placé sur le terrain
     k, y = H / 1080, lambda v: v * H / 1080                  # noqa: E731
     place = {2: [(290, 660), (790, 660)], 3: [(540, 490), (270, 755), (810, 755)], 4: [(540, 415), (225, 610), (855, 610), (540, 805)]}[len(x["choix"])]
@@ -155,11 +214,12 @@ def budget(x, W, H):                                        # « compose ton éq
             f'<div data-b style="position:absolute;left:60px;right:60px;bottom:134px"><div style="{g}"><i></i>{t}</div>{li}</div>')
 
 
-DEFAUT = {"couverture": 132, "tactique": 98, "choix": 88, "situation": 112, "fin": 168, "question": 104, "classement": 132, "recit": 150, "ouverte": 168, "budget": 124}
+DEFAUT = {"couverture": 132, "tactique": 98, "choix": 88, "situation": 112, "fin": 168, "question": 104, "classement": 132, "recit": 150, "ouverte": 168, "budget": 124, "nouvelle": 96, "dessin": 128, "chiffre": 116, "equipe": 124}
 HORS = """()=>{const T=e=>e.getBoundingClientRect(),bas=T(document.querySelector('.bas')).top,h=document.querySelector('[data-h]');
 const o=[...document.querySelectorAll('.t,p,span,.tag')].filter(e=>{const r=T(e);return r.right>innerWidth-20||e.scrollWidth>e.clientWidth+4&&e.clientWidth>0||(!e.closest('.bas')&&r.bottom>bas)}).map(e=>e.textContent.slice(0,40));
+const h2=document.querySelector('[data-h2]');if(h2&&T(h2).bottom>T(document.querySelector('[data-b]')).top)o.push('texte sur le dessin');
 if(h)for(const b of document.querySelectorAll('[data-b]'))if(T(b).top<T(h).bottom+8)o.push('titre trop haut');return o}"""
-MODELES = {f.__name__: f for f in (ouverte, budget, couverture, tactique, choix, situation, fin, question, duel, classement, recit)}
+MODELES = {f.__name__: f for f in (ouverte, dessin, chiffre, equipe, nouvelle, budget, couverture, tactique, choix, situation, fin, question, duel, classement, recit)}
 
 
 def rendre(post: dict, dossier: Path, br, script: dict | None = None) -> list[Path]:
@@ -173,7 +233,7 @@ def rendre(post: dict, dossier: Path, br, script: dict | None = None) -> list[Pa
             eq = script["chapitres"][x["scene"][0]].get("equipes") or script["plan"]["equipes"]
             hs = {"couverture": 880, "choix": 750 if len(x.get("choix", [])) < 3 else 640, "situation": 730}.get(x["type"], 830)
             x["_img"] = plan(scene(script, *x["scene"]), eq, 1090, hs, br)
-        page = f"{i + 1}/{len(post['pages'])}" if len(post["pages"]) > 1 else ""
+        page = "" if len(post["pages"]) < 2 else "SWIPE →" if i == 0 else f"{i + 1}/{len(post['pages'])}"
         f = d / f"{i + 1}.html"
         q = f.with_suffix(".jpg")
         pg = br.new_page(viewport={"width": W, "height": H})

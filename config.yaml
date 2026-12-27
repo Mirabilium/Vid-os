@@ -110,9 +110,10 @@ reponses:                       # réponses automatiques aux commentaires sous n
 posts_images:
   actif: true
   avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)
-  creneaux: ["10:00", "13:00", "16:00", "18:30"]   # 4 par jour, heure de Paris
+  creneaux: ["10:00", "13:00", "18:30"]   # Instagram : 3 par jour, heure de Paris (que des carrousels)
+  creneaux_youtube: ["18:30"]   # YouTube : 1 sondage ou quiz par jour (décision du propriétaire, 23/12/2026)
   ecriture_auto: true           # usine/posts_auto.py écrit la suite tout seul (POSTSAUTO), sans news
-  reserve: 14                   # moins de 14 posts Instagram d'avance (3 jours et demi) : 2 jours de plus sont écrits
+  reserve: 10                   # moins de 10 posts Instagram d'avance (3 jours) : 2 jours de plus sont écrits
 
 # Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
 foot:
@@ -254,3 +255,10 @@ garde_fou:
   court_min: 95                 # shorts (3 versions)
   long_min: 330                 # vidéo longue
   pile_toutes_les_s: 900        # toutes les 15 min, la pile Python est écrite dans le log GitHub
+
+# Identité à garder partout : humour, motivation, histoires, foot. On suit les tendances de chaque appli DANS ces sujets.
+# Ce qui marche sur chaque appli (étude du 23/12/2026) : lu par l'écriture des posts. À mettre à jour à chaque nouvelle étude.
+plateformes_regles:
+  youtube: "Clear promise in the title with a name or a question people search for. Polls and quizzes beat text posts. The answer comes only at the end."
+  tiktok: "Watched to the end and watched again: the first 2 seconds already show the conflict, no intro, 20 to 35 seconds, the last line loops back to the first. Humour, a story with a twist, or a take that divides. First line like a remark to a friend. Caption of one short sentence with the words people search for."
+  instagram: "Made to be sent to a friend: relatable, funny or nostalgic. The caption says who to send it to. Hashtags do not bring reach: 3 at most."

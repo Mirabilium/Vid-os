@@ -12,9 +12,9 @@ Anonymat : jamais le prénom du propriétaire ici, écrire « propriétaire ».
 ## Ce qui tourne
 - 5 vidéos courtes par jour, EN LIGNE à 14h, 18h, 20h, 22h, minuit (Paris), fabriquées jusqu'à 5 h avant. TikTok + YouTube par Zernio, Instagram par Buffer.
 - 2 analyses longues par semaine (mercredi 18h30, dimanche 17h30) : `usine/longfoot.py`, plus de 8 min, 95/100 minimum, chaque fait prouvé par une citation.
-- 4 posts Instagram en images par jour (10h, 13h, 16h, 18h30) : avis, débats, souvenirs, « build your team », carrousels tactiques, histoires, quiz. JAMAIS de news.
+- 3 carrousels Instagram par jour (10h, 13h, 18h30), faits pour être envoyés à un ami : humour, motivation, « who am I? », histoires. JAMAIS de news. Personnages : `usine/dessins.py`.
   `usine/posts_auto.py` écrit la suite tout seul (`data/posts/`), `usine/visuels.py` dessine, `usine/posts.py` envoie à Buffer (mémoire `data/posts.json`). Séries écrites à la main : `posts/`.
-- Posts YouTube : pas d'API. Les textes (plateforme « youtube » des mêmes séries) sont programmés dans YouTube par Claude, depuis le PC, tous les 2 jours. Limite YouTube : 7 créations par 24 h.
+- Posts YouTube : pas d'API. Les textes (plateforme « youtube » des mêmes séries) sont programmés dans YouTube par Claude, depuis le PC, le mercredi et le dimanche : 1 sondage ou quiz par jour à 18h30. Limite YouTube : 7 créations par 24 h.
 - 5 Shorts par jour MINIMUM, note 85 minimum (demande du propriétaire). Ordre : script du matin à 90 et plus, puis nouvel essai, puis réserve (`foot.reserve()`, 85 et plus,
   10 scripts d'avance, complétée chaque matin), puis jusqu'à 4 relances par le poller. Jamais un fait non prouvé ni un défaut d'image pour remplir un créneau.
 - Auto-réparation et auto-réglage : `usine/soin.py` (aucun besoin de Claude).

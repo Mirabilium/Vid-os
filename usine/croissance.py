@@ -15,6 +15,8 @@ YT_LONGUES = "@mirabilium-k4t"
 SUIVRE = {
     "youtube": ["Like, subscribe, and watch our full films on the channel.", "Enjoyed it? Leave a like, subscribe, and try one of our long films next.", "Subscribe and like for more, then watch the full films on our channel.",
                 "A like helps a lot. Subscribe, and see the full stories in our long videos.", "Like this one, subscribe for the next one, and catch our long films on the channel."],
+    "post_youtube": ["Vote, like, and subscribe for the next one. Our full films are on the channel.", "Subscribe for a new one every day, and leave a like. Full films on the channel.",
+                     "Like it, subscribe, and tell us why below. Then try one of our full films."],
     "tiktok": [f"Like, follow, and watch the full films on YouTube: {YT_LONGUES}", f"Follow and like for more. Full films on YouTube: {YT_LONGUES}", f"Liked it? Follow us. The long films are on YouTube: {YT_LONGUES}"],
     "instagram": [f"Like, follow, and watch the full films on YouTube: {YT_LONGUES}", f"Leave a like, follow for the next one, and see our full films on YouTube: {YT_LONGUES}",
                   f"Follow us and drop a like. The long films are on YouTube: {YT_LONGUES}", f"Like it? Follow along. Full films on YouTube: {YT_LONGUES}"],
@@ -42,7 +44,7 @@ def avec_appel(texte: str, plateforme: str, cle: str) -> str:
     m = re.search(r"\n+(#\w+[\s#\w]*)$", texte)
     corps, tags = (texte[:m.start()], "\n\n" + m.group(1).strip()) if m else (texte, "")
     corps = corps.replace(f"Full video on YouTube: {YT_LONGUES}", "").strip()        # déjà dit par l'appel
-    return corps + (" " if plateforme == "youtube" else "\n\n") + suivre(plateforme, cle) + tags
+    return corps + "\n\n" + suivre("post_youtube" if plateforme == "youtube" else plateforme, cle) + tags
 
 
 def sans_appel(texte: str) -> str:
