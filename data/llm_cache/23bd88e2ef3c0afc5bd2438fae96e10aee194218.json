@@ -1,0 +1,434 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            55,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mid2",
+      "texte": "You watch the midfield trio *dismantle* the block."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            75,
+            45
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 55,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "ballon": "man_mid1",
+      "texte": "Center-backs had to choose between breaking line or leaving space."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GRAND STAGE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            55,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid3",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mid1",
+      "texte": "That execution played out on the *grandest* stage."
+    },
+    {
+      "type": "terrain",
+      "titre": "THAT'S INSANE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            45,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mid3",
+      "texte": "That's *insane*."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PHANTOM",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            78,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def3",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "ballon": "fwd2",
+      "texte": "You're the centre-back facing a phantom."
+    },
+    {
+      "type": "terrain",
+      "titre": "WAIT",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "focus": "man_def3",
+      "ballon": "fwd2",
+      "texte": "Wait."
+    },
+    {
+      "type": "terrain",
+      "titre": "HOLD YOUR LINE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            82,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "ballon": "fwd2",
+      "texte": "Do you follow him out or hold your *line*?"
+    },
+    {
+      "type": "terrain",
+      "titre": "GONE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "ballon": "fwd2",
+      "texte": "Gone."
+    },
+    {
+      "type": "terrain",
+      "titre": "SPACE",
+      "pions": [],
+      "mouvements": [],
+      "zones": [
+        {
+          "x": 50,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "fwd2",
+      "texte": "You stay back and he has all the space."
+    },
+    {
+      "type": "terrain",
+      "titre": "PASSING OPTIONS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            60,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "fwd2",
+      "texte": "Passing options open up instantly across the pitch."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE LITTLE MAESTRO",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "focus": "fwd2",
+      "ballon": "fwd1",
+      "texte": "The little maestro dictates everything."
+    },
+    {
+      "type": "terrain",
+      "titre": "EMPOWER",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "ballon": "fwd1",
+      "texte": "How does this setup empower the central star?"
+    },
+    {
+      "type": "terrain",
+      "titre": "CHAOS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd3",
+          "a": [
+            60,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "ballon": "fwd2",
+      "texte": "And create total *chaos*."
+    },
+    {
+      "type": "terrain",
+      "titre": "NEXT",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "ballon": "fwd3",
+      "texte": "What happens next?"
+    }
+  ]
+}

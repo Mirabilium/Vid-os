@@ -1,0 +1,325 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE COMPLETE ANSWER",
+      "texte": "You now have the *complete* answer in three core ideas.",
+      "faits": [
+        "F11",
+        "F15",
+        "F1"
+      ],
+      "choc": "complete",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": []
+    },
+    {
+      "type": "terrain",
+      "texte": "First, the tactical evolution inspired by Total Football.",
+      "faits": [
+        "F11"
+      ],
+      "choc": "Total *Football*",
+      "ballon": "mid1",
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": []
+    },
+    {
+      "type": "terrain",
+      "texte": "Second, the creation of the Phantom Pivot through Messi dropping deep.",
+      "faits": [
+        "F15"
+      ],
+      "choc": "Phantom *Pivot*",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            42,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "And third, the total dominance of possession and space that secured their fourth Champions League title.",
+      "faits": [
+        "F1"
+      ],
+      "choc": "*fourth* Champions League",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            70,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": []
+    },
+    {
+      "type": "terrain",
+      "texte": "Now, answer this.",
+      "faits": [
+        "F1"
+      ],
+      "choc": "answer *this*",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            78,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": []
+    },
+    {
+      "type": "terrain",
+      "texte": "Could any modern center-back pairing survive the Phantom Pivot today?",
+      "faits": [
+        "F15"
+      ],
+      "choc": "modern *center-back*",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": []
+    },
+    {
+      "type": "liste",
+      "cta": true,
+      "items": [
+        "Total Football legacy",
+        "The Phantom Pivot",
+        "Fourth Champions League title"
+      ]
+    }
+  ]
+}

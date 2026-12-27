@@ -1,0 +1,453 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#004d98"
+    },
+    "B": {
+      "nom": "Elite Defense",
+      "cn": "B",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You're the centre-back, and look at this *trap*.",
+      "type": "terrain",
+      "faits": [
+        "F12"
+      ],
+      "choc": "trap",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Puyol",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Pique",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "titre": "TACTICAL TRAP"
+    },
+    {
+      "texte": "Pep took charge in 2008.",
+      "type": "terrain",
+      "faits": [
+        "F12"
+      ],
+      "choc": "2008",
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "titre": "NEW MANAGER"
+    },
+    {
+      "texte": "He needed total control.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "*total* control",
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "mid3",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid2",
+      "titre": "CONTROL"
+    },
+    {
+      "texte": "Every midfielder connects instantly.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "connects",
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            48,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid3",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "titre": "MIDFIELD WEB"
+    },
+    {
+      "texte": "Defenders step up to mark.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "step up",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "x": 75,
+          "y": 45
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "adverse"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "titre": "THE PRESS"
+    },
+    {
+      "texte": "Gone.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "Gone",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "titre": "EMPTY SPACE"
+    },
+    {
+      "texte": "Who stops this movement?",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "stops",
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "x": 78,
+          "y": 55
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "titre": "THE DILEMMA"
+    },
+    {
+      "texte": "If you step, you die.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "you die",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd1",
+      "titre": "FATAL STEP"
+    },
+    {
+      "texte": "That's insane.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "*insane*",
+      "mouvements": [
+        {
+          "id": "fwd3",
+          "x": 70,
+          "y": 80
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd3",
+      "titre": "OVERLOAD"
+    },
+    {
+      "texte": "Wait.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "Wait",
+      "mouvements": [
+        {
+          "id": "man_def1",
+          "x": 75,
+          "y": 25
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd3",
+      "titre": "HESITATION"
+    },
+    {
+      "texte": "How do you defend ghosts?",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "*ghosts*",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "titre": "THE GHOST"
+    },
+    {
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "type": "terrain",
+      "faits": [
+        "F16"
+      ],
+      "choc": "*subscribe*",
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "cta": true,
+      "titre": "SUBSCRIBE"
+    }
+  ]
+}

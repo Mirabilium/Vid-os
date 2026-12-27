@@ -1,0 +1,430 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "FOUR THREE THREE",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "def2",
+          "nom": "Gerard Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "def3",
+          "nom": "Javier Mascherano",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "def4",
+          "nom": "Eric Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi Hernandez",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "mid3",
+          "nom": "Andres Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "man_gk",
+          "nom": "Edwin van der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def2",
+          "nom": "Rio Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def3",
+          "nom": "Nemanja Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def4",
+          "nom": "Patrice Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Michael Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Ryan Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "liens": [],
+      "faits": [
+        "F8"
+      ],
+      "choc": "four three *three*",
+      "texte": "Guardiola often deployed a four-three-three formation featuring inverted wingers and attacking full-backs."
+    },
+    {
+      "type": "terrain",
+      "titre": "WIDE WINGERS",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            75,
+            10
+          ]
+        },
+        {
+          "id": "fwd3",
+          "a": [
+            75,
+            90
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": [
+            75,
+            10
+          ],
+          "style": "course"
+        },
+        {
+          "de": "fwd3",
+          "a": [
+            75,
+            90
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 5,
+          "w": 25,
+          "h": 25,
+          "couleur": "vert",
+          "label": "FLANK"
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "w": 25,
+          "h": 25,
+          "couleur": "vert",
+          "label": "FLANK"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "stretch",
+          "sur": "fwd1"
+        }
+      ],
+      "liens": [],
+      "faits": [
+        "F8"
+      ],
+      "choc": "wingers staying *high*",
+      "texte": "You see wingers staying high and wide, pinning defenders back."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING FULL BACKS",
+      "ballon": "def1",
+      "mouvements": [
+        {
+          "id": "def1",
+          "a": [
+            55,
+            20
+          ]
+        },
+        {
+          "id": "def4",
+          "a": [
+            55,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def1",
+          "a": [
+            55,
+            20
+          ],
+          "style": "course"
+        },
+        {
+          "de": "def4",
+          "a": [
+            55,
+            80
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 15,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "surge",
+          "sur": "def1"
+        }
+      ],
+      "liens": [],
+      "faits": [
+        "F8"
+      ],
+      "choc": "attacking *full backs*",
+      "texte": "Full-backs surge forward into open flanks."
+    },
+    {
+      "type": "terrain",
+      "titre": "BUSQUETS DROPS",
+      "ballon": "mid1",
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            18,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": [
+            18,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 15,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "vert",
+          "label": "BACK THREE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "drops back",
+          "sur": "mid1"
+        }
+      ],
+      "liens": [],
+      "faits": [
+        "F9"
+      ],
+      "choc": "Sergio *Busquets*",
+      "texte": "Defensive midfielder Sergio Busquets would occasionally drop back into the back-line to act as an additional defender."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL STAR",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 40,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "POCKET"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "empower",
+          "sur": "fwd2"
+        }
+      ],
+      "liens": [],
+      "faits": [
+        "F8",
+        "F9"
+      ],
+      "choc": "central *star*",
+      "texte": "How did this setup empower the central star?"
+    }
+  ]
+}

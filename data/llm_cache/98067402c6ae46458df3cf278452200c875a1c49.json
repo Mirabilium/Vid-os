@@ -1,0 +1,380 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Rivals",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE COUNTER TACTIC",
+      "texte": "So how did rival managers finally stop this?",
+      "faits": [
+        "F25"
+      ],
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "RB",
+          "n": "2",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "CB",
+          "n": "3",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "CB",
+          "n": "4",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "LB",
+          "n": "5",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": "16",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": "6",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": "8",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": "17",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": "10",
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": "7",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "RB",
+          "n": "2",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "CB",
+          "n": "5",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "CB",
+          "n": "15",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "LB",
+          "n": "3",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "CM",
+          "n": "16",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "CM",
+          "n": "11",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "ST",
+          "n": "10",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            60,
+            45
+          ]
+        },
+        {
+          "id": "man_mid2",
+          "a": [
+            60,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "man_mid2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "COMPACT"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "CHELSEA'S BLOCK",
+      "texte": "Chelsea defeated Barcelona in the Champions League semi-finals using a compact midfield structure.",
+      "faits": [
+        "F25"
+      ],
+      "ballon": "mid1",
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            50,
+            42
+          ]
+        },
+        {
+          "id": "man_mid2",
+          "a": [
+            50,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "man_mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 38,
+          "w": 10,
+          "h": 24,
+          "couleur": "rouge",
+          "label": "TRAPPED"
+        }
+      ],
+      "focus": "man_mid1"
+    },
+    {
+      "type": "terrain",
+      "titre": "ATLETICO'S SPACE",
+      "texte": "Diego Simeone utilized a compact formation with defensive midfielders to deny Barcelona vital space.",
+      "faits": [
+        "F27"
+      ],
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 40,
+          "w": 12,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "NO SPACE"
+        }
+      ],
+      "focus": "man_def2"
+    },
+    {
+      "type": "terrain",
+      "titre": "FOUR NIL",
+      "texte": "Bayern Munich later defeated Barcelona four nil.",
+      "faits": [
+        "F26"
+      ],
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            55,
+            45
+          ]
+        },
+        {
+          "id": "fwd2",
+          "a": [
+            48,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 45,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "OVERWHELMED"
+        }
+      ],
+      "focus": "man_mid1"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE LEGACY",
+      "texte": "What remains of this legacy today?",
+      "faits": [],
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            52,
+            50
+          ]
+        },
+        {
+          "id": "man_mid1",
+          "a": [
+            58,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 45,
+          "y": 45,
+          "w": 15,
+          "h": 15,
+          "couleur": "vert",
+          "label": "LEGACY"
+        }
+      ],
+      "focus": "fwd2"
+    }
+  ]
+}

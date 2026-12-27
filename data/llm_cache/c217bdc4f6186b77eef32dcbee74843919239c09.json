@@ -1,0 +1,500 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 20,
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mid2",
+      "focus": "mid2",
+      "texte": "Where did Pep Guardiola find the *tactical* inspiration for his masterclass?"
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "texte": "He learned Total Football under Johan Cruyff."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            42,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid3",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mid3",
+      "focus": "mid3",
+      "texte": "That's the *root*."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "def2",
+          "a": [
+            20,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def2",
+          "a": "mid1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "mid1",
+      "focus": "def2",
+      "texte": "He built a philosophy that *shaped* every single match."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            78,
+            40
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "ballon": "mid1",
+      "focus": "man_def2",
+      "texte": "But what specific *problem* did it solve?"
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            78,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "man_def3",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 25,
+          "w": 15,
+          "h": 50,
+          "couleur": "rouge",
+          "label": "LOW BLOCK"
+        }
+      ],
+      "ballon": "mid1",
+      "focus": "man_def3",
+      "texte": "Against *low blocks*, you're the centre-back."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            80,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "man_def1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "man_def1",
+      "focus": "man_def2",
+      "texte": "And look at this."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            80,
+            60
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 78,
+          "y": 20,
+          "w": 8,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "WALL"
+        }
+      ],
+      "ballon": "man_def1",
+      "focus": "man_def3",
+      "texte": "They just sit *deep*."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            48,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_def2",
+          "style": "danger"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "texte": "That's *insane*."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "texte": "Wait."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def2",
+      "texte": "How do you break that wall?"
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            42,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "ballon": "fwd1",
+      "focus": "fwd1",
+      "texte": "Ready for the defensive dilemma?"
+    }
+  ]
+}

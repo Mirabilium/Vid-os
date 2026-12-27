@@ -1,0 +1,454 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Elite Defense",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TRAP",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Piqué",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "focus": "fwd2",
+      "texte": "You're looking at the exact moment elite defences got *trapped*.",
+      "faits": [
+        "F12",
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL SHIFT",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            40,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "dropping deep",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "focus": "fwd2",
+      "texte": "In 2008, Pep Guardiola started a *tactical* revolution.",
+      "faits": [
+        "F12",
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "COLLECTIVE FORCE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            50,
+            30
+          ]
+        },
+        {
+          "id": "mid3",
+          "a": [
+            50,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "midfield control",
+          "sur": "mid2"
+        }
+      ],
+      "ballon": "mid2",
+      "liens": [
+        [
+          "mid2",
+          "fwd2",
+          "mid3"
+        ]
+      ],
+      "focus": "mid2",
+      "texte": "He relied on teamwork and collective *brilliance*.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "MIDFIELD CONTROL",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "dominance",
+          "sur": "mid1"
+        }
+      ],
+      "ballon": "mid1",
+      "liens": [],
+      "focus": "mid1",
+      "texte": "Key midfielders dominated opponents every single week.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FALSE NINE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            35,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            35,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 25,
+          "h": 30,
+          "couleur": "vert",
+          "label": "ZONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "false nine",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "focus": "fwd2",
+      "texte": "Messi dropped deep into space.",
+      "faits": [
+        "F16"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            60,
+            40
+          ],
+          "style": "danger"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "stepping up",
+          "sur": "man_def2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "focus": "man_def2",
+      "texte": "If the centre-back steps up, chaos follows.",
+      "faits": []
+    },
+    {
+      "type": "terrain",
+      "titre": "WIDE OPEN",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 15,
+          "w": 25,
+          "h": 70,
+          "couleur": "vert",
+          "label": "WIDE LANE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "huge lane",
+          "sur": "fwd1"
+        }
+      ],
+      "ballon": "fwd1",
+      "liens": [],
+      "focus": "fwd1",
+      "texte": "That leaves huge lanes *wide open*.",
+      "faits": []
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PROMISE",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "subscribe",
+          "sur": "fwd1"
+        }
+      ],
+      "ballon": "fwd1",
+      "liens": [],
+      "focus": "fwd1",
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "faits": [],
+      "cta": true
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Vidic",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Ferdinand",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "orchestrate",
+          "sur": "mid1"
+        }
+      ],
+      "ballon": "mid1",
+      "liens": [
+        [
+          "mid1",
+          "mid2",
+          "mid3"
+        ]
+      ],
+      "ligne_hj": false,
+      "focus": "mid1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "You watch the midfield trio orchestrate the play right here."
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUCIAL ASSISTS",
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            55,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "assist",
+          "sur": "mid2"
+        }
+      ],
+      "ballon": "mid2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "They provide crucial assists to *dismantle* the defense."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE IMPASSE",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "phantom",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Center-backs were forced to choose between breaking their line."
+    },
+    {
+      "type": "terrain",
+      "titre": "EMPTY SPACE",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 65,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "step out",
+          "sur": "man_def2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_def2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Or leaving central midfield completely *empty*."
+    },
+    {
+      "type": "terrain",
+      "titre": "GRAND STAGE",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Wembley",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "How did this execution play out on the grandest stage?"
+    }
+  ]
+}

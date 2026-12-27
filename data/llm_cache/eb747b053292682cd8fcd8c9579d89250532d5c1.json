@@ -1,0 +1,743 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Man United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE ULTIMATE PROOF",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "n": 14,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "n": 22,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "nom_court": "Messi",
+          "equipe": "A",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "False Nine Trap",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "You see *Pep* deploy his attacking unit effectively during the final."
+    },
+    {
+      "type": "terrain",
+      "titre": "TOTAL CONTROL",
+      "ballon": "mid2",
+      "focus": "mid2",
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            50,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 10,
+          "w": 50,
+          "h": 80,
+          "couleur": "vert",
+          "label": "68% POSSESSION"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Dominance",
+          "sur": "mid2"
+        }
+      ],
+      "texte": "Barcelona *outplayed* United completely."
+    },
+    {
+      "type": "terrain",
+      "titre": "BALL RETENTION",
+      "ballon": "mid1",
+      "focus": "mid1",
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 25,
+          "h": 40,
+          "couleur": "vert",
+          "label": "MIDFIELD"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Passing rhythm",
+          "sur": "mid1"
+        }
+      ],
+      "texte": "Controlling *68%* of possession."
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL CHAOS",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "DILEMMA"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "That's insane",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "That's *insane* for a European final."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING WAVE",
+      "ballon": "fwd1",
+      "focus": "fwd1",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            75,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": "man_gk",
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 10,
+          "w": 20,
+          "h": 40,
+          "couleur": "vert",
+          "label": "SHOT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "22 attempts",
+          "sur": "fwd1"
+        }
+      ],
+      "texte": "And having *22* attempts on goal."
+    },
+    {
+      "type": "terrain",
+      "titre": "ONE-WAY TRAFFIC",
+      "ballon": "man_gk",
+      "focus": "man_gk",
+      "mouvements": [
+        {
+          "id": "man_gk",
+          "a": [
+            95,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_gk",
+          "a": [
+            70,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 80,
+          "y": 20,
+          "w": 15,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "UNDER SIEGE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Only 4 shots",
+          "sur": "man_gk"
+        }
+      ],
+      "texte": "Compared to just *4* for United."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE MOMENT",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 40,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "TURNING POINT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Defining moments",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "What were the defining moments of this *victory*?"
+    },
+    {
+      "type": "terrain",
+      "titre": "WAIT FOR IT",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            75,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Wait",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "Wait. You're the *center-back* marking nobody."
+    },
+    {
+      "type": "terrain",
+      "titre": "STEP UP?",
+      "ballon": "man_def2",
+      "focus": "man_def2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            70,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Do you step up?",
+          "sur": "man_def2"
+        }
+      ],
+      "texte": "Do you step up into midfield?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PHANTOM",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            35,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 40,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "GONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Gone",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "*Gone*. He drops even deeper."
+    },
+    {
+      "type": "terrain",
+      "titre": "HOLD THE LINE",
+      "ballon": "man_def2",
+      "focus": "man_def2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            82,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "man_def3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 80,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "ANCHOR"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Stay back?",
+          "sur": "man_def2"
+        }
+      ],
+      "texte": "Or do you stay back on your line?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TRAP CLOSES",
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 20,
+          "w": 30,
+          "h": 60,
+          "couleur": "vert",
+          "label": "SPACE OPEN"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Look at this",
+          "sur": "fwd2"
+        }
+      ],
+      "texte": "And look at *this*. Passing lanes open everywhere."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXECUTION",
+      "ballon": "fwd1",
+      "focus": "fwd1",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            70,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 15,
+          "w": 25,
+          "h": 70,
+          "couleur": "vert",
+          "label": "WIDE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Execution",
+          "sur": "fwd1"
+        }
+      ],
+      "texte": "How did this execution play out on the pitch?"
+    },
+    {
+      "type": "terrain",
+      "titre": "NO GOOD CHOICE",
+      "ballon": "man_def2",
+      "focus": "man_def2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            81,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 25,
+          "w": 15,
+          "h": 50,
+          "couleur": "rouge",
+          "label": "TRAPPED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Completely wrong",
+          "sur": "man_def2"
+        }
+      ],
+      "texte": "Every single choice is completely *wrong* for the defender."
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Elite Defense",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL TRAP",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "choc": "elite defences got *trapped*",
+      "texte": "You are looking at the exact moment elite defences got *trapped*."
+    },
+    {
+      "type": "terrain",
+      "titre": "NEW ERA",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid2",
+      "choc": "tactical *revolution*",
+      "texte": "In 2008, Pep Guardiola started a *tactical* revolution."
+    },
+    {
+      "type": "terrain",
+      "titre": "COLLECTIVE FORCE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "choc": "collective *brilliance*",
+      "texte": "He relied on teamwork and collective *brilliance*."
+    },
+    {
+      "type": "terrain",
+      "titre": "MIDFIELD CONTROL",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            62,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "choc": "dominated *opponents*",
+      "texte": "Key midfielders dominated opponents every single week."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DROP",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 62,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            42,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "choc": "dropped *deep*",
+      "texte": "Messi dropped deep into space."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 42,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 62,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "choc": "centre-back *steps up*",
+      "texte": "If the centre-back steps up, chaos follows."
+    },
+    {
+      "type": "terrain",
+      "titre": "WIDE OPEN",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "equipe": "A",
+          "poste": "GK",
+          "n": "",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "RB",
+          "n": 2,
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 3,
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "CB",
+          "n": 4,
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "equipe": "A",
+          "poste": "LB",
+          "n": 5,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "n": 16,
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 6,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "equipe": "A",
+          "poste": "CM",
+          "n": 8,
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "n": 17,
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "n": 10,
+          "x": 42,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "n": 7,
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "poste": "GK",
+          "n": "",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "RB",
+          "n": 2,
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 5,
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "CB",
+          "n": 15,
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "equipe": "B",
+          "poste": "LB",
+          "n": 3,
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 16,
+          "x": 62,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "equipe": "B",
+          "poste": "CM",
+          "n": 11,
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "n": 10,
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 55,
+          "y": 25,
+          "w": 25,
+          "h": 50,
+          "couleur": "vert",
+          "label": "LANE"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "choc": "huge *lanes*",
+      "texte": "That leaves huge lanes wide open."
+    }
+  ]
+}

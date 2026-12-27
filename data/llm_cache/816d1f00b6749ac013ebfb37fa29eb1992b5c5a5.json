@@ -1,0 +1,367 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Chelsea",
+      "couleur": "#034694"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE COUNTER TRAP",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Puyol",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Pique",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Cech",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Ivanovic",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Terry",
+          "n": 26,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Cahill",
+          "n": 24,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Cole",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Lampard",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Mikel",
+          "n": 12,
+          "poste": "DM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Drogba",
+          "n": 11,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            60,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "COMPACT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "blocked",
+          "sur": "man_mid1"
+        }
+      ],
+      "focus": "man_mid1",
+      "texte": "So how did rival managers finally stop this tactical nightmare? They had to adapt."
+    },
+    {
+      "type": "terrain",
+      "titre": "CHELSEA'S DEFENSE",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            80,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "man_def3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 12,
+          "h": 40,
+          "couleur": "vert",
+          "label": "BLOCK"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "tight",
+          "sur": "man_def2"
+        }
+      ],
+      "focus": "man_def2",
+      "texte": "Chelsea defeated Barcelona in the Champions League semi-finals using a compact *midfield* structure."
+    },
+    {
+      "type": "terrain",
+      "titre": "DENYING SPACE",
+      "ballon": "mid2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid2",
+          "a": [
+            62,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid2",
+          "a": "fwd2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 42,
+          "w": 10,
+          "h": 16,
+          "couleur": "rouge",
+          "label": "NO SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "denied",
+          "sur": "man_mid2"
+        }
+      ],
+      "focus": "man_mid2",
+      "texte": "Diego Simeone utilized a compact formation with defensive midfielders to deny Barcelona vital space."
+    },
+    {
+      "type": "terrain",
+      "titre": "GERMAN POWER",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            62,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "mid2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 25,
+          "w": 20,
+          "h": 50,
+          "couleur": "rouge",
+          "label": "OVERWHELM"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "four nil",
+          "sur": "man_mid1"
+        }
+      ],
+      "focus": "man_mid1",
+      "texte": "Bayern Munich later defeated Barcelona four-nil in the first leg of the Champions League *semi-finals*."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE LEGACY",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            48,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 30,
+          "h": 40,
+          "couleur": "vert",
+          "label": "LEGACY"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "what's left",
+          "sur": "fwd2"
+        }
+      ],
+      "focus": "fwd2",
+      "texte": "What remains of this legacy today in modern football?"
+    }
+  ]
+}

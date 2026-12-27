@@ -1,0 +1,1095 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            38,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 32,
+          "y": 38,
+          "w": 20,
+          "h": 24,
+          "couleur": "vert",
+          "label": "MIDFIELD ZONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "dropping deep",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "texte": "You witness Lionel Messi frequently deployed in a false nine role, moving deep into midfield to draw defenders."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 75,
+          "y": 45
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            72,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            72,
+            48
+          ],
+          "style": "adverse"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "stepping up",
+          "sur": "man_def2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def2",
+      "texte": "By positioning himself there, Messi provided the team with a *crucial* numerical advantage."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 72,
+          "y": 48
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "ZONE VACATED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "ghost in the middle",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def2",
+      "texte": "How did the opposition defense react to this ghost in the middle?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 72,
+          "y": 48
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "etiquettes": [
+        {
+          "texte": "that's insane",
+          "sur": "man_def3"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def3",
+      "texte": "And look at this. That's insane. You're the centre-back facing a phantom."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 72,
+          "y": 48
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "etiquettes": [
+        {
+          "texte": "wait",
+          "sur": "man_def3"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def3",
+      "texte": "Wait. Do you follow him out or hold your line?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NUMERIC OVERLOAD",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "equipe": "A",
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "equipe": "A",
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "poste": "CF",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "equipe": "B",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "equipe": "B",
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 72,
+          "y": 48
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "equipe": "B",
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "equipe": "B",
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "equipe": "B",
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "equipe": "B",
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "liens": [
+        [
+          "fwd2",
+          "mid2",
+          "mid3"
+        ]
+      ],
+      "etiquettes": [
+        {
+          "texte": "breaking the line",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "mid2",
+      "focus": "fwd2",
+      "texte": "Gone. Passing options open up instantly across the pitch. What happens next?"
+    }
+  ]
+}

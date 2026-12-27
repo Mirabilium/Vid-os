@@ -1,0 +1,471 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Elite Defense",
+      "couleur": "#004d98"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL PROMISE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "def2",
+          "nom": "Puyol",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "def3",
+          "nom": "Pique",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            42,
+            50
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "ZONE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "false nine trap",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "choc": "elite *defences*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE NEW MANAGER",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "2008 start",
+          "sur": "mid2"
+        }
+      ],
+      "ballon": "mid2",
+      "focus": "mid2",
+      "choc": "*tactical* revolution"
+    },
+    {
+      "type": "terrain",
+      "titre": "COLLECTIVE BRILLIANCE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            48,
+            65
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "mid3",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "teamwork",
+          "sur": "mid3"
+        }
+      ],
+      "ballon": "mid3",
+      "focus": "mid3",
+      "choc": "pure *brilliance*"
+    },
+    {
+      "type": "terrain",
+      "titre": "MIDFIELD CONTROL",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "midfield",
+          "sur": "mid1"
+        }
+      ],
+      "ballon": "mid1",
+      "focus": "mid1",
+      "choc": "every *week*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DROP",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 42,
+          "y": 42,
+          "w": 18,
+          "h": 16,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "deep space",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd2",
+      "choc": "dropped *deep*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE DILEMMA",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "danger"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "step up?",
+          "sur": "man_def2"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def2",
+      "choc": "centre-back *steps*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE CHAOS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            78,
+            60
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "man_def2",
+          "a": "man_def3",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "GAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "chaos",
+          "sur": "man_def3"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "man_def3",
+      "choc": "massive *chaos*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE OPEN LANE",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            60,
+            20
+          ]
+        }
+      ],
+      "flèches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 58,
+          "y": 15,
+          "w": 22,
+          "h": 25,
+          "couleur": "vert",
+          "label": "LANE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "wide open",
+          "sur": "fwd1"
+        }
+      ],
+      "ballon": "fwd2",
+      "focus": "fwd1",
+      "cta": true,
+      "choc": "lanes *open*"
+    }
+  ]
+}

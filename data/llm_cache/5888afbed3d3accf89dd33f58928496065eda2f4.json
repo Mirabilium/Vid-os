@@ -1,0 +1,334 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Chelsea",
+      "couleur": "#034694"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE COUNTER TACTIC",
+      "texte": "So how did rival managers finally *stop* this?",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Ter Stegen",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "n": 14,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Alba",
+          "n": 18,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Cech",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Ivanovic",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Terry",
+          "n": 26,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Cahill",
+          "n": 24,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Cole",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Lampard",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Mikel",
+          "n": 12,
+          "poste": "DM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Drogba",
+          "n": 11,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "liens": []
+    },
+    {
+      "type": "terrain",
+      "titre": "CHELSEA'S BLOCK",
+      "texte": "Chelsea defeated Barcelona in the Champions League semi-finals using a *compact* midfield structure.",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            68,
+            45
+          ]
+        },
+        {
+          "id": "man_mid2",
+          "a": [
+            68,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "man_mid2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "vert",
+          "label": "COMPACT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "blocked",
+          "sur": "man_mid1"
+        }
+      ],
+      "liens": [
+        [
+          "man_mid1",
+          "man_mid2",
+          "man_def2"
+        ]
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "DENYING SPACE",
+      "texte": "Diego Simeone utilized a compact formation with defensive midfielders to deny Barcelona vital space.",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            75,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def3",
+          "a": "fwd2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 48,
+          "y": 40,
+          "w": 10,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "NO SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "shut down",
+          "sur": "man_def3"
+        }
+      ],
+      "liens": []
+    },
+    {
+      "type": "terrain",
+      "titre": "BAYERN'S BLOW",
+      "texte": "Bayern Munich later defeated Barcelona *four* nil.",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_fwd1",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_fwd1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "4-0",
+          "sur": "man_fwd1"
+        }
+      ],
+      "liens": []
+    },
+    {
+      "type": "terrain",
+      "titre": "THE ENDURING LEGACY",
+      "texte": "What remains of this *legacy* today?",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "legacy",
+          "sur": "fwd2"
+        }
+      ],
+      "liens": []
+    }
+  ]
+}

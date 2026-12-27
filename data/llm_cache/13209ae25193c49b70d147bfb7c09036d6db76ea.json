@@ -1,0 +1,501 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "faits": [
+        "F11"
+      ],
+      "texte": "Pep Guardiola's tactical inspiration drew heavily from his time learning *Total* Football under Johan Cruyff.",
+      "choc": "Total",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "LB",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "CM",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "CB",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "CM",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "CM",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            52,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 40,
+          "w": 15,
+          "h": 20,
+          "couleur": "vert",
+          "label": "ROOTS"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Cruyff",
+          "sur": "fwd2"
+        }
+      ],
+      "focus": "fwd2",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "You see it in every single pass.",
+      "choc": "every single *pass*",
+      "ballon": "mid1",
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        },
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            32
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "vert",
+          "label": "SHAPE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "passing lane",
+          "sur": "mid2"
+        }
+      ],
+      "focus": "mid1",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "That's insane.",
+      "choc": "that's *insane*",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            45
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            80,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_def2",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 35,
+          "w": 20,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "drop deep",
+          "sur": "fwd2"
+        }
+      ],
+      "focus": "fwd2",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "Wait.",
+      "choc": "*wait*",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            75,
+            40
+          ]
+        },
+        {
+          "id": "man_def3",
+          "a": [
+            75,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 30,
+          "w": 15,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "DILEMMA"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "step up",
+          "sur": "man_def2"
+        }
+      ],
+      "focus": "man_def2",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "If the centre-back steps up, chaos follows.",
+      "choc": "chaos *follows*",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            70,
+            40
+          ]
+        },
+        {
+          "id": "fwd1",
+          "a": [
+            70,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 65,
+          "y": 15,
+          "w": 20,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "open lane",
+          "sur": "fwd1"
+        }
+      ],
+      "focus": "man_def2",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "Gone.",
+      "choc": "*gone*",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": [
+            90,
+            20
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 10,
+          "w": 20,
+          "h": 25,
+          "couleur": "vert",
+          "label": "WIDE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "attack",
+          "sur": "fwd1"
+        }
+      ],
+      "focus": "fwd1",
+      "effet": "impact"
+    },
+    {
+      "type": "terrain",
+      "faits": [
+        "F11"
+      ],
+      "texte": "What specific problem did it solve against modern defenses?",
+      "choc": "modern *defenses*",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "man_def1",
+          "a": [
+            75,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def1",
+          "a": "fwd1",
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 70,
+          "y": 15,
+          "w": 15,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "PROBLEM"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "solve this",
+          "sur": "man_def1"
+        }
+      ],
+      "focus": "man_def1",
+      "effet": "impact"
+    }
+  ]
+}

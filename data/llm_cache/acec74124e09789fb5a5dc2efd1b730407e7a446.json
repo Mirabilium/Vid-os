@@ -1,0 +1,461 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Piqué",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Where did Pep Guardiola find his tactical *inspiration*?"
+    },
+    {
+      "type": "terrain",
+      "titre": "TOTAL FOOTBALL ROOTS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": [
+            40,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "He learned Total Football under Johan Cruyff."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PHILOSOPHY",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": [
+            48,
+            35
+          ],
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "That's the core root of his entire tactical *world*."
+    },
+    {
+      "type": "terrain",
+      "titre": "SHAPING MATCHES",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            68,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": [
+            68,
+            20
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "He built a philosophy that shaped every single match."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE MAIN PROBLEM",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            80,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            80,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "man_def2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_def2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "But what specific problem did it solve against deep blocks?"
+    },
+    {
+      "type": "terrain",
+      "titre": "LOW BLOCKS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            70,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": [
+            70,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "man_mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_mid1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Against low blocks, you're the centre-back facing a wall."
+    },
+    {
+      "type": "terrain",
+      "titre": "LOOK AT THIS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            80,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "man_def3",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_def3",
+      "stats": [],
+      "effet": "impact",
+      "texte": "And look at this setup right in front of you."
+    },
+    {
+      "type": "terrain",
+      "titre": "SITTING DEEP",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_fwd1",
+          "a": [
+            52,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "man_fwd1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_fwd1",
+      "stats": [],
+      "effet": "impact",
+      "texte": "They just sit deep and wait for your mistake."
+    },
+    {
+      "type": "terrain",
+      "titre": "INSANE WALL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "man_gk",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_gk",
+      "stats": [],
+      "effet": "impact",
+      "texte": "That's *insane* when you need to progress the ball."
+    },
+    {
+      "type": "terrain",
+      "titre": "WAIT",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            48,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Wait. How do you break that defensive wall?"
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE DILEMMA",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Ready for the defensive dilemma?"
+    }
+  ]
+}

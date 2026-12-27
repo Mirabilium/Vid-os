@@ -1,0 +1,383 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester",
+      "couleur": "#e41b17"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 75
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 38,
+          "y": 80
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 62,
+          "y": 80
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 80,
+          "y": 75
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 20,
+          "y": 25
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 80,
+          "y": 25
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van Der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 58,
+          "y": 22
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 75,
+          "y": 20
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 42,
+          "y": 35
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 58,
+          "y": 35
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 50,
+          "y": 48
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            52
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 45,
+          "w": 30,
+          "h": 15,
+          "couleur": "vert",
+          "label": "PHANTOM PIVOT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Total Football",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "fwd2",
+      "titre": "THE COMPLETE ANSWER",
+      "texte": "You now have the complete answer in three core ideas, starting with tactical evolution inspired by *Total Football*."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            65
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            42,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 40,
+          "y": 55,
+          "w": 20,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Dropping deep",
+          "sur": "fwd2"
+        }
+      ],
+      "ballon": "mid2",
+      "titre": "PHANTOM PIVOT",
+      "texte": "Second is the creation of the *Phantom Pivot* through Messi dropping deep."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            30,
+            20
+          ]
+        },
+        {
+          "id": "fwd3",
+          "a": [
+            70,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 15,
+          "w": 60,
+          "h": 20,
+          "couleur": "vert",
+          "label": "DOMINANCE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Fourth title",
+          "sur": "fwd3"
+        }
+      ],
+      "ballon": "fwd3",
+      "titre": "CHAMPIONS LEAGUE",
+      "texte": "And third, the total dominance of possession and space that secured their *fourth* Champions League title."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd3",
+          "a": [
+            70,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd3",
+          "a": [
+            70,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "3-1 win",
+          "sur": "fwd3"
+        }
+      ],
+      "ballon": [
+        70,
+        5
+      ],
+      "titre": "VICTORY",
+      "texte": "Barcelona dominated the match, winning 3-1 with goals from Pedro, Lionel Messi and David Villa."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            42,
+            60
+          ]
+        },
+        {
+          "id": "man_def3",
+          "a": [
+            58,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 35,
+          "y": 50,
+          "w": 30,
+          "h": 25,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "No defense",
+          "sur": "man_def2"
+        }
+      ],
+      "ballon": "man_def2",
+      "titre": "MODERN TEST",
+      "texte": "Now, answer this: could any modern center-back pairing survive the Phantom Pivot *today*?"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Subscribe for more tactical breakdowns.",
+        "Watch our full history of Guardiola's teams.",
+        "Drop a like if you love football history."
+      ],
+      "texte": "Like, subscribe and watch another long video on the channel."
+    }
+  ]
+}

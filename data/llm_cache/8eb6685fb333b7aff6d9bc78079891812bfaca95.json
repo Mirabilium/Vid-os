@@ -1,0 +1,521 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Rivals",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "COMPACT"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "tight block",
+          "sur": "man_mid1"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [
+        [
+          "man_mid1",
+          "man_mid2",
+          "man_def2"
+        ]
+      ],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "titre": "THE COUNTER TACTIC",
+      "stats": [
+        {
+          "label": "Block",
+          "valeur": "Compact",
+          "unite": ""
+        }
+      ],
+      "effet": "impact",
+      "texte": "So how'd they finally *stop* this?",
+      "faits": [
+        "F25"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            60,
+            45
+          ]
+        },
+        {
+          "id": "man_mid2",
+          "a": [
+            60,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_mid1",
+          "a": "fwd2",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 55,
+          "y": 35,
+          "w": 15,
+          "h": 30,
+          "couleur": "vert",
+          "label": "TRAPPED"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "squeeze",
+          "sur": "man_mid1"
+        }
+      ],
+      "ballon": "fwd2",
+      "liens": [
+        [
+          "man_mid1",
+          "man_mid2"
+        ]
+      ],
+      "ligne_hj": false,
+      "focus": "man_mid1",
+      "titre": "COMPACT MIDFIELD",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Chelsea squeezed the space right out.",
+      "faits": [
+        "F25"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            78,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_def2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "titre": "CHELSEA BLOCK",
+      "stats": [],
+      "effet": "impact",
+      "texte": "That's insane.",
+      "faits": [
+        "F25"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "def2",
+          "a": [
+            22,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def2",
+          "a": "mid1",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "def2",
+      "titre": "NO WAY THROUGH",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Wait.",
+      "faits": [
+        "F25"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            58,
+            45
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 50,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "WALL"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_mid1",
+      "titre": "SIMEONE'S WALL",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Simeone built a low block too.",
+      "faits": [
+        "F27"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_mid2",
+          "a": [
+            58,
+            55
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_mid2",
+      "titre": "DEFENSIVE MID",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Extra midfielders denied every passing lane.",
+      "faits": [
+        "F27"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            48,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "titre": "DENIED",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Gone.",
+      "faits": [
+        "F27"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            75,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_def3",
+      "titre": "BAYERN CRUSH",
+      "stats": [],
+      "effet": "impact",
+      "texte": "And Bayern smashed them 4-0.",
+      "faits": [
+        "F26"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_gk",
+          "a": [
+            95,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_gk",
+      "titre": "FOUR NIL",
+      "stats": [],
+      "effet": "impact",
+      "texte": "Four goals against.",
+      "faits": [
+        "F26"
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "titre": "THE LEGACY",
+      "stats": [],
+      "effet": "impact",
+      "texte": "What remains of this legacy today?",
+      "faits": [
+        "F26"
+      ]
+    }
+  ]
+}

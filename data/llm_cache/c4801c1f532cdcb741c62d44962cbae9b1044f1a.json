@@ -1,0 +1,406 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "TACTICAL BLUEPRINT",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60,
+          "equipe": "A"
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35,
+          "equipe": "A"
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van Der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60,
+          "equipe": "B"
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "Guardiola deploys a *four* three three formation right here."
+    },
+    {
+      "type": "terrain",
+      "titre": "INVERTED WINGERS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd1",
+          "a": [
+            60,
+            35
+          ]
+        },
+        {
+          "id": "fwd3",
+          "a": [
+            60,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": [
+            60,
+            35
+          ],
+          "style": "course"
+        },
+        {
+          "de": "fwd3",
+          "a": [
+            60,
+            65
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "He's got inverted wingers cutting inside constantly."
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACKING FLANKS",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "def1",
+          "a": [
+            40,
+            20
+          ]
+        },
+        {
+          "id": "def4",
+          "a": [
+            40,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "def1",
+          "a": [
+            40,
+            20
+          ],
+          "style": "course"
+        },
+        {
+          "de": "def4",
+          "a": [
+            40,
+            80
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "Look at the attacking full backs flying up the pitch."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE ANCHOR",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            24,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": [
+            24,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "Then defensive midfielder Sergio Busquets drops back."
+    },
+    {
+      "type": "terrain",
+      "titre": "EXTRA SHIELD",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 16,
+          "y": 35,
+          "w": 8,
+          "h": 30,
+          "couleur": "vert",
+          "label": "DEFENSE"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "He acts as an additional *defender* seamlessly."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRAL POWER",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "How does this setup empower the central star?"
+    },
+    {
+      "type": "terrain",
+      "titre": "DEFENSIVE WALL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "That's *insane*."
+    },
+    {
+      "type": "terrain",
+      "titre": "WAIT",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "Wait."
+    },
+    {
+      "type": "terrain",
+      "titre": "LOW BLOCK",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "They just sit *deep* against you."
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAK THE WALL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "How do you break that wall?"
+    },
+    {
+      "type": "terrain",
+      "titre": "DILEMMA",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "fwd2",
+      "texte": "Ready for the defensive dilemma?"
+    }
+  ]
+}

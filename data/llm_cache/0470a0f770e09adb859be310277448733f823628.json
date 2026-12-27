@@ -1,0 +1,624 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "FC Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "faits": [
+        "F19"
+      ],
+      "texte": "You watch the midfield trio orchestrate the play.",
+      "ballon": "mid1",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95,
+          "equipe": "A"
+        },
+        {
+          "id": "def1",
+          "nom": "Dani",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "def2",
+          "nom": "Piqué",
+          "n": 3,
+          "poste": "CB",
+          "x": 40,
+          "y": 85,
+          "equipe": "A"
+        },
+        {
+          "id": "def3",
+          "nom": "Mascherano",
+          "n": 14,
+          "poste": "CB",
+          "x": 60,
+          "y": 85,
+          "equipe": "A"
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "n": 22,
+          "poste": "LB",
+          "x": 80,
+          "y": 80,
+          "equipe": "A"
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 50,
+          "y": 65,
+          "equipe": "A"
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "n": 6,
+          "poste": "CM",
+          "x": 35,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "n": 8,
+          "poste": "CM",
+          "x": 65,
+          "y": 50,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 20,
+          "y": 25,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 40,
+          "equipe": "A"
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 80,
+          "y": 25,
+          "equipe": "A"
+        },
+        {
+          "id": "man_gk",
+          "nom": "Van der Sar",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def1",
+          "nom": "Fabio",
+          "n": 20,
+          "poste": "RB",
+          "x": 20,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def2",
+          "nom": "Ferdinand",
+          "n": 5,
+          "poste": "CB",
+          "x": 40,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def3",
+          "nom": "Vidic",
+          "n": 15,
+          "poste": "CB",
+          "x": 60,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "man_def4",
+          "nom": "Evra",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 30,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Carrick",
+          "n": 16,
+          "poste": "CM",
+          "x": 42,
+          "y": 42,
+          "equipe": "B"
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Giggs",
+          "n": 11,
+          "poste": "CM",
+          "x": 58,
+          "y": 42,
+          "equipe": "B"
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 50,
+          "y": 45,
+          "equipe": "B"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            38,
+            48
+          ]
+        },
+        {
+          "id": "mid3",
+          "a": [
+            62,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "focus": "mid1",
+      "choc": "orchestrate the *play*"
+    },
+    {
+      "type": "terrain",
+      "titre": "CRUCIAL ASSISTS",
+      "faits": [
+        "F19"
+      ],
+      "texte": "They provide crucial assists to dismantle the opposition's defensive structure.",
+      "ballon": "mid2",
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            35,
+            45
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            33
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 32,
+          "w": 30,
+          "h": 12,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "focus": "mid2",
+      "choc": "dismantle the *structure*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE IMPOSSIBLE CHOICE",
+      "faits": [],
+      "texte": "Center-backs were forced to choose between breaking their defensive line or leaving central midfield completely empty.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            38
+          ]
+        },
+        {
+          "id": "man_def3",
+          "a": [
+            60,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            40,
+            38
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 40,
+          "h": 8,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "focus": "man_def2",
+      "choc": "leaving central midfield *empty*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GRAND STAGE",
+      "faits": [],
+      "texte": "How did this execution play out on the grandest stage?",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            35
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd1",
+          "style": "passe"
+        }
+      ],
+      "focus": "fwd2",
+      "choc": "play out on the *stage*"
+    },
+    {
+      "type": "terrain",
+      "titre": "STEPPING UP",
+      "faits": [],
+      "texte": "If the centre-back steps up, that's insane space behind him.",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            26
+          ]
+        },
+        {
+          "id": "fwd1",
+          "a": [
+            25,
+            22
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": [
+            40,
+            26
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 10,
+          "w": 40,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "SPACE BEHIND"
+        }
+      ],
+      "focus": "man_def2",
+      "choc": "insane space *behind*"
+    },
+    {
+      "type": "terrain",
+      "titre": "HOLDING THE LINE",
+      "faits": [],
+      "texte": "And look at this. He holds his line instead.",
+      "ballon": "fwd1",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            30
+          ]
+        },
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "focus": "man_def2",
+      "choc": "holds his *line*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE POCKET",
+      "faits": [],
+      "texte": "Now Messi receives it right in the pocket.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            48
+          ]
+        },
+        {
+          "id": "man_mid1",
+          "a": [
+            45,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "focus": "fwd2",
+      "choc": "right in the *pocket*"
+    },
+    {
+      "type": "terrain",
+      "titre": "NO PRESSURE",
+      "faits": [],
+      "texte": "No midfielder tracks back fast enough to stop him.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "man_mid1",
+          "a": [
+            47,
+            46
+          ]
+        },
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "focus": "man_mid1",
+      "choc": "fast enough to *stop*"
+    },
+    {
+      "type": "terrain",
+      "titre": "WIDE OPEN",
+      "faits": [],
+      "texte": "The central zone is totally empty now.",
+      "ballon": "fwd3",
+      "mouvements": [
+        {
+          "id": "fwd3",
+          "a": [
+            75,
+            22
+          ]
+        },
+        {
+          "id": "man_def1",
+          "a": [
+            30,
+            28
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "fwd3",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 35,
+          "y": 30,
+          "w": 30,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "EMPTY ZONE"
+        }
+      ],
+      "focus": "fwd3",
+      "choc": "totally *empty*"
+    },
+    {
+      "type": "terrain",
+      "titre": "EVERY CHOICE WRONG",
+      "faits": [],
+      "texte": "Every single choice is wrong for the defense.",
+      "ballon": "fwd3",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            42,
+            31
+          ]
+        },
+        {
+          "id": "man_def3",
+          "a": [
+            58,
+            31
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "man_def3",
+          "style": "danger"
+        }
+      ],
+      "focus": "man_def2",
+      "choc": "every single *choice*"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PHANTOM",
+      "faits": [],
+      "texte": "You're facing a phantom who just roams freely.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            50
+          ]
+        },
+        {
+          "id": "man_def2",
+          "a": [
+            40,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": [
+            50,
+            60
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "fwd2",
+      "choc": "facing a *phantom*"
+    },
+    {
+      "type": "terrain",
+      "titre": "WHAT NEXT",
+      "faits": [],
+      "texte": "What happens next on the pitch?",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            60,
+            55
+          ]
+        },
+        {
+          "id": "fwd2",
+          "a": [
+            50,
+            58
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid3",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "focus": "fwd2",
+      "choc": "what happens *next*"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "choc": "Total *Football*",
+      "texte": "Guardiola's tactical inspiration drew heavily from his time learning Total Football under Johan Cruyff.",
+      "ballon": "gk",
+      "pions": [
+        {
+          "id": "gk",
+          "equipe": "A",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "equipe": "A",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "equipe": "A",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "equipe": "A",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "equipe": "A",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "equipe": "A",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50,
+          "nom": "Busquets"
+        },
+        {
+          "id": "mid2",
+          "equipe": "A",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "equipe": "A",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "equipe": "A",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20,
+          "nom": "Pedro"
+        },
+        {
+          "id": "fwd2",
+          "equipe": "A",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50,
+          "nom": "Messi"
+        },
+        {
+          "id": "fwd3",
+          "equipe": "A",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80,
+          "nom": "Villa"
+        },
+        {
+          "id": "man_gk",
+          "equipe": "B",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "equipe": "B",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "equipe": "B",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "equipe": "B",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "equipe": "B",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "equipe": "B",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "equipe": "B",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "equipe": "B",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50,
+          "nom": "Rooney"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "mid1",
+          "a": [
+            38,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "fwd2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Cruyff root",
+          "sur": "mid1"
+        }
+      ],
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid1",
+      "faits": [
+        "F11"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "MASTERCLASS ROOTS",
+      "choc": "that's *insane*",
+      "texte": "You need to look back at Guardiola's time learning Total Football under Johan Cruyff.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "fwd2",
+      "faits": [
+        "F11"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "PHILOSOPHY SHAPE",
+      "choc": "every single *match*",
+      "texte": "This foundation shaped how his teams would later approach every single match.",
+      "ballon": "fwd2",
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "mid2",
+      "faits": [
+        "F11"
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "TACTICAL PROBLEM",
+      "choc": "modern *defenses*",
+      "texte": "What specific problem did it solve against modern defenses?",
+      "ballon": "mid2",
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            80,
+            42
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "man_def2",
+          "a": "fwd2",
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 75,
+          "y": 35,
+          "w": 10,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "TRAP"
+        }
+      ],
+      "etiquettes": [],
+      "liens": [],
+      "ligne_hj": false,
+      "focus": "man_def2",
+      "faits": [
+        "F11"
+      ]
+    }
+  ]
+}

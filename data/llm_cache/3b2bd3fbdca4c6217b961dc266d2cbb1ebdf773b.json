@@ -1,0 +1,345 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Manchester United",
+      "couleur": "#da291c"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF'S LEGACY",
+      "ballon": "fwd2",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Defender",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Sergio Busquets",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Midfielder",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Midfielder",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Lionel Messi",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "David Villa",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "n": "",
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "Defender",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "Defender",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "Defender",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "Defender",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "Midfielder",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "Midfielder",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "Wayne Rooney",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [
+        "F11"
+      ],
+      "texte": "Pep Guardiola drew his tactical inspiration straight from Johan Cruyff's Total Football."
+    },
+    {
+      "type": "terrain",
+      "titre": "TOTAL FOOTBALL",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fwd2",
+          "a": "man_mid1",
+          "style": "course"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "root",
+          "sur": "fwd2"
+        }
+      ],
+      "faits": [
+        "F11"
+      ],
+      "texte": "That philosophy shaped every single match."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PROBLEM",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            78,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "LOW BLOCK"
+        }
+      ],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "What specific problem did it solve against modern defenses?"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE WALL",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 80,
+          "y": 20,
+          "w": 10,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "DEFENSIVE WALL"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "deep",
+          "sur": "man_def2"
+        }
+      ],
+      "faits": [],
+      "texte": "You're the centre-back, and look at this wall."
+    },
+    {
+      "type": "terrain",
+      "titre": "SITTING DEEP",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def3",
+          "a": [
+            78,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "They just sit *deep*."
+    },
+    {
+      "type": "terrain",
+      "titre": "INSANE BLOCK",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "That's *insane*."
+    },
+    {
+      "type": "terrain",
+      "titre": "WAIT",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "Wait."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE WALL",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "How do you break that wall?"
+    },
+    {
+      "type": "terrain",
+      "titre": "NEXT DILEMMA",
+      "ballon": "fwd2",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "faits": [],
+      "texte": "Ready for the *defensive* dilemma?"
+    }
+  ]
+}

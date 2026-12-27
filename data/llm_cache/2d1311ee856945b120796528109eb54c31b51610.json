@@ -1,0 +1,372 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "CRUYFF FOUNDATION",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Valdes",
+          "equipe": "A",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "def1",
+          "nom": "Dani Alves",
+          "equipe": "A",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "def2",
+          "nom": "Pique",
+          "equipe": "A",
+          "n": 3,
+          "poste": "CB",
+          "x": 18,
+          "y": 40
+        },
+        {
+          "id": "def3",
+          "nom": "Puyol",
+          "equipe": "A",
+          "n": 4,
+          "poste": "CB",
+          "x": 18,
+          "y": 60
+        },
+        {
+          "id": "def4",
+          "nom": "Abidal",
+          "equipe": "A",
+          "n": 5,
+          "poste": "LB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "mid1",
+          "nom": "Busquets",
+          "equipe": "A",
+          "n": 16,
+          "poste": "DM",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "mid2",
+          "nom": "Xavi",
+          "equipe": "A",
+          "n": 6,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "mid3",
+          "nom": "Iniesta",
+          "equipe": "A",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 65
+        },
+        {
+          "id": "fwd1",
+          "nom": "Pedro",
+          "equipe": "A",
+          "n": 17,
+          "poste": "RW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "fwd2",
+          "nom": "Messi",
+          "equipe": "A",
+          "n": 10,
+          "poste": "CF",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "fwd3",
+          "nom": "Villa",
+          "equipe": "A",
+          "n": 7,
+          "poste": "LW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "man_gk",
+          "nom": "GK",
+          "equipe": "B",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "man_def1",
+          "nom": "RB",
+          "equipe": "B",
+          "n": 2,
+          "poste": "RB",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "man_def2",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 5,
+          "poste": "CB",
+          "x": 82,
+          "y": 40
+        },
+        {
+          "id": "man_def3",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 15,
+          "poste": "CB",
+          "x": 82,
+          "y": 60
+        },
+        {
+          "id": "man_def4",
+          "nom": "LB",
+          "equipe": "B",
+          "n": 3,
+          "poste": "LB",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "man_mid1",
+          "nom": "CM",
+          "equipe": "B",
+          "n": 16,
+          "poste": "CM",
+          "x": 65,
+          "y": 40
+        },
+        {
+          "id": "man_mid2",
+          "nom": "CM",
+          "equipe": "B",
+          "n": 11,
+          "poste": "CM",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "man_fwd1",
+          "nom": "ST",
+          "equipe": "B",
+          "n": 10,
+          "poste": "ST",
+          "x": 55,
+          "y": 50
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid1",
+      "texte": "Where did Pep find his *tactical* inspiration?"
+    },
+    {
+      "type": "terrain",
+      "titre": "TOTAL FOOTBALL",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid2",
+          "a": [
+            48,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid1",
+          "a": "mid2",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid2",
+      "texte": "He learned Total Football under Johan Cruyff."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE ROOT",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mid3",
+          "a": [
+            48,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mid2",
+          "a": "mid3",
+          "style": "passe"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "That's the root of his whole philosophy."
+    },
+    {
+      "type": "terrain",
+      "titre": "EVERY MATCH",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "def2",
+          "a": [
+            22,
+            40
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "It shaped how his teams approach every match."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PROBLEM",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_fwd1",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "But what specific problem did it solve?"
+    },
+    {
+      "type": "terrain",
+      "titre": "LOW BLOCK",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "man_def2",
+          "a": [
+            78,
+            40
+          ]
+        },
+        {
+          "id": "man_def3",
+          "a": [
+            78,
+            60
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 30,
+          "w": 10,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "BLOCK"
+        }
+      ],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "Against modern defenses, they just sit *deep*."
+    },
+    {
+      "type": "terrain",
+      "titre": "CENTRE BACK",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "fwd2",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "You're the centre-back, and look at this."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE WALL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "That's *insane*."
+    },
+    {
+      "type": "terrain",
+      "titre": "BREAK THE WALL",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "Wait. How do you break that wall?"
+    },
+    {
+      "type": "terrain",
+      "titre": "DILEMMA",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": "mid3",
+      "texte": "Ready for the *defensive* dilemma?"
+    }
+  ]
+}
