@@ -78,4 +78,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-27 · REMISE · **The 80th-Minute Sub: The Sulker vs The Spark** : Subbed on with ten minutes remaining, one winger walks onto the pitch sulking because he didn't start. The other sprints straight into the high press, forcing a turnover on his very first sequence. (youtube, tiktok, instagram)
 - 2026-12-27 · MOTIVATION · **The Quiet Grinder vs The Neon Highlight Hunter** : A young winger spends two hours recording aesthetic skills for his profile while his teammate finishes five extra defensive sprints in complete silence. (youtube, instagram)
 - 2026-12-27 · DELIRE · **The Goalkeeper Who Claimed a Meteor** : A struggling relegation-threatened goalkeeper faces an incoming interstellar space rock instead of a standard penalty kick and calmly claims it out of the air like a routine cross. (youtube, instagram)
+- 2026-12-27 · BMOTIVATION · **The Benchwarmer's Ego vs The Ready Mindset** : One player complains on his phone about zero minutes, while the veteran stays locked in, knowing the game can call his name at any second. (youtube, instagram)
 <!-- videos-postees:fin -->
