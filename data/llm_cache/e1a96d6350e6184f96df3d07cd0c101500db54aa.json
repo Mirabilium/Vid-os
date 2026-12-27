@@ -1,0 +1,154 @@
+{
+  "accroches_testees": [
+    "You want the million-dollar contract, but you skip the ten-dollar session.",
+    "Why do rookies buy sports cars while veterans build private pitches?",
+    "A massive contract won't fix a broken training routine.",
+    "You spent your entire signing bonus before taking a single free kick.",
+    "Ten million dollars in the bank, zero touches on the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's Bench vs The Veteran's Contract",
+  "accroche": {
+    "petit": "Million dollar contract",
+    "grand": "Ten dollar session"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "chambre",
+      "personnages": [
+        {
+          "id": "rookie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "texte": "You want the million-dollar contract, but you skip the ten-dollar session."
+    },
+    {
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "rookie",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "texte": "Flashy keys arrive before the first morning touch."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "veteran",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "While the veteran quietly builds a pitch behind his house."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "rookie",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "texte": "Bank accounts grow empty when the legs stop working."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "veteran",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "texte": "You want the million-dollar contract."
+    }
+  ],
+  "youtube": {
+    "titre": "The Rookie's Bench vs The Veteran's Contract",
+    "description": "Talent pays the bills, but routine keeps you on the pitch. Send this to a teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Flashy cars or private pitches? Tag your teammate who skips the gym.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#rookie",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "Flashy cars or private pitches? Send this to your teammate who skips the morning session.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#rookie",
+      "#training"
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "id": "20261227-085403-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-27T08:54:03+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T20:00:00+01:00",
+  "concept": {
+    "titre": "The $300 Cleats vs The Brick Wall",
+    "histoire": "One player thinks expensive neon gear will instantly fix his weak foot, while the other kicks a scuffed ball against a brick wall for two hours in the rain. Talent isn't bought in a box; it's hammered against concrete until your touch never fails.",
+    "premiere_phrase": "You spent three hundred dollars on new boots, but your first touch still bounces three yards away.",
+    "recherche_wikipedia": [
+      "Association football",
+      "Football boot"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "8f552fa5d8ab"
+  },
+  "facts": {},
+  "script": {
+    "compteur": 3,
+    "accroches_testees": [
+      "You spent three hundred dollars on new boots.",
+      "Expensive neon boots won't fix your weak foot.",
+      "Your first touch still bounces three yards away.",
+      "New cleats can't buy you a clean trap.",
+      "Three hundred dollars for boots and a terrible touch."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The $300 Cleats vs The Brick Wall",
+    "accroche": {
+      "petit": "Three hundred dollars",
+      "grand": "ZEROS TOUCH"
+    },
+    "plans": [
+      {
+        "texte": "You spent three hundred dollars on new boots, but your first touch still bounces three yards away.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "GEAR BUYER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.7,
+            "de": 0,
+            "a": 0,
+            "texte": ""
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Level one, unboxing neon boxes while your basics stay broken.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "pose_brique",
+            "vers": 0.4,
+            "label": "BOX OPENER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "table",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "BOX"
+          }
+        ],
+        "etape": 1,
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Level two, blaming the pitch when the pass misses by five meters.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "doute",
+            "puis": "marche",
+            "vers": 0.6,
+            "label": "EXCUSE MAKER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "etape": 2,
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The third one ends careers quietly in the dark.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "tete_basse",
+            "puis": "assis",
+            "vers": 0.2,
+            "label": "BENCH WARMER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": "WALL"
+          }
+        ],
+        "etape": 3,
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Talent is hammered against concrete until your touch never fails.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "celebre",
+            "vers": 0.6,
+            "label": "WALL GRINDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.7,
+            "de": 0.5,
+            "a": 0.5,
+            "texte": "CONCRETE"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to the teammate who buys boots instead of training.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "REALITY",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "2027"
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The $300 Cleats vs The Brick Wall",
+      "description": "Expensive gear won't fix a weak first touch. Send this to your teammate.",
+      "hashtags": [
+        "#football",
+        "#firsttouch",
+        "#training",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "Stop buying boots and start hitting the wall. Tag your teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#training",
+        "#mindset"
+      ]
+    },
+    "instagram": {
+      "description": "New boots don't make a player. Send this to the friend who needs to hear it.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#drills",
+        "#grind"
+      ]
+    },
+    "narration": "You spent three hundred dollars on new boots, but your first touch still bounces three yards away. Level one, unboxing neon boxes while your basics stay broken. Level two, blaming the pitch when the pass misses by five meters. The third one ends careers quietly in the dark. Talent is hammered against concrete until your touch never fails. Send this to the teammate who buys boots instead of training.",
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche un peu en nécessitant un temps d'adaptation visuel et le texte répète partiellement l'oral sans apporter un angle immédiatement percutant pour un viewer sans son. Le scénario est bien rythmé et monte crescendo avec une vraie progression logique. Les plans illustrent parfaitement les propos, mais l'ouverture manque d'un électrochoc visuel instantané pour briser le scroll. ; RELECTURE : accroche trop lente (17 mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension"
+    },
+    "note": 86,
+    "sain": true
+  },
+  "refus": "86/100 au mieux"
+}

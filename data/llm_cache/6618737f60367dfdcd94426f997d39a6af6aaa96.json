@@ -1,0 +1,182 @@
+{
+  "triple": true,
+  "promesse": "the defense chasing shadows",
+  "accroches_testees": [
+    "You never pass the ball.",
+    "What if you stopped dribbling entirely?",
+    "Watch the defense chase shadows.",
+    "Zero dribbles completely breaks defense.",
+    "Can you score without a bounce?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Point Guard Who Never Dribbled",
+  "accroche": {
+    "petit": "NO DRIBBLES",
+    "grand": "PURE PASSING"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.6
+        ],
+        "a": [
+          0.5,
+          0.6
+        ],
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "You never bounce the ball."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "One rule changes everything."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": [
+          0.7,
+          0.4
+        ],
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Watch defenders chase shadows."
+    },
+    {
+      "type": "pixel",
+      "decor": "parquet",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.7,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Send this to your ballhog friend."
+    }
+  ],
+  "youtube": {
+    "titre": "The Point Guard Who Never Dribbled",
+    "description": "What happens when a point guard attacks using only rapid one-touch passes instead of dribbling?",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#pointguard"
+    ]
+  },
+  "tiktok": {
+    "description": "What if a point guard advanced the ball with zero dribbles? Send this to your ballhog teammate.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "Zero dribbles means the defense never sets. Tag a teammate who refuses to pass.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#hoops"
+    ]
+  }
+}

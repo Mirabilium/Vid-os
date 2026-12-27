@@ -1,0 +1,1000 @@
+{
+  "accroches_testees": [
+    "You think chipping the keeper is cocky.",
+    "In 1976, one penalty changed physics forever.",
+    "Chipping a keeper takes arrogance or pure math.",
+    "Goalkeepers commit early on every single penalty.",
+    "Antonín Panenka risked everything on simple gravity."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1976 Math Trick That Invented the Panenka",
+  "accroche": {
+    "petit": "1976 EURO FINAL",
+    "grand": "MATH TRICK"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Czechoslovakia",
+      "couleur": "#d7141a"
+    },
+    "B": {
+      "nom": "West Germany",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "EURO 1976 SHOOTOUT",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 16,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "panenka",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        11
+      ],
+      "focus": "panenka",
+      "texte": "You think chipping the keeper is cocky."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE CALCULATION",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 14,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "panenka",
+          "a": [
+            34,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "panenka",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        11
+      ],
+      "focus": "panenka",
+      "texte": "In 1976, Antonín Panenka calculated the odds."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GOALKEEPER BIAS",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 12,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "gkB",
+          "a": [
+            18,
+            4
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            4
+          ],
+          "a": [
+            18,
+            4
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [
+        {
+          "x": 26,
+          "y": 2,
+          "w": 16,
+          "h": 6,
+          "couleur": "vert",
+          "label": "OPEN SPACE"
+        }
+      ],
+      "ballon": [
+        34,
+        11
+      ],
+      "texte": "Goalkeepers commit early to reach the posts."
+    },
+    {
+      "type": "terrain",
+      "titre": "MID-AIR COMMITMENT",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 18,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 12,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "gkB",
+          "a": [
+            12,
+            4
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            11
+          ],
+          "a": [
+            34,
+            6
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": [
+        34,
+        6
+      ],
+      "effet": "impact",
+      "texte": "While the keeper dived mid-air..."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GENTLE LOB",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 12,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 12,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            6
+          ],
+          "a": [
+            34,
+            2
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ],
+      "texte": "...Panenka softly chipped it down the middle."
+    },
+    {
+      "type": "terrain",
+      "titre": "HISTORIC VICTORY",
+      "pions": [
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 12,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 12,
+          "nom": "Panenka"
+        },
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 52
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 24,
+          "y": 52
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 52
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 32,
+          "y": 52
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 36,
+          "y": 52
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 52
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 44,
+          "y": 52
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 48,
+          "y": 52
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 24,
+          "y": 55
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 32,
+          "y": 55
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 36,
+          "y": 55
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 44,
+          "y": 55
+        }
+      ],
+      "stats": [
+        {
+          "label": "Shootout score",
+          "valeur": "5-3",
+          "unite": ""
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ],
+      "texte": "Czechoslovakia won their only European title five to three."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Goalkeeper dives early",
+        "Soft lob down the middle",
+        "Euro 1976 trophy won"
+      ],
+      "texte": "Is the Panenka genius or pure luck?"
+    }
+  ],
+  "youtube": {
+    "titre": "How Antonín Panenka Invented Football's Coldest Trick",
+    "description": "Antonín Panenka scored the winning penalty for Czechoslovakia in the Euro 1976 final against West Germany. Discover the mechanics behind his famous chipped penalty.",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#PenaltyTrick"
+    ]
+  },
+  "tiktok": {
+    "description": "Antonín Panenka Euro 1976 penalty explained! Genius or pure luck? Tag your penalty taker!",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#PenaltyTrick"
+    ]
+  },
+  "instagram": {
+    "description": "Antonín Panenka Euro 1976 penalty decoded. Send this to the teammate who always tries to chip the goalkeeper!",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#PenaltyTrick"
+    ]
+  }
+}

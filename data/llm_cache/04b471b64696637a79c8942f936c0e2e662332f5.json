@@ -1,0 +1,156 @@
+{
+  "accroches_testees": [
+    "You cannot post your way into the starting XI.",
+    "Your highlights mean nothing when your legs are empty.",
+    "Two hours on camera won't save your defensive positioning.",
+    "You want the starting spot, but you skip the quiet work.",
+    "Viral clips don't track back when you lose the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Quiet Grinder vs The Neon Highlight Hunter",
+  "accroche": {
+    "petit": "Viral clips",
+    "grand": "won't save you"
+  },
+  "plans": [
+    {
+      "texte": "You cannot post your way into the starting XI when your legs are empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "puis": "pousse",
+          "vers": 0.3,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.7,
+          "label": "THE HUNTER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While you film angles for your profile, your teammate finishes five extra defensive sprints.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.8,
+          "de": 0.2,
+          "a": 0.8,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The algorithm forgets your goals by Monday. The coach never forgets your missed tackles.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "THE HUNTER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Earn the shirt or keep scrolling.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "STARTING XI",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Quiet Grinder vs The Neon Highlight Hunter",
+    "description": "Hard work beats aesthetics every single time on the pitch. Send this to your teammate who spends too much time filming.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "You cannot post your way into the starting XI. Send this to the winger who forgets to track back.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grind",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "The algorithm won't save your defensive positioning. Tag that one teammate who needs to see this.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#workrate",
+      "#mentality"
+    ]
+  }
+}

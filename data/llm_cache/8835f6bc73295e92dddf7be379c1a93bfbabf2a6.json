@@ -1,0 +1,149 @@
+{
+  "accroches_testees": [
+    "Signing the big deal kills your hunger.",
+    "Flashy cars replace the training ground.",
+    "Millions in the bank change your priorities.",
+    "You sign the massive deal and stop grinding.",
+    "The rookie buys the whip while veterans build."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's Bench vs The Veteran's Contract",
+  "accroche": {
+    "petit": "Big contract",
+    "grand": "Zero grind"
+  },
+  "plans": [
+    {
+      "texte": "Signing the big deal kills your hunger.",
+      "type": "pixel",
+      "decor": "chambre",
+      "personnages": [
+        {
+          "id": "rookie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "New sports cars fill your driveway.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "rookie",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the real difference.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Quiet practice beats loud spending.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "veteran",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Check your teammate.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "veteran",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rookie's Bench vs The Veteran's Contract",
+    "description": "Why some players keep grinding after the big payday while others stop. Send this to your teammate.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "The rookie buys cars, the veteran builds a pitch. Send this to the hardest worker you know.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#rookie"
+    ]
+  },
+  "instagram": {
+    "description": "Contract money vs private training pitch. Who are you taking in your team? Send this to a friend.",
+    "hashtags": [
+      "#soccer",
+      "#grind",
+      "#veteran"
+    ]
+  }
+}

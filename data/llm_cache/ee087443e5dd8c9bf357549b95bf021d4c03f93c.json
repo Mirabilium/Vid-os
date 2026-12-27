@@ -1,0 +1,145 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Most keepers fear free kicks, not space rocks.",
+    "You can stop a volley, but not a meteor.",
+    "Facing a meteor is tougher than penalties.",
+    "Your keeper stops shots, not falling planets.",
+    "Nobody trains for an extinction level meteor."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper vs The Meteor",
+  "accroche": {
+    "petit": "EXTINCTION LEVEL",
+    "grand": "MEEETEEOR"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Most keepers fear free kicks, not space rocks.",
+      "etape": 1
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Big Dave just claims it like a cross.",
+      "etape": 2
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Clean sheets only.",
+      "etape": 3
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Claimed a Meteor",
+    "description": "When a relegation threatened keeper faces an interstellar space rock.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When a relegation threatened keeper faces an interstellar space rock. Send this to your static keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#space"
+    ]
+  },
+  "instagram": {
+    "description": "When a relegation threatened keeper faces an interstellar space rock. Send this to your static keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  }
+}

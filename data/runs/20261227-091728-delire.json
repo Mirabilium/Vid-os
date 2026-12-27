@@ -1,0 +1,183 @@
+{
+  "id": "20261227-091728-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-27T09:17:28+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T20:00:00+01:00",
+  "concept": {
+    "titre": "Kanye West at the Tactical Board",
+    "histoire": "A legendary music producer storms into a mid-table Premier League club's locker room at halftime to redesign the formation entirely around a single bassline. The manager simply nods and hands him the tactics board while the players look completely confused.",
+    "premiere_phrase": "When your team is down two goals at halftime and a musical genius hijacks the tactics board to explain why the low block is spiritually uninspired.",
+    "recherche_wikipedia": [
+      "Kanye West",
+      "Zakk Wylde"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 9,
+    "fingerprint": "49cfe97e8d28"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "When your team is down two goals at halftime and a musical genius hijacks the tactics board.",
+      "Kanye West redesigns a Premier League club's formation entirely around a single bassline.",
+      "Can an 808 bassline fix a leaky defense in the Premier League?",
+      "Why does Kanye West demand a 4-3-3 sub-bass formation at halftime?",
+      "Your manager just handed his tactics board to a rapper."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Kanye Redesigns Premier League Tactics",
+    "accroche": {
+      "petit": "Halftime panic",
+      "grand": "Kanye takes the board"
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "kanye",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#111111",
+            "short": "#111111",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom",
+        "texte": "When your team is down two goals and a musical genius hijacks the tactics board."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "manager",
+            "x": 0.2,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#ffffff",
+            "short": "#000000",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": false
+          }
+        ],
+        "effet": "impact",
+        "texte": "The manager simply nods and hands him the marker."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "player",
+            "x": 0.7,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom",
+        "texte": "The players look completely confused by the new sub-bass formation."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "kanye",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#111111",
+            "short": "#111111",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": false
+          }
+        ],
+        "effet": "impact",
+        "texte": "Send this to the teammate who ruins every set piece."
+      }
+    ],
+    "youtube": {
+      "titre": "Kanye West Redesigns Tactics",
+      "description": "When a music producer takes over halftime.",
+      "hashtags": [
+        "#kanyewest",
+        "#tactics",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "description": "When Kanye redesigns the entire formation around a bassline. Send to your coach.",
+      "hashtags": [
+        "#kanyewest",
+        "#tactics",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "description": "When Kanye redesigns the entire formation around a bassline. Send this to your coach.",
+      "hashtags": [
+        "#kanyewest",
+        "#tactics",
+        "#football"
+      ]
+    },
+    "narration": "When your team is down two goals and a musical genius hijacks the tactics board. The manager simply nods and hands him the marker. The players look completely confused by the new sub-bass formation. Send this to the teammate who ruins every set piece.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée car le texte à l'écran répète la voix off, ce qui réduit l'intérêt en mode muet. Le scénario est absurde et bien rythmé, mais la mise en scène manque de variété visuelle puisque Kanye apparaît dans presque tous les plans sans action majeure. ; RELECTURE : redite (même formulation deux fois) : « kanye west just hijacked our »"
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

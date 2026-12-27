@@ -1,0 +1,148 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are fighting Doctor Doom for the universe.",
+    "Stopping Doctor Doom for time wasting sounds absurd.",
+    "A yellow card against Doctor Doom breaks the game.",
+    "How do you penalize a cosmic tyrant?",
+    "The referee just carded Doctor Doom."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tactical Referee vs Avengers: Doomsday",
+  "accroche": {
+    "petit": "DOCTOR DOOM",
+    "grand": "YELLOW CARD"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You are fighting for the universe against Doctor Doom.",
+      "etape": 1
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "He pauses the final battle for time-wasting.",
+      "etape": 2
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "The third one books a cosmic threat.",
+      "etape": 3
+    }
+  ],
+  "youtube": {
+    "titre": "The Tactical Referee vs Doctor Doom",
+    "description": "An eccentric referee stops the final battle in Avengers: Doomsday to lecture Doctor Doom on time-wasting.",
+    "hashtags": [
+      "#doctordoom",
+      "#avengers",
+      "#referee",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When the tactical referee cards Doctor Doom for time-wasting. Send this to your overly strict coach.",
+    "hashtags": [
+      "#doctordoom",
+      "#avengers",
+      "#referee",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate referee moment against a cosmic threat. Send this to that one friend who argues with every single foul.",
+    "hashtags": [
+      "#doctordoom",
+      "#avengers",
+      "#referee",
+      "#football"
+    ]
+  }
+}

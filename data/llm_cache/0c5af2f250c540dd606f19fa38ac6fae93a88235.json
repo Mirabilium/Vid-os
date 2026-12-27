@@ -1,0 +1,167 @@
+{
+  "accroches_testees": [
+    "You spend the entire quarter complaining on the bench.",
+    "Zero minutes played while you scroll your phone.",
+    "Your stats are zero because your mind is absent.",
+    "You blame the coach while sitting on the bench.",
+    "You wait for your chance while staying unprepared."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Benchwarmer's Ego vs The Ready Mindset",
+  "accroche": {
+    "petit": "You complain",
+    "grand": "ON THE BENCH"
+  },
+  "triple": true,
+  "promesse": "The veteran ready to enter",
+  "plans": [
+    {
+      "texte": "You spend the entire quarter complaining on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "THE EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": "zero minutes"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Your phone stays loud while your game stays empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "THE EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who steps up when the coach yells.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "THE VET",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1,
+          "texte": "game"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "THE READY MINDSET",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Stay ready or stay seated.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.9,
+          "label": "FLOOR",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Benchwarmer's Ego vs The Ready Mindset",
+    "description": "You spend the entire quarter complaining on the bench. Stay ready or stay seated.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "You spend the entire quarter complaining on the bench. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "You spend the entire quarter complaining on the bench. Send this to the teammate who complains about playing time.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind"
+    ]
+  }
+}

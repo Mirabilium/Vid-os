@@ -1,0 +1,184 @@
+{
+  "accroches_testees": [
+    "You want the TikTok edits, but you refuse to get your knees dirty.",
+    "Clean boots never won a rainy derby.",
+    "You post the highlights, but you hide in the mud.",
+    "Why do your boots always look brand new on match day?",
+    "You care about the likes more than the sliding tackle."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rain-Soaked Pitch vs The Clean Boots",
+  "accroche": {
+    "petit": "TikTok edits",
+    "grand": "Zero mud"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You want the TikTok edits, but you refuse to get your knees dirty."
+    },
+    {
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "He slides into every single tackle."
+    },
+    {
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "500K",
+        "petit": "views",
+        "legende": "clean boots challenge"
+      },
+      "texte": "You dodge the puddles to protect your social media feed."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "The match ball doesn't care about your follower count."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Dirty boots."
+    }
+  ],
+  "youtube": {
+    "titre": "Clean Boots vs Muddy Pitches",
+    "description": "Some players want the edits without the sweat. Send this to your teammate who avoids tackles.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tackles"
+    ]
+  },
+  "tiktok": {
+    "description": "Clean boots or muddy knees? Send this to your teammate who hates sliding.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grassroots"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal struggle between looking good and winning the ball. Tag a teammate who always keeps their boots clean.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#matchday"
+    ]
+  }
+}

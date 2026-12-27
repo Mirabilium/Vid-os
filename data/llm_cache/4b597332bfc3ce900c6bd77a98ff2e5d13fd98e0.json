@@ -1,0 +1,180 @@
+{
+  "accroches_testees": [
+    "When your striker never looks at Medusa because he never lifts his head to shoot.",
+    "Big Dave faced Medusa and scored without a single glance.",
+    "Why does prime Ronaldo never look at the defender?",
+    "You always miss when you actually check who's marking you.",
+    "How does your worst striker beat an ancient myth?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Big Dave vs Medusa",
+  "accroche": {
+    "petit": "NEVER LOOK",
+    "grand": "BEATS MEDUSA"
+  },
+  "plans": [
+    {
+      "texte": "When your striker never looks at Medusa because he never lifts his head to shoot.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Big Dave charges straight at the mythical monster.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "She tries to turn him into solid stone.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "But tunnel vision finally pays off.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who refuses to pass.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.7,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "When your striker faces Medusa",
+    "description": "Big Dave tests tunnel vision against ancient mythology in this absurd football parody.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When your striker never looks up. Send this to your selfish teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#funny"
+    ]
+  },
+  "instagram": {
+    "description": "Tunnel vision comes in handy against mythical creatures. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#comedy"
+    ]
+  }
+}

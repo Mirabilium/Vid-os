@@ -1,0 +1,320 @@
+{
+  "id": "20261227-091348-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-27T09:13:48+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T20:00:00+01:00",
+  "concept": {
+    "titre": "The Rookie's First Tunnel",
+    "histoire": "A young academy player walks out of the dark stadium tunnel for his first professional start, gripping his cheap boots while veterans pass by in custom leather.",
+    "premiere_phrase": "You step onto the pitch for your first start, and your boots still smell like the academy shop.",
+    "recherche_wikipedia": [
+      "the rookie"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "a1170d47a090"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Your boots still smell like the academy shop.",
+      "Why do cheap boots feel heavier under stadium lights?",
+      "Two hundred grand for leather, twenty bucks for heart.",
+      "You bought custom boots before your first professional touch.",
+      "Your first start begins in someone else's shadow."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Rookie's First Tunnel",
+    "accroche": {
+      "petit": "FIRST START",
+      "grand": "CHEAP BOOTS"
+    },
+    "plans": [
+      {
+        "texte": "Your boots still smell like the academy shop.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Veterans pass by in custom leather.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.55,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "They paid thousands for status.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "You earned your spot with sweat.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Now the tunnel lights are blinding.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Price tags don't score goals.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.4
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Your boots still smell like the academy shop.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Rookie's First Tunnel",
+      "description": "Stepping out of the tunnel for a professional debut with cheap boots. Send this to a teammate.",
+      "hashtags": [
+        "#football",
+        "#rookie",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "When your boots still smell like the academy shop. Tag your teammate who needs to see this.",
+      "hashtags": [
+        "#football",
+        "#rookie",
+        "#soccer"
+      ]
+    },
+    "instagram": {
+      "description": "The reality of a first professional start. Send this to your teammate who only wears custom boots.",
+      "hashtags": [
+        "#football",
+        "#rookie",
+        "#soccer"
+      ]
+    },
+    "narration": "Your boots still smell like the academy shop. Veterans pass by in custom leather. They paid thousands for status. You earned your spot with sweat. Now the tunnel lights are blinding. Price tags don't score goals. Your boots still smell like the academy shop.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 12,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "Le premier plan montre un personnage statique 'debout' alors que le texte évoque l'odeur des chaussures de l'académie, ce qui manque d'impact visuel immédiat pour un spectateur sans son. De plus, la voix off et le texte répètent exactement la même chose ('Your boots still smell like the academy shop'), ce qui bride la note de l'accroche sous la limite des quatorze points. Le scénario monte bien en tension avec l'opposition entre les vétérans et l'effort, mais la cohérence visuelle des plans (notamment le plan 2 avec un changement inattendu de couleur de maillot et de physique du personnage) brise la continuité narrative. ; RELECTURE : redite (même formulation deux fois) : « your boots still smell like »"
+    },
+    "note": 82,
+    "sain": true
+  },
+  "refus": "82/100 au mieux"
+}

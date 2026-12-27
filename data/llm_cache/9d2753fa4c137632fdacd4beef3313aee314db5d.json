@@ -1,0 +1,155 @@
+{
+  "accroches_testees": [
+    "You step onto the pitch with cheap boots.",
+    "Your first professional start smells like the academy.",
+    "Why do academy players always wear cheap boots?",
+    "You grip your worn boots while veterans pass by.",
+    "Your boots cost forty dollars for your debut."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's First Tunnel",
+  "accroche": {
+    "petit": "FIRST START",
+    "grand": "Cheap boots."
+  },
+  "plans": [
+    {
+      "texte": "You step onto the pitch for your first start, and your boots still smell like the academy shop.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Veterans brush past in custom leather.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.55,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You earned this.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Now prove it.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rookie's First Tunnel",
+    "description": "Stepping out of the dark stadium tunnel for a professional debut in cheap boots.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#academy"
+    ]
+  },
+  "tiktok": {
+    "description": "When your boots still smell like the academy shop. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#debut"
+    ]
+  },
+  "instagram": {
+    "description": "The exact moment youth meets the big stage. Send this to your friend who still wears academy boots.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#debut"
+    ]
+  }
+}

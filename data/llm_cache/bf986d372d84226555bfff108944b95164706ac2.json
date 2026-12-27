@@ -1,0 +1,366 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Czechoslovakia",
+      "couleur": "#d10000"
+    },
+    "B": {
+      "nom": "West Germany",
+      "couleur": "#ffffff"
+    }
+  },
+  "accroches_testees": [
+    "You think chipping the keeper is cocky.",
+    "Panenka faced a Euro final penalty in 1976.",
+    "A penalty kick in 1976 changed soccer forever.",
+    "Chipping the keeper in a final sounds insane.",
+    "Antonín Panenka didn't shoot with power."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1976 Math Trick That Invented the Panenka",
+  "accroche": {
+    "petit": "EURO 1976 FINAL",
+    "grand": "MATH OVER POWER"
+  },
+  "plans": [
+    {
+      "texte": "You think chipping the keeper is cocky.",
+      "type": "terrain",
+      "titre": "EURO 1976 FINAL",
+      "focus": "panenka",
+      "pions": [
+        {
+          "id": "gk_a",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 40
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 25,
+          "y": 40
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 45,
+          "y": 40
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 55,
+          "y": 40
+        },
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 20,
+          "nom": "Panenka"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 50,
+          "y": 30
+        },
+        {
+          "id": "a10",
+          "equipe": "A",
+          "n": 10,
+          "x": 10,
+          "y": 35
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Maier"
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 18,
+          "y": 15
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 28,
+          "y": 15
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 15
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 50,
+          "y": 15
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 12,
+          "y": 25
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 56,
+          "y": 25
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 22,
+          "y": 32
+        },
+        {
+          "id": "b9",
+          "equipe": "B",
+          "n": 9,
+          "x": 46,
+          "y": 32
+        },
+        {
+          "id": "b10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 35
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "panenka",
+          "a": [
+            34,
+            16
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "panenka",
+          "a": [
+            34,
+            12
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "panenka"
+    },
+    {
+      "texte": "In 1976, it was pure mathematics.",
+      "type": "terrain",
+      "titre": "CALCULATED RISK",
+      "focus": "gk_b",
+      "fleches": [
+        {
+          "de": "gk_b",
+          "a": [
+            15,
+            4
+          ],
+          "style": "danger"
+        },
+        {
+          "de": "gk_b",
+          "a": [
+            53,
+            4
+          ],
+          "style": "danger"
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 2,
+          "w": 15,
+          "h": 8,
+          "couleur": "rouge",
+          "label": "DIVE ZONE"
+        },
+        {
+          "x": 43,
+          "y": 2,
+          "w": 15,
+          "h": 8,
+          "couleur": "rouge",
+          "label": "DIVE ZONE"
+        }
+      ],
+      "ballon": "panenka"
+    },
+    {
+      "texte": "Goalkeepers dive early to reach the posts.",
+      "type": "terrain",
+      "titre": "GOALKEEPER TIMING",
+      "focus": "gk_b",
+      "mouvements": [
+        {
+          "id": "gk_b",
+          "a": [
+            18,
+            4
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "gk_b",
+          "a": [
+            12,
+            4
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": "panenka"
+    },
+    {
+      "texte": "So Antonín Panenka chipped it dead center.",
+      "type": "terrain",
+      "titre": "THE SOFT CHIP",
+      "mouvements": [
+        {
+          "id": "panenka",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "panenka",
+          "a": [
+            34,
+            3
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 2,
+          "w": 8,
+          "h": 6,
+          "couleur": "vert",
+          "label": "EMPTY NET"
+        }
+      ],
+      "ballon": [
+        34,
+        4
+      ]
+    },
+    {
+      "texte": "Czechoslovakia won their only European title five three.",
+      "type": "terrain",
+      "titre": "CHAMPIONS 1976",
+      "focus": "panenka",
+      "mouvements": [
+        {
+          "id": "panenka",
+          "a": [
+            34,
+            8
+          ]
+        }
+      ],
+      "effet": "impact",
+      "ballon": [
+        34,
+        2
+      ]
+    },
+    {
+      "texte": "Was this cold genius or total disrespect?",
+      "type": "terrain",
+      "titre": "GENIUS OR DISRESPECT?",
+      "focus": "panenka",
+      "stats": [
+        {
+          "label": "Shootout win",
+          "valeur": "5-3",
+          "unite": ""
+        }
+      ],
+      "ballon": [
+        34,
+        2
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 1976 Math Trick That Invented the Panenka",
+    "description": "Antonín Panenka scored the winning penalty in the Euro 1976 final with a legendary chip. Here is how math beat the keeper.",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#FootballHistory"
+    ]
+  },
+  "tiktok": {
+    "description": "How Antonín Panenka used keeper timing to win Euro 1976. Cold genius or disrespect?",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#FootballIQ"
+    ]
+  },
+  "instagram": {
+    "description": "Antonín Panenka changed penalty kicks forever in the Euro 1976 final. Share this with the friend who always tries the chip!",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#PenaltyKick"
+    ]
+  }
+}

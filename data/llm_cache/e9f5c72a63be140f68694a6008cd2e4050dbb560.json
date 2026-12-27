@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "You cannot post your way into the starting XI.",
+    "Your highlights mean nothing when your legs are empty.",
+    "Filming skills won't save you in the ninety-first minute.",
+    "You spend hours editing clips while others build stamina.",
+    "Viral views do not win tough matches."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Quiet Grinder vs The Neon Highlight Hunter",
+  "accroche": {
+    "petit": "Viral clips",
+    "grand": "Empty legs"
+  },
+  "plans": [
+    {
+      "texte": "You cannot post your way into the starting XI.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "NEON HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": "REC"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two hours filming aesthetic skills for your profile.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.4,
+          "label": "NEON HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.6,
+            0.5
+          ]
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While your teammate finishes five extra defensive sprints.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.2,
+          "label": "QUIET GRINDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "In complete silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "QUIET GRINDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The algorithm forgets you on matchday.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 100,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Tag the teammate who needs to see this.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "STARTING XI",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Quiet Grinder vs The Neon Highlight Hunter",
+    "description": "Hard work beats online clout every single time. Send this to your winger.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "You cannot post your way into the starting XI. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#grind",
+      "#soccer",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "Viral clips don't win matches. Send this to the teammate who spends too much time filming.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#mindset",
+      "#soccer"
+    ]
+  }
+}

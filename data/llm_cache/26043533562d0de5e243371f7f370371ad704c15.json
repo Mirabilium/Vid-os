@@ -1,0 +1,250 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Most goalkeepers complain about facing top-bin free kicks.",
+    "You think penalty shootouts are stressful under pressure.",
+    "No keeper prepares for an interstellar space rock.",
+    "Facing relegation is hard when galaxies collide.",
+    "Catching routine crosses is easy until a meteor drops."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Claimed a Meteor",
+  "accroche": {
+    "petit": "Relegation battle",
+    "goal": "Interstellar rock"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Most goalkeepers complain about facing top-bin free kicks."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "etape": 1,
+      "texte": "First comes a standard twenty yard screamer."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 2,
+      "texte": "Then a strange flaming comet drops from orbit."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.0
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 3,
+      "texte": "The third one is an extinction level meteor."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Big Dave just claims it like a routine cross."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Clean sheet secured."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom",
+      "texte": "Send this to your worst goalkeeper."
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Claimed a Meteor",
+    "description": "When an extinction level space rock replaces a penalty kick, Big Dave handles it.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "When a relegation threatened goalkeeper faces an actual meteor instead of a routine cross.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When a relegation threatened goalkeeper faces an actual meteor instead of a routine cross. Send this to your safest keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

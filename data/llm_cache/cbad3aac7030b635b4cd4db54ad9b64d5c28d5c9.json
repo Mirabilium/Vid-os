@@ -1,0 +1,214 @@
+{
+  "accroches_testees": [
+    "Chasing viral hero ball destroys your team in seconds.",
+    "You want the highlight reel, but skip the corner reps.",
+    "Flashy isolations look good until you brick the game-winner.",
+    "Three thousand quiet reps beat one viral highlight every time.",
+    "He demands the final shot, but his game fades to grey."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Hero Baller vs The Corner Builder",
+  "accroche": {
+    "petit": "HERO ISO VS",
+    "grand": "CORNER REPS"
+  },
+  "compteur": 3,
+  "plans": [
+    {
+      "texte": "Chasing viral hero ball destroys your team in seconds.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "label": "HERO BALLER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "CORNER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.88,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Step one: you demand ISO and brick a forced fadeaway.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "shoot",
+          "puis": "tete_basse",
+          "label": "HERO BALLER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "CORNER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.27,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.85,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "Step two: you blame the coach while losing your guard.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "bras_leves",
+          "puis": "tete_basse",
+          "label": "HERO BALLER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "vers": 0.75,
+          "label": "CORNER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.5
+        }
+      ]
+    },
+    {
+      "texte": "Step three: three thousand quiet corner reps deliver the win.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "label": "HERO BALLER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "celebre",
+          "label": "CORNER BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.88,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "texte": "His shot sinks clean while your ego fades away.",
+      "type": "texte",
+      "lignes": [
+        "HEROES *FADE*",
+        "REPS *WIN*"
+      ]
+    },
+    {
+      "texte": "Who gets the ball?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "doute",
+          "label": "ISO GUY",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.65,
+          "pose": "debout",
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Hero Baller vs Corner Builder: Who Wins?",
+    "description": "Two wing players enter the final two minutes tied. One demands the ball for glory while the other trusts thousands of silent reps.",
+    "hashtags": [
+      "#Basketball",
+      "#Hoops",
+      "#Clutch"
+    ]
+  },
+  "tiktok": {
+    "description": "Hero ball vs corner reps in the final 2 minutes. Who gets the last shot on your team?",
+    "hashtags": [
+      "#basketball",
+      "#hoopstories",
+      "#clutchshot"
+    ]
+  },
+  "instagram": {
+    "description": "Everyone wants the viral game-winner, but only one player bought the reps for it. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#basketballIQ",
+      "#hoops",
+      "#clutch"
+    ]
+  }
+}

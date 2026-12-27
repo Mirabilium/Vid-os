@@ -1,0 +1,187 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Two subs enter with ten minutes left.",
+    "Most substitutes lose before touching the ball.",
+    "Ten minutes off the bench changes everything.",
+    "Your manager gives you ten minutes.",
+    "Why do some bench players instantly win games?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 80th-Minute Sub: Sulker vs Spark",
+  "accroche": {
+    "petit": "TEN MINUTES LEFT",
+    "grand": "SULK OR SPARK?"
+  },
+  "plans": [
+    {
+      "texte": "Two subs enter with ten minutes left.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "label": "SULKER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The sulker walks on, mad he didn't start.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.4,
+          "label": "SULKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.52,
+          "de": 0,
+          "a": 0.2,
+          "gris": true
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "He drags his feet and blames the tactics.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "label": "SULKER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0.2,
+          "a": 0.2,
+          "gris": true
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "The spark sprints straight into the high press.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.85,
+            0.2
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He forces a turnover on his very first sequence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "celebre",
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "When your number is called, which sub are you?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "label": "SULKER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "The 80th-Minute Sub Mindset Shift",
+    "description": "Ten minutes off the bench can change your entire season. Are you walking on sulking or sprinting to make an impact?",
+    "hashtags": [
+      "#football",
+      "#footballmindset",
+      "#soccer",
+      "#benchwarmer"
+    ]
+  },
+  "tiktok": {
+    "description": "The difference between coming on as a sub with ten minutes left. Which one are you?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#footballmindset",
+      "#benchwarmer"
+    ]
+  },
+  "instagram": {
+    "description": "Ten minutes off the bench is enough to change the match. Tag the teammate who needs to see this.",
+    "hashtags": [
+      "#football",
+      "#soccertraining",
+      "#footballtactics",
+      "#mindset"
+    ]
+  }
+}

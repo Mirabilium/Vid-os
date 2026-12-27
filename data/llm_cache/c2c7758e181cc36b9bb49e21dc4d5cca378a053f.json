@@ -1,0 +1,221 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Most goalkeepers face standard free kicks, but nobody prepares you for an interstellar meteor.",
+    "You can block every penalty, but how do you catch a falling star?",
+    "Struggling keepers usually stop shots, not incoming space debris.",
+    "Relegation battles are tough, but facing a literal asteroid is tougher.",
+    "Nobody trains for a meteor until it heads straight for your bottom corner."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Goalkeeper Who Claimed a Meteor",
+  "accroche": {
+    "petit": "Facing extinction?",
+    "grand": "Just catch it."
+  },
+  "plans": [
+    {
+      "texte": "Most goalkeepers complain about facing top-bin free kicks, but nobody prepares you for an actual extinction-level meteor.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Big Dave just catches routine crosses.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "etape": 1
+    },
+    {
+      "texte": "He claims high balls in heavy rain.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 2
+    },
+    {
+      "texte": "Then the space rock arrives.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.0
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": true
+      },
+      "effet": "zoom",
+      "etape": 3
+    },
+    {
+      "texte": "Safe hands.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Keeper caught it?",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "999K",
+        "petit": "views",
+        "legende": "meteor caught safely"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Claimed a Meteor",
+    "description": "When a relegation-threatened goalkeeper faces an interstellar space rock instead of a penalty kick.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#funny"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to the teammate who never catches crosses. Safe hands.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When your keeper claims literally anything in the box. Send this to your goalie.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

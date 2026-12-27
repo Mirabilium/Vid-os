@@ -1,0 +1,205 @@
+{
+  "accroches_testees": [
+    "Your halftime speech changes nothing without a plan.",
+    "Half-time is when real leaders stop hiding.",
+    "Two goals down and your phone comes out?",
+    "Every team has a ghost at half-time.",
+    "You lead the board or you fade away."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Locker Room Leader vs The Locker Room Ghost",
+  "accroche": {
+    "petit": "Two goals down.",
+    "grand": "True character shows."
+  },
+  "triple": true,
+  "promesse": "Watch the ghost vanish while the leader builds the win.",
+  "plans": [
+    {
+      "texte": "Two goals down at half-time.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Which player stands at the board?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.35,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who builds the second half.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "telephone",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One draws the winning structure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0.2,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other stares at his screen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who is your captain?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Locker Room Leader vs The Locker Room Ghost",
+    "description": "Half-time reveals who steps up and who disappears. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Leader or ghost at half-time? Tag your captain.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#captain"
+    ]
+  },
+  "instagram": {
+    "description": "Two goals down and the true colors show. Send this to the teammate who takes charge, or the one hiding in the corner.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#lockerroom"
+    ]
+  }
+}

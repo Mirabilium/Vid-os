@@ -1,0 +1,179 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You want the final shot, but you ghosted the first three quarters.",
+    "Every clutch player practices isolation while the team plays five on five.",
+    "You demand the last possession after missing ten straight jumpers.",
+    "The loudest player in the huddle is usually the worst defender.",
+    "You hunt for the game-winner, yet you refuse to set a screen."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clutch Seeker vs The Session Builder",
+  "accroche": {
+    "petit": "You want the final shot,",
+    "grand": "YOU GHOSTED THE GAME"
+  },
+  "plans": [
+    {
+      "texte": "You want the final shot, but you ghosted the first three quarters.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "brule",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "CLUTCH SEEKER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "SESSION BUILDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "First case, you ignore every open cut for twenty minutes straight.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pousse",
+          "puis": "doute",
+          "vers": 0.45,
+          "label": "BALL HOG",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Second case, you complain about the play call to the entire bench.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "tete_basse",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "THE BLAMER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Third case, you miss the buzzer and blame the gym lighting.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "THE EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "0-10"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Pass the ball or shoot alone?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "PASSER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "shoot",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "SHOOTER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clutch Seeker vs The Session Builder",
+    "description": "Two players face the final possession. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#clutch",
+      "#training",
+      "#ballislife"
+    ]
+  },
+  "tiktok": {
+    "description": "When you want the final shot but ghosted the whole game. Send this to that one friend.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#overtime"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal struggle between the hero ball seeker and the fundamental builder. Tag your favorite teammate who needs to see this.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#training"
+    ]
+  }
+}

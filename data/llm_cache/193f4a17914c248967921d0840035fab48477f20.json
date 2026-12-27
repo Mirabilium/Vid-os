@@ -1,0 +1,234 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You spent three hundred dollars on new boots, but your first touch still bounces.",
+    "Neon cleats won't fix your weak foot when the concrete gets cold.",
+    "You bought elite boots to hide your terrible passing.",
+    "Three hundred dollars for shoes, yet your first touch betrays you.",
+    "Expensive gear never bought a clean touch off the wall."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The $300 Cleats vs The Brick Wall",
+  "accroche": {
+    "petit": "Three hundred dollars",
+    "grand": "Still a heavy touch"
+  },
+  "plans": [
+    {
+      "texte": "You spent three hundred dollars on new boots, but your first touch still bounces.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "vers": 0.5,
+          "label": "GEAR BUYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.7,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level one, the shiny unboxed surface.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "vers": 0.3,
+          "label": "SHINY BOOTS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Level two, the flashy social media post.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "FEED FLEX",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "etape": 2,
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level three, the two-hour rain session against concrete.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "vers": 0.6,
+          "label": "WALL GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": false,
+          "texte": ""
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Talent isn't bought in a box.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "NO SHORTCUTS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "It's hammered against concrete.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "vers": 0.5,
+          "label": "CONCRETE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.9,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Until your touch never fails.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "CLEAN TOUCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who needs this reality check?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "TAG HIM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The $300 Cleats vs The Brick Wall",
+    "description": "Stop buying expensive gear to fix a weak touch. Real mastery happens against the concrete.",
+    "hashtags": [
+      "#football",
+      "#firsttouch",
+      "#training",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "New boots won't fix your first touch. Send this to your teammate who buys too much gear.",
+    "hashtags": [
+      "#football",
+      "#training",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Gear doesn't beat the wall. Send this to the teammate who needs to skip the shop and hit the pitch.",
+    "hashtags": [
+      "#football",
+      "#firsttouch",
+      "#soccer",
+      "#grind"
+    ]
+  }
+}

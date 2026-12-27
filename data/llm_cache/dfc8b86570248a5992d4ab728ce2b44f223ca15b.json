@@ -1,0 +1,232 @@
+{
+  "accroches_testees": [
+    "You think chipping the keeper in a final is cocky.",
+    "Antonín Panenka did not gamble in the Euro 1976 final.",
+    "A European title was decided by a gentle chip.",
+    "Why did Panenka chip the ball straight down the middle?",
+    "Shooting mid-air keepers was solved in Belgrade in 1976."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1976 Math Trick That Invented the Panenka",
+  "equipes": {
+    "A": {
+      "nom": "Czechoslovakia",
+      "couleur": "#e31b23"
+    },
+    "B": {
+      "nom": "West Germany",
+      "couleur": "#ffffff"
+    }
+  },
+  "accroche": {
+    "petit": "EURO 1976 FINAL",
+    "grand": "PURE MATHEMATICS"
+  },
+  "plans": [
+    {
+      "texte": "You think chipping the keeper in a final is cocky.",
+      "type": "terrain",
+      "titre": "THE 1976 FINAL",
+      "pions": [
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Panenka",
+          "x": 34,
+          "y": 18
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 34,
+          "y": 4
+        }
+      ],
+      "ballon": "panenka",
+      "focus": "panenka"
+    },
+    {
+      "texte": "In the Euro 1976 final shootout, Czechoslovakia needed one goal.",
+      "type": "terrain",
+      "titre": "EURO 1976 SHOOTOUT",
+      "pions": [
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Panenka",
+          "x": 34,
+          "y": 18
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 34,
+          "y": 4
+        }
+      ],
+      "fleches": [
+        {
+          "de": "panenka",
+          "a": [
+            34,
+            15
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "panenka"
+    },
+    {
+      "texte": "Antonín Panenka walked up to the spot against West Germany.",
+      "type": "terrain",
+      "titre": "THE DECISIVE SPOT",
+      "pions": [
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Panenka",
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 24,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "gk",
+          "a": [
+            18,
+            6
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            15
+          ],
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ]
+    },
+    {
+      "texte": "He gently lobbed the ball straight down the middle of the net.",
+      "type": "terrain",
+      "titre": "STRAIGHT DOWN THE MIDDLE",
+      "pions": [
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Panenka",
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 14,
+          "y": 6
+        }
+      ],
+      "zones": [
+        {
+          "x": 28,
+          "y": 2,
+          "w": 12,
+          "h": 6,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "ballon": [
+        34,
+        4
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Czechoslovakia won five three, creating football's most famous penalty.",
+      "type": "terrain",
+      "titre": "THE PANENKA IS BORN",
+      "pions": [
+        {
+          "id": "panenka",
+          "equipe": "A",
+          "n": 7,
+          "nom": "Panenka",
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "gk",
+          "equipe": "B",
+          "n": 1,
+          "nom": "Keeper",
+          "x": 14,
+          "y": 6
+        }
+      ],
+      "stats": [
+        {
+          "label": "Shootout",
+          "valeur": "5-3",
+          "unite": ""
+        }
+      ],
+      "ballon": [
+        34,
+        4
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Panenka 1976: The Penalty That Changed Football",
+    "description": "How Antonin Panenka won Euro 1976 for Czechoslovakia against West Germany with a single gentle lob. Would you ever attempt this kick in a final?",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#FootballHistory"
+    ]
+  },
+  "tiktok": {
+    "description": "Antonín Panenka's famous chipped penalty won Euro 1976 for Czechoslovakia! Would you dare try this kick?",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Antonín Panenka scored the winning penalty in 1976 with a iconic central lob. Send this to the teammate who always tries to chip the keeper!",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#FootballHistory"
+    ]
+  }
+}

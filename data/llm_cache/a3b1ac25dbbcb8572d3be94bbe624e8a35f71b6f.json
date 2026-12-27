@@ -1,0 +1,250 @@
+{
+  "accroches_testees": [
+    "Dominate possession against Leicester in 2016 and you walk into their trap.",
+    "Leicester City 2016: why having the ball was a death sentence.",
+    "Leicester’s 2016 title was built on giving opponents the ball.",
+    "Want to lose to Leicester in 2016? Just keep the ball.",
+    "Why 2016 Leicester City wanted you to keep the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2016 Leicester City Trap",
+  "accroche": {
+    "petit": "Leicester's 2016 trap",
+    "grand": "Giving away possession"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#6C1D45"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Dominate possession against Leicester in 2016 and you walk into their trap.",
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "pions": [
+        {
+          "id": "s1",
+          "equipe": "A",
+          "nom": "Schmeichel",
+          "poste": "GK",
+          "numero": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "s17",
+          "equipe": "A",
+          "nom": "Simpson",
+          "poste": "RB",
+          "numero": 17,
+          "x": 60,
+          "y": 70
+        },
+        {
+          "id": "s6",
+          "equipe": "A",
+          "nom": "Huth",
+          "poste": "CB",
+          "numero": 6,
+          "x": 45,
+          "y": 75
+        },
+        {
+          "id": "s5",
+          "equipe": "A",
+          "nom": "Morgan",
+          "poste": "CB",
+          "numero": 5,
+          "x": 23,
+          "y": 75
+        },
+        {
+          "id": "s28",
+          "equipe": "A",
+          "nom": "Fuchs",
+          "poste": "LB",
+          "numero": 28,
+          "x": 8,
+          "y": 70
+        },
+        {
+          "id": "s26",
+          "equipe": "A",
+          "nom": "Mahrez",
+          "poste": "RM",
+          "numero": 26,
+          "x": 60,
+          "y": 45
+        },
+        {
+          "id": "s4",
+          "equipe": "A",
+          "nom": "Drinkwater",
+          "poste": "CM",
+          "numero": 4,
+          "x": 40,
+          "y": 45
+        },
+        {
+          "id": "s14",
+          "equipe": "A",
+          "nom": "Kante",
+          "poste": "CM",
+          "numero": 14,
+          "x": 28,
+          "y": 45
+        },
+        {
+          "id": "s11",
+          "equipe": "A",
+          "nom": "Albrighton",
+          "poste": "LM",
+          "numero": 11,
+          "x": 8,
+          "y": 45
+        },
+        {
+          "id": "s20",
+          "equipe": "A",
+          "nom": "Okazaki",
+          "poste": "SS",
+          "numero": 20,
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "s9",
+          "equipe": "A",
+          "nom": "Vardy",
+          "poste": "ST",
+          "numero": 9,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "nom": "Opp",
+          "poste": "CB",
+          "numero": 4,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ]
+    },
+    {
+      "texte": "They invite you forward, leaving the middle third empty.",
+      "type": "terrain",
+      "titre": "THE LURE",
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            34,
+            30
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 35,
+          "w": 48,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "ballon": "b1"
+    },
+    {
+      "texte": "N'Golo Kante snaps to trigger the turnover.",
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "mouvements": [
+        {
+          "id": "s14",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "focus": "s14",
+      "ballon": "s14"
+    },
+    {
+      "texte": "Mahrez finds space behind your stranded full-back.",
+      "type": "terrain",
+      "titre": "THE PUNISHMENT",
+      "mouvements": [
+        {
+          "id": "s14",
+          "a": [
+            60,
+            45
+          ]
+        },
+        {
+          "id": "s26",
+          "a": [
+            60,
+            20
+          ]
+        }
+      ],
+      "ballon": "s26"
+    },
+    {
+      "texte": "Vardy launches into the void. Game over.",
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "mouvements": [
+        {
+          "id": "s9",
+          "a": [
+            34,
+            5
+          ]
+        }
+      ],
+      "focus": "s9",
+      "ballon": "s9"
+    }
+  ],
+  "youtube": {
+    "titre": "How Leicester City Bait Opponents",
+    "description": "Discover the 2016 tactical trap that defied all odds. Send this to the friend who hates playing against a low block.",
+    "hashtags": [
+      "#LeicesterCity",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "The 2016 Leicester City trap: why they gave away possession to win it all. Send this to your favorite coach.",
+    "hashtags": [
+      "#LeicesterCity",
+      "#FootballTactics",
+      "#Ranieri"
+    ]
+  },
+  "instagram": {
+    "description": "The art of surrendering possession. Leicester City 2016 masterclass. Who needs this breakdown?",
+    "hashtags": [
+      "#LCFC",
+      "#TacticalAnalysis",
+      "#Football"
+    ]
+  }
+}

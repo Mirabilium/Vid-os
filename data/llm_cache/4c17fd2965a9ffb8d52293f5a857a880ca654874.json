@@ -1,0 +1,205 @@
+{
+  "accroches_testees": [
+    "You want possession against 2016 Leicester and walk into a trap.",
+    "Leicester City 2016: why dominate possession to lose the game?",
+    "Why 2016 Leicester loved it when you held the ball.",
+    "Winning possession against 2016 Leicester was a fatal mistake.",
+    "The 2016 Leicester City trap: why possession cost everything."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2016 Leicester City Counter-Attack Trap",
+  "accroche": {
+    "petit": "Dominate possession?",
+    "grand": "Walk into the trap."
+  },
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You want to dominate possession against 2016 Leicester?",
+      "type": "terrain",
+      "titre": "THE POSSESSION TRAP",
+      "pions": [
+        {
+          "id": "Schmeichel",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "Simpson",
+          "equipe": "A",
+          "n": 17,
+          "x": 60,
+          "y": 25
+        },
+        {
+          "id": "Huth",
+          "equipe": "A",
+          "n": 6,
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "Morgan",
+          "equipe": "A",
+          "n": 5,
+          "x": 23,
+          "y": 20
+        },
+        {
+          "id": "Fuchs",
+          "equipe": "A",
+          "n": 28,
+          "x": 8,
+          "y": 25
+        },
+        {
+          "id": "Mahrez",
+          "equipe": "A",
+          "n": 26,
+          "x": 60,
+          "y": 55
+        },
+        {
+          "id": "Drinkwater",
+          "equipe": "A",
+          "n": 4,
+          "x": 40,
+          "y": 45
+        },
+        {
+          "id": "Kante",
+          "equipe": "A",
+          "n": 14,
+          "x": 28,
+          "y": 45
+        },
+        {
+          "id": "Albrighton",
+          "equipe": "A",
+          "n": 11,
+          "x": 8,
+          "y": 55
+        },
+        {
+          "id": "Okazaki",
+          "equipe": "A",
+          "n": 20,
+          "x": 34,
+          "y": 65
+        },
+        {
+          "id": "Vardy",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 70
+        }
+      ]
+    },
+    {
+      "texte": "They sit in a rigid 4-4-2 block.",
+      "type": "terrain",
+      "titre": "THE RIGID BLOCK"
+    },
+    {
+      "texte": "They invite pressure, waiting for you to overcommit.",
+      "type": "terrain",
+      "titre": "THE BAIT"
+    },
+    {
+      "texte": "Kanté intercepts the pass in central traffic.",
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "mouvements": [
+        {
+          "id": "Kante",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "focus": "Kante"
+    },
+    {
+      "texte": "Mahrez finds acres of space on the wing.",
+      "type": "terrain",
+      "titre": "THE WIDE OUTLET",
+      "mouvements": [
+        {
+          "id": "Mahrez",
+          "a": [
+            60,
+            80
+          ]
+        }
+      ],
+      "focus": "Mahrez"
+    },
+    {
+      "texte": "Vardy sprints into the channel behind you.",
+      "type": "terrain",
+      "titre": "THE KILLER RUN",
+      "mouvements": [
+        {
+          "id": "Vardy",
+          "a": [
+            34,
+            95
+          ]
+        }
+      ],
+      "focus": "Vardy"
+    },
+    {
+      "texte": "Three seconds later, the ball is in your net.",
+      "type": "terrain",
+      "titre": "THE PUNISHMENT"
+    },
+    {
+      "texte": "Send this to someone who hogs the ball.",
+      "type": "liste",
+      "items": [
+        "Stop overcommitting.",
+        "Leicester 2016.",
+        "Tactical trap."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Leicester 2016 Bated Opponents",
+    "description": "Claudio Ranieri turned possession into a weapon for the opponent. See how Mahrez and Vardy dismantled the Premier League.",
+    "hashtags": [
+      "#LeicesterCity",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Dominating possession? That's how you lose to 2016 Leicester. #LeicesterCity #TacticalAnalysis #Football",
+    "hashtags": [
+      "#LeicesterCity",
+      "#TacticalAnalysis",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Possession is a trap if you aren't careful. Send this to that teammate who refuses to pass! #LeicesterCity #FootballTactics #PremierLeague",
+    "hashtags": [
+      "#LeicesterCity",
+      "#FootballTactics",
+      "#PremierLeague"
+    ]
+  }
+}

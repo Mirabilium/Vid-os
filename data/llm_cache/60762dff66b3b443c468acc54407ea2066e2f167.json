@@ -1,0 +1,214 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are fighting for the fate of the entire universe against Doctor Doom.",
+    "Stopping Doctor Doom requires infinite cosmic power.",
+    "Can a football referee stop the ultimate Marvel villain?",
+    "Doctor Doom fears nobody except a Sunday league referee.",
+    "You halt the Avengers endgame with a yellow card."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tactical Referee vs Avengers: Doomsday",
+  "accroche": {
+    "petit": "Time wasting",
+    "grand": "YELLOW CARD"
+  },
+  "plans": [
+    {
+      "texte": "You are fighting for the fate of the entire universe against Doctor Doom.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#f1c40f",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Doom pauses his cosmic monologue to check his watch.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "doom",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#27ae60",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "etape": 1
+    },
+    {
+      "texte": "That monologue wasted forty seconds of stoppage time.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#f1c40f",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "etape": 2
+    },
+    {
+      "texte": "Even cosmic threats play by FIFA regulations.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#f1c40f",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 3
+    },
+    {
+      "texte": "Send this to the friend who argues with every single referee decision.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#f1c40f",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Tactical Referee vs Doctor Doom",
+    "description": "Doctor Doom meets the strict rules of a Sunday league referee.",
+    "hashtags": [
+      "#doctordoom",
+      "#avengers",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When the referee ignores cosmic threats for time wasting. Send this to your overly strict coach.",
+    "hashtags": [
+      "#doctordoom",
+      "#referee",
+      "#avengers",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "Doctor Doom gets booked for time wasting. Send this to the teammate who always argues with the ref.",
+    "hashtags": [
+      "#doctordoom",
+      "#referee",
+      "#avengers",
+      "#football"
+    ]
+  }
+}

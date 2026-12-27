@@ -1,0 +1,163 @@
+{
+  "accroches_testees": [
+    "You step onto the pitch for your first start, and your boots still smell like the academy shop.",
+    "Your boots still smell like the academy shop as you walk out.",
+    "Why do your cheap boots feel heavier than their custom leather?",
+    "Three hundred kids want your spot, but only you have those worn-out studs.",
+    "You traded your entire youth for ninety minutes on this exact grass."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's First Tunnel",
+  "accroche": {
+    "petit": "FIRST START",
+    "grand": "ACADEMY BOOTS"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "You step onto the pitch for your first start, and your boots still smell like the academy shop."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      },
+      "texte": "Veterans brush past in custom leather while your cheap studs grip the rubber."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "TEN YEARS",
+        "LATER."
+      ],
+      "texte": "Ten years of freezing winter mornings led to this exact dark tunnel."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Now the roar hits your chest, and nobody checks the price tag on your shoes."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.55,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Send this to the teammate who still refuses to buy new boots."
+    }
+  ],
+  "youtube": {
+    "titre": "The Rookie's First Tunnel",
+    "description": "Walking out for your professional debut in cheap boots. Send this to a teammate.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Walking out for your professional debut in cheap boots. Send this to your teammate who never buys new gear.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Walking out for your professional debut in cheap boots. Send this to your teammate who never buys new gear.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

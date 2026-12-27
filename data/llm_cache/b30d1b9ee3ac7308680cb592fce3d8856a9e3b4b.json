@@ -1,0 +1,124 @@
+{
+  "accroches_testees": [
+    "You want the game-winner on your Instagram page.",
+    "Your ISO hero wants the clip while you build the wall.",
+    "You take the last shot, your teammate takes the hit.",
+    "You hunt the ankle breaker while your center bleeds.",
+    "You want the highlight reel, but your screen setter gets the foul."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The ISO Hero vs The Screen Setter",
+  "accroche": {
+    "petit": "You want the highlight",
+    "grand": "your center takes the hit"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "ISO HERO",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN SETTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.6,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the viral clip, but your big man builds the wall."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "vers": 0.27,
+          "label": "ISO HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "SCREEN SETTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "One fades into the feed. The other absorbs the contact."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "vers": 0.5,
+          "label": "THE SHOOTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Who actually won the game?"
+    }
+  ],
+  "youtube": {
+    "titre": "The ISO Hero vs The Screen Setter",
+    "description": "One hunts the viral crossover while the other sets the brick wall.",
+    "hashtags": [
+      "#basketball",
+      "#screen",
+      "#playbook"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to your teammate who never sets screens.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The ISO hero vs the screen setter. Send this to your favorite point guard.",
+    "hashtags": [
+      "#basketball",
+      "#pointguard",
+      "#bball"
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "You want the final shot, but you ghosted the first three quarters.",
+    "You demand the last possession after hiding all game.",
+    "You want the game-winner, but your stats are invisible.",
+    "You call for the ball, but you vanished for thirty minutes.",
+    "You need the spotlight, yet you skipped every practice."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clutch Seeker vs The Session Builder",
+  "compteur": 3,
+  "accroche": {
+    "petit": "You want",
+    "grand": "THE LAST SHOT"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "CLUTCH SEEKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "SESSION BUILDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the final shot, but you ghosted the first three quarters."
+    },
+    {
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "tombe",
+          "vers": 0.3,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0.5,
+          "a": 0.1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "Zero points until the final buzzer sounds."
+    },
+    {
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "marche",
+          "vers": 0.3,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "You blame the coach for your missing minutes."
+    },
+    {
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "pousse",
+          "vers": 0.75,
+          "label": "BUILDER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.82,
+          "de": 0,
+          "a": 0.8,
+          "texte": "REPS"
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "While you complain, they build the fundamentals."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "WINNER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Who takes your next game-winner?"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clutch Seeker vs The Session Builder",
+    "description": "Two players face the final possession. Tag your teammate who always wants the last shot.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Are you taking the shot or building the game? Send this to your teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "Clutch seeker or session builder? Send this to the friend who demands every last possession.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops"
+    ]
+  }
+}

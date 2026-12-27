@@ -1,0 +1,160 @@
+{
+  "accroches_testees": [
+    "You want the starting five spot, but you post workouts.",
+    "Real empires aren't built on mirror selfies.",
+    "Stop chasing the likes before you hit the shot.",
+    "Your highlights exist, but your training doesn't.",
+    "You want the glory without the midnight grind."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+  "accroche": {
+    "petit": "Starting five dreams,",
+    "grand": "Midnight reality checks."
+  },
+  "plans": [
+    {
+      "texte": "You want the starting five, but you post before the shot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "04:00"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody claps for the work done in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "ROOKIE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.2
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Meanwhile, the illusion grows under the club lights.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "INFLUENCER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.3,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds an empire. The other builds a feed.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.27,
+          "label": "EMPIRE",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "FEED",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.27,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Stop posing. Start shooting.",
+      "type": "texte",
+      "lignes": [
+        "Stop posing.",
+        "*Start shooting.*"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+    "description": "Are you chasing the starting five or just the likes? Build your legacy in silence.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Building an empire vs building an illusion. Which one are you?",
+    "hashtags": [
+      "#basketball",
+      "#workethic",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "Real work has no audience. Tag that teammate who never stops working. #basketball #grind #hoops",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#hoops"
+    ]
+  }
+}

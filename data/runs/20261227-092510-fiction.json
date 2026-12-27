@@ -1,0 +1,232 @@
+{
+  "id": "20261227-092510-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-27T09:25:10+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T20:00:00+01:00",
+  "concept": {
+    "titre": "The Rookie's Bench vs The Veteran's Contract",
+    "histoire": "A young rookie signs his first major contract, immediately buying flashy cars while his veteran teammate quietly invests in a private training pitch behind his house.",
+    "premiere_phrase": "You want the million-dollar contract, but you skip the ten-dollar session.",
+    "recherche_wikipedia": [
+      "the rookie"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "0d5aefa432ae"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You want the million-dollar contract, but you skip the ten-dollar session.",
+      "Buying supercars while your veteran builds a private training pitch.",
+      "Sign a max deal and buy three sports cars.",
+      "Ten-dollar training sessions beat million-dollar garages.",
+      "Why do rookies buy cars while veterans buy pitches?"
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Rookie's Bench vs The Veteran's Contract",
+    "accroche": {
+      "petit": "Million contract",
+      "grand": "skip the session"
+    },
+    "plans": [
+      {
+        "texte": "You want the million-dollar contract, but you skip the ten-dollar session.",
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "The rookie signs his max deal and immediately parks three flashy supercars outside.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.3,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "While his veteran teammate quietly builds a private training pitch behind his house.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.6,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "Flashy cars sit in the driveway collecting dust every single matchday.",
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.3,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "triste",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "Quiet legends build legacies when nobody is watching.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "foncee",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Who lasts longer?",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#1d2a6b",
+            "barbe": false
+          },
+          "expression": "determine"
+        }
+      }
+    ],
+    "youtube": {
+      "titre": "Rookie Cars vs Veteran Pitch",
+      "description": "The rookie buys supercars, but the veteran builds a backyard pitch. Send this to a teammate who needs to see it.",
+      "hashtags": [
+        "#soccer",
+        "#mindset",
+        "#football",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "The rookie buys supercars, but the veteran builds a backyard pitch. Send this to a teammate who skips training.",
+      "hashtags": [
+        "#soccer",
+        "#mindset",
+        "#football",
+        "#training"
+      ]
+    },
+    "instagram": {
+      "description": "The rookie buys supercars, but the veteran builds a backyard pitch. Send this to your teammate who skips the gym. Tag your friend below!",
+      "hashtags": [
+        "#soccer",
+        "#mindset",
+        "#football",
+        "#training"
+      ]
+    },
+    "narration": "You want the million-dollar contract, but you skip the ten-dollar session. The rookie signs his max deal and immediately parks three flashy supercars outside. While his veteran teammate quietly builds a private training pitch behind his house. Flashy cars sit in the driveway collecting dust every single matchday. Quiet legends build legacies when nobody is watching. Who lasts longer?",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pâtit du fait qu'on demande un contexte et que le texte répète la voix. Le scénario illustre bien le contraste entre le jeune joueur extravagant et le vétéran travailleur, mais le plan 4 montre un perso triste dans un décor de quartier alors qu'on parle de voitures qui prennent la poussière. Il manque de la cohérence visuelle directe sur certains plans."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

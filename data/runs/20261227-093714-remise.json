@@ -1,0 +1,254 @@
+{
+  "id": "20261227-093714-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-27T09:37:14+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Locker Room Leader vs The Locker Room Ghost",
+    "histoire": "At half-time down two goals, one player stands up and calls out the structural mistakes on the whiteboard, while the other sits in the corner staring at his phone.",
+    "premiere_phrase": "Down two goals at half-time, your true character shows before you even step back onto the grass.",
+    "recherche_wikipedia": [
+      "Harry Potter (TV series)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "5b167db3f8e5"
+  },
+  "facts": {},
+  "script": {
+    "triple": false,
+    "promesse": "You see who builds the play and who stares at the phone.",
+    "accroches_testees": [
+      "Down two goals at half-time, your true character shows.",
+      "You sit quiet while your teammate fixes the whiteboard.",
+      "One player calls out the mistakes while you hide.",
+      "You blame the referee instead of fixing your shape.",
+      "Half-time down two goals exposes your real leadership."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Locker Room Leader vs The Ghost",
+    "accroche": {
+      "petit": "Half-time down two",
+      "grand": "Leader or ghost"
+    },
+    "plans": [
+      {
+        "texte": "You sit silent at half-time.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.3,
+            "label": "GHOST",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "puis": "pointe",
+            "vers": 0.7,
+            "label": "LEADER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.3,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The whiteboard reveals your structural errors.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.27,
+            "label": "GHOST",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "pointe",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "LEADER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 0.8
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One builds the wall brick by brick.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.27,
+            "label": "GHOST",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "pousse",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "LEADER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The other fades away completely.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "assis",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "GHOST",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "celebre",
+            "puis": "bras_leves",
+            "vers": 0.72,
+            "label": "LEADER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.3,
+            "gris": true
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Which one are you in the tunnel?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "GHOST",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.72,
+            "label": "LEADER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "Locker Room Leader vs Ghost",
+      "description": "Down two goals at half-time, who steps up? Tag your teammate.",
+      "hashtags": [
+        "#football",
+        "#tactics",
+        "#leadership"
+      ]
+    },
+    "tiktok": {
+      "description": "The leader calls out mistakes while the ghost stares at his phone. Send this to your captain.",
+      "hashtags": [
+        "#soccer",
+        "#captain",
+        "#halfime"
+      ]
+    },
+    "instagram": {
+      "description": "Building the wall or fading out? Send this to the teammate who needs to step up at half-time.",
+      "hashtags": [
+        "#footballer",
+        "#lockerroom",
+        "#mentality"
+      ]
+    },
+    "narration": "You sit silent at half-time. The whiteboard reveals your structural errors. One builds the wall brick by brick. The other fades away completely. Which one are you in the tunnel?",
+    "compteur": 0,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un texte à l'écran qui fait doublon avec la voix off, et le premier plan manque de dynamisme instantané pour un utilisateur sans son. Le scénario est bien structuré avec une opposition claire entre le fantôme et le leader, mais il faut renforcer la percussion visuelle dès la première seconde pour éviter le swipage."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

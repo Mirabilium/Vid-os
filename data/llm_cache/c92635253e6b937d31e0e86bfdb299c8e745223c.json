@@ -1,0 +1,182 @@
+{
+  "accroches_testees": [
+    "You want the million-dollar contract, but you skip the ten-dollar session.",
+    "Signing the max deal instantly ruins your training.",
+    "Buying sports cars replaces your morning shooting drills.",
+    "Ten million dollars cannot buy a jump shot.",
+    "You signed the rookie max, then stopped working out."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's Bench vs The Veteran's Contract",
+  "accroche": {
+    "petit": "million dollar contract",
+    "grand": "skip the ten dollar session"
+  },
+  "plans": [
+    {
+      "texte": "You want the million-dollar contract, but you skip the ten-dollar session.",
+      "type": "pixel",
+      "decor": "chambre",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Flashy cars fill your driveway while the jumper fades away.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Behind the wall, the veteran builds his own private pitch in the dark.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "One counts his millions.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "$32M",
+        "petit": "bank account",
+        "legende": "guaranteed money"
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other counts his reps.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Check your teammate.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Rookie Contract vs Veteran Work",
+    "description": "Why money cannot buy you a jump shot. Watch till the end.",
+    "hashtags": [
+      "#basketball",
+      "#rookie",
+      "#veteran",
+      "#nba"
+    ]
+  },
+  "tiktok": {
+    "description": "You want the max deal without the work. Tag your teammate who needs this.",
+    "hashtags": [
+      "#basketball",
+      "#rookie",
+      "#grind",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The illusion of wealth versus the reality of work. Send this to a friend who skips practice.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset",
+      "#baller"
+    ]
+  }
+}

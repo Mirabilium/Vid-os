@@ -1,0 +1,166 @@
+{
+  "accroches_testees": [
+    "You want the starting five spot, but you post your workout before you even take the first shot.",
+    "Nobody claps for the empty gym at four in the morning.",
+    "You spend twenty minutes on the lighting and two minutes on the jumper.",
+    "Your phone memory is full of highlights and your practice is completely empty.",
+    "You built an entire brand before building a reliable jumper."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+  "accroche": {
+    "petit": "You post",
+    "grand": "Before the first shot"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "THE ROOKIE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the starting five spot, but you post the workout first."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "INFLUENCER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "The ring light stays brighter than the gym lights."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "SILENCE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "04:00"
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Nobody claps for the shots you take alone."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.7,
+          "label": "THE WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "One builds an empire, the other builds an illusion."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "CHOICE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Which one are you?"
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+    "description": "One builds an empire, the other builds an illusion. Send this to your teammate who films too much.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "You want the starting spot, but you post your workout first. Send this to the teammate who loves the camera.",
+    "hashtags": [
+      "#basketball",
+      "#grind",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "One builds an empire, the other builds an illusion. Send this to that one teammate.",
+    "hashtags": [
+      "#basketball",
+      "#hustle",
+      "#hoops"
+    ]
+  }
+}

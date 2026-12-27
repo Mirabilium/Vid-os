@@ -1,0 +1,237 @@
+{
+  "id": "20261227-094503-bremise",
+  "keyword": "BREMISE",
+  "test": false,
+  "created": "2026-12-27T09:45:03+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The ISO Hero vs The Screen Setter",
+    "histoire": "In the final possession of a tight game, one guard waves off his teammates to hunt for a viral ankle-breaker, while his center sets a brutal blind screen that frees the shooter.",
+    "premiere_phrase": "You want the game-winner on your Instagram page, but your teammate just absorbed a foul to get you open.",
+    "recherche_wikipedia": [
+      "Jumanji: Open World"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "d228d2a575f9"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You want the game-winner on your Instagram page.",
+      "Your ISO hero misses the shot every single time.",
+      "You post the crossover while your center builds the wall.",
+      "You want the highlight reel, but your screen absorbs the contact.",
+      "You love the step-back until the defense traps you."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The ISO Hero vs The Screen Setter",
+    "accroche": {
+      "petit": "You want",
+      "grand": "THE HIGHLIGHT"
+    },
+    "plans": [
+      {
+        "texte": "You want the game-winner on your Instagram page.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "shoot",
+            "vers": 0.5,
+            "label": "ISO HERO",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "de": 0.5,
+            "a": 0.8
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Your teammate just absorbed a foul to get you open.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "marche",
+            "puis": "doute",
+            "vers": 0.27,
+            "label": "ISO HERO",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "pousse",
+            "puis": "pose_brique",
+            "vers": 0.72,
+            "label": "SCREEN SETTER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0,
+            "a": 0.8,
+            "gris": false
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "One hunts for viral clips.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "CLOUT CHASER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.5,
+            "de": 0.2,
+            "a": 0.6
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The other builds the brick wall.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pose_brique",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "FOUNDATION",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.62,
+            "de": 0,
+            "a": 0.9,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Who actually wins the game?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "HERO",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "bras_leves",
+            "vers": 0.72,
+            "label": "WINNER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.5,
+            "de": 0.7,
+            "a": 0.7
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The ISO Hero vs The Screen Setter",
+      "description": "Clout chasing versus setting hard screens in crunch time. Send this to your favorite ballhog.",
+      "hashtags": [
+        "#basketball",
+        "#nbameme",
+        "#hooper",
+        "#ballislife"
+      ]
+    },
+    "tiktok": {
+      "description": "Every pickup team has one ISO hero and one silent screen setter. Tag your favorite teammate.",
+      "hashtags": [
+        "#basketball",
+        "#hoops",
+        "#ballislife",
+        "#pickupbasketball"
+      ]
+    },
+    "instagram": {
+      "description": "The eternal battle between getting clips and winning games. Send this to the teammate who never sets screens.",
+      "hashtags": [
+        "#basketball",
+        "#hooper",
+        "#nba",
+        "#ballislife"
+      ]
+    },
+    "narration": "You want the game-winner on your Instagram page. Your teammate just absorbed a foul to get you open. One hunts for viral clips. The other builds the brick wall. Who actually wins the game?",
+    "compteur": 0,
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 14,
+      "scenario": 16,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée à 14 maximum car le texte à l'écran répète la voix off de manière quasi-identique au premier plan, ce qui enlève de la valeur ajoutée au défilement sans le son. Le scénario est bien construit avec une vraie montée en tension et une opposition claire entre le joueur gloire personnelle et le joueur d'équipe. L'originalité est correcte mais repose sur un classique duel 'clout vs fundamentals'."
+    },
+    "note": 88,
+    "sain": true
+  },
+  "refus": "88/100 au mieux"
+}

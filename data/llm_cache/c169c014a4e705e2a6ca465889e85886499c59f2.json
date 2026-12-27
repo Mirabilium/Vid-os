@@ -1,0 +1,190 @@
+{
+  "accroches_testees": [
+    "You want the game-winner on your Instagram page.",
+    "Your ISO hero misses the shot every single time.",
+    "You post the crossover while your center builds the wall.",
+    "You want the highlight reel, but your screen absorbs the contact.",
+    "You love the step-back until the defense traps you."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The ISO Hero vs The Screen Setter",
+  "accroche": {
+    "petit": "You want",
+    "grand": "THE HIGHLIGHT"
+  },
+  "plans": [
+    {
+      "texte": "You want the game-winner on your Instagram page.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "ISO HERO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0.5,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your teammate just absorbed a foul to get you open.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "ISO HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pousse",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN SETTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts for viral clips.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "CLOUT CHASER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.6
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other builds the brick wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "FOUNDATION",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.9,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who actually wins the game?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.72,
+          "label": "WINNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0.7,
+          "a": 0.7
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The ISO Hero vs The Screen Setter",
+    "description": "Clout chasing versus setting hard screens in crunch time. Send this to your favorite ballhog.",
+    "hashtags": [
+      "#basketball",
+      "#nbameme",
+      "#hooper",
+      "#ballislife"
+    ]
+  },
+  "tiktok": {
+    "description": "Every pickup team has one ISO hero and one silent screen setter. Tag your favorite teammate.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#pickupbasketball"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal battle between getting clips and winning games. Send this to the teammate who never sets screens.",
+    "hashtags": [
+      "#basketball",
+      "#hooper",
+      "#nba",
+      "#ballislife"
+    ]
+  }
+}

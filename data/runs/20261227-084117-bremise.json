@@ -1,0 +1,249 @@
+{
+  "id": "20261227-084117-bremise",
+  "keyword": "BREMISE",
+  "test": false,
+  "created": "2026-12-27T08:41:17+00:00",
+  "status": "stock",
+  "step": "script prêt",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T14:00:00+01:00",
+  "concept": {
+    "titre": "The Hero Baller vs The Corner Builder",
+    "histoire": "Two wing players enter the final two minutes tied. One demands the ball to chase a viral clutch moment while his game slowly fades to grey, while the other relies on three thousand silent corner reps to lock in the win.",
+    "premiere_phrase": "You want the game-winner on your highlight reel, but you never bought the reps that pay for it.",
+    "recherche_wikipedia": [
+      "Basketball"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "d9532da2d8ef"
+  },
+  "facts": {},
+  "script": {
+    "compteur": 3,
+    "accroches_testees": [
+      "The third ego check ends your entire season.",
+      "You want the reel, but skip the work.",
+      "Why do flash ballers freeze in clutch time?",
+      "Ninety percent of hero ballers fail this test.",
+      "Stop demanding the ball when your shot is cold."
+    ],
+    "type_accroche": "enjeu",
+    "titre": "The Hero Baller vs The Corner Builder",
+    "accroche": {
+      "petit": "HERO BALLER VS",
+      "grand": "CORNER BUILDER"
+    },
+    "plans": [
+      {
+        "texte": "The third ego check ends your entire season.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "shoot",
+            "puis": "debout",
+            "vers": 0.27,
+            "label": "HERO BALLER",
+            "couleur": "rouge",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "pose_brique",
+            "puis": "shoot",
+            "vers": 0.72,
+            "label": "CORNER BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.1,
+            "de": 0,
+            "a": 1
+          },
+          {
+            "type": "mur",
+            "x": 0.84,
+            "de": 0.2,
+            "a": 0.6
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "etape": 1,
+        "texte": "Step one: You demand the ball down two.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "pointe",
+            "puis": "pousse",
+            "vers": 0.35,
+            "label": "HERO BALLER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.35,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "etape": 2,
+        "texte": "Step two: You blame the coach after bricking.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "bras_leves",
+            "puis": "tete_basse",
+            "vers": 0.3,
+            "label": "HERO BALLER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.1,
+            "de": 0,
+            "a": 1
+          }
+        ]
+      },
+      {
+        "etape": 3,
+        "texte": "Step three: You fade to grey while the corner strikes.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "puis": "debout",
+            "vers": 0.27,
+            "label": "HERO BALLER",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "shoot",
+            "puis": "celebre",
+            "vers": 0.72,
+            "label": "CORNER BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.9,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Silent reps always beat loud highlights.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "celebre",
+            "puis": "bras_leves",
+            "vers": 0.5,
+            "label": "CORNER BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.65,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "3000",
+          "unite": "REPS",
+          "label": "CORNER WORK"
+        }
+      },
+      {
+        "texte": "Are you building or chasing?",
+        "type": "texte",
+        "lignes": [
+          "BUILD OR CHASE?",
+          "WHICH ONE ARE *YOU*?"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "Hero Baller vs Corner Builder: Who Wins Clutch?",
+      "description": "Two wing players enter the final two minutes tied. One chases highlights while the other trusts thousands of silent corner reps.",
+      "hashtags": [
+        "#BasketballIQ",
+        "#HoopMindset",
+        "#ClutchShooter"
+      ]
+    },
+    "tiktok": {
+      "description": "Hero Baller or Corner Builder in the clutch? Tag the teammate who needs to see this.",
+      "hashtags": [
+        "#basketball",
+        "#hoops",
+        "#clutch",
+        "#hooper"
+      ]
+    },
+    "instagram": {
+      "description": "Which player are you when the game is on the line? Send this to the wing player who never passes in the fourth quarter.",
+      "hashtags": [
+        "#BasketballTraining",
+        "#ClutchPlayer",
+        "#HoopGrind",
+        "#BasketballIQ"
+      ]
+    },
+    "narration": "The third ego check ends your entire season. Step one: You demand the ball down two. Step two: You blame the coach after bricking. Step three: You fade to grey while the corner strikes. Silent reps always beat loud highlights. Are you building or chasing?",
+    "triple": false,
+    "look": "neon"
+  },
+  "pret": {
+    "ed": {
+      "accroche": 15,
+      "scenario": 18,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "Excellente structure narrative en 3 étapes avec une synchronisation visuel/audio parfaite (notamment le changement de couleur du Hero Baller vers le gris). L'accroche audio crée une tension immédiate, mais ajouter un court texte d'accroche visuel sur le tout premier plan permettrait de mieux capter les utilisateurs qui naviguent sans le son."
+    },
+    "note": 92
+  }
+}

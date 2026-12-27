@@ -1,0 +1,197 @@
+{
+  "accroches_testees": [
+    "You want the final shot, but you ghosted the first three quarters.",
+    "Every clutch player practices three hours before the buzzer rings.",
+    "You ask for the last possession without any game plan ready.",
+    "Clutch moments expose every single hidden mistake you made earlier.",
+    "You demand the game-winning ball while ignoring basic spacing."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clutch Seeker vs The Session Builder",
+  "accroche": {
+    "petit": "WANT THE GLORY",
+    "grand": "GHOSTED THE GAME"
+  },
+  "compteur": 3,
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pose_brique",
+          "vers": 0.35,
+          "label": "SESSION BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.65,
+          "pose": "celebre",
+          "vers": 0.65,
+          "label": "CLUTCH SEEKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.35,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        },
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the final shot, but you ghosted the first three quarters."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "DEMANDER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "vers": 0.7,
+          "label": "EXECUTOR",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.85,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "etape": 1,
+      "texte": "First case, you argue with the ref instead of running back."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "vers": 0.3,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "vers": 0.7,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.9,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "impact",
+      "etape": 2,
+      "texte": "Second case, you blame your teammates for bad spacing."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "FADING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "etape": 3,
+      "texte": "Third case, you miss everything when it actually counts."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "REVIEWER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Who needs video room sessions?"
+    }
+  ],
+  "youtube": {
+    "titre": "The Clutch Seeker vs The Session Builder",
+    "description": "Two players face the final possession. Which one are you on the court?",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset",
+      "#hoops"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag your teammate who always wants the last shot without practicing. Session builder or clutch seeker?",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#training",
+      "#player"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal battle on the court. Send this to the friend who never passes in crunch time.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife",
+      "#grind"
+    ]
+  }
+}

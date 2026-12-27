@@ -1,0 +1,384 @@
+{
+  "id": "20261227-090043-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-27T09:00:43+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-27T20:00:00+01:00",
+  "concept": {
+    "titre": "The 2016 Leicester City Counter-Attack Trap",
+    "histoire": "How Claudio Ranieri used intentional possession surrender to bait opponents into a 4-4-2 blender. You give them the ball, they overcommit, and Riyad Mahrez punishes the empty space in three seconds.",
+    "premiere_phrase": "You want to dominate possession against Leicester in twenty-sixteen, and that is exactly how you walk into the trap.",
+    "recherche_wikipedia": [
+      "2015-16 Leicester City F.C. season",
+      "Claudio Ranieri",
+      "Riyad Mahrez"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "3d6ebd8abe48"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Leicester City won the 2015–16 Premier League title after starting the season as 5000:1 outsiders. [A1]",
+      "Claudio Ranieri relied on his preferred 4–4–2 formation and used fewer players than any other team in the league. [A3]",
+      "Leicester finished 18th in Premier League possession and dead last in pass completion percentage. [A2]",
+      "Jamie Vardy broke the Premier League record by scoring in eleven consecutive matches. [A1]",
+      "Riyad Mahrez won the PFA Players' Player of the Year award, becoming the first African and Algerian player to receive it. [A1]",
+      "The core spine of the breakthrough campaign featured Jamie Vardy, Riyad Mahrez, and N'Golo Kanté. [A2]",
+      "Leicester concluded their title-winning campaign with 81 points, suffering only three defeats across 38 matches. [A1]",
+      "Leicester secured a statement 3–1 away victory against second-place Manchester City at the Etihad Stadium in February 2016. [A1]"
+    ],
+    "mecanisme": [
+      "The team sets up in a rigid, narrow 4-4-2 mid-to-low block, intentionally conceding possession and territorial initiative across the middle third.",
+      "Opposing central defenders and full-backs advance well past the halfway line, lured forward by the passive shape and empty spaces in Leicester's perimeter.",
+      "As the opponent plays into central traffic, the midfield ball-winner steps up aggressively to intercept the pass and disrupt the attacking sequence.",
+      "The ball is immediately funneled wide to the creative winger, who faces forward in space behind the opponent's stranded full-back.",
+      "The lead center-forward launches a blind-side sprint into the vast unoccupied channels behind the opponent's exposed defensive line.",
+      "A direct, vertical pass releases the striker into a footrace against retreating defenders, culminating in a shot on goal within seconds of the turnover."
+    ],
+    "composition": [
+      {
+        "nom": "Kasper Schmeichel",
+        "poste": "Goalkeeper",
+        "numero": 1
+      },
+      {
+        "nom": "Danny Simpson",
+        "poste": "Right-Back",
+        "numero": 17
+      },
+      {
+        "nom": "Robert Huth",
+        "poste": "Center-Back",
+        "numero": 6
+      },
+      {
+        "nom": "Wes Morgan",
+        "poste": "Center-Back",
+        "numero": 5
+      },
+      {
+        "nom": "Christian Fuchs",
+        "poste": "Left-Back",
+        "numero": 28
+      },
+      {
+        "nom": "Riyad Mahrez",
+        "poste": "Right Midfielder",
+        "numero": 26
+      },
+      {
+        "nom": "Danny Drinkwater",
+        "poste": "Central Midfielder",
+        "numero": 4
+      },
+      {
+        "nom": "N'Golo Kanté",
+        "poste": "Central Midfielder",
+        "numero": 14
+      },
+      {
+        "nom": "Marc Albrighton",
+        "poste": "Left Midfielder",
+        "numero": 11
+      },
+      {
+        "nom": "Shinji Okazaki",
+        "poste": "Second Striker",
+        "numero": 20
+      },
+      {
+        "nom": "Jamie Vardy",
+        "poste": "Striker",
+        "numero": 9
+      }
+    ],
+    "nuances": "Do not claim Claudio Ranieri invented counter-attacking football or that Leicester never held possession out of tactical choice in every single match; their low possession (18th) and lowest pass completion rate in the league were deliberate consequences of direct transition play rather than technical deficiencies. Furthermore, the early season saw open, chaotic games with high goal totals before Ranieri tightened the defensive structure into a sequence of low-scoring 1-0 victories in the second half of the season.",
+    "sources": [
+      {
+        "titre": "2015–16 Leicester City F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+      },
+      {
+        "titre": "Saison 2015-2016 du Leicester City FC",
+        "url": "https://fr.wikipedia.org/wiki/Saison_2015-2016_du_Leicester_City_FC"
+      },
+      {
+        "titre": "Claudio Ranieri",
+        "url": "https://en.wikipedia.org/wiki/Claudio_Ranieri"
+      },
+      {
+        "titre": "Claudio Ranieri",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Ranieri"
+      }
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "You want possession against 2016 Leicester and walk into a trap.",
+      "Leicester City 2016: why dominate possession to lose the game?",
+      "Why 2016 Leicester loved it when you held the ball.",
+      "Winning possession against 2016 Leicester was a fatal mistake.",
+      "The 2016 Leicester City trap: why possession cost everything."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 2016 Leicester City Counter-Attack Trap",
+    "accroche": {
+      "petit": "Dominate possession?",
+      "grand": "Walk into the trap."
+    },
+    "equipes": {
+      "A": {
+        "nom": "Leicester",
+        "couleur": "#0053A0"
+      },
+      "B": {
+        "nom": "Opponent",
+        "couleur": "#FFFFFF"
+      }
+    },
+    "plans": [
+      {
+        "texte": "You want to dominate possession against 2016 Leicester?",
+        "type": "terrain",
+        "titre": "THE POSSESSION TRAP",
+        "pions": [
+          {
+            "id": "Schmeichel",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          },
+          {
+            "id": "Simpson",
+            "equipe": "A",
+            "n": 17,
+            "x": 60.0,
+            "y": 25.0
+          },
+          {
+            "id": "Huth",
+            "equipe": "A",
+            "n": 6,
+            "x": 45.0,
+            "y": 20.0
+          },
+          {
+            "id": "Morgan",
+            "equipe": "A",
+            "n": 5,
+            "x": 23.0,
+            "y": 20.0
+          },
+          {
+            "id": "Fuchs",
+            "equipe": "A",
+            "n": 28,
+            "x": 8.0,
+            "y": 25.0
+          },
+          {
+            "id": "Mahrez",
+            "equipe": "A",
+            "n": 26,
+            "x": 60.0,
+            "y": 55.0
+          },
+          {
+            "id": "Drinkwater",
+            "equipe": "A",
+            "n": 4,
+            "x": 40.0,
+            "y": 45.0
+          },
+          {
+            "id": "Kante",
+            "equipe": "A",
+            "n": 14,
+            "x": 28.0,
+            "y": 45.0
+          },
+          {
+            "id": "Albrighton",
+            "equipe": "A",
+            "n": 11,
+            "x": 8.0,
+            "y": 55.0
+          },
+          {
+            "id": "Okazaki",
+            "equipe": "A",
+            "n": 20,
+            "x": 34.0,
+            "y": 65.0
+          },
+          {
+            "id": "Vardy",
+            "equipe": "A",
+            "n": 9,
+            "x": 34.0,
+            "y": 70.0
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "They sit in a rigid 4-4-2 block.",
+        "type": "terrain",
+        "titre": "THE RIGID BLOCK",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "They invite pressure, waiting for you to overcommit.",
+        "type": "terrain",
+        "titre": "THE BAIT",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Kanté intercepts the pass in central traffic.",
+        "type": "terrain",
+        "titre": "THE TRIGGER",
+        "mouvements": [
+          {
+            "id": "Kante",
+            "a": [
+              34.0,
+              50.0
+            ]
+          }
+        ],
+        "focus": "Kante",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Mahrez finds acres of space on the wing.",
+        "type": "terrain",
+        "titre": "THE WIDE OUTLET",
+        "mouvements": [
+          {
+            "id": "Mahrez",
+            "a": [
+              60.0,
+              80.0
+            ]
+          }
+        ],
+        "focus": "Mahrez",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Vardy sprints into the channel behind you.",
+        "type": "terrain",
+        "titre": "THE KILLER RUN",
+        "mouvements": [
+          {
+            "id": "Vardy",
+            "a": [
+              34.0,
+              95.0
+            ]
+          }
+        ],
+        "focus": "Vardy",
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Three seconds later, the ball is in your net.",
+        "type": "terrain",
+        "titre": "THE PUNISHMENT",
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Send this to someone who hogs the ball.",
+        "type": "liste",
+        "items": [
+          "Stop overcommitting.",
+          "Leicester 2016.",
+          "Tactical trap."
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "How Leicester 2016 Bated Opponents",
+      "description": "Claudio Ranieri turned possession into a weapon for the opponent. See how Mahrez and Vardy dismantled the Premier League.",
+      "hashtags": [
+        "#LeicesterCity",
+        "#Tactics",
+        "#PremierLeague"
+      ]
+    },
+    "tiktok": {
+      "description": "Dominating possession? That's how you lose to 2016 Leicester. #LeicesterCity #TacticalAnalysis #Football",
+      "hashtags": [
+        "#LeicesterCity",
+        "#TacticalAnalysis",
+        "#Football"
+      ]
+    },
+    "instagram": {
+      "description": "Possession is a trap if you aren't careful. Send this to that teammate who refuses to pass! #LeicesterCity #FootballTactics #PremierLeague",
+      "hashtags": [
+        "#LeicesterCity",
+        "#FootballTactics",
+        "#PremierLeague"
+      ]
+    },
+    "narration": "You want to dominate possession against 2016 Leicester? They sit in a rigid 4-4-2 block. They invite pressure, waiting for you to overcommit. Kanté intercepts the pass in central traffic. Mahrez finds acres of space on the wing. Vardy sprints into the channel behind you. Three seconds later, the ball is in your net. Send this to someone who hogs the ball.",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 10,
+      "originalite": 3,
+      "affirmations_non_sourcees": [
+        "The specific sequence of a three-second transition goal is a generalized tactical narrative, not a documented statistical fact of a specific match.",
+        "The claim that Leicester's 2016 team relied on a 'rigid' block is a simplification; they were often fluid in their defensive transitions."
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "Le scénario est trop générique. Le plan 'THE POSSESSION TRAP' montre les joueurs dans une configuration statique qui ne reflète pas la dynamique réelle du 4-4-2 de Ranieri. Les plans 2, 3 et 7 sont vides, ce qui est inacceptable pour une vidéo tactique : le spectateur ne voit rien. La narration est correcte mais manque de preuves visuelles concrètes (pas de lignes de passes, pas de zones de pressing). Le positionnement des pions sur le terrain est incohérent avec le sens de l'attaque (gardien en y=5 alors qu'il devrait être en y=100 pour une attaque vers y=0). Il faut impérativement remplir les plans vides avec des flèches de mouvement et des zones de couverture pour justifier le titre. ; À CORRIGER : The specific sequence of a three-second transition goal is a generalized tactical narrative, not a documented statistical fact of a specific match. | The claim that Leicester's 2016 team relied on a 'rigid' block is a simplification; they were often fluid in their defensive transitions."
+    },
+    "note": 80,
+    "sain": false
+  },
+  "refus": "80/100 au mieux, non prouvé : ['The specific sequence of a three-second transition goal is a generalized tactical narrative, not a documented statistical fact of a specific match.', \"The claim that Leicester's 2016 team relied on a 'rigid' block is a simplification; they were often fluid in their defensive transitions.\"]"
+}

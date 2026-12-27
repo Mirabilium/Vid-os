@@ -1,0 +1,248 @@
+{
+  "accroches_testees": [
+    "You want to dominate possession against Leicester in 2016, and that is exactly how you walk into the trap.",
+    "Leicester City won the title by giving the ball away on purpose.",
+    "Why did everyone fall for Leicester's 2016 trap?",
+    "The 2016 Leicester counter-attack was a masterclass in baiting.",
+    "Stop chasing possession against Leicester in 2016."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2016 Leicester City Counter-Attack Trap",
+  "accroche": {
+    "petit": "Dominate possession?",
+    "grand": "Walk into the trap."
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE POSSESSION TRAP",
+      "texte": "You want to dominate possession against Leicester in 2016, and that is how you walk into the trap.",
+      "pions": [
+        {
+          "id": "s1",
+          "nom": "Schmeichel",
+          "poste": "GK",
+          "numero": 1,
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "huth",
+          "nom": "Huth",
+          "poste": "CB",
+          "numero": 6,
+          "x": 24,
+          "y": 20
+        },
+        {
+          "id": "morgan",
+          "nom": "Morgan",
+          "poste": "CB",
+          "numero": 5,
+          "x": 44,
+          "y": 20
+        },
+        {
+          "id": "simpson",
+          "nom": "Simpson",
+          "poste": "RB",
+          "numero": 17,
+          "x": 8,
+          "y": 25
+        },
+        {
+          "id": "fuchs",
+          "nom": "Fuchs",
+          "poste": "LB",
+          "numero": 28,
+          "x": 60,
+          "y": 25
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "poste": "CM",
+          "numero": 14,
+          "x": 28,
+          "y": 40
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "poste": "CM",
+          "numero": 4,
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "poste": "RM",
+          "numero": 26,
+          "x": 8,
+          "y": 45
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "poste": "LM",
+          "numero": 11,
+          "x": 60,
+          "y": 45
+        },
+        {
+          "id": "oka",
+          "nom": "Okazaki",
+          "poste": "SS",
+          "numero": 20,
+          "x": 34,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "poste": "ST",
+          "numero": 9,
+          "x": 34,
+          "y": 70
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "BAITING THE OVERCOMMIT",
+      "texte": "They concede space, luring your defenders past the halfway line.",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            8,
+            55
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 60,
+          "w": 48,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "EMPTY"
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE MIDFIELD DISRUPTION",
+      "texte": "Kanté intercepts the pass, snapping the defensive block shut.",
+      "fleches": [
+        {
+          "de": "kante",
+          "a": [
+            34,
+            40
+          ],
+          "style": "danger"
+        }
+      ],
+      "focus": "kante",
+      "ballon": [
+        28,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "THE VERTICAL STRIKE",
+      "texte": "The ball moves to Mahrez, who attacks the exposed wide channel.",
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "mahrez",
+          "style": "passe"
+        },
+        {
+          "de": "mahrez",
+          "a": [
+            8,
+            85
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "mahrez",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE VARDY SPRINT",
+      "texte": "Vardy launches into the blind-side gap behind your stranded line.",
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": [
+            34,
+            95
+          ],
+          "style": "course"
+        }
+      ],
+      "ligne_hj": true,
+      "focus": "vardy",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE SECOND FINISH",
+      "texte": "A vertical pass releases the striker for a lethal shot.",
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": [
+            34,
+            90
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": [
+        34,
+        90
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Leicester City's 2016 Counter-Attack Trap",
+    "description": "How Leicester City used intentional possession surrender to win the league. Send this to a teammate who refuses to pass.",
+    "hashtags": [
+      "#LeicesterCity",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "The 2016 Leicester City trap. Send this to your teammate who overcommits. #LeicesterCity #Tactics #Football",
+    "hashtags": [
+      "#LeicesterCity",
+      "#Tactics",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "How Ranieri used possession as bait. Tag a teammate who needs to see this. #LeicesterCity #TacticalAnalysis #PremierLeague",
+    "hashtags": [
+      "#LeicesterCity",
+      "#TacticalAnalysis",
+      "#PremierLeague"
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "accroches_testees": [
+    "You step onto the pitch for your first start, and your boots still smell like the academy shop.",
+    "Your boots cost forty dollars, and everyone else wears gold.",
+    "You walk out of the tunnel with holes in your socks.",
+    "You traded your last paycheck for these boots.",
+    "You hear the crowd roar, but your knees are shaking."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rookie's First Tunnel",
+  "accroche": {
+    "petit": "FIRST START",
+    "grand": "CHEAP BOOTS"
+  },
+  "plans": [
+    {
+      "texte": "You step onto the pitch for your first start, and your boots still smell like the academy shop.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Veterans brush past in custom leather.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.55,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The captain stares at your worn tape.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "You earned this grass.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Now score.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Rookie's First Tunnel",
+    "description": "Stepping onto the pitch for your very first professional start with academy boots.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer",
+      "#academy"
+    ]
+  },
+  "tiktok": {
+    "description": "When your boots still smell like the academy shop and you have to face the pros. Send this to your teammate who refuses to buy new boots.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer",
+      "#matchday"
+    ]
+  },
+  "instagram": {
+    "description": "First start, cheap boots, zero fear. Send this to your teammate who still plays in taped-up boots.",
+    "hashtags": [
+      "#therookie",
+      "#football",
+      "#soccer",
+      "#matchday"
+    ]
+  }
+}

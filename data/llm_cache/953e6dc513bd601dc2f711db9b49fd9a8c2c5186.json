@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "You get ten minutes to save your season.",
+    "Bench players either sulk or steal the game.",
+    "Ten minutes left separates warmers from starters.",
+    "You think ten minutes is too short to matter.",
+    "Most bench players lose before entering the pitch."
+  ],
+  "type_accroche": "erreur",
+  "compteur": 3,
+  "titre": "The 80th-Minute Sub: Sulker vs Spark",
+  "accroche": {
+    "petit": "10 MINUTES",
+    "grand": "CHANGES EVERYTHING"
+  },
+  "plans": [
+    {
+      "texte": "You think ten minutes is too short to matter.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "label": "SULKER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "etape": 1,
+      "texte": "Player one walks on complaining.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.4,
+          "label": "THE SULKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.8
+        }
+      ],
+      "accent": true
+    },
+    {
+      "etape": 2,
+      "texte": "Player two jogs without pressing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "label": "THE PASSIVE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "etape": 3,
+      "texte": "The third sprints straight into high press.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "court",
+          "vers": 0.45,
+          "label": "THE SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "vers": [
+            0.2,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He forces the turnover on his first touch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "frappe",
+          "label": "THE SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.95
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "One stagnates while the other builds.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "label": "SULKER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "celebre",
+          "label": "SPARK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Which sub are you when called up?",
+      "type": "texte",
+      "lignes": [
+        "WHICH SUB ARE YOU",
+        "WHEN *CALLED UP*?"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 80th Minute Sub Mindset Shift",
+    "description": "How a substitute spends their final ten minutes defines their spot in the squad. Are you coming on to sulk or to ignite the match?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Ten minutes on the pitch can change your entire season. Which sub mindset are you bringing on? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccertraining",
+      "#substitute"
+    ]
+  },
+  "instagram": {
+    "description": "Your attitude off the bench dictates your next start. Are you sulking or pressing high? Share this with your teammate who needs to see it.",
+    "hashtags": [
+      "#footballmindset",
+      "#soccercoach",
+      "#benchwarmer"
+    ]
+  }
+}

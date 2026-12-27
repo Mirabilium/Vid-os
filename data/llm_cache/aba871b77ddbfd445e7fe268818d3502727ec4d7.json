@@ -1,0 +1,188 @@
+{
+  "accroches_testees": [
+    "You post the clips while your boots stay pristine.",
+    "Clean boots look great until the first real tackle.",
+    "Your highlights get views, your tackles get nothing.",
+    "You edit the goals, but you dodge the mud.",
+    "Viral edits never wash out clean white studs."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Rain-Soaked Pitch vs The Clean Boots",
+  "accroche": {
+    "petit": "PRISTINE STUDS",
+    "grand": "ZERO MUD ON YOU"
+  },
+  "plans": [
+    {
+      "texte": "You post the clips while your boots stay pristine.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          "0.3",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The rain falls hard on every proper challenge.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.7,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          "0.6",
+          "0.4"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You pull away just to save your brand new soles.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The feed loves edits, but the pitch demands blood.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.5",
+          "0.7"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who avoids every tackle.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.0
+      },
+      "ballon": {
+        "de": [
+          "0.5",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Clean Boots vs Muddy Pitches",
+    "description": "Some players want the viral edits without ever getting their knees dirty.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#tackles"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag that teammate who plays to keep their boots clean. Send to your midfielder.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grassroots"
+    ]
+  },
+  "instagram": {
+    "description": "When you want the TikTok views but refuse to step in the mud. Send this to your teammate who avoids every tackle.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#pitch"
+    ]
+  }
+}

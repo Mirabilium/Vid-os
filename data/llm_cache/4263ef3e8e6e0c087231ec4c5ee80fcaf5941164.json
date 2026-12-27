@@ -1,0 +1,247 @@
+{
+  "accroches_testees": [
+    "You want to dominate possession against Leicester in 2016, and that is exactly how you walk into the trap.",
+    "Why did opponents commit suicide against 2016 Leicester?",
+    "Leicester City 2016: The most dangerous trap in Premier League history.",
+    "Winning the title with 18th in possession? Leicester did it.",
+    "You dominate the ball, Leicester dominates you."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2016 Leicester City Counter-Attack Trap",
+  "accroche": {
+    "petit": "Dominate possession",
+    "grand": "Walk into the trap"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Leicester City",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#800080"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "texte": "You dominate possession, walking right into their trap.",
+      "pions": [
+        {
+          "id": "s1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 2,
+          "x": 10,
+          "y": 40
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 3,
+          "x": 58,
+          "y": 40
+        },
+        {
+          "id": "m1",
+          "equipe": "B",
+          "n": 6,
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "k1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "h1",
+          "equipe": "A",
+          "n": 6,
+          "x": 25,
+          "y": 70
+        },
+        {
+          "id": "h2",
+          "equipe": "A",
+          "n": 5,
+          "x": 43,
+          "y": 70
+        },
+        {
+          "id": "d3",
+          "equipe": "A",
+          "n": 17,
+          "x": 8,
+          "y": 70
+        },
+        {
+          "id": "d4",
+          "equipe": "A",
+          "n": 28,
+          "x": 60,
+          "y": 70
+        },
+        {
+          "id": "m2",
+          "equipe": "A",
+          "n": 4,
+          "x": 28,
+          "y": 55
+        },
+        {
+          "id": "m3",
+          "equipe": "A",
+          "n": 14,
+          "x": 40,
+          "y": 55
+        },
+        {
+          "id": "m4",
+          "equipe": "A",
+          "n": 26,
+          "x": 8,
+          "y": 55
+        },
+        {
+          "id": "m5",
+          "equipe": "A",
+          "n": 11,
+          "x": 60,
+          "y": 55
+        },
+        {
+          "id": "s2",
+          "equipe": "A",
+          "n": 20,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "s3",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 30
+        }
+      ],
+      "ballon": "m1"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TRIGGER",
+      "texte": "N'Golo Kanté stalks the central space, waiting for the pass.",
+      "focus": "m3",
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m1",
+          "a": "m3",
+          "style": "danger"
+        }
+      ],
+      "ballon": "m1"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE RELEASE",
+      "texte": "Kanté intercepts and funnels the ball to Mahrez wide.",
+      "mouvements": [
+        {
+          "id": "m3",
+          "a": [
+            34,
+            55
+          ]
+        },
+        {
+          "id": "m4",
+          "a": [
+            15,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m3",
+          "a": "m4",
+          "style": "passe"
+        }
+      ],
+      "ballon": "m4"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE PUNISHMENT",
+      "texte": "Vardy launches into the empty channel behind the full-back.",
+      "mouvements": [
+        {
+          "id": "s3",
+          "a": [
+            8,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m4",
+          "a": "s3",
+          "style": "passe"
+        }
+      ],
+      "ballon": "s3"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Bait the press.",
+        "Intercept centrally.",
+        "Punish the space."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Leicester City Bait Opponents",
+    "description": "Discover the 2016 Leicester City counter-attack trap. Why Ranieri's low block was a tactical masterpiece.",
+    "hashtags": [
+      "#LeicesterCity",
+      "#Tactics",
+      "#PremierLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Dominate possession, lose the match. The 2016 Leicester City trap explained. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#FootballTactics",
+      "#Leicester",
+      "#Vardy"
+    ]
+  },
+  "instagram": {
+    "description": "Dominate possession, lose the match. The 2016 Leicester City trap explained. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#FootballTactics",
+      "#Leicester",
+      "#Vardy"
+    ]
+  }
+}

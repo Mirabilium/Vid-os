@@ -1,0 +1,173 @@
+{
+  "accroches_testees": [
+    "You spend the entire quarter complaining on the bench.",
+    "Your minutes are zero while your phone is full.",
+    "You blame the coach while sitting on your phone.",
+    "Your jersey stays clean because you never sweat.",
+    "You check your stats while ignoring the extra work."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Benchwarmer vs The Ready Mindset",
+  "accroche": {
+    "petit": "Zero minutes played.",
+    "grand": "Zero excuses made."
+  },
+  "triple": true,
+  "promesse": "Watch who steps up when the game demands perfection.",
+  "plans": [
+    {
+      "texte": "You spend the entire quarter complaining on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "vers": 0.3,
+          "label": "THE EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.32,
+          "de": 0,
+          "a": 1,
+          "texte": "zero mins"
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "One swipe replaces your missing minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "THE EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.32,
+          "de": 0,
+          "a": 1,
+          "texte": "notifs"
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who stays locked in.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "vers": 0.7,
+          "label": "THE READY MINDSET",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "Nobody claps for the shots you take alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "vers": 0.7,
+          "label": "THE READY MINDSET",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.75,
+          "vers": [
+            0.85,
+            0.5
+          ]
+        },
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "zoom",
+      "accent": true
+    },
+    {
+      "texte": "Your name gets called. Are you ready?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "assis",
+          "vers": 0.2,
+          "label": "THE EGO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "celebre",
+          "vers": 0.8,
+          "label": "THE READY MINDSET",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "The Benchwarmer vs The Ready Mindset",
+    "description": "Zero minutes or total readiness. Choose your mindset.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Stop complaining on the bench and put in the quiet work. Send this to your teammate who needs to hear it.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "The benchwarmer complains, the ready mindset works. Send this to your teammate who is always on their phone.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind"
+    ]
+  }
+}

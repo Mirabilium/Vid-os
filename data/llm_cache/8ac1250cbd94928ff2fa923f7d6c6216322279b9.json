@@ -1,0 +1,197 @@
+{
+  "accroches_testees": [
+    "You want the final shot, but you ghosted the first three quarters.",
+    "You call for the last ball after disappearing for forty minutes.",
+    "You demand the game-winner yet hid in the corner all night.",
+    "You hunt the clutch highlight while your teammate runs the offense.",
+    "You crave the buzzer-beater but skipped every fundamental drill."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Clutch Seeker vs The Session Builder",
+  "accroche": {
+    "petit": "You want the final shot,",
+    "grand": "you ghosted the game."
+  },
+  "compteur": 3,
+  "plans": [
+    {
+      "texte": "You want the final shot, but you ghosted the first three quarters.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "shoots",
+          "vers": 0.27,
+          "label": "CLUTCH SEEKER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "SESSION BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level one, you wave off the play for a contested step-back.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pointe",
+          "puis": "shoots",
+          "vers": 0.45,
+          "label": "HERO BALL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0.5,
+          "a": 0.9,
+          "texte": ""
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Level two, you blame the coach when your contested hero ball bricks.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.8,
+          "texte": "0-for-5"
+        }
+      ],
+      "etape": 2,
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level three, you ask for the game tape after missing six open cuts.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "REVIEWER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "GAME TAPE"
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one checks into the gym first?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CHOOSE WISELY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2024"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Clutch Seeker vs Session Builder",
+    "description": "Are you hunting the final shot or building the fundamental play? Send this to your favorite teammate.",
+    "hashtags": [
+      "#basketball",
+      "#fundamentals",
+      "#clutch",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "The clutch seeker vs the session builder. Which one are you passing to?",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops",
+      "#playmaker"
+    ]
+  },
+  "instagram": {
+    "description": "You want the final shot, but you ghosted the first three quarters. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#ballislife",
+      "#hoopstagram"
+    ]
+  }
+}

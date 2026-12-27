@@ -1,0 +1,201 @@
+{
+  "accroches_testees": [
+    "You want the TikTok edits, but you refuse to get your knees dirty.",
+    "Clean boots never won a rainy derby.",
+    "Your boots are spotless while your team drowns in mud.",
+    "You spend hours on filters instead of sliding tackles.",
+    "Viral clips don't clean muddy kits."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clean Boots vs Muddy Pitch",
+  "accroche": {
+    "petit": "You want",
+    "grand": "clean boots"
+  },
+  "plans": [
+    {
+      "texte": "You want the TikTok edits, but you refuse to get your knees dirty in the mud.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.25,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He slides through every puddle to save the match.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You jump over the dirt to keep your laces white for the camera.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.7,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Algorithms love your shine.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "500K",
+        "petit": "views",
+        "legende": "clean boots challenge"
+      }
+    },
+    {
+      "texte": "The pitch remembers who fought.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Clean boots.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "blond",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "Clean Boots vs Muddy Pitch",
+    "description": "Two wingers enter a rainy pitch, but only one is willing to get dirty. Send this to your cleanest teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#wingers",
+      "#viral"
+    ]
+  },
+  "tiktok": {
+    "description": "Clean boots or muddy knees? Send this to your teammate who hates the rain. #football #soccer #grind #pitch",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grind",
+      "#pitch"
+    ]
+  },
+  "instagram": {
+    "description": "Clean boots or muddy knees? Tag that one teammate who avoids every tackle. #football #soccer #grind #pitch",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grind",
+      "#pitch"
+    ]
+  }
+}

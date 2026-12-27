@@ -1,0 +1,170 @@
+{
+  "accroches_testees": [
+    "You want the starting five spot, but you post your workout.",
+    "Nobody claps for the shots you take alone at midnight.",
+    "You record your first rep while your rival finishes his hundredth.",
+    "Your phone screen stays brighter than your gym lights.",
+    "You chase the algorithm while they chase the championship."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+  "accroche": {
+    "petit": "You post your workout",
+    "grand": "BEFORE THE FIRST SHOT"
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.5,
+          "label": "THE QUIET GRIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the starting spot, but you post the workout early."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "THE INFLUENCER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.3,
+          "de": 0,
+          "a": 1,
+          "texte": "LIVE"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "One builds an illusion for the feed."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "shoot",
+          "puis": "shoot",
+          "vers": 0.7,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "The other builds an empire in the dark."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "THE TRUTH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Nobody claps for the shots you take alone."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "bras_leves",
+          "vers": 0.5,
+          "label": "CHOOSE WISELY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Send this to the teammate who films too much."
+    }
+  ],
+  "youtube": {
+    "titre": "The 4 AM Gym Light vs The 11 PM Club Post",
+    "description": "One builds an empire. The other builds an illusion.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody claps for the shots you take alone. Send this to your teammate.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#workethic",
+      "#Hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The gym doesn't care about your follower count. Tag your hardest working teammate.",
+    "hashtags": [
+      "#basketball",
+      "#training",
+      "#mindset",
+      "#baller"
+    ]
+  }
+}

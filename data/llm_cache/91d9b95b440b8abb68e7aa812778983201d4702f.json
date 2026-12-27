@@ -1,0 +1,357 @@
+{
+  "accroches_testees": [
+    "You think chipping the keeper in a final is cocky.",
+    "In 1976, one penalty kick changed goalkeeper logic forever.",
+    "Why did a player chip the ball down the middle in a European final?",
+    "Every top goalkeeper dives early on penalties, and Antonín Panenka proved it.",
+    "In 1976, Czechoslovakia won the Euro final using simple physics."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1976 Math Trick That Invented the Panenka",
+  "accroche": {
+    "petit": "EURO 1976",
+    "grand": "PURE MATHEMATICS"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Czechoslovakia",
+      "couleur": "#d7141a"
+    },
+    "B": {
+      "nom": "West Germany",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You think chipping the keeper in a final is cocky.",
+      "type": "terrain",
+      "titre": "PURE MATHEMATICS",
+      "ballon": [
+        34,
+        16
+      ],
+      "focus": "a_7",
+      "pions": [
+        {
+          "id": "a_1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a_2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "a_3",
+          "equipe": "A",
+          "n": 3,
+          "x": 28,
+          "y": 82
+        },
+        {
+          "id": "a_4",
+          "equipe": "A",
+          "n": 4,
+          "x": 40,
+          "y": 82
+        },
+        {
+          "id": "a_5",
+          "equipe": "A",
+          "n": 5,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "a_6",
+          "equipe": "A",
+          "n": 6,
+          "x": 20,
+          "y": 65
+        },
+        {
+          "id": "a_7",
+          "equipe": "A",
+          "n": 7,
+          "x": 34,
+          "y": 22,
+          "nom": "Panenka"
+        },
+        {
+          "id": "a_8",
+          "equipe": "A",
+          "n": 8,
+          "x": 48,
+          "y": 65
+        },
+        {
+          "id": "a_9",
+          "equipe": "A",
+          "n": 9,
+          "x": 20,
+          "y": 45
+        },
+        {
+          "id": "a_10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "a_11",
+          "equipe": "A",
+          "n": 11,
+          "x": 48,
+          "y": 45
+        },
+        {
+          "id": "b_1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5,
+          "nom": "Maier"
+        },
+        {
+          "id": "b_2",
+          "equipe": "B",
+          "n": 2,
+          "x": 15,
+          "y": 20
+        },
+        {
+          "id": "b_3",
+          "equipe": "B",
+          "n": 3,
+          "x": 28,
+          "y": 18
+        },
+        {
+          "id": "b_4",
+          "equipe": "B",
+          "n": 4,
+          "x": 40,
+          "y": 18
+        },
+        {
+          "id": "b_5",
+          "equipe": "B",
+          "n": 5,
+          "x": 53,
+          "y": 20
+        },
+        {
+          "id": "b_6",
+          "equipe": "B",
+          "n": 6,
+          "x": 20,
+          "y": 35
+        },
+        {
+          "id": "b_7",
+          "equipe": "B",
+          "n": 7,
+          "x": 34,
+          "y": 32
+        },
+        {
+          "id": "b_8",
+          "equipe": "B",
+          "n": 8,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "b_9",
+          "equipe": "B",
+          "n": 9,
+          "x": 20,
+          "y": 50
+        },
+        {
+          "id": "b_10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "b_11",
+          "equipe": "B",
+          "n": 11,
+          "x": 48,
+          "y": 50
+        }
+      ]
+    },
+    {
+      "texte": "In 1976, Czechoslovakia faced West Germany in Belgrade.",
+      "type": "terrain",
+      "titre": "BELGRADE 1976",
+      "ballon": [
+        34,
+        16
+      ]
+    },
+    {
+      "texte": "A 2-2 draw forced a penalty shootout.",
+      "type": "terrain",
+      "titre": "SHOOTOUT DECIDER",
+      "ballon": [
+        34,
+        16
+      ],
+      "stats": [
+        {
+          "label": "Score",
+          "valeur": "2-2",
+          "unite": "AET"
+        }
+      ]
+    },
+    {
+      "texte": "Top goalkeepers dive early toward the posts.",
+      "type": "terrain",
+      "titre": "THE DIVE TRAJECTORY",
+      "ballon": [
+        34,
+        16
+      ],
+      "mouvements": [
+        {
+          "id": "b_1",
+          "a": [
+            18,
+            5
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 28,
+          "y": 4,
+          "w": 12,
+          "h": 6,
+          "couleur": "vert",
+          "label": "EMPTY SPACE"
+        }
+      ]
+    },
+    {
+      "texte": "Antonín Panenka spotted the empty space in the middle.",
+      "type": "terrain",
+      "titre": "THE CALCULATION",
+      "ballon": [
+        34,
+        16
+      ],
+      "focus": "a_7",
+      "fleches": [
+        {
+          "de": [
+            34,
+            22
+          ],
+          "a": [
+            34,
+            5
+          ],
+          "style": "danger"
+        }
+      ]
+    },
+    {
+      "texte": "He gently lobbed the ball straight into the net.",
+      "type": "terrain",
+      "titre": "THE ORIGINAL PANENKA",
+      "ballon": [
+        34,
+        5
+      ],
+      "mouvements": [
+        {
+          "id": "a_7",
+          "a": [
+            34,
+            19
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            34,
+            19
+          ],
+          "a": [
+            34,
+            5
+          ],
+          "style": "tir"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Czechoslovakia won 5-3 for their European title.",
+      "type": "terrain",
+      "titre": "EURO CHAMPIONS",
+      "ballon": [
+        34,
+        5
+      ],
+      "stats": [
+        {
+          "label": "Penalties",
+          "valeur": "5-3",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Would you attempt a Panenka or stick to power?",
+      "type": "terrain",
+      "titre": "YOUR CHOICE",
+      "ballon": [
+        34,
+        16
+      ],
+      "focus": "a_7"
+    }
+  ],
+  "youtube": {
+    "titre": "Panenka 1976 Penalty Shootout Euro Final",
+    "description": "How Antonín Panenka used goalkeeper positioning logic to score the winning penalty in the UEFA Euro 1976 final. Would you risk this kick in a major final?",
+    "hashtags": [
+      "#Panenka",
+      "#Euro1976",
+      "#PenaltyShootout",
+      "#FootballHistory"
+    ]
+  },
+  "tiktok": {
+    "description": "The math trick that created the Panenka penalty in the 1976 Euro final! Would you take this shot?",
+    "hashtags": [
+      "#panenka",
+      "#euro1976",
+      "#penalty",
+      "#footballhistory"
+    ]
+  },
+  "instagram": {
+    "description": "Antonín Panenka solved penalty shootouts in the 1976 Euro final. Send this to the friend who always chips the keeper!",
+    "hashtags": [
+      "#panenka",
+      "#euro1976",
+      "#penaltyshootout",
+      "#footballtactics"
+    ]
+  }
+}

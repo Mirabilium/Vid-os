@@ -1,0 +1,219 @@
+{
+  "id": "20261227-094213-bmotivation",
+  "keyword": "BMOTIVATION",
+  "test": false,
+  "created": "2026-12-27T09:42:13+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52082803862",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Benchwarmer's Ego vs The Ready Mindset",
+    "histoire": "One player complains on his phone about zero minutes, while the veteran stays locked in, knowing the game can call his name at any second.",
+    "premiere_phrase": "You spend the entire quarter complaining on the bench.",
+    "recherche_wikipedia": [
+      "Harry Potter (TV series)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "29bd2acc0e54"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You spend the entire quarter complaining on the bench.",
+      "Your minutes are zero while your phone is full.",
+      "You blame the coach while sitting on your phone.",
+      "Your jersey stays clean because you never sweat.",
+      "You check your stats while ignoring the extra work."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Benchwarmer vs The Ready Mindset",
+    "accroche": {
+      "petit": "Zero minutes played.",
+      "grand": "Zero excuses made."
+    },
+    "triple": false,
+    "promesse": "Watch who steps up when the game demands perfection.",
+    "plans": [
+      {
+        "texte": "You spend the entire quarter complaining on the bench.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "assis",
+            "vers": 0.3,
+            "label": "THE EGO",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.32,
+            "de": 0,
+            "a": 1,
+            "texte": "zero mins"
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      },
+      {
+        "texte": "One swipe replaces your missing minutes.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "doute",
+            "vers": 0.3,
+            "label": "THE EGO",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.32,
+            "de": 0,
+            "a": 1,
+            "texte": "notifs"
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "Watch who stays locked in.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.7,
+            "pose": "debout",
+            "vers": 0.7,
+            "label": "THE READY MINDSET",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "panier",
+            "x": 0.85,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      },
+      {
+        "texte": "Nobody claps for the shots you take alone.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.7,
+            "pose": "shoot",
+            "vers": 0.7,
+            "label": "THE READY MINDSET",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.75,
+            "vers": [
+              0.85,
+              0.5
+            ]
+          },
+          {
+            "type": "panier",
+            "x": 0.85,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "zoom",
+        "accent": true
+      },
+      {
+        "texte": "Your name gets called. Are you ready?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "assis",
+            "vers": 0.2,
+            "label": "THE EGO",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.8,
+            "pose": "celebre",
+            "vers": 0.8,
+            "label": "THE READY MINDSET",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      }
+    ],
+    "youtube": {
+      "titre": "The Benchwarmer vs The Ready Mindset",
+      "description": "Zero minutes or total readiness. Choose your mindset.",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "Stop complaining on the bench and put in the quiet work. Send this to your teammate who needs to hear it.",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#ballislife"
+      ]
+    },
+    "instagram": {
+      "description": "The benchwarmer complains, the ready mindset works. Send this to your teammate who is always on their phone.",
+      "hashtags": [
+        "#basketball",
+        "#mindset",
+        "#grind"
+      ]
+    },
+    "narration": "You spend the entire quarter complaining on the bench. One swipe replaces your missing minutes. Watch who stays locked in. Nobody claps for the shots you take alone. Your name gets called. Are you ready?",
+    "compteur": 0,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 14,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée à 14 car le texte à l'écran répète la voix off, ce qui nuit à l'engagement sans le son. Le scénario est bien rythmé avec une opposition claire entre l'ego et le 'ready mindset', et une chute percutante."
+    },
+    "note": 89,
+    "sain": true
+  },
+  "refus": "89/100 au mieux"
+}

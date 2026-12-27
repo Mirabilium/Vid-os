@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "You want the game-winner.",
+    "Your crossover gets zero rings.",
+    "You wave off your center for clout.",
+    "You hunt stats while teammates bleed.",
+    "Your viral ankles break your offense."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The ISO Hero vs The Screen Setter",
+  "accroche": {
+    "petit": "CLOUT CHASING",
+    "grand": "ZERO RINGS"
+  },
+  "plans": [
+    {
+      "texte": "You want the game-winner on your page.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "ISO HERO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": "CLOUT"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "While your center absorbs a brutal screen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SCREEN SETTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.42,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "One builds the wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "THE GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The other fades to gray.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "WINNER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which one are you trusting?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "CHOICE"
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The ISO Hero vs The Screen Setter",
+    "description": "Clout chasing never wins championships. Tag your favorite screen setter.",
+    "hashtags": [
+      "#basketball",
+      "#screen",
+      "#isoball"
+    ]
+  },
+  "tiktok": {
+    "description": "Highlights don't set screens. Send this to your favorite brick-wall center.",
+    "hashtags": [
+      "#basketball",
+      "#ballislife",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The eternal struggle between getting clips and getting stops. Send this to the teammate who never passes.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#gameday"
+    ]
+  }
+}

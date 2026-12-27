@@ -1,0 +1,190 @@
+{
+  "accroches_testees": [
+    "You want the game-winner on your Instagram page.",
+    "Your teammate sets the screen while you hunt highlights.",
+    "You shoot heavily contested fadeaways every single possession.",
+    "You need twenty shots to score ten points.",
+    "You wave off the screen to chase viral crossovers."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The ISO Hero vs The Screen Setter",
+  "accroche": {
+    "petit": "You want the viral clips,",
+    "grand": "he takes the brutal hit."
+  },
+  "plans": [
+    {
+      "texte": "You want the game-winner on your Instagram page.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "ISO HERO",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "SCREEN SETTER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.85,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But your teammate just absorbed a foul to get you open.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.45,
+          "label": "ISO HERO",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.6,
+          "pose": "marche",
+          "puis": "assis",
+          "vers": 0.55,
+          "label": "SCREEN SETTER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.65,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "One hunts for likes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.3,
+          "label": "HIGHLIGHT HUNTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.45,
+          "de": 0,
+          "a": 1,
+          "texte": "99+"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other builds the wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.7,
+          "label": "BRICKLAYER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.82,
+          "de": 0,
+          "a": 1,
+          "texte": "SOLID"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Who actually wins the game?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "HERO",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "TEAMMATE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The ISO Hero vs The Screen Setter",
+    "description": "Spot the difference between the highlight seeker and the player who actually builds the win.",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to the teammate who never sets a screen.",
+    "hashtags": [
+      "#basketball",
+      "#hoops",
+      "#ballislife"
+    ]
+  },
+  "instagram": {
+    "description": "Tag your favorite ISO guard who needs to see this. Screen setter or stat padder?",
+    "hashtags": [
+      "#basketball",
+      "#nba",
+      "#ballislife"
+    ]
+  }
+}

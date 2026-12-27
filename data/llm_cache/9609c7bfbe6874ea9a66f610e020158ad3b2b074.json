@@ -1,0 +1,188 @@
+{
+  "accroches_testees": [
+    "You spend the entire quarter complaining on the bench.",
+    "You complain about zero minutes while watching the floor.",
+    "Your ego stays loud while your game stays quiet.",
+    "You blame the coach for your scoreless quarter.",
+    "You wait for your chance while skipping the work."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Benchwarmer vs The Ready Mindset",
+  "accroche": {
+    "petit": "Zero minutes",
+    "grand": "Total focus"
+  },
+  "triple": true,
+  "promesse": "Watch who stays locked in for the call.",
+  "plans": [
+    {
+      "texte": "You complain on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "LOUD EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One call away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "READY MIND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "NOW"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Watch who stays locked in.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.72,
+          "label": "VETERAN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody claps for empty excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "EGO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "panier",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The shot drops in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "shoot",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "READY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Ready now?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Benchwarmer vs The Ready Mindset",
+    "description": "Ego complains on the bench while the ready mindset stays locked in for the call.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Ego complains while the ready mindset stays locked in. Send this to your teammate who complains on the bench.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#hoops"
+    ]
+  },
+  "instagram": {
+    "description": "The benchwarmer complains on his phone while the veteran stays ready for the call. Send this to your teammate who needs to lock in.",
+    "hashtags": [
+      "#basketball",
+      "#mindset",
+      "#grind"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "accroches_testees": [
+    "You want the TikTok edits, but you refuse to get your knees dirty.",
+    "You want the clean boots without sliding in the mud.",
+    "You pose for the camera while others win the game.",
+    "You chase algorithm views instead of winning tackles.",
+    "You keep your socks pristine while your team fights."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clean Boots vs Muddy Pitch",
+  "accroche": {
+    "petit": "You want",
+    "grand": "clean boots"
+  },
+  "plans": [
+    {
+      "texte": "You want the TikTok edits, but you refuse to get your knees dirty in the mud.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He slides through every puddle just to block the shot.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "While you jump over mud to protect your fresh sneakers.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    },
+    {
+      "texte": "The algorithm loves your shiny profile.",
+      "type": "pixel",
+      "decor": "chambre",
+      "ecran": {
+        "grand": "1M",
+        "petit": "views",
+        "legende": "clean boots check"
+      }
+    },
+    {
+      "texte": "But the scoreboard only remembers who bled for the badge.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.8,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "Clean Boots vs Muddy Pitch",
+    "description": "Two wingers enter the pitch. Who actually wins the game?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#wingers"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the teammate who cares more about his boots than the score. #football #soccer #muddy",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#muddy"
+    ]
+  },
+  "instagram": {
+    "description": "Clean boots or muddy knees? Send this to the teammate who hates getting dirty. #football #soccer #matchday",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#matchday"
+    ]
+  }
+}

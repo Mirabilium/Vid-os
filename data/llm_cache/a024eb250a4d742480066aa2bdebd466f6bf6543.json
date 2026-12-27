@@ -1,0 +1,191 @@
+{
+  "accroches_testees": [
+    "You spent three hundred dollars on new boots, but your first touch still bounces.",
+    "Expensive neon boots cannot fix a weak foot on Sunday mornings.",
+    "Buying premium boots won't save your terrible first touch.",
+    "Your new cleats cost three hundred dollars, yet your touch is still heavy.",
+    "New boots won't fix your heavy touch when concrete is the only coach."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The $300 Cleats vs The Brick Wall",
+  "accroche": {
+    "petit": "Three hundred dollars",
+    "grand": "Heavy touch still bounces."
+  },
+  "compteur": 3,
+  "plans": [
+    {
+      "texte": "You spent three hundred dollars on new boots, but your first touch still bounces.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "GEAR BUYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Neon colors change nothing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "FIRST TOUCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Two hours in the rain against concrete reveals the truth.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "pousse",
+          "vers": 0.4,
+          "label": "GRIND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        },
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "etape": 2,
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent isn't bought in a box.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 100,
+          "texte": "2027"
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your teammate who blames his shoes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CONCRETE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The $300 Cleats vs The Brick Wall",
+    "description": "Stop blaming your gear. Watch how hard work beats expensive boots every single time.",
+    "hashtags": [
+      "#football",
+      "#firsttouch",
+      "#training",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Expensive boots won't fix a bad touch. Send this to that one teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#grind",
+      "#cleats"
+    ]
+  },
+  "instagram": {
+    "description": "You spent three hundred dollars on boots, but the wall doesn't care. Send this to your teammate who always blames his gear.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#training",
+      "#baller"
+    ]
+  }
+}

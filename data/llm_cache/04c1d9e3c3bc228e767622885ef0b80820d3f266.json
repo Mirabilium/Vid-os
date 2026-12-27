@@ -1,0 +1,219 @@
+{
+  "accroches_testees": [
+    "You quit before the whistle.",
+    "Half-time reveals your true character.",
+    "One player leads, the other hides.",
+    "Down two goals, you look away.",
+    "Silence in the locker room kills teams."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Locker Room Leader vs The Locker Room Ghost",
+  "accroche": {
+    "petit": "Down two goals",
+    "grand": "WHO ARE YOU?"
+  },
+  "triple": true,
+  "promesse": "Watch the ghost vanish while the leader builds the win.",
+  "plans": [
+    {
+      "type": "scene",
+      "texte": "Down two goals at half-time.",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Who owns the tactical board?",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "Watch who steps up right now.",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "debout",
+          "vers": 0.4,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.8,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "One builds the wall of bricks.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0.2,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "type": "scene",
+      "texte": "The other fades into deep grey.",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.5,
+          "a": 0,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "type": "scene",
+      "texte": "Which player are you on game day?",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pointe",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "LEADER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Leader vs Ghost in the Locker Room",
+    "description": "At half-time down two goals, your true character shows instantly. Which player are you?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Down two goals at half-time, are you fixing the game or staring at your phone? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#lockerroom",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "One builds the wall, the other fades out. Which player are you? Send this to that one teammate who needs to see it.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#teamwork"
+    ]
+  }
+}
