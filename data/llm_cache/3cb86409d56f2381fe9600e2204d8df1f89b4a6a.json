@@ -1,0 +1,14 @@
+{
+  "note": 2,
+  "defauts": [
+    {
+      "type": "ecran_vide",
+      "image": 1,
+      "detail": "Le rendu de la vidéo est complètement décalé dans le coin supérieur gauche, laissant tout le reste de l'écran noir."
+    }
+  ],
+  "conseils": [
+    "Vérifiez l'exportation et les dimensions de la vidéo pour vous assurer qu'elle occupe tout l'écran mobile.",
+    "Corrigez le bug de positionnement du rendu dans le code pour éviter l'affichage dans un coin."
+  ]
+}
