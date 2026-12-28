@@ -451,6 +451,9 @@ côté INATTENDU qui fait dire « attends, quoi ? » ? Un non à l'une des deux 
 {"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if base(keyword) in SOURCES_REQUISES else ""}
 JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","premiere_phrase":"1re phrase de la voix",
 "recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10,"connu":0-10,"inattendu":0-10}}]}}"""
+    if m := moules_uses():
+        prompt += "\nMOULES DÉJÀ USÉS, interdits cette fois : " + ", ".join({"duel": "« X vs Y »", "celui qui": "« The X Who Y »", "tu fais quoi": "« What do you do? »", "la regle de": "« The X Rule / Habit / Mindset »", "pourquoi": "« Why X »"}[x] for x in sorted(m)) + "."
+    prompt += "\nJamais le bosseur discret contre le frimeur : déjà fait vingt fois, même morale. Chaque vidéo a sa propre situation, son propre déroulé et sa propre fin."
     data = ask(prompt, run=run, temperature=0.95)
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if isinstance(c, dict) and c.get("titre")
@@ -459,10 +462,31 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
         rf, uses = {fingerprint(t) for t in rates}, mots_uses(rates)
         neufs = [c for c in cs if fingerprint(c["titre"]) not in rf and not uses & {x.lower() for x in re.findall(r"[^\W\d_]{5,}", c["titre"])}]
         cs = neufs or [c for c in cs if fingerprint(c["titre"]) not in rf]
+    uses = moules_uses()                                       # même moule que des vidéos récentes : YouTube coupe la monétisation des chaînes « faites avec un modèle »
+    neufs = [c for c in cs if moule(c["titre"]) not in uses]
+    if not sujet and neufs:
+        cs = neufs
     # la plus faible des deux réponses compte autant que tout le reste : connu mais banal, ou surprenant mais inconnu, ne marche pas
     cs.sort(key=lambda c: -(note_idee(c)))
     log.info("Concepts %s (%s) : %s", keyword, look, [c["titre"] for c in cs])
     return cs
+
+
+def moule(titre: str) -> str:
+    """La forme d'un titre sans son sujet : « The X vs The Y », « The X Who Y »… Deux vidéos du même moule se ressemblent, même sur deux joueurs différents."""
+    t = " " + re.sub(r"[^\w' ]", " ", str(titre).lower()) + " "
+    for nom, r in (("duel", r" (vs|versus) "), ("celui qui", r"^ the .* who "), ("tu fais quoi", r" what (do|would) you do "), ("la regle de", r" (rule|habit|mindset|reality|reality check|debt|lesson) "), ("pourquoi", r"^ why ")):
+        if re.search(r, t):
+            return nom
+    return ""
+
+
+def moules_uses(n: int = 15, maxi: int = 2) -> set[str]:
+    """Moules déjà pris au moins « maxi » fois par les « n » dernières vidéos : à éviter pour la prochaine."""
+    from collections import Counter
+    from .core import all_runs
+    T = [(r.get("script") or {}).get("titre") or (r.get("concept") or {}).get("titre", "") for r in all_runs() if r.get("status") != "failed" and not r.get("test")][-n:]
+    return {m for m, k in Counter(moule(t) for t in T).items() if m and k >= maxi}
 
 
 def schema(keyword: str) -> str:

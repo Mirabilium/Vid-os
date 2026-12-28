@@ -422,3 +422,11 @@ def test_rafale_tiktok():
     R = foot._rafale(P)
     assert R[0]["texte"] == "p0" and R[0]["coupe"] and R[3]["texte"] == "p1" and all(a["e"] == b["s"] for a, b in zip(R, R[1:]))
     assert foot._rafale(P[:4]) == P[:4]
+
+
+def test_moules(monkeypatch):
+    """Le même moule de titre ne revient pas sans arrêt (règle YouTube « generic or repetitive content »)."""
+    from usine import core, foot
+    assert foot.moule("The Bench Press Reality") == "la regle de" and foot.moule("Wall vs Story") == "duel" and foot.moule("The Goalkeeper Who Stopped Time") == "celui qui" and foot.moule("149-0") == ""
+    monkeypatch.setattr(core, "all_runs", lambda: [{"script": {"titre": t}} for t in ("A vs B", "The Sulker vs The Spark", "Why Ronaldo left", "3-0 down")])
+    assert foot.moules_uses() == {"duel"}
