@@ -740,13 +740,16 @@ function personnage(c, x, y, act, ph, s = 2) {
   // vie au repos : le buste respire, la tête se tourne, les yeux clignent (chacun à son rythme, décalé par sa position)
   const repos = act === "debout" || act === "triste" || act === "garde", dep = x * 0.7;
   const resp = repos && Math.sin(ph * 0.24 + dep) > 0.1 ? 1 : 0, cligne = (ph / 14 + dep) % 2.7 < 0.13, regardeX = act === "debout" && Math.sin(ph * 0.075 + dep) > 0.55 ? 1 : 0;
-  const Q = (dx, dy, w, h, col) => P(x + dx * s, y + dy * s + (dy < -9 ? resp : 0), w * s, h * s, col);
+  // personne n'est planté comme un piquet : on passe d'un pied sur l'autre, on proteste avec les bras, on saute (28/12/2026)
+  const appui = act === "debout" ? (Math.sin(ph * 0.13 + dep) > 0 ? 0.5 : -0.5) : act === "dispute" ? (Math.sin(ph * 0.42 + dep) > 0 ? 1 : -1) : act === "triste" ? (Math.sin(ph * 0.2 + dep) > 0.4 ? 0.5 : -0.5) : 0;
+  const Q = (dx, dy, w, h, col) => P(x + (dx + (dy < -9 ? appui : 0)) * s, y + dy * s + (dy < -9 ? resp : 0), w * s, h * s, col);
   const sk = (PALS.peau[c.peau] || PALS.peau.mate)[0], sk2 = (PALS.peau[c.peau] || PALS.peau.mate)[1];
   const hair = c.cheveux in PALS.cheveux ? PALS.cheveux[c.cheveux] : PALS.cheveux.noir;
   const sh = c.maillot || "#e6403c", sho = c.short || "#1b1f2a", so = c.chaussettes || sh;
   const run = act === "court" || act === "tir";
   const step = run ? (Math.sin(ph) > 0 ? 1 : -1) : 0;
   if (act === "celebre") y -= Math.round(Math.abs(Math.sin(ph * 0.8)) * 4) * s;
+  if (act === "saute") y -= Math.round(Math.abs(Math.sin(ph * 0.26 + dep * 0.05)) * 11) * s;
   if (act === "tombe") { Q(-9, -3, 7, 3, sh); Q(-2, -3, 3, 3, sho); Q(1, -3, 6, 2, so); Q(-13, -4, 4, 4, sk); if (hair) Q(-13, -5, 4, 2, hair); return; }
   if (act === "plongeD" || act === "plongeG") {          // corps allongé dans l'air, gants devant
     const v = act === "plongeD" ? 1 : -1, R = (dx, dy, w, h, col) => Q(v > 0 ? dx : -dx - w, dy, w, h, col);
@@ -756,13 +759,17 @@ function personnage(c, x, y, act, ph, s = 2) {
     return;
   }
   Q(-3, 0, 9, 1, "rgba(0,0,0,0.25)");
-  if (act === "tir" && !BASKET) { Q(-3, -6, 2, 6, so); Q(1, -8, 5, 2, so); Q(5, -8, 2, 2, "#111"); Q(-3, -1, 2, 1, "#111"); }
+  if (act === "arme") { Q(1, -6, 2, 6, so); Q(-7, -8, 5, 2, so); Q(-8, -9, 2, 2, "#111"); Q(1, -1, 2, 1, "#111"); }      // jambe en arrière, juste avant la frappe
+  else if (act === "tir" && !BASKET) { Q(-3, -6, 2, 6, so); Q(1, -8, 5, 2, so); Q(5, -8, 2, 2, "#111"); Q(-3, -1, 2, 1, "#111"); }
   else { Q(-3 + step, -6, 2, 5, so); Q(1 - step, -6, 2, 5, so); Q(-3 + step, -1, 2, 1, "#111"); Q(1 - step, -1, 2, 1, "#111"); }
   Q(-3, -9, 6, 3, sho);
   const bend = act === "triste" ? 1 : 0;
   Q(-4, -15 + bend, 8, 6, sh); Q(-4, -15 + bend, 8, 1, "rgba(255,255,255,0.25)");
   if (c.numero) Q(-1, -14 + bend, 2, 3, "#ffffff");
-  if (act === "celebre" || (act === "tir" && BASKET)) { Q(-6, -21, 2, 6, sk); Q(4, -21, 2, 6, sk); }
+  if (act === "dispute") {                               // un bras montre, l'autre s'agite, en alternance
+    const g = Math.sin(ph * 0.42 + dep) > 0;
+    if (g) { Q(4, -15, 6, 2, sh); Q(10, -15, 2, 2, sk); Q(-6, -15, 2, 5, sh); Q(-6, -10, 2, 1, sk); } else { Q(-10, -15, 6, 2, sh); Q(-12, -15, 2, 2, sk); Q(4, -21, 2, 6, sh); Q(4, -22, 2, 2, sk); }
+  } else if (act === "celebre" || act === "saute" || (act === "tir" && BASKET)) { Q(-6, -21, 2, 6, sk); Q(4, -21, 2, 6, sk); }
   else if (act === "garde") { Q(-8, -15, 4, 2, sh); Q(4, -15, 4, 2, sh); Q(-9, -16, 2, 2, "#ffd84a"); Q(7, -16, 2, 2, "#ffd84a"); }
   else { const sw = run ? step : 0; Q(-6, -15 + bend + sw, 2, 5, sh); Q(4, -15 + bend - sw, 2, 5, sh); Q(-6, -10 + bend + sw, 2, 1, sk); Q(4, -10 + bend - sw, 2, 1, sk); }
   const hy = -21 + bend * 2, ey = hy + 2 + bend;
@@ -773,7 +780,7 @@ function personnage(c, x, y, act, ph, s = 2) {
   if (c.cheveux === "bonnet") { Q(-3, hy - 2, 6, 3, "#26304f"); Q(-3, hy + 1, 6, 1, "#4d5f96"); }
   if (c.cheveux === "serpents") for (let i = 0; i < 5; i++) { const w = Math.sin(ph * 0.4 + i) > 0 ? 1 : 0; Q(-4 + i * 2, hy - 3 - w, 1, 2, hair); Q(-4 + i * 2 + w, hy - 4 - w, 1, 1, "#e8d14a"); }
   if (cligne) { Q(-1, ey, 1, 0.5, "#111"); Q(1, ey, 1, 0.5, "#111"); } else { Q(-1 + regardeX * 0.5, ey, 1, 1, "#111"); Q(1 + regardeX * 0.5, ey, 1, 1, "#111"); }
-  if (act === "celebre") Q(-1, hy + 4, 3, 1, "#7a2a2a");
+  if (act === "celebre" || act === "saute" || (act === "dispute" && Math.sin(ph * 0.9 + dep) > -0.2)) Q(-1, hy + 4, 3, 1, "#7a2a2a");
 }
 function grosPlan(c, expr, u, parle = 0) {            // parle : 0 à 1, ouverture de la bouche quand le personnage dit la réplique
   // portrait 60 x 64 px au centre, ombré, bouche/yeux selon l'expression
@@ -862,12 +869,19 @@ function drawPixel(p, u, d, t, idx) {
     const goal = p.but;                               // {x: 0..1, taille}
     const rim = goal && BASKET ? hoopPx(goal.x * w, G + 12, goal.taille || 1, p.ballon && p.ballon.a === "but" && u > (p.ballon.t ?? 0.35) * d + 0.6 ? Math.round(Math.sin(u * 30)) : 0) : 0;
     if (goal && !BASKET) goalPx(goal.x * w, G + 10, 56 * (goal.taille || 1), 30 * (goal.taille || 1), p._goalHit && u > p._goalHit ? Math.round(Math.sin(u * 30)) : 0);
-    for (const c of p.personnages || []) {
-      const k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1));
+    // frappe : à la 1re image de la vidéo le ballon part tout de suite (la moitié des gens décident avant 1 s)
+    const tb = p.ballon ? (idx === 0 ? Math.min(p.ballon.t ?? 0.35, 0.05) : p.ballon.t ?? 0.35) * d : 0, vise = p.ballon && p.ballon.a === "but" && goal && !BASKET;
+    const garde = vise && (p.personnages || []).some((q) => q.action === "tombe" || q.action === "garde");
+    for (const c of [...(p.personnages || [])].sort((a, b) => (a.prof ?? 0.5) - (b.prof ?? 0.5))) {
+      const plongeon = vise && c.action === "tombe" && c.vers != null && Math.abs(c.vers - c.x) > 0.02;       // le gardien part avec le tir, pas avant
+      const k = plongeon ? ease(clamp((u - tb - 0.05) / 0.5, 0, 1)) : ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1));
       const x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * w, y = G + 12 + (c.prof ?? 0.5) * 100;
       const bouge = c.vers != null && Math.abs(c.vers - c.x) > 0.02;
       const plonge = bouge && c.action === "tombe" && k > 0.12;                                  // vrai plongeon : corps à l'horizontale, bras tendus vers le ballon
-      const act = plonge ? (c.vers > c.x ? "plongeD" : "plongeG") : bouge && k < 1 ? "court" : (c.action || "debout");
+      let act = plonge ? (c.vers > c.x ? "plongeD" : "plongeG") : bouge && k < 1 ? "court" : (c.action || "debout");
+      if (plongeon && !plonge) act = "garde";
+      if (vise && act === "tir") act = u < tb - 0.02 ? "arme" : u > tb + (p.ballon.duree ?? 0.6) + 0.25 ? (garde ? "celebre" : "debout") : "tir";      // arme, frappe, fête
+      if (vise && act === "tombe" && !bouge) { act = u < tb ? "garde" : u < tb + 0.55 ? "plongeG" : "tombe"; if (act === "plongeG") c.gants = c.gants ?? true; }
       if (plonge) c.gants = c.gants ?? (!!goal || c.id === "dave");      // tacle glissé : mains nues
       personnage(c, Math.round(x), Math.round(y - (plonge ? Math.sin(Math.PI * clamp((k - 0.12) / 0.88, 0, 1)) * 13 * (c.taille || 2) / 2 : 0)), act, u * 14, c.taille || 2);
     }
@@ -876,7 +890,7 @@ function drawPixel(p, u, d, t, idx) {
       px.save(); px.translate(ox, oy); px.scale(k, k); objetPx(o.type, 0, 0, u); px.restore();
     }
     if (p.ballon) {
-      const b = p.ballon, t0 = (b.t ?? 0.35) * d, k = ease((u - t0) / Math.max(0.25, b.duree ?? 0.6));
+      const b = p.ballon, t0 = tb, k = ease((u - t0) / Math.max(0.25, b.duree ?? 0.6));
       const a = [b.de?.[0] ?? 0.5, b.de?.[1] ?? 0.7];
       const to = b.a === "but" && goal ? [goal.x, -0.08] : (b.a || a);
       const bx = lerp(a[0], to[0], k) * w, by = (G + 12 + lerp(a[1], to[1], k) * 100 - 3) - Math.sin(Math.PI * k) * (b.lob ? 30 : 10);
@@ -884,7 +898,12 @@ function drawPixel(p, u, d, t, idx) {
         const y0 = G + 12 + a[1] * 100 - 30, y1 = b.a === "but" && goal ? rim : G + 12 + to[1] * 100 - 26;
         const yb = lerp(y0, y1, k) - Math.sin(Math.PI * k) * (b.a === "but" ? 42 : 12) + (b.a === "but" && k >= 1 ? Math.min(40, (u - t0 - 0.6) * 90) : 0);
         P(bx - 3, yb - 3, 6, 6, "#ff8a2b"); P(bx - 3, yb, 6, 1, "#7a3410"); P(bx, yb - 3, 1, 6, "#7a3410");
-      } else { P(bx - 2, by - 2, 4, 4, "#ffffff"); P(bx - 1, by - 1, 2, 2, "#333"); }
+      } else {                                      // ballon assez gros pour un téléphone, avec une traînée quand il file
+        const pos = (q) => [lerp(a[0], to[0], q) * w, (G + 12 + lerp(a[1], to[1], q) * 100 - 3) - Math.sin(Math.PI * q) * (b.lob ? 30 : 10)];
+        if (k > 0.02 && k < 0.98) for (let i = 4; i >= 1; i--) { const q = k - i * 0.07; if (q > 0) { const [tx, ty] = pos(q); P(tx - 2, ty - 2, 4, 4, `rgba(255,255,255,${0.42 - i * 0.08})`); } }
+        const R = Math.round(4 - k * (b.a === "but" ? 1.4 : 0)); P(bx - R, by - R + 1, R * 2, R * 2 - 2, "#ffffff"); P(bx - R + 1, by - R, R * 2 - 2, R * 2, "#ffffff");
+        P(bx - 1, by - 1, 2, 2, "#22252e"); if (R > 3) { P(bx - 3, by - 2, 1, 2, "#22252e"); P(bx + 2, by, 1, 2, "#22252e"); }
+      }
     }
   }
   ctx.save(); ctx.imageSmoothingEnabled = false; ctx.drawImage(pc, 0, 0, w, h, 0, 0, W, H);

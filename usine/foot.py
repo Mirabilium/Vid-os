@@ -199,10 +199,12 @@ Types de plan :
     "pixel": """PLANS (look « pixel art » propre et coloré, comme un jeu rétro ; sous-titres en haut sur fond sombre).
 Types de plan :
 - {"type":"pixel", "decor":"quartier|stade|pluie|vestiaire|chambre|temple|espace|trophees|rue_nuit",
-   "personnages":[{"id":"leo","x":0.45,"prof":0.6,"vers":0.6,"action":"debout|court|tir|celebre|triste|garde|tombe",
+   "personnages":[{"id":"leo","x":0.45,"prof":0.6,"vers":0.6,"action":"debout|court|tir|celebre|triste|garde|tombe|dispute|saute",
    "maillot":"#e6603c","short":"#1b1f2a","peau":"claire|mate|foncee|tres_foncee","cheveux":"noir|brun|blond|roux|gris|chauve",
    "numero":true}], "but":{"x":0.5,"taille":1.2}, "ballon":{"de":[0.45,0.7],"a":"but","t":0.3,"lob":true},
    "effet":"zoom|impact"}
+   dispute = proteste avec les bras ; saute = bondit bras levés. Ne laisse JAMAIS deux plans de suite avec seulement "debout" : le 1er plan montre un geste (tir, course, chute,
+   dispute). Une foule ou une équipe : 6 à 11 personnages avec "taille":1.4 derrière la vedette. Duel à deux camps en 1er plan : ajoute "duel":true, les 2 vedettes en tête de liste.
    x = 0-1 de gauche à droite ; prof = 0 (fond, près du but) à 1 (devant). Le héros garde TOUJOURS les mêmes
    couleurs (maillot, peau, cheveux) d'un plan à l'autre.
 - {"type":"pixel","decor":"stade","gros_plan":{"perso":{"peau":"mate","cheveux":"noir","maillot":"#1d2a6b","barbe":false},

@@ -18,16 +18,22 @@ MEV, CRV = dict(peau="claire", cheveux="brun", maillot="#8fc3ea", barbe=True), d
 ROV, COV = dict(peau="foncee", cheveux="noir", maillot="#c4202e", barbe=False), dict(peau="claire", cheveux="gris", maillot="#1b1f2a", barbe=True)
 co = lambda x, vers=None, act="debout", **k: P("co", x, vers, act, m="#1b1f2a", s="#1b1f2a", peau="claire", ch="gris", **k)  # noqa: E731
 
+def onze(f, x0, x1, act="debout", n=10):
+    """Le reste de l'équipe, sur deux rangs derrière la vedette : « onze » se voit au lieu de se dire."""
+    c = (n + 1) // 2
+    return [f(f"{x0}{i}", round(x0 + (x1 - x0) * ((i % c) + (.5 if i >= c else .15)) / c, 3), act=act, prof=.30 if i < c else .50, t=1.4) for i in range(n)]
+
+
 L = [
- dict(id="si-messi", titre="11 Messis vs 11 Ronaldos", petit="11 Messis", grand="11 Ronaldos", question="Who wins? 👇", desc="Eleven Messis, eleven Ronaldos, one problem.", tags=["#messi", "#ronaldo", "#football"],
+ dict(id="si-messi", titre="11 Messis vs 11 Ronaldos", petit="11 against 11", grand="Messis vs Ronaldos", question="Who wins? 👇", desc="Eleven Messis, eleven Ronaldos, one problem.", tags=["#messi", "#ronaldo", "#football"],
   var=dict(tiktok=dict(petit="11 vs 11", grand="Messi or Ronaldo"), instagram=dict(petit="One match", grand="No goalkeepers")),
   plans=[
-   px("Eleven Messis against eleven Ronaldos.", "stade", [me("a", .39), cr("c", .61), me("b", .14), cr("d", .86)], eff="impact"),
-   px("Corner. Eleven Ronaldos jump. One-nil.", "stade", [cr("a", .5, act="celebre", prof=.6), cr("b", .3, act="celebre"), cr("c", .7, act="celebre")], True, B([.5, .6]), "impact"),
+   px("Eleven Messis against eleven Ronaldos.", "stade", [me("a", .39, prof=.8), cr("c", .61, act="dispute", prof=.8), *onze(me, .02, .47), *onze(cr, .54, .99, "dispute")], eff="impact"),
+   px("Corner. Eleven Ronaldos jump. One-nil.", "stade", [cr("a", .5, act="saute", prof=.8), *onze(cr, .1, .92, "saute")], True, B([.5, .6]), "impact"),
    px("Messi, to Messi, to Messi. One-all.", "stade", [me("a", .2), me("b", .5), me("c", .8, act="celebre")], None, B([.2, .7], [.8, .7], .1), "impact"),
-   px("Free kick. All eleven Ronaldos want to take it.", "stade", [cr("a", .3), cr("b", .5), cr("c", .7)], eff="impact"),
+   px("Free kick. All eleven Ronaldos want to take it.", "stade", [cr("a", .5, act="dispute", prof=.8), *onze(cr, .1, .92, "dispute")], eff="impact"),
    gp("They're still arguing.", "stade", CRV, "colere"),
-   px("The Messis score again. Nobody celebrates. They're all too shy.", "stade", [me("a", .25), me("b", .5), me("c", .75)]),
+   px("The Messis score again. Nobody celebrates. They're all too shy.", "stade", [me("a", .5, prof=.8), *onze(me, .1, .92)]),
    px("Then both teams notice something.", "stade", [me("a", .25, .4, "court"), cr("b", .75, .6, "court")], True),
    px("Nobody wants to go in goal.", "stade", [me("a", .22), cr("b", .78)], True, eff="impact"),
    tx("Final score.", "47-47", "*WHO WINS?*")],
@@ -42,7 +48,7 @@ L = [
    gp("The other coach smiles. He told his team not to shoot.", "stade", COV, "sourire"),
    px("The Reds can't stop. Four. Five. Six.", "stade", [ro("a", .5, act="tir", prof=.8), bl("k", .5, .3, "tombe", prof=.2)], True, B([.5, .8]), "impact"),
    px("Ten-nil. One player left. The goalkeeper.", "stade_nuit", [go("k", .5, prof=.3)], True, eff="impact"),
-   px("Eleven against one.", "stade_nuit", [go("k", .5, prof=.2), bl("a", .2), bl("b", .4), bl("c", .6), bl("d", .8)], True),
+   px("Eleven against one.", "stade_nuit", [go("k", .5, prof=.02), bl("a", .5, prof=.8), *[bl(f"b{i}", round(.06 + i * .098, 3), prof=.45 + .12 * (i % 2), t=1.6) for i in range(10)]], True),
    px("He kicks it away. As far as he can. It bounces. It goes in.", "stade_nuit", [go("k", .5, act="tir", prof=.8)], True, B([.5, .8]), "impact"),
    tx("Eleven-nil. No players. They lose.", "11-0", "*DEFEAT*")],
   fr=dict(titre="Tu marques, tu rentres chez toi", petit="Tu marques", grand="Tu sors", question="Ton équipe gagnerait ?", lignes={"8": ["11-0", "*DÉFAITE*"]}, textes=[
@@ -75,10 +81,10 @@ L = [
    tx("Final score.", "0-46", "*WORTH IT*")],
   fr=dict(titre="Interdit de parler", petit="Un mot", grand="Un but contre toi", question="Tu tiens combien de temps ?", lignes={"8": ["0-46", "*AUCUN REGRET*"]}, textes=[
    "Dans ce championnat, chaque mot que tu dis est un but contre toi.", "Dix minutes. Silence total. Zéro zéro.", "Un centre arrive. Deux joueurs y vont. Personne ne crie.", "Ils finissent tous les deux à l'hôpital.", "Dernière minute. L'attaquant est seul. Devant le but vide.", "Il rate.", "Et son coach se tait depuis quatre-vingt-dix minutes.", "Il dit quarante-six mots.", "Score final."])),
- dict(id="si-pub", titre="Prime Barcelona vs 11 Guys From the Pub", petit="Prime Barcelona", grand="11 pub players", question="Would your team score one? 👇", desc="They only needed one goal. Not to win. To talk about.", tags=["#barcelona", "#sundayleague", "#football"],
+ dict(id="si-pub", titre="Prime Barcelona vs 11 Guys From the Pub", petit="Prime Barcelona", grand="vs 11 pub players", question="Would your team score one? 👇", desc="They only needed one goal. Not to win. To talk about.", tags=["#barcelona", "#sundayleague", "#football"],
   var=dict(tiktok=dict(petit="Your mates", grand="Prime Barcelona"), instagram=dict(petit="Your team", grand="Prime Barcelona")),
   plans=[
-   px("Barcelona, at their best. Against eleven guys from the pub.", "stade", [ba("a", .39), pub("c", .61), ba("b", .14), pub("d", .86, ch="chauve")], eff="impact"),
+   px("Barcelona, at their best. Against eleven guys from the pub.", "stade", [ba("a", .39, prof=.8), pub("c", .61, act="dispute", prof=.8), *onze(ba, .02, .47), *onze(lambda i, x, **k: pub(i, x, ch=["gris", "chauve", "roux"][int(x * 97) % 3], **k), .54, .99)], eff="impact"),
    px("After eight minutes, it's five-nil.", "stade", [ba("a", .5, act="celebre"), pub("c", .8, act="triste")], eff="impact"),
    px("The pub haven't touched the ball. Gary touched the referee.", "stade", [pub("c", .4, ch="chauve"), R(.56, act="triste")]),
    px("Half-time. Nineteen-nil.", "vestiaire", [pub("c", .24, act="triste"), pub("d", .5, act="triste", ch="chauve"), pub("e", .78, act="triste", ch="roux")]),
@@ -89,16 +95,16 @@ L = [
    px("Nobody at the pub remembers the thirty-four.", "vestiaire", [pub("c", .5, act="celebre", ch="chauve"), pub("d", .26, act="celebre"), pub("e", .74, act="celebre", ch="roux")], eff="impact")],
   fr=dict(titre="Le grand Barça contre 11 gars du bar", petit="Tes potes", grand="Contre le grand Barça", question="Ton équipe en mettrait un ?", lignes={"7": ["34-1", "*ILS ONT GAGNÉ*"]}, textes=[
    "Le grand Barça. Contre onze gars du bar.", "Après huit minutes, ça fait cinq zéro.", "Le bar n'a pas touché le ballon. Gary a touché l'arbitre.", "Mi-temps. Dix-neuf zéro.", "Puis il pleut. Le terrain devient de la boue. Le ballon n'avance plus.", "Gary connaît ce terrain. Il y joue tous les dimanches.", "Long ballon. Coude. Genou. But.", "Score final.", "Au bar, personne ne se souvient des trente-quatre."])),
- dict(id="si-gardiens", titre="11 Goalkeepers vs 11 Strikers", petit="11 goalkeepers", grand="11 strikers", question="Who wins? 👇", desc="Eleven people who only save. Eleven who never defend.", tags=["#goalkeeper", "#striker", "#football"],
+ dict(id="si-gardiens", titre="11 Goalkeepers vs 11 Strikers", petit="11 against 11", grand="Keepers vs strikers", question="Who wins? 👇", desc="Eleven people who only save. Eleven who never defend.", tags=["#goalkeeper", "#striker", "#football"],
   var=dict(tiktok=dict(petit="Only keepers", grand="Only strikers"), instagram=dict(petit="Tag your keeper", grand="11 keepers")),
   plans=[
-   px("Eleven goalkeepers against eleven strikers.", "stade", [go("a", .39), ro("c", .61), go("b", .14), ro("d", .86)], eff="impact"),
+   px("Eleven goalkeepers against eleven strikers.", "stade", [go("a", .39, prof=.8), ro("c", .61, act="dispute", prof=.8), *onze(go, .02, .47, "garde"), *onze(ro, .54, .99, "dispute")], eff="impact"),
    px("The strikers shoot. Saved. Again. Saved. By four of them.", "stade", [go("a", .2, .4, "tombe", prof=.2), go("b", .5, prof=.2), go("c", .8, .6, "tombe", prof=.2), ro("s", .5, act="tir", prof=.9)], True, B([.5, .9], [.5, .3]), "impact"),
-   px("Eighty shots. Nil-nil.", "stade", [ro("a", .3, act="triste"), ro("b", .5, act="triste"), ro("c", .7, act="triste")]),
+   px("Eighty shots. Nil-nil.", "stade", [ro("a", .5, act="dispute", prof=.8), *onze(ro, .1, .92, "dispute")]),
    px("Then the goalkeepers get the ball. And they all look at each other.", "stade", [go("a", .25), go("b", .5), go("c", .75)], None, None, "impact"),
    gp("Nobody's ever told them what happens next.", "stade", dict(peau="foncee", cheveux="noir", maillot="#3fb950", barbe=False), "choc"),
    px("So one of them kicks it. Long.", "stade", [go("a", .5, act="tir", prof=.8)], None, B([.5, .8], [.5, .05]), "impact"),
-   px("Eleven strikers watch it go over their heads. Nobody runs back.", "stade", [ro("a", .2), ro("b", .4), ro("c", .6), ro("d", .8)]),
+   px("Eleven strikers watch it go over their heads. Nobody runs back.", "stade", [ro("a", .5, prof=.8), *onze(ro, .1, .92)]),
    px("It rolls in. One-nil.", "stade_nuit", [go("a", .28, act="celebre"), go("b", .72, act="celebre")], True, B([.5, .8]), "impact"),
    gp("The strikers blame the midfield. They don't have one.", "stade_nuit", ROV, "colere")],
   fr=dict(titre="11 gardiens contre 11 attaquants", petit="Que des gardiens", grand="Que des attaquants", question="Qui gagne ?", textes=[
