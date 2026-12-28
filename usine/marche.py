@@ -33,12 +33,12 @@ def a_lancer() -> bool:
     return True
 
 
-def _videos(ids: list[str]) -> list[dict]:
+def _videos(ids: list[str], voulue: str = "en") -> list[dict]:
     out = []
     for i in range(0, len(ids), 50):
         for v in niche._get("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50])):
             s, langue = v["snippet"], v["snippet"].get("defaultAudioLanguage", "")
-            if (langue and not langue.startswith("en")) or not s["title"].isascii() and not ANGLAIS.search(s["title"]) or s.get("liveBroadcastContent") != "none":
+            if (langue and not langue.startswith(voulue)) or voulue == "en" and not s["title"].isascii() and not ANGLAIS.search(s["title"]) or s.get("liveBroadcastContent") != "none":
                 continue
             out.append({"id": v["id"], "titre": s["title"][:120], "cid": s["channelId"], "chaine": s["channelTitle"], "vues": int(v["statistics"].get("viewCount", 0)), "comm": int(v["statistics"].get("commentCount", 0)),
                         "duree": niche.duree(v["contentDetails"].get("duration", "")), "date": s["publishedAt"][:10]})
@@ -57,11 +57,11 @@ def etudier() -> str:
                 break
             try:
                 brut[n][ordre] = [x["id"]["videoId"] for x in niche._get("search", part="snippet", q=q, type="video", order=ordre, publishedAfter=a, publishedBefore=b, videoDuration=d.get("taille", "medium"),
-                                                                         relevanceLanguage="en", maxResults=50) if x.get("id", {}).get("videoId")]
+                                                                         relevanceLanguage=d.get("langue", "en"), maxResults=50) if x.get("id", {}).get("videoId")]
             except Exception as e:                          # quota du jour épuisé : on garde ce qu'on a
                 arret = str(e) if isinstance(e, RuntimeError) else type(e).__name__      # une erreur réseau peut contenir l'adresse, donc la clé
                 log.warning("marché : %s", arret)
-    V = {v["id"]: v for v in _videos(list(dict.fromkeys(i for o in brut.values() for L in o.values() for i in L)))}
+    V = {v["id"]: v for v in _videos(list(dict.fromkeys(i for o in brut.values() for L in o.values() for i in L)), d.get("langue", "en"))}
     C, ids = {}, list(dict.fromkeys(v["cid"] for v in V.values()))
     for i in range(0, len(ids), 50):
         for c in niche._get("channels", part="snippet,statistics", id=",".join(ids[i:i + 50]), maxResults=50):
@@ -78,6 +78,6 @@ def etudier() -> str:
         r["gagnants"] = sorted({v["id"]: v for v in T + R if v["c"].get("abonnes", 10 ** 9) < 250_000 and v["vues"] >= 100_000}.values(), key=lambda v: -v["vues"] / (v["c"]["abonnes"] + 5000))[:14]
         r["plus_vues"] = T[:6]
         out[n] = r
-    write_json(RESULTAT, {"maj": now.isoformat(timespec="minutes"), "arret": arret, "niches": out})
+    write_json(DATA / f"marche_resultat{d.get('suffixe', '')}.json", {"maj": now.isoformat(timespec="minutes"), "arret": arret, "niches": out})
     write_json(DEMANDE, {**d, "statut": "fini"})
     return arret or "ok"
