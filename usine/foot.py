@@ -1250,9 +1250,9 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             run.step("script prêt")
             return run
         graine = random.randint(1, 10**6)
-        # YouTube : début sur un visage ou sur la scène, réglé par les résultats (usine/evolue.py)
-        visage = evolue.choisir("youtube", "ouverture", run.id) == "visage"
-        video = produce(run, keyword, script, graine, reglage={"eclat": visage})
+        # YouTube : début sur un visage ou sur trois images fortes, réglé par les résultats (usine/evolue.py)
+        ouv = evolue.choisir("youtube", "ouverture", run.id)
+        video = produce(run, keyword, script, graine, reglage={"eclat": ouv if ouv in ("visage", "rafale") else ""})
         q = evaluate(video, ed, keyword, facts)
         if run.d.get("secours") and q["decision"] == "corriger" and not q["eliminatoire"] and q["score"] >= run.d["secours"]:
             q["decision"] = "publier"                          # filet : créneau sinon vide (voir _filet)

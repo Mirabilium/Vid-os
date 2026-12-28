@@ -6,6 +6,7 @@
  "episodes": [
   {
    "id": "si-messi",
+   "rester": "Who goes in goal?",
    "titre": "11 Messis vs 11 Ronaldos",
    "petit": "11 against 11",
    "grand": "Messis vs Ronaldos",
@@ -886,11 +887,11 @@
      "petit": "One match",
      "grand": "No goalkeepers"
     }
-   },
-   "rester": "Who goes in goal?"
+   }
   },
   {
    "id": "si-but",
+   "rester": "Then one player left",
    "titre": "Score a Goal, Go Home",
    "petit": "One strange rule",
    "grand": "Score = you leave",
@@ -1319,11 +1320,11 @@
      "petit": "New rule",
      "grand": "Don't score"
     }
-   },
-   "rester": "Then one player left"
+   }
   },
   {
    "id": "si-dave",
+   "rester": "Can he save one?",
    "titre": "Big Dave vs Messi. Five Penalties.",
    "petit": "Big Dave vs Messi",
    "grand": "5 penalties",
@@ -1650,11 +1651,11 @@
      "petit": "Tag your keeper",
      "grand": "Dave vs Messi"
     }
-   },
-   "rester": "Can he save one?"
+   }
   },
   {
    "id": "si-silence",
+   "rester": "Someone will crack",
    "titre": "Nobody Is Allowed to Speak",
    "petit": "One strange rule",
    "grand": "No talking",
@@ -1930,11 +1931,11 @@
      "petit": "Tag the shouter",
      "grand": "No talking"
     }
-   },
-   "rester": "Someone will crack"
+   }
   },
   {
    "id": "si-pub",
+   "rester": "Then it rains",
    "titre": "Prime Barcelona vs 11 Guys From the Pub",
    "petit": "Prime Barcelona",
    "grand": "vs 11 pub players",
@@ -2482,11 +2483,11 @@
      "petit": "Your team",
      "grand": "Prime Barcelona"
     }
-   },
-   "rester": "Then it rains"
+   }
   },
   {
    "id": "si-gardiens",
+   "rester": "80 shots later...",
    "titre": "11 Goalkeepers vs 11 Strikers",
    "petit": "11 against 11",
    "grand": "Keepers vs strikers",
@@ -3286,11 +3287,11 @@
      "petit": "Tag your keeper",
      "grand": "11 keepers"
     }
-   },
-   "rester": "80 shots later..."
+   }
   },
   {
    "id": "si-arbitre",
+   "rester": "The third one's scary",
    "titre": "You Can Substitute the Referee",
    "petit": "One strange rule",
    "grand": "Sub the referee",
@@ -3596,8 +3597,4511 @@
      "petit": "Finally",
      "grand": "Sub the referee"
     }
-   },
-   "rester": "The third one's scary"
+   }
+  },
+  {
+   "id": "si-enfants",
+   "rester": "One kid is crying",
+   "titre": "11 Pros vs 100 Kids",
+   "petit": "11 pros",
+   "grand": "vs 100 kids",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.32,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.66,
+       "prof": 0.85,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.8
+      },
+      {
+       "id": "e0",
+       "x": 0.05,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e1",
+       "x": 0.153,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e2",
+       "x": 0.257,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e3",
+       "x": 0.36,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e4",
+       "x": 0.463,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e5",
+       "x": 0.567,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e6",
+       "x": 0.67,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e7",
+       "x": 0.773,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e8",
+       "x": 0.877,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e9",
+       "x": 0.084,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e10",
+       "x": 0.187,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e11",
+       "x": 0.291,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e12",
+       "x": 0.394,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e13",
+       "x": 0.497,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e14",
+       "x": 0.601,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e15",
+       "x": 0.704,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e16",
+       "x": 0.807,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e17",
+       "x": 0.911,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e18",
+       "x": 0.118,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e19",
+       "x": 0.222,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e20",
+       "x": 0.325,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e21",
+       "x": 0.428,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e22",
+       "x": 0.532,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e23",
+       "x": 0.635,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e24",
+       "x": 0.738,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e25",
+       "x": 0.842,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e26",
+       "x": 0.945,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven professionals against one hundred kids."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "court",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "e0",
+       "x": 0.05,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e1",
+       "x": 0.153,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e2",
+       "x": 0.257,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e3",
+       "x": 0.36,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e4",
+       "x": 0.463,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e5",
+       "x": 0.567,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e6",
+       "x": 0.67,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e7",
+       "x": 0.773,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e8",
+       "x": 0.877,
+       "prof": 0.12,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e9",
+       "x": 0.084,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e10",
+       "x": 0.187,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e11",
+       "x": 0.291,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e12",
+       "x": 0.394,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e13",
+       "x": 0.497,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e14",
+       "x": 0.601,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e15",
+       "x": 0.704,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e16",
+       "x": 0.807,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e17",
+       "x": 0.911,
+       "prof": 0.34,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e18",
+       "x": 0.118,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e19",
+       "x": 0.222,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e20",
+       "x": 0.325,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e21",
+       "x": 0.428,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e22",
+       "x": 0.532,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e23",
+       "x": 0.635,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e24",
+       "x": 0.738,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e25",
+       "x": 0.842,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e26",
+       "x": 0.945,
+       "prof": 0.58,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      }
+     ],
+     "effet": "impact",
+     "texte": "Kick-off. All one hundred run after the ball."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e0",
+       "x": 0.02,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e1",
+       "x": 0.127,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e2",
+       "x": 0.233,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e3",
+       "x": 0.34,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e4",
+       "x": 0.447,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e5",
+       "x": 0.553,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e6",
+       "x": 0.66,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e7",
+       "x": 0.767,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e8",
+       "x": 0.873,
+       "prof": 0.12,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e9",
+       "x": 0.055,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e10",
+       "x": 0.162,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e11",
+       "x": 0.269,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e12",
+       "x": 0.375,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e13",
+       "x": 0.482,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e14",
+       "x": 0.589,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e15",
+       "x": 0.695,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e16",
+       "x": 0.802,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e17",
+       "x": 0.909,
+       "prof": 0.34,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e18",
+       "x": 0.09,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e19",
+       "x": 0.197,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e20",
+       "x": 0.304,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e21",
+       "x": 0.41,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e22",
+       "x": 0.517,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e23",
+       "x": 0.624,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e24",
+       "x": 0.73,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e25",
+       "x": 0.837,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e26",
+       "x": 0.944,
+       "prof": 0.58,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Nobody can see the ball. Nobody can see the referee."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The pros still score. Five times. They feel terrible.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "Because one kid is crying."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.8
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.25
+      }
+     ],
+     "effet": "impact",
+     "texte": "So the goalkeeper lets one in.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.85
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.4,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e0",
+       "x": 0.02,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e1",
+       "x": 0.127,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e2",
+       "x": 0.233,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e3",
+       "x": 0.34,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e4",
+       "x": 0.447,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e5",
+       "x": 0.553,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e6",
+       "x": 0.66,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e7",
+       "x": 0.767,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e8",
+       "x": 0.873,
+       "prof": 0.12,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e9",
+       "x": 0.055,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e10",
+       "x": 0.162,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e11",
+       "x": 0.269,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e12",
+       "x": 0.375,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e13",
+       "x": 0.482,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e14",
+       "x": 0.589,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e15",
+       "x": 0.695,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e16",
+       "x": 0.802,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e17",
+       "x": 0.909,
+       "prof": 0.34,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e18",
+       "x": 0.09,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e19",
+       "x": 0.197,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e20",
+       "x": 0.304,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e21",
+       "x": 0.41,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e22",
+       "x": 0.517,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e23",
+       "x": 0.624,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e24",
+       "x": 0.73,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e25",
+       "x": 0.837,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.0
+      },
+      {
+       "id": "e26",
+       "x": 0.944,
+       "prof": 0.58,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.0
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then another kid cries. And another. Ninety-nine of them.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "5-100",
+      "*BEST DAY EVER*"
+     ],
+     "texte": "Final score."
+    }
+   ],
+   "question": "Who wins? 👇",
+   "description": "Eleven professionals. One hundred seven-year-olds. No plan.",
+   "hashtags": [
+    "#football",
+    "#kids",
+    "#soccer"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "11 pros",
+     "grand": "100 kids"
+    },
+    "instagram": {
+     "petit": "Tag a coach",
+     "grand": "100 kids"
+    }
+   }
+  },
+  {
+   "id": "si-ajoute",
+   "rester": "Look behind them",
+   "titre": "Messi vs 5 Defenders. Then 10. Then 40.",
+   "petit": "Messi vs 5",
+   "grand": "Then vs 40",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.22,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.6,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.50",
+       "x": 0.537,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.51",
+       "x": 0.782,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.52",
+       "x": 0.623,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.53",
+       "x": 0.867,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "Messi against five defenders. Every goal, we add five more.",
+     "duel": true
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Five. Easy. Goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.85
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.85,
+       "action": "court",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      },
+      {
+       "id": "0.10",
+       "x": 0.126,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.11",
+       "x": 0.295,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.12",
+       "x": 0.466,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.13",
+       "x": 0.635,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.14",
+       "x": 0.805,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.15",
+       "x": 0.185,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.16",
+       "x": 0.355,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.17",
+       "x": 0.525,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.18",
+       "x": 0.695,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.19",
+       "x": 0.865,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ten. He needs four seconds."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.7,
+       "action": "court",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.85
+      },
+      {
+       "id": "0.020",
+       "x": 0.038,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.021",
+       "x": 0.158,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.022",
+       "x": 0.278,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.023",
+       "x": 0.398,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.024",
+       "x": 0.518,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.025",
+       "x": 0.638,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.026",
+       "x": 0.758,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.027",
+       "x": 0.878,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.028",
+       "x": 0.08,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.029",
+       "x": 0.2,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0210",
+       "x": 0.32,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0211",
+       "x": 0.44,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0212",
+       "x": 0.56,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0213",
+       "x": 0.68,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0214",
+       "x": 0.8,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0215",
+       "x": 0.92,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Twenty. They stand in a circle. He goes under someone's legs."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#8fc3ea",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Forty. That's a wall of people. He stops. He smiles."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.020",
+       "x": 0.036,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.021",
+       "x": 0.143,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.022",
+       "x": 0.249,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.023",
+       "x": 0.356,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.024",
+       "x": 0.463,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.025",
+       "x": 0.569,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.026",
+       "x": 0.676,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.027",
+       "x": 0.783,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.028",
+       "x": 0.889,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.029",
+       "x": 0.073,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0210",
+       "x": 0.18,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0211",
+       "x": 0.287,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0212",
+       "x": 0.393,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0213",
+       "x": 0.5,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0214",
+       "x": 0.607,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0215",
+       "x": 0.713,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0216",
+       "x": 0.82,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.0217",
+       "x": 0.927,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "All forty of them are looking at him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.78,
+       "prof": 0.8,
+       "action": "celebre",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So he passes to the guy next to him.",
+     "ballon": {
+      "de": [
+       0.25,
+       0.8
+      ],
+      "a": [
+       0.78,
+       0.8
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nobody was marking him. Nobody ever is.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    }
+   ],
+   "question": "How many defenders would you need? 👇",
+   "description": "Every time he beats them, we add more.",
+   "hashtags": [
+    "#messi",
+    "#football",
+    "#soccer"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Messi vs 5",
+     "grand": "Then 40"
+    },
+    "instagram": {
+     "petit": "One Messi",
+     "grand": "40 defenders"
+    }
+   }
+  },
+  {
+   "id": "si-passe",
+   "rester": "Minute 90 is chaos",
+   "titre": "Ronaldo Is Not Allowed to Shoot",
+   "petit": "Ronaldo",
+   "grand": "Can't shoot",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "dispute",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this match, Ronaldo isn't allowed to shoot.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.85,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute one. Open goal. He passes. It hurts.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": [
+       0.85,
+       0.8
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.20",
+       "x": 0.233,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.21",
+       "x": 0.449,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.22",
+       "x": 0.666,
+       "prof": 0.3,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.23",
+       "x": 0.308,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.24",
+       "x": 0.525,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.25",
+       "x": 0.742,
+       "prof": 0.5,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute thirty. Free kick. The whole stadium stands up.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.62,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Five steps back. Deep breath. Tiny little pass.",
+     "ballon": {
+      "de": [
+       0.3,
+       0.85
+      ],
+      "a": [
+       0.62,
+       0.8
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "His teammates have never touched the ball this much."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Last minute. Nil-nil. A clearance hits him on the back.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.95
+      ],
+      "a": [
+       0.5,
+       0.6
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "saute",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.25
+      }
+     ],
+     "effet": "impact",
+     "texte": "It goes in.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.7
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.35,
+       "prof": 0.85,
+       "action": "celebre",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Not a shot, says the referee. He's already celebrating.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    }
+   ],
+   "question": "Does that goal count? 👇",
+   "description": "One rule. Ninety minutes. One very difficult evening.",
+   "hashtags": [
+    "#ronaldo",
+    "#cr7",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Ronaldo",
+     "grand": "No shooting"
+    },
+    "instagram": {
+     "petit": "Ronaldo",
+     "grand": "Only passes"
+    }
+   }
+  },
+  {
+   "id": "si-cage",
+   "rester": "Look at minute 90",
+   "titre": "The Goal Gets Bigger Every Minute",
+   "petit": "One strange rule",
+   "grand": "The goal grows",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.3,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, the goal gets bigger every minute.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.9
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      },
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute five. Normal goal. Great save.",
+     "but": {
+      "x": 0.5,
+      "taille": 1
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.15,
+       "prof": 0.3,
+       "action": "court",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Minute thirty. The keeper needs a run-up to dive.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.8
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.4,
+       "prof": 0.4,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute sixty. He asks for a second keeper. Then a bike.",
+     "but": {
+      "x": 0.5,
+      "taille": 2.3
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.8
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute ninety. The goal is as wide as the pitch.",
+     "but": {
+      "x": 0.5,
+      "taille": 3
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.12,
+       "prof": 0.2,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.8
+      }
+     ],
+     "effet": "impact",
+     "texte": "Still nil-nil. The striker is alone. Two metres out.",
+     "but": {
+      "x": 0.5,
+      "taille": 3
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Over the bar."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They still talk about him. Every single minute."
+    }
+   ],
+   "question": "Would you score? 👇",
+   "description": "By the end, it's harder to miss. Almost.",
+   "hashtags": [
+    "#football",
+    "#goalkeeper",
+    "#soccer"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Every minute",
+     "grand": "The goal grows"
+    },
+    "instagram": {
+     "petit": "Tag your keeper",
+     "grand": "The goal grows"
+    }
+   }
+  },
+  {
+   "id": "si-maman",
+   "rester": "89th minute...",
+   "titre": "The Match Ends When a Mum Calls",
+   "petit": "One strange rule",
+   "grand": "Mum calls = over",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.32,
+       "prof": 0.8,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.8,
+       "prof": 0.4,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, if your mum calls, your team loses.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.62,
+       "prof": 0.8
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The Reds are three-nil up. It's perfect."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Eighty-ninth minute. The other coach smiles."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He's got the mums' numbers."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.32,
+       "prof": 0.8,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.10",
+       "x": 0.126,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.11",
+       "x": 0.295,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.12",
+       "x": 0.466,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.13",
+       "x": 0.635,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.14",
+       "x": 0.805,
+       "prof": 0.3,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.15",
+       "x": 0.185,
+       "prof": 0.5,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.16",
+       "x": 0.355,
+       "prof": 0.5,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.17",
+       "x": 0.525,
+       "prof": 0.5,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.18",
+       "x": 0.695,
+       "prof": 0.5,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.19",
+       "x": 0.865,
+       "prof": 0.5,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "A phone rings. Nobody moves. Eleven players check their socks.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.64,
+       "prof": 0.8
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "It's the goalkeeper's. Dinner's ready."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "impact",
+     "texte": "Three-nil up. They lose. He goes home."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "It was lasagne. He says it was worth it."
+    }
+   ],
+   "question": "Would your mum call? 👇",
+   "description": "Three-nil up. Eighty-ninth minute. Dinner's ready.",
+   "hashtags": [
+    "#football",
+    "#sundayleague",
+    "#mum"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Your mum calls",
+     "grand": "You lose"
+    },
+    "instagram": {
+     "petit": "Tag your mum",
+     "grand": "Mum calls = over"
+    }
+   }
+  },
+  {
+   "id": "si-marche",
+   "rester": "Gary gets a phone call",
+   "titre": "Nobody Is Allowed to Run",
+   "petit": "One strange rule",
+   "grand": "No running",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.9
+      },
+      {
+       "id": "ref",
+       "x": 0.25,
+       "prof": 0.6,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, running is a red card."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute one. The fastest player in the world is sent off.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.48,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Minute two. So is everybody else under thirty."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "debout",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Only one player keeps going. Gary. From the pub.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "chauve",
+       "maillot": "#f08a24",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Gary hasn't run since 2009."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "He walks past everybody. He walks into the box. He scores.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.85
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "saute",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The next day, his phone rings. A giant club. Eighty million.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.68,
+       "prof": 0.7
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He failed the medical. On the stairs."
+    }
+   ],
+   "question": "Would you be good at this? 👇",
+   "description": "Finally, a league for the rest of us.",
+   "hashtags": [
+    "#football",
+    "#sundayleague",
+    "#soccer"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "No running",
+     "grand": "Gary's league"
+    },
+    "instagram": {
+     "petit": "Tag a slow mate",
+     "grand": "No running"
+    }
+   }
+  },
+  {
+   "id": "si-daves",
+   "rester": "Dave has a plan",
+   "titre": "1 Mbappé vs 11 Big Daves",
+   "petit": "1 Mbappé",
+   "grand": "vs 11 Big Daves",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.26,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#22316f",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.62,
+       "prof": 0.8,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.50",
+       "x": 0.515,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.51",
+       "x": 0.613,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.52",
+       "x": 0.711,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.53",
+       "x": 0.809,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.54",
+       "x": 0.907,
+       "prof": 0.3,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.55",
+       "x": 0.549,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.56",
+       "x": 0.647,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.57",
+       "x": 0.745,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.58",
+       "x": 0.843,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.59",
+       "x": 0.941,
+       "prof": 0.5,
+       "action": "dispute",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "One Mbappé against eleven Big Daves.",
+     "duel": true
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#22316f",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.8,
+       "prof": 0.9,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Kick-off. One-nil. The Daves haven't turned round yet.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.85
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#22316f",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d2",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ten-nil. Two Daves are lying down. Nobody touched them."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Half-time. Eleven sandwiches. One idea.",
+     "objets": [
+      {
+       "type": "sandwich",
+       "x": 0.66,
+       "prof": 0.65
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d0",
+       "x": 0.34,
+       "prof": 0.16,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d1",
+       "x": 0.54,
+       "prof": 0.16,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d2",
+       "x": 0.72,
+       "prof": 0.16,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d3",
+       "x": 0.3,
+       "prof": 0.05,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d4",
+       "x": 0.5,
+       "prof": 0.05,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d5",
+       "x": 0.68,
+       "prof": 0.05,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d6",
+       "x": 0.42,
+       "prof": -0.06,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      },
+      {
+       "id": "d7",
+       "x": 0.62,
+       "prof": -0.06,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2.1
+      }
+     ],
+     "effet": "impact",
+     "texte": "They all lie down. In the goal. On top of each other.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#22316f",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d1",
+       "x": 0.36,
+       "prof": 0.1,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.7
+      },
+      {
+       "id": "d2",
+       "x": 0.62,
+       "prof": 0.1,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 1.7
+      }
+     ],
+     "effet": "impact",
+     "texte": "Mbappé shoots. It hits a Dave. He shoots again. Another Dave.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.5,
+       0.4
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#22316f",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "There is no hole. It's all Dave."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "0-0",
+      "*UNBEATEN*"
+     ],
+     "texte": "Second half score."
+    }
+   ],
+   "question": "Is this legal? 👇",
+   "description": "Speed against eleven very slow men with one idea.",
+   "hashtags": [
+    "#mbappe",
+    "#sundayleague",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "1 Mbappé",
+     "grand": "11 Daves"
+    },
+    "instagram": {
+     "petit": "Speed",
+     "grand": "vs 11 Daves"
+    }
+   }
+  },
+  {
+   "id": "si-vote",
+   "rester": "One away fan is left",
+   "titre": "The Fans Vote on Every Decision",
+   "petit": "One strange rule",
+   "grand": "Fans decide",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.8,
+       "action": "dispute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.8,
+       "action": "dispute",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "0.050",
+       "x": 0.084,
+       "prof": 0.3,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.051",
+       "x": 0.309,
+       "prof": 0.3,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.052",
+       "x": 0.534,
+       "prof": 0.3,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.053",
+       "x": 0.759,
+       "prof": 0.3,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.054",
+       "x": 0.162,
+       "prof": 0.5,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.055",
+       "x": 0.387,
+       "prof": 0.5,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.056",
+       "x": 0.613,
+       "prof": 0.5,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "0.057",
+       "x": 0.837,
+       "prof": 0.5,
+       "action": "saute",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, there's no referee. The fans vote."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "dispute",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute one. A Blue player breathes. Vote. Red card."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute five. Penalty for the Reds. Nobody knows why.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Half-time. The Blues have three players left. And one fan."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "The Reds feel bad. So they let that one fan vote alone."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.85,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Penalty for the Blues. Then another. Then twenty more.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.85
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#3a3f4a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then he gives himself a contract."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Four years. Number ten."
+    }
+   ],
+   "question": "Would you vote fair? 👇",
+   "description": "Sixty thousand referees. All of them from the same city.",
+   "hashtags": [
+    "#football",
+    "#referee",
+    "#var"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "60,000 fans",
+     "grand": "They decide"
+    },
+    "instagram": {
+     "petit": "No more VAR",
+     "grand": "Fans decide"
+    }
+   }
   }
  ]
 }

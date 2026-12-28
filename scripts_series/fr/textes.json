@@ -1543,6 +1543,7 @@
   "rester": "Un seul homme change tout"
  },
  "si-messi": {
+  "rester": "Il manque quelqu'un",
   "titre": "11 Messi contre 11 Ronaldo",
   "petit": "11 contre 11",
   "grand": "Messi ou Ronaldo",
@@ -1563,10 +1564,10 @@
    "Puis les deux équipes remarquent un truc.",
    "Personne ne veut aller dans les buts.",
    "Score final."
-  ],
-  "rester": "Il manque quelqu'un"
+  ]
  },
  "si-but": {
+  "rester": "Il en reste un seul",
   "titre": "Tu marques, tu rentres chez toi",
   "petit": "Tu marques",
   "grand": "Tu sors",
@@ -1587,10 +1588,10 @@
    "Onze contre un.",
    "Il dégage. Le plus loin possible. Ça rebondit. Ça rentre.",
    "Onze zéro. Plus de joueurs. Ils ont perdu."
-  ],
-  "rester": "Il en reste un seul"
+  ]
  },
  "si-dave": {
+  "rester": "Il en arrête un ?",
   "titre": "Big Dave contre Messi. Cinq penalties.",
   "petit": "Gardien du dimanche",
   "grand": "Contre Messi",
@@ -1605,10 +1606,10 @@
    "Cinq. Dave glisse avant le tir.",
    "Messi rit tellement qu'il tape le poteau.",
    "Dave raconte à tout le monde qu'il l'a arrêté. Depuis neuf ans."
-  ],
-  "rester": "Il en arrête un ?"
+  ]
  },
  "si-silence": {
+  "rester": "Quelqu'un va craquer",
   "titre": "Interdit de parler",
   "petit": "Un mot",
   "grand": "Un but contre toi",
@@ -1629,10 +1630,10 @@
    "Et son coach se tait depuis quatre-vingt-dix minutes.",
    "Il dit quarante-six mots.",
    "Score final."
-  ],
-  "rester": "Quelqu'un va craquer"
+  ]
  },
  "si-pub": {
+  "rester": "Et là, il pleut",
   "titre": "Le grand Barça contre 11 gars du bar",
   "petit": "Tes potes",
   "grand": "Contre le grand Barça",
@@ -1653,10 +1654,10 @@
    "Long ballon. Coude. Genou. But.",
    "Score final.",
    "Au bar, personne ne se souvient des trente-quatre."
-  ],
-  "rester": "Et là, il pleut"
+  ]
  },
  "si-gardiens": {
+  "rester": "80 tirs plus tard...",
   "titre": "11 gardiens contre 11 attaquants",
   "petit": "Que des gardiens",
   "grand": "Que des attaquants",
@@ -1671,10 +1672,10 @@
    "Onze attaquants regardent passer le ballon. Personne ne revient défendre.",
    "Ça roule. Ça rentre. Un zéro.",
    "Les attaquants accusent le milieu. Ils n'en ont pas."
-  ],
-  "rester": "80 tirs plus tard..."
+  ]
  },
  "si-arbitre": {
+  "rester": "La troisième fait peur",
   "titre": "On peut remplacer l'arbitre",
   "petit": "Mauvais arbitre",
   "grand": "Change-le",
@@ -1688,7 +1689,154 @@
    "Son fils plonge dans la surface. Elle arrive. Lentement.",
    "Carton rouge. Et ce soir, il fait la vaisselle.",
    "Personne n'a râlé. Pour la première fois de l'histoire."
-  ],
-  "rester": "La troisième fait peur"
+  ]
+ },
+ "si-enfants": {
+  "rester": "Un petit se met à pleurer",
+  "titre": "11 pros contre 100 enfants",
+  "petit": "11 pros",
+  "grand": "Contre 100 enfants",
+  "question": "Qui gagne ?",
+  "lignes": {
+   "7": [
+    "5-100",
+    "*MEILLEUR JOUR*"
+   ]
+  },
+  "textes": [
+   "Onze pros contre cent enfants.",
+   "Coup d'envoi. Les cent courent après le ballon.",
+   "Plus personne ne voit le ballon. Plus personne ne voit l'arbitre.",
+   "Les pros marquent quand même. Cinq fois. Ils s'en veulent.",
+   "Parce qu'un petit pleure.",
+   "Alors le gardien en laisse passer un.",
+   "Puis un autre petit pleure. Et un autre. Quatre-vingt-dix-neuf.",
+   "Score final."
+  ]
+ },
+ "si-ajoute": {
+  "rester": "Regarde derrière eux",
+  "titre": "Messi contre 5 défenseurs. Puis 10. Puis 40.",
+  "petit": "Messi contre 5",
+  "grand": "Puis contre 40",
+  "question": "Il t'en faut combien ?",
+  "textes": [
+   "Messi contre cinq défenseurs. À chaque but, on en ajoute cinq.",
+   "Cinq. Facile. But.",
+   "Dix. Il lui faut quatre secondes.",
+   "Vingt. Ils font un cercle. Il passe entre les jambes d'un gars.",
+   "Quarante. C'est un mur. Il s'arrête. Il sourit.",
+   "Les quarante le regardent.",
+   "Alors il fait la passe à son pote d'à côté.",
+   "Personne ne le marquait. Personne ne le marque jamais."
+  ]
+ },
+ "si-passe": {
+  "rester": "La 90e est folle",
+  "titre": "Ronaldo n'a pas le droit de tirer",
+  "petit": "Ronaldo",
+  "grand": "Interdit de tirer",
+  "question": "Le but compte ?",
+  "textes": [
+   "Dans ce match, Ronaldo n'a pas le droit de tirer.",
+   "Première minute. But vide. Il fait la passe. Ça fait mal.",
+   "Trentième. Coup franc. Tout le stade se lève.",
+   "Cinq pas en arrière. Grande respiration. Toute petite passe.",
+   "Ses coéquipiers n'ont jamais autant touché le ballon.",
+   "Dernière minute. Zéro zéro. Un dégagement lui tape dans le dos.",
+   "Ça rentre.",
+   "Ce n'est pas un tir, dit l'arbitre. Lui, il fête déjà."
+  ]
+ },
+ "si-cage": {
+  "rester": "Attends la 90e",
+  "titre": "Le but grandit à chaque minute",
+  "petit": "Chaque minute",
+  "grand": "Le but grandit",
+  "question": "Tu marques, toi ?",
+  "textes": [
+   "Dans ce championnat, le but grandit à chaque minute.",
+   "Cinquième minute. But normal. Grosse parade.",
+   "Trentième. Le gardien prend de l'élan pour plonger.",
+   "Soixantième. Il demande un deuxième gardien. Puis un vélo.",
+   "Quatre-vingt-dixième. Le but fait la largeur du terrain.",
+   "Toujours zéro zéro. L'attaquant est seul. À deux mètres.",
+   "Au-dessus.",
+   "On parle encore de lui. À chaque minute."
+  ]
+ },
+ "si-maman": {
+  "rester": "89e minute...",
+  "titre": "Si ta mère appelle, ton équipe perd",
+  "petit": "Ta mère appelle",
+  "grand": "Ton équipe perd",
+  "question": "Ta mère, elle appelle ?",
+  "textes": [
+   "Dans ce championnat, si ta mère appelle, ton équipe perd.",
+   "Les Rouges mènent trois zéro. Tout va bien.",
+   "Quatre-vingt-neuvième. L'autre coach sourit.",
+   "Il a le numéro des mamans.",
+   "Un téléphone sonne. Personne ne bouge. Onze joueurs regardent leurs chaussettes.",
+   "C'est celui du gardien. C'est prêt, à table.",
+   "Ils menaient trois zéro. Ils perdent. Il rentre.",
+   "C'étaient des lasagnes. Il dit que ça valait le coup."
+  ]
+ },
+ "si-marche": {
+  "rester": "Le téléphone va sonner",
+  "titre": "Interdit de courir",
+  "petit": "Tu cours",
+  "grand": "Carton rouge",
+  "question": "Tu serais fort, toi ?",
+  "textes": [
+   "Dans ce championnat, courir, c'est carton rouge.",
+   "Première minute. Le joueur le plus rapide du monde est expulsé.",
+   "Deuxième minute. Tous les moins de trente ans aussi.",
+   "Il n'en reste qu'un. Gary. Du bar.",
+   "Gary n'a pas couru depuis 2009.",
+   "Il dépasse tout le monde en marchant. Il entre dans la surface. Il marque.",
+   "Le lendemain, son téléphone sonne. Un club géant. Quatre-vingts millions.",
+   "Il a raté la visite médicale. Dans l'escalier."
+  ]
+ },
+ "si-daves": {
+  "rester": "Dave a une idée",
+  "titre": "1 Mbappé contre 11 Big Dave",
+  "petit": "1 Mbappé",
+  "grand": "Contre 11 Big Dave",
+  "question": "C'est légal, ça ?",
+  "lignes": {
+   "7": [
+    "0-0",
+    "*INVAINCUS*"
+   ]
+  },
+  "textes": [
+   "Un Mbappé contre onze Big Dave.",
+   "Coup d'envoi. Un zéro. Les Dave ne se sont pas encore retournés.",
+   "Dix zéro. Deux Dave sont par terre. Personne ne les a touchés.",
+   "Mi-temps. Onze sandwichs. Une idée.",
+   "Ils s'allongent tous. Dans le but. Les uns sur les autres.",
+   "Mbappé tire. Ça tape un Dave. Il retire. Encore un Dave.",
+   "Il n'y a pas de trou. Il n'y a que du Dave.",
+   "Score de la deuxième mi-temps."
+  ]
+ },
+ "si-vote": {
+  "rester": "Il reste un supporter",
+  "titre": "Les supporters votent chaque décision",
+  "petit": "Plus d'arbitre",
+  "grand": "Le public décide",
+  "question": "Tu voterais honnête ?",
+  "textes": [
+   "Dans ce championnat, il n'y a pas d'arbitre. Le public vote.",
+   "Première minute. Un Bleu respire. Vote. Carton rouge.",
+   "Cinquième minute. Penalty pour les Rouges. Personne ne sait pourquoi.",
+   "Mi-temps. Il reste trois joueurs aux Bleus. Et un supporter.",
+   "Les Rouges ont des remords. Alors ils laissent ce supporter voter seul.",
+   "Penalty pour les Bleus. Puis un autre. Puis vingt autres.",
+   "Puis il se donne un contrat.",
+   "Quatre ans. Numéro dix."
+  ]
  }
 }

@@ -277,12 +277,12 @@ def test_evolution(tmp_path, monkeypatch):
     monkeypatch.setattr(evolue, "all_runs", lambda: [])
     v = lambda plat, note, h=18, **e: {"plat": plat, "format": "short", "note": note, "heure": h, "essais": e, "serie": "", "triple": "accroche simple", "compteur": "sans compteur"}  # noqa: E731
     # trop peu de vidéos : on alterne, aucune conclusion
-    E = evolue.bilan([v("youtube", 1.4, ouverture="visage"), v("youtube", -1, ouverture="scène")])
+    E = evolue.bilan([v("youtube", 1.4, ouverture="visage"), v("youtube", -1, ouverture="rafale")])
     assert set(E["reglages"]["youtube/ouverture"]["parts"].values()) == {.5} and "pas assez" in E["reglages"]["youtube/ouverture"]["avis"]
     # une option nettement meilleure sort beaucoup plus souvent, l'autre jamais sous 10 %
-    E = evolue.bilan([v("youtube", .9 + i % 3 * .1, ouverture="visage") for i in range(12)] + [v("youtube", -.8 + i % 3 * .1, ouverture="scène") for i in range(12)])
+    E = evolue.bilan([v("youtube", .9 + i % 3 * .1, ouverture="visage") for i in range(12)] + [v("youtube", -.8 + i % 3 * .1, ouverture="rafale") for i in range(12)])
     p = E["reglages"]["youtube/ouverture"]["parts"]
-    assert p["visage"] >= .85 and p["scène"] >= .1 and "gagne" in E["reglages"]["youtube/ouverture"]["avis"]
+    assert p["visage"] >= .85 and p["rafale"] >= .1 and "gagne" in E["reglages"]["youtube/ouverture"]["avis"]
     t = [evolue.choisir("youtube", "ouverture", f"run{i}") for i in range(300)]
     assert 240 < t.count("visage") < 295 and evolue.choisir("youtube", "ouverture", "run1") == t[1] and "YouTube, première image" in evolue.texte()
     # l'heure ne se fait pas passer pour une idée : même écart partout entre 18 h et 22 h, options réparties pareil
