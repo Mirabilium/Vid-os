@@ -914,7 +914,11 @@ function drawPixel(p, u, d, t, idx) {
 function drawTexte(p, u, d) {                         // carton plein écran : « 2 YEARS LATER. »
   const look = cfg.look;
   ctx.fillStyle = look === "tableau" ? "#071114" : look === "pixel" ? "#12152a" : "#060405"; ctx.fillRect(0, 0, W, H);
-  if (look === "pixel") { const r = rng(9); for (let i = 0; i < 90; i++) { ctx.fillStyle = `rgba(255,220,120,${0.2 + r() * 0.5})`; ctx.fillRect(Math.floor(r() * W / 6) * 6, Math.floor(r() * H / 6) * 6, 6, 6); } }
+  if (look === "pixel" && cfg.sport !== "basket") {      // un carton immobile fait partir les gens (28/12/2026) : le match continue derrière le texte
+    const j = (id, x, vers, m, s, prof) => ({ id, x, vers, prof, action: "court", maillot: m, short: s, peau: "mate", cheveux: "noir", taille: 2 });
+    drawPixel({ type: "pixel", decor: "stade_nuit", texte: "", personnages: [j("t1", -0.1, 0.75, "#c4202e", "#f4f0e6", 0.35), j("t2", 1.1, 0.3, "#2a56b0", "#f4f0e6", 0.62), j("t3", 0.05, 0.95, "#c4202e", "#f4f0e6", 0.9)] }, u, d, p.s + u, 0);
+    ctx.fillStyle = "rgba(8,10,20,0.62)"; ctx.fillRect(0, 0, W, H);
+  } else if (look === "pixel") { const r = rng(9); for (let i = 0; i < 90; i++) { ctx.fillStyle = `rgba(255,220,120,${0.2 + r() * 0.5})`; ctx.fillRect(Math.floor(r() * W / 6) * 6, Math.floor(r() * H / 6) * 6, 6, 6); } }
   const lines = p.lignes || [p.texte_ecran || ""];
   ctx.save(); ctx.textAlign = "center"; ctx.textBaseline = "middle";
   let size = p.taille || 150;
@@ -1040,6 +1044,10 @@ function cadrePixel(p, u, d, idx) {
   const tous = (p.personnages || []).flatMap((q) => [q.x ?? 0.5, q.vers ?? q.x ?? 0.5]).concat(objs);
   if (tous.length > 2 && (idx > 0 || u > 1.4 || vedette)) {        // plusieurs personnages : personne n'est coupé par le cadre
     const a = Math.min(...tous) - 0.11, b = Math.max(...tous) + 0.11, zm = clamp(1 / Math.max(0.3, b - a), 1, 1.75), zz = Math.min(z, zm);
+    return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * 0.62 / zz, H - H * 0.38 / zz) };
+  }
+  if (p.duel && (p.personnages || [])[1]) {               // duel : les deux camps visibles dès la 1re image
+    const a = c.x ?? 0.5, b = p.personnages[1].x ?? 0.5, zz = clamp(1 / (Math.abs(b - a) + 0.24), 1, 2.3) * (1 + 0.04 * v / L) + 0.08 * Math.exp(-v * 12);
     return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * 0.62 / zz, H - H * 0.38 / zz) };
   }
   const cx = clamp(x, W / 2 / z, W - W / 2 / z), cy = clamp(y, H * 0.62 / z, H - H * 0.38 / z);

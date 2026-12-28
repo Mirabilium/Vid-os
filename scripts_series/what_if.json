@@ -1,0 +1,2396 @@
+{
+ "nom": "What If",
+ "sigle": "What If",
+ "format": "DELIRE",
+ "type_accroche": "serie_what_if",
+ "episodes": [
+  {
+   "id": "si-messi",
+   "titre": "11 Messis vs 11 Ronaldos",
+   "petit": "11 Messis",
+   "grand": "11 Ronaldos",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.39,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.61,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.14,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven Messis against eleven Ronaldos.",
+     "duel": true
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "celebre",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Corner. Eleven Ronaldos jump. One-nil.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Messi, to Messi, to Messi. One-all.",
+     "ballon": {
+      "de": [
+       0.2,
+       0.7
+      ],
+      "a": [
+       0.8,
+       0.7
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Free kick. All eleven Ronaldos want to take it."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#b3202c",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "They're still arguing."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The Messis score again. Nobody celebrates. They're all too shy."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      },
+      {
+       "id": "b",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Then both teams notice something.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b3202c",
+       "short": "#1f6b43",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nobody wants to go in goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "47-47",
+      "*WHO WINS?*"
+     ],
+     "texte": "Final score."
+    }
+   ],
+   "question": "Who wins? 👇",
+   "description": "Eleven Messis, eleven Ronaldos, one problem.",
+   "hashtags": [
+    "#messi",
+    "#ronaldo",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "11 vs 11",
+     "grand": "Messi or Ronaldo"
+    },
+    "instagram": {
+     "petit": "One match",
+     "grand": "No goalkeepers"
+    }
+   }
+  },
+  {
+   "id": "si-but",
+   "titre": "Score a Goal, Go Home",
+   "petit": "One strange rule",
+   "grand": "Score = you leave",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.9
+      },
+      {
+       "id": "ref",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, if you score, you go home.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The Reds start fast. Three goals."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So now they're eight. And their three best players are on the bus."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "The other coach smiles. He told his team not to shoot."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "The Reds can't stop. Four. Five. Six.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.3,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ten-nil. One player left. The goalkeeper.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Eleven against one.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He kicks it away. As far as he can. It bounces. It goes in.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "11-0",
+      "*DEFEAT*"
+     ],
+     "texte": "Eleven-nil. No players. They lose."
+    }
+   ],
+   "question": "Would your team win? 👇",
+   "description": "In this league, scoring is the worst thing you can do.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#sundayleague"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "You score",
+     "grand": "You're out"
+    },
+    "instagram": {
+     "petit": "New rule",
+     "grand": "Don't score"
+    }
+   }
+  },
+  {
+   "id": "si-dave",
+   "titre": "Big Dave vs Messi. Five Penalties.",
+   "petit": "Big Dave vs Messi",
+   "grand": "5 penalties",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Messi against our Sunday league goalkeeper. Five penalties.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.42,
+       "prof": 0.2,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "One. Top corner. Dave is still tying his laces.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.95
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Two. Dave dives. The ball went in a while ago.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Three. Dave closes his eyes. Goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.95
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "Four. Dave tells him about his knee."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Messi listens. He nods. Then he scores.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.56
+      }
+     ],
+     "effet": "impact",
+     "texte": "Five. Dave slips over before the shot.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#8fc3ea",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Messi laughs so much, he hits the post."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "cap",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Dave's been telling people he saved it. For nine years.",
+     "objets": [
+      {
+       "type": "trophee",
+       "x": 0.58,
+       "prof": 0.6
+      }
+     ]
+    }
+   ],
+   "question": "Did he save it? 👇",
+   "description": "Five penalties. One of them is now a legend at the pub.",
+   "hashtags": [
+    "#messi",
+    "#goalkeeper",
+    "#sundayleague"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Sunday keeper",
+     "grand": "Against Messi"
+    },
+    "instagram": {
+     "petit": "Tag your keeper",
+     "grand": "Dave vs Messi"
+    }
+   }
+  },
+  {
+   "id": "si-silence",
+   "titre": "Nobody Is Allowed to Speak",
+   "petit": "One strange rule",
+   "grand": "No talking",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, every word you say is a goal against you."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Ten minutes. Total silence. Nil-nil."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.47
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.53
+      }
+     ],
+     "effet": "impact",
+     "texte": "A cross comes in. Two players go for it. Nobody shouts.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.64,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They both go to hospital."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.7,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Last minute. The striker is alone. In front of an empty goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "He misses."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": true
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "And his coach has been quiet for ninety minutes."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He says forty-six words."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "0-46",
+      "*WORTH IT*"
+     ],
+     "texte": "Final score."
+    }
+   ],
+   "question": "How long would you last? 👇",
+   "description": "In this league, one word costs you a goal.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#sundayleague"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One word",
+     "grand": "One goal against"
+    },
+    "instagram": {
+     "petit": "Tag the shouter",
+     "grand": "No talking"
+    }
+   }
+  },
+  {
+   "id": "si-pub",
+   "titre": "Prime Barcelona vs 11 Guys From the Pub",
+   "petit": "Prime Barcelona",
+   "grand": "11 pub players",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.39,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.61,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.14,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Barcelona, at their best. Against eleven guys from the pub.",
+     "duel": true
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "After eight minutes, it's five-nil."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.56,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The pub haven't touched the ball. Gary touched the referee."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.24,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Half-time. Nineteen-nil."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then it rains. The pitch turns to mud. The ball stops moving."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "chauve",
+       "maillot": "#f08a24",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Gary knows this pitch. He plays here every Sunday."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "tir",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#8c1f4b",
+       "short": "#1f3f8c",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Long ball. Elbow. Knee. Goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "34-1",
+      "*THEY WON*"
+     ],
+     "texte": "Final score."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f08a24",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nobody at the pub remembers the thirty-four."
+    }
+   ],
+   "question": "Would your team score one? 👇",
+   "description": "They only needed one goal. Not to win. To talk about.",
+   "hashtags": [
+    "#barcelona",
+    "#sundayleague",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Your mates",
+     "grand": "Prime Barcelona"
+    },
+    "instagram": {
+     "petit": "Your team",
+     "grand": "Prime Barcelona"
+    }
+   }
+  },
+  {
+   "id": "si-gardiens",
+   "titre": "11 Goalkeepers vs 11 Strikers",
+   "petit": "11 goalkeepers",
+   "grand": "11 strikers",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.39,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.61,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.14,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven goalkeepers against eleven strikers.",
+     "duel": true
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.8,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      },
+      {
+       "id": "s",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The strikers shoot. Saved. Again. Saved. By four of them.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.5,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Eighty shots. Nil-nil."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then the goalkeepers get the ball. And they all look at each other."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Nobody's ever told them what happens next."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So one of them kicks it. Long.",
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": [
+       0.5,
+       0.05
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Eleven strikers watch it go over their heads. Nobody runs back."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "It rolls in. One-nil.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "The strikers blame the midfield. They don't have one."
+    }
+   ],
+   "question": "Who wins? 👇",
+   "description": "Eleven people who only save. Eleven who never defend.",
+   "hashtags": [
+    "#goalkeeper",
+    "#striker",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Only keepers",
+     "grand": "Only strikers"
+    },
+    "instagram": {
+     "petit": "Tag your keeper",
+     "grand": "11 keepers"
+    }
+   }
+  },
+  {
+   "id": "si-arbitre",
+   "titre": "You Can Substitute the Referee",
+   "petit": "One strange rule",
+   "grand": "Sub the referee",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.85
+      },
+      {
+       "id": "co",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "In this league, you can substitute the referee."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Four minutes. Penalty for the Blues. The Reds change him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "r2",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8e6df",
+       "short": "#111111",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "New referee. No penalty. The Blues change him too."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Now nobody wants the job. So they ask someone in the crowd."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "gris",
+       "maillot": "#c98bd0",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "It's the striker's mum."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "mum",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c98bd0",
+       "short": "#3a2f4a",
+       "peau": "foncee",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.45
+      }
+     ],
+     "effet": "impact",
+     "texte": "Her son dives in the box. She walks over. Slowly."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "mum",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c98bd0",
+       "short": "#3a2f4a",
+       "peau": "foncee",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Red card. And he's washing up tonight.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.56,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#f4f0e6",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#f4f0e6",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nobody complained. For the first time in history."
+    }
+   ],
+   "question": "Which minute do you change him? 👇",
+   "description": "In this league, both teams can change the referee. Once.",
+   "hashtags": [
+    "#referee",
+    "#football",
+    "#sundayleague"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Bad referee",
+     "grand": "Change him"
+    },
+    "instagram": {
+     "petit": "Finally",
+     "grand": "Sub the referee"
+    }
+   }
+  }
+ ]
+}

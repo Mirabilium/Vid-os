@@ -95,7 +95,7 @@ reste vague (« les psychologues l'appellent… ») et n'invente aucun chiffre."
     "REMISE": """Remise en question : deux attitudes face à face (ex. « Celui qui attend le moment parfait vs celui qui commence »,
 « Le joueur qui accuse l'arbitre vs celui qui revoit son match », « Talentueux vs travailleur »). On montre les deux
 côte à côte, l'un construit (mur de briques qui monte), l'autre stagne puis s'éteint (devient gris). Le spectateur doit
-se reconnaître et se sentir visé, sans être insulté. Fin : une question qui fait réfléchir.""",
+se reconnaître et se sentir visé, sans être insulté. Fin : une image ou une phrase qui frappe, jamais une question.""",
     "FICTION": """Histoire FICTIVE de joueur inventé : une situation HUMAINE qu'on comprend en 2 secondes (un échec, un choix, une
 promesse, un retour). Exemples de ressort, à ne pas recopier : « Il a refusé un grand club pour rester avec ses potes », « Le
 remplaçant qui n'est jamais entré ». Commence PAR le moment du choix, puis un avant et un après, 3 décors au plus (quartier, bus,
@@ -129,7 +129,7 @@ Images symboliques : silhouette seule qui shoote, panier vide, ballon, anneau du
 monte, chute qui frappe. Aucune statistique ni citation inventée.""",
     "BREMISE": """Remise en question par le basket : deux attitudes face à face (« Celui qui veut le dernier tir vs celui qui s'entraîne pour »,
 « Celui qui accuse le coach vs celui qui demande la vidéo »). Côte à côte, l'un construit (mur de briques), l'autre stagne puis
-s'éteint (gris). Le spectateur se reconnaît sans être insulté. Fin : une question qui fait réfléchir.""",
+s'éteint (gris). Le spectateur se reconnaît sans être insulté. Fin : une image ou une phrase qui frappe, jamais une question.""",
 }
 
 SANS_MAGIE = """INTERDIT, refusé par le propriétaire : le pouvoir magique déclenché par un geste (« chaque tir arrête le temps », « chaque arrêt
@@ -253,8 +253,9 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 - La promesse de l'accroche est tenue, mais seulement dans le dernier tiers : avant, chaque réponse ouvre une nouvelle question.
 - Relance toutes les 6-8 secondes (« But here's the thing. », un chiffre, un retournement).
 - Chaque plan montre EXACTEMENT ce que dit sa phrase (le spectateur voit l'idée).
-- Fin : une chute qui frappe ou fait rire, puis une dernière phrase courte qui fait commenter (deux camps honnêtes, réponse en
-  2 mots) ET qui s'enchaîne naturellement avec la 1re phrase quand la vidéo repart en boucle. Rien après. Jamais « like and subscribe ».
+- Fin : la chute, et on coupe. Dès que le spectateur a sa réponse, il part : aucune question, aucun résumé, aucune morale après (la question va dans la légende
+  et le 1er commentaire). La dernière phrase s'enchaîne avec la 1re quand la vidéo repart en boucle. Jamais « like and subscribe ».
+- Une phrase qui EXPLIQUE sans que rien ne bouge à l'écran fait partir les gens : on la joue (quelqu'un court, tombe, crie) ou on la supprime.
 - Une raison de l'envoyer à UN ami précis (le coéquipier qui ne passe jamais, celui qui défend ce joueur, le coach).
 - RÉTENTION (5 à 10 % seulement vont au bout aujourd'hui, c'est LE problème à régler) : 24 à 32 secondes au total (mesuré le 28/12/2026 : 26 à 32 s
   fait plus de vues que 18 à 25 s sur YouTube et Instagram, mais seulement si chaque phrase avance). UNE seule situation, un seul retournement, zéro contexte avant l'action : on entre au moment où ça bascule
@@ -929,7 +930,7 @@ def declinaisons(run: Run, keyword: str, script: dict, seed: int, base_: dict) -
 
 def essais_faits(p: str, v: dict) -> dict:
     """Ce que la vidéo contient VRAIMENT (un visage demandé mais absent de l'histoire compte comme un début sur la scène)."""
-    faits = {"ouverture": "visage" if v.get("ouverture_visage") else "scène", "tempo": str(v.get("tempo", 1.0)), "musique": "moment" if v.get("musique") else "maison"}
+    faits = {"ouverture": "visage" if v.get("ouverture_visage") else "scène", "bandeau": v.get("bandeau") or "avec", "tempo": str(v.get("tempo", 1.0)), "musique": "moment" if v.get("musique") else "maison"}
     return {k: faits[k] for k in evolue._reglages().get(p) or {} if k in faits}
 
 
@@ -1224,7 +1225,9 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                     "hashtags": pm.get("hashtags") or [], "serie": run.d.get("serie") or "",
                     "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else "",
                     **({"musique": vp["musique"]} if vp.get("musique") else {})}
-            run.d["videos"][p] = {"path": croissance.badge(vp["path"], p, vp["duration"], run.id, sp.get("question") or "", LOOKS[keyword], "fr" if fr else "en"), "duration": vp["duration"], "qa": q, "decision": q["decision"],
+            if p == "youtube":
+                vp = {**vp, "bandeau": evolue.choisir("youtube", "bandeau", run.id, "avec")}
+            run.d["videos"][p] = {"path": vp["path"] if vp.get("bandeau") == "sans" else croissance.badge(vp["path"], p, vp["duration"], run.id, sp.get("question") or "", LOOKS[keyword], "fr" if fr else "en"), "duration": vp["duration"], "qa": q, "decision": q["decision"],
                                   "meta": meta, "accroche": vp.get("accroche") or sp["accroche"].get("grand", ""), "format": "short", "version": p if p in versions else "base", "langue": "fr" if fr else "en",
                                   "musique": (vp.get("musique") or {}).get("title") or "maison",
                                   "ouverture": "visage" if (vp.get("ouverture_visage")) else "scène",

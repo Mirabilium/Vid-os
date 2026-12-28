@@ -409,6 +409,21 @@ def frequence_reussites(rows: list[dict] | None = None, seuil: int = 800) -> str
     return f"Shorts YouTube à {seuil} vues ou plus : {b} sur {len(P) - m} récemment, {a} sur {m} avant"
 
 
+MARCHES = [(1000, 3), (2000, 7), (5000, 17), (10000, 34), (float("inf"), 71)]   # meilleur des 10 derniers Shorts -> % de chaînes qui passent 10 000 avec les 10 suivants (1 359 chaînes, 12/2026)
+
+
+def marche(rows: list[dict] | None = None) -> str:
+    """Où on en est, en un chiffre : le meilleur des 10 derniers Shorts de plus de 3 jours. En bas de l'escalier on change d'idée, en haut on répète."""
+    lim = (datetime.now(timezone.utc).date() - __import__("datetime").timedelta(days=3)).isoformat()
+    P = sorted((x for x in (_samples() if rows is None else rows) if x["plat"] == "youtube" and x["format"] == "short" and x["date"] <= lim), key=lambda x: x["date"])[-10:]
+    if len(P) < 10:
+        return ""
+    m = max(P, key=lambda x: x["vues"])
+    n, pct = next((i, p) for i, (s, p) in enumerate(MARCHES, 1) if m["vues"] < s)
+    quoi = "changer d'idées (connu, court, duel, règle bizarre)" if n <= 2 else "moitié suites du meilleur, moitié neuf" if n <= 4 else "répéter la recette du meilleur"
+    return f"Marche {n} sur 5 : meilleur des 10 derniers = {m['vues']} vues ({m['titre'][:45]}) -> {quoi}"
+
+
 # ------------------------------------------------------------------ étude des gagnantes (chaque jour)
 def study_winners(force: bool = False) -> str | None:
     """Comme un monteur qui revoit ses vidéos du matin : on prend les vidéos des 7 derniers jours qui ont assez de
@@ -514,6 +529,8 @@ def report() -> str:
     E = etincelles()
     if E:
         lines.append("✨ À prolonger (2 fois la normale ou plus) : " + " | ".join(f"{e['titre']} ({e['vues']} vues {e['plat']}, x{e['fois']})" for e in E[:4]))
+    if f := marche():
+        lines.append(f"🪜 {f}")
     if f := frequence_reussites():
         lines.append(f"🎯 {f}")
     if L.get("accroches_top"):

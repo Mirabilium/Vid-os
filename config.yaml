@@ -134,7 +134,7 @@ foot:
   basket_pause_jusqu_au: "2027-01-10"   # d'ici là, que du foot : une chaîne plus nette pour trouver son public
   part_reel: 0.5                # moitié des vidéos sur de vrais joueurs et de vrais matchs, le reste en humour, motivation et histoires
   # Séries écrites à la main (scripts_series/<nom>.json). Plusieurs noms sur une heure : elles alternent. Série finie = le créneau redevient normal.
-  series: {"14:00": [true_story], "16:00": [one_match], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
+  series: {"14:00": [true_story], "16:00": [one_match, what_if], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
   # 16 h, « One Match » (28/12/2026) : histoires vraies d'environ une minute, à comparer aux 30 s. 17 des 23 Shorts qui explosent dans la niche durent plus de 60 s.
   # Une vidéo différente par plateforme, faite avec la même voix (28/12/2026). YouTube = la version de base.
   # TikTok : plus rapide, s'ouvre sur un visage choc du milieu de l'histoire. Instagram : autre accroche, lumière dorée, autre musique.
@@ -195,7 +195,7 @@ conversation:
 evolution:
   actif: true
   reglages:
-    youtube: {ouverture: [scène, visage]}
+    youtube: {ouverture: [scène, visage], bandeau: [avec, sans]}   # bandeau « Like + subscribe » de 2 s : utile ou il fait partir ? (28/12/2026)
     tiktok: {tempo: ["1.0", "1.08", "1.15"], ouverture: [visage, scène]}
     instagram: {musique: [maison, moment], ouverture: [scène, visage]}
 
@@ -245,6 +245,7 @@ publication:
       "What do you do?": {titre: "What Do You Do? | You're in the match", description: "One real situation. One second to decide. What would you have done?"}
       "True Story": {titre: "True Story | Football stories that really happened", description: "It sounds made up. It isn't. Real football stories, checked and animated."}
       "One Match": {titre: "One Match | The strangest games ever played", description: "One real match, one minute, one ending nobody expected."}
+      "What If": {titre: "What If | Football with one strange rule", description: "One impossible match. One strange rule. Who wins?"}
       "Big Dave": {titre: "Big Dave | Sunday league's finest", description: "He has never made a save on purpose. He is still our number one."}
       "One Choice": {titre: "One Choice | Football stories", description: "One moment, one decision, and nothing is the same after."}
       "Longues": {titre: "Full Football Films", description: "The big stories, told properly. Start anywhere."}
