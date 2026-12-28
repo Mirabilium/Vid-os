@@ -18,6 +18,14 @@ aut = lambda id, x, vers=None, act="debout", **k: J(id, x, "#d2323c", "#ffffff",
 alg = lambda id, x, vers=None, act="debout", **k: J(id, x, "#2f9e5b", "#ffffff", vers, act, **k)  # noqa: E731
 zai = lambda id, x, vers=None, act="debout", **k: J(id, x, "#2f9e5b", "#f1c93b", vers, act, peau="tres_foncee", **k)  # noqa: E731
 bre = lambda id, x, vers=None, act="debout", **k: J(id, x, "#f1d021", "#2a56b0", vers, act, **k)  # noqa: E731
+soe = lambda id, x, vers=None, act="debout", **k: J(id, x, "#f4f0e6", "#2a56b0", vers, act, peau="foncee", **k)  # noqa: E731
+ade = lambda id, x, vers=None, act="debout", **k: J(id, x, "#2f9e5b", "#f4f0e6", vers, act, peau="foncee", **k)  # noqa: E731
+sam = lambda id, x, vers=None, act="debout", **k: J(id, x, "#22336e", "#c4202e", vers, act, peau="mate", **k)  # noqa: E731
+aus = lambda id, x, vers=None, act="debout", **k: J(id, x, "#f1c93b", "#1f6b43", vers, act, peau="claire", ch=k.pop("ch", "brun"), **k)  # noqa: E731
+cha = lambda id, x, vers=None, act="debout", **k: J(id, x, "#c4202e", "#f4f0e6", vers, act, peau="claire", ch=k.pop("ch", "brun"), **k)  # noqa: E731
+hud = lambda id, x, vers=None, act="debout", **k: J(id, x, "#5b9bdc", "#f4f0e6", vers, act, peau="claire", ch=k.pop("ch", "blond"), **k)  # noqa: E731
+liv = lambda id, x, vers=None, act="debout", **k: J(id, x, "#c4202e", "#c4202e", vers, act, peau="claire", ch=k.pop("ch", "brun"), **k)  # noqa: E731
+mil = lambda id, x, vers=None, act="debout", **k: J(id, x, "#f4f0e6", "#f4f0e6", vers, act, peau="claire", ch=k.pop("ch", "noir"), **k)  # noqa: E731
 ZV, AV, RVN = V("tres_foncee", "noir", "#2f9e5b"), V("mate", "noir", "#8fc3ea"), V("claire", "gris", "#1b1d26")
 
 L = [
@@ -139,6 +147,100 @@ L = [
   fr=dict(titre="Tout le monde a ri de lui. Il savait très bien.", petit="Le monde a ri", grand="Il avait une raison", question="Tu connaissais cette histoire ?", lignes={"8": ["PERDEZ 4-0,", "*NE RENTREZ PAS*"]}, textes=[
    "Coup franc pour le Brésil. Et lui, il sort du mur et dégage le ballon.", "Pendant des années, le monde entier a ri de lui.", "À la télé, on a dit qu'il ne connaissait pas les règles.", "Il s'appelait Mwepu Ilunga. Et son équipe était championne d'Afrique.", "Le Zaïre. Mondial 1974. La première équipe d'Afrique noire à y jouer.", "Puis les joueurs apprennent une chose. Ils ne seront pas payés.", "Ils perdent neuf zéro contre la Yougoslavie.",
    "Et les gardes du président viennent les voir.", "Le message, d'après lui : perdez quatre zéro contre le Brésil, et personne ne rentre.", "Maintenant, regarde ce coup franc.", "Le Brésil mène. Le temps passe. Un but de plus, c'est dangereux.", "Il court. Il tape le plus loin possible.", "Des années après, il a dit qu'il voulait le carton rouge.", "Il a pris un jaune. Le Brésil a gagné trois zéro. Pas quatre."])),
+ dict(id="match-149", titre="149-0. They Scored Every Goal Against Themselves.", petit="Final score", grand="149-0", question="Funny or disgraceful? 👇",
+  desc="AS Adema v SO l'Emyrne, Madagascar, 31 October 2002. The angriest protest in football.", tags=["#football", "#madagascar", "#owngoal", "#footballstory"],
+  var=dict(tiktok=dict(petit="149 goals", grand="Same net"), instagram=dict(petit="Not a typo", grand="149-0")),
+  src=["https://www.guinnessworldrecords.com/world-records/101619-most-own-goals-in-a-domestic-league-football-match", "https://en.wikipedia.org/wiki/AS_Adema_149%E2%80%930_SO_l%27Emyrne", "https://archive.seattletimes.com/archive/20021102/websoccer02/madagascar-team-scores-149-own-goals-in-a-game"],
+  faits=["31 October 2002, Toamasina: AS Adema 149-0 SO l'Emyrne", "SOE were the reigning champions; a draw in their previous play-off match cost them the title, and they blamed the referee", "All 149 goals were own goals, kicked in straight after each kick-off", "The Adema players watched", "Fans went to the ticket booths to ask for their money back", "The coach was banned for three years and four players were suspended", "It is a Guinness World Record"],
+  plans=[
+   px("This match ended one hundred and forty-nine to nil.", "stade", [soe("a", .5, act="tir", prof=.6), soe("k", .3, act="triste", prof=.2)], True, B([.5, .6]), "impact"),
+   gp("And the losing team scored every single goal.", "stade", V("foncee", "noir", "#f4f0e6"), "determine"),
+   px("Madagascar, 2002. The champions are playing for the title.", "stade", [soe("a", .5, act="celebre"), soe("b", .26), soe("c", .74)]),
+   px("In the match before, one referee's decision costs them everything.", "stade", [arb(.34), soe("a", .66, act="triste")], eff="impact"),
+   px("The title is gone. But there's one game left. Against their biggest rivals.", "vestiaire", [soe("a", .5, act="triste"), soe("b", .24, act="triste"), soe("c", .78, act="triste")]),
+   px("Kick-off. They take the ball. And they turn around.", "stade", [soe("a", .5, .3, "court"), ade("b", .8)]),
+   px("One-nil. Own goal.", "stade", [soe("a", .5, act="tir", prof=.6), soe("k", .3, prof=.2)], True, B([.5, .6]), "impact"),
+   px("Kick-off. They do it again. And again.", "stade", [soe("a", .45, act="tir", prof=.6), soe("b", .75, .5, "court", prof=.7)], True, B([.45, .6]), "impact"),
+   gp("The other team just stand there. They don't touch the ball.", "stade", V("foncee", "noir", "#2f9e5b"), "choc"),
+   tx("That's a goal every thirty-six seconds. For ninety minutes.", "1 GOAL", "*EVERY 36 SECONDS*"),
+   px("The fans run to the ticket office. They want their money back.", "rue_nuit", [P("f1", .25, .5, "court", m="#7a3fd0"), P("f2", .5, .7, "court", m="#e07a2f"), P("f3", .75, .9, "court", m="#2a6bd0")]),
+   px("The coach gets a three-year ban. Four players are suspended.", "vestiaire", [P("co", .5, act="triste", m="#1b1f2a", s="#1b1f2a", peau="foncee", ch="gris"), soe("a", .22, act="triste"), soe("b", .78, act="triste")], eff="impact"),
+   px("But it's still in the Guinness World Records.", "stade_nuit", [soe("a", .5), soe("b", .26), soe("c", .74)], eff="impact")],
+  fr=dict(titre="149-0. Tous les buts contre leur camp.", petit="149 buts", grand="Même filet", question="Drôle ou honteux ?", lignes={"9": ["1 BUT", "*TOUTES LES 36 SECONDES*"]}, textes=[
+   "Ce match s'est terminé sur le score de cent quarante-neuf à zéro.", "Et c'est l'équipe qui perd qui a mis tous les buts.", "Madagascar, 2002. Les champions jouent le titre.", "Au match d'avant, une décision de l'arbitre leur coûte tout.", "Le titre est perdu. Mais il reste un match. Contre leur plus grand rival.",
+   "Coup d'envoi. Ils prennent le ballon. Et ils se retournent.", "Un zéro. Contre leur camp.", "Coup d'envoi. Ils recommencent. Encore et encore.", "Les autres restent plantés là. Ils ne touchent pas le ballon.", "Ça fait un but toutes les trente-six secondes. Pendant quatre-vingt-dix minutes.",
+   "Les supporters courent au guichet. Ils veulent être remboursés.", "Le coach prend trois ans de suspension. Quatre joueurs aussi sont suspendus.", "Mais ils sont toujours dans le Guinness des records."])),
+ dict(id="match-31", titre="He Conceded 31 Goals. Ten Years Later, He Came Back.", petit="One goalkeeper", grand="31 goals", question="Would you have come back? 👇",
+  desc="Australia v American Samoa, 11 April 2001, and what Nicky Salapu did next.", tags=["#goalkeeper", "#australia", "#worldcup", "#footballstory"],
+  var=dict(tiktok=dict(petit="31-0", grand="He came back"), instagram=dict(petit="Worst day ever", grand="Then this")),
+  src=["https://inside.fifa.com/news/the-story-behind-an-unlikely-world-record", "https://www.fourfourtwo.com/features/australia-31-0-american-samoa-the-loneliest-game-in-history", "https://en.wikipedia.org/wiki/Australia_31%E2%80%930_American_Samoa"],
+  faits=["11 April 2001, World Cup qualifier in Coffs Harbour: Australia 31-0 American Samoa, a world record", "Passport problems left goalkeeper Nicky Salapu as the only member of the original squad; teenagers were called up", "16-0 at half-time; Archie Thompson scored 13", "The scoreboard showed 32-0 before a recount", "In 2011, with Salapu in goal, American Samoa beat Tonga 2-1, their first official win"],
+  plans=[
+   px("This goalkeeper let in thirty-one goals. In one match.", "stade", [sam("k", .5, act="tombe", prof=.2), aus("a", .5, act="tir", prof=.6)], True, B([.5, .6]), "impact"),
+   gp("His name is Nicky Salapu. Remember him.", "stade", V("mate", "noir", "#22336e"), "triste"),
+   px("2001. World Cup qualifying. American Samoa go to Australia.", "stade", [sam("a", .3), aus("b", .7)]),
+   ob(px("But there's a passport problem. Almost the whole squad can't play.", "vestiaire", [sam("k", .3, act="triste")], eff="impact"), ("papier", .62, .55)),
+   px("Only the goalkeeper is left. So they call up teenagers.", "vestiaire", [sam("k", .5), sam("a", .25, t=1.6), sam("b", .75, t=1.6)]),
+   px("Ten minutes in, one-nil. At half-time, it's sixteen.", "stade", [aus("a", .5, act="tir", prof=.8), sam("k", .5, .3, "tombe", prof=.2)], True, B([.5, .8]), "impact"),
+   px("One striker scores thirteen. By himself.", "stade", [aus("a", .5, act="celebre"), sam("b", .2, act="triste"), sam("c", .8, act="triste")], eff="impact"),
+   tx("Even the scoreboard gets lost. It says thirty-two. They have to count again.", "32-0", "*NO, 31-0*"),
+   px("It's a world record. And everybody laughs.", "stade_nuit", [sam("k", .5, act="triste")]),
+   gp("But Salapu doesn't stop. He wants one win. Just one.", "stade_nuit", V("mate", "noir", "#22336e"), "determine"),
+   tx("Ten years later.", "2011", "*SAME GOALKEEPER*"),
+   px("American Samoa against Tonga. They're winning two-one.", "stade", [sam("a", .4, act="garde"), sam("k", .5, act="garde", prof=.2), P("t", .7, act="tir", m="#c4202e", s="#f4f0e6", peau="mate", ch="noir", prof=.8)], True),
+   px("Final whistle. The first win in their history.", "stade", [sam("a", .3, act="celebre"), sam("k", .5, act="celebre"), sam("b", .7, act="celebre")], eff="impact"),
+   gp("And the goalkeeper is still Nicky Salapu.", "stade", V("mate", "noir", "#22336e"), "sourire")],
+  fr=dict(titre="Il prend 31 buts. Dix ans après, il revient.", petit="31-0", grand="Il est revenu", question="Tu serais revenu, toi ?", lignes={"7": ["32-0", "*NON, 31-0*"], "10": ["2011", "*MÊME GARDIEN*"]}, textes=[
+   "Ce gardien a pris trente et un buts. En un seul match.", "Il s'appelle Nicky Salapu. Retiens son nom.", "2001. Qualifications du Mondial. Les Samoa américaines vont en Australie.", "Mais il y a un problème de passeports. Presque toute l'équipe ne peut pas jouer.", "Il ne reste que le gardien. Alors on appelle des ados.",
+   "Dix minutes, un zéro. À la mi-temps, seize.", "Un attaquant en met treize. À lui tout seul.", "Même le tableau d'affichage est perdu. Il dit trente-deux. Il faut recompter.", "C'est un record du monde. Et tout le monde rit.", "Mais Salapu n'arrête pas. Il veut une victoire. Une seule.",
+   "Dix ans plus tard.", "Samoa américaines contre Tonga. Ils mènent deux un.", "Coup de sifflet final. La première victoire de leur histoire.", "Et le gardien, c'est toujours Nicky Salapu."])),
+ dict(id="match-istanbul", titre="3-0 Down at Half-Time. In the Champions League Final.", petit="Champions League final", grand="3-0 down", question="Greatest final ever? 👇",
+  desc="AC Milan v Liverpool, Istanbul, 25 May 2005. Six minutes that nobody can explain.", tags=["#liverpool", "#acmilan", "#championsleague", "#gerrard"],
+  var=dict(tiktok=dict(petit="It was over", grand="Six minutes"), instagram=dict(petit="Istanbul 2005", grand="It was over")),
+  src=["https://www.uefa.com/uefachampionsleague/news/025d-0f819a8c9306-8568eba6147f-1000--classics-liverpool-vs-milan-2005", "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final", "https://global.espn.com/football/story/_/id/37423404/one-night-istanbul"],
+  faits=["25 May 2005, Istanbul: AC Milan led 3-0 at half-time (Maldini 1, Crespo 39 and 44)", "Gerrard 54, Smicer 56, Alonso 60: his penalty was saved and he scored the rebound", "Dudek made a double save from Shevchenko late in extra time", "Liverpool won the shoot-out 3-2, Dudek saved Shevchenko's last penalty"],
+  plans=[
+   px("Three-nil down at half-time. In the Champions League final.", "vestiaire", [liv("a", .5, act="triste"), liv("b", .24, act="triste"), liv("c", .78, act="triste")], eff="impact"),
+   px("Istanbul, 2005. Liverpool against AC Milan. Milan score in the first minute.", "stade_nuit", [mil("m", .5, act="tir", prof=.8), liv("k", .5, .3, "tombe", prof=.2)], True, B([.5, .8]), "impact"),
+   px("Then two more before the break. It's finished.", "stade_nuit", [mil("m", .5, act="celebre"), mil("n", .28, act="celebre"), liv("a", .78, act="triste")]),
+   gp("But nobody told Steven Gerrard.", "stade_nuit", V("claire", "brun", "#c4202e"), "determine"),
+   px("Minute fifty-four. Gerrard, with his head. Three-one.", "stade_nuit", [liv("a", .5, .52, "court", prof=.7), mil("k", .5, .7, "tombe", prof=.2)], True, B([.5, .7]), "impact"),
+   px("Minute fifty-six. Smicer, from far out. Three-two.", "stade_nuit", [liv("b", .4, act="tir", prof=.9), mil("k", .5, .3, "tombe", prof=.2)], True, B([.4, .9]), "impact"),
+   gp("Milan's players look at each other.", "stade_nuit", V("claire", "noir", "#f4f0e6"), "choc"),
+   px("Minute sixty. Penalty. Saved. And Alonso scores the rebound.", "stade_nuit", [liv("a", .5, act="tir", prof=.7), mil("k", .5, .25, "tombe", prof=.2)], True, B([.5, .7]), "impact"),
+   tx("Three goals. Six minutes.", "3-3", "*IN 6 MINUTES*"),
+   px("Extra time. Shevchenko shoots from two metres. Dudek saves it. Twice.", "stade_nuit", [mil("m", .45, act="tir", prof=.5), liv("k", .5, .6, "tombe", prof=.2)], True, eff="impact"),
+   px("So it goes to penalties. If Shevchenko misses, Liverpool win.", "stade_nuit", [mil("m", .5, prof=.9), liv("k", .5, act="garde", prof=.2)], True),
+   gp("He looks at Dudek. The same Dudek.", "stade_nuit", V("claire", "blond", "#f4f0e6"), "neutre"),
+   px("He shoots. Saved.", "stade_nuit", [mil("m", .5, act="tir", prof=.9), liv("k", .5, .4, "tombe", prof=.2)], True, eff="impact"),
+   ob(px("Never leave at half-time.", "stade_nuit", [liv("a", .4, act="celebre"), liv("b", .18, act="celebre")], eff="impact"), ("trophee", .72, .6))],
+  fr=dict(titre="3-0 à la mi-temps. En finale de Ligue des champions.", petit="C'était fini", grand="Six minutes", question="La plus grande finale ?", lignes={"8": ["3-3", "*EN 6 MINUTES*"]}, textes=[
+   "Trois zéro à la mi-temps. En finale de la Ligue des champions.", "Istanbul, 2005. Liverpool contre l'AC Milan. Milan marque dès la première minute.", "Puis deux autres avant la pause. C'est fini.", "Mais personne ne l'a dit à Steven Gerrard.", "Cinquante-quatrième. Gerrard, de la tête. Trois un.",
+   "Cinquante-sixième. Smicer, de loin. Trois deux.", "Les joueurs de Milan se regardent.", "Soixantième. Penalty. Arrêté. Et Alonso marque sur le rebond.", "Trois buts. Six minutes.", "Prolongation. Chevtchenko tire à deux mètres. Dudek arrête. Deux fois.",
+   "Alors, les tirs au but. Si Chevtchenko rate, Liverpool gagne.", "Il regarde Dudek. Le même Dudek.", "Il tire. Arrêté.", "Ne pars jamais à la mi-temps."])),
+ dict(id="match-76", titre="5-1 Down With Ten Men. They Won 7-6.", petit="Ten men", grand="5-1 down", question="Best comeback ever? 👇",
+  desc="Charlton v Huddersfield, 21 December 1957. The comeback nobody filmed.", tags=["#charlton", "#huddersfield", "#comeback", "#footballhistory"],
+  var=dict(tiktok=dict(petit="5-1 down", grand="New boots"), instagram=dict(petit="No video exists", grand="5-1 down")),
+  src=["https://www.charltonafc.com/news/view/5fe05dc0cc45c/remember-the-greatest-comeback-of-all-time", "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C._7%E2%80%936_Huddersfield_Town_A.F.C.", "https://www.sportsjournalists.co.uk/other-bodies/great-footballing-comebacks-charlton-score-four-and-win-7-6/"],
+  faits=["21 December 1957, The Valley: Charlton 7-6 Huddersfield", "Charlton's captain Derek Ufton was injured after about a quarter of an hour; no substitutes were allowed", "Huddersfield, managed by Bill Shankly, led 5-1 with 27 minutes left", "Johnny Summers changed his old boots at half-time and was moved to centre-forward; left-footed, he scored his five goals with his right", "Huddersfield equalised at 6-6 in the last minutes; Ryan scored the winner from a Summers pass", "The BBC had planned to film it and cancelled"],
+  plans=[
+   px("Five-one down. With ten men. And twenty-seven minutes left.", "stade", [cha("a", .5, act="triste"), hud("b", .25, act="celebre"), hud("c", .78, act="celebre")], eff="impact"),
+   px("London, 1957. Four days before Christmas. Charlton against Huddersfield.", "stade", [cha("a", .32), hud("b", .68)]),
+   px("Charlton's captain gets injured early. And in 1957, there are no substitutes.", "stade", [cha("a", .5, act="tombe"), cha("b", .26, act="triste")], eff="impact"),
+   gp("But at half-time, Johnny Summers changes one thing.", "vestiaire", V("claire", "brun", "#c4202e"), "determine"),
+   ob(px("His boots. The old ones are falling apart.", "vestiaire", [cha("a", .32)], eff="impact"), ("chaussure", .62, .62)),
+   px("Five-two. Then Summers. Five-three.", "stade", [cha("a", .5, act="tir", prof=.8), hud("k", .5, .3, "tombe", prof=.2)], True, B([.5, .8]), "impact"),
+   px("Summers. Five-four. Summers again. Five-all.", "stade", [cha("a", .4, act="tir", prof=.7), hud("k", .5, .7, "tombe", prof=.2)], True, B([.4, .7]), "impact"),
+   px("Summers. Six-five. And he's left-footed. Every goal is with his right.", "stade", [cha("a", .5, act="celebre"), cha("b", .26, act="celebre"), hud("c", .8, act="triste")], eff="impact"),
+   px("Then Huddersfield equalise. Six-all. Four minutes left.", "stade", [hud("a", .5, act="tir", prof=.8), cha("k", .5, .3, "tombe", prof=.2)], True, B([.5, .8]), "impact"),
+   px("Last seconds. Summers runs down the wing.", "stade", [cha("a", .2, .5, "court"), hud("b", .7, .5, "court")]),
+   px("He passes. Ryan shoots.", "stade", [cha("b", .55, act="tir", prof=.7), hud("k", .5, .3, "tombe", prof=.2)], True, B([.55, .7]), "impact"),
+   tx("Seven-six. The only team in England to score six and still lose.", "7-6", "*WITH TEN MEN*"),
+   px("The BBC were supposed to film it. They cancelled.", "stade", [P("tv", .5, act="triste", m="#6b7280", s="#2c2f3a", peau="claire", ch="gris")], eff="impact")],
+  fr=dict(titre="Menés 5-1 à dix. Ils gagnent 7-6.", petit="Menés 5-1", grand="Nouvelles chaussures", question="La plus belle remontée ?", lignes={"11": ["7-6", "*À DIX*"]}, textes=[
+   "Menés cinq un. À dix. Et il reste vingt-sept minutes.", "Londres, 1957. Quatre jours avant Noël. Charlton contre Huddersfield.", "Le capitaine de Charlton se blesse très tôt. Et en 1957, il n'y a pas de remplaçants.", "Mais à la mi-temps, Johnny Summers change une chose.", "Ses chaussures. Les vieilles tombent en morceaux.",
+   "Cinq deux. Puis Summers. Cinq trois.", "Summers. Cinq quatre. Encore Summers. Cinq partout.", "Summers. Six cinq. Il est gaucher. Et il marque tout du pied droit.", "Puis Huddersfield égalise. Six partout. Il reste quatre minutes.", "Dernières secondes. Summers part sur l'aile.", "Il centre. Ryan tire.",
+   "Sept six. La seule équipe d'Angleterre qui en met six et qui perd.", "La BBC devait filmer le match. Elle a annulé."])),
 ]
 if __name__ == "__main__":
     E = [dict(id=e["id"], titre=e["titre"], petit=e["petit"], grand=e["grand"], plans=e["plans"], question=e["question"], description=e["desc"], hashtags=e["tags"], variantes=e["var"], faits=e["faits"], sources=e["src"]) for e in L]
