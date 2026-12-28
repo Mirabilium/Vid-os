@@ -293,3 +293,29 @@ def test_evolution(tmp_path, monkeypatch):
     monkeypatch.setattr(evolue, "all_runs", lambda: [{"videos": {"tiktok": {"essais": {"tempo": o}}}} for o in ("1.0", "1.08")])
     assert evolue.choisir("tiktok", "tempo", "x") == "1.15"
     assert evolue.part("triple", 1 / 3) == 1 / 3 and evolue.classer_series(["a", "b"], "h", {"a": "A", "b": "B"}) == ["a", "b"]
+
+
+def test_tiktok_francais(monkeypatch):
+    from usine import core, foot, francais, lang, llm, voice
+    R = type("R", (), {"d": {"episode": "vrai-pickles"}})
+    S = foot._serie("true_story")
+    e = next(x for x in S["episodes"] if x["id"] == "vrai-pickles")
+    s = foot.script_episode(e, S)
+    f = francais.version(R, s)
+    assert f["langue"] == "fr" and len(f["plans"]) == len(s["plans"]) and "chien" in f["narration"] and " ?" not in f["narration"] and s["narration"].startswith("1966. Four")
+    assert f["sigle"] == "Histoire vraie" and "http" not in f["tiktok"]["description"]
+    with francais.parler():
+        assert not lang.en() and voice.LANG == "fr"
+    assert lang.en() and voice.LANG == "en"
+    # script de l'IA : adapté si propre, sinon None (anglais gardé)
+    R2 = type("R", (), {"d": {}})
+    n = len(s["plans"])
+    ok = {"textes": ["Il court vers le but."] * n, "lignes": [None] * n, "mots": {}, "petit": "Il court", "grand": "Vers le but", "titre": "Il court", "question": "Et toi ?"}
+    monkeypatch.setattr(llm, "ask", lambda *a, **k: ok)
+    assert francais.version(R2, s)["narration"].startswith("Il court")
+    for mauvais in ({**ok, "textes": ok["textes"][:-1]}, {**ok, "textes": ["He runs with the ball."] * n}, {**ok, "grand": ""}):
+        monkeypatch.setattr(llm, "ask", lambda *a, _m=mauvais, **k: _m)
+        assert francais.version(R2, s) is None
+    assert "Histoire vraie" in francais.legende("x", "True Story", False)
+    T = core.read_json(francais.TEXTES, {})
+    assert len(T) >= 60

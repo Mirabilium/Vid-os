@@ -8,7 +8,9 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from usine import accroche, core, foot  # noqa: E402
+from usine import accroche, core, foot, francais  # noqa: E402
+
+francais.TEXTES_LUS = core.read_json(francais.TEXTES, {})
 
 ko, vus = [], Counter()
 OBJETS = set(re.findall(r'type === "(\w+)"', (core.ROOT / "render3d/foot.js").read_text(encoding="utf8")))
@@ -48,6 +50,17 @@ for f in sorted(foot.SERIES.glob("*.json")):
         for t in ("http", "subscribe", "youtube"):
             if t in s["tiktok"]["description"].lower():
                 d(f"légende TikTok : « {t} »")
+        fr = francais.TEXTES_LUS.get(e["id"])
+        if not fr:
+            d("pas de version française pour TikTok (scripts_series/fr/textes.json)")
+        elif len(fr["textes"]) != len(e["plans"]):
+            d(f"français : {len(fr['textes'])} phrases pour {len(e['plans'])} plans")
+        else:
+            sf = francais._appliquer(s, fr)
+            if any(p.get("lignes") and str(i) not in (fr.get("lignes") or {}) for i, p in enumerate(e["plans"])):
+                d("français : texte plein écran non traduit")
+            if len(sf["narration"].split()) > 95 or len(fr["petit"]) > 26 or len(fr["grand"]) > 24:
+                d("français : texte trop long")
 ko += [f"{i} : deux épisodes ont ce nom" for i, n in vus.items() if n > 1]
 print(f"{sum(vus.values())} épisodes, {len(ko)} défaut(s)", *ko, sep="\n  ")
 

@@ -81,7 +81,7 @@ def legende(p: str, texte: str, cle: str, serie: str = "", liens: list[str] = ()
 BADGE_S, Y_BADGE = 2.0, 1165      # au-dessus du panneau de sous-titres, dans la zone sûre d'Instagram
 
 
-def badge(video: str, plateforme: str, duree: float, cle: str = "", question: str = "", look: str = "") -> str:
+def badge(video: str, plateforme: str, duree: float, cle: str = "", question: str = "", look: str = "", langue: str = "en") -> str:
     """Bandeau animé de 2 s aux deux tiers de la vidéo, jamais sur la fin : un bandeau final annonce « c'est fini » et fait partir avant la boucle."""
     src, yt = Path(video), plateforme == "youtube"
     out = src.with_name(f"{src.stem}.{'yt' if yt else 'follow'}.mp4")
@@ -101,6 +101,8 @@ def badge(video: str, plateforme: str, duree: float, cle: str = "", question: st
     if plateforme == "tiktok":                              # aucune pub pour une autre appli ici : on cherche des commentaires
         q = question.strip()
         grand, petit = (q.upper(), "Answer in the comments") if 0 < len(q) <= 34 else ("FOLLOW FOR THE NEXT ONE", "New story every day")
+        if langue == "fr":
+            grand, petit = (q.upper(), "Réponds en commentaire") if 0 < len(q) <= 38 else ("ABONNE-TOI POUR LA SUITE", "Une nouvelle histoire chaque jour")
     if plateforme == "instagram" and int(hashlib.sha1(cle.encode()).hexdigest(), 16) % 2:       # une vidéo sur deux : la destination en grand
         grand, petit = "FULL FILMS ON YOUTUBE", YT_LONGUES
     vf = ",".join([f"drawbox=x=90:y={y0}:w=900:h=150:color=0x07090f@0.88:t=fill:{a}", f"drawbox=x=90:y={y0}:w=12:h=150:color=0xff2b40:t=fill:{a}",

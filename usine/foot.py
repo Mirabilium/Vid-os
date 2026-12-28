@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import accroche, croissance, demarrage, evolue, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
+from . import accroche, croissance, demarrage, evolue, francais, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -880,7 +880,15 @@ def declinaisons(run: Run, keyword: str, script: dict, seed: int, base_: dict) -
             if p == "instagram" and evolue.choisir(p, "musique", run.id, "maison") == "moment":      # une musique qui monte sur Instagram, au lieu de la nôtre
                 from .buffer_api import choisir_musique
                 v["musique"] = choisir_musique(base_["duration"])
-            x = produce(run, keyword, script, seed + 101 * i, base_["voix"], variante=p, reglage=v)
+            s_, vx = script, base_["voix"]
+            if v.get("langue") == "fr" and (sf := francais.version(run, script)):
+                look = LOOKS[keyword]
+                try:
+                    vx, s_ = francais.voix(run, sf, VOIX[look], FC.get("debit", {}).get(look, "+4%")), sf
+                except Exception as e:
+                    log.warning("Voix française impossible, anglais gardé : %s", e)
+            x = produce(run, keyword, s_, seed + 101 * i, vx, variante=p, reglage=v)
+            x["script"] = s_
             x["musique"] = v.get("musique")
             q = evaluate(x, {"accroche": 20, "scenario": 20, "originalite": 5}, keyword, run.d.get("facts") or {})
             if q["score"] < 95 or [e for e in q["eliminatoire"] if "vérifiée" not in e]:
@@ -1178,15 +1186,18 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         versions = declinaisons(run, keyword, script, graine, video) if q["decision"] == "publier" else {}
         src = facts.get("sources") or []
         for p in [p for p in ("youtube", "tiktok", "instagram") if CFG["plateformes"][p].get("actif", True)]:
-            pm = script.get(p) or {}
             vp = versions.get(p) or video
-            meta = {"titre": pm.get("titre") or script.get("titre", ""),
-                    "description": croissance.legende(p, pm.get("description") or "", run.id, run.d.get("serie") or "", [x["url"] for x in src], mention),
+            sp = vp.get("script") or script                    # TikTok peut avoir son propre texte, en français
+            fr = sp.get("langue") == "fr"
+            pm = sp.get(p) or {}
+            meta = {"titre": pm.get("titre") or sp.get("titre", ""), "langue": "fr" if fr else "en",
+                    "description": francais.legende(pm.get("description") or "", run.d.get("serie") or "", mention.startswith(("Fictional", "Hypothetical"))) if fr
+                    else croissance.legende(p, pm.get("description") or "", run.id, run.d.get("serie") or "", [x["url"] for x in src], mention),
                     "hashtags": pm.get("hashtags") or [],
                     "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else "",
                     **({"musique": vp["musique"]} if vp.get("musique") else {})}
-            run.d["videos"][p] = {"path": croissance.badge(vp["path"], p, vp["duration"], run.id, script.get("question") or "", LOOKS[keyword]), "duration": vp["duration"], "qa": q, "decision": q["decision"],
-                                  "meta": meta, "accroche": vp.get("accroche") or script["accroche"].get("grand", ""), "format": "short", "version": p if p in versions else "base",
+            run.d["videos"][p] = {"path": croissance.badge(vp["path"], p, vp["duration"], run.id, sp.get("question") or "", LOOKS[keyword], "fr" if fr else "en"), "duration": vp["duration"], "qa": q, "decision": q["decision"],
+                                  "meta": meta, "accroche": vp.get("accroche") or sp["accroche"].get("grand", ""), "format": "short", "version": p if p in versions else "base", "langue": "fr" if fr else "en",
                                   "musique": (vp.get("musique") or {}).get("title") or "maison",
                                   "ouverture": "visage" if (vp.get("ouverture_visage")) else "scène",
                                   "essais": essais_faits(p, vp),
@@ -1202,7 +1213,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                     continue
                 meta = {**v["meta"], "format": "short",
                         "hashtags": list(dict.fromkeys(v["meta"]["hashtags"][:3]
-                                                      + (["#basketball", "#nba"] if sport(keyword) == "basket"
+                                                      + (["#foot", "#footballtiktok"] if v.get("langue") == "fr" else ["#basketball", "#nba"] if sport(keyword) == "basket"
                                                          else CFG["publication"]["hashtags_fixes"])))[:5]}   # Instagram : 5 maximum
                 if heure:                                 # créneau auto : en ligne pile à l'heure prévue
                     import datetime as _dt

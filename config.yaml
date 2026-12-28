@@ -137,7 +137,8 @@ foot:
   series: {"14:00": [true_story], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
   # Une vidéo différente par plateforme, faite avec la même voix (28/12/2026). YouTube = la version de base.
   # TikTok : plus rapide, s'ouvre sur un visage choc du milieu de l'histoire. Instagram : autre accroche, lumière dorée, autre musique.
-  declinaisons: {tiktok: {tempo: 1.08, eclat: true}, instagram: {tempo: 1.0, ambiance: doree}}
+  # TikTok en français : 86 % des spectateurs sont en France (TikTok Studio, 28/12). « langue: en » pour revenir.
+  declinaisons: {tiktok: {langue: fr, tempo: 1.08, eclat: true}, instagram: {tempo: 1.0, ambiance: doree}}
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
   formats_rares: [MOTIVATION, REMISE]   # 28/12/2026 : médiane 146 et 304 vues contre 789 pour FICTION ; nouveau dessin à juger après 10 vidéos
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
