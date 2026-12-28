@@ -25,8 +25,9 @@ for f in sorted(foot.SERIES.glob("*.json")):
         vus[e["id"]] += 1
         ph = [p["texte"] for p in e["plans"]]
         n = len(" ".join(ph).split())
-        if not 30 <= n <= 85:
-            d(f"{n} mots (30 à 85)")
+        lo, hi = S.get("mots") or (30, 85)                       # « One Match » : histoires d'environ une minute
+        if not lo <= n <= hi:
+            d(f"{n} mots ({lo} à {hi})")
         for nom, a in [("base", s["accroche"]), *s["variantes"].items()]:
             for x in accroche.ecran(a):
                 d(f"accroche {nom} : {x}")
@@ -59,7 +60,7 @@ for f in sorted(foot.SERIES.glob("*.json")):
             sf = francais._appliquer(s, fr)
             if any(p.get("lignes") and str(i) not in (fr.get("lignes") or {}) for i, p in enumerate(e["plans"])):
                 d("français : texte plein écran non traduit")
-            if len(sf["narration"].split()) > 95 or len(fr["petit"]) > 26 or len(fr["grand"]) > 24:
+            if len(sf["narration"].split()) > hi + 10 or len(fr["petit"]) > 26 or len(fr["grand"]) > 24:
                 d("français : texte trop long")
 ko += [f"{i} : deux épisodes ont ce nom" for i, n in vus.items() if n > 1]
 print(f"{sum(vus.values())} épisodes, {len(ko)} défaut(s)", *ko, sep="\n  ")

@@ -134,7 +134,8 @@ foot:
   basket_pause_jusqu_au: "2027-01-10"   # d'ici là, que du foot : une chaîne plus nette pour trouver son public
   part_reel: 0.5                # moitié des vidéos sur de vrais joueurs et de vrais matchs, le reste en humour, motivation et histoires
   # Séries écrites à la main (scripts_series/<nom>.json). Plusieurs noms sur une heure : elles alternent. Série finie = le créneau redevient normal.
-  series: {"14:00": [true_story], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
+  series: {"14:00": [true_story], "16:00": [one_match], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
+  # 16 h, « One Match » (28/12/2026) : histoires vraies d'environ une minute, à comparer aux 30 s. 17 des 23 Shorts qui explosent dans la niche durent plus de 60 s.
   # Une vidéo différente par plateforme, faite avec la même voix (28/12/2026). YouTube = la version de base.
   # TikTok : plus rapide, s'ouvre sur un visage choc du milieu de l'histoire. Instagram : autre accroche, lumière dorée, autre musique.
   # TikTok en français : 86 % des spectateurs sont en France (TikTok Studio, 28/12). « langue: en » pour revenir.

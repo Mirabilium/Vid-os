@@ -982,7 +982,7 @@ def evaluate(video: dict, editorial: dict, keyword: str, facts: dict) -> dict:
     det["visuel"] = 15 - (6 if blk > 0.5 and video["look"] != "neon" else 0) - (4 if video["plans"] < 5 else 0)
     lufs, _ = loudness(video["path"])
     det["audio"] = 15 - (5 if not -17 <= lufs <= -11 else 0) - (15 if video["moteur_voix"] == "aucun" else 0)
-    lo, hi = FC.get("duree", [30, 62])
+    lo, hi = (facts or {}).get("duree") or FC.get("duree", [30, 62])                # série « One Match » : environ une minute
     det["montage"] = 15 - (6 if not lo <= dur <= hi else 0) - (3 if dur / max(1, video["plans"]) > 4.5 else 0)
     det["sous_titres"] = 10
     e = editorial or {}
@@ -1308,7 +1308,7 @@ def serie_run(heure: str | None) -> Run | None:
     run = Run.new(kw, False)
     run.d.update(keyword=kw, foot=True, auto=True, heure=heure, serie=S["nom"], episode=e["id"], script=script,
                  concept={"titre": e["titre"], "histoire": " ".join(e.get("faits") or [e["description"]]), "fingerprint": fingerprint(e["titre"])},
-                 facts={"verdict": "vrai", "faits_verifies": e["faits"], "sources": [{"url": u} for u in e["sources"]]} if e.get("faits") else {},
+                 facts={"verdict": "vrai", "faits_verifies": e["faits"], "sources": [{"url": u} for u in e["sources"]], **({"duree": S["duree"]} if S.get("duree") else {})} if e.get("faits") else {},
                  pret={"ed": {"accroche": 18, "scenario": 18, "originalite": 4, "critique": ""}, "note": 95}, status="stock")
     run.save()
     return run

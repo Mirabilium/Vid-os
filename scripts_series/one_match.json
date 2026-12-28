@@ -1,0 +1,2519 @@
+{
+ "nom": "One Match",
+ "sigle": "One Match",
+ "format": "LEGENDE",
+ "type_accroche": "serie_une_minute",
+ "duree": [
+  42,
+  90
+ ],
+ "mots": [
+  95,
+  170
+ ],
+ "episodes": [
+  {
+   "id": "match-barbade",
+   "titre": "They Scored an Own Goal on Purpose. To Win.",
+   "petit": "On purpose",
+   "grand": "Own goal to win",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "tir",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.3,
+       "prof": 0.2,
+       "action": "debout",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They scored an own goal. On purpose. To win.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "1994. Caribbean Cup. Barbados must beat Grenada by two goals."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "GOLDEN GOAL",
+      "*= 2 GOALS*"
+     ],
+     "texte": "And there's one strange rule. A golden goal in extra time counts double."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Barbados go two-nil up. Perfect.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then, minute eighty-three. Grenada score. Two-one.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "maillot": "#2347a5",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Now Barbados are going out."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "h",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "i",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "j",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "They need one more goal. They attack. Nothing.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "maillot": "#2347a5",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Then somebody does the maths."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "2-2 =",
+      "*EXTRA TIME*"
+     ],
+     "texte": "If it ends two-all, there's extra time. And there, one goal counts double."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "tir",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.3,
+       "prof": 0.2,
+       "action": "debout",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So a defender turns around. And shoots into his own net.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      },
+      {
+       "id": "h",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Now any goal sends Grenada through. At either end."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So for three minutes, Barbados defend both goals.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#2f8f4e",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.72
+      }
+     ],
+     "effet": "impact",
+     "texte": "Extra time. Barbados score. It counts double.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": true
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "Grenada's coach said whoever made that rule belonged in a madhouse."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2347a5",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Barbados went through."
+    }
+   ],
+   "question": "Genius or cheating? 👇",
+   "description": "Barbados v Grenada, 27 January 1994. The strangest three minutes in football.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#barbados",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Wrong net",
+     "grand": "On purpose"
+    },
+    "instagram": {
+     "petit": "One strange rule",
+     "grand": "Two goals to defend"
+    }
+   },
+   "faits": [
+    "27 January 1994, Caribbean Cup qualifying: Barbados had to beat Grenada by two goals",
+    "A golden goal in extra time counted double",
+    "Barbados led 2-0, Grenada scored in the 83rd minute",
+    "In the 87th minute Barbados scored an own goal on purpose: 2-2",
+    "Grenada then tried to score in either net; Barbados defended both",
+    "Barbados won in extra time, 4-2",
+    "Grenada's manager said the person who made the rule must be a candidate for a madhouse"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada_(1994_Caribbean_Cup_qualification)",
+    "https://www.snopes.com/sports/soccer/barbados.asp",
+    "https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals"
+   ]
+  },
+  {
+   "id": "match-piece",
+   "titre": "A Coin Decided the Euro Semi-Final",
+   "petit": "Euro semi-final",
+   "grand": "Heads or tails",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "A place in the Euro final. Decided by a coin.",
+     "objets": [
+      {
+       "type": "piece",
+       "x": 0.56,
+       "prof": 0.62
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Naples, 1968. Italy against the Soviet Union."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Italy lose a player early. They finish with ten men."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      },
+      {
+       "id": "b",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Ninety minutes. Nil-nil."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "impact",
+     "texte": "Extra time. Italy hit the post. Still nil-nil.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": [
+       0.27,
+       0.2
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "PENALTIES?",
+      "*NOT YET*"
+     ],
+     "texte": "Today you'd have penalties. In 1968, they're not in the rules."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      },
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.62
+      },
+      {
+       "id": "b",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.45
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So the referee calls the two captains. And they leave the pitch."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.88,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Down in the dressing room, he takes out an old coin.",
+     "objets": [
+      {
+       "type": "piece",
+       "x": 0.62,
+       "prof": 0.55
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a6bd0",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Facchetti, Italy's captain, picks tails."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "c",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Upstairs, seventy thousand people are waiting. Nobody can see."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.62
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then Facchetti comes running back up the stairs."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a6bd0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He's celebrating. That's how the stadium finds out."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Italy go to the final. And they win the Euro.",
+     "objets": [
+      {
+       "type": "trophee",
+       "x": 0.72,
+       "prof": 0.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#f4f0e6",
+       "short": "#1b2a5a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Two years later, football had penalty shoot-outs.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    }
+   ],
+   "question": "Coin or penalties? 👇",
+   "description": "Italy v Soviet Union, 5 June 1968. No winner after 120 minutes. No penalties either.",
+   "hashtags": [
+    "#italy",
+    "#euro",
+    "#football",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "No penalties yet",
+     "grand": "Just a coin"
+    },
+    "instagram": {
+     "petit": "70,000 people",
+     "grand": "Waiting for a coin"
+    }
+   },
+   "faits": [
+    "5 June 1968, Naples: Italy 0-0 Soviet Union after extra time, about 70,000 people",
+    "Rivera was injured early, Italy were down to ten men",
+    "Domenghini hit the post near the end of extra time",
+    "There was no penalty shoot-out in the rules yet",
+    "Facchetti went down to the dressing rooms with the Soviet captain; the referee pulled out an old coin; he called tails",
+    "He ran back up; his celebration told the crowd",
+    "Italy won the final after a replay",
+    "Penalty shoot-outs came two years later"
+   ],
+   "sources": [
+    "https://www.uefa.com/news/newsid=1760720.html",
+    "https://www.irishtimes.com/sport/soccer/international/euro-moments-tails-the-call-as-italy-reach-68-final-via-bizarre-coin-toss-1.2634824",
+    "https://www.flashscore.com/news/football-euro-euro-rewind-catenaccio-and-coin-toss-see-italy-to-home-glory/Sr9FvIXb/"
+   ]
+  },
+  {
+   "id": "match-cartons",
+   "titre": "Red Cards Exist Because of a Traffic Light",
+   "petit": "Before red cards",
+   "grand": "He won't leave",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Red cards exist because of a traffic light.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.56,
+       "prof": 0.62
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#1b2a5a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Wembley, 1966. England against Argentina. World Cup quarter-final."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "After thirty-five minutes, the referee sends off Argentina's captain."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#8fc3ea",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "But Antonio Rattín doesn't move."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "NO CARDS.",
+      "*NO SPANISH.*"
+     ],
+     "texte": "The referee speaks no Spanish. Rattín speaks no German. And cards don't exist."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.84,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So they argue. For several minutes. In two languages."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ast",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      },
+      {
+       "id": "b",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The boss of all the referees has to come down to the pitch."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#1b1d26",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "His name is Ken Aston. Rattín finally leaves."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.7,
+       "action": "triste",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And sits down on the red carpet. The Queen's."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [],
+     "effet": "zoom",
+     "texte": "After the match, Aston drives through London.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.5,
+       "prof": 0.65
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "ast",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The traffic light goes yellow. Then red.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.5,
+       "prof": 0.5
+      },
+      {
+       "type": "rouge",
+       "x": 0.78,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#1b1d26",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Yellow, take it easy. Red, stop, you're off."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#1b2a5a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.88,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Everybody understands that. In every language.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.62,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Four years later, the World Cup had cards."
+    }
+   ],
+   "question": "Worst red card ever? 👇",
+   "description": "England v Argentina, Wembley, 1966. One captain, one referee, no common language.",
+   "hashtags": [
+    "#england",
+    "#argentina",
+    "#worldcup",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Sent off",
+     "grand": "He stays"
+    },
+    "instagram": {
+     "petit": "Every red card",
+     "grand": "Started here"
+    }
+   },
+   "faits": [
+    "World Cup quarter-final 1966: England v Argentina at Wembley",
+    "Referee Kreitlein sent off captain Rattín after 35 minutes; he spoke no Spanish, Rattín no German; they argued for several minutes",
+    "Ken Aston, head of the referees, had to persuade him to go",
+    "Rattín sat on the red carpet reserved for the Queen",
+    "Driving home, Aston stopped at a traffic light on Kensington High Street: yellow, take it easy; red, stop, you're off",
+    "Cards were used at the 1970 World Cup"
+   ],
+   "sources": [
+    "https://inside.fifa.com/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+    "https://www.smithsonianmag.com/history/brief-history-dating-180951915/",
+    "https://www.lcfc.com/news/amp/2997176",
+    "https://www.taipeitimes.com/News/sport/archives/2026/07/13/2003860658"
+   ]
+  },
+  {
+   "id": "match-gijon",
+   "titre": "The World Cup Match Where Both Teams Stopped Playing",
+   "petit": "World Cup 1982",
+   "grand": "They stop playing",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d2323c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Two teams stop playing. In a World Cup match."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Spain, 1982. Algeria have just shocked the world. They beat West Germany."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They finish the group with two wins."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d2323c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "But Germany and Austria play the next day. They know every result."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "1-0 =",
+      "*BOTH THROUGH*"
+     ],
+     "texte": "One-nil to Germany, and both go through. Algeria go home."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#d2323c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute ten. Germany score. One-nil.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#d2323c",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "And then, football stops."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "They pass it sideways. They pass it back. For eighty minutes.",
+     "ballon": {
+      "de": [
+       0.2,
+       0.6
+      ],
+      "a": [
+       0.8,
+       0.6
+      ],
+      "t": 0.2,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#2f9e5b",
+       "barbe": true
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "In the stands, the Algerian fans understand."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.54,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They wave banknotes at the players.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.78,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d2323c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Full-time. One-nil. Both teams go through."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Algeria are out. They complain. The result stands."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#1b2a5a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8fc3ea",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.82,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f0e6",
+       "short": "#15171f",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "But since then, the last two group games start at the same time."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#2f9e5b",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "When you're watching two matches at once, that's for Algeria."
+    }
+   ],
+   "question": "Would you keep playing? 👇",
+   "description": "West Germany v Austria, 25 June 1982. The reason the last group games kick off together.",
+   "hashtags": [
+    "#worldcup",
+    "#algeria",
+    "#germany",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Both teams",
+     "grand": "Stop playing"
+    },
+    "instagram": {
+     "petit": "The rule we have",
+     "grand": "Because of this"
+    }
+   },
+   "faits": [
+    "Algeria beat West Germany 2-1, lost 2-0 to Austria and beat Chile 3-2",
+    "West Germany v Austria was played the day after Algeria's last match",
+    "A 1-0 or 2-0 German win sent both teams through",
+    "Hrubesch scored in the 10th minute",
+    "Algerian fans waved banknotes at the players",
+    "Algeria complained to FIFA, the result stood",
+    "Since 1986 the last group games kick off at the same time"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disgrace_of_Gij%C3%B3n",
+    "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-1982-s-disgrace-of-gijon-1.3479123",
+    "https://www.dawn.com/news/1114543"
+   ]
+  },
+  {
+   "id": "match-zaire",
+   "titre": "Everybody Laughed at Him. He Knew Exactly What He Was Doing.",
+   "petit": "Brazil's free kick",
+   "grand": "He kicks it away",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.55,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      },
+      {
+       "id": "b",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Brazil have a free kick. And this man runs out and kicks it away.",
+     "ballon": {
+      "de": [
+       0.4,
+       0.6
+      ],
+      "a": [
+       0.8,
+       0.1
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "maillot": "#2f9e5b",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "For years, the whole world laughed at him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "On TV, they said he didn't know the rules."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "His name was Mwepu Ilunga. And his team were champions of Africa."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Zaire. World Cup 1974. The first Black African team ever to play there."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.24,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Then the players find out. They won't be paid."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "k",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "a",
+       "x": 0.6,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#2a6bd0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They lose nine-nil to Yugoslavia.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.6,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2c3326",
+       "short": "#2c3326",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g2",
+       "x": 0.52,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2c3326",
+       "short": "#2c3326",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.82,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And the president's guards come to see them."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "LOSE 4-0,",
+      "*DON'T COME HOME*"
+     ],
+     "texte": "The message, he said: lose four-nil to Brazil, and nobody goes home."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "maillot": "#2f9e5b",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "So now, look at that free kick again."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.56,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b2",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Brazil are winning. The clock is running. One more goal is dangerous."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.6,
+       "action": "tir",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f1d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He runs. He kicks it as far as he can.",
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": [
+       0.9,
+       0.05
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1d26",
+       "short": "#1b1d26",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Years later, he said he wanted the red card.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.56,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2f9e5b",
+       "short": "#f1c93b",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He got a yellow. Brazil won three-nil. Not four."
+    }
+   ],
+   "question": "Did you know this story? 👇",
+   "description": "Mwepu Ilunga, Zaire v Brazil, World Cup 1974. The free kick everybody got wrong.",
+   "hashtags": [
+    "#worldcup",
+    "#brazil",
+    "#congo",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "The world laughed",
+     "grand": "He had a reason"
+    },
+    "instagram": {
+     "petit": "Everyone laughed",
+     "grand": "Nobody asked why"
+    }
+   },
+   "faits": [
+    "World Cup 1974, Zaire v Brazil: Mwepu Ilunga ran out of the wall and kicked the ball away before the free kick",
+    "He was cautioned",
+    "Zaire were the first sub-Saharan African team at a World Cup and the African champions",
+    "Players learned they would not be paid; they lost 9-0 to Yugoslavia",
+    "Ilunga said presidential guards came to threaten them: lose 4-0 to Brazil and nobody goes home",
+    "He told L'Équipe he wanted a red card",
+    "Brazil won 3-0"
+   ],
+   "sources": [
+    "https://africa.espn.com/football/story/_/id/37370095/mwepu-ilunga-explains-zaire-dismal-1974-campaign",
+    "https://www.vice.com/en/article/throwback-thursday-the-bizarre-tragedy-of-zaires-world-cup-debut/",
+    "https://www.history.co.uk/article/the-dark-story-of-zaires-9-nil-defeat-in-the-1974-world-cup",
+    "https://en.wikipedia.org/wiki/Mwepu_Ilunga"
+   ]
+  }
+ ]
+}
