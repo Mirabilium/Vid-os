@@ -428,9 +428,12 @@ def poll():
         print(f"envois : {e}")
     try:                                                  # voix off longue demandée (data/voix.json)
         from usine import voixoff
-        nom = voixoff.a_lancer()
-        if nom and not dispatch_github(f"VOIX {nom}", False, raw=True):
-            print(f"voix {nom} : workflow non lancé, nouvel essai plus tard")
+        for _ in range(3):                                 # plusieurs voix peuvent attendre le même quota
+            nom = voixoff.a_lancer()
+            if not nom:
+                break
+            if not dispatch_github(f"VOIX {nom}", False, raw=True):
+                print(f"voix {nom} : workflow non lancé, nouvel essai plus tard")
     except Exception as e:
         print(f"voix : {e}")
     try:                                                  # étude de marché demandée (data/marche.json)

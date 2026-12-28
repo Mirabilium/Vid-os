@@ -36,6 +36,22 @@ def a_lancer() -> str | None:
     return None
 
 
+def _horodater(son: Path, langue: str) -> None:
+    """Instant de chaque mot (Whisper « small »), pour caler les images : pN.mots.json à côté du son."""
+    f = son.with_suffix(".mots.json")
+    if f.exists():
+        return
+    try:
+        import numpy as np
+        from faster_whisper import WhisperModel
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(son), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True)
+        x = np.frombuffer(r.stdout, np.int16).astype(np.float32) / 32768.0
+        segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(x, language=langue, word_timestamps=True, beam_size=5, vad_filter=False, condition_on_previous_text=False)
+        f.write_text(json.dumps([[w.word.strip(), round(w.start, 3), round(w.end, 3)] for g in segs for w in (g.words or [])], ensure_ascii=False), encoding="utf-8")
+    except Exception as e:                                  # le son reste utilisable sans
+        log.warning("horodatage de %s : %s", son.name, type(e).__name__)
+
+
 def enregistrer(nom: str) -> str:
     from .voixlongue import gemini
     if not NOM.fullmatch(nom):
@@ -56,12 +72,16 @@ def enregistrer(nom: str) -> str:
             son = arbre / f"{re.sub(r'[^a-z0-9_]', '', k.lower())}.ogg"
             if son.exists():
                 faits.append(k)
+                if D.get("mots"):
+                    _horodater(son, D["mots"])
                 continue
             wav = tmp / f"{son.stem}.wav"
             if not gemini(texte, MODELE, D.get("voix", "Achird"), D.get("style", ""), wav):
                 manque.append(k)
                 continue
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-c:a", "libopus", "-b:a", "128k", str(son)], check=True)
+            if D.get("mots"):
+                _horodater(son, D["mots"])
             faits.append(k)
         (arbre / "etat.json").write_text(json.dumps({"nom": nom, "modele": MODELE, "voix": D.get("voix"), "faits": faits, "manque": manque, "maj": now()}, ensure_ascii=False, indent=1), encoding="utf-8")
         _git("add", "-A", cwd=arbre)
