@@ -800,7 +800,7 @@ function grosPlan(c, expr, u, parle = 0) {            // parle : 0 à 1, ouvertu
   if (c.cheveux === "crete") { P(cx - 6, top - 22, 12, 28, "#d9b45a"); for (let i = 0; i < 3; i++) P(cx - 6 + i * 4, top - 26 - (i % 2) * 3, 4, 6, "#e8c878"); P(cx - 26, top, 18, 10, "rgba(110,80,35,0.35)"); P(cx + 8, top, 18, 10, "rgba(110,80,35,0.35)"); }
   if (c.cheveux === "bonnet") { P(cx - 29, top - 14, 58, 20, "#26304f"); P(cx - 30, top + 4, 60, 8, "#4d5f96"); for (let i = 0; i < 10; i++) P(cx - 28 + i * 6, top + 5, 2, 6, "#3b4a78"); }
   if (c.barbe) for (let y = top + 38; y < top + 58; y++) for (let x = cx - 24; x < cx + 24; x++) if ((x + y) % 2 === 0) P(x, y, 1, 1, hair || "#1b1714");
-  const blink = (u % 3.1) < 0.12;
+  const blink = ((u + 2.2) % 3.1) < 0.12;      // jamais les yeux fermés sur la 1re image d'un visage
   const ey = top + 24;
   const brow = { choc: -4, triste: 2, colere: 3, determine: 2, pleure: 1 }[expr] ?? 0;
   P(cx - 18, ey - 7 + (expr === "colere" ? 1 : 0) + Math.min(0, brow), 12, 3, hair || "#3a2a20"); P(cx + 6, ey - 7 + (expr === "colere" ? 1 : 0) + Math.min(0, brow), 12, 3, hair || "#3a2a20");
@@ -870,7 +870,7 @@ function drawPixel(p, u, d, t, idx) {
     const rim = goal && BASKET ? hoopPx(goal.x * w, G + 12, goal.taille || 1, p.ballon && p.ballon.a === "but" && u > (p.ballon.t ?? 0.35) * d + 0.6 ? Math.round(Math.sin(u * 30)) : 0) : 0;
     if (goal && !BASKET) goalPx(goal.x * w, G + 10, 56 * (goal.taille || 1), 30 * (goal.taille || 1), p._goalHit && u > p._goalHit ? Math.round(Math.sin(u * 30)) : 0);
     // frappe : à la 1re image de la vidéo le ballon part tout de suite (la moitié des gens décident avant 1 s)
-    const tb = p.ballon ? (idx === 0 ? Math.min(p.ballon.t ?? 0.35, 0.05) : p.ballon.t ?? 0.35) * d : 0, vise = p.ballon && p.ballon.a === "but" && goal && !BASKET;
+    const tb = p.ballon ? (p.coupe ? 0.03 : idx === 0 ? Math.min(p.ballon.t ?? 0.35, 0.05) : p.ballon.t ?? 0.35) * d : 0, vise = p.ballon && p.ballon.a === "but" && goal && !BASKET;
     const garde = vise && (p.personnages || []).some((q) => q.action === "tombe" || q.action === "garde");
     for (const c of [...(p.personnages || [])].sort((a, b) => (a.prof ?? 0.5) - (b.prof ?? 0.5))) {
       const plongeon = vise && c.action === "tombe" && c.vers != null && Math.abs(c.vers - c.x) > 0.02;       // le gardien part avec le tir, pas avant
@@ -987,24 +987,32 @@ function drawCompteur(t, idx) {
   }
   ctx.restore();
 }
+// Triple accroche : trois textes l'un après l'autre (situation, choc, raison de rester), chacun frappe à son arrivée.
+function etapeAccroche(t) {
+  const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return null;
+  if (a.coups) { const L = a.coups, i = Math.max(0, L.filter((x) => x[0] <= t + 1e-6).length - 1); return { fort: true, i, t: t - L[i][0], a: { petit: "", grand: L[i][1], duree: (L[i + 1] ? L[i + 1][0] : a.duree) - L[i][0], net: 1, col: ["#ffffff", "#ffcf4a", "#4dffd2"][i] } }; }
+  if (a.relance) return t >= a.relance ? { i: 2, t: t - a.relance, a: { petit: "", grand: a.rester, duree: a.duree - a.relance, col: "#4dffd2" } } : { i: 0, t, a: { ...a, duree: a.relance, net: 1 } };
+  return { i: 0, t, a };
+}
 function drawAccroche(t) {
-  const a = cfg.accroche; if (!a || t > (a.duree || 2.2)) return;
-  const k = 1 + 0.1 * Math.max(0, 1 - t / 0.3), out = clamp(((a.duree || 2.2) - t) / 0.25, 0, 1);
+  const T0 = t, E = etapeAccroche(t); if (!E) return;
+  const { a, fort } = E; t = E.t;
+  const k = 1 + (fort ? 0.3 : 0.1) * Math.max(0, 1 - t / (fort ? 0.14 : 0.3)), out = a.net ? 1 : clamp(((a.duree || 2.2) - t) / 0.25, 0, 1);
   ctx.save(); ctx.globalAlpha = out; ctx.textAlign = "center";
   if (cfg.look === "tableau") {
     spaced((a.petit || "").toUpperCase(), W / 2, H * 0.19, 30, "#cfe", null, "center", 0.22);
     ctx.translate(W / 2, H * 0.245); ctx.scale(k, k);
     ctx.font = `128px Anton`; { const w0 = ctx.measureText((a.grand || "").toUpperCase()).width, mx = W * 0.86; if (w0 > mx) ctx.font = `${Math.floor(128 * mx / w0)}px Anton`; } ctx.fillStyle = ACC; ctx.shadowColor = ACC; ctx.shadowBlur = 30; ctx.textBaseline = "middle"; ctx.fillText((a.grand || "").toUpperCase(), 0, 0);
   } else {
-    ctx.translate(W / 2, H * (cfg.look === "neon" && cfg.style_neon !== "ancien" ? 0.215 : cfg.look === "pixel" && (cfg.plans[0] || {}).gros_plan ? 0.225 : 0.36)); ctx.scale(k, k);      // visage en gros : le titre passe au-dessus des cheveux
+    ctx.translate(W / 2, H * (cfg.look === "neon" && cfg.style_neon !== "ancien" ? 0.215 : cfg.look === "pixel" && (plans.find((p) => T0 < p.e) || {}).gros_plan ? 0.225 : 0.36)); ctx.scale(k, k);      // visage en gros : le titre passe au-dessus des cheveux
     ctx.textBaseline = "middle";
     ctx.font = `50px "Archivo Black"`; ctx.fillStyle = "#fff"; ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 20;
     ctx.font = `150px Anton`;
     const lines = wrapWords(ctx, (a.grand || "").toUpperCase(), W * 0.9);
     ctx.font = `50px "Archivo Black"`; { const wp = ctx.measureText((a.petit || "").toUpperCase()).width; if (wp > W * 0.88) ctx.font = `${Math.floor(50 * W * 0.88 / wp)}px "Archivo Black"`; }
     ctx.fillText((a.petit || "").toUpperCase(), 0, -lines.length * 75 - 70);
-    ctx.font = `150px Anton`; const stade = cfg.look === "neon" && cfg.style_neon !== "ancien", col = cfg.look === "neon" && !stade ? "#ff2e4d" : "#ffcf4a"; ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 30;
-    const mw = Math.max(...lines.map((l) => ctx.measureText(l).width), 1); if (mw > W * 0.9) ctx.font = `${Math.floor(150 * W * 0.9 / mw)}px Anton`;
+    ctx.font = `150px Anton`; const stade = cfg.look === "neon" && cfg.style_neon !== "ancien", col = a.col || (cfg.look === "neon" && !stade ? "#ff2e4d" : "#ffcf4a"); ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 30;
+    const mw = Math.max(...lines.map((l) => ctx.measureText(l).width), 1); if (fort) { const mk = Math.min(1.3, W * 0.96 / Math.min(mw, W * 0.9)); if (k > mk) ctx.scale(mk / k, mk / k); } if (mw > W * 0.9) ctx.font = `${Math.floor(150 * W * 0.9 / mw)}px Anton`;
     if (cfg.look === "pixel" || stade) { ctx.shadowBlur = 0; ctx.lineJoin = "round"; ctx.lineWidth = 34; ctx.strokeStyle = "#0b0d16"; lines.forEach((l, i) => ctx.strokeText(l, 0, 10 + (i - (lines.length - 1) / 2) * 150)); }   // contour net : lisible sur le public
     lines.forEach((l, i) => ctx.fillText(l, 0, 10 + (i - (lines.length - 1) / 2) * 150));
   }
@@ -1031,8 +1039,20 @@ function drawPlan(p, t, idx) {
     default: return cfg.look === "neon" ? drawNeon(p, u, d, t) : cfg.look === "pixel" ? drawPixel(p, u, d, t, idx) : drawTerrain(p, u, d, t);
   }
 }
+// Plans larges : les joueurs se rapprochent, la caméra peut serrer. Avant, la foule prenait la moitié de l'écran (28/12/2026).
+function resserre(p) {
+  if (!(p.type === "pixel" || p.type == null) || p.gros_plan || p.duel || p.serre) return;
+  const G = (p.personnages || []).filter((q) => (q.taille || 2) >= 1.8); if (G.length < 2) return;
+  const X = G.map((q) => q.x ?? 0.5).sort((a, b) => a - b), ec = Math.min(...X.slice(1).map((x, i) => x - X[i]).filter((e) => e > 0.03).concat(1));
+  const f = clamp(0.135 / ec, 0.58, 1), m = (v) => Math.round((0.5 + (v - 0.5) * f) * 1000) / 1000;
+  p.serre = f;
+  for (const q of p.personnages) { if (q.x != null) q.x = m(q.x); if (q.vers != null) q.vers = m(q.vers); }
+  for (const o of p.objets || []) if (o.x != null) o.x = m(o.x);
+  if (p.but && p.but.x != null) p.but.x = m(p.but.x);
+  if (p.ballon) { if (p.ballon.de) p.ballon.de = [m(p.ballon.de[0]), p.ballon.de[1]]; if (Array.isArray(p.ballon.a)) p.ballon.a = [m(p.ballon.a[0]), p.ballon.a[1]]; }
+}
 window.init = async (c) => {
-  cfg = c; BASKET = c.sport === "basket";
+  cfg = c; if (c.look === "pixel" && c.sport !== "basket") { c.plans = JSON.parse(JSON.stringify(c.plans)); c.plans.forEach(resserre); } BASKET = c.sport === "basket";
   if (BASKET) { ACC = "#ff9f45"; ACR = "255,159,69"; TEAM.A = ["#ff9f45", "#5a2a08"]; PL = 47; PW = 50; MID = [25, 23.5]; }
   W = c.W; H = c.H; canvas.width = W; canvas.height = H;
   plans = (c.plans || []).slice().sort((a, b) => a.s - b.s);
@@ -1047,6 +1067,7 @@ window.init = async (c) => {
 };
 // Caméra des scènes pixel : jamais plus de ~1,5 s sur le même cadre (gros sur le héros, large, serré côté but).
 // 1re image de la vidéo = le héros en gros, déjà en action : c'est elle qui décide si on reste ou si on balaie.
+const t0plan = (p) => p.s || 0;
 function cadrePixel(p, u, d, idx) {
   if (p.gros_plan) {                                    // visage : lente avancée, puis coupe plus serrée à mi-plan s'il dure
     const serre = d > 2.2 && u > d * 0.52, v = serre ? u - d * 0.52 : u, z = (serre ? 1.32 : 1.03) + 0.045 * v / Math.max(0.6, d / 2) + 0.07 * Math.exp(-v * 12);
@@ -1054,23 +1075,25 @@ function cadrePixel(p, u, d, idx) {
   }
   if (p.gros_plan || p.ecran || !(p.type === "pixel" || p.type == null || !["texte", "cartes", "liste", "scene", "terrain"].includes(p.type))) return null;
   const c = (p.personnages || [])[0]; if (!c) return null;
-  const n = Math.max(1, Math.round(d / 1.5)), i = Math.min(n - 1, Math.floor(u / (d / n))), v = u - i * d / n, L = d / n;
+  const AN = idx > 0 && !p.coupe && t0plan(p) > 1.4 ? 0.53 : 0.62;      // après le titre, l'action remonte au milieu : la foule passe sous le tiers de l'écran
+  const n = Math.max(1, Math.round(d / (cfg.nerveux ? 0.85 : 1.5))), i = Math.min(n - 1, Math.floor(u / (d / n))), v = u - i * d / n, L = d / n;
   const k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1)), x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * W;
   const y = (Math.round(ph() * 0.58) + 12 + (c.prof ?? 0.5) * 100 - 14 * (c.taille || 2)) / ph() * H;
-  const zs = idx === 0 ? [2.5, 1.3, 1.8] : [1.12, 1.75, 1.35], z = zs[i % 3] * (1 + 0.05 * v / L) + 0.10 * Math.exp(-v * 12);
+  const zs = p.coupe ? [2.1] : idx === 0 ? [2.5, 1.5, 1.9] : [1.45, 2.05, 1.65], z = zs[i % 3] * (1 + 0.05 * v / L) + 0.10 * Math.exp(-v * 12);
   const objs = (p.objets || []).flatMap((o) => { const m = Math.max(0, (o.taille || 1) - 1) * 0.055 + (["chien", "serviette", "voiture"].includes(o.type) ? 0.07 : 0); return [(o.x ?? 0.5) - m, (o.x ?? 0.5) + m]; });
   const vedette = (p.objets || []).some((o) => (o.taille || 1) >= 1.8);      // accessoire au cœur de l'histoire : visible dès la 1re image
-  const tous = (p.personnages || []).flatMap((q) => [q.x ?? 0.5, q.vers ?? q.x ?? 0.5]).concat(objs);
-  if (tous.length > 2 && (idx > 0 || u > 1.4 || vedette)) {        // plusieurs personnages : personne n'est coupé par le cadre
-    const a = Math.min(...tous) - 0.11, b = Math.max(...tous) + 0.11, zm = clamp(1 / Math.max(0.3, b - a), 1, 1.75), zz = Math.min(z, zm);
-    return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * 0.62 / zz, H - H * 0.38 / zz) };
+  const stars = (p.personnages || []).filter((q) => (q.taille || 2) >= 1.8);
+  const tous = (stars.length ? stars : p.personnages || []).flatMap((q) => [q.x ?? 0.5, q.vers ?? q.x ?? 0.5]).concat(objs);
+  if (tous.length > 2 && !p.coupe && (idx > 0 || u > 1.4 || vedette)) {        // plusieurs personnages : personne n'est coupé par le cadre
+    const a = Math.min(...tous) - 0.1, b = Math.max(...tous) + 0.1, zm = clamp(1 / Math.max(0.3, b - a), 1, (p.personnages || []).length > stars.length ? 1.4 : 2.05), zz = Math.min(z, zm);
+    return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * AN / zz, H - H * (1 - AN) / zz), an: AN };
   }
   if (p.duel && (p.personnages || [])[1]) {               // duel : les deux camps visibles dès la 1re image
     const a = c.x ?? 0.5, b = p.personnages[1].x ?? 0.5, zz = clamp(1 / (Math.abs(b - a) + 0.24), 1, 2.3) * (1 + 0.04 * v / L) + 0.08 * Math.exp(-v * 12);
-    return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * 0.62 / zz, H - H * 0.38 / zz) };
+    return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * AN / zz, H - H * (1 - AN) / zz), an: AN };
   }
-  const cx = clamp(x, W / 2 / z, W - W / 2 / z), cy = clamp(y, H * 0.62 / z, H - H * 0.38 / z);
-  return { z, cx, cy };                                  // le héros reste sous les sous-titres (62 % de la hauteur)
+  const cx = clamp(x, W / 2 / z, W - W / 2 / z), cy = clamp(y, H * AN / z, H - H * (1 - AN) / z);
+  return { z, cx, cy, an: AN };                                  // le héros reste sous les sous-titres (62 % de la hauteur)
 }
 window.frame = (t) => {
   let idx = 0;
@@ -1083,7 +1106,10 @@ window.frame = (t) => {
   if (p.effet === "impact" && u < 0.35) { const a = (0.35 - u) * 40; ctx.translate(Math.sin(t * 90) * a, Math.cos(t * 70) * a); z += 0.05 * (0.35 - u); }
   if (cfg.look === "tableau" && p.type === "terrain") z = 1;      // la caméra du terrain gère déjà le zoom
   const cp = cfg.look === "pixel" ? cadrePixel(p, u, Math.max(0.3, p.e - p.s), idx) : null;
-  if (cp) { ctx.translate(W / 2, H * 0.62); ctx.scale(cp.z, cp.z); ctx.translate(-cp.cx, -cp.cy); }
+  if (cp && (p.coupe || p.effet === "impact" || cfg.nerveux) && u < 0.28) {      // l'image tremble au coup, puis se cale
+    const f = (p.coupe || cfg.nerveux ? 22 : 12) * (1 - u / 0.28) ** 2; ctx.translate(Math.sin(u * 95) * f, Math.cos(u * 78) * f); cp.z *= 1 + f / 500;
+  }
+  if (cp) { ctx.translate(W / 2, H * (cp.an || 0.62)); ctx.scale(cp.z, cp.z); ctx.translate(-cp.cx, -cp.cy); }
   else if (cfg.look === "neon" && cfg.style_neon !== "ancien" && idx === 0 && (p.figures || []).length && t < 2.1) {   // 1re image : le joueur en grand, puis on découvre la scène
     const f = p.figures[0], k = 1 + 0.42 * (1 - ease(clamp((t - 0.6) / 1.5, 0, 1))), q = lerp(f.x ?? 0.5, f.vers ?? f.x ?? 0.5, 0.3) * W;
     ctx.translate(W / 2, H * (0.62 + 0.05 * (k - 1) / 0.42)); ctx.scale(k, k); ctx.translate(-clamp(q, W / 2 / k, W - W / 2 / k), -H * 0.62);
@@ -1101,7 +1127,9 @@ window.frame = (t) => {
     if (cfg.look === "neon") { ctx.translate(W / 2, H / 2); ctx.scale(1 + 0.12 * k, 1 + 0.12 * k); ctx.translate(-W / 2, -H / 2); }
     ctx.drawImage(snap, 0, 0); ctx.restore();
   }
-  if (idx > 0 && p.effet === "impact" && u < 0.12) { ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.12)})`; ctx.fillRect(0, 0, W, H); }
+  if (idx > 0 && p.effet === "impact" && u < 0.12 && !p.coupe && !(plans[idx - 1] || {}).coupe) {      // pas d'éclairs blancs en rafale : dangereux pour les yeux sensibles
+    ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.12)})`; ctx.fillRect(0, 0, W, H);
+  }
   drawSigle(t);
   if (!(cfg.accroche && t < (cfg.accroche.duree || 2.2) && cfg.look !== "tableau")) drawCaptions(t, p);
   drawCompteur(t, idx);

@@ -405,3 +405,20 @@ def test_playlist_serie_sans_doublon_ni_blocage(monkeypatch):
     def panne(*a, **k): raise OSError("coupure")
     monkeypatch.setattr(publish.requests, "get", panne)
     assert publish.playlist_serie("One Match") is None
+
+
+def test_rafale_tiktok():
+    """La rafale : 3 coups de 0,55 s, tous différents, jamais la chute, et l'histoire reste entière en durée."""
+    from usine import foot
+    P = [{"type": "pixel", "s": i * 3.0, "e": i * 3.0 + 3.0, "texte": f"p{i}", "personnages": [{"x": 0.5}]} for i in range(8)]
+    P[3].update(personnages=[{"x": 0.4, "action": "tir"}], ballon={"a": "but"})
+    P[4]["gros_plan"] = {"expression": "choc"}
+    P[7]["gros_plan"] = {"expression": "choc"}
+    R = foot._rafale(P)
+    c = [p for p in R if p.get("coupe")]
+    assert len(c) == 3 and [p["texte"] for p in c[:2]] == ["p3", "p4"] and "p7" not in [p["texte"] for p in c]
+    assert R[3]["texte"] == "p0" and R[3]["s"] == 1.65 and R[-1] is P[-1] and all(a["e"] == b["s"] for a, b in zip(R, R[1:]))
+    P[0]["e"] = P[1]["s"] = 2.0                             # 1er plan trop court : il devient le premier coup
+    R = foot._rafale(P)
+    assert R[0]["texte"] == "p0" and R[0]["coupe"] and R[3]["texte"] == "p1" and all(a["e"] == b["s"] for a, b in zip(R, R[1:]))
+    assert foot._rafale(P[:4]) == P[:4]

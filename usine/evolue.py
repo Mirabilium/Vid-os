@@ -26,7 +26,7 @@ FICHIER = DATA / "evolution.json"
 MIN_PAR_OPTION = 5            # avant : on alterne, sans rien conclure
 PLANCHER = 0.10               # part minimale d'une option qui perd
 LIBELLES = {"bandeau": "bandeau abonnement", "avec": "avec", "sans": "sans", "ouverture": "première image", "tempo": "vitesse de la voix", "musique": "musique", "serie": "séries", "triple": "triple accroche", "compteur": "compteur",
-            "visage": "visage", "scène": "scène", "maison": "la nôtre", "moment": "musique du moment"}
+            "visage": "visage", "rafale": "rafale de 3 images", "scène": "scène", "maison": "la nôtre", "moment": "musique du moment"}
 
 
 def _reglages() -> dict:

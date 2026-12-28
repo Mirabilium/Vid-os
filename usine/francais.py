@@ -50,7 +50,7 @@ def _appliquer(script: dict, f: dict) -> dict:
                 if x.get(k) in (f.get("mots") or {}):
                     x[k] = f["mots"][x[k]]
     s["narration"] = " ".join(p["texte"] for p in s["plans"])
-    s["accroche"] = {**(s.get("accroche") or {}), "petit": f["petit"], "grand": f["grand"]}
+    s["accroche"] = {**(s.get("accroche") or {}), "petit": f["petit"], "grand": f["grand"], "rester": f.get("rester") or ""}
     s["variantes"] = {}
     s["titre"], s["question"], s["langue"] = f["titre"], f["question"], "fr"
     s["sigle"] = SIGLES.get(s.get("sigle") or "", s.get("sigle") or "")
@@ -87,7 +87,7 @@ PLANS (rends exactement {len(T)} phrases, dans le même ordre) : {json.dumps(T, 
 TEXTES PLEIN ÉCRAN, par plan (null = rien ; garde les étoiles *mot*) : {json.dumps(L, ensure_ascii=False)}
 PETITS TEXTES À L'IMAGE : {json.dumps(E, ensure_ascii=False)}
 ACCROCHE ACTUELLE : {json.dumps(script.get('accroche'), ensure_ascii=False)} ; QUESTION : {script.get('question') or ''}
-JSON : {{"textes":["…"],"lignes":[null],"mots":{{"texte anglais":"texte français"}},"petit":"4 mots au plus","grand":"4 mots au plus, compréhensible seul, ne donne pas la fin","titre":"60 signes au plus","question":"une question courte"}}""",
+JSON : {{"textes":["…"],"lignes":[null],"mots":{{"texte anglais":"texte français"}},"petit":"4 mots au plus","grand":"4 mots au plus, compréhensible seul, ne donne pas la fin","rester":"4 mots au plus : la raison de regarder jusqu'au bout, sans raconter la fin","titre":"60 signes au plus","question":"une question courte"}}""",
                 run=run, temperature=0.4, use_cache=False, leger=True)
     t = [str(x).strip() for x in d.get("textes") or []]
     if len(t) != len(T) or not all(t):
@@ -100,7 +100,7 @@ JSON : {{"textes":["…"],"lignes":[null],"mots":{{"texte anglais":"texte franç
         raise ValueError("chiffres nouveaux dans l'adaptation")
     lignes = {str(i): [str(z) for z in x] for i, x in enumerate(d.get("lignes") or []) if isinstance(x, list) and x}
     f = {"textes": t, "lignes": lignes, "mots": {str(k): str(v) for k, v in (d.get("mots") or {}).items()}, "petit": str(d.get("petit") or "")[:26],
-         "grand": str(d.get("grand") or "")[:24], "titre": str(d.get("titre") or "")[:90], "question": str(d.get("question") or "")[:80]}
+         "grand": str(d.get("grand") or "")[:24], "rester": str(d.get("rester") or "")[:32], "titre": str(d.get("titre") or "")[:90], "question": str(d.get("question") or "")[:80]}
     if not (f["grand"] and f["titre"]):
         raise ValueError("accroche ou titre manquant")
     s = _appliquer(script, f)
