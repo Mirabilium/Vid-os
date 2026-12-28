@@ -394,6 +394,30 @@ def mots_uses(titres: list[str]) -> set[str]:
     return {m for m, n in c.items() if n >= 2}
 
 
+def note_idee(c: dict) -> float:
+    def n(k, d=0.0):
+        try:
+            return float(c.get(k, d))
+        except (TypeError, ValueError):
+            return d
+    base_ = n("potentiel_viral") * 0.6 + n("clarte") * 0.4
+    return (base_ + min(n("connu"), n("inattendu"))) / 2 if "connu" in c and "inattendu" in c else base_
+
+
+def prolonger(keyword: str) -> str:
+    """Une vidéo à 2 fois la normale ou plus vaut mieux qu'une idée au hasard : 2 fois sur 3, trois des six concepts en reprennent le ressort."""
+    if sport(keyword) == "basket" or random.random() > float(FC.get("part_etincelle", 0.66)):
+        return ""
+    from . import stats
+    E = [e for e in stats.etincelles() if base(e["theme"]) == base(keyword)]
+    if not E:
+        return ""
+    e = random.choice(E[:3])
+    return (f"NOTRE PUBLIC A DÉJÀ DIT OUI À : « {e['titre']} » ({e['vues']} vues sur {e['plat']}, {e['fois']} fois notre normale ; 1re phrase : « {e['premiere_phrase']} »). "
+            "Trouve en une phrase POURQUOI ça a marché, puis fais 3 des 6 concepts sur ce MÊME ressort, chacun avec son propre twist : une autre question, un autre "
+            "personnage ou lieu, ou la même chose en plus grand. Jamais la même histoire, le même joueur ni le même titre.")
+
+
 def plan_concepts(keyword: str, run, sujet: str | None = None) -> list[dict]:
     look, sp = LOOKS[keyword], sport(keyword)
     impose = (f"\nSUJET IMPOSÉ PAR LE PATRON (obligatoire) : « {sujet} ». Les 6 concepts sont 6 angles de CE sujet "
@@ -407,6 +431,7 @@ et reconnaissable. Format du jour : {keyword}.
 {SANS_MAGIE if look != "tableau" else ""}
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
+{prolonger(keyword) if not sujet else ""}
 {signaux(sp) if not sujet else ""}
 {niche.pour_redacteur() if not sujet and sp != "basket" else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
@@ -418,9 +443,11 @@ TITRE = une phrase que quelqu'un dirait à un ami (« The Goalkeeper Who Scored 
 Propose 6 concepts originaux (jamais la copie d'une vidéo existante) qui peuvent exploser sur TikTok : une idée qu'on
 comprend en 2 secondes, une émotion (rire, frisson, déclic, « c'est moi ça »), une raison de l'envoyer à un ami, un débat possible
 en commentaire. Quand le format le permet, pars d'un joueur, club ou match que le grand public connaît et cherche.
+DEUX QUESTIONS avant de garder un concept : tout le monde CONNAÎT déjà la chose (joueur, match, règle, objet, situation vécue) ? Et y montre-t-on un
+côté INATTENDU qui fait dire « attends, quoi ? » ? Un non à l'une des deux = change l'idée. Note les deux honnêtement (connu, inattendu).
 {"Pour chaque concept, donne les articles Wikipédia (anglais) qui contiennent les faits (saison du club, match, joueur)." if base(keyword) in SOURCES_REQUISES else ""}
 JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","premiere_phrase":"1re phrase de la voix",
-"recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10}}]}}"""
+"recherche_wikipedia":["…"],"potentiel_viral":0-10,"clarte":0-10,"connu":0-10,"inattendu":0-10}}]}}"""
     data = ask(prompt, run=run, temperature=0.95)
     used = used_topics()
     cs = [c for c in data.get("concepts", []) if isinstance(c, dict) and c.get("titre")
@@ -429,7 +456,8 @@ JSON : {{"concepts":[{{"titre":"…","histoire":"le principe en 2 phrases","prem
         rf, uses = {fingerprint(t) for t in rates}, mots_uses(rates)
         neufs = [c for c in cs if fingerprint(c["titre"]) not in rf and not uses & {x.lower() for x in re.findall(r"[^\W\d_]{5,}", c["titre"])}]
         cs = neufs or [c for c in cs if fingerprint(c["titre"]) not in rf]
-    cs.sort(key=lambda c: -(c.get("potentiel_viral", 0) * 0.6 + c.get("clarte", 0) * 0.4))
+    # la plus faible des deux réponses compte autant que tout le reste : connu mais banal, ou surprenant mais inconnu, ne marche pas
+    cs.sort(key=lambda c: -(note_idee(c)))
     log.info("Concepts %s (%s) : %s", keyword, look, [c["titre"] for c in cs])
     return cs
 

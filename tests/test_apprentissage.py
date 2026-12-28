@@ -374,3 +374,16 @@ def test_apprendre_des_vrais_gagnants(monkeypatch):
     assert {x["plat"] for x in rows} == {"youtube"} and len(rows) == 12
     F = stats.faits(rows)
     assert F["duree_s"] == [26, 32] and any("« A vs B » = 30" in x for x in F["lignes"])
+
+
+def test_etincelles_et_note_idee():
+    import datetime as dt
+    from usine import foot, stats
+    j = dt.date.today().isoformat()
+    base = {"format": "short", "date": j, "theme": "DELIRE", "premiere_phrase": ""}
+    rows = [dict(base, plat="youtube", titre=f"v{i}", vues=300) for i in range(20)] + [dict(base, plat="youtube", titre="hit", vues=1000)]
+    rows += [dict(base, plat="tiktok", titre=f"t{i}", vues=1) for i in range(12)] + [dict(base, plat="tiktok", titre="faux", vues=80)]
+    assert [e["titre"] for e in stats.etincelles(rows)] == ["hit"]          # TikTok presque à zéro : ignoré
+    assert "1 sur 11" in stats.frequence_reussites(rows)
+    bon = {"potentiel_viral": 7, "clarte": 7, "connu": 9, "inattendu": 8}
+    assert foot.note_idee(bon) > foot.note_idee(dict(bon, connu=2)) and foot.note_idee({"potentiel_viral": "x"}) == 0

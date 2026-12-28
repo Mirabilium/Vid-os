@@ -379,6 +379,36 @@ def faits(rows: list[dict] | None = None) -> dict:
     return out
 
 
+def etincelles(rows: list[dict] | None = None, fois: float = 2.0, jours: int = 21) -> list[dict]:
+    """Shorts qui ont fait au moins 2 fois la médiane de leur plateforme : le public dit ce qu'il veut, on le prolonge au lieu de repartir
+    d'un sujet au hasard (relevé sur 45 chaînes sorties du plafond des 1 000 vues, Tested for Creators, 12/2026)."""
+    from datetime import timedelta
+    rows = [x for x in (_samples() if rows is None else rows) if x["format"] == "short"]
+    lim = (datetime.now(timezone.utc).date() - timedelta(days=jours)).isoformat()
+    out: dict[str, dict] = {}
+    for pl in ("youtube", "instagram", "tiktok"):
+        P = [x for x in rows if x["plat"] == pl]
+        med = st.median(x["vues"] for x in P) if len(P) >= 12 else 0
+        if med < 20:                                         # compte presque sans vues : tout paraît énorme, on n'en tire rien
+            continue
+        for x in P:
+            r = x["vues"] / med
+            if r >= fois and x["date"] >= lim and r > out.get(_cle_titre(x["titre"]), {}).get("fois", 0):
+                out[_cle_titre(x["titre"])] = {"titre": x["titre"], "theme": x["theme"], "plat": pl, "vues": x["vues"], "fois": round(r, 1),
+                                               "premiere_phrase": x.get("premiere_phrase") or ""}
+    return sorted(out.values(), key=lambda x: -x["fois"])
+
+
+def frequence_reussites(rows: list[dict] | None = None, seuil: int = 800) -> str:
+    """La moyenne reste basse longtemps ; ce qui compte est la part de Shorts réussis, et si elle monte."""
+    P = sorted((x for x in (_samples() if rows is None else rows) if x["plat"] == "youtube" and x["format"] == "short"), key=lambda x: x["date"])
+    if len(P) < 20:
+        return ""
+    m = len(P) // 2
+    a, b = (sum(x["vues"] >= seuil for x in q) for q in (P[:m], P[m:]))
+    return f"Shorts YouTube à {seuil} vues ou plus : {b} sur {len(P) - m} récemment, {a} sur {m} avant"
+
+
 # ------------------------------------------------------------------ étude des gagnantes (chaque jour)
 def study_winners(force: bool = False) -> str | None:
     """Comme un monteur qui revoit ses vidéos du matin : on prend les vidéos des 7 derniers jours qui ont assez de
@@ -481,6 +511,11 @@ def report() -> str:
     w = winner()
     lines.append(f"🏆 Thème gagnant : {w} → 1 vidéo bonus par jour sur ce thème." if w
                  else "Pas encore de thème clairement gagnant (il faut ≥ 3 vidéos nettement au-dessus de ta moyenne).")
+    E = etincelles()
+    if E:
+        lines.append("✨ À prolonger (2 fois la normale ou plus) : " + " | ".join(f"{e['titre']} ({e['vues']} vues {e['plat']}, x{e['fois']})" for e in E[:4]))
+    if f := frequence_reussites():
+        lines.append(f"🎯 {f}")
     if L.get("accroches_top"):
         lines.append("Accroches qui marchent : " + " | ".join(L["accroches_top"][:3]))
     if "correlation_qualite_perf" in L:
