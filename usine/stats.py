@@ -22,6 +22,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 
 import requests
+from zoneinfo import ZoneInfo
 
 from .core import CFG, DATA, RUNS, THEMES, all_runs, log, now, read_json, secret, write_json
 
@@ -128,6 +129,28 @@ def refresh():
                 n += 1
         if changed:
             write_json(p, run)
+    postes = read_json(DATA / "postes.json", {})             # Shorts 3D déposés tout faits (POSTER) : eux aussi doivent nous apprendre quelque chose
+    for k, v in postes.items():
+        pid, plat = str(v.get("post_id") or ""), k.rsplit(":", 1)[-1]
+        if not v.get("ok") or not pid or not v.get("heure") or (pid.startswith("buffer:") and v.get("stats")):
+            continue
+        age = _age_releve({"heure": v["heure"]}, {})
+        if not (72 if pid.startswith("buffer:") else 6) <= age <= 14 * 24:
+            continue
+        try:
+            if pid.startswith("buffer:"):
+                from . import buffer_api
+                s = buffer_api.stats(pid)
+            else:
+                s = zernio_stats(pid) or (youtube_stats(v["url"]) if "youtu" in str(v.get("url")) else None)
+        except Exception as e:
+            log.warning("stats %s: %s", k, e)
+            s = None
+        if s:
+            v.update(stats=s, stats_t=now())
+            n += 1
+    if postes:
+        write_json(DATA / "postes.json", postes)
     learn()
     return n
 
@@ -144,6 +167,18 @@ def _age_h(r: dict) -> float:
         return (datetime.now(timezone.utc) - t).total_seconds() / 3600
     except Exception:
         return 0.0
+
+
+def _age_releve(r: dict, v: dict) -> float:
+    """Heures entre la MISE EN LIGNE et le relevé des vues. Jusqu'au 28/12/2026 on comptait depuis la fabrication : une vidéo relevée
+    12 h après sa sortie était comparée à des vidéos de 3 jours, et passait pour un échec."""
+    def lire(x):
+        t = datetime.fromisoformat(x)
+        return t if t.tzinfo else t.replace(tzinfo=ZoneInfo("Europe/Paris"))
+    try:
+        return (lire(v.get("stats_t") or now()) - lire(r.get("heure") or r["created"])).total_seconds() / 3600
+    except (KeyError, TypeError, ValueError):
+        return _age_h(r)
 
 
 def _heure(r: dict) -> int | None:
@@ -173,6 +208,8 @@ def _samples() -> list[dict]:
         for plat, v in r.get("videos", {}).items():
             if not v.get("post_url") or not v.get("stats"):
                 continue
+            if _age_releve(r, v) < MIN_AGE_H:
+                continue
             s = v["stats"]
             vu = _views(v)
             inter = (s.get("partages", 0) * 3 + s.get("enregistrements", 0) * 3 + s.get("commentaires", 0) * 2
@@ -189,7 +226,7 @@ def _samples() -> list[dict]:
                          "type_accroche": v.get("type_accroche", ""), "rythme": v.get("rythme"),
                          "sujet": v.get("sujet") or (r.get("concept") or {}).get("titre", ""),
                          "date": r.get("created", "")[:10], "stats": v.get("stats"),
-                         "duree": int(v.get("duration", 0) // 15 * 15), "accroche": v.get("accroche", ""),
+                         "duree": int(v.get("duration", 0) // 15 * 15), "duree_exacte": v.get("duration") or 0, "accroche": v.get("accroche", ""),
                          "titre": (v.get("meta") or {}).get("titre", ""), "qa": (v.get("qa") or {}).get("score")})
     # vidéos postées à la main (hors système) : vues relevées sur la page publique, voir data/externes.json
     for x in read_json(DATA / "externes.json", []):
@@ -197,15 +234,24 @@ def _samples() -> list[dict]:
                      "direction": (THEMES.get(x["theme"]) or {}).get("direction", "documentaire"),
                      "vues": x["vues"], "engagement": 0.0, "look": x.get("look", ""), "type_accroche": x.get("type_accroche", ""),
                      "rythme": None, "sujet": x["titre"], "date": x["date"], "stats": {"vues": x["vues"]},
-                     "duree": int(x["duree"] // 15 * 15), "accroche": x.get("accroche", ""), "titre": x["titre"], "qa": None})
+                     "duree": int(x["duree"] // 15 * 15), "duree_exacte": x["duree"], "accroche": x.get("accroche", ""), "titre": x["titre"], "qa": None})
+    for k, v in read_json(DATA / "postes.json", {}).items():
+        if not v.get("stats") or not v.get("heure") or _age_releve({"heure": v["heure"]}, v) < MIN_AGE_H:
+            continue
+        x, vu = v["stats"], _views(v)
+        rows.append({"plat": k.rsplit(":", 1)[-1], "format": "short", "theme": v.get("theme", "3D"), "direction": "documentaire", "vues": vu,
+                     "engagement": (x.get("partages", 0) * 3 + x.get("enregistrements", 0) * 3 + x.get("commentaires", 0) * 2 + x.get("likes", 0)) / max(vu, 1),
+                     "look": "3d", "type_accroche": "", "rythme": None, "sujet": v.get("titre", ""), "date": v["heure"][:10], "stats": x,
+                     "duree": int((v.get("duree") or 0) // 15 * 15), "duree_exacte": v.get("duree") or 0, "accroche": "", "titre": v.get("titre", ""), "qa": None})
     # relevé YouTube Studio (data/studio.json, écrit par Claude) : la part qui reste et la part regardée complètent les vues
     rel = {_cle_titre(x["titre"]): x for x in read_json(DATA / "studio.json", {}).get("videos", [])}
     for x in rows:
         if x["plat"] == "youtube" and x["format"] == "short" and (s := rel.get(_cle_titre(x["titre"]))):
             x.update(vues=max(x["vues"], s["vues"]), pct=s.get("pct"), reste=s.get("reste"))
-    # une plateforme qui ne montre pas encore nos vidéos (compte neuf à 0 vue) n'apprend rien : on l'ignore
+    # une plateforme qui ne montre pas encore nos vidéos n'apprend rien : on l'ignore. On juge la MÉDIANE (28/12/2026) : avec le
+    # maximum, TikTok (médiane 0 vue) passait, et une vidéo à 84 vues y valait « +3,9 », loin devant une vidéo à 1 163 vues sur YouTube.
     for pl in {x["plat"] for x in rows}:
-        if max(x["vues"] for x in rows if x["plat"] == pl) < 20:
+        if st.median(x["vues"] for x in rows if x["plat"] == pl) < 20:
             rows = [x for x in rows if x["plat"] != pl]
     # note relative au compte : log des vues vs médiane de la plateforme, + engagement relatif
     by = defaultdict(list)
@@ -215,7 +261,8 @@ def _samples() -> list[dict]:
         med = st.median(math.log1p(x["vues"]) for x in grp)
         emed = st.median(x["engagement"] for x in grp) or 1e-6
         for x in grp:
-            x["note"] = (math.log1p(x["vues"]) - med) + 0.4 * math.tanh(math.log((x["engagement"] + 1e-6) / emed))
+            poids = x["vues"] / (x["vues"] + 150)              # 2 j'aime sur 4 vues ne prouvent rien
+            x["note"] = max(-2.5, min(2.5, math.log1p(x["vues"]) - med)) + 0.4 * poids * math.tanh(math.log((x["engagement"] + 1e-6) / emed))
             if x.get("reste"):                               # 40 % restent = notre moyenne ; +0,5 à 60 %, -0,5 à 20 %
                 x["note"] += max(-0.6, min(0.8, (x["reste"] - 40) / 40))
             if x.get("pct"):                                 # regardée jusqu'au bout ou revue
@@ -296,6 +343,42 @@ def best_theme(candidates: list[str]) -> str:          # compatibilité
     return choose_theme(candidates)
 
 
+# ------------------------------------------------------------------ faits mesurés : comptés par le code, jamais devinés par l'IA
+def _type_titre(t: str) -> str:
+    import re
+    t = (t or "").lower()
+    if re.search(r"\bvs\.?\b", t):
+        return "« A vs B »"
+    if re.search(r"\bwho\b", t) and not t.startswith("who"):
+        return "« The Keeper Who… » (un rôle + l'acte impossible)"
+    return "autre titre"
+
+
+def _tranche(d: float) -> str:
+    return "moins de 18 s" if d < 17.5 else "18 à 25 s" if d < 25.5 else "26 à 32 s" if d < 32.5 else "plus de 32 s"
+
+
+def faits(rows: list[dict] | None = None) -> dict:
+    """Médianes de vues par titre, durée et thème, plateforme par plateforme. 4 vidéos minimum par ligne : en dessous, rien n'est dit."""
+    rows = [x for x in (_samples() if rows is None else rows) if x["format"] == "short"]
+    out = {"n": len(rows), "lignes": [], "duree_s": None}
+    G = {"titre": lambda x: _type_titre(x["titre"]), "durée": lambda x: _tranche(x.get("duree_exacte") or x["duree"]), "thème": lambda x: x["theme"]}
+    for pl in ("youtube", "instagram", "tiktok"):
+        P = [x for x in rows if x["plat"] == pl]
+        if len(P) < 12:
+            continue
+        for nom, f in G.items():
+            d = defaultdict(list)
+            for x in P:
+                d[f(x)].append(x["vues"])
+            m = sorted(((round(st.median(v)), len(v), k) for k, v in d.items() if len(v) >= 4), reverse=True)
+            if len(m) >= 2:
+                out["lignes"].append(f"{pl}, {nom} : " + " ; ".join(f"{k} = {a} vues ({n} vidéos)" for a, n, k in m))
+                if pl == "youtube" and nom == "durée" and m[0][0] >= 1.3 * m[-1][0]:
+                    out["duree_s"] = {"moins de 18 s": [12, 17], "18 à 25 s": [18, 25], "26 à 32 s": [26, 32], "plus de 32 s": [33, 42]}[m[0][2]]
+    return out
+
+
 # ------------------------------------------------------------------ étude des gagnantes (chaque jour)
 def study_winners(force: bool = False) -> str | None:
     """Comme un monteur qui revoit ses vidéos du matin : on prend les vidéos des 7 derniers jours qui ont assez de
@@ -313,6 +396,7 @@ def study_winners(force: bool = False) -> str | None:
     sig = f"{len(rows)}-{max(x['date'] for x in rows)}"
     if old.get("signature") == sig and not force:
         return None
+    F = faits()
     rows.sort(key=lambda x: -x["note"])
     q = max(2, len(rows) // 4)
     top, bottom = rows[:q], rows[-q:]
@@ -323,6 +407,8 @@ def study_winners(force: bool = False) -> str | None:
 Voici les vidéos des 7 derniers jours, notées par rapport à la moyenne du compte (note > 0 = mieux que d'habitude).
 GAGNANTES : {json.dumps(fmt(top), ensure_ascii=False)}
 PERDANTES : {json.dumps(fmt(bottom), ensure_ascii=False)}
+FAITS COMPTÉS SUR TOUTES NOS VIDÉOS (médiane des vues ; ils font foi, ta réponse ne doit JAMAIS les contredire) :
+{chr(10).join("- " + x for x in F["lignes"]) or "- pas encore assez de vidéos"}
 Trouve ce que les gagnantes ont EN COMMUN et que les perdantes n'ont pas. Ne conclus que ce que les données
 montrent ; si c'est flou, dis-le. Pas de règle sur 1 seule vidéo.
 JSON : {{"ce_qui_marche":["liste concrète de 4 à 8 points observés chez les gagnantes (sujet, angle, accroche, durée, rythme, plateforme…), chacun avec la preuve (titres, vues)"],
@@ -334,7 +420,9 @@ JSON : {{"ce_qui_marche":["liste concrète de 4 à 8 points observés chez les g
     except Exception as e:
         log.warning("Étude des gagnantes impossible : %s", e)
         return None
-    rec.update(signature=sig, date=now(), nb=len(rows),
+    if F["duree_s"]:
+        rec["duree_s"] = F["duree_s"]
+    rec.update(signature=sig, date=now(), nb=len(rows), faits=F["lignes"],
                gagnantes=[x["titre"] or x["accroche"] for x in top][:6])
     write_json(RECETTE, rec)
     ideas = read_json(DATA / "idees.json", [])

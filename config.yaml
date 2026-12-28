@@ -119,7 +119,7 @@ posts_images:
 foot:
   fps: 30
   duree: [11, 42]               # secondes acceptées par la QA
-  duree_visee: 22               # durée visée : plus court = plus souvent vu en entier (réglage automatique du nombre de mots)
+  duree_visee: 28               # durée visée. 28/12/2026 : 26 à 32 s = 661 vues de médiane sur YouTube contre 463 de 18 à 25 s ; même sens sur Instagram (183 contre 154). Avant : 22
   debit: {tableau: "+6%", neon: "-4%", pixel: "+4%"}
   voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.

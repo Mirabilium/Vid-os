@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 from . import notify
-from .core import CFG, DATA, ROOT, log, read_json, write_json
+from .core import CFG, DATA, ROOT, log, now, read_json, write_json
 from .publish import publish
 
 DOSSIER = ROOT / "a_publier"
@@ -33,6 +33,15 @@ def render(d: Path) -> Path | None:
                     str(out.with_name("couverture.jpg"))], check=False)
     notify.send_video(str(out), f"🎙 {d.name} rendue avec la voix ({v['moteur_voix']}, {v['duration']:.0f} s)")
     return out
+
+
+def _duree(video: Path) -> float:
+    import subprocess
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True, check=False)
+    try:
+        return round(float(r.stdout.strip()), 1)
+    except ValueError:
+        return 0.0
 
 
 def run(seulement: str | None = None) -> str:
@@ -61,7 +70,7 @@ def run(seulement: str | None = None) -> str:
             if cover.exists():
                 m["miniature" if plat == "youtube" else "couverture"] = str(cover)
             res = publish(plat, video, m, key=f"poster-{d.name}-{plat}")
-            etat[k] = res
+            etat[k] = {**res, "titre": m["titre"], "theme": meta.get("theme", "3D"), "duree": _duree(video), "heure": now()}   # pour les statistiques
             write_json(ETAT, etat)
             if res.get("ok"):
                 lignes.append(f"✅ {d.name} {plat} : {res.get('url') or res.get('statut', 'envoyée')}")

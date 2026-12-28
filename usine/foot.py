@@ -256,8 +256,8 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 - Fin : une chute qui frappe ou fait rire, puis une dernière phrase courte qui fait commenter (deux camps honnêtes, réponse en
   2 mots) ET qui s'enchaîne naturellement avec la 1re phrase quand la vidéo repart en boucle. Rien après. Jamais « like and subscribe ».
 - Une raison de l'envoyer à UN ami précis (le coéquipier qui ne passe jamais, celui qui défend ce joueur, le coach).
-- RÉTENTION (5 à 10 % seulement vont au bout aujourd'hui, c'est LE problème à régler) : 14 à 22 secondes au total (28 au plus pour
-  TACTIQUE, MOMENT et DEBAT). UNE seule situation, un seul retournement, zéro contexte avant l'action : on entre au moment où ça bascule
+- RÉTENTION (5 à 10 % seulement vont au bout aujourd'hui, c'est LE problème à régler) : 24 à 32 secondes au total (mesuré le 28/12/2026 : 26 à 32 s
+  fait plus de vues que 18 à 25 s sur YouTube et Instagram, mais seulement si chaque phrase avance). UNE seule situation, un seul retournement, zéro contexte avant l'action : on entre au moment où ça bascule
   (le tir part, le carton sort), l'explication vient après. Interdit : raconter une carrière, une liste d'étapes, une morale en deux phrases.
 - Mots 1 à 3 = un sujet concret + un verbe d'action ou un « you ». La question posée doit rester SANS réponse jusqu'aux 4 dernières secondes.
 - La dernière phrase s'arrête net et sa suite logique est la 1re phrase : relue en boucle, la vidéo doit sembler sans fin.
@@ -265,7 +265,7 @@ GUIDE = """ÉCRITURE (c'est la voix + les sous-titres qui portent la vidéo) :
 
 # Mots max par look pour rester sous foot.duree (62 s) : mesuré sur les vidéos réelles, pauses comprises
 # (neon ≈ 1,65 mot/s, pixel ≈ 2,2, tableau ≈ 2,15 à 2,4). Au-delà : -6 en montage, donc jamais publiée.
-MOTS_MAX = {"neon": 36, "pixel": 48, "tableau": 62}   # visé ≈ 22 s (28 s en tableau) : c'est la part de la vidéo vue qui fait la diffusion
+MOTS_MAX = {"neon": 60, "pixel": 64, "tableau": 64}   # visé ≈ 28 s (28/12/2026), avant 22 s
 
 
 def limite_mots(look: str) -> int:

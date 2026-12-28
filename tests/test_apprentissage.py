@@ -356,3 +356,21 @@ def test_voix_off(tmp_path, monkeypatch):
     assert "2/2" in voixoff.enregistrer("essai")
     assert set(g("ls-tree", "--name-only", "voix-essai", c=tmp_path / "o.git").split()) == {"p0.ogg", "p1.ogg", "etat.json"} and (d / "code.py").exists()
     assert "invalide" in voixoff.enregistrer("../x")
+
+
+def test_apprendre_des_vrais_gagnants(monkeypatch):
+    """28/12/2026 : TikTok (médiane 0 vue) dictait la recette ; et une vidéo relevée 12 h après sa sortie passait pour un échec."""
+    from usine import stats
+    t0 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=5)
+    iso = lambda h: (t0 + dt.timedelta(hours=h)).isoformat()  # noqa: E731
+
+    def vid(plat, vues, d, titre, releve=60):
+        return {"created": iso(0), "heure": iso(9), "keyword": "FICTION", "script": {}, "videos": {plat: {"post_url": "u", "stats": {"vues": vues}, "stats_t": iso(releve), "duration": d, "meta": {"titre": titre}}}}
+    runs = [vid("youtube", 700 + i, 28, "The Keeper Who Sat Down") for i in range(6)] + [vid("youtube", 300 + i, 20, "A vs B") for i in range(6)]
+    runs += [vid("tiktok", v, 15, "x") for v in (0, 0, 0, 0, 84)] + [vid("youtube", 5, 15, "trop tôt", releve=20)]
+    monkeypatch.setattr(stats, "all_runs", lambda: runs)
+    monkeypatch.setattr(stats, "read_json", lambda p, d=None: d)
+    rows = stats._samples()
+    assert {x["plat"] for x in rows} == {"youtube"} and len(rows) == 12
+    F = stats.faits(rows)
+    assert F["duree_s"] == [26, 32] and any("« A vs B » = 30" in x for x in F["lignes"])

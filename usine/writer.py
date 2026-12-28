@@ -133,7 +133,8 @@ def recipe_guide() -> str:
     r = recipe()
     if not r:
         return ""
-    parts = [f"- {x}" for x in (r.get("ce_qui_marche") or [])[:8]] + [
+    mesures = [f"- MESURÉ (prime sur tout le reste) : {x}" for x in (r.get("faits") or [])[:6]]
+    parts = mesures + [f"- {x}" for x in (r.get("ce_qui_marche") or [])[:8]] + [
              f"- Accroche : {r.get('accroche')}" if r.get("accroche") else "",
              f"- Rythme : {r.get('rythme')}" if r.get("rythme") else "",
              f"- À éviter : {', '.join(r.get('a_eviter') or [])}" if r.get("a_eviter") else ""]

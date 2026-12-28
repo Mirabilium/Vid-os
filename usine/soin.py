@@ -17,7 +17,7 @@ from pathlib import Path
 from .core import CFG, DATA, all_runs, log, read_json, write_json
 
 REG, SOIN = DATA / "reglages.json", DATA / "soin.json"
-BORNES = {"neon": (34, 58), "pixel": (38, 58), "tableau": (46, 72)}   # vidéos de 14 à 28 s
+BORNES = {"neon": (46, 74), "pixel": (48, 74), "tableau": (52, 80)}   # vidéos de 20 à 34 s
 GRAVES = ("texte_illisible", "texte_coupe", "action_cachee", "ecran_vide", "image_cassee")
 
 
