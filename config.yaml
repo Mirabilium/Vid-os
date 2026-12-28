@@ -220,6 +220,7 @@ publication:
   auto_par_jour: 5             # voir foot.creneaux (les crons de usine.yml ne lancent plus rien)
   hashtags_fixes: ["#football", "#soccer"]   # + les hashtags propres à chaque vidéo
   fuseau: Europe/Paris
+  zernio_v2: true              # nouvelle version de Zernio (28/12/2026) pour envoyer et publier ; refus avant création = l'ancienne prend le relais. false = tout en ancienne version
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par Buffer gratuit (secret BUFFER_API_KEY).
   # Autres valeurs : zernio (3e compte = 6 $/mois), meta (API Meta directe, jetons IG_* requis).
   # Un Reel sur deux reçoit une musique qui monte sur Instagram (catalogue officiel de Meta). Marche dès que le canal Buffer est relié par une page Facebook ;

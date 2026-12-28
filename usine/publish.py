@@ -11,6 +11,7 @@ Règles :
 from __future__ import annotations
 
 import datetime as dt
+import json
 import re
 import time
 import uuid
@@ -22,7 +23,8 @@ import requests
 from . import buffer_api
 from .core import CFG, log, secret
 
-ZERNIO = "https://zernio.com/api/v1"
+ZERNIO = "https://zernio.com/api/v1"          # ancienne version : corrigée jusqu'au 07/03/2027, reste en marche ensuite. Sert de secours.
+ZERNIO2 = "https://api.zernio.com/v2"        # 28/12/2026 : même clé, mêmes identifiants de comptes et de posts
 IG = "https://graph.instagram.com/v23.0"
 P = CFG.get("publication", {})
 YT = P.get("youtube", {})
@@ -59,6 +61,10 @@ def zernio_accounts() -> dict:
     return _ACCOUNTS
 
 
+def _v2() -> bool:
+    return bool(P.get("zernio_v2", True))
+
+
 def account_id(platform: str) -> str:
     env = {"tiktok": "ZERNIO_TIKTOK_ACCOUNT_ID", "youtube": "ZERNIO_YOUTUBE_ACCOUNT_ID",
            "instagram": "ZERNIO_INSTAGRAM_ACCOUNT_ID"}[platform]
@@ -81,10 +87,31 @@ def available(platform: str) -> bool:
         return False
 
 
+def _upload_v2(path: Path, content_type: str, size: int) -> str:
+    r = requests.post(f"{ZERNIO2}/media/uploads", headers={**_zh(), "Idempotency-Key": str(uuid.uuid4())}, timeout=30,
+                      json={"filename": path.name, "contentType": content_type, "size": size})
+    if r.status_code != 201:
+        raise PublishError(f"{r.status_code} {r.text[:200]}")
+    d = r.json()
+    with open(path, "rb") as f:
+        up = requests.put(d["uploadUrl"], data=f, timeout=max(600, size // 400_000), headers={"Content-Type": content_type, "Content-Length": str(size)})
+    if up.status_code not in (200, 201):
+        raise PublishError(f"fichier refusé ({up.status_code})")
+    r = requests.post(f"{ZERNIO2}/media/uploads/{d['id']}/complete", headers=_zh(), timeout=60)
+    if r.status_code != 200:
+        raise PublishError(f"fin d'envoi {r.status_code} {r.text[:200]}")
+    return r.json()["url"]
+
+
 def upload_media(path: Path, content_type: str = "video/mp4") -> str:
     """Envoie un fichier sur le stockage Zernio (5 Go max, URL valable 1 h pour l'envoi) → URL publique HTTPS.
     Un upload ne sert qu'à UN post (Zernio le supprime ensuite, ou après 1 jour s'il n'est pas utilisé)."""
     size = path.stat().st_size
+    if _v2():
+        try:
+            return _upload_v2(path, content_type, size)
+        except (PublishError, requests.RequestException, KeyError, ValueError) as e:      # un fichier envoyé pour rien ne publie rien : l'ancienne version prend le relais
+            log.warning("envoi v2 : %s, on passe par l'ancienne version", str(e)[:200])
     r = requests.post(f"{ZERNIO}/media/presign", headers=_zh(), timeout=30,
                       json={"filename": path.name, "contentType": content_type, "size": size})
     if r.status_code != 200:
@@ -185,6 +212,10 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     elif platform == "instagram":
         if meta.get("premier_commentaire"):
             entry["platformSpecificData"] = {"firstComment": meta["premier_commentaire"][:2000]}
+    if _v2():
+        post = _poster_v2(platform, body, key)
+        if post is not None:
+            return _suite(platform, post, meta)
     r = requests.post(f"{ZERNIO}/posts", headers={**_zh(), "Idempotency-Key": key}, json=body, timeout=600)
     if r.status_code not in (200, 201, 202, 207):
         raise PublishError(f"Zernio {platform} {r.status_code}: {r.text[:300]}")
@@ -192,7 +223,11 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     for res in d.get("platformResults", []):
         if res.get("status") == "failed":
             raise PublishError(f"Zernio {platform}: {res.get('error')}")
-    post = d.get("post", {})
+    return _suite(platform, d.get("post", {}), meta)
+
+
+def _suite(platform: str, post: dict, meta: dict) -> dict:
+    """Post créé (ancienne ou nouvelle version) : adresse, date prévue, ou suivi jusqu'au résultat."""
     url = _post_url(post)
     if url:
         return {"url": url, "post_id": post.get("_id") or post.get("id")}
@@ -204,6 +239,47 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     return wait_post(pid, platform, minutes=8 if meta.get("format") != "long" else 25)
 
 
+TIKTOK_V2 = {"privacy_level": "privacyLevel", "allow_comment": "allowComment", "allow_duet": "allowDuet", "allow_stitch": "allowStitch", "video_cover_timestamp_ms": "videoCoverTimestampMs",
+             "video_made_with_ai": "videoMadeWithAi", "content_preview_confirmed": "contentPreviewConfirmed", "express_consent_given": "expressConsentGiven"}
+_ENGAGES: set[str] = set()                                  # clés déjà tentées en v2 : jamais retentées en v1, sinon la vidéo pourrait sortir deux fois
+
+
+def corps_v2(body: dict, key: str) -> dict:
+    """Même demande, écrite pour la v2 : réglages dans platformOptions, tout champ inconnu est refusé par Zernio."""
+    b = {k: v for k, v in body.items() if k not in ("tiktokSettings", "platforms")}
+    b["platforms"] = []
+    for e in body["platforms"]:
+        o = dict(e.get("platformSpecificData") or {})
+        if e["platform"] == "tiktok":
+            o.update({TIKTOK_V2[k]: v for k, v in (body.get("tiktokSettings") or {}).items()})
+        b["platforms"].append({"platform": e["platform"], "accountId": e["accountId"], **({"platformOptions": o} if o else {})})
+    return {**b, "externalId": key}
+
+
+def _poster_v2(platform: str, body: dict, key: str) -> dict | None:
+    """Essai à blanc puis création. None = la v2 refuse la demande AVANT d'avoir rien créé : l'ancienne version peut publier sans risque de doublon."""
+    b = corps_v2(body, key)
+    if key not in _ENGAGES:
+        try:
+            r = requests.post(f"{ZERNIO2}/posts/validations", headers=_zh(), json=b, timeout=60)
+            d = r.json() if r.status_code == 200 else {}
+        except (requests.RequestException, ValueError) as e:
+            log.warning("v2 injoignable (%s) : ancienne version", e.__class__.__name__)
+            return None
+        if not d.get("valid"):
+            log.warning("v2 refuse la demande %s (%s) : ancienne version. %s", platform, r.status_code, (json.dumps(d.get("issues")) if d else r.text)[:400])
+            return None
+    _ENGAGES.add(key)
+    r = requests.post(f"{ZERNIO2}/posts", headers={**_zh(), "Idempotency-Key": key}, json=b, timeout=600)
+    if r.status_code in (200, 201, 202):
+        return r.json()
+    if r.status_code == 422 and "idempotency_key_reused" in r.text:       # le 1er essai avait bien créé le post : on le retrouve au lieu d'en refaire un
+        L = requests.get(f"{ZERNIO2}/posts", headers=_zh(), params={"externalId": key, "limit": 1}, timeout=30).json().get("data") or []
+        if L:
+            return L[0]
+    raise PublishError(f"Zernio {platform} {r.status_code}: {r.text[:300]}")
+
+
 def _post_url(post: dict) -> str | None:
     for p in post.get("platforms", []):
         if p.get("platformPostUrl"):
@@ -212,6 +288,10 @@ def _post_url(post: dict) -> str | None:
 
 
 def post_status(pid: str) -> dict:
+    if _v2():
+        r = requests.get(f"{ZERNIO2}/posts/{pid}", headers=_zh(), timeout=30)
+        if r.status_code == 200:
+            return r.json()
     r = requests.get(f"{ZERNIO}/posts/{pid}", headers=_zh(), timeout=30)
     r.raise_for_status()
     return r.json().get("post", {})
@@ -226,6 +306,12 @@ def annuler(pid: str) -> str | None:
     return None if r.status_code in (200, 204) else f"{r.status_code} {r.text[:150]}"
 
 
+def _err(p: dict) -> str:
+    """Texte de l'erreur d'une plateforme : `errorMessage` en v1, `error` (texte ou objet) en v2."""
+    e = p.get("errorMessage") or p.get("error") or (p.get("platformError") or {}).get("message")
+    return str(e.get("message") or e.get("code") if isinstance(e, dict) else e or "")
+
+
 def wait_post(pid: str, platform: str, minutes: int) -> dict:
     """Suit un post en cours de traitement (upload YouTube d'une vidéo longue : plusieurs minutes)."""
     end = time.time() + minutes * 60
@@ -238,7 +324,7 @@ def wait_post(pid: str, platform: str, minutes: int) -> dict:
         url = _post_url(post)
         if url:
             return {"url": url, "post_id": pid}
-        errs = [p.get("errorMessage") for p in post.get("platforms", []) if p.get("status") == "failed"]
+        errs = [_err(p) for p in post.get("platforms", []) if p.get("status") == "failed"]
         if post.get("status") in ("failed", "cancelled") or errs:
             raise PublishError(f"Zernio {platform}: {', '.join(e for e in errs if e) or post.get('status')}")
     return {"post_id": pid, "statut": "en cours"}
@@ -395,7 +481,7 @@ def check_pending(runs: list[dict]) -> list[str]:
                 out.append(f"✅ En ligne ({plat}) : {url}")
                 changed = True
             elif post.get("status") in ("failed", "cancelled"):
-                errs = ", ".join(p.get("errorMessage") or "" for p in post.get("platforms", []))
+                errs = ", ".join(_err(p) for p in post.get("platforms", []))
                 v["statut"], v["publish_error"] = "échec", errs or post.get("status")
                 out.append(f"❌ Publication {plat} échouée : {v['publish_error']}")
                 changed = True

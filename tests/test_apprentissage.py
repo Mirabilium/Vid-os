@@ -494,3 +494,62 @@ def test_statistiques_niche():
     assert a["centre plus clair que les bords"] > 40 and abs(b["centre plus clair que les bords"]) < 2 and b["part de vert"] > .9 and s.image(b"x") == {}
     t = s.resume({"videos": 500, "chaines": 400, "mesures": list(R.values()), "sujets": []})
     assert "fois plus de vues" in t and "s'adresse à toi" in t
+
+
+def _faux_zernio(monkeypatch, valide=True, creation=202, corps=None):
+    """Zernio simulé : rend la liste des appels."""
+    from usine import publish as P
+    appels = []
+
+    class R:
+        def __init__(self, c, j): self.status_code, self._j, self.text = c, j, str(j)
+        def json(self): return self._j
+        def raise_for_status(self): assert self.status_code < 400
+
+    def post(url, **k):
+        appels.append((url, k.get("json")))
+        if url.endswith("/validations"):
+            return R(200, {"valid": valide, "issues": []})
+        if url.startswith(P.ZERNIO2):
+            return R(creation, corps or {"id": "p1", "status": "publishing", "platforms": [{"platformPostUrl": "https://x/1"}]})
+        return R(201, {"post": {"_id": "p0", "platforms": [{"platformPostUrl": "https://x/0"}]}})
+    monkeypatch.setattr(P.requests, "post", post)
+    monkeypatch.setattr(P.requests, "get", lambda url, **k: R(200, {"data": [{"id": "p9", "status": "scheduled", "platforms": []}]}))
+    monkeypatch.setattr(P, "_zh", lambda: {})
+    monkeypatch.setattr(P, "account_id", lambda p: "acc")
+    P._ENGAGES.clear()
+    return P, appels
+
+
+META = {"titre": "T", "description": "d", "hashtags": ["#foot"], "tags": ["#a"]}
+
+
+def test_zernio_v2_tiktok(monkeypatch):
+    P, A = _faux_zernio(monkeypatch)
+    assert P.zernio_post("tiktok", "https://v", META, "k1")["url"] == "https://x/1"
+    b = A[-1][1]
+    o = b["platforms"][0]["platformOptions"]
+    assert o["privacyLevel"] == "PUBLIC_TO_EVERYONE" and o["videoMadeWithAi"] is not None and o["expressConsentGiven"]
+    assert "tiktokSettings" not in b and "platformSpecificData" not in b["platforms"][0] and len(A) == 2
+
+
+def test_zernio_v2_refus_passe_en_v1(monkeypatch):
+    P, A = _faux_zernio(monkeypatch, valide=False)
+    assert P.zernio_post("youtube", "https://v", META, "k2")["url"] == "https://x/0"
+    assert not any(u == f"{P.ZERNIO2}/posts" for u, _ in A)          # rien n'a été créé en v2 : pas de doublon possible
+
+
+def test_zernio_v2_jamais_deux_fois(monkeypatch):
+    P, A = _faux_zernio(monkeypatch, creation=503, corps={"error": {"code": "temporarily_unavailable"}})
+    for _ in range(2):
+        try:
+            P.zernio_post("youtube", "https://v", META, "k3")
+            raise AssertionError
+        except P.PublishError:
+            pass
+    assert not any(u.startswith(P.ZERNIO) for u, _ in A)              # création incertaine : l'ancienne version ne repasse jamais derrière
+
+
+def test_zernio_v2_cle_deja_vue(monkeypatch):
+    P, A = _faux_zernio(monkeypatch, creation=422, corps={"error": {"code": "idempotency_key_reused"}})
+    assert P.zernio_post("youtube", "https://v", META, "k4")["post_id"] == "p9"

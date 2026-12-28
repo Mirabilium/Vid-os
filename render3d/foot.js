@@ -1110,6 +1110,10 @@ window.init = async (c) => {
 // Caméra des scènes pixel : jamais plus de ~1,5 s sur le même cadre (gros sur le héros, large, serré côté but).
 // 1re image de la vidéo = le héros en gros, déjà en action : c'est elle qui décide si on reste ou si on balaie.
 const t0plan = (p) => p.s || 0;
+function piedsL(p, stars) {                             // film large : les pieds et les objets restent au-dessus des sous-titres
+  const L = (stars.length ? stars : p.personnages || []).concat((p.objets || []).filter((o) => o.type !== "rien")), couche = stars.some((q) => q.action === "tombe");
+  return (Math.round(ph() * 0.58) + 12 + Math.max(...L.map((q) => q.prof ?? 0.5)) * PRF()) / ph() * H + (couche ? H * 0.05 : 0);
+}
 function cadrePixel(p, u, d, idx) {
   if (p.gros_plan) {                                    // visage : lente avancée, puis coupe plus serrée à mi-plan s'il dure
     const serre = d > 2.2 && u > d * 0.52, v = serre ? u - d * 0.52 : u, z = (serre ? 1.32 : 1.03) + 0.045 * v / Math.max(0.6, d / 2) + 0.07 * Math.exp(-v * 12);
@@ -1129,7 +1133,7 @@ function cadrePixel(p, u, d, idx) {
   const tous = (stars.length ? stars : p.personnages || []).flatMap((q) => [q.x ?? 0.5, q.vers ?? q.x ?? 0.5]).concat(objs);
   if (W > H) {                                             // film large : cadres plus calmes, tout le monde à l'image, on resserre une fois sur le héros
     const o = [x / W].concat(p.serre_sur === "heros" ? [] : tous), A = Math.min(...o) - 0.1, B = Math.max(...o) + 0.1, zl = clamp(1 / Math.max(0.42, B - A), 1, 1.7) * (1 + 0.035 * u / Math.max(1, d)) * (n > 2 && i === n - 1 ? 1.18 : 1);
-    return { z: zl, cx: clamp((A + B) / 2 * W, W / 2 / zl, W - W / 2 / zl), cy: clamp(y - H * 0.06, H * 0.56 / zl, H - H * 0.44 / zl), an: 0.56 };
+    return { z: zl, cx: clamp((A + B) / 2 * W, W / 2 / zl, W - W / 2 / zl), cy: clamp(piedsL(p, stars) - H * 0.27 / zl, H * 0.56 / zl, H - H * 0.44 / zl), an: 0.56 };
   }
   if (tous.length > 2 && !p.coupe && (idx > 0 || u > 1.4 || vedette)) {        // plusieurs personnages : personne n'est coupé par le cadre
     const a = Math.min(...tous) - 0.1, b = Math.max(...tous) + 0.1, zm = clamp(1 / Math.max(0.3, b - a), 1, (p.personnages || []).length > stars.length ? 1.4 : 2.05), zz = Math.min(z, zm);
