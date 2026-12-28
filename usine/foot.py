@@ -873,7 +873,7 @@ def sfx(plans: list[dict], look: str, total: float, seed: int) -> np.ndarray:
                 tb = float(b.get("t", 0.35) or 0.35)
                 t0 = s + (0.03 if p.get("coupe") else min(tb, 0.05) if i == 0 else tb) * d       # même règle que drawPixel : le son part avec le ballon
                 put(kick(), t0, 0.55)
-                if b.get("a") == "but":
+                if b.get("a") == "but" and not p.get("coupe"):       # rafale : coupé avant le but, on ne dit pas s'il rentre
                     put(crowd(), t0 + float(b.get("duree", 0.6) or 0.6), 0.35 if p.get("decor") == "stade" else 0.15)
             if p.get("ecran") or p["type"] == "cartes":
                 put(pop(), s + 0.05, 0.3)
@@ -996,7 +996,7 @@ def _rafale(plans: list[dict], coup: float = 0.55) -> list[dict]:
         pris.insert(0, plans[0])
     if len(pris) < 3:
         return plans
-    pris = [{**p, "ballon": {**p["ballon"], "duree": min(0.32, float(p["ballon"].get("duree", 0.6) or 0.6))}} if isinstance(p.get("ballon"), dict) else p for p in pris]
+    pris = [{**p, "ballon": {**p["ballon"], "duree": max(0.7, float(p["ballon"].get("duree", 0.6) or 0.6))}} if isinstance(p.get("ballon"), dict) else p for p in pris]
     out = [{**p, "s": round(i * coup, 3), "e": round((i + 1) * coup, 3), "effet": "impact", "coupe": True, "etape": None} for i, p in enumerate(pris)]
     return out + [{**suite[0], "s": fin}] + suite[1:]
 
@@ -1312,7 +1312,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                     "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else "",
                     **({"musique": vp["musique"]} if vp.get("musique") else {})}
             if p == "youtube":
-                vp = {**vp, "bandeau": evolue.choisir("youtube", "bandeau", run.id, "avec")}
+                vp = {**vp, "bandeau": evolue.choisir("youtube", "bandeau", run.id, "question")}
             run.d["videos"][p] = {"path": vp["path"] if vp.get("bandeau") == "sans" else croissance.badge(vp["path"], p, vp["duration"], run.id, sp.get("question") or "", LOOKS[keyword], "fr" if fr else "en"), "duration": vp["duration"], "qa": q, "decision": q["decision"],
                                   "meta": meta, "accroche": vp.get("accroche") or sp["accroche"].get("grand", ""), "format": "short", "version": p if p in versions else "base", "langue": "fr" if fr else "en",
                                   "musique": (vp.get("musique") or {}).get("title") or "maison",

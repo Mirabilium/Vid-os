@@ -52,7 +52,7 @@ L = [
    tx("Final score.", "47-47", "*WHO WINS?*")],
   fr=dict(titre="11 Messi contre 11 Ronaldo", petit="11 contre 11", grand="Messi ou Ronaldo", question="Qui gagne ?", lignes={"8": ["47-47", "*QUI GAGNE ?*"]}, textes=[
    "Onze Messi contre onze Ronaldo.", "Corner. Onze Ronaldo sautent. Un zéro.", "Messi, pour Messi, pour Messi. Un partout.", "Coup franc. Les onze Ronaldo veulent le tirer.", "Ils discutent encore.", "Les Messi marquent encore. Personne ne le fête. Trop timides.", "Puis les deux équipes remarquent un truc.", "Personne ne veut aller dans les buts.", "Score final."])),
- dict(id="si-but", titre="Score a Goal, Go Home", petit="One strange rule", grand="Score = you leave", question="Would your team win? 👇", desc="In this league, scoring is the worst thing you can do.", tags=["#football", "#soccer", "#sundayleague"],
+ dict(id="si-but", titre="Score a Goal, Go Home", petit="One strange rule", grand="Score = you leave", question="Invent the next rule 👇", desc="In this league, scoring is the worst thing you can do.", tags=["#football", "#soccer", "#sundayleague"],
   var=dict(tiktok=dict(petit="You score", grand="You're out"), instagram=dict(petit="New rule", grand="Don't score")),
   plans=[
    px("In this league, if you score, you go home.", "stade", [ro("a", .5, .9, "court"), R(.3)], True, eff="impact"),
@@ -64,7 +64,7 @@ L = [
    px("Eleven against one.", "stade_nuit", [go("k", .5, prof=.02), bl("a", .5, prof=.8), *[bl(f"b{i}", round(.06 + i * .098, 3), prof=.45 + .12 * (i % 2), t=1.6) for i in range(10)]], True),
    px("He kicks it away. As far as he can. It bounces. It goes in.", "stade_nuit", [go("k", .5, act="tir", prof=.8)], True, B([.5, .8]), "impact"),
    tx("Eleven-nil. No players. They lose.", "11-0", "*DEFEAT*")],
-  fr=dict(titre="Tu marques, tu rentres chez toi", petit="Tu marques", grand="Tu sors", question="Ton équipe gagnerait ?", lignes={"8": ["11-0", "*DÉFAITE*"]}, textes=[
+  fr=dict(titre="Tu marques, tu rentres chez toi", petit="Tu marques", grand="Tu sors", question="Invente la prochaine règle", lignes={"8": ["11-0", "*DÉFAITE*"]}, textes=[
    "Dans ce championnat, si tu marques, tu rentres chez toi.", "Les Rouges partent fort. Trois buts.", "Donc ils sont huit. Et leurs trois meilleurs joueurs sont dans le bus.", "L'autre coach sourit. Il a dit à ses joueurs de ne pas tirer.", "Les Rouges n'arrivent pas à s'arrêter. Quatre. Cinq. Six.", "Dix zéro. Il reste un joueur. Le gardien.", "Onze contre un.", "Il dégage. Le plus loin possible. Ça rebondit. Ça rentre.", "Onze zéro. Plus de joueurs. Ils ont perdu."])),
  dict(id="si-dave", titre="Big Dave vs Messi. Five Penalties.", petit="Big Dave vs Messi", grand="5 penalties", question="Did he save it? 👇", desc="Five penalties. One of them is now a legend at the pub.", tags=["#messi", "#goalkeeper", "#sundayleague"],
   var=dict(tiktok=dict(petit="Sunday keeper", grand="Against Messi"), instagram=dict(petit="Tag your keeper", grand="Dave vs Messi")),
@@ -80,7 +80,7 @@ L = [
    ob(px("Dave's been telling people he saved it. For nine years.", "vestiaire", [D(.36, act="celebre"), C(.8, act="triste")], eff="impact"), ("trophee", .58, .6))],
   fr=dict(titre="Big Dave contre Messi. Cinq penalties.", petit="Gardien du dimanche", grand="Contre Messi", question="Il l'a arrêté, ou pas ?", textes=[
    "Messi contre notre gardien du dimanche. Cinq penalties.", "Un. Lucarne. Dave fait encore ses lacets.", "Deux. Dave plonge. Le ballon est rentré depuis longtemps.", "Trois. Dave ferme les yeux. But.", "Quatre. Dave lui parle de son genou.", "Messi écoute. Il hoche la tête. Puis il marque.", "Cinq. Dave glisse avant le tir.", "Messi rit tellement qu'il tape le poteau.", "Dave raconte à tout le monde qu'il l'a arrêté. Depuis neuf ans."])),
- dict(id="si-silence", titre="Nobody Is Allowed to Speak", petit="One strange rule", grand="No talking", question="How long would you last? 👇", desc="In this league, one word costs you a goal.", tags=["#football", "#soccer", "#sundayleague"],
+ dict(id="si-silence", titre="Nobody Is Allowed to Speak", petit="One strange rule", grand="No talking", question="Invent the next rule 👇", desc="In this league, one word costs you a goal.", tags=["#football", "#soccer", "#sundayleague"],
   var=dict(tiktok=dict(petit="One word", grand="One goal against"), instagram=dict(petit="Tag the shouter", grand="No talking")),
   plans=[
    px("In this league, every word you say is a goal against you.", "stade", [ro("a", .3), bl("b", .7), R(.5)], eff="impact"),
@@ -92,7 +92,7 @@ L = [
    gp("And his coach has been quiet for ninety minutes.", "stade_nuit", COV, "colere"),
    px("He says forty-six words.", "stade_nuit", [co(.5, act="garde"), ro("a", .2, act="triste"), ro("b", .8, act="triste")], eff="impact"),
    tx("Final score.", "0-46", "*WORTH IT*")],
-  fr=dict(titre="Interdit de parler", petit="Un mot", grand="Un but contre toi", question="Tu tiens combien de temps ?", lignes={"8": ["0-46", "*AUCUN REGRET*"]}, textes=[
+  fr=dict(titre="Interdit de parler", petit="Un mot", grand="Un but contre toi", question="Invente la prochaine règle", lignes={"8": ["0-46", "*AUCUN REGRET*"]}, textes=[
    "Dans ce championnat, chaque mot que tu dis est un but contre toi.", "Dix minutes. Silence total. Zéro zéro.", "Un centre arrive. Deux joueurs y vont. Personne ne crie.", "Ils finissent tous les deux à l'hôpital.", "Dernière minute. L'attaquant est seul. Devant le but vide.", "Il rate.", "Et son coach se tait depuis quatre-vingt-dix minutes.", "Il dit quarante-six mots.", "Score final."])),
  dict(id="si-pub", titre="Prime Barcelona vs 11 Guys From the Pub", petit="Prime Barcelona", grand="vs 11 pub players", question="Would your team score one? 👇", desc="They only needed one goal. Not to win. To talk about.", tags=["#barcelona", "#sundayleague", "#football"],
   var=dict(tiktok=dict(petit="Your mates", grand="Prime Barcelona"), instagram=dict(petit="Your team", grand="Prime Barcelona")),
@@ -122,7 +122,7 @@ L = [
    gp("The strikers blame the midfield. They don't have one.", "stade_nuit", ROV, "colere")],
   fr=dict(titre="11 gardiens contre 11 attaquants", petit="Que des gardiens", grand="Que des attaquants", question="Qui gagne ?", textes=[
    "Onze gardiens contre onze attaquants.", "Les attaquants tirent. Arrêté. Encore. Arrêté. Par quatre gardiens.", "Quatre-vingts tirs. Zéro zéro.", "Puis les gardiens ont le ballon. Et ils se regardent tous.", "Personne ne leur a jamais dit la suite.", "Alors un gardien dégage. Très loin.", "Onze attaquants regardent passer le ballon. Personne ne revient défendre.", "Ça roule. Ça rentre. Un zéro.", "Les attaquants accusent le milieu. Ils n'en ont pas."])),
- dict(id="si-arbitre", titre="You Can Substitute the Referee", petit="One strange rule", grand="Sub the referee", question="Which minute do you change him? 👇", desc="In this league, both teams can change the referee. Once.", tags=["#referee", "#football", "#sundayleague"],
+ dict(id="si-arbitre", titre="You Can Substitute the Referee", petit="One strange rule", grand="Sub the referee", question="Invent the next rule 👇", desc="In this league, both teams can change the referee. Once.", tags=["#referee", "#football", "#sundayleague"],
   var=dict(tiktok=dict(petit="Bad referee", grand="Change him"), instagram=dict(petit="Finally", grand="Sub the referee")),
   plans=[
    px("In this league, you can substitute the referee.", "stade", [R(.5, .85, "court"), co(.2)], eff="impact"),
@@ -133,7 +133,7 @@ L = [
    px("Her son dives in the box. She walks over. Slowly.", "stade", [ro("a", .65, act="tombe"), P("mum", .2, .45, "court", m="#c98bd0", s="#3a2f4a", peau="foncee", ch="gris")], eff="impact"),
    ob(px("Red card. And he's washing up tonight.", "stade", [P("mum", .4, m="#c98bd0", s="#3a2f4a", peau="foncee", ch="gris"), ro("a", .75, act="triste")], eff="impact"), ("rouge", .56, .5)),
    px("Nobody complained. For the first time in history.", "stade_nuit", [ro("a", .2), ro("b", .38), bl("c", .62), bl("d", .8)], eff="impact")],
-  fr=dict(titre="On peut remplacer l'arbitre", petit="Mauvais arbitre", grand="Change-le", question="Tu le changes à quelle minute ?", textes=[
+  fr=dict(titre="On peut remplacer l'arbitre", petit="Mauvais arbitre", grand="Change-le", question="Invente la prochaine règle", textes=[
    "Dans ce championnat, on peut remplacer l'arbitre.", "Quatrième minute. Penalty pour les Bleus. Les Rouges le changent.", "Nouvel arbitre. Pas de penalty. Les Bleus le changent aussi.", "Maintenant, personne ne veut siffler. On demande à quelqu'un dans le public.", "C'est la mère de l'attaquant.", "Son fils plonge dans la surface. Elle arrive. Lentement.", "Carton rouge. Et ce soir, il fait la vaisselle.", "Personne n'a râlé. Pour la première fois de l'histoire."])),
  # --- 2e lot (28/12/2026 au soir) : 40 % seulement des gens restent à la 1re image, donc une image absurde comprise sans le son
  dict(id="si-enfants", titre="11 Pros vs 100 Kids", petit="11 pros", grand="vs 100 kids", rester="One kid is crying", question="Who wins? 👇", desc="Eleven professionals. One hundred seven-year-olds. No plan.", tags=["#football", "#kids", "#soccer"],
@@ -149,7 +149,7 @@ L = [
    tx("Final score.", "5-100", "*BEST DAY EVER*")],
   fr=dict(titre="11 pros contre 100 enfants", petit="11 pros", grand="Contre 100 enfants", rester="Un petit se met à pleurer", question="Qui gagne ?", lignes={"7": ["5-100", "*MEILLEUR JOUR*"]}, textes=[
    "Onze pros contre cent enfants.", "Coup d'envoi. Les cent courent après le ballon.", "Plus personne ne voit le ballon. Plus personne ne voit l'arbitre.", "Les pros marquent quand même. Cinq fois. Ils s'en veulent.", "Parce qu'un petit pleure.", "Alors le gardien en laisse passer un.", "Puis un autre petit pleure. Et un autre. Quatre-vingt-dix-neuf.", "Score final."])),
- dict(id="si-ajoute", titre="Messi vs 5 Defenders. Then 10. Then 40.", petit="Messi vs 5", grand="Then vs 40", rester="Look behind them", question="How many defenders would you need? 👇", desc="Every time he beats them, we add more.", tags=["#messi", "#football", "#soccer"],
+ dict(id="si-ajoute", titre="Messi vs 5 Defenders. Then 10. Then 40.", petit="Messi vs 5", grand="Then vs 40", rester="Look behind them", question="Who should we test next? 👇", desc="Every time he beats them, we add more.", tags=["#messi", "#football", "#soccer"],
   var=dict(tiktok=dict(petit="Messi vs 5", grand="Then 40"), instagram=dict(petit="One Messi", grand="40 defenders")),
   plans=[
    px("Messi against five defenders. Every goal, we add five more.", "stade", [me("a", .22, prof=.8), ro("c", .6, prof=.8), *onze(ro, .5, .99, n=4)], eff="impact"),
@@ -160,7 +160,7 @@ L = [
    px("All forty of them are looking at him.", "stade_nuit", [me("a", .5, prof=.9), *onze(ro, .02, .98, n=18)], eff="impact"),
    px("So he passes to the guy next to him.", "stade_nuit", [me("a", .25, act="tir", prof=.8), me("b", .78, act="celebre", prof=.8)], None, B([.25, .8], [.78, .8], .1), "impact"),
    px("Nobody was marking him. Nobody ever is.", "stade_nuit", [me("b", .5, act="tir", prof=.8)], True, B([.5, .8]), "impact")],
-  fr=dict(titre="Messi contre 5 défenseurs. Puis 10. Puis 40.", petit="Messi contre 5", grand="Puis contre 40", rester="Regarde derrière eux", question="Il t'en faut combien ?", textes=[
+  fr=dict(titre="Messi contre 5 défenseurs. Puis 10. Puis 40.", petit="Messi contre 5", grand="Puis contre 40", rester="Regarde derrière eux", question="On teste qui après ?", textes=[
    "Messi contre cinq défenseurs. À chaque but, on en ajoute cinq.", "Cinq. Facile. But.", "Dix. Il lui faut quatre secondes.", "Vingt. Ils font un cercle. Il passe entre les jambes d'un gars.", "Quarante. C'est un mur. Il s'arrête. Il sourit.", "Les quarante le regardent.", "Alors il fait la passe à son pote d'à côté.", "Personne ne le marquait. Personne ne le marque jamais."])),
  dict(id="si-passe", titre="Ronaldo Is Not Allowed to Shoot", petit="Ronaldo", grand="Can't shoot", rester="Minute 90 is chaos", question="Does that goal count? 👇", desc="One rule. Ninety minutes. One very difficult evening.", tags=["#ronaldo", "#cr7", "#football"],
   var=dict(tiktok=dict(petit="Ronaldo", grand="No shooting"), instagram=dict(petit="Ronaldo", grand="Only passes")),
@@ -175,7 +175,7 @@ L = [
    px("Not a shot, says the referee. He's already celebrating.", "stade_nuit", [cr("a", .35, act="celebre", prof=.85), R(.72)], True, eff="impact")],
   fr=dict(titre="Ronaldo n'a pas le droit de tirer", petit="Ronaldo", grand="Interdit de tirer", rester="La 90e est folle", question="Le but compte ?", textes=[
    "Dans ce match, Ronaldo n'a pas le droit de tirer.", "Première minute. But vide. Il fait la passe. Ça fait mal.", "Trentième. Coup franc. Tout le stade se lève.", "Cinq pas en arrière. Grande respiration. Toute petite passe.", "Ses coéquipiers n'ont jamais autant touché le ballon.", "Dernière minute. Zéro zéro. Un dégagement lui tape dans le dos.", "Ça rentre.", "Ce n'est pas un tir, dit l'arbitre. Lui, il fête déjà."])),
- dict(id="si-cage", titre="The Goal Gets Bigger Every Minute", petit="One strange rule", grand="The goal grows", rester="Look at minute 90", question="Would you score? 👇", desc="By the end, it's harder to miss. Almost.", tags=["#football", "#goalkeeper", "#soccer"],
+ dict(id="si-cage", titre="The Goal Gets Bigger Every Minute", petit="One strange rule", grand="The goal grows", rester="Look at minute 90", question="What rule should we try next? 👇", desc="By the end, it's harder to miss. Almost.", tags=["#football", "#goalkeeper", "#soccer"],
   var=dict(tiktok=dict(petit="Every minute", grand="The goal grows"), instagram=dict(petit="Tag your keeper", grand="The goal grows")),
   plans=[
    but(px("In this league, the goal gets bigger every minute.", "stade", [go("k", .5, prof=.3)], True, eff="impact"), 1.9),
@@ -186,7 +186,7 @@ L = [
    but(px("Still nil-nil. The striker is alone. Two metres out.", "stade_nuit", [ro("a", .5, prof=.8), go("k", .12, act="triste", prof=.2, t=1.8)], True, eff="impact"), 3),
    gp("Over the bar.", "stade_nuit", ROV, "choc"),
    px("They still talk about him. Every single minute.", "stade_nuit", [ro("a", .5, act="triste"), go("k", .75, act="celebre")], eff="impact")],
-  fr=dict(titre="Le but grandit à chaque minute", petit="Chaque minute", grand="Le but grandit", rester="Attends la 90e", question="Tu marques, toi ?", textes=[
+  fr=dict(titre="Le but grandit à chaque minute", petit="Chaque minute", grand="Le but grandit", rester="Attends la 90e", question="On teste quelle règle après ?", textes=[
    "Dans ce championnat, le but grandit à chaque minute.", "Cinquième minute. But normal. Grosse parade.", "Trentième. Le gardien prend de l'élan pour plonger.", "Soixantième. Il demande un deuxième gardien. Puis un vélo.", "Quatre-vingt-dixième. Le but fait la largeur du terrain.", "Toujours zéro zéro. L'attaquant est seul. À deux mètres.", "Au-dessus.", "On parle encore de lui. À chaque minute."])),
  dict(id="si-maman", titre="The Match Ends When a Mum Calls", petit="One strange rule", grand="Mum calls = over", rester="89th minute...", question="Would your mum call? 👇", desc="Three-nil up. Eighty-ninth minute. Dinner's ready.", tags=["#football", "#sundayleague", "#mum"],
   var=dict(tiktok=dict(petit="Your mum calls", grand="You lose"), instagram=dict(petit="Tag your mum", grand="Mum calls = over")),
@@ -201,7 +201,7 @@ L = [
    px("It was lasagne. He says it was worth it.", "chambre", [go("k", .5, act="celebre")], eff="impact")],
   fr=dict(titre="Si ta mère appelle, ton équipe perd", petit="Ta mère appelle", grand="Ton équipe perd", rester="89e minute...", question="Ta mère, elle appelle ?", textes=[
    "Dans ce championnat, si ta mère appelle, ton équipe perd.", "Les Rouges mènent trois zéro. Tout va bien.", "Quatre-vingt-neuvième. L'autre coach sourit.", "Il a le numéro des mamans.", "Un téléphone sonne. Personne ne bouge. Onze joueurs regardent leurs chaussettes.", "C'est celui du gardien. C'est prêt, à table.", "Ils menaient trois zéro. Ils perdent. Il rentre.", "C'étaient des lasagnes. Il dit que ça valait le coup."])),
- dict(id="si-marche", titre="Nobody Is Allowed to Run", petit="One strange rule", grand="No running", rester="Gary gets a phone call", question="Would you be good at this? 👇", desc="Finally, a league for the rest of us.", tags=["#football", "#sundayleague", "#soccer"],
+ dict(id="si-marche", titre="Nobody Is Allowed to Run", petit="One strange rule", grand="No running", rester="Gary gets a phone call", question="Your turn: invent a rule 👇", desc="Finally, a league for the rest of us.", tags=["#football", "#sundayleague", "#soccer"],
   var=dict(tiktok=dict(petit="No running", grand="Gary's league"), instagram=dict(petit="Tag a slow mate", grand="No running")),
   plans=[
    px("In this league, running is a red card.", "stade", [ro("a", .5, .9, "court", prof=.85), R(.25, prof=.6)], eff="impact"),
@@ -212,7 +212,7 @@ L = [
    px("He walks past everybody. He walks into the box. He scores.", "stade", [pub("g", .5, act="tir", ch="chauve", prof=.85), go("k", .5, .3, "tombe", prof=.2)], True, B([.5, .85]), "impact"),
    ob(px("The next day, his phone rings. A giant club. Eighty million.", "vestiaire", [pub("g", .35, act="saute", ch="chauve")], eff="impact"), ("telephone", .68, .7)),
    px("He failed the medical. On the stairs.", "vestiaire", [pub("g", .5, act="tombe", ch="chauve")], eff="impact")],
-  fr=dict(titre="Interdit de courir", petit="Tu cours", grand="Carton rouge", rester="Le téléphone va sonner", question="Tu serais fort, toi ?", textes=[
+  fr=dict(titre="Interdit de courir", petit="Tu cours", grand="Carton rouge", rester="Le téléphone va sonner", question="À toi : invente une règle", textes=[
    "Dans ce championnat, courir, c'est carton rouge.", "Première minute. Le joueur le plus rapide du monde est expulsé.", "Deuxième minute. Tous les moins de trente ans aussi.", "Il n'en reste qu'un. Gary. Du bar.", "Gary n'a pas couru depuis 2009.", "Il dépasse tout le monde en marchant. Il entre dans la surface. Il marque.", "Le lendemain, son téléphone sonne. Un club géant. Quatre-vingts millions.", "Il a raté la visite médicale. Dans l'escalier."])),
  dict(id="si-daves", titre="1 Mbappé vs 11 Big Daves", petit="1 Mbappé", grand="vs 11 Big Daves", rester="Dave has a plan", question="Is this legal? 👇", desc="Speed against eleven very slow men with one idea.", tags=["#mbappe", "#sundayleague", "#football"],
   var=dict(tiktok=dict(petit="1 Mbappé", grand="11 Daves"), instagram=dict(petit="Speed", grand="vs 11 Daves")),
@@ -227,7 +227,7 @@ L = [
    tx("Second half score.", "0-0", "*UNBEATEN*")],
   fr=dict(titre="1 Mbappé contre 11 Big Dave", petit="1 Mbappé", grand="Contre 11 Big Dave", rester="Dave a une idée", question="C'est légal, ça ?", lignes={"7": ["0-0", "*INVAINCUS*"]}, textes=[
    "Un Mbappé contre onze Big Dave.", "Coup d'envoi. Un zéro. Les Dave ne se sont pas encore retournés.", "Dix zéro. Deux Dave sont par terre. Personne ne les a touchés.", "Mi-temps. Onze sandwichs. Une idée.", "Ils s'allongent tous. Dans le but. Les uns sur les autres.", "Mbappé tire. Ça tape un Dave. Il retire. Encore un Dave.", "Il n'y a pas de trou. Il n'y a que du Dave.", "Score de la deuxième mi-temps."])),
- dict(id="si-vote", titre="The Fans Vote on Every Decision", petit="One strange rule", grand="Fans decide", rester="One away fan is left", question="Would you vote fair? 👇", desc="Sixty thousand referees. All of them from the same city.", tags=["#football", "#referee", "#var"],
+ dict(id="si-vote", titre="The Fans Vote on Every Decision", petit="One strange rule", grand="Fans decide", rester="One away fan is left", question="What rule do we try next? 👇", desc="Sixty thousand referees. All of them from the same city.", tags=["#football", "#referee", "#var"],
   var=dict(tiktok=dict(petit="60,000 fans", grand="They decide"), instagram=dict(petit="No more VAR", grand="Fans decide")),
   plans=[
    px("In this league, there's no referee. The fans vote.", "stade", [ro("a", .3, act="dispute", prof=.8), bl("b", .7, act="dispute", prof=.8), *onze(ro, .05, .95, "saute", n=8)], eff="impact"),
@@ -238,7 +238,7 @@ L = [
    px("Penalty for the Blues. Then another. Then twenty more.", "stade_nuit", [bl("b", .5, act="tir", prof=.85), ro("k", .5, .3, "tombe", prof=.2)], True, B([.5, .85]), "impact"),
    px("Then he gives himself a contract.", "stade_nuit", [P("fan", .35, act="celebre", m="#2a56b0", s="#3a3f4a", peau="claire", ch="roux"), bl("b", .7)], eff="impact"),
    px("Four years. Number ten.", "vestiaire", [P("fan", .5, act="celebre", m="#2a56b0", s="#f4f0e6", peau="claire", ch="roux")], eff="impact")],
-  fr=dict(titre="Les supporters votent chaque décision", petit="Plus d'arbitre", grand="Le public décide", rester="Il reste un supporter", question="Tu voterais honnête ?", textes=[
+  fr=dict(titre="Les supporters votent chaque décision", petit="Plus d'arbitre", grand="Le public décide", rester="Il reste un supporter", question="On teste ta règle ?", textes=[
    "Dans ce championnat, il n'y a pas d'arbitre. Le public vote.", "Première minute. Un Bleu respire. Vote. Carton rouge.", "Cinquième minute. Penalty pour les Rouges. Personne ne sait pourquoi.", "Mi-temps. Il reste trois joueurs aux Bleus. Et un supporter.", "Les Rouges ont des remords. Alors ils laissent ce supporter voter seul.", "Penalty pour les Bleus. Puis un autre. Puis vingt autres.", "Puis il se donne un contrat.", "Quatre ans. Numéro dix."])),
 ]
 for e in L:

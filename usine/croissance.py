@@ -98,6 +98,8 @@ def badge(video: str, plateforme: str, duree: float, cle: str = "", question: st
 
     txt = lambda t, police, taille, coul, x, dy: f"drawtext=fontfile={f}/{police}:textfile='{fichier(t)}':expansion=none:fontsize={taille}:fontcolor={coul}:x={x}:y={y}+{dy}:{a}"   # noqa: E731
     grand, petit = ("LIKE + SUBSCRIBE", "Full films on our channel") if yt else ("FOLLOW FOR THE NEXT ONE", f"Full films on YouTube  {YT_LONGUES}")
+    if yt and 0 < len(question.strip()) <= 34:                # demander un like fait fuir (60 % d'interactions en moins), une vraie question en rapporte 26 % de plus (Metricool, 2,3 M de TikTok, 2026)
+        grand, petit = question.strip().upper(), "Answer in the comments"
     if plateforme == "tiktok":                              # aucune pub pour une autre appli ici : on cherche des commentaires
         q = question.strip()
         grand, petit = (q.upper(), "Answer in the comments") if 0 < len(q) <= 34 else ("FOLLOW FOR THE NEXT ONE", "New story every day")
