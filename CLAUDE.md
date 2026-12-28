@@ -40,6 +40,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-20 · TACTIQUE · **The third man run, explained** : Why do the best teams pass backwards to go forwards? It's called the third man run. Your centre back has the ball. The forward pass is blocked. (tiktok)
 - 2026-12-20 · REMISE · **The striker who never misses** : Two strikers. Same talent. Same team. The first one waits for the perfect chance. The second one shoots. And misses. (tiktok)
 - 2026-12-20 · DELIRE · **Sunday league striker vs Medusa** : Medusa turned every hero who looked at her into stone. Then Big Dave walks into her temple. Sunday league striker. Forty one goals. Zero assists. (tiktok)
+- 2026-12-20 ·  · **neymar-2015** :  (youtube, tiktok, instagram)
 - 2026-12-20 · TACTIQUE · **The Half-Space Overload** : Why packing four players into the channel between the wing and center breaks defensive structures. You force the opponent into impossible marking choices. (tiktok)
 - 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
 - 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
@@ -83,6 +84,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-28 · MOMENT · **Empty goal. The keeper is hurt. What do you do?** : Everton-West Ham 1-1, 16/12/2000 Di Canio attrape le ballon, Gerrard blessé ovation de Goodison Park Prix du fair-play FIFA 2001 Redknapp furieux (youtube, tiktok, instagram)
 - 2026-12-28 · REMISE · **The Bukayo Saka Recovery Sprint vs The Hands-On-Hips Winger** : A winger loses the ball in the final third. One immediately sprints back forty yards to shut down the counter-attack, while the other stands still complaining to the referee. (youtube, instagram)
 - 2026-12-28 · MOTIVATION · **The Training Ground Wall vs The Instagram Story** : One player hits a hundred clean passes against a brick wall in the pouring rain, while the other posts a filter-heavy gym selfie. (youtube, instagram)
+- 2026-12-28 · LEGENDE · **Why Ronaldo Had THAT Haircut** : Before the 2002 semi-final, Ronaldo shaved all his hair except a triangle at the front He said he was at 60 percent and that journalists stopped talking about his injury He scored the only goal against Turkey and both goals in the final He later apologised to  (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
 ## Outils de contrôle et réglages automatiques (28/12/2026)
