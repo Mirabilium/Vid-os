@@ -80,4 +80,5 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-27 · MOTIVATION · **The Quiet Grinder vs The Neon Highlight Hunter** : A young winger spends two hours recording aesthetic skills for his profile while his teammate finishes five extra defensive sprints in complete silence. (youtube, instagram)
 - 2026-12-27 · DELIRE · **The Goalkeeper Who Claimed a Meteor** : A struggling relegation-threatened goalkeeper faces an incoming interstellar space rock instead of a standard penalty kick and calmly claims it out of the air like a routine cross. (youtube, instagram)
 - 2026-12-27 · BMOTIVATION · **The Benchwarmer's Ego vs The Ready Mindset** : One player complains on his phone about zero minutes, while the veteran stays locked in, knowing the game can call his name at any second. (youtube, instagram)
+- 2026-12-28 · MOMENT · **Empty goal. The keeper is hurt. What do you do?** : Everton-West Ham 1-1, 16/12/2000 Di Canio attrape le ballon, Gerrard blessé ovation de Goodison Park Prix du fair-play FIFA 2001 Redknapp furieux (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
