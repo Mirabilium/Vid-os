@@ -1,0 +1,394 @@
+{
+  "accroches_testees": [
+    "You're down three-nil in a European final.",
+    "Three goals in six minutes saved this final.",
+    "AC Milan led three-nil before the collapse.",
+    "Can you recover from three-nil at halftime?",
+    "One header changed the 2005 Champions League final."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Six-Minute Spark: Gerrard 2005",
+  "accroche": {
+    "petit": "ISTANBUL 2005",
+    "grand": "3-0 COMEBACK"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#d00000"
+    },
+    "B": {
+      "nom": "AC Milan",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You're down three-nil in a European final.",
+      "type": "terrain",
+      "titre": "3-0 AT HALF-TIME",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 25,
+          "y": 70
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 45,
+          "nom": "Gerrard"
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 45,
+          "y": 30
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 58,
+          "y": 45,
+          "nom": "Šmicer"
+        },
+        {
+          "id": "a14",
+          "equipe": "A",
+          "n": 14,
+          "x": 30,
+          "y": 55,
+          "nom": "Alonso"
+        },
+        {
+          "id": "a23",
+          "equipe": "A",
+          "n": 23,
+          "x": 43,
+          "y": 70
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 12,
+          "y": 20,
+          "nom": "Maldini"
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 34,
+          "y": 35,
+          "nom": "Crespo"
+        },
+        {
+          "id": "b11",
+          "equipe": "B",
+          "n": 11,
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "b13",
+          "equipe": "B",
+          "n": 13,
+          "x": 24,
+          "y": 15
+        },
+        {
+          "id": "b21",
+          "equipe": "B",
+          "n": 21,
+          "x": 44,
+          "y": 15
+        },
+        {
+          "id": "b31",
+          "equipe": "B",
+          "n": 31,
+          "x": 34,
+          "y": 22
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a8",
+          "a": [
+            34,
+            40
+          ]
+        }
+      ],
+      "focus": "a8",
+      "ballon": "a8"
+    },
+    {
+      "texte": "AC Milan led at half-time through Maldini and Crespo.",
+      "type": "terrain",
+      "titre": "MILAN LEADS 3-0",
+      "mouvements": [
+        {
+          "id": "b7",
+          "a": [
+            34,
+            40
+          ]
+        },
+        {
+          "id": "b3",
+          "a": [
+            15,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b7",
+          "a": [
+            34,
+            98
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        85
+      ]
+    },
+    {
+      "texte": "Then in minute fifty-four, Steven Gerrard strikes.",
+      "type": "terrain",
+      "titre": "MINUTE 54",
+      "mouvements": [
+        {
+          "id": "a3",
+          "a": [
+            10,
+            25
+          ]
+        },
+        {
+          "id": "a8",
+          "a": [
+            34,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a3",
+          "a": "a8",
+          "style": "passe"
+        }
+      ],
+      "focus": "a8",
+      "ballon": "a3"
+    },
+    {
+      "texte": "A precise header opens Liverpool's comeback.",
+      "type": "terrain",
+      "titre": "GERRARD HEADER",
+      "mouvements": [
+        {
+          "id": "a8",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a8",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "effet": "impact",
+      "ballon": [
+        34,
+        4
+      ]
+    },
+    {
+      "texte": "Vladimír Šmicer scores the second two minutes later.",
+      "type": "terrain",
+      "titre": "ŠMICER GOAL",
+      "mouvements": [
+        {
+          "id": "a11",
+          "a": [
+            42,
+            22
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a11",
+          "a": [
+            36,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a11",
+      "ballon": [
+        36,
+        4
+      ]
+    },
+    {
+      "texte": "Xabi Alonso completes three goals in six minutes.",
+      "type": "terrain",
+      "titre": "3 GOALS IN 6 MIN",
+      "mouvements": [
+        {
+          "id": "a14",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a14",
+          "a": [
+            32,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a14",
+      "ballon": [
+        32,
+        4
+      ]
+    },
+    {
+      "texte": "Jerzy Dudek saves the last penalty in Istanbul.",
+      "type": "terrain",
+      "titre": "DUDEK SAVES IT",
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            30,
+            95
+          ]
+        },
+        {
+          "id": "b7",
+          "a": [
+            34,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b7",
+          "a": [
+            30,
+            95
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a1",
+      "ballon": "a1"
+    },
+    {
+      "texte": "Is Istanbul 2005 the greatest comeback ever?",
+      "type": "terrain",
+      "titre": "MIRACLE OF ISTANBUL",
+      "mouvements": [
+        {
+          "id": "a8",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "stats": [
+        {
+          "label": "Time",
+          "valeur": "6",
+          "unite": "min"
+        },
+        {
+          "label": "Score",
+          "valeur": "3-3",
+          "unite": ""
+        }
+      ],
+      "ballon": "a8"
+    }
+  ],
+  "youtube": {
+    "titre": "How Gerrard Sparked the 2005 Istanbul Miracle",
+    "description": "Down 3-0 at halftime, Liverpool scored three goals in six minutes to pull off the Miracle of Istanbul against AC Milan. Steven Gerrard, Vladimír Šmicer, and Xabi Alonso changed football history.",
+    "hashtags": [
+      "#Liverpool",
+      "#ChampionsLeague",
+      "#Gerrard"
+    ]
+  },
+  "tiktok": {
+    "description": "Three goals in six minutes down 3-0 in Istanbul! Is this the greatest comeback in football history?",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#Gerrard",
+      "#ChampionsLeague",
+      "#FootballRemontada"
+    ]
+  },
+  "instagram": {
+    "description": "Down 3-0 at halftime, Steven Gerrard rallied Liverpool to score three goals in six minutes in the 2005 Champions League final. Send this to a friend who never gives up on a match!",
+    "hashtags": [
+      "#Liverpool",
+      "#Gerrard",
+      "#MiracleOfIstanbul",
+      "#UCLFinal"
+    ]
+  }
+}

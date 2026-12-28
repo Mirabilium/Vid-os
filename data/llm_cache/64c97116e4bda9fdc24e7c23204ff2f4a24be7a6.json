@@ -1,0 +1,141 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You lose the ball and instantly throw your hands up instead of sprinting back.",
+    "You walk back while your teammate sprints forty yards to fix your mistake.",
+    "You blame the referee while the counter-attack destroys your entire defense.",
+    "You choose complaining over running every single time you lose possession.",
+    "You stop moving the second you lose the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bukayo Saka Recovery Sprint vs The Blamer",
+  "accroche": {
+    "petit": "You lose the ball",
+    "grand": "and complain to the ref."
+  },
+  "plans": [
+    {
+      "texte": "You lose the ball and immediately throw your hands up at the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "bras_leves",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "etape": 1
+    },
+    {
+      "texte": "Your teammate watches you complain while sprinting forty yards to save you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.4,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "SAKA RECOVERY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom",
+      "etape": 2
+    },
+    {
+      "texte": "One mentality builds a legacy. The other fades into the background.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "celebre",
+          "vers": 0.27,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "tete_basse",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "effet": "impact",
+      "etape": 3
+    },
+    {
+      "texte": "Which player are you on Sunday?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Bukayo Saka Recovery Sprint vs The Blamer",
+    "description": "Two mentalities on the pitch. Which one defines your game?",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#FootballMentality",
+      "#SoccerTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to the teammate who always complains to the ref instead of running back.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The recovery sprint vs the hands-on-hips winger. Send this to your teammate who never tracks back.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#ArsenalFC",
+      "#FootballCulture",
+      "#PremierLeague"
+    ]
+  }
+}

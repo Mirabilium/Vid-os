@@ -1,0 +1,307 @@
+{
+  "accroches_testees": [
+    "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out.",
+    "You commit to the tackle, and Yamal is already gone.",
+    "You think you trapped Yamal, but you just opened the pitch.",
+    "You step to press Yamal, and your defense collapses.",
+    "You blink on the touchline, and Yamal leaves you behind."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Lamine Yamal Half-Turn Trap",
+  "accroche": {
+    "petit": "You step to press",
+    "grand": "he turns you inside out"
+  },
+  "compteur": 3,
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "WIDE POSITION",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "cb1",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 80
+        },
+        {
+          "id": "cb2",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 80
+        },
+        {
+          "id": "lb",
+          "equipe": "A",
+          "n": 3,
+          "x": 10,
+          "y": 60
+        },
+        {
+          "id": "rb",
+          "equipe": "A",
+          "n": 2,
+          "x": 58,
+          "y": 60
+        },
+        {
+          "id": "cm1",
+          "equipe": "A",
+          "n": 6,
+          "x": 30,
+          "y": 60
+        },
+        {
+          "id": "cm2",
+          "equipe": "A",
+          "n": 8,
+          "x": 38,
+          "y": 60
+        },
+        {
+          "id": "lw",
+          "equipe": "A",
+          "nom": "Raphinha",
+          "n": 11,
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "cf",
+          "equipe": "A",
+          "nom": "Ansu Fati",
+          "n": 9,
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "yamal",
+          "equipe": "A",
+          "nom": "Lamine Yamal",
+          "n": 19,
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 2,
+          "x": 55,
+          "y": 38
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 4,
+          "x": 42,
+          "y": 25
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 5,
+          "x": 26,
+          "y": 25
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 3,
+          "x": 12,
+          "y": 38
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "yamal",
+          "a": [
+            60,
+            32
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "yamal",
+          "style": "passe"
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 25,
+          "w": 18,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "high on flank",
+          "sur": "yamal"
+        }
+      ],
+      "ballon": "cm1",
+      "focus": "yamal",
+      "etape": 1
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "d1",
+          "a": [
+            58,
+            34
+          ]
+        },
+        {
+          "id": "yamal",
+          "a": [
+            60,
+            32
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "yamal",
+          "a": [
+            58,
+            34
+          ],
+          "style": "adverse"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "baiting press",
+          "sur": "yamal"
+        }
+      ],
+      "ballon": "yamal",
+      "focus": "d1",
+      "etape": 2
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "yamal",
+          "a": [
+            54,
+            26
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            58,
+            32
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "yamal",
+          "a": [
+            54,
+            26
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 45,
+          "y": 15,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "ACRES"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "shoulder drop",
+          "sur": "yamal"
+        }
+      ],
+      "ballon": "yamal",
+      "focus": "yamal",
+      "etape": 3
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Receive wide on the flank.",
+        "Bait the left-back to press.",
+        "Spin into acres of space."
+      ],
+      "ballon": [
+        54,
+        26
+      ]
+    }
+  ],
+  "texte": "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out. Case one. He holds the flank. Case two. He invites your left-back to step tight. Case three. One shoulder drop unlocks the low block. Send this to the teammate who lunges too fast.",
+  "youtube": {
+    "titre": "The Lamine Yamal Trap",
+    "description": "How Lamine Yamal uses a simple shoulder drop to break low blocks. Watch the exact tactical breakdown.",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#Tactics",
+      "#LaLiga"
+    ]
+  },
+  "tiktok": {
+    "description": "How Lamine Yamal breaks every low block in 2026. Send this to a defender.",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#HansiFlick",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The exact half-turn trap that left defenders behind in La Liga. Send this to your fullback.",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#Tactics",
+      "#FootballAnalysis"
+    ]
+  }
+}

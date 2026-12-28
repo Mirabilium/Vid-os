@@ -1,0 +1,240 @@
+{
+  "accroches_testees": [
+    "You step up to take the winning penalty.",
+    "Clint Eastwood stops penalties without moving.",
+    "You face the deadliest goalkeeper in history.",
+    "Clint Eastwood blocks shots with a stare.",
+    "You take a penalty against Clint Eastwood."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clint Eastwood Stares Down Penalty Takers",
+  "accroche": {
+    "petit": "You face",
+    "grand": "Clint Eastwood"
+  },
+  "plans": [
+    {
+      "texte": "You step up to take the winning penalty, but the goalkeeper refuses to move.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He stares through your soul without blinking an inch.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Even Medusa turned to stone when he glared back.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You shoot blind because you never look him in the eyes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He catches the ball with a slow-motion squint.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to a friend who always misses penalties.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Clint Eastwood as a Goalkeeper",
+    "description": "What happens when Clint Eastwood faces a penalty kick? Pure western chaos.",
+    "hashtags": [
+      "#ClintEastwood",
+      "#Goalkeeper",
+      "#Penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "When Clint Eastwood is your goalkeeper, nobody scores. Send this to your worst penalty taker.",
+    "hashtags": [
+      "#ClintEastwood",
+      "#Football",
+      "#Goalkeeper"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate staredown on the goal line. Tag a teammate who would miss under this glare.",
+    "hashtags": [
+      "#ClintEastwood",
+      "#Soccer",
+      "#Penalty"
+    ]
+  }
+}

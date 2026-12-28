@@ -1,0 +1,126 @@
+{
+  "accroches_testees": [
+    "You stare at your phone while your rival plays the match.",
+    "Your phone screen shows your face, but his mind is already on the pitch.",
+    "You check your notifications in the tunnel.",
+    "You worry about your followers before kickoff.",
+    "You touch your screen while he stares through concrete."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tunnel Stare",
+  "accroche": {
+    "petit": "THE TUNNEL",
+    "grand": "STARE"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "texte": "You check your phone before the derby starts."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      },
+      "texte": "Your opponent stares straight through the concrete wall."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "texte": "He already won this game in his head."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "texte": "Now face him."
+    }
+  ],
+  "youtube": {
+    "titre": "The Tunnel Stare",
+    "description": "Two players stand in the stadium tunnel before a derby. Send this to your most focused teammate.",
+    "hashtags": [
+      "#football",
+      "#derby",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Two players in the tunnel before a derby. Which one are you? Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "The tunnel stare before a massive derby. Send this to the most focused player you know.",
+    "hashtags": [
+      "#football",
+      "#matchday",
+      "#soccer"
+    ]
+  }
+}

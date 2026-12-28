@@ -1,0 +1,129 @@
+{
+  "accroches_testees": [
+    "You just drew at home, and your instinct defines your ceiling.",
+    "Referees don't lose games, your missed duels do.",
+    "You blame the ref, but your mirror shows the truth.",
+    "The excuse generator or the mirror: which one are you?",
+    "Your post-match reaction decides if you win or fade."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Mirror vs The Excuse Generator",
+  "accroche": {
+    "petit": "You just drew at home.",
+    "grand": "Your reaction defines your ceiling."
+  },
+  "plans": [
+    {
+      "texte": "You just drew at home. Your reaction defines your ceiling.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "MIRROR",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "vers": 0.72,
+          "label": "EXCUSE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "One reviews every lost duel. He builds his wall.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "vers": 0.27,
+          "label": "MIRROR",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.5,
+          "texte": "GROWTH"
+        }
+      ]
+    },
+    {
+      "texte": "The other scrolls for a referee mistake. He stays stuck.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "vers": 0.72,
+          "label": "EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1,
+          "texte": "BLAME"
+        }
+      ]
+    },
+    {
+      "texte": "Ninety-two percent quit before the growth starts. Are you building?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "92",
+        "unite": "%",
+        "label": "quit early"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Mirror vs The Excuse Generator",
+    "description": "Your post-match reaction defines your career ceiling. Are you building or blaming?",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#bellingham"
+    ]
+  },
+  "tiktok": {
+    "description": "Your post-match reaction defines your career ceiling. Send this to the teammate who always blames the ref.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "Your post-match reaction defines your career ceiling. Tag a teammate who needs to look in the mirror.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#growth"
+    ]
+  }
+}

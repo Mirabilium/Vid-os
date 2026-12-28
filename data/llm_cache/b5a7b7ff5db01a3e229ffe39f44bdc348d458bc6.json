@@ -1,0 +1,211 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You face a falling asteroid and punch it for a corner.",
+    "Stopping a meteor requires pure composure.",
+    "Why catch a space rock when you can parry it?",
+    "You stare down an asteroid and scream for defensive cover.",
+    "Your defense faces a falling meteor and demands a wall."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Asteroid Clearance",
+  "accroche": {
+    "petit": "Facing an asteroid",
+    "grand": "You demand a corner"
+  },
+  "plans": [
+    {
+      "texte": "You face an asteroid and immediately signal for a corner.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "goalie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Medusa stares from the box, but you never lift your eyes.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "goalie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 1
+    },
+    {
+      "texte": "Zeus blows the whistle for a tactical foul.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "goalie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "etape": 2
+    },
+    {
+      "texte": "Then the space rock drops, and you calmly claim it.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "goalie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 3
+    },
+    {
+      "texte": "Send this to your keeper who still blames the defense.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "goalie",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Asteroid Clearance",
+    "description": "When a goalkeeper faces an interstellar space rock instead of a penalty kick.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "Goalkeeper claims an asteroid out of the air. Send this to your keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  },
+  "instagram": {
+    "description": "Interstellar space rock meets Sunday league logic. Send this to your teammate who never passes.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  }
+}

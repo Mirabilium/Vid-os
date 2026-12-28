@@ -1,0 +1,315 @@
+{
+  "triple": true,
+  "promesse": "how six goals erase four goals in seven minutes",
+  "accroches_testees": [
+    "You lead by four goals.",
+    "You freeze with a four goal lead.",
+    "Four goals up and you panic.",
+    "You own a four goal cushion.",
+    "Four goals ahead and you collapse."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Camp Nou Collapse",
+  "accroche": {
+    "petit": "Four goals up,",
+    "grand": "you completely freeze."
+  },
+  "equipes": {
+    "A": {
+      "nom": "Paris",
+      "couleur": "#004170"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You hold a four goal lead.",
+      "type": "terrain",
+      "titre": "FOUR GOAL CUSHION",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 3,
+          "x": 28,
+          "y": 75
+        },
+        {
+          "id": "d3",
+          "equipe": "A",
+          "n": 4,
+          "x": 40,
+          "y": 75
+        },
+        {
+          "id": "d4",
+          "equipe": "A",
+          "n": 5,
+          "x": 53,
+          "y": 70
+        },
+        {
+          "id": "f1",
+          "equipe": "B",
+          "n": 9,
+          "nom": "Suárez",
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "f2",
+          "equipe": "B",
+          "n": 10,
+          "nom": "Messi",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "f3",
+          "equipe": "B",
+          "n": 11,
+          "nom": "Neymar",
+          "x": 18,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "f1",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "f1",
+          "a": [
+            34,
+            10
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 25,
+          "y": 5,
+          "w": 18,
+          "h": 15,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "ballon": "f1",
+      "stats": [
+        {
+          "label": "Aggregate",
+          "valeur": "4-1",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "One mistake starts the panic.",
+      "type": "terrain",
+      "titre": "EARLY BLOW",
+      "mouvements": [
+        {
+          "id": "f1",
+          "a": [
+            34,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "f1",
+          "a": [
+            34,
+            8
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "f1",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "3rd",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Watch how seven minutes destroy everything.",
+      "type": "terrain",
+      "titre": "SEVEN MINUTES",
+      "mouvements": [
+        {
+          "id": "f3",
+          "a": [
+            18,
+            30
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "f3",
+          "a": [
+            18,
+            30
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "f3",
+      "stats": [
+        {
+          "label": "Late goals",
+          "valeur": "3",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Neymar strikes twice from nowhere.",
+      "type": "terrain",
+      "titre": "NEYMAR STRIKES",
+      "pions": [
+        {
+          "id": "f3",
+          "equipe": "B",
+          "n": 11,
+          "nom": "Neymar",
+          "x": 18,
+          "y": 30
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "f3",
+          "a": [
+            18,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "f3",
+          "a": [
+            18,
+            15
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "f3",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "88th",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Sergi Roberto seals the miracle.",
+      "type": "terrain",
+      "titre": "THE WINNER",
+      "pions": [
+        {
+          "id": "f4",
+          "equipe": "B",
+          "n": 20,
+          "nom": "Roberto",
+          "x": 40,
+          "y": 25
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "f4",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "f4",
+          "a": [
+            34,
+            10
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "f4",
+      "stats": [
+        {
+          "label": "Final score",
+          "valeur": "6-5",
+          "unite": ""
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 2017 Camp Nou Collapse",
+    "description": "How a four-goal lead vanished in seven minutes at the Camp Nou.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#Neymar"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to a friend who still defends a four-goal lead. Four goals up and total collapse.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#CampNou"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to your friend who shuts down the game too early. How did Paris blow a four-goal lead in seven minutes?",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#Neymar"
+    ]
+  }
+}

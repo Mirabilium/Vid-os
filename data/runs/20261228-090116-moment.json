@@ -1,0 +1,440 @@
+{
+  "id": "20261228-090116-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-28T09:01:16+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "The 2017 Camp Nou Collapse",
+    "histoire": "Paris Saint-Germain arrives with a four-goal lead against Barcelona, only to concede three late goals in seven minutes to throw away the tie.",
+    "premiere_phrase": "You hold a four-goal cushion, and you decide to defend your own penalty spot for ninety minutes.",
+    "recherche_wikipedia": [
+      "Barcelona 6–1 Paris Saint-Germain (2017 UEFA Champions League)",
+      "Neymar"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "de3febf61bd4"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "The 2017 Camp Nou Collapse",
+    "faits_verifies": [
+      "Paris Saint-Germain won the first leg of the 2016-17 UEFA Champions League round of sixteen against Barcelona four to zero at the Parc des Princes on fourteen February 2017. [A1]",
+      "The second leg was played on eight March 2017 at the Camp Nou in Barcelona. [A1]",
+      "Luis Suárez scored the first goal of the match for Barcelona in the third minute. [A1]",
+      "Layvin Kurzawa scored an own goal for Paris Saint-Germain in the fortieth minute. [A1]",
+      "Lionel Messi scored a penalty kick five minutes after the restart in the second half. [A1]",
+      "Edinson Cavani scored Paris Saint-Germain's only goal in the sixty-second minute. [A1]",
+      "Neymar scored from a free kick in the eighty-eighth minute and a penalty kick in the first minute of injury time. [A1]",
+      "Sergi Roberto scored Barcelona's sixth goal in the fifth minute of injury time to win the match six to one and six to five on aggregate. [A1]",
+      "(anecdote) Barcelona fans celebrated the victory so intensely that it was described by observers as a micro earthquake. [A1]",
+      "(anecdote) Paris Saint-Germain striker Edinson Cavani stated in October 2022 that he was so affected by the defeat that he needed psychological therapy to overcome the shock. [A1]",
+      "(anecdote) One of the tie's main protagonists, Neymar, moved from Barcelona to Paris Saint-Germain in August 2017 for a world record transfer fee. [A1]"
+    ],
+    "anecdotes": [
+      "Barcelona fans celebrated the victory so intensely that it was described by observers as a micro earthquake. [A1]",
+      "Paris Saint-Germain striker Edinson Cavani stated in October 2022 that he was so affected by the defeat that he needed psychological therapy to overcome the shock. [A1]",
+      "One of the tie's main protagonists, Neymar, moved from Barcelona to Paris Saint-Germain in August 2017 for a world record transfer fee. [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Luis Enrique",
+        "etiquette": "Barcelona manager"
+      },
+      {
+        "nom": "Neymar",
+        "etiquette": "Brazilian forward"
+      },
+      {
+        "nom": "Deniz Aytekin",
+        "etiquette": "Match referee"
+      }
+    ],
+    "citations": [
+      {
+        "texte": "If they can score four we can score six.",
+        "auteur": "Luis Enrique",
+        "source": "A1"
+      }
+    ],
+    "nuances": "Subsequent analyses suggested that Paris Saint-Germain would have won on aggregate had the VAR system been in use, and the refereeing decisions by Deniz Aytekin faced severe criticism from the international press and an official PSG complaint.",
+    "archives": [
+      "Camp Nou stadium architecture",
+      "FC Barcelona football team 2017",
+      "Paris Saint Germain FC match action",
+      "Neymar da Silva Santos Junior"
+    ],
+    "sources": [
+      {
+        "titre": "FC Barcelona 6–1 Paris Saint-Germain FC",
+        "url": "https://en.wikipedia.org/wiki/FC_Barcelona_6%E2%80%931_Paris_Saint-Germain_FC"
+      },
+      {
+        "titre": "2026 UEFA Champions League final",
+        "url": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final"
+      },
+      {
+        "titre": "Ligue des champions de l'UEFA 2024-2025",
+        "url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_de_l%27UEFA_2024-2025"
+      }
+    ],
+    "articles_images": [
+      "Barça_6_-_PSG_1;_Dimecres_8_de_març_de_2017.jpg",
+      "Logo_Champions_League_2021.svg"
+    ]
+  },
+  "script": {
+    "triple": false,
+    "promesse": "how six goals erase four goals in seven minutes",
+    "accroches_testees": [
+      "You lead by four goals.",
+      "You freeze with a four goal lead.",
+      "Four goals up and you panic.",
+      "You own a four goal cushion.",
+      "Four goals ahead and you collapse."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 2017 Camp Nou Collapse",
+    "accroche": {
+      "petit": "Four goals up,",
+      "grand": "you completely freeze."
+    },
+    "equipes": {
+      "A": {
+        "nom": "Paris",
+        "couleur": "#004170"
+      },
+      "B": {
+        "nom": "Barcelona",
+        "couleur": "#a50044"
+      }
+    },
+    "plans": [
+      {
+        "texte": "You hold a four goal lead.",
+        "type": "terrain",
+        "titre": "FOUR GOAL CUSHION",
+        "pions": [
+          {
+            "id": "g1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "d1",
+            "equipe": "A",
+            "n": 2,
+            "x": 15.0,
+            "y": 70.0
+          },
+          {
+            "id": "d2",
+            "equipe": "A",
+            "n": 3,
+            "x": 28.0,
+            "y": 75.0
+          },
+          {
+            "id": "d3",
+            "equipe": "A",
+            "n": 4,
+            "x": 40.0,
+            "y": 75.0
+          },
+          {
+            "id": "d4",
+            "equipe": "A",
+            "n": 5,
+            "x": 53.0,
+            "y": 70.0
+          },
+          {
+            "id": "f1",
+            "equipe": "B",
+            "n": 9,
+            "nom": "Suárez",
+            "x": 34.0,
+            "y": 15.0
+          },
+          {
+            "id": "f2",
+            "equipe": "B",
+            "n": 10,
+            "nom": "Messi",
+            "x": 50.0,
+            "y": 20.0
+          },
+          {
+            "id": "f3",
+            "equipe": "B",
+            "n": 11,
+            "nom": "Neymar",
+            "x": 18.0,
+            "y": 20.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "f1",
+            "a": [
+              34.0,
+              10.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "f1",
+            "a": [
+              34,
+              10
+            ],
+            "style": "course"
+          }
+        ],
+        "zones": [
+          {
+            "x": 25,
+            "y": 5,
+            "w": 18,
+            "h": 15,
+            "couleur": "vert",
+            "label": "GOAL"
+          }
+        ],
+        "ballon": "f1",
+        "stats": [
+          {
+            "label": "Aggregate",
+            "valeur": "4-1",
+            "unite": ""
+          }
+        ],
+        "etiquettes": []
+      },
+      {
+        "texte": "One mistake starts the panic.",
+        "type": "terrain",
+        "titre": "EARLY BLOW",
+        "mouvements": [
+          {
+            "id": "f1",
+            "a": [
+              34.0,
+              8.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "f1",
+            "a": [
+              34,
+              8
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "f1",
+        "stats": [
+          {
+            "label": "Minute",
+            "valeur": "3rd",
+            "unite": ""
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Watch how seven minutes destroy everything.",
+        "type": "terrain",
+        "titre": "SEVEN MINUTES",
+        "mouvements": [
+          {
+            "id": "f3",
+            "a": [
+              18.0,
+              30.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "f3",
+            "a": [
+              18,
+              30
+            ],
+            "style": "danger"
+          }
+        ],
+        "ballon": "f3",
+        "stats": [
+          {
+            "label": "Late goals",
+            "valeur": "3",
+            "unite": ""
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Neymar strikes twice from nowhere.",
+        "type": "terrain",
+        "titre": "NEYMAR STRIKES",
+        "pions": [
+          {
+            "id": "f3",
+            "equipe": "B",
+            "n": 11,
+            "nom": "Neymar",
+            "x": 18.0,
+            "y": 30.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "f3",
+            "a": [
+              18.0,
+              15.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "f3",
+            "a": [
+              18,
+              15
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "f3",
+        "stats": [
+          {
+            "label": "Minute",
+            "valeur": "88th",
+            "unite": ""
+          }
+        ],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Sergi Roberto seals the miracle.",
+        "type": "terrain",
+        "titre": "THE WINNER",
+        "pions": [
+          {
+            "id": "f4",
+            "equipe": "B",
+            "n": 20,
+            "nom": "Roberto",
+            "x": 40.0,
+            "y": 25.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "f4",
+            "a": [
+              34.0,
+              10.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "f4",
+            "a": [
+              34,
+              10
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "f4",
+        "stats": [
+          {
+            "label": "Final score",
+            "valeur": "6-5",
+            "unite": ""
+          }
+        ],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "youtube": {
+      "titre": "The 2017 Camp Nou Collapse",
+      "description": "How a four-goal lead vanished in seven minutes at the Camp Nou.",
+      "hashtags": [
+        "#Barcelona",
+        "#PSG",
+        "#ChampionsLeague",
+        "#Neymar"
+      ]
+    },
+    "tiktok": {
+      "description": "Send this to a friend who still defends a four-goal lead. Four goals up and total collapse.",
+      "hashtags": [
+        "#Barcelona",
+        "#PSG",
+        "#ChampionsLeague",
+        "#CampNou"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to your friend who shuts down the game too early. How did Paris blow a four-goal lead in seven minutes?",
+      "hashtags": [
+        "#Barcelona",
+        "#PSG",
+        "#ChampionsLeague",
+        "#Neymar"
+      ]
+    },
+    "narration": "You hold a four goal lead. One mistake starts the panic. Watch how seven minutes destroy everything. Neymar strikes twice from nowhere. Sergi Roberto seals the miracle.",
+    "compteur": 0,
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop faible car le texte à l'écran répète en grande partie la voix off et le premier plan manque d'action visuelle percutante pour stopper le scroll. Le scénario respecte bien les faits et monte en intensité vers la remontada, mais les mouvements sur le terrain doivent être plus dynamiques pour coller au rythme du commentaire."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

@@ -1,0 +1,76 @@
+{
+  "accroches_testees": [
+    "You spend the pre-match checking your phone while he stares through walls.",
+    "Your phone screen lights up while his mind reads the pitch.",
+    "You scroll through social media before kickoff while he burns inside.",
+    "You stare at your display while your rival lives the game.",
+    "You check notifications while he absorbs the stadium silence."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tunnel Stare",
+  "accroche": {
+    "petit": "THE PHONE GLOW",
+    "grand": "VS THE CONCRETE WALL"
+  },
+  "plans": [
+    {
+      "texte": "You spend the pre-match checking your phone.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "While your opponent plays the entire match in his head.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Tunnel Stare",
+    "description": "Two players approach the derby with entirely different minds. Send this to your most focused teammate.",
+    "hashtags": [
+      "#football",
+      "#derby",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Two players approach the derby with entirely different minds. Send this to your most focused teammate. #football #derby #mindset",
+    "hashtags": [
+      "#football",
+      "#derby",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Two players approach the derby with entirely different minds. Send this to your most focused teammate. Tag your obsessed teammate. #football #derby #mindset",
+    "hashtags": [
+      "#football",
+      "#derby",
+      "#mindset"
+    ]
+  }
+}

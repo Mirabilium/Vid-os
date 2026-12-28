@@ -1,0 +1,359 @@
+{
+  "accroches_testees": [
+    "You're down three-nil in a final, so you celebrate.",
+    "Down three goals at half-time, you start celebrating.",
+    "You are losing a European final and celebrating early.",
+    "Trailing three-nil in Istanbul, you start waving arms.",
+    "You're down three-nil, yet you spark a comeback."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Six-Minute Spark: Gerrard 2005",
+  "accroche": {
+    "petit": "DOWN THREE-NIL",
+    "grand": "YOU START CELEBRATING"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#c8102e"
+    },
+    "B": {
+      "nom": "AC Milan",
+      "couleur": "#fb090b"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE MIRACLE",
+      "texte": "You're down three-nil in a European final, so you start celebrating a simple header.",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95,
+          "nom": "Dudek"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 60,
+          "nom": "Gerrard"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10,
+          "nom": "Dida"
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 30,
+          "y": 30,
+          "nom": "Maldini"
+        },
+        {
+          "id": "b21",
+          "equipe": "B",
+          "n": 21,
+          "x": 40,
+          "y": 35,
+          "nom": "Crespo"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a8",
+          "a": [
+            34,
+            45
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a8",
+          "a": [
+            34,
+            45
+          ],
+          "style": "course"
+        }
+      ],
+      "zones": [
+        {
+          "x": 25,
+          "y": 40,
+          "w": 20,
+          "h": 20,
+          "couleur": "vert",
+          "label": "BOX"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "Gerrard header",
+          "sur": "a8"
+        }
+      ],
+      "ballon": "a8",
+      "focus": "a8"
+    },
+    {
+      "type": "terrain",
+      "titre": "WAVING ARMS",
+      "texte": "Before the ball even hits the net, you wave your arms at the crowd.",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 45,
+          "nom": "Gerrard"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 30,
+          "y": 30
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Call the crowd",
+          "sur": "a8"
+        }
+      ],
+      "ballon": [
+        34,
+        42
+      ],
+      "focus": "a8"
+    },
+    {
+      "type": "terrain",
+      "titre": "THREE GOALS",
+      "texte": "That instant belief sparks three goals in six minutes.",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 45,
+          "nom": "Gerrard"
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 20,
+          "y": 48,
+          "nom": "Šmicer"
+        },
+        {
+          "id": "a14",
+          "equipe": "A",
+          "n": 14,
+          "x": 48,
+          "y": 50,
+          "nom": "Alonso"
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a7",
+          "a": [
+            25,
+            38
+          ]
+        },
+        {
+          "id": "a14",
+          "a": [
+            34,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a7",
+          "a": [
+            25,
+            38
+          ],
+          "style": "tir"
+        },
+        {
+          "de": "a14",
+          "a": [
+            34,
+            35
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Three goals",
+          "sur": "a7"
+        }
+      ],
+      "ballon": "a7",
+      "focus": "a7"
+    },
+    {
+      "type": "terrain",
+      "titre": "PENALTY HERO",
+      "texte": "Extra time solves nothing, then your keeper seals it.",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95,
+          "nom": "Dudek"
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 34,
+          "y": 20,
+          "nom": "Shevchenko"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b7",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b7",
+          "a": [
+            34,
+            15
+          ],
+          "style": "tir"
+        }
+      ],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Dudek save",
+          "sur": "a1"
+        }
+      ],
+      "ballon": "b7",
+      "focus": "a1"
+    },
+    {
+      "type": "terrain",
+      "titre": "ISTANBUL",
+      "texte": "Send this to the teammate who celebrates too early.",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95,
+          "nom": "Dudek"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 34,
+          "y": 45,
+          "nom": "Gerrard"
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [
+        {
+          "texte": "Pure belief",
+          "sur": "a8"
+        }
+      ],
+      "ballon": "a8",
+      "focus": "a8"
+    }
+  ],
+  "youtube": {
+    "titre": "The Six-Minute Spark: Gerrard 2005",
+    "description": "How Liverpool captain Steven Gerrard sparked a historic Champions League comeback in Istanbul.",
+    "hashtags": [
+      "#Gerrard",
+      "#Liverpool",
+      "#ChampionsLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "You're down three-nil in a European final, so you start celebrating a simple header. Steven Gerrard 2005.",
+    "hashtags": [
+      "#Gerrard",
+      "#Liverpool",
+      "#Istanbul"
+    ]
+  },
+  "instagram": {
+    "description": "You're down three-nil in a European final, so you start celebrating a simple header. Send this to your most optimistic teammate.",
+    "hashtags": [
+      "#Gerrard",
+      "#Liverpool",
+      "#ChampionsLeague"
+    ]
+  }
+}

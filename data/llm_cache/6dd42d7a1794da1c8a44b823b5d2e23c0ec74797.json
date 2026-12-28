@@ -1,0 +1,174 @@
+{
+  "accroches_testees": [
+    "You want a Panenka but lack the nerve.",
+    "You chip the final penalty and walk away.",
+    "You win the title by missing on purpose.",
+    "You refuse glory to carry the silence.",
+    "You choose the chip when everyone shoots hard."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 92nd-Minute Panenka",
+  "accroche": {
+    "petit": "THE FINAL PENALTY",
+    "grand": "CHIP IT OR BLAST IT"
+  },
+  "triple": true,
+  "promesse": "Walk away alone down the tunnel while teammates celebrate.",
+  "plans": [
+    {
+      "texte": "You want the glory, but lack the cold blood.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "One soft touch decides the entire season.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Watch who walks away before the whistle.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The ball lands softly in the keeper's hands.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The final whistle blows to endless noise.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "You walk off alone down the dark tunnel.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.2,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 92nd-Minute Panenka",
+    "description": "You step up to take the penalty that wins the title, but chip it softly.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#panenka",
+      "#penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "You want the glory of a Panenka, but lack the cold blood to live with the miss.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#panenka",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "You want the glory of a Panenka, but lack the cold blood to live with the miss. Send this to the teammate who would actually try it.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#panenka",
+      "#champions"
+    ]
+  }
+}

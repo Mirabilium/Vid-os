@@ -1,0 +1,321 @@
+{
+  "id": "20261228-084528-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-28T08:45:28+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "Erling Haaland vs Medusa",
+    "histoire": "Erling Haaland faces Medusa in a high-stakes mythological showdown, completely immune to her petrifying gaze simply because he refuses to look up when taking his shot. He buries the volley into the top corner without ever making eye contact.",
+    "premiere_phrase": "You want to beat Medusa, but you never lift your head when you strike.",
+    "recherche_wikipedia": [
+      "Medusa",
+      "Erling Haaland"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "73a7eae05784"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You want to beat Medusa, but you never lift your head when you strike.",
+      "You face Medusa, yet you score without ever looking up.",
+      "You have zero fear of stone statues when your eyes stay fixed on the turf.",
+      "You step into the mythic arena blind to snakes and magic.",
+      "You shatter ancient curses by refusing to change your bad habits."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Erling Haaland vs Medusa",
+    "accroche": {
+      "petit": "Never look up",
+      "grand": "Medusa stands no chance"
+    },
+    "plans": [
+      {
+        "texte": "You want to beat Medusa, but you never lift your head when you strike.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "erling",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.45",
+            "0.7"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Her petrifying stare turns every single hero straight into solid rock.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "medusa",
+            "x": 0.7,
+            "prof": 0.5,
+            "vers": 0.4,
+            "action": "garde",
+            "maillot": "#2d5a27",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.7",
+            "0.5"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "But here is the catch about your terrible tunnel vision.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "erling",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.45",
+            "0.7"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "You never check where the keeper stands before you blast the ball.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "erling",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.45",
+            "0.7"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "So her deadly gaze hits nothing except your flying laces.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "medusa",
+            "x": 0.7,
+            "prof": 0.5,
+            "vers": 0.4,
+            "action": "triste",
+            "maillot": "#2d5a27",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.7",
+            "0.5"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "The volley hits the top corner while you still stare at the grass.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "erling",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.5",
+            "0.5"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to the teammate who refuses to pass.",
+        "type": "pixel",
+        "decor": "temple",
+        "personnages": [
+          {
+            "id": "erling",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            "0.5",
+            "0.5"
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Erling Haaland vs Medusa",
+      "description": "How to defeat ancient monsters with zero vision.",
+      "hashtags": [
+        "#Haaland",
+        "#Football",
+        "#Mythology"
+      ]
+    },
+    "tiktok": {
+      "description": "You want to beat Medusa, but you never lift your head when you strike.",
+      "hashtags": [
+        "#Haaland",
+        "#Football",
+        "#Soccer"
+      ]
+    },
+    "instagram": {
+      "description": "When tunnel vision saves you from ancient curses. Send this to your striker friend.",
+      "hashtags": [
+        "#Haaland",
+        "#Football",
+        "#Striker"
+      ]
+    },
+    "narration": "You want to beat Medusa, but you never lift your head when you strike. Her petrifying stare turns every single hero straight into solid rock. But here is the catch about your terrible tunnel vision. You never check where the keeper stands before you blast the ball. So her deadly gaze hits nothing except your flying laces. The volley hits the top corner while you still stare at the grass. Send this to the teammate who refuses to pass.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 14,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est bonne mais perd des points car elle pose directement le problème sans contexte visuel assez fort pour couper le scroll. Le scénario est bien rythmé et chaque plan illustre parfaitement le propos, mais le plan 6 et 7 se ressemblent un peu trop au niveau de la célébration."
+    },
+    "note": 89,
+    "sain": true
+  },
+  "refus": "89/100 au mieux"
+}

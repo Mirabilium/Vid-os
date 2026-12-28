@@ -1,0 +1,203 @@
+{
+  "accroches_testees": [
+    "You hold the contract pen, but signing leaves your friend behind.",
+    "Sign the pro deal and your teammate goes home forever.",
+    "Would you trade your best friend for a pro contract?",
+    "One contract on the desk, but only one spot available.",
+    "He froze above the paper for ten straight minutes."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Contract Pen Choice",
+  "accroche": {
+    "petit": "THE FINAL SIGNATURE",
+    "grand": "FRIEND OR CAREER?"
+  },
+  "triple": true,
+  "promesse": "What Mateo chooses and how history repeats ten years later.",
+  "plans": [
+    {
+      "texte": "You hold the contract pen.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.4,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "One signature sends your teammate home.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "Watch what Mateo chooses next.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.35,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "determine",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "friend",
+          "x": 0.65,
+          "prof": 0.7,
+          "vers": 0.3,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He drops the pen in silence.",
+      "type": "cartes",
+      "cartes": [
+        {
+          "haut": "Decision · Locker Room",
+          "grand": "No Contract",
+          "coin": "Loyalty"
+        }
+      ]
+    },
+    {
+      "texte": "They walk out together instead.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "friend",
+          "x": 0.55,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Ten years later, Mateo returns.",
+      "type": "texte",
+      "lignes": [
+        "10 YEARS",
+        "LATER"
+      ]
+    },
+    {
+      "texte": "A teenager faces the same choice.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "kid",
+          "x": 0.4,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "mateo_old",
+          "x": 0.7,
+          "prof": 0.8,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#2b2b2b",
+          "short": "#2b2b2b",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Who gets the spot?",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "foncee",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Pro Contract Dilemma",
+    "description": "A teenage prodigy faces the ultimate career choice in an empty locker room. Would you sign the deal if it meant leaving your best friend behind?",
+    "hashtags": [
+      "#footballstories",
+      "#footballfiction",
+      "#soccerlife"
+    ]
+  },
+  "tiktok": {
+    "description": "One contract, two lifelong teammates. What would you do in this position? Send this to your duo partner.",
+    "hashtags": [
+      "#footballfiction",
+      "#footballstory",
+      "#soccertok"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate locker room choice. Would you sign or walk away together? Tag your strike partner who has your back.",
+    "hashtags": [
+      "#footballfiction",
+      "#grassrootsfootball",
+      "#footballstory"
+    ]
+  }
+}

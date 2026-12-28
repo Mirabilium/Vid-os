@@ -1,0 +1,289 @@
+{
+  "accroches_testees": [
+    "You want the glory of a Panenka, but you lack the cold blood to live with the miss.",
+    "You step up for the title-winning penalty, then you gently chip it.",
+    "You crave the legendary Panenka moment, but fear the eternal shame.",
+    "You walk away from the winning kick while your teammates celebrate.",
+    "You own the audacity to chip the keeper, but none of the courage."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 92nd-Minute Panenka",
+  "accroche": {
+    "petit": "THE 92ND MINUTE",
+    "grand": "THE PANENKA"
+  },
+  "triple": true,
+  "promesse": "Walk off alone down the tunnel while teammates celebrate the draw.",
+  "plans": [
+    {
+      "texte": "You want the glory of a Panenka.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "One soft chip decides the league.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who walks away alone.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "It lands safely in the keeper's hands.",
+      "type": " pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The final whistle blows instantly.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.8,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Teammates celebrate the bitter draw.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.9,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You walk off down the dark tunnel.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.9,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You want the glory of a Panenka.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The 92nd-Minute Panenka",
+    "description": "You step up to take the title-winning penalty. Send this to your riskiest friend.",
+    "hashtags": [
+      "#penalty",
+      "#panenka",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "You want the glory of a Panenka, but you lack the cold blood to live with the miss. Send this to the teammate who always tries too hard.",
+    "hashtags": [
+      "#penalty",
+      "#panenka",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "You step up for the final kick. Send this to your friend who would definitely miss the chip.",
+    "hashtags": [
+      "#penalty",
+      "#panenka",
+      "#football"
+    ]
+  }
+}

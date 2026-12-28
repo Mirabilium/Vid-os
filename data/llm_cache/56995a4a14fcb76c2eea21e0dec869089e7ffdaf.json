@@ -1,0 +1,186 @@
+{
+  "accroches_testees": [
+    "You step up to press Lamine Yamal and he turns you inside out.",
+    "Why do defenders keep falling for Lamine Yamal's shoulder drop?",
+    "You think you have Lamine Yamal trapped, but you're already beaten.",
+    "The simple move that makes Lamine Yamal impossible to contain.",
+    "Stop pressing Lamine Yamal or you will lose the game."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Lamine Yamal Half-Turn Trap",
+  "accroche": {
+    "petit": "You step up",
+    "grand": "He turns you inside out"
+  },
+  "compteur": 3,
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#2a2a2a"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You step up to press Lamine Yamal, but he turns you inside out.",
+      "type": "terrain",
+      "titre": "THE HALF-TURN TRAP",
+      "pions": [
+        {
+          "nom": "Lamine Yamal",
+          "poste": "Right Winger",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "nom": "LB",
+          "poste": "Left-Back",
+          "x": 58,
+          "y": 40
+        },
+        {
+          "nom": "CB",
+          "poste": "Center-Back",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "nom": "Raphinha",
+          "poste": "Forward",
+          "x": 30,
+          "y": 60
+        },
+        {
+          "nom": "Ansu Fati",
+          "poste": "Forward",
+          "x": 10,
+          "y": 30
+        }
+      ]
+    },
+    {
+      "texte": "First, Yamal holds the touchline to stretch the block.",
+      "type": "terrain",
+      "etape": 1,
+      "titre": "STRETCHING THE BLOCK",
+      "mouvements": [
+        {
+          "id": "Lamine Yamal",
+          "a": [
+            65,
+            30
+          ]
+        }
+      ],
+      "ballon": "Lamine Yamal"
+    },
+    {
+      "texte": "He baits you with a half-open body posture.",
+      "type": "terrain",
+      "etape": 2,
+      "titre": "THE BAIT",
+      "fleches": [
+        {
+          "de": "LB",
+          "a": "Lamine Yamal",
+          "style": "danger"
+        }
+      ],
+      "ballon": "Lamine Yamal"
+    },
+    {
+      "texte": "One shoulder drop, and you are completely committed.",
+      "type": "terrain",
+      "etape": 3,
+      "titre": "THE SHOULDER DROP",
+      "mouvements": [
+        {
+          "id": "LB",
+          "a": [
+            60,
+            35
+          ]
+        }
+      ],
+      "ballon": "Lamine Yamal"
+    },
+    {
+      "texte": "He spins into the space you just vacated.",
+      "type": "terrain",
+      "etape": 3,
+      "titre": "THE ESCAPE",
+      "mouvements": [
+        {
+          "id": "Lamine Yamal",
+          "a": [
+            60,
+            15
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 50,
+          "y": 5,
+          "w": 18,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "Lamine Yamal"
+    },
+    {
+      "texte": "He drives inward, breaking your entire defensive line.",
+      "type": "terrain",
+      "titre": "BREAKING THE LINE",
+      "mouvements": [
+        {
+          "id": "Lamine Yamal",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "ballon": "Lamine Yamal"
+    },
+    {
+      "texte": "The low block collapses. Send this to your left-back.",
+      "type": "liste",
+      "items": [
+        "Hold wide",
+        "Fake the turn",
+        "Drive inside"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Lamine Yamal Breaks Low Blocks",
+    "description": "Lamine Yamal's half-turn trap explained. See why defenders can't stop his signature move.",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Stop pressing Lamine Yamal. 🧠 #LamineYamal #Barcelona #FootballTactics",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "The trap that ruins every left-back. Tag a defender who needs to see this. ⚽️",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#TacticalAnalysis"
+    ]
+  }
+}

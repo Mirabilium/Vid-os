@@ -1,0 +1,198 @@
+{
+  "accroches_testees": [
+    "You step up to take the winning penalty, but the goalkeeper just stares.",
+    "Clint Eastwood never left the goal line, and nobody dared to shoot.",
+    "You face a veteran keeper who won't blink, so you miss the net.",
+    "Prime Ronaldo stood at the penalty spot, staring down a legend.",
+    "You take a penalty against a statue, and your soul crumbles."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clint Eastwood Stares Down the Penalty Taker",
+  "accroche": {
+    "petit": "You step up",
+    "grand": "GOALIE STARES THROUGH YOU"
+  },
+  "plans": [
+    {
+      "texte": "You step up to take the winning penalty.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "stryker",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Clint Eastwood stands right on the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He refuses to move a single inch.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "His intense stare shatters your confidence.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "gris",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "You completely miss the empty net.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "stryker",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your worst penalty taker.",
+      "type": "texte",
+      "lignes": [
+        "TAG YOUR",
+        "WORST SHOOTER"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Clint Eastwood in Goal",
+    "description": "When the goalkeeper refuses to move an inch during a penalty shootout.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "You step up to take the winning penalty, but Clint Eastwood is in goal. Send this to your teammate who always misses.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#goalkeeper",
+      "#clinteastwood"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate staredown on the goal line. Send this to your striker friend.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#penalty",
+      "#funny"
+    ]
+  }
+}

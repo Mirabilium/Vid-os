@@ -1,0 +1,273 @@
+{
+  "accroches_testees": [
+    "You want to beat Medusa, but you never lift your head when you strike.",
+    "You face Medusa, yet you score without ever looking up.",
+    "You have zero fear of stone statues when your eyes stay fixed on the turf.",
+    "You step into the mythic arena blind to snakes and magic.",
+    "You shatter ancient curses by refusing to change your bad habits."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Erling Haaland vs Medusa",
+  "accroche": {
+    "petit": "Never look up",
+    "grand": "Medusa stands no chance"
+  },
+  "plans": [
+    {
+      "texte": "You want to beat Medusa, but you never lift your head when you strike.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.45",
+          "0.7"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Her petrifying stare turns every single hero straight into solid rock.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "garde",
+          "maillot": "#2d5a27",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.7",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the catch about your terrible tunnel vision.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.45",
+          "0.7"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You never check where the keeper stands before you blast the ball.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.45",
+          "0.7"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "So her deadly gaze hits nothing except your flying laces.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "triste",
+          "maillot": "#2d5a27",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.7",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "The volley hits the top corner while you still stare at the grass.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.5",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who refuses to pass.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          "0.5",
+          "0.5"
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Erling Haaland vs Medusa",
+    "description": "How to defeat ancient monsters with zero vision.",
+    "hashtags": [
+      "#Haaland",
+      "#Football",
+      "#Mythology"
+    ]
+  },
+  "tiktok": {
+    "description": "You want to beat Medusa, but you never lift your head when you strike.",
+    "hashtags": [
+      "#Haaland",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When tunnel vision saves you from ancient curses. Send this to your striker friend.",
+    "hashtags": [
+      "#Haaland",
+      "#Football",
+      "#Striker"
+    ]
+  }
+}

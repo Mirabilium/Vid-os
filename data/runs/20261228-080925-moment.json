@@ -1,0 +1,384 @@
+{
+  "id": "20261228-080925-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-28T08:09:25+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-28T18:00:00+01:00",
+  "serie": "What do you do?",
+  "episode": "di-canio",
+  "script": {
+    "titre": "Empty goal. The keeper is hurt. What do you do?",
+    "plans": [
+      {
+        "texte": "The keeper's on the floor, injured. And the cross is coming to you.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "gk",
+            "equipe": "B",
+            "n": 1,
+            "x": 42.0,
+            "y": 17.0,
+            "nom": "Gerrard"
+          },
+          {
+            "id": "dic",
+            "equipe": "A",
+            "n": 10,
+            "x": 31.0,
+            "y": 17.0,
+            "nom": "Di Canio"
+          },
+          {
+            "id": "sin",
+            "equipe": "A",
+            "n": 8,
+            "x": 60.0,
+            "y": 20.0,
+            "nom": "Sinclair"
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 5,
+            "x": 25.0,
+            "y": 14.0
+          },
+          {
+            "id": "d2",
+            "equipe": "B",
+            "n": 4,
+            "x": 38.0,
+            "y": 10.0
+          },
+          {
+            "id": "d3",
+            "equipe": "B",
+            "n": 3,
+            "x": 52.0,
+            "y": 22.0
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 9,
+            "x": 22.0,
+            "y": 22.0
+          },
+          {
+            "id": "gka",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 98.0
+          }
+        ],
+        "ballon": "sin",
+        "fleches": [
+          {
+            "de": "sin",
+            "a": "dic",
+            "style": "passe"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "hurt",
+            "sur": "gk"
+          },
+          {
+            "texte": "you",
+            "sur": "dic"
+          }
+        ],
+        "focus": "dic",
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "mouvements": [],
+        "zones": []
+      },
+      {
+        "texte": "One-one. A few minutes left. What do you do?",
+        "type": "terrain",
+        "ballon": "dic",
+        "focus": "dic",
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              23.2,
+              15.2
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              39.8,
+              11.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Put it in, and you've probably won the game.",
+        "type": "terrain",
+        "ballon": "dic",
+        "fleches": [
+          {
+            "de": "dic",
+            "a": [
+              34,
+              1
+            ],
+            "style": "tir"
+          }
+        ],
+        "zones": [
+          {
+            "x": 30.5,
+            "y": 0,
+            "w": 7.5,
+            "h": 5,
+            "couleur": "vert",
+            "label": "OPEN"
+          }
+        ],
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "pions": [],
+        "mouvements": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Stop, and you're giving that goal away.",
+        "type": "terrain",
+        "ballon": "dic",
+        "etiquettes": [
+          {
+            "texte": "stop?",
+            "sur": "dic"
+          }
+        ],
+        "focus": "dic",
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              21.4,
+              16.4
+            ]
+          },
+          {
+            "id": "a2",
+            "a": [
+              23.8,
+              23.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Paolo Di Canio caught the ball. With his hands.",
+        "type": "terrain",
+        "ballon": "dic",
+        "etiquettes": [
+          {
+            "texte": "hands",
+            "sur": "dic"
+          }
+        ],
+        "focus": "dic",
+        "camera": {
+          "x": 31,
+          "y": 17,
+          "zoom": 2.0
+        },
+        "mouvements": [
+          {
+            "id": "a2",
+            "a": [
+              25.6,
+              22.0
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              19.6,
+              15.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "The Everton fans gave him an ovation. His own manager was furious.",
+        "type": "terrain",
+        "ballon": "dic",
+        "mouvements": [
+          {
+            "id": "d2",
+            "a": [
+              37.0,
+              16.0
+            ]
+          }
+        ],
+        "focus": "gk",
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "FIFA gave him its Fair Play Award. So, would you have scored?",
+        "type": "terrain",
+        "ballon": "dic",
+        "focus": "dic",
+        "camera": {
+          "x": 34,
+          "y": 16,
+          "zoom": 1.6
+        },
+        "mouvements": [
+          {
+            "id": "d2",
+            "a": [
+              38.8,
+              14.8
+            ]
+          },
+          {
+            "id": "a2",
+            "a": [
+              23.8,
+              20.8
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "equipes": {
+      "A": {
+        "nom": "West Ham",
+        "couleur": "#7a263a"
+      },
+      "B": {
+        "nom": "Everton",
+        "couleur": "#1f4fb5"
+      }
+    },
+    "accroche": {
+      "petit": "You're the striker",
+      "grand": "What do you do?"
+    },
+    "youtube": {
+      "titre": "Empty goal. The keeper is hurt. What do you do?",
+      "description": "Everton v West Ham, December 2000. Paolo Di Canio had the goal in front of him and the goalkeeper on the floor.\n\nWould you have scored? Yes or no 👇",
+      "hashtags": [
+        "#PremierLeague",
+        "#WestHam",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "titre": "Empty goal. The keeper is hurt. What do you do?",
+      "description": "Empty goal. The keeper is hurt. What do you do?\nWould you have scored? Yes or no 👇",
+      "hashtags": [
+        "#PremierLeague",
+        "#WestHam",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "titre": "Empty goal. The keeper is hurt. What do you do?",
+      "description": "Empty goal. The keeper is hurt. What do you do?\nEverton v West Ham, December 2000. Paolo Di Canio had the goal in front of him and the goalkeeper on the floor.\n\nWould you have scored? Yes or no 👇",
+      "hashtags": [
+        "#PremierLeague",
+        "#WestHam",
+        "#football"
+      ]
+    },
+    "narration": "The keeper's on the floor, injured. And the cross is coming to you. One-one. A few minutes left. What do you do? Put it in, and you've probably won the game. Stop, and you're giving that goal away. Paolo Di Canio caught the ball. With his hands. The Everton fans gave him an ovation. His own manager was furious. FIFA gave him its Fair Play Award. So, would you have scored?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau",
+    "sigle": "What do you do?",
+    "question": "Would you have scored? Yes or no",
+    "type_accroche": "serie_que_fais_tu"
+  },
+  "concept": {
+    "titre": "Empty goal. The keeper is hurt. What do you do?",
+    "histoire": "Everton-West Ham 1-1, 16/12/2000 Di Canio attrape le ballon, Gerrard blessé ovation de Goodison Park Prix du fair-play FIFA 2001 Redknapp furieux",
+    "fingerprint": "cc93d30b294d"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Everton-West Ham 1-1, 16/12/2000",
+      "Di Canio attrape le ballon, Gerrard blessé",
+      "ovation de Goodison Park",
+      "Prix du fair-play FIFA 2001",
+      "Redknapp furieux"
+    ],
+    "sources": [
+      {
+        "url": "https://www.uefa.com/insideuefa/news/025e-0f9059a36425-5609484c6f69-1000--di-canio-wins-fair-play-award/"
+      },
+      {
+        "url": "https://www.fourfourtwo.com/news/paolo-di-canio-west-ham-everton-sportsmanship"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

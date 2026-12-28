@@ -1,0 +1,365 @@
+{
+  "accroches_testees": [
+    "You hold a four-goal cushion, and you decide to defend your own penalty spot for ninety minutes.",
+    "You lead by four goals, yet you manage to collapse in seven minutes.",
+    "You arrive with a massive lead, and you still blow the entire tie.",
+    "You think a four-goal lead is safe until you concede three late goals.",
+    "You defend for ninety minutes and still manage to concede six."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Camp Nou Collapse",
+  "accroche": {
+    "petit": "Four goals up",
+    "grand": "Seven minutes left"
+  },
+  "triple": true,
+  "promesse": "Watch how a four-goal lead vanishes in stoppage time.",
+  "equipes": {
+    "A": {
+      "nom": "Paris",
+      "couleur": "#004170"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You hold a four-goal cushion, and you still invite intense pressure.",
+      "type": "terrain",
+      "titre": "THE CUSHION",
+      "pions": [
+        {
+          "id": "gk_a",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98,
+          "nom": "Trapp"
+        },
+        {
+          "id": "df1",
+          "equipe": "A",
+          "n": 5,
+          "x": 20,
+          "y": 80,
+          "nom": "Marquinhos"
+        },
+        {
+          "id": "df2",
+          "equipe": "A",
+          "n": 2,
+          "x": 48,
+          "y": 80,
+          "nom": "Thiago"
+        },
+        {
+          "id": "df3",
+          "equipe": "A",
+          "n": 20,
+          "x": 8,
+          "y": 70,
+          "nom": "Kurzawa"
+        },
+        {
+          "id": "df4",
+          "equipe": "A",
+          "n": 12,
+          "x": 60,
+          "y": 70,
+          "nom": "Meunier"
+        },
+        {
+          "id": "gk_b",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4,
+          "nom": "Ter Stegen"
+        },
+        {
+          "id": "fw1",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 25,
+          "nom": "Suárez"
+        },
+        {
+          "id": "fw2",
+          "equipe": "B",
+          "n": 10,
+          "x": 20,
+          "y": 30,
+          "nom": "Messi"
+        },
+        {
+          "id": "fw3",
+          "equipe": "B",
+          "n": 11,
+          "x": 48,
+          "y": 30,
+          "nom": "Neymar"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "fw1",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fw1",
+          "a": [
+            34,
+            15
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "fw1"
+    },
+    {
+      "texte": "One early strike shatters your calm inside three minutes.",
+      "type": "terrain",
+      "titre": "EARLY BLOW",
+      "mouvements": [
+        {
+          "id": "fw1",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fw1",
+          "a": [
+            34,
+            10
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ]
+    },
+    {
+      "texte": "Watch how the aggregate lead slips away in stoppage time.",
+      "type": "terrain",
+      "titre": "THE COLLAPSE",
+      "mouvements": [
+        {
+          "id": "fw3",
+          "a": [
+            34,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "fw3",
+          "a": [
+            34,
+            60
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "fw3"
+    },
+    {
+      "texte": "Luis Suárez strikes first in the third minute.",
+      "type": "terrain",
+      "titre": "SUÁREZ OPENS",
+      "mouvements": [
+        {
+          "id": "fw1",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ],
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "3",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Layvin Kurzawa turns it past his own keeper.",
+      "type": "terrain",
+      "titre": "OWN GOAL",
+      "mouvements": [
+        {
+          "id": "df3",
+          "a": [
+            34,
+            90
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        90
+      ],
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "40",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Lionel Messi slots the penalty five minutes after the restart.",
+      "type": "terrain",
+      "titre": "MESSI PENALTY",
+      "mouvements": [
+        {
+          "id": "fw2",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ],
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "50",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Edinson Cavani hits back to calm the nerves.",
+      "type": "terrain",
+      "titre": "CAVANI STRIKE",
+      "mouvements": [
+        {
+          "id": "df1",
+          "a": [
+            34,
+            20
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        20
+      ],
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "62",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Neymar curls a stunning free kick in the eighty-eighth minute.",
+      "type": "terrain",
+      "titre": "NEYMAR FREE KICK",
+      "mouvements": [
+        {
+          "id": "fw3",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        15
+      ],
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "88",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Sergi Roberto seals six to five in stoppage time.",
+      "type": "terrain",
+      "titre": "WINNER",
+      "mouvements": [
+        {
+          "id": "fw2",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        10
+      ],
+      "stats": [
+        {
+          "label": "Aggregate",
+          "valeur": "6-5",
+          "unite": "goals"
+        }
+      ]
+    },
+    {
+      "texte": "You hold a four-goal cushion, and you decide to defend your own penalty spot for ninety minutes.",
+      "type": "liste",
+      "items": [
+        "Four-goal lead blown",
+        "Three goals in seven minutes",
+        "Six to five on aggregate"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 2017 Camp Nou Collapse",
+    "description": "How Paris Saint-Germain threw away a four-goal lead against Barcelona in seven minutes.",
+    "hashtags": [
+      "#PSG",
+      "#Barcelona",
+      "#ChampionsLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Four goals up and still out. Send this to a friend who defends for ninety minutes.",
+    "hashtags": [
+      "#PSG",
+      "#Barcelona",
+      "#CampNou"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate Champions League collapse. Send this to your Arsenal teammate who never attacks.",
+    "hashtags": [
+      "#PSG",
+      "#Barcelona",
+      "#UCL"
+    ]
+  }
+}

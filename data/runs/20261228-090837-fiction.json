@@ -1,0 +1,206 @@
+{
+  "id": "20261228-090837-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-28T09:08:37+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The 92nd-Minute Panenka",
+    "histoire": "You step up to take the penalty that wins the title, but instead of blasting it, you chip it softly into the keeper's hands. The final whistle blows, and you walk off alone down the tunnel while your teammates celebrate the draw.",
+    "premiere_phrase": "You want the glory of a Panenka, but you lack the cold blood to live with the miss.",
+    "recherche_wikipedia": [
+      "Panenka (football)",
+      "Penalty kick"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "5f3a29f83350"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You want the glory of a Panenka, but you lack the cold blood.",
+      "You step up to win the final, then chip it softly.",
+      "You choose elegance over victory in the ninety-second minute.",
+      "You miss on purpose when the title is right there.",
+      "You trade a championship medal for one cheeky moment."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 92nd-Minute Panenka",
+    "accroche": {
+      "petit": "TITLE WINNING PENALTY",
+      "grand": "THE 92ND-MINUTE PANENKA"
+    },
+    "triple": false,
+    "promesse": "Watch him walk away alone.",
+    "plans": [
+      {
+        "texte": "You want the glory of a Panenka, but you lack the cold blood.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "One soft chip drops right into the keeper's grateful hands.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Watch who tries it.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "The final whistle blows on a bitter draw.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.3,
+            "prof": 0.7,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "You walk down the tunnel alone.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.2,
+            "prof": 0.9,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The 92nd-Minute Panenka",
+      "description": "You step up to take the penalty that wins the title, but instead of blasting it, you chip it softly.",
+      "hashtags": [
+        "#football",
+        "#panenka",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "Send this to your teammate who always tries the hardest skill.",
+      "hashtags": [
+        "#football",
+        "#penalty",
+        "#soccer"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to your teammate who never plays safe. Would you dare the Panenka?",
+      "hashtags": [
+        "#football",
+        "#penalty",
+        "#soccer"
+      ]
+    },
+    "narration": "You want the glory of a Panenka, but you lack the cold blood. One soft chip drops right into the keeper's grateful hands. Watch who tries it. The final whistle blows on a bitter draw. You walk down the tunnel alone.",
+    "compteur": 0,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un visuel trop classique et une voix qui pose une question contextuelle sans immédiateté. De plus, au plan 4, il y a une incohérence flagrante sur le personnage (peau claire et cheveux blonds alors que Léo est mat et brun aux autres plans). Le scénario a du potentiel dramatique mais souffre de ces erreurs de cohérence visuelle."
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

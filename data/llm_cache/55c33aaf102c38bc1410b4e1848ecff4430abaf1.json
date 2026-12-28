@@ -1,0 +1,372 @@
+{
+  "triple": true,
+  "promesse": "Watch Neymar strike twice before Roberto seals six.",
+  "accroches_testees": [
+    "You lead by four goals and still collapse.",
+    "Four goals up, yet you manage to lose.",
+    "You hold a four-goal cushion at Camp Nou.",
+    "Can you throw away a four-goal lead?",
+    "You score four in Paris and still choke."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Camp Nou Collapse",
+  "accroche": {
+    "petit": "Four goals up",
+    "grand": "Still you collapse"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Paris",
+      "couleur": "#004170"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You hold a four-goal cushion, and you decide to defend your own penalty spot for ninety minutes.",
+      "type": "terrain",
+      "titre": "THE CUSHION",
+      "pions": [
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b9",
+          "equipe": "B",
+          "n": 9,
+          "nom": "Suárez",
+          "x": 34,
+          "y": 15
+        },
+        {
+          "id": "b10",
+          "equipe": "B",
+          "n": 10,
+          "nom": "Messi",
+          "x": 34,
+          "y": 28
+        },
+        {
+          "id": "b11",
+          "equipe": "B",
+          "n": 11,
+          "nom": "Neymar",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "nom": "Kurzawa",
+          "x": 20,
+          "y": 80
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b9",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b9",
+          "a": [
+            34,
+            10
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b9"
+    },
+    {
+      "texte": "One early strike changes everything.",
+      "type": "terrain",
+      "titre": "EARLY SHOCK",
+      "mouvements": [
+        {
+          "id": "b9",
+          "a": [
+            34,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b9",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b9"
+    },
+    {
+      "texte": "Watch who steps up when panic sets in.",
+      "type": "terrain",
+      "titre": "THE PANIC",
+      "mouvements": [
+        {
+          "id": "a2",
+          "a": [
+            20,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a2",
+          "a": [
+            34,
+            12
+          ],
+          "style": "danger"
+        }
+      ],
+      "ballon": "a2"
+    },
+    {
+      "texte": "Luis Suárez strikes first in the third minute.",
+      "type": "terrain",
+      "titre": "SUÁREZ STRIKES",
+      "mouvements": [
+        {
+          "id": "b9",
+          "a": [
+            34,
+            5
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b9",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b9",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "3",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Layvin Kurzawa turns it into his own net.",
+      "type": "terrain",
+      "titre": "OWN GOAL",
+      "mouvements": [
+        {
+          "id": "a2",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a2",
+          "a": [
+            34,
+            2
+          ],
+          "style": "adverse"
+        }
+      ],
+      "ballon": "a2",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "40",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Lionel Messi buries a penalty after the break.",
+      "type": "terrain",
+      "titre": "MESSI PENALTY",
+      "mouvements": [
+        {
+          "id": "b10",
+          "a": [
+            34,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b10",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b10",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "50",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Edinson Cavani answers back for Paris.",
+      "type": "terrain",
+      "titre": "CAVANI RESPONSE",
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a1",
+          "a": [
+            34,
+            90
+          ],
+          "style": "passe"
+        }
+      ],
+      "ballon": "a1",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "62",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Neymar curls a stunning free kick.",
+      "type": "terrain",
+      "titre": "NEYMAR FREE KICK",
+      "mouvements": [
+        {
+          "id": "b11",
+          "a": [
+            30,
+            20
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b11",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b11",
+      "stats": [
+        {
+          "label": "Minute",
+          "valeur": "88",
+          "unite": "min"
+        }
+      ]
+    },
+    {
+      "texte": "Sergi Roberto seals six to one.",
+      "type": "terrain",
+      "titre": "THE WINNER",
+      "mouvements": [
+        {
+          "id": "b9",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b9",
+          "a": [
+            34,
+            2
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "b9",
+      "stats": [
+        {
+          "label": "Aggregate",
+          "valeur": "6-5",
+          "unite": "agg"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 2017 Camp Nou Collapse",
+    "description": "How Paris threw away a four-goal lead in seven minutes against Barcelona. Send this to your Arsenal supporting friend.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#Neymar"
+    ]
+  },
+  "tiktok": {
+    "description": "Four goals up and you still defend the penalty spot. Send this to your teammate who never steps up.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#Neymar"
+    ]
+  },
+  "instagram": {
+    "description": "The greatest comeback in Champions League history broken down in seconds. Send this to your friend who supports Paris.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague",
+      "#Neymar"
+    ]
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "accroches_testees": [
+    "You step to press Lamine Yamal on the touchline.",
+    "Why pressing Lamine Yamal immediately backfires on defenders.",
+    "Barcelona built a whole trap around one shoulder drop.",
+    "You think you cornered Yamal until he turns.",
+    "How Hansi Flick unlocks low blocks with Yamal."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Lamine Yamal Half-Turn Trap",
+  "compteur": 3,
+  "equipes": {
+    "A": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    },
+    "B": {
+      "nom": "Low Block",
+      "couleur": "#1d3f8f"
+    }
+  },
+  "accroche": {
+    "petit": "BARCELONA 2025/26",
+    "grand": "YAMAL HALF-TURN TRAP"
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TOUCHLINE TRAP",
+      "texte": "You step to press Lamine Yamal on the touchline.",
+      "pions": [
+        {
+          "id": "gkA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 96
+        },
+        {
+          "id": "cb1A",
+          "equipe": "A",
+          "n": 2,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "cb2A",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "lbA",
+          "equipe": "A",
+          "n": 3,
+          "x": 10,
+          "y": 55
+        },
+        {
+          "id": "rbA",
+          "equipe": "A",
+          "n": 23,
+          "x": 58,
+          "y": 60
+        },
+        {
+          "id": "cm1A",
+          "equipe": "A",
+          "n": 8,
+          "x": 28,
+          "y": 50
+        },
+        {
+          "id": "cm2A",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "lwA",
+          "equipe": "A",
+          "n": 11,
+          "x": 12,
+          "y": 30,
+          "nom": "Raphinha"
+        },
+        {
+          "id": "stA",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 22,
+          "nom": "Ansu Fati"
+        },
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 58,
+          "y": 38,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 54,
+          "y": 34
+        },
+        {
+          "id": "lcbB",
+          "equipe": "B",
+          "n": 4,
+          "x": 42,
+          "y": 20
+        },
+        {
+          "id": "rcbB",
+          "equipe": "B",
+          "n": 5,
+          "x": 26,
+          "y": 20
+        },
+        {
+          "id": "rbB",
+          "equipe": "B",
+          "n": 2,
+          "x": 14,
+          "y": 25
+        },
+        {
+          "id": "lmB",
+          "equipe": "B",
+          "n": 11,
+          "x": 52,
+          "y": 45
+        },
+        {
+          "id": "lcmB",
+          "equipe": "B",
+          "n": 6,
+          "x": 40,
+          "y": 42
+        },
+        {
+          "id": "rcmB",
+          "equipe": "B",
+          "n": 8,
+          "x": 28,
+          "y": 42
+        },
+        {
+          "id": "rmB",
+          "equipe": "B",
+          "n": 7,
+          "x": 16,
+          "y": 45
+        }
+      ],
+      "ballon": "cm2A",
+      "focus": "rwA"
+    },
+    {
+      "type": "terrain",
+      "titre": "STRETCH THE DEFENSE",
+      "etape": 1,
+      "texte": "First trap: Yamal stays wide to stretch your block.",
+      "pions": [
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 60,
+          "y": 38,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 54,
+          "y": 36
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rwA",
+          "a": [
+            62,
+            38
+          ]
+        },
+        {
+          "id": "lbB",
+          "a": [
+            56,
+            36
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 44,
+          "y": 25,
+          "w": 14,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE CREATED"
+        }
+      ],
+      "ballon": "cm2A"
+    },
+    {
+      "type": "terrain",
+      "titre": "BAIT THE PRESS",
+      "etape": 2,
+      "texte": "Second: he opens his hips, baiting your left-back forward.",
+      "pions": [
+        {
+          "id": "cm2A",
+          "equipe": "A",
+          "n": 6,
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 60,
+          "y": 38,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 56,
+          "y": 36
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cm2A",
+          "a": "rwA",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "lbB",
+          "a": [
+            59,
+            41
+          ]
+        }
+      ],
+      "ballon": "rwA",
+      "focus": "lbB"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE SHOULDER DROP",
+      "etape": 3,
+      "texte": "Third: a shoulder drop lets the ball pass completely.",
+      "pions": [
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 60,
+          "y": 38,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 59,
+          "y": 41
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rwA",
+          "a": [
+            54,
+            28
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": [
+            60,
+            38
+          ],
+          "a": [
+            54,
+            28
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": [
+        54,
+        28
+      ]
+    },
+    {
+      "type": "terrain",
+      "titre": "ATTACK THE GAP",
+      "etape": 3,
+      "texte": "He spins behind into space, breaking your first line.",
+      "pions": [
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 54,
+          "y": 28,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 59,
+          "y": 41
+        },
+        {
+          "id": "lcbB",
+          "equipe": "B",
+          "n": 4,
+          "x": 42,
+          "y": 20
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "rwA",
+          "a": [
+            44,
+            22
+          ]
+        },
+        {
+          "id": "lcbB",
+          "a": [
+            42,
+            22
+          ]
+        }
+      ],
+      "ballon": "rwA"
+    },
+    {
+      "type": "terrain",
+      "titre": "UNLOCK THE LOW BLOCK",
+      "etape": 3,
+      "texte": "Driving inside, Yamal sets up Raphinha to score.",
+      "pions": [
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 44,
+          "y": 22,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lwA",
+          "equipe": "A",
+          "n": 11,
+          "x": 18,
+          "y": 14,
+          "nom": "Raphinha"
+        },
+        {
+          "id": "gkB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "lwA",
+          "a": [
+            24,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "rwA",
+          "a": [
+            24,
+            10
+          ],
+          "style": "passe"
+        },
+        {
+          "de": [
+            24,
+            10
+          ],
+          "a": [
+            34,
+            6
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "lwA"
+    },
+    {
+      "type": "terrain",
+      "titre": "UNSTOPPABLE TRAP",
+      "texte": "Can any defender stop this half-turn trap?",
+      "pions": [
+        {
+          "id": "rwA",
+          "equipe": "A",
+          "n": 19,
+          "x": 58,
+          "y": 38,
+          "nom": "Lamine Yamal"
+        },
+        {
+          "id": "lbB",
+          "equipe": "B",
+          "n": 3,
+          "x": 54,
+          "y": 34
+        }
+      ],
+      "focus": "rwA",
+      "ballon": "rwA"
+    }
+  ],
+  "youtube": {
+    "titre": "Lamine Yamal Tactical Trap Explained",
+    "description": "How Hansi Flick uses Lamine Yamal's half-turn posture to break tight low blocks at Barcelona in 2025/26. Watch how one body feint destroys an entire defense.",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barcelona",
+      "#Tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Lamine Yamal half-turn trap for Barcelona 2025/26 tactical breakdown.",
+    "hashtags": [
+      "#LamineYamal",
+      "#FCBarcelona",
+      "#FootballTactics"
+    ]
+  },
+  "instagram": {
+    "description": "Lamine Yamal turning aggressive left-backs inside out for Barcelona. Tag a fullback who would fall for this!",
+    "hashtags": [
+      "#LamineYamal",
+      "#Barca",
+      "#FootballAnalysis"
+    ]
+  }
+}

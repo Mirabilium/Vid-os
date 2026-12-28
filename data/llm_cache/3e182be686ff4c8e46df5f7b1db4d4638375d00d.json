@@ -1,0 +1,185 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You lose the ball and instantly throw your hands up at the ref.",
+    "You walk back jogging while your teammate sprints forty yards.",
+    "You lose possession and immediately blame the referee.",
+    "You drop the ball and complain instead of tracking back.",
+    "You scream at the ref while your man scores."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bukayo Saka Recovery Sprint vs The Hands-On-Hips Winger",
+  "accroche": {
+    "petit": "You lose the ball",
+    "grand": "hands on hips"
+  },
+  "plans": [
+    {
+      "texte": "You lose possession and immediately throw your hands up at the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "bras_leves",
+          "puis": "doute",
+          "vers": 0.3,
+          "label": "THE BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.9,
+          "label": "BUKAYO SAKA",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "lost"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "That laziness costs thirty yards of defensive space.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "30",
+        "unite": "yards",
+        "label": "space lost"
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your fullback ends up in a brutal two-on-one nightmare.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "agenouille",
+          "puis": "allonge",
+          "vers": 0.6,
+          "label": "DEFENDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.2,
+          "de": 0,
+          "a": 0.8,
+          "texte": "exposed",
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The third one ends careers and benches you forever.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaine",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "dropped"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which winger are you today?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "bras_leves",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.72,
+          "label": "SPRINTER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Saka vs The Complaining Winger",
+    "description": "Are you tracking back or blaming the referee after losing the ball?",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#Wingers",
+      "#FootballTactics"
+    ]
+  },
+  "tiktok": {
+    "description": "Tag the teammate who always blames the ref instead of running back.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#Winger",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between a hard worker and a complainer on the wing. Send this to your teammate who never tracks back.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#ArsenalFC",
+      "#PremierLeague",
+      "#FootballTraining"
+    ]
+  }
+}

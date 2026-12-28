@@ -1,0 +1,176 @@
+{
+  "accroches_testees": [
+    "You face Medusa, but you never look up.",
+    "Can Medusa freeze a striker who never looks?",
+    "Beat Medusa by keeping your head down forever.",
+    "Looking at Medusa is your only lethal mistake.",
+    "One volley against Medusa decides your stone fate."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Haaland vs Medusa: The Blind Volley",
+  "accroche": {
+    "petit": "Zero Eye Contact",
+    "grand": "STONE COLD FINISH"
+  },
+  "plans": [
+    {
+      "texte": "You face Medusa, but you never look up.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.35,
+          "prof": 0.7,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#6cabdd",
+          "short": "#1c2c5b",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Her snaky glare turns whole armies to stone.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.75,
+          "prof": 0.4,
+          "vers": 0.2,
+          "action": "debout",
+          "maillot": "#2d5a27",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Yet Erling locks his eyes onto the leather.",
+      "type": "pixel",
+      "decor": "temple",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#6cabdd",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Zero eye contact.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.4,
+          "prof": 0.7,
+          "vers": 0.8,
+          "action": "tir",
+          "maillot": "#6cabdd",
+          "short": "#1c2c5b",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.4,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      }
+    },
+    {
+      "texte": "Just pure mechanical technique.",
+      "type": "pixel",
+      "decor": "temple",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#2d5a27",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The volley rips right into the top corner.",
+      "type": "pixel",
+      "decor": "temple",
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Clinical finish or lucky blind shot?",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "erling",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#6cabdd",
+          "short": "#1c2c5b",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Haaland vs Medusa: Immune to the Gaze",
+    "description": "Erling Haaland faces mythical Medusa and survives by simply never looking up from the ball. Would his pure volley technique defeat ancient monsters in real life?",
+    "hashtags": [
+      "#Haaland",
+      "#FootballComedy",
+      "#Mythology"
+    ]
+  },
+  "tiktok": {
+    "description": "Erling Haaland takes on Medusa without ever lifting his head. Clinical finish or pure luck?",
+    "hashtags": [
+      "#haaland",
+      "#footballcomedy",
+      "#mancity"
+    ]
+  },
+  "instagram": {
+    "description": "Erling Haaland vs Medusa proves why striking technique beats ancient curses. Send this to the striker who never lifts his head to pass.",
+    "hashtags": [
+      "#haaland",
+      "#footballmemes",
+      "#strikerlife"
+    ]
+  }
+}

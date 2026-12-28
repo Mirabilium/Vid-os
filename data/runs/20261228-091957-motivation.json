@@ -1,0 +1,260 @@
+{
+  "id": "20261228-091957-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-28T09:19:57+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Training Ground Wall vs The Instagram Story",
+    "histoire": "One player hits a hundred clean passes against a brick wall in the pouring rain, while the other posts a filter-heavy gym selfie.",
+    "premiere_phrase": "You want the massive contract, but you hide when the training ground lights go out.",
+    "recherche_wikipedia": [
+      "Lily Collins",
+      "Ansel Adams"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "8b2c47f93f34"
+  },
+  "facts": {},
+  "script": {
+    "triple": true,
+    "promesse": "The brick wall breaks before the filters stop.",
+    "accroches_testees": [
+      "You want the massive contract, but you hide when the training ground lights go out.",
+      "You demand elite wages while your training kit stays spotless.",
+      "You spent forty minutes setting up gym lights.",
+      "You film the workout but miss the actual session.",
+      "You post gym selfies while the wall waits in the rain."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Training Ground Wall vs The Instagram Story",
+    "accroche": {
+      "petit": "You want the contract,",
+      "grand": "you hide in the dark."
+    },
+    "plans": [
+      {
+        "texte": "You demand elite wages.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.3,
+            "label": "THE INFLUENCER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "REC"
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One filter hides zero work.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.4,
+            "label": "FILTER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "Watch who survives the rain.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.4,
+            "label": "THE GRINDER",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          },
+          {
+            "type": "ballon",
+            "x": 0.3,
+            "vers": [
+              0.6,
+              0.5
+            ],
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "A hundred clean passes don't need Wi-Fi.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.3,
+            "label": "WALL WORK",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "texte": ""
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the brutal truth.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.5,
+            "label": "REALITY",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "The brick wall doesn't double-tap back.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.27,
+            "label": "WORK",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "PHONE",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Send this to your teammate who films too much.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.5,
+            "label": "YOUR MOVE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Wall vs Story",
+      "description": "The training ground doesn't care about your filter. Send this to the quiet worker.",
+      "hashtags": [
+        "#football",
+        "#training",
+        "#mindset",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "The wall never lies about your touch. Send this to the teammate who films too much.",
+      "hashtags": [
+        "#football",
+        "#training",
+        "#soccer",
+        "#grind"
+      ]
+    },
+    "instagram": {
+      "description": "Filters fade when the match starts. Tag your teammate who needs to see this.",
+      "hashtags": [
+        "#football",
+        "#training",
+        "#soccer",
+        "#mindset"
+      ]
+    },
+    "narration": "You demand elite wages. One filter hides zero work. Watch who survives the rain. A hundred clean passes don't need Wi-Fi. But here is the brutal truth. The brick wall doesn't double-tap back. Send this to your teammate who films too much.",
+    "compteur": 0,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 16,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un texte à l'écran un peu trop générique qui demande un effort d'interprétation sans le son, ce qui limite la note à 12 max selon les critères stricts. Le scénario monte bien en intensité et illustre directement chaque propos avec une belle opposition entre le monde virtuel des réseaux et la réalité du travail sur le mur. La chute est efficace."
+    },
+    "note": 87,
+    "sain": true
+  },
+  "refus": "87/100 au mieux"
+}

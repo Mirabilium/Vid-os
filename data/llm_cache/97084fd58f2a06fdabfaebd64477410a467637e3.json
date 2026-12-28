@@ -1,0 +1,421 @@
+{
+  "accroches_testees": [
+    "You are down three-nil in a European final.",
+    "Three goals down at halftime means you are finished.",
+    "You do not celebrate when down three-nil.",
+    "Three goals in six minutes broke Milan's dream.",
+    "You need three goals in six minutes to survive."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Six-Minute Spark: Gerrard 2005",
+  "accroche": {
+    "petit": "ISTANBUL 2005",
+    "grand": "3 GOALS IN 6 MINS"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Liverpool",
+      "couleur": "#d00027"
+    },
+    "B": {
+      "nom": "AC Milan",
+      "couleur": "#111111"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You are down three-nil in a European final.",
+      "type": "terrain",
+      "titre": "3-0 AT HALFTIME",
+      "pions": [
+        {
+          "id": "a1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 8,
+          "y": 70
+        },
+        {
+          "id": "a23",
+          "equipe": "A",
+          "n": 23,
+          "x": 24,
+          "y": 75
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 44,
+          "y": 75
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 60,
+          "y": 70
+        },
+        {
+          "id": "a14",
+          "equipe": "A",
+          "n": 14,
+          "x": 28,
+          "y": 55,
+          "nom": "Alonso"
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 40,
+          "y": 50,
+          "nom": "Gerrard"
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 12,
+          "y": 45
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 56,
+          "y": 45,
+          "nom": "Šmicer"
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 30,
+          "y": 30
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 38,
+          "y": 30
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 8,
+          "y": 20,
+          "nom": "Maldini"
+        },
+        {
+          "id": "b13",
+          "equipe": "B",
+          "n": 13,
+          "x": 24,
+          "y": 15
+        },
+        {
+          "id": "b31",
+          "equipe": "B",
+          "n": 31,
+          "x": 44,
+          "y": 15
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 20,
+          "y": 35
+        },
+        {
+          "id": "b21",
+          "equipe": "B",
+          "n": 21,
+          "x": 34,
+          "y": 40
+        },
+        {
+          "id": "b20",
+          "equipe": "B",
+          "n": 20,
+          "x": 48,
+          "y": 35
+        },
+        {
+          "id": "b22",
+          "equipe": "B",
+          "n": 22,
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "b11",
+          "equipe": "B",
+          "n": 11,
+          "x": 26,
+          "y": 60,
+          "nom": "Crespo"
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 42,
+          "y": 60,
+          "nom": "Shevchenko"
+        }
+      ],
+      "ballon": [
+        34,
+        50
+      ],
+      "zones": [
+        {
+          "x": 10,
+          "y": 60,
+          "w": 48,
+          "h": 35,
+          "couleur": "rouge",
+          "label": "3-0 DEFICIT"
+        }
+      ]
+    },
+    {
+      "texte": "Maldini scored in fifty-two seconds, then Crespo doubled it.",
+      "type": "terrain",
+      "titre": "MILAN DOMINANCE",
+      "mouvements": [
+        {
+          "id": "b11",
+          "a": [
+            34,
+            78
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b11",
+          "a": [
+            34,
+            96
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": [
+        34,
+        96
+      ],
+      "etiquettes": [
+        {
+          "texte": "Crespo goal",
+          "sur": "b11"
+        }
+      ]
+    },
+    {
+      "texte": "Fifty-fourth minute: captain Pin eight heads it home.",
+      "type": "terrain",
+      "titre": "THE SPARK",
+      "mouvements": [
+        {
+          "id": "a8",
+          "a": [
+            32,
+            18
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a6",
+          "a": "a8",
+          "style": "passe"
+        },
+        {
+          "de": "a8",
+          "a": [
+            30,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a8",
+      "ballon": [
+        30,
+        4
+      ],
+      "etiquettes": [
+        {
+          "texte": "Gerrard 54'",
+          "sur": "a8"
+        }
+      ]
+    },
+    {
+      "texte": "Šmicer strikes next from distance.",
+      "type": "terrain",
+      "titre": "SECOND GOAL",
+      "mouvements": [
+        {
+          "id": "a11",
+          "a": [
+            48,
+            28
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a11",
+          "a": [
+            38,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a11",
+      "ballon": [
+        38,
+        4
+      ],
+      "etiquettes": [
+        {
+          "texte": "Šmicer 56'",
+          "sur": "a11"
+        }
+      ]
+    },
+    {
+      "texte": "Alonso levels it three-three in six crazy minutes.",
+      "type": "terrain",
+      "titre": "3 GOALS IN 6 MINS",
+      "mouvements": [
+        {
+          "id": "a14",
+          "a": [
+            34,
+            14
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a14",
+          "a": [
+            34,
+            4
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a14",
+      "ballon": [
+        34,
+        4
+      ],
+      "etiquettes": [
+        {
+          "texte": "Alonso 60'",
+          "sur": "a14"
+        }
+      ]
+    },
+    {
+      "texte": "Dudek saves Shevchenko's penalty in the shootout.",
+      "type": "terrain",
+      "titre": "MIRACLE OF ISTANBUL",
+      "mouvements": [
+        {
+          "id": "a1",
+          "a": [
+            30,
+            96
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b7",
+          "a": [
+            32,
+            96
+          ],
+          "style": "tir"
+        }
+      ],
+      "focus": "a1",
+      "ballon": [
+        30,
+        96
+      ],
+      "etiquettes": [
+        {
+          "texte": "Dudek save",
+          "sur": "a1"
+        }
+      ]
+    },
+    {
+      "texte": "How do you recover after trailing three-nil?",
+      "type": "liste",
+      "items": [
+        "Gerrard header 54'",
+        "Šmicer long shot 56'",
+        "Alonso rebound 60'"
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "How Gerrard Sparked the Miracle of Istanbul",
+    "description": "Down 3-0 at half-time against AC Milan, Liverpool scored three goals in six minutes. Here is how the 2005 Champions League final was turned upside down.",
+    "hashtags": [
+      "#Liverpool",
+      "#ChampionsLeague",
+      "#MiracleOfIstanbul"
+    ]
+  },
+  "tiktok": {
+    "description": "Liverpool comeback vs AC Milan 2005 Champions League final breakdown. Was Istanbul the greatest comeback ever?",
+    "hashtags": [
+      "#Liverpool",
+      "#Gerrard",
+      "#ChampionsLeague"
+    ]
+  },
+  "instagram": {
+    "description": "Down 3-0 at halftime in Istanbul, Liverpool scored three goals in six minutes to change football history. Send this to a friend who never gives up!",
+    "hashtags": [
+      "#LiverpoolFC",
+      "#Gerrard",
+      "#MiracleOfIstanbul"
+    ]
+  }
+}

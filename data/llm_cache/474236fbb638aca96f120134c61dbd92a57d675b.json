@@ -1,0 +1,199 @@
+{
+  "accroches_testees": [
+    "You step up to take the winning penalty, but the goalkeeper just stares through your soul.",
+    "You want to beat Clint Eastwood in goal, but you never look him in the eye.",
+    "You face the veteran goalkeeper on the line, but he refuses to blink.",
+    "You take the crucial penalty against the legend, but he stays frozen.",
+    "You shoot against the toughest stopper ever, but he never moves an inch."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clint Eastwood in Goal",
+  "accroche": {
+    "petit": "You step up",
+    "grand": "HE NEVER BLINKS"
+  },
+  "plans": [
+    {
+      "texte": "You step up to take the winning penalty, but the goalkeeper just stares through your soul.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He stands frozen like a weathered statue on the goal line.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "gris",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "You start your run-up with total confidence.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.2,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.4
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You refuse to look up because you might turn to stone.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He catches the ball with one hand and spits out a toothpick.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "clint",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to your friend who misses penalties.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "gris",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "Clint Eastwood in Goal",
+    "description": "Clint Eastwood stands on the goal line as a veteran goalkeeper who refuses to move an inch.",
+    "hashtags": [
+      "#clinteastwood",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "Clint Eastwood stands on the goal line as a veteran goalkeeper who refuses to move an inch. Send this to your teammate.",
+    "hashtags": [
+      "#clinteastwood",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  },
+  "instagram": {
+    "description": "Clint Eastwood stands on the goal line as a veteran goalkeeper who refuses to move an inch. Send this to your teammate who always misses penalties.",
+    "hashtags": [
+      "#clinteastwood",
+      "#goalkeeper",
+      "#penalty"
+    ]
+  }
+}

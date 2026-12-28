@@ -1,0 +1,159 @@
+{
+  "accroches_testees": [
+    "You want the glory of a Panenka, but you lack the cold blood.",
+    "You step up to win the final, then chip it softly.",
+    "You choose elegance over victory in the ninety-second minute.",
+    "You miss on purpose when the title is right there.",
+    "You trade a championship medal for one cheeky moment."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 92nd-Minute Panenka",
+  "accroche": {
+    "petit": "TITLE WINNING PENALTY",
+    "grand": "THE 92ND-MINUTE PANENKA"
+  },
+  "triple": true,
+  "promesse": "Watch him walk away alone.",
+  "plans": [
+    {
+      "texte": "You want the glory of a Panenka, but you lack the cold blood.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "One soft chip drops right into the keeper's grateful hands.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who tries it.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "The final whistle blows on a bitter draw.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You walk down the tunnel alone.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.9,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 92nd-Minute Panenka",
+    "description": "You step up to take the penalty that wins the title, but instead of blasting it, you chip it softly.",
+    "hashtags": [
+      "#football",
+      "#panenka",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to your teammate who always tries the hardest skill.",
+    "hashtags": [
+      "#football",
+      "#penalty",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to your teammate who never plays safe. Would you dare the Panenka?",
+    "hashtags": [
+      "#football",
+      "#penalty",
+      "#soccer"
+    ]
+  }
+}

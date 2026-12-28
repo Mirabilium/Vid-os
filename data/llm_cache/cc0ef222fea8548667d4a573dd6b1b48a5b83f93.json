@@ -1,0 +1,186 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You demand the trophy while hiding from the sweat.",
+    "Your dreams require a toll you refuse to pay.",
+    "You expect the applause without surviving the silence.",
+    "Your future self begs you to pick up the ball.",
+    "You want the glory without bleeding in the dark."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Stadium Debt",
+  "accroche": {
+    "petit": "You demand the trophy",
+    "grand": "while hiding from the sweat."
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You demand the trophy while hiding from the sweat."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "tete_basse",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "ALMOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 30,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "The clock ticks, and your excuses get louder.",
+      "etape": 1
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "PLAYER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact",
+      "texte": "Nobody comes to save you from the empty bench.",
+      "etape": 2
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "ELITE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "This final wall ends careers before they start.",
+      "etape": 3
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "WINNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Pay upfront."
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Stadium Debt",
+    "description": "Success is a payment plan where you pay in private. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Success is a payment plan where you pay in private. Send this to the teammate who skips the wall.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Success is a payment plan where you pay in private. Send this to your coéquipier.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#soccer"
+    ]
+  }
+}

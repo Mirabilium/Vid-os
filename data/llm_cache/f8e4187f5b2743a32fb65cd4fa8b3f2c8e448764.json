@@ -1,0 +1,146 @@
+{
+  "accroches_testees": [
+    "You check your phone while he plays the game.",
+    "You stare at your screen, he stares at destiny.",
+    "You want the glory but skip the focus.",
+    "You scroll through comments, he scrolls through tactics.",
+    "You are checking likes while he is winning."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Tunnel Stare",
+  "accroche": {
+    "petit": "CHECKING YOUR PHONE",
+    "grand": "HE IS ALREADY PLAYING"
+  },
+  "plans": [
+    {
+      "texte": "You spend the pre-match checking your phone.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "While your opponent is already playing the game.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Five years ago, you chose the easy path.",
+      "type": "pixel",
+      "decor": "chambre",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "He stayed late to master his craft.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "rival",
+          "x": 0.8,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Now, the tunnel reveals the truth.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "rival",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Focus or fade.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Tunnel Stare: Focus or Fade",
+    "description": "Two players, one tunnel, two mindsets. Who are you in the big game?",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Your pre-match routine defines your outcome. Send this to the teammate who needs to lock in.",
+    "hashtags": [
+      "#football",
+      "#mentality",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The tunnel doesn't lie. Tag the teammate who is always focused.",
+    "hashtags": [
+      "#football",
+      "#athlete",
+      "#mentality"
+    ]
+  }
+}

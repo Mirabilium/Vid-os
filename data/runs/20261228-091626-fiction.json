@@ -1,0 +1,173 @@
+{
+  "id": "20261228-091626-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-28T09:16:26+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 5,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Tunnel Stare",
+    "histoire": "Two players stand in the stadium tunnel before a derby: one checks his reflection on his phone screen, the other stares straight through the concrete wall.",
+    "premiere_phrase": "You spend the pre-match checking your phone, while your opponent is already playing the game in his head.",
+    "recherche_wikipedia": [
+      "Derby (association football)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "ea95c9fa26a5"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You stare at your phone while your rival plays the match.",
+      "Your phone screen shows your face, but his mind is already on the pitch.",
+      "You check your notifications in the tunnel.",
+      "You worry about your followers before kickoff.",
+      "You touch your screen while he stares through concrete."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Tunnel Stare",
+    "accroche": {
+      "petit": "THE TUNNEL",
+      "grand": "STARE"
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "texte": "You check your phone before the derby starts."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#1d2a6b",
+            "barbe": false
+          },
+          "expression": "determine"
+        },
+        "texte": "Your opponent stares straight through the concrete wall."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "texte": "He already won this game in his head."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.4,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "texte": "Now face him."
+      }
+    ],
+    "youtube": {
+      "titre": "The Tunnel Stare",
+      "description": "Two players stand in the stadium tunnel before a derby. Send this to your most focused teammate.",
+      "hashtags": [
+        "#football",
+        "#derby",
+        "#mindset"
+      ]
+    },
+    "tiktok": {
+      "description": "Two players in the tunnel before a derby. Which one are you? Send this to your teammate.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#mindset"
+      ]
+    },
+    "instagram": {
+      "description": "The tunnel stare before a massive derby. Send this to the most focused player you know.",
+      "hashtags": [
+        "#football",
+        "#matchday",
+        "#soccer"
+      ]
+    },
+    "narration": "You check your phone before the derby starts. Your opponent stares straight through the concrete wall. He already won this game in his head. Now face him.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche montre un personnage dans un stade qui garde le ballon alors que le texte parle d'un téléphone, créant un décalage visuel incohérent pour un utilisateur sans son. De plus, le texte à l'écran répète la voix off, ce qui pèse lourdement sur la note. Le scénario est correct mais manque de punch dans la montée dramatique."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

@@ -1,0 +1,207 @@
+{
+  "accroches_testees": [
+    "You step up to take a penalty against Mount Olympus.",
+    "Zeus tries to blind you with lightning from above.",
+    "Can you score a penalty when gods throw thunderbolts?",
+    "Why does nobody look up when facing the Greek gods?",
+    "You never look up, even when Zeus aims at you."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Harry Kane vs Mount Olympus",
+  "accroche": {
+    "petit": "Mount Olympus",
+    "grand": "Lightning penalty"
+  },
+  "plans": [
+    {
+      "texte": "You step up to take a penalty against Mount Olympus, and Zeus tries to blind you with lightning.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You refuse to look up at the gods.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You hit your trademark low driven shot straight past them.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Then you ask the referee for a tactical review.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your friend who still appeals every penalty.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Harry Kane vs Mount Olympus",
+    "description": "Harry Kane takes a penalty against Mount Olympus.",
+    "hashtags": [
+      "#HarryKane",
+      "#MountOlympus",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "When Zeus tries to distract Harry Kane from the penalty spot. Send this to your striker friend.",
+    "hashtags": [
+      "#HarryKane",
+      "#Zeus",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Harry Kane facing Mount Olympus and asking for a VAR check. Send this to the most stubborn teammate you know.",
+    "hashtags": [
+      "#HarryKane",
+      "#Mythology",
+      "#Football"
+    ]
+  }
+}

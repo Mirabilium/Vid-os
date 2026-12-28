@@ -1,0 +1,192 @@
+{
+  "id": "20261228-091830-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-28T09:18:30+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Asteroid Clearance",
+    "histoire": "A relegation-threatened goalkeeper faces an incoming interstellar space rock instead of a standard penalty kick and calmly claims it out of the air.",
+    "premiere_phrase": "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner.",
+    "recherche_wikipedia": [
+      "Asteroid",
+      "Goalkeeper"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "75ecb173aa6d"
+  },
+  "facts": {},
+  "script": {
+    "compteur": 3,
+    "accroches_testees": [
+      "You are facing an interstellar space rock and you punch it.",
+      "Stopping a meteor requires a calm keeper.",
+      "Why does every relegation keeper handle asteroids so easily?",
+      "You are facing the ultimate end of the world, and your only instinct is a routine catch.",
+      "An asteroid is heading for Earth, and you just calmly claim it."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Asteroid Clearance",
+    "accroche": {
+      "petit": "Facing an asteroid,",
+      "grand": "you calmly claim it."
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "keeper",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.1,
+            0.2
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact",
+        "texte": "You are facing the biggest threat to human life on Earth.",
+        "etape": 1
+      },
+      {
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "keeper",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.2,
+            0.3
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom",
+        "texte": "And your only instinct is a routine cross claim.",
+        "etape": 2
+      },
+      {
+        "type": "pixel",
+        "decor": "espace",
+        "personnages": [
+          {
+            "id": "keeper",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "garde",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact",
+        "texte": "Zero panic. Just secure the clean sheet.",
+        "etape": 3
+      }
+    ],
+    "youtube": {
+      "titre": "The Asteroid Clearance",
+      "description": "When a relegation-threatened goalkeeper faces an interstellar space rock instead of a penalty kick.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#space"
+      ]
+    },
+    "tiktok": {
+      "description": "Send this to that one teammate who claims every single high ball no matter what.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#asteroid"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to your goalkeeper who thinks he can catch anything. Who are you tagging?",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#asteroid"
+      ]
+    },
+    "narration": "You are facing the biggest threat to human life on Earth. And your only instinct is a routine cross claim. Zero panic. Just secure the clean sheet.",
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 15,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle rate la note maximale car le décor change brusquement entre espace, temple et stade sans transition logique au premier plan, obligeant à chercher un contexte. Le scénario est bien rythmé mais la cohérence des décors demande un effort d'interprétation trop important pour du contenu défilant sans son."
+    },
+    "note": 87,
+    "sain": true
+  },
+  "refus": "87/100 au mieux"
+}

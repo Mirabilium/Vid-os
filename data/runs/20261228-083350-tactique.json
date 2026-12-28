@@ -1,0 +1,486 @@
+{
+  "id": "20261228-083350-tactique",
+  "keyword": "TACTIQUE",
+  "test": false,
+  "created": "2026-12-28T08:33:50+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "The Lamine Yamal Half-Turn Trap",
+    "histoire": "Lamine Yamal receives every ball for Barcelona in 2025/26 with his back half-open, inviting the left-back to press before spinning into acres of space. You watch how one shoulder drop unlocks the entire low block.",
+    "premiere_phrase": "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out.",
+    "recherche_wikipedia": [
+      "FC Barcelona in the 2025–26 La Liga",
+      "Lamine Yamal",
+      "Hansi Flick"
+    ],
+    "potentiel_viral": 9.8,
+    "clarte": 9.2,
+    "fingerprint": "b4edf52925ff"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "faits_verifies": [
+      "Barcelona won their second consecutive La Liga title in the 2025–26 season under manager Hansi Flick. [A1]",
+      "Lamine Yamal finished the 2025–26 season as Barcelona's top scorer with 24 goals and 17 assists across all competitions. [A3]",
+      "Yamal recorded 16 goals and 11 assists in La Liga during the 2025–26 season. [A3]",
+      "Yamal was named La Liga Player of the Season for the 2025–26 campaign. [A3]",
+      "Yamal is a left-footed forward known for his dribbling, passing, and chance-creating abilities, playing primarily on the right flank. [A3]",
+      "Accurate crosses using the outside of his foot (trivelas) have become one of Yamal's trademark moves. [A3]",
+      "Yamal suffered a hamstring tear in late April 2026, which sidelined him for the final matches of Barcelona's club season. [A3]",
+      "Raphinha served as Barcelona's team captain during the 2025–26 season. [A3]"
+    ],
+    "mecanisme": [
+      "The right winger holds a wide position high on the right flank to stretch the opposition's defensive line.",
+      "The right winger receives the ball with a half-open body posture, baiting the opposing left-back into stepping up to press tight.",
+      "As the defender commits forward, the right winger uses a subtle shoulder drop to fake receiving backward before letting the ball run across his body.",
+      "The winger spins into the vacant space behind the aggressive left-back, instantly breaking the opponent's first line of defense.",
+      "With the defender out of the play, 'A left-footed forward known for his dribbling, passing and chance-creating abilities, Yamal most often plays as a winger, primarily on the right flank.'",
+      "Driving inward into open space, the winger forces the remaining low block defenders to shift out of position, opening up passing lanes or shooting angles."
+    ],
+    "composition": [
+      {
+        "nom": "Lamine Yamal",
+        "poste": "Right Winger",
+        "numero": null
+      },
+      {
+        "nom": "Raphinha",
+        "poste": "Winger / Forward",
+        "numero": null
+      },
+      {
+        "nom": "Ansu Fati",
+        "poste": "Forward",
+        "numero": null
+      }
+    ],
+    "nuances": "While Lamine Yamal's exceptional dribbling, chance creation, and right-wing role during Barcelona's 2025–26 title-winning season are fully documented, the specific tactical term 'Half-Turn Trap' is a descriptive analytical concept rather than an officially named tactic in the biographical source text.",
+    "sources": [
+      {
+        "titre": "2025–26 La Liga",
+        "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga"
+      },
+      {
+        "titre": "FC Barcelone (football)",
+        "url": "https://fr.wikipedia.org/wiki/FC_Barcelone_(football)"
+      },
+      {
+        "titre": "Lamine Yamal",
+        "url": "https://en.wikipedia.org/wiki/Lamine_Yamal"
+      },
+      {
+        "titre": "Lamine Yamal",
+        "url": "https://fr.wikipedia.org/wiki/Lamine_Yamal"
+      }
+    ]
+  },
+  "script": {
+    "compteur": 3,
+    "equipes": {
+      "A": {
+        "nom": "Barcelona",
+        "couleur": "#a50044"
+      },
+      "B": {
+        "nom": "Low block",
+        "couleur": "#1d3f8f"
+      }
+    },
+    "accroches_testees": [
+      "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out.",
+      "You rush to close down Yamal, but his body angle already beat you.",
+      "You think you trapped Yamal near the sideline, then this happens.",
+      "You step into the pressing trap, and Yamal leaves you behind.",
+      "You press the right winger, and your defensive line breaks instantly."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Lamine Yamal Half-Turn Trap",
+    "accroche": {
+      "petit": "You step up to press",
+      "grand": "Yamal turns you inside out."
+    },
+    "plans": [
+      {
+        "texte": "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out.",
+        "type": "terrain",
+        "titre": "THE PRESSING TRAP",
+        "pions": [
+          {
+            "id": "yamal",
+            "equipe": "A",
+            "nom": "Lamine Yamal",
+            "poste": "Right Winger",
+            "x": 60.0,
+            "y": 35.0
+          },
+          {
+            "id": "raphinha",
+            "equipe": "A",
+            "nom": "Raphinha",
+            "poste": "Winger / Forward",
+            "x": 50.0,
+            "y": 60.0
+          },
+          {
+            "id": "fati",
+            "equipe": "A",
+            "nom": "Ansu Fati",
+            "poste": "Forward",
+            "x": 30.0,
+            "y": 70.0
+          },
+          {
+            "id": "gk_a",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "def1",
+            "equipe": "A",
+            "n": 2,
+            "x": 15.0,
+            "y": 80.0
+          },
+          {
+            "id": "def2",
+            "equipe": "A",
+            "n": 4,
+            "x": 28.0,
+            "y": 82.0
+          },
+          {
+            "id": "def3",
+            "equipe": "A",
+            "n": 5,
+            "x": 40.0,
+            "y": 82.0
+          },
+          {
+            "id": "def4",
+            "equipe": "A",
+            "n": 6,
+            "x": 53.0,
+            "y": 80.0
+          },
+          {
+            "id": "mid1",
+            "equipe": "A",
+            "n": 6,
+            "x": 25.0,
+            "y": 60.0
+          },
+          {
+            "id": "mid2",
+            "equipe": "A",
+            "n": 8,
+            "x": 43.0,
+            "y": 58.0
+          },
+          {
+            "id": "gk_b",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 6.0
+          },
+          {
+            "id": "lb_b",
+            "equipe": "B",
+            "n": 3,
+            "x": 58.0,
+            "y": 42.0
+          },
+          {
+            "id": "cb1",
+            "equipe": "B",
+            "n": 4,
+            "x": 42.0,
+            "y": 20.0
+          },
+          {
+            "id": "cb2",
+            "equipe": "B",
+            "n": 5,
+            "x": 26.0,
+            "y": 20.0
+          },
+          {
+            "id": "rb_b",
+            "equipe": "B",
+            "n": 2,
+            "x": 12.0,
+            "y": 42.0
+          },
+          {
+            "id": "cm1",
+            "equipe": "B",
+            "n": 6,
+            "x": 38.0,
+            "y": 38.0
+          },
+          {
+            "id": "cm2",
+            "equipe": "B",
+            "n": 8,
+            "x": 30.0,
+            "y": 40.0
+          },
+          {
+            "id": "lw_b",
+            "equipe": "B",
+            "n": 11,
+            "x": 18.0,
+            "y": 50.0
+          },
+          {
+            "id": "rw_b",
+            "equipe": "B",
+            "n": 7,
+            "x": 50.0,
+            "y": 50.0
+          },
+          {
+            "id": "st_b",
+            "equipe": "B",
+            "n": 9,
+            "x": 34.0,
+            "y": 30.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "lb_b",
+            "a": [
+              60.0,
+              38.0
+            ]
+          },
+          {
+            "id": "yamal",
+            "a": [
+              55.0,
+              32.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "lb_b",
+            "a": "yamal",
+            "style": "adverse"
+          }
+        ],
+        "zones": [
+          {
+            "x": 48,
+            "y": 25,
+            "w": 18,
+            "h": 20,
+            "couleur": "rouge",
+            "label": "SPACE"
+          }
+        ],
+        "ballon": "yamal",
+        "focus": "yamal",
+        "stats": [
+          {
+            "label": "La Liga goals",
+            "valeur": "16",
+            "unite": ""
+          }
+        ],
+        "effet": "impact",
+        "etape": 1,
+        "etiquettes": []
+      },
+      {
+        "texte": "First, the winger stretches the touchline, inviting the left-back to commit forward.",
+        "type": "terrain",
+        "titre": "WIDE POSITION",
+        "pions": [],
+        "mouvements": [
+          {
+            "id": "yamal",
+            "a": [
+              62.0,
+              30.0
+            ]
+          },
+          {
+            "id": "lb_b",
+            "a": [
+              60.0,
+              35.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "yamal",
+            "a": [
+              62,
+              30
+            ],
+            "style": "course"
+          }
+        ],
+        "zones": [],
+        "ballon": "yamal",
+        "focus": "yamal",
+        "effet": "impact",
+        "etape": 2,
+        "etiquettes": []
+      },
+      {
+        "texte": "Then, a single shoulder drop baits the press before the ball runs across his body.",
+        "type": "terrain",
+        "titre": "THE SHOULDER DROP",
+        "pions": [],
+        "mouvements": [
+          {
+            "id": "yamal",
+            "a": [
+              57.0,
+              28.0
+            ]
+          },
+          {
+            "id": "lb_b",
+            "a": [
+              58.0,
+              32.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "lb_b",
+            "a": "yamal",
+            "style": "danger"
+          }
+        ],
+        "zones": [
+          {
+            "x": 45,
+            "y": 20,
+            "w": 20,
+            "h": 15,
+            "couleur": "vert",
+            "label": "TRAP"
+          }
+        ],
+        "ballon": "yamal",
+        "focus": "yamal",
+        "effet": "impact",
+        "etape": 3,
+        "etiquettes": []
+      },
+      {
+        "texte": "Finally, he spins into acres of space, breaking the entire defensive line.",
+        "type": "terrain",
+        "titre": "THE SPIN",
+        "pions": [],
+        "mouvements": [
+          {
+            "id": "yamal",
+            "a": [
+              48.0,
+              22.0
+            ]
+          },
+          {
+            "id": "lb_b",
+            "a": [
+              55.0,
+              30.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "yamal",
+            "a": [
+              48,
+              22
+            ],
+            "style": "passe"
+          }
+        ],
+        "zones": [],
+        "ballon": "yamal",
+        "focus": "yamal",
+        "effet": "impact",
+        "etape": 3,
+        "etiquettes": []
+      },
+      {
+        "texte": "Send this to the teammate who still tries to press Yamal.",
+        "type": "liste",
+        "items": [
+          "Hold wide position",
+          "Bait left-back press",
+          "Spin into open space"
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "How Lamine Yamal Defeats Every Low Block",
+      "description": "Watch how one shoulder drop unlocks the entire low block in 2026. Send this to a teammate.",
+      "hashtags": [
+        "#LamineYamal",
+        "#Barcelona",
+        "#Tactics",
+        "#LaLiga"
+      ]
+    },
+    "tiktok": {
+      "description": "You step up to press Yamal, and your entire defense breaks. Send this to the fullback who always bites.",
+      "hashtags": [
+        "#LamineYamal",
+        "#Barcelona",
+        "#FootballTactics",
+        "#HansiFlick"
+      ]
+    },
+    "instagram": {
+      "description": "The half-turn trap that left La Liga defenders behind. Send this to your fullback.",
+      "hashtags": [
+        "#LamineYamal",
+        "#Barcelona",
+        "#Football",
+        "#Tactics"
+      ]
+    },
+    "narration": "You step up to press Lamine Yamal on the touchline, and by the time you blink, he has already turned your entire defense inside out. First, the winger stretches the touchline, inviting the left-back to commit forward. Then, a single shoulder drop baits the press before the ball runs across his body. Finally, he spins into acres of space, breaking the entire defensive line. Send this to the teammate who still tries to press Yamal.",
+    "triple": false,
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 12,
+      "originalite": 3,
+      "affirmations_non_sourcees": [
+        "La Liga goals: 16 (Absent from the provided verified facts, despite mentioning La Liga during the 2025-26 season)"
+      ],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée car elle demande un contexte ('You step up to press...') et le texte répète partiellement l'action sans visuel marquant dès la première seconde. Le scénario est bien structuré tactiquement mais souffre d'imprécisions sur les stats (les 16 buts ne figurent pas explicitement dans les faits sourcés fournis, attention aux sources exactes). Le rythme est bon et l'anglais est respecté. ; À CORRIGER : La Liga goals: 16 (Absent from the provided verified facts, despite mentioning La Liga during the 2025-26 season) ; RELECTURE : accroche trop lente (25 mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension ; phrase trop longue pour l'oral (25 mots), à couper : « You step up to press Lamine Yamal on the touchline, and by the time you blink, he has alre… »"
+    },
+    "note": 81,
+    "sain": false
+  },
+  "refus": "81/100 au mieux, non prouvé : ['La Liga goals: 16 (Absent from the provided verified facts, despite mentioning La Liga during the 2025-26 season)']"
+}

@@ -1,0 +1,206 @@
+{
+  "accroches_testees": [
+    "You just dropped points, and your very first instinct defines your ceiling.",
+    "Jude Bellingham checks the mirror while you check the referee.",
+    "Why do you blame the referee after every missed tackle?",
+    "You missed the header, but somehow it was the linesman's fault.",
+    "Your entire career depends on whether you look in the mirror or at the screen."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Jude Bellingham Mirror vs The Excuse Generator",
+  "accroche": {
+    "petit": "Dropped points at home?",
+    "grand": "YOUR FIRST INSTINCT"
+  },
+  "plans": [
+    {
+      "texte": "You just dropped points at home, and your very first instinct decides your entire ceiling.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pointe",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.3
+        },
+        {
+          "type": "telephone",
+          "x": 0.72,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One stands in front of the mirror reviewing every single lost duel.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "JUDE BELLINGHAM",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "SCROLLER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0.3,
+          "a": 0.7
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the other scrolls social media to find a referee mistake to blame.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "JUDE BELLINGHAM",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "SCROLLER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0.7,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One builds a brick wall of standards, the other fades into silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.27,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "gris",
+          "puis": "gris",
+          "vers": 0.72,
+          "label": "FADED",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 1,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which group chat are you in?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Jude Bellingham Mirror vs Excuse Generator",
+    "description": "Two players leave the pitch after a draw. Which mindset defines your game?",
+    "hashtags": [
+      "#judebellingham",
+      "#realmadrid",
+      "#footballmentality",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Mirror review or referee blame? Send this to your teammate who never accepts defeat. Mirror or excuse?",
+    "hashtags": [
+      "#judebellingham",
+      "#realmadrid",
+      "#football",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Two players leave the pitch after a tough draw. One looks in the mirror, the other opens Twitter. Tag the excuse generator in your team.",
+    "hashtags": [
+      "#judebellingham",
+      "#realmadrid",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

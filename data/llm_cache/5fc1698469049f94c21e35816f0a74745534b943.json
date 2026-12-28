@@ -1,0 +1,187 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You lose the ball and instantly throw your hands up at the ref.",
+    "You quit tracking back while your winger celebrates the turnover.",
+    "You complain to the referee instead of sprinting forty yards.",
+    "You stand still whining while your teammate sprints back alone.",
+    "You throw your hands in the air instead of running back."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bukayo Saka Recovery Sprint vs The Hands-On-Hips Winger",
+  "accroche": {
+    "petit": "You lose the ball",
+    "grand": "and complain to the ref."
+  },
+  "plans": [
+    {
+      "texte": "You lose the ball and instantly throw your hands up at the ref.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "bras_leves",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "BUKAYO SAKA",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "Level one. You drop your shoulders and stop running completely.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.35,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Level two. You stare at the assistant referee asking for a foul.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Level three destroys your entire team structure in four seconds.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "SAKA",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.2,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    },
+    {
+      "texte": "One builds the counter press. The other becomes a spectator.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.27,
+          "label": "SAKA",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Which winger are you sending this to right now?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CHOOSE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact",
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "The Bukayo Saka Recovery Sprint vs The Complainer",
+    "description": "Why do some wingers sprint forty yards back while others complain to the ref? Send this to your teammate.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#PremierLeague",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Spot the winger who stops running immediately. Send this to the teammate who always blames the referee.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#Winger",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The recovery sprint vs the hands-on-hips reaction. Tag your teammate who needs to see this.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#FootballTactics",
+      "#PremierLeague"
+    ]
+  }
+}

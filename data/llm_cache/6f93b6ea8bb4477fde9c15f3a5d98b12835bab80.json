@@ -1,0 +1,244 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are facing an asteroid.",
+    "Facing a giant space rock.",
+    "You catch meteors barehanded.",
+    "Your keeper stops an asteroid.",
+    "You face a falling asteroid."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Asteroid Clearance",
+  "accroche": {
+    "petit": "Facing an asteroid",
+    "য়ন": "You claim it"
+  },
+  "plans": [
+    {
+      "texte": "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "First, local kids test your reflexes.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "etape": 1
+    },
+    {
+      "texte": "Then, a stray meteorite tests your nerves.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.1
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 2
+    },
+    {
+      "texte": "The third one ends careers.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.05
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 3
+    },
+    {
+      "texte": "Clean sheet secured.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your keeper.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Asteroid Clearance",
+    "description": "When a relegation-threatened goalkeeper faces an interstellar rock.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "When a relegation-threatened goalkeeper faces an interstellar rock. Send this to your keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  },
+  "instagram": {
+    "description": "When a relegation-threatened goalkeeper faces an interstellar rock. Send this to your keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  }
+}

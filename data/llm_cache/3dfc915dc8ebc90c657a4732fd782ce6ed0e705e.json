@@ -1,0 +1,207 @@
+{
+  "accroches_testees": [
+    "You hold a four-goal cushion, and you defend.",
+    "You lead by four goals, then panic sets in.",
+    "You throw away a four-goal lead in seven minutes.",
+    "You think a four-goal lead is safe.",
+    "You survive ninety minutes just to concede three late goals."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2017 Camp Nou Collapse",
+  "accroche": {
+    "petit": "Four-goal lead",
+    "grand": "Gone in seven minutes"
+  },
+  "triple": true,
+  "promesse": "Watch three late goals erase a massive aggregate advantage.",
+  "equipes": {
+    "A": {
+      "nom": "Paris",
+      "couleur": "#004170"
+    },
+    "B": {
+      "nom": "Barcelona",
+      "couleur": "#a50044"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gA",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 2,
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 5,
+          "x": 30,
+          "y": 80
+        },
+        {
+          "id": "d3",
+          "equipe": "A",
+          "n": 3,
+          "x": 40,
+          "y": 80
+        },
+        {
+          "id": "d4",
+          "equipe": "A",
+          "n": 12,
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "gB",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "m1",
+          "equipe": "B",
+          "n": 10,
+          "nom": "Messi",
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "m2",
+          "equipe": "B",
+          "nom": "Suárez",
+          "n": 9,
+          "x": 34,
+          "y": 18
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        18
+      ],
+      "titre": "THE CUSHION"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "m2",
+          "a": [
+            34,
+            15
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        15
+      ],
+      "titre": "EARLY BLOW"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        25
+      ],
+      "titre": "THE TRAP"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "m1",
+          "a": [
+            34,
+            28
+          ]
+        }
+      ],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        28
+      ],
+      "titre": "PENALTY STRIKE"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        50
+      ],
+      "titre": "FINAL MINUTES"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "fleches": [],
+      "zones": [],
+      "etiquettes": [],
+      "ballon": [
+        34,
+        10
+      ],
+      "titre": "SIX TO ONE"
+    }
+  ],
+  "youtube": {
+    "titre": "The 2017 Camp Nou Collapse",
+    "description": "How a four-legged aggregate lead vanished in seven minutes at Camp Nou. Send this to a friend who always defends too deep.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague"
+    ]
+  },
+  "tiktok": {
+    "description": "Four goals up and you still find a way to lose. Send this to your teammate who panics under pressure.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Seven minutes changed everything in 2017. Send this to your Arsenal fan friend who knows about bottling leads.",
+    "hashtags": [
+      "#Barcelona",
+      "#PSG",
+      "#ChampionsLeague"
+    ]
+  }
+}

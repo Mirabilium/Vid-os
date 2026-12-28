@@ -1,0 +1,188 @@
+{
+  "accroches_testees": [
+    "You want success, but hide.",
+    "You crave greatness, but quit.",
+    "You post filters, he sweats.",
+    "You want trophies, he works.",
+    "You seek fame, he builds."
+  ],
+  "type_accroche": "paradoxe",
+  "triple": true,
+  "promesse": "reveal the hidden cost of the elite lifestyle vs the grind",
+  "titre": "The Wall vs The Filter",
+  "accroche": {
+    "petit": "You want the contract,",
+    "grand": "but you hide."
+  },
+  "plans": [
+    {
+      "texte": "You want the contract.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "PRO PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But you hide.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "PLAYER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Watch who survives.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.2,
+          "label": "THE GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "telephone",
+          "puis": "telephone",
+          "vers": 0.8,
+          "label": "THE FILTER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "He hits hundred passes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.3,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "Rain pours down.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.3,
+          "label": "GRINDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Meanwhile, you post selfies.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "telephone",
+          "puis": "telephone",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The clock doesn't lie.",
+      "type": "scene",
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ]
+    },
+    {
+      "texte": "Your contract? Gone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Work harder.",
+      "type": "texte",
+      "lignes": [
+        "Work harder.",
+        "Stop *hiding*."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Training Ground Reality Check",
+    "description": "True talent is built in the dark. Are you training or just posting?",
+    "hashtags": [
+      "#footballtraining",
+      "#mindset",
+      "#soccerlife"
+    ]
+  },
+  "tiktok": {
+    "description": "The wall doesn't care about your filter. Send this to the teammate who talks too much. #football #discipline #soccergrind",
+    "hashtags": [
+      "#football",
+      "#discipline",
+      "#soccergrind"
+    ]
+  },
+  "instagram": {
+    "description": "One hundred passes in the rain vs one gym selfie. Who gets the contract? Tag the teammate who needs to see this. #footballmotivation #hardwork #soccer",
+    "hashtags": [
+      "#footballmotivation",
+      "#hardwork",
+      "#soccer"
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "20261228-091403-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-28T09:14:03+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Jude Bellingham Post-Match Mirror vs The Excuse Generator",
+    "histoire": "Two players leave the pitch after a disappointing draw. One stands in front of the mirror reviewing his own lost duels, while the other scrolls social media to find a referee mistake to blame.",
+    "premiere_phrase": "You just dropped points at home, and your very first instinct decides your entire ceiling.",
+    "recherche_wikipedia": [
+      "Jude Bellingham"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "e152a36605eb"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You just dropped points at home, and your very first instinct decides your entire ceiling.",
+      "Jude Bellingham checks his mirror while you check the referee.",
+      "Two players leave the pitch after a draw, but only one builds.",
+      "Your post-match routine proves why you never start.",
+      "You missed three sitters, so you blame the turf."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Jude Bellingham Post-Match Mirror vs The Excuse Generator",
+    "accroche": {
+      "petit": "Dropped points at home?",
+      "grand": "YOUR INSTINCT DECIDES."
+    },
+    "plans": [
+      {
+        "texte": "You just dropped points at home, and your very first instinct decides your entire ceiling.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "doute",
+            "puis": "pose_brique",
+            "vers": 0.27,
+            "label": "JUDE BELLINGHAM",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "debout",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "THE EXCUSE GENERATOR",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 0.3
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One stands in the mirror reviewing lost duels.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "puis": "pose_brique",
+            "vers": 0.27,
+            "label": "MATCH REVIEWER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "BLAMER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0.3,
+            "a": 0.7
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "The other scrolls social media to find a referee mistake to blame.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "puis": "pose_brique",
+            "vers": 0.27,
+            "label": "BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "STAGNER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.72,
+            "de": 0,
+            "a": 1
+          },
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0.7,
+            "a": 1,
+            "gris": false
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "One wall keeps rising.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pose_brique",
+            "puis": "pose_brique",
+            "vers": 0.27,
+            "label": "BUILDER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.39,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": false,
+        "effet": "impact"
+      },
+      {
+        "texte": "While your excuses turn you gray.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "YOU",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Which side are you on?",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "CHOOSE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": true,
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Jude Bellingham Post-Match Mirror vs The Excuse Generator",
+      "description": "Two players leave the pitch after a draw. One reviews his duels while the other blames the referee.",
+      "hashtags": [
+        "#Bellingham",
+        "#RealMadrid",
+        "#Football"
+      ]
+    },
+    "tiktok": {
+      "description": "Mirror or excuse generator? Send this to your teammate who always blames the referee.",
+      "hashtags": [
+        "#Bellingham",
+        "#RealMadrid",
+        "#Mindset",
+        "#Football"
+      ]
+    },
+    "instagram": {
+      "description": "Mirror or excuse generator? Tag your teammate who always finds someone else to blame after a bad match.",
+      "hashtags": [
+        "#Bellingham",
+        "#RealMadrid",
+        "#Football",
+        "#Training"
+      ]
+    },
+    "narration": "You just dropped points at home, and your very first instinct decides your entire ceiling. One stands in the mirror reviewing lost duels. The other scrolls social media to find a referee mistake to blame. One wall keeps rising. While your excuses turn you gray. Which side are you on?",
+    "compteur": 0,
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée à 12 car elle demande un contexte footballistique immédiat et le texte à l'écran répète la voix off de manière trop redondante. Le scénario monte bien en intensité avec l'opposition entre le bâtisseur et celui qui cherche des excuses, mais la structure visuelle manque de clarté par moments. ; RELECTURE : accroche trop lente (15 mots) : la 1re phrase doit tenir en 6 à 12 mots et créer la tension"
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

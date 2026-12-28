@@ -1,0 +1,180 @@
+{
+  "accroches_testees": [
+    "You say you want to play on the world stage in two thousand twenty-six, but you skipped yesterday's session.",
+    "Your dreams of twenty twenty-six mean nothing if you sleep through today.",
+    "Two thousand twenty-six is coming, but your excuses are already here.",
+    "You want the starting spot in twenty twenty-six without paying the price.",
+    "The world cup clock is ticking while you make excuses."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2026 World Cup Clock",
+  "accroche": {
+    "petit": "You want the World Cup",
+    "grand": "YOU SKIPPED TRAINING"
+  },
+  "plans": [
+    {
+      "texte": "You say you want twenty twenty-six, but you skipped yesterday.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 50,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The hourglass turns. Your excuses don't stop it.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "TIME",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 50,
+          "a": 100,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to save your career.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "SOLO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.85,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without work ends on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.4,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to the teammate who needs a reality check.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "WAKE UP",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The 2026 World Cup Clock",
+    "description": "Your excuses won't stop the clock. Train harder today.",
+    "hashtags": [
+      "#WorldCup2026",
+      "#FootballMotivation",
+      "#Training"
+    ]
+  },
+  "tiktok": {
+    "description": "The clock is ticking and your excuses won't stop it. Send this to your teammate.",
+    "hashtags": [
+      "#WorldCup2026",
+      "#Football",
+      "#Mindset"
+    ]
+  },
+  "instagram": {
+    "description": "Two thousand twenty-six is coming fast. Send this to the teammate who skips the gym.",
+    "hashtags": [
+      "#WorldCup",
+      "#FootballTraining",
+      "#Motivation"
+    ]
+  }
+}

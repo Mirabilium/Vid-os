@@ -1,0 +1,159 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner.",
+    "An interstellar asteroid threatens Earth, but your keeper decides to claim it.",
+    "You never catch a dropping ball, yet you easily collect a falling space rock.",
+    "A relegation-threatened goalkeeper casually catches an asteroid instead of a penalty.",
+    "You need a clean sheet to survive, so you calmly catch a meteor."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Asteroid Clearance",
+  "accroche": {
+    "petit": "You face an asteroid",
+    "grand": "And just claim it"
+  },
+  "plans": [
+    {
+      "texte": "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "First, a striker turns defenders to stone.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "etape": 1,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Next, a defender clears a cross into ancient Rome.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "etape": 2,
+      "effet": "impact"
+    },
+    {
+      "texte": "The third one ends seasons.",
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "etape": 3,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to your keeper who refuses to claim crosses.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Asteroid Clearance",
+    "description": "When a relegation-threatened goalkeeper faces an interstellar space rock instead of a penalty.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#space"
+    ]
+  },
+  "tiktok": {
+    "description": "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#asteroid"
+    ]
+  },
+  "instagram": {
+    "description": "You are facing the biggest threat to human life on Earth, and your only instinct is to punch it clear for a corner. Send this to your keeper.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#parody"
+    ]
+  }
+}

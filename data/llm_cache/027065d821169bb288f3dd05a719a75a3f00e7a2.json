@@ -1,0 +1,198 @@
+{
+  "accroches_testees": [
+    "You hold the contract pen, but signing leaves your best friend behind.",
+    "You hold the contract pen.",
+    "Sign this paper and your brother goes home.",
+    "Would you sign if your best friend gets cut?",
+    "One contract destroyed a ten-year brotherhood."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Contract Pen",
+  "accroche": {
+    "petit": "THE CONTRACT",
+    "grand": "PEN CHOICE"
+  },
+  "triple": true,
+  "promesse": "how Mateo's choice echoed ten years later",
+  "plans": [
+    {
+      "texte": "You hold the contract pen.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    },
+    {
+      "texte": "One sign sends your brother home.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.4,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "friend",
+          "x": 0.6,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#2a4b8c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Watch what happens ten years later.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "mateo_old",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#333333",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Mateo drops the pen.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "They played together for local clubs.",
+      "type": "pixel",
+      "decor": "quartier",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "friend",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Decade later Mateo scouted a kid.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "mateo_old",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#333333",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        },
+        {
+          "id": "kid",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The teenager holds the same pen.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "foncee",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Contract Pen",
+    "description": "Mateo faced a choice that defined his entire career. Would you sign or walk away?",
+    "hashtags": [
+      "#football",
+      "#storytelling",
+      "#footballstories"
+    ]
+  },
+  "tiktok": {
+    "description": "Mateo faced a choice between a pro contract and his best friend. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "One signature changes two lives forever. Send this to the teammate you would never leave behind.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#baller"
+    ]
+  }
+}

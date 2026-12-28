@@ -1,0 +1,230 @@
+{
+  "accroches_testees": [
+    "You want to beat Medusa, but you never lift your head when you strike.",
+    "How does Haaland score past ancient monsters without looking?",
+    "You face Medusa in the box, but you refuse to look up.",
+    "Medusa turns heroes to stone, except for one stubborn striker.",
+    "You never make eye contact with defenders, let alone gorgons."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Erling Haaland vs Medusa",
+  "accroche": {
+    "petit": "You want to beat Medusa",
+    "grand": "you never lift your head"
+  },
+  "plans": [
+    {
+      "texte": "You want to beat Medusa, but you never lift your head when you strike.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "tir",
+          "maillot": "#94a3b8",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "medusa",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "garde",
+          "maillot": "#15803d",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "vert",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Staring straight at the turf means her fatal gaze completely misses you.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#94a3b8",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "medusa",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "garde",
+          "maillot": "#15803d",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "vert",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": [
+          0.8,
+          0.5
+        ],
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "While the ancient gorgon turns entire stadiums into solid granite statues,",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "medusa",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "garde",
+          "maillot": "#15803d",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "vert",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": [
+          0.5,
+          0.5
+        ],
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "he just buries the volley directly into the top corner.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.8,
+          "action": "celebre",
+          "maillot": "#94a3b8",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who ignores everyone on the pitch.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "celebre",
+          "maillot": "#94a3b8",
+          "short": "#0f172a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": [
+          0.5,
+          0.5
+        ],
+        "t": 0.5,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Erling Haaland vs Medusa",
+    "description": "Erling Haaland faces Medusa in a mythological showdown.",
+    "hashtags": [
+      "#haaland",
+      "#mythology",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "Erling Haaland vs Medusa in a high stakes mythological showdown. Send this to the teammate who never looks up. #haaland #mythology #football"
+  },
+  "instagram": {
+    "description": "Erling Haaland vs Medusa in a high stakes mythological showdown. Send this to your striker friend who never looks up. #haaland #mythology #football"
+  }
+}

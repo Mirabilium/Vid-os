@@ -1,0 +1,252 @@
+{
+  "accroches_testees": [
+    "You step up to take a penalty against Mount Olympus.",
+    "Zeus tries to blind you with lightning at the spot.",
+    "Can you score a penalty when the gods defend?",
+    "Why do ancient deities always concede from the spot?",
+    "You face the Greek pantheon for a simple penalty."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Harry Kane vs Mount Olympus",
+  "accroche": {
+    "petit": "Mount Olympus",
+    "grand": "Penalty vs Zeus"
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You step up to take a penalty against Mount Olympus."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "zeus",
+          "x": 0.5,
+          "prof": 0.2,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6d73c",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.2
+        ],
+        "a": [
+          0.5,
+          0.5
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Zeus tries to blind you with incoming thunderbolts."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": [
+          0.45,
+          0.7
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "You refuse to look up at the angry gods."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "You hit your trademark low driven shot past them."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#222222",
+          "short": "#222222",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": [
+          0.3,
+          0.5
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "texte": "Then you ask the referee for a tactical review."
+    },
+    {
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#222222",
+          "short": "#222222",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": [
+          0.3,
+          0.5
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "texte": "Send this to a friend who always demands a VAR check."
+    }
+  ],
+  "youtube": {
+    "titre": "Harry Kane vs Mount Olympus",
+    "description": "When Zeus tries to stop a penalty.",
+    "hashtags": [
+      "#HarryKane",
+      "#Zeus",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Harry Kane takes a penalty against Mount Olympus while Zeus throws lightning. Send this to a friend who always demands VAR.",
+    "hashtags": [
+      "#HarryKane",
+      "#Mythology",
+      "#Penalty"
+    ]
+  },
+  "instagram": {
+    "description": "Harry Kane vs Mount Olympus. Send this to your teammate who never looks up.",
+    "hashtags": [
+      "#HarryKane",
+      "#MountOlympus",
+      "#Football"
+    ]
+  }
+}

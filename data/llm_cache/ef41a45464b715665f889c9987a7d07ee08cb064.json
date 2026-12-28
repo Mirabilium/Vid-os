@@ -1,0 +1,145 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are facing an interstellar space rock and you punch it.",
+    "Stopping a meteor requires a calm keeper.",
+    "Why does every relegation keeper handle asteroids so easily?",
+    "You are facing the ultimate end of the world, and your only instinct is a routine catch.",
+    "An asteroid is heading for Earth, and you just calmly claim it."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Asteroid Clearance",
+  "accroche": {
+    "petit": "Facing an asteroid,",
+    "grand": "you calmly claim it."
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.1,
+          0.2
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "You are facing the biggest threat to human life on Earth.",
+      "etape": 1
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "And your only instinct is a routine cross claim.",
+      "etape": 2
+    },
+    {
+      "type": "pixel",
+      "decor": "espace",
+      "personnages": [
+        {
+          "id": "keeper",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "texte": "Zero panic. Just secure the clean sheet.",
+      "etape": 3
+    }
+  ],
+  "youtube": {
+    "titre": "The Asteroid Clearance",
+    "description": "When a relegation-threatened goalkeeper faces an interstellar space rock instead of a penalty kick.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#space"
+    ]
+  },
+  "tiktok": {
+    "description": "Send this to that one teammate who claims every single high ball no matter what.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#asteroid"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to your goalkeeper who thinks he can catch anything. Who are you tagging?",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#asteroid"
+    ]
+  }
+}

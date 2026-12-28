@@ -1,0 +1,191 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You want the starting XI, but you hate the Tuesday grind.",
+    "You demand the trophy while skipping the dawn sweat.",
+    "You expect the roaring stadium from empty asphalt.",
+    "You crave the match ball without touching the brick wall.",
+    "You beg for the minutes while avoiding the extra hours."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Stadium Debt",
+  "accroche": {
+    "petit": "You want the minutes",
+    "grand": "you skip the hours"
+  },
+  "plans": [
+    {
+      "texte": "You want the starting spot, but you skip the quiet work.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debute",
+          "puis": "frappe",
+          "vers": 0.35,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The third one ends careers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 50,
+          "texte": "2026"
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody hears the ball hitting concrete at dawn.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "frappe",
+          "puis": "pousse",
+          "vers": 0.5,
+          "label": "WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "etape": 2,
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Success is just the interest paid in private.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CAPITAL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Pay your debt today.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "START",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Stadium Debt",
+    "description": "Success is a payment plan where you pay the interest in private. Send this to your teammate.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody sees the ball hitting the wall at dawn. Who needs to hear this? Send it to them.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#soccer",
+      "#grind"
+    ]
+  },
+  "instagram": {
+    "description": "You want the starting spot, but you skip the quiet work. Send this to the teammate who skips extra training.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#mindset",
+      "#soccer"
+    ]
+  }
+}

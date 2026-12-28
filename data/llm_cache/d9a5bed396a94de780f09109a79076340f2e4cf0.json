@@ -1,0 +1,195 @@
+{
+  "accroches_testees": [
+    "You step up to take the winning penalty, but the goalkeeper just stares through your soul.",
+    "Clint Eastwood is your goalkeeper and he refuses to blink at the spot.",
+    "How do you score a penalty when the goalie is an actual cowboy?",
+    "You take a penalty against Clint Eastwood and time simply stops.",
+    "Your striker hits the post because Clint Eastwood didn't even move."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Clint Eastwood is your goalkeeper",
+  "accroche": {
+    "petit": "You step up",
+    "grand": "HE NEVER BLINKS"
+  },
+  "plans": [
+    {
+      "texte": "You step up to take the winning penalty, but the goalkeeper just stares through your soul.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He wears a leather poncho instead of a jersey and chews a matchstick.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "gris",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "You check the rulebook. Nothing forbids Sergio Leone in goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The referee tries to blow his whistle, but a tumbleweed rolls across the pitch.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "You finally shoot. He catches the ball with two fingers and asks if you feel lucky.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.2,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the friend who always misses penalties.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Clint Eastwood in Goal",
+    "description": "When your goalkeeper refuses to move an inch. Send this to a teammate.",
+    "hashtags": [
+      "#goalkeeper",
+      "#penalty",
+      "#clinteastwood",
+      "#football"
+    ]
+  },
+  "tiktok": {
+    "description": "When the goalkeeper is Clint Eastwood and refuses to move. Send to your worst penalty taker. #goalkeeper #penalty #football",
+    "hashtags": [
+      "#goalkeeper",
+      "#penalty",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "Clint Eastwood takes over as goalkeeper. Send this to the friend who crumbles under pressure. #goalkeeper #penalty #football",
+    "hashtags": [
+      "#goalkeeper",
+      "#penalty",
+      "#football"
+    ]
+  }
+}

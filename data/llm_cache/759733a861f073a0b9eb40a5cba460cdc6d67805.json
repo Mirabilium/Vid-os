@@ -1,0 +1,168 @@
+{
+  "accroches_testees": [
+    "You say you want to play in 2026, but you skipped yesterday's session.",
+    "Your dreams of 2026 die quietly on the couch.",
+    "Two thousand twenty-six is coming, and your excuses won't stop it.",
+    "You want the starting spot, but you skip the quiet work.",
+    "The 2026 World Cup clock is ticking while you rest."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2026 World Cup Clock",
+  "accroche": {
+    "petit": "You want 2026,",
+    "grand": "you skipped yesterday."
+  },
+  "plans": [
+    {
+      "texte": "You say you want to play on the world stage in two thousand twenty-six, but you skipped yesterday's session.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody is coming to find you at the local pitch when it is freezing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "SILENT WORK",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Raw talent without brutal discipline ends up watching from the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "assis",
+          "vers": 0.4,
+          "label": "BENCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what to do. That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "THE TRUTH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The hourglass is turning. Send this to the teammate who needs to wake up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "2027",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 2026 World Cup Clock",
+    "description": "Your excuses won't stop the countdown. Time to get to work.",
+    "hashtags": [
+      "#worldcup2026",
+      "#footballtraining",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "The clock is ticking for 2026. Send this to your teammate.",
+    "hashtags": [
+      "#worldcup2026",
+      "#football",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "No one is coming to save your dream. Send this to that one teammate who needs to hear it.",
+    "hashtags": [
+      "#worldcup2026",
+      "#football",
+      "#training"
+    ]
+  }
+}

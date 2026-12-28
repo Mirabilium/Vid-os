@@ -1,0 +1,201 @@
+{
+  "id": "20261228-082312-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-28T08:23:12+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "The Contract Pen",
+    "histoire": "Mateo freezes with a pen above a pro contract in an empty locker room, knowing signing it sends his lifelong teammate home. A decade later, Mateo sits as a scout on the same bench watching another teenager stare at the exact same contract.",
+    "premiere_phrase": "You hold the contract pen, but signing means leaving your best friend behind forever.",
+    "recherche_wikipedia": [
+      "Youth academy",
+      "Association football"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "fingerprint": "cec723a8600c"
+  },
+  "facts": {},
+  "script": {
+    "triple": false,
+    "promesse": "the consequences of a life-changing choice a decade later",
+    "accroches_testees": [
+      "You hold the contract pen, but signing leaves your best friend behind forever.",
+      "You're holding the contract of your life.",
+      "You tap the pen over your dream contract.",
+      "Your pen hovers over a pro contract.",
+      "You hold the pen to turn pro."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Contract Pen",
+    "accroche": {
+      "petit": "SIGN OR",
+      "grand": "SAVE HIM?"
+    },
+    "plans": [
+      {
+        "texte": "You tap the pen over your dream contract.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "mateo",
+            "x": 0.5,
+            "prof": 0.8,
+            "vers": 0.5,
+            "action": "tombe",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "Signing it destroys your best friend's career.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "noir",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "triste"
+        }
+      },
+      {
+        "texte": "Watch the choice ten years later.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "mateo",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "Mateo dropped the pen and walked away.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "mateo",
+            "x": 0.7,
+            "prof": 0.6,
+            "vers": 0.3,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "Ten years pass in silence.",
+        "type": "texte",
+        "lignes": [
+          "10 YEARS",
+          "LATER"
+        ]
+      },
+      {
+        "texte": "Now a scout, he sees a kid trembling.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "The same pen rests on the paper.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "determine"
+        }
+      }
+    ],
+    "youtube": {
+      "titre": "The Pro Contract Choice That Changed Everything",
+      "description": "Mateo faced the ultimate dilemma in the locker room. Would you sign or walk away?",
+      "hashtags": [
+        "#FootballDilemma",
+        "#LockerRoom",
+        "#FootballStory"
+      ]
+    },
+    "tiktok": {
+      "description": "Would you sacrifice your best friend for a pro contract? Tag the teammate you would never abandon.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#dilemma",
+        "#story"
+      ]
+    },
+    "instagram": {
+      "description": "A decade later, history repeats itself on the exact same bench. Send this to the teammate who built your career.",
+      "hashtags": [
+        "#footballstories",
+        "#soccerlife",
+        "#grassroots",
+        "#teammates"
+      ]
+    },
+    "narration": "You tap the pen over your dream contract. Signing it destroys your best friend's career. Watch the choice ten years later. Mateo dropped the pen and walked away. Ten years pass in silence. Now a scout, he sees a kid trembling. The same pen rests on the paper.",
+    "compteur": 0,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 10,
+      "scenario": 8,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "Incohérence totale entre la narration et l'image dès la première seconde. Le texte parle de tapoter un stylo sur un contrat de rêve, mais le visuel montre Mateo qui tombe dans un vestiaire. Aucun plan ne montre le stylo, le contrat ou l'action de renoncer au document, ce qui brise complètement l'immersion et l'illustration du scénario."
+    },
+    "note": 76,
+    "sain": true
+  },
+  "refus": "76/100 au mieux"
+}

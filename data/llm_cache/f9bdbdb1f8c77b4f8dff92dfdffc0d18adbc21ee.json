@@ -1,0 +1,169 @@
+{
+  "accroches_testees": [
+    "You hold the contract pen right now.",
+    "Signing this contract ruins your best friend.",
+    "Would you sign if your friend leaves?",
+    "One contract pen changes two lives forever.",
+    "Ten years ago he made the hardest choice."
+  ],
+  "type_accroche": "paradoxe",
+  "triple": true,
+  "promesse": "Watch what ten years changes.",
+  "titre": "The Contract Pen Choice",
+  "accroche": {
+    "petit": "THE CONTRACT",
+    "grand": "PEN CHOICE"
+  },
+  "plans": [
+    {
+      "texte": "You hold the contract pen right now.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "One signature cuts your best friend.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Watch what ten years changes.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "He took the pro spot alone.",
+      "type": "pixel",
+      "decor": "rue_nuit",
+      "personnages": [
+        {
+          "id": "friend",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.9,
+          "action": "triste",
+          "maillot": "#333333",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "A decade passes in silence.",
+      "type": "texte",
+      "lignes": [
+        "TEN YEARS",
+        "LATER"
+      ]
+    },
+    {
+      "texte": "Now Mateo watches a new kid.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "mateo_old",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#111111",
+          "short": "#111111",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        },
+        {
+          "id": "kid",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Will he sign it?",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Contract Pen Dilemma in Academy Football",
+    "description": "Mateo faced the ultimate locker room choice years ago. Now as a scout, history repeats itself.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "tiktok": {
+    "description": "What would you do if signing your dream pro contract meant sending your best teammate home? Tag a teammate.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#baller"
+    ]
+  },
+  "instagram": {
+    "description": "The hardest moment in youth academy sports. Share this with your teammate who always had your back.",
+    "hashtags": [
+      "#footballer",
+      "#academy",
+      "#scout"
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "accroches_testees": [
+    "You want the starting spot, but you skip the quiet work.",
+    "You train for two hours, but nobody sees the other twenty-two.",
+    "You ask for the trophy before paying the private price.",
+    "You blame the coach while your boots stay clean.",
+    "You expect the spotlight without hitting the empty wall."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Stadium Debt",
+  "accroche": {
+    "petit": "You want the start,",
+    "grand": "you skip the work."
+  },
+  "compteur": 3,
+  "plans": [
+    {
+      "texte": "You want the starting spot, but you skip the quiet work.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "pousse",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        },
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody sees the ball hitting the brick wall at dawn.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "frappe",
+          "vers": 0.4,
+          "label": "DAWN",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 25,
+          "texte": "05:00"
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The talent without sacrifice always ends up on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "BENCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "etape": 2,
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "You know exactly what to do. That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "TRUTH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Stadium Debt",
+    "description": "Success is a payment plan where you pay the interest in private before getting the capital in public.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#workrate"
+    ]
+  },
+  "tiktok": {
+    "description": "Nobody sees the ball hitting the brick wall at dawn. Send this to your teammate who skips the quiet work.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "You want the starting spot, but you skip the quiet work. Send this to the one who needs to see it.",
+    "hashtags": [
+      "#footballer",
+      "#discipline",
+      "#soccer"
+    ]
+  }
+}

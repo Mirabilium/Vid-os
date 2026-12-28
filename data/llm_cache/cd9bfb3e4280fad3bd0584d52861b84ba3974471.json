@@ -1,0 +1,184 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You lose the ball and instantly throw your hands up instead of sprinting.",
+    "You complain to the ref while your opponent starts a fast break.",
+    "You quit tracking back the second your teammate makes a bad pass.",
+    "You walk back on defense while everyone else sprints.",
+    "You throw your hands in the air instead of saving the counter."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Bukayo Saka Recovery Sprint vs The Blamer",
+  "accroche": {
+    "petit": "You lose the ball",
+    "grand": "and blame the ref."
+  },
+  "plans": [
+    {
+      "texte": "You lose the ball and instantly throw your hands up at the ref.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "bras_leves",
+          "vers": 0.27,
+          "label": "THE BLAMER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "court",
+          "vers": 0.85,
+          "label": "THE WORKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level one, you miss a simple pass and stop running completely.",
+      "type": "scene",
+      "etape": 1,
+      "chiffre": {
+        "valeur": "40",
+        "unite": "yards",
+        "label": "gap"
+      },
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "CASUAL",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "SAKA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Level two, you argue every foul while the counter attack starts.",
+      "type": "scene",
+      "etape": 2,
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "counter"
+        }
+      ],
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "bras_leves",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Level three ends your season.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.27,
+          "label": "BENCHED",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.72,
+          "label": "STAR",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Who are you on the pitch?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "BLAMER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.72,
+          "label": "SPRINTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Bukayo Saka Recovery Sprint",
+    "description": "Are you tracking back or complaining to the referee? Send this to your teammate who never runs.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#PremierLeague",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "The Bukayo Saka recovery sprint vs the hands on hips winger. Tag your slowest teammate.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#PremierLeague",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "Two types of players when they lose the ball. Send this to the winger who never sprints back.",
+    "hashtags": [
+      "#BukayoSaka",
+      "#Arsenal",
+      "#PremierLeague",
+      "#Football"
+    ]
+  }
+}

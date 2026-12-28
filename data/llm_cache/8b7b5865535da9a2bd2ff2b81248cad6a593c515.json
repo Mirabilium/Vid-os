@@ -1,0 +1,216 @@
+{
+  "accroches_testees": [
+    "You say you want to play in twenty twenty-six, but you skipped yesterday.",
+    "You want the starting spot, but you skip the quiet work.",
+    "You dream of twenty twenty-six while wasting today.",
+    "You plan to play in twenty twenty-six with yesterday's excuses.",
+    "You want the world stage, but your shoes stay dry."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2026 World Cup Clock",
+  "accroche": {
+    "petit": "The clock ticks",
+    "grand": "You are waiting"
+  },
+  "plans": [
+    {
+      "texte": "You say you want to play in twenty twenty-six, but you skipped yesterday's session.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 2026,
+          "a": 2027,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The hourglass is turning right now.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.6,
+          "label": "TIME",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 50,
+          "a": 90,
+          "texte": "TICK"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your excuses will not stop the seconds.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "debout",
+          "vers": 0.4,
+          "label": "EXCUSE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to find you at the local pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "GHOST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Talent without work ends on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "table",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "You know exactly what to do.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "vers": 0.5,
+          "label": "TRUTH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "That is the problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.5,
+            0.2
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Send this to the teammate who is always late.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "PARTNER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The 2026 World Cup Clock",
+    "description": "The clock for the twenty twenty-six global tournament is ticking. Are you ready or just making excuses?",
+    "hashtags": [
+      "#worldcup2026",
+      "#football",
+      "#training",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "The twenty twenty-six clock doesn't care about your excuses. Send this to your lazy teammate. #worldcup2026 #football #training #soccer"
+  },
+  "instagram": {
+    "description": "The hourglass is turning and your excuses won't stop it. Send this to the teammate who always skips the extra session. #worldcup2026 #football #training #soccer"
+  }
+}

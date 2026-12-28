@@ -1,0 +1,201 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You want the starting spot, but you skip the quiet work.",
+    "You skip the dawn drills, then wonder why you're benched.",
+    "You train when they watch, but quit when they leave.",
+    "You demand the trophy while dodging the brick wall.",
+    "You expect elite minutes on amateur morning habits."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Empty Stadium Debt",
+  "accroche": {
+    "petit": "You skip the quiet work,",
+    "grand": "then beg for the spotlight."
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "frappe",
+          "vers": 0.7,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        },
+        {
+          "type": "ballon",
+          "x": 0.55,
+          "vers": [
+            0.75,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "You want the starting spot, but you skip the quiet work."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "CASE ONE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "etape": 1,
+      "texte": "Swiping through highlights instead of lacing your boots."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "CASE TWO",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "canape",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "etape": 2,
+      "texte": "Leaving twenty minutes early because the rain started falling."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "tete_basse",
+          "puis": "agenouille",
+          "vers": 0.5,
+          "label": "CASE THREE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "etape": 3,
+      "texte": "The third one ends careers before the whistle even blows."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "CAPITAL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom",
+      "texte": "Success is a payment plan. Pay the interest in private."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "pose_brique",
+          "vers": 0.6,
+          "label": "DAWN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ],
+      "texte": "Hit the wall."
+    }
+  ],
+  "youtube": {
+    "titre": "The Empty Stadium Debt",
+    "description": "Success is a payment plan where you pay the interest in private. Nobody sees the ball hitting the brick wall at dawn.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#training",
+      "#motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "You want the starting spot, but you skip the quiet work. Send this to your teammate who needs to stay after training.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#discipline",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "Nobody sees the ball hitting the wall at dawn. Tag the one teammate who always leaves training too early.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#workrate"
+    ]
+  }
+}

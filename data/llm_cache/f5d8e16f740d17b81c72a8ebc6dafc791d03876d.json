@@ -1,0 +1,180 @@
+{
+  "accroches_testees": [
+    "You step up against Mount Olympus, and Zeus throws lightning.",
+    "Can you score a penalty when Zeus is throwing thunderbolts?",
+    "You never look up, even against the ancient gods.",
+    "Zeus tries to blind you, but you just hit the low driven shot.",
+    "Why does Harry Kane ignore Mount Olympus entirely?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Harry Kane vs Mount Olympus",
+  "accroche": {
+    "petit": "Mount Olympus",
+    "grand": "ZEUS THROWS LIGHTNING"
+  },
+  "plans": [
+    {
+      "texte": "You step up against Mount Olympus, and Zeus tries to blind you.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You never look up at the gods.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "The low driven shot beats the pantheon.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You ask the referee for a tactical review.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Send this to the teammate who never looks up.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "kane",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Harry Kane vs Mount Olympus",
+    "description": "Harry Kane takes a penalty against Mount Olympus while Zeus tries to intervene.",
+    "hashtags": [
+      "#HarryKane",
+      "#Football",
+      "#Zeus"
+    ]
+  },
+  "tiktok": {
+    "description": "When you take a penalty against Mount Olympus and Zeus starts throwing lightning.",
+    "hashtags": [
+      "#HarryKane",
+      "#Football",
+      "#Olympus"
+    ]
+  },
+  "instagram": {
+    "description": "Harry Kane ignores the ancient gods entirely. Send this to your friend who takes every penalty.",
+    "hashtags": [
+      "#HarryKane",
+      "#Football",
+      "#Soccer"
+    ]
+  }
+}

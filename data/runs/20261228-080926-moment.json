@@ -1,0 +1,629 @@
+{
+  "id": "20261228-080926-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-28T08:09:26+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52253712930",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "The Six-Minute Spark: Gerrard 2005",
+    "histoire": "Down 3-0 at halftime in the 2005 Champions League final against AC Milan, Liverpool captain Pin 8 scores a 54th-minute header. Before the ball even hits the net, he turns to the crowd and waves his arms, sparking three goals in six minutes.",
+    "premiere_phrase": "You're down three-nil in a European final, so you start celebrating a simple header.",
+    "recherche_wikipedia": [
+      "2005 UEFA Champions League Final",
+      "Steven Gerrard"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 9,
+    "fingerprint": "71b1b5b4f796"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "titre_histoire": "The Six-Minute Spark: Gerrard 2005",
+    "faits_verifies": [
+      "The 2005 UEFA Champions League final took place at the Atatürk Olympic Stadium in Istanbul on twenty-five May 2005. [A1]",
+      "AC Milan led Liverpool three to zero at half-time after goals from Paolo Maldini and two from Hernán Crespo. [A1]",
+      "Liverpool captain Steven Gerrard scored a header in the fifty-fourth minute during the second half. [A1]",
+      "Vladimír Šmicer and Xabi Alonso scored the other two goals for Liverpool to level the score at three to three. [A1]",
+      "Liverpool scored three goals in a dramatic six-minute spell to tie the match. [A1]",
+      "The scores remained tied through extra time, leading to a penalty shoot-out. [A1]",
+      "Liverpool goalkeeper Jerzy Dudek saved Andriy Shevchenko's penalty to secure the victory. [A1]",
+      "The comeback gave rise to the final being known as the Miracle of Istanbul. [A1]",
+      "(anecdote) Paolo Maldini scored the fastest goal in a Champions League final only fifty-two seconds after kick-off. [A3]",
+      "(anecdote) At least thirty thousand Liverpool fans made the trip to Istanbul, though only twenty thousand had tickets. [A1]"
+    ],
+    "anecdotes": [
+      "Paolo Maldini scored the fastest goal in a Champions League final only fifty-two seconds after kick-off. [A3]",
+      "At least thirty thousand Liverpool fans made the trip to Istanbul, though only twenty thousand had tickets. [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Steven Gerrard",
+        "etiquette": "inspiraling captain"
+      },
+      {
+        "nom": "Jerzy Dudek",
+        "etiquette": "decisive goalkeeper"
+      },
+      {
+        "nom": "Paolo Maldini",
+        "etiquette": "veteran goalscorer"
+      }
+    ],
+    "citations": [],
+    "nuances": "While the sources detail the overall historic comeback and Gerrard's fifty-fourth-minute header, the specific dramatic detail of turning to the crowd and waving arms before the ball hits the net is not explicitly mentioned in the provided text.",
+    "archives": [
+      "Steven Gerrard 2005 Champions League",
+      "Ataturk Olympic Stadium 2005",
+      "Liverpool AC Milan 2005",
+      "Jerzy Dudek penalty 2005"
+    ],
+    "sources": [
+      {
+        "titre": "2005 UEFA Champions League final",
+        "url": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+      },
+      {
+        "titre": "List of European Cup and UEFA Champions League finals",
+        "url": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+      },
+      {
+        "titre": "Finale de la Ligue des champions de l'UEFA 2004-2005",
+        "url": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l%27UEFA_2004-2005"
+      }
+    ],
+    "articles_images": [
+      "Trofeo_UEFA_Champions_League.jpg"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "You are losing three-nil, yet you start believing.",
+      "Down three-nil at half-time, you attack relentlessly.",
+      "You concede three goals, then flip European history.",
+      "Losing three-nil in Istanbul, you refuse to surrender.",
+      "You are down three-nil, yet victory feels inevitable."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Six-Minute Spark: Gerrard 2005",
+    "accroche": {
+      "petit": "DOWN 3-0",
+      "grand": "THE SIX-MINUTE MIRACLE"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Liverpool",
+        "couleur": "#d00000"
+      },
+      "B": {
+        "nom": "AC Milan",
+        "couleur": "#ffffff"
+      }
+    },
+    "plans": [
+      {
+        "type": "terrain",
+        "titre": "DOWN THREE NIL",
+        "texte": "You are losing three-nil, yet you start believing.",
+        "ballon": [
+          34.0,
+          52.0
+        ],
+        "focus": "a8",
+        "pions": [
+          {
+            "id": "a1",
+            "equipe": "A",
+            "n": 1,
+            "nom": "Dudek",
+            "x": 34.0,
+            "y": 98.0
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 23,
+            "nom": "Carragher",
+            "x": 26.0,
+            "y": 70.0
+          },
+          {
+            "id": "a4",
+            "equipe": "A",
+            "n": 4,
+            "nom": "Hyypia",
+            "x": 42.0,
+            "y": 70.0
+          },
+          {
+            "id": "a3",
+            "equipe": "A",
+            "n": 3,
+            "nom": "Traore",
+            "x": 14.0,
+            "y": 62.0
+          },
+          {
+            "id": "a5",
+            "equipe": "A",
+            "n": 6,
+            "nom": "Riise",
+            "x": 12.0,
+            "y": 42.0
+          },
+          {
+            "id": "a14",
+            "equipe": "A",
+            "n": 14,
+            "nom": "Alonso",
+            "x": 28.0,
+            "y": 55.0
+          },
+          {
+            "id": "a8",
+            "equipe": "A",
+            "n": 8,
+            "nom": "Gerrard",
+            "x": 34.0,
+            "y": 42.0
+          },
+          {
+            "id": "a11",
+            "equipe": "A",
+            "n": 11,
+            "nom": "Šmicer",
+            "x": 52.0,
+            "y": 42.0
+          },
+          {
+            "id": "a10",
+            "equipe": "A",
+            "n": 10,
+            "nom": "Garcia",
+            "x": 40.0,
+            "y": 32.0
+          },
+          {
+            "id": "a9",
+            "equipe": "A",
+            "n": 5,
+            "nom": "Baros",
+            "x": 34.0,
+            "y": 24.0
+          },
+          {
+            "id": "b1",
+            "equipe": "B",
+            "n": 1,
+            "nom": "Dida",
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "b3",
+            "equipe": "B",
+            "n": 3,
+            "nom": "Maldini",
+            "x": 16.0,
+            "y": 20.0
+          },
+          {
+            "id": "b13",
+            "equipe": "B",
+            "n": 13,
+            "nom": "Nesta",
+            "x": 28.0,
+            "y": 16.0
+          },
+          {
+            "id": "b31",
+            "equipe": "B",
+            "n": 31,
+            "nom": "Stam",
+            "x": 40.0,
+            "y": 16.0
+          },
+          {
+            "id": "b2",
+            "equipe": "B",
+            "n": 2,
+            "nom": "Cafu",
+            "x": 52.0,
+            "y": 20.0
+          },
+          {
+            "id": "b21",
+            "equipe": "B",
+            "n": 21,
+            "nom": "Pirlo",
+            "x": 34.0,
+            "y": 28.0
+          },
+          {
+            "id": "b8",
+            "equipe": "B",
+            "n": 8,
+            "nom": "Gattuso",
+            "x": 24.0,
+            "y": 30.0
+          },
+          {
+            "id": "b20",
+            "equipe": "B",
+            "n": 20,
+            "nom": "Seedorf",
+            "x": 44.0,
+            "y": 30.0
+          },
+          {
+            "id": "b22",
+            "equipe": "B",
+            "n": 22,
+            "nom": "Kaka",
+            "x": 34.0,
+            "y": 46.0
+          },
+          {
+            "id": "b7",
+            "equipe": "B",
+            "n": 7,
+            "nom": "Shevchenko",
+            "x": 30.0,
+            "y": 62.0
+          },
+          {
+            "id": "b11",
+            "equipe": "B",
+            "n": 11,
+            "nom": "Crespo",
+            "x": 38.0,
+            "y": 62.0
+          }
+        ],
+        "zones": [
+          {
+            "x": 10,
+            "y": 10,
+            "w": 48,
+            "h": 22,
+            "couleur": "rouge",
+            "label": "MILAN LEAD 3-0"
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "THE CAPTAIN STRIKES",
+        "texte": "Liverpool captain Steven Gerrard powers in a towering header.",
+        "ballon": "a8",
+        "focus": "a8",
+        "mouvements": [
+          {
+            "id": "a5",
+            "a": [
+              14.0,
+              22.0
+            ]
+          },
+          {
+            "id": "a8",
+            "a": [
+              32.0,
+              12.0
+            ]
+          },
+          {
+            "id": "b13",
+            "a": [
+              30.0,
+              10.0
+            ]
+          },
+          {
+            "id": "b1",
+            "a": [
+              32.0,
+              6.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              14,
+              22
+            ],
+            "a": [
+              32,
+              12
+            ],
+            "style": "passe"
+          },
+          {
+            "de": [
+              32,
+              12
+            ],
+            "a": [
+              36,
+              2
+            ],
+            "style": "tir"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Header",
+            "valeur": "1-3",
+            "unite": "score"
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "SECOND STRIKE",
+        "texte": "Vladimír Šmicer immediately strikes from distance.",
+        "ballon": "a11",
+        "focus": "a11",
+        "mouvements": [
+          {
+            "id": "a11",
+            "a": [
+              42.0,
+              22.0
+            ]
+          },
+          {
+            "id": "b31",
+            "a": [
+              38.0,
+              16.0
+            ]
+          },
+          {
+            "id": "b1",
+            "a": [
+              36.0,
+              4.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              42,
+              22
+            ],
+            "a": [
+              32,
+              2
+            ],
+            "style": "tir"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Long shot",
+            "valeur": "2-3",
+            "unite": "score"
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "ALL SQUARE",
+        "texte": "Then Xabi Alonso levels it to three-all.",
+        "ballon": "a14",
+        "focus": "a14",
+        "mouvements": [
+          {
+            "id": "a14",
+            "a": [
+              34.0,
+              14.0
+            ]
+          },
+          {
+            "id": "b1",
+            "a": [
+              34.0,
+              3.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              34,
+              14
+            ],
+            "a": [
+              32,
+              2
+            ],
+            "style": "tir"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Comeback",
+            "valeur": "3-3",
+            "unite": "score"
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*3* GOALS",
+          "IN *6* MINUTES"
+        ],
+        "texte": "Three goals in one dramatic six-minute spell."
+      },
+      {
+        "type": "terrain",
+        "titre": "DECISIVE SAVE",
+        "texte": "Jerzy Dudek denies Shevchenko to win it.",
+        "ballon": "a1",
+        "focus": "a1",
+        "mouvements": [
+          {
+            "id": "b7",
+            "a": [
+              34.0,
+              88.0
+            ]
+          },
+          {
+            "id": "a1",
+            "a": [
+              32.0,
+              96.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              34,
+              88
+            ],
+            "a": [
+              32,
+              96
+            ],
+            "style": "tir"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Shootout",
+            "valeur": "SAVED",
+            "unite": ""
+          }
+        ],
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "type": "terrain",
+        "titre": "ISTANBUL MIRACLE",
+        "texte": "The Miracle of Istanbul is complete.",
+        "ballon": [
+          34.0,
+          52.0
+        ],
+        "focus": "a8",
+        "mouvements": [
+          {
+            "id": "a8",
+            "a": [
+              34.0,
+              50.0
+            ]
+          },
+          {
+            "id": "a14",
+            "a": [
+              30.0,
+              52.0
+            ]
+          },
+          {
+            "id": "a11",
+            "a": [
+              38.0,
+              52.0
+            ]
+          }
+        ],
+        "zones": [
+          {
+            "x": 20,
+            "y": 42,
+            "w": 28,
+            "h": 20,
+            "couleur": "vert",
+            "label": "CHAMPIONS"
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "WHO IS YOUR",
+          "*COMEBACK* LEADER?"
+        ],
+        "texte": "Tell me, who sparks your greatest comeback when..."
+      }
+    ],
+    "youtube": {
+      "titre": "Steven Gerrard 2005 Istanbul Comeback",
+      "description": "Down 3-0 against AC Milan, Liverpool pulled off the greatest final comeback in Champions League history. Three goals in six minutes changed everything.",
+      "hashtags": [
+        "#Liverpool",
+        "#ChampionsLeague",
+        "#Gerrard"
+      ]
+    },
+    "tiktok": {
+      "description": "Down 3-0 at halftime, Liverpool scored three goals in six minutes. Who is the greatest comeback captain ever? #Liverpool #Gerrard #ChampionsLeague",
+      "hashtags": [
+        "#Liverpool",
+        "#Gerrard",
+        "#ChampionsLeague"
+      ]
+    },
+    "instagram": {
+      "description": "Three goals in six minutes to turn European final history upside down. Share this with the friend who never stops believing in a comeback! #Liverpool #Gerrard #UCL",
+      "hashtags": [
+        "#Liverpool",
+        "#Gerrard",
+        "#UCL"
+      ]
+    },
+    "narration": "You are losing three-nil, yet you start believing. Liverpool captain Steven Gerrard powers in a towering header. Vladimír Šmicer immediately strikes from distance. Then Xabi Alonso levels it to three-all. Three goals in one dramatic six-minute spell. Jerzy Dudek denies Shevchenko to win it. The Miracle of Istanbul is complete. Tell me, who sparks your greatest comeback when...",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 18,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pâtit de la répétition entre le texte à l'écran ('DOWN THREE NIL') et la narration, ce qui pnalise le score sans le son. Le scénario est en revanche très bien rythmé, chaque plan illustre parfaitement la remontée historique de Liverpool avec un enchaînement logique et dynamique. La chute interactive engage bien l'audience."
+    },
+    "note": 89,
+    "sain": true
+  },
+  "refus": "89/100 au mieux"
+}

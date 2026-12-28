@@ -1,0 +1,182 @@
+{
+  "accroches_testees": [
+    "You want to beat Medusa, but you never lift your head when you strike.",
+    "Medusa stares you down, but your eyes stay glued to the grass.",
+    "Can Medusa petrify a striker who never looks up?",
+    "Staring at Medusa is fatal, unless you only watch the ball.",
+    "You face Medusa, but you never look up."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Haaland vs Medusa",
+  "accroche": {
+    "petit": "MEDUSA GAZE",
+    "grand": "NEVER LOOK UP"
+  },
+  "plans": [
+    {
+      "texte": "You face Medusa, but you never look up.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.35,
+          "prof": 0.7,
+          "vers": 0.7,
+          "action": "court",
+          "maillot": "#6cabdd",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "medusa",
+          "x": 0.75,
+          "prof": 0.7,
+          "vers": 0.35,
+          "action": "debout",
+          "maillot": "#2d5a27",
+          "short": "#1b3318",
+          "peau": "claire",
+          "cheveux": "vert",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "She screams to turn you to stone.",
+      "type": "pixel",
+      "decor": "temple",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "vert",
+          "maillot": "#2d5a27",
+          "barbe": false
+        },
+        "expression": "colere"
+      }
+    },
+    {
+      "texte": "Useless. Your eyes are locked on the ball.",
+      "type": "pixel",
+      "decor": "temple",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#6cabdd",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "One volley straight into the top corner.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.8,
+          "action": "tir",
+          "maillot": "#6cabdd",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "medusa",
+          "x": 0.85,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "tombe",
+          "maillot": "#2d5a27",
+          "short": "#1b3318",
+          "peau": "claire",
+          "cheveux": "vert",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Zero eye contact. Zero hesitation.",
+      "type": "pixel",
+      "decor": "temple",
+      "personnages": [
+        {
+          "id": "haaland",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#6cabdd",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Blind luck, or pure striker instinct?",
+      "type": "pixel",
+      "decor": "temple",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#6cabdd",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "Haaland vs Medusa: The Blind Volley",
+    "description": "Erling Haaland takes on mythological Medusa with one lethal football habit. Does keeping your head down beat ancient curses?",
+    "hashtags": [
+      "#haaland",
+      "#football",
+      "#pixelart",
+      "#mancity"
+    ]
+  },
+  "tiktok": {
+    "description": "Haaland takes on Medusa without ever lifting his eyes. Luck or pure striker instinct?",
+    "hashtags": [
+      "#haaland",
+      "#footballcomedy",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "Haaland proves that never lifting your head has mythological advantages. Send this to the striker who never looks up before shooting.",
+    "hashtags": [
+      "#haaland",
+      "#footballparody",
+      "#strikerlife"
+    ]
+  }
+}
