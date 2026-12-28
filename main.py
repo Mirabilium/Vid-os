@@ -201,6 +201,9 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine import commentaires
         commentaires.du_jour()                             # à poster à la main : jamais envoyés par l'usine
         niche.etudier()                                    # ce qui explose chez les autres chaînes foot (tous les 3 jours, si la clé YouTube existe)
+        from usine import radar
+        if radar.etudier() and (r := radar.resume()):      # une fois par semaine : ce qui explose HORS du foot, et comment l'adapter
+            notify.send(r)
         etude = stats.study_winners()
         if etude:
             notify.send(etude)

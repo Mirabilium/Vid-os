@@ -63,7 +63,7 @@ function drawCaptions(t, p) {
   if (!ch) return;
   const look = cfg.look;
   const cur = ch.findIndex((w, i) => t >= w.s && t < ((ch[i + 1] || {}).s ?? 1e9));
-  const size = look === "neon" ? 104 : 74;
+  const size = look === "neon" ? 104 : look === "pixel" && W > H ? 60 : 74;
   const font = look === "neon" ? `${size}px "Archivo Black"` : `800 ${size}px InterX`;
   ctx.save();
   ctx.font = font; ctx.textBaseline = "middle";
@@ -74,7 +74,7 @@ function drawCaptions(t, p) {
   txts.forEach((s, i) => { const ww = ctx.measureText(s).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += ww + sp; });
   const lh = size * 1.18;
   // zone sûre : tout ce qui compte reste entre 18 % et 80 % de la hauteur (aperçu 4:5 / 3:4 d'Instagram, interface TikTok)
-  const y0 = look === "neon" ? H * 0.225 : (look === "pixel" ? H * 0.27 : H * 0.655);
+  const y0 = look === "neon" ? H * 0.225 : (look === "pixel" ? H * (W > H ? 0.915 : 0.27) : H * 0.655);
   const age = t - ch[0].s, pop = look === "neon" ? back(age / 0.22) : 0.9 + 0.1 * back(age / 0.12);
   lines.forEach((ln, li) => {
     const widths = ln.map((i) => ctx.measureText(txts[i]).width);
@@ -626,6 +626,7 @@ function drawNeon(p, u, d, t) {
 
 // ================================================================== LOOK PIXEL (pixel art propre, basse définition agrandie)
 const PX = 6;                                         // 1 pixel art = 6 px écran (180 x 320)
+const PRF = () => (W > H ? 58 : 100);      // profondeur du terrain en pixels : moins haute en format large
 const pw = () => Math.round(W / PX), ph = () => Math.round(H / PX);
 let pc = null, px = null;
 const PALS = {
@@ -785,7 +786,7 @@ function personnage(c, x, y, act, ph, s = 2) {
 function grosPlan(c, expr, u, parle = 0) {            // parle : 0 à 1, ouverture de la bouche quand le personnage dit la réplique
   // portrait 60 x 64 px au centre, ombré, bouche/yeux selon l'expression
   const w = pw(), secousse = (expr === "choc" || expr === "colere") && u < 0.35 ? Math.round(Math.sin(u * 70) * 3 * (1 - u / 0.35)) : 0;
-  const cx = Math.round(w / 2) + secousse, top = 112 + Math.round(Math.sin(u * 2.4) * 1.3) - (parle > 0.5 ? 1 : 0);
+  const cx = Math.round(w / 2) + secousse, top = (W > H ? 44 : 112) + Math.round(Math.sin(u * 2.4) * 1.3) - (parle > 0.5 ? 1 : 0);
   const oeil = expr === "determine" || expr === "colere" ? 0 : Math.round(Math.sin(u * 1.3 + 0.6) * 1.6);      // le regard se déplace un peu
   const [sk, sk2] = PALS.peau[c.peau] || PALS.peau.mate, hair = c.cheveux in PALS.cheveux ? PALS.cheveux[c.cheveux] : PALS.cheveux.noir;
   const sh = c.maillot || "#e6403c";
@@ -875,7 +876,7 @@ function drawPixel(p, u, d, t, idx) {
     for (const c of [...(p.personnages || [])].sort((a, b) => (a.prof ?? 0.5) - (b.prof ?? 0.5))) {
       const plongeon = vise && c.action === "tombe" && c.vers != null && Math.abs(c.vers - c.x) > 0.02;       // le gardien part avec le tir, pas avant
       const k = plongeon ? ease(clamp((u - tb - 0.05) / 0.5, 0, 1)) : ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1));
-      const x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * w, y = G + 12 + (c.prof ?? 0.5) * 100;
+      const x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * w, y = G + 12 + (c.prof ?? 0.5) * PRF();
       const bouge = c.vers != null && Math.abs(c.vers - c.x) > 0.02;
       const plonge = bouge && c.action === "tombe" && k > 0.12;                                  // vrai plongeon : corps à l'horizontale, bras tendus vers le ballon
       let act = plonge ? (c.vers > c.x ? "plongeD" : "plongeG") : bouge && k < 1 ? "court" : (c.action || "debout");
@@ -886,20 +887,20 @@ function drawPixel(p, u, d, t, idx) {
       personnage(c, Math.round(x), Math.round(y - (plonge ? Math.sin(Math.PI * clamp((k - 0.12) / 0.88, 0, 1)) * 13 * (c.taille || 2) / 2 : 0)), act, u * 14, c.taille || 2);
     }
     for (const o of p.objets || []) {                  // taille 2, 3… : accessoire montré en grand
-      const ox = Math.round((o.x ?? 0.5) * w), oy = G + 12 + Math.round((o.prof ?? 0.55) * 100), k = o.taille || 1;
+      const ox = Math.round((o.x ?? 0.5) * w), oy = G + 12 + Math.round((o.prof ?? 0.55) * PRF()), k = o.taille || 1;
       px.save(); px.translate(ox, oy); px.scale(k, k); objetPx(o.type, 0, 0, u); px.restore();
     }
     if (p.ballon) {
       const b = p.ballon, t0 = tb, k = ease((u - t0) / Math.max(0.25, b.duree ?? 0.6));
       const a = [b.de?.[0] ?? 0.5, b.de?.[1] ?? 0.7];
       const to = b.a === "but" && goal ? [goal.x, -0.08] : (b.a || a);
-      const bx = lerp(a[0], to[0], k) * w, by = (G + 12 + lerp(a[1], to[1], k) * 100 - 3) - Math.sin(Math.PI * k) * (b.lob ? 30 : 10);
+      const bx = lerp(a[0], to[0], k) * w, by = (G + 12 + lerp(a[1], to[1], k) * PRF() - 3) - Math.sin(Math.PI * k) * (b.lob ? 30 : 10);
       if (BASKET) {                                   // le ballon part des mains, monte en cloche et tombe dans l'arceau
         const y0 = G + 12 + a[1] * 100 - 30, y1 = b.a === "but" && goal ? rim : G + 12 + to[1] * 100 - 26;
         const yb = lerp(y0, y1, k) - Math.sin(Math.PI * k) * (b.a === "but" ? 42 : 12) + (b.a === "but" && k >= 1 ? Math.min(40, (u - t0 - 0.6) * 90) : 0);
         P(bx - 3, yb - 3, 6, 6, "#ff8a2b"); P(bx - 3, yb, 6, 1, "#7a3410"); P(bx, yb - 3, 1, 6, "#7a3410");
       } else {                                      // ballon assez gros pour un téléphone, avec une traînée quand il file
-        const pos = (q) => [lerp(a[0], to[0], q) * w, (G + 12 + lerp(a[1], to[1], q) * 100 - 3) - Math.sin(Math.PI * q) * (b.lob ? 30 : 10)];
+        const pos = (q) => [lerp(a[0], to[0], q) * w, (G + 12 + lerp(a[1], to[1], q) * PRF() - 3) - Math.sin(Math.PI * q) * (b.lob ? 30 : 10)];
         if (k > 0.02 && k < 0.98) for (let i = 4; i >= 1; i--) { const q = k - i * 0.07; if (q > 0) { const [tx, ty] = pos(q); P(tx - 2, ty - 2, 4, 4, `rgba(255,255,255,${0.42 - i * 0.08})`); } }
         const R = Math.round(4 - k * (b.a === "but" ? 1.4 : 0)); P(bx - R, by - R + 1, R * 2, R * 2 - 2, "#ffffff"); P(bx - R + 1, by - R, R * 2 - 2, R * 2, "#ffffff");
         P(bx - 1, by - 1, 2, 2, "#22252e"); if (R > 3) { P(bx - 3, by - 2, 1, 2, "#22252e"); P(bx + 2, by, 1, 2, "#22252e"); }
@@ -1071,6 +1072,7 @@ const t0plan = (p) => p.s || 0;
 function cadrePixel(p, u, d, idx) {
   if (p.gros_plan) {                                    // visage : lente avancée, puis coupe plus serrée à mi-plan s'il dure
     const serre = d > 2.2 && u > d * 0.52, v = serre ? u - d * 0.52 : u, z = (serre ? 1.32 : 1.03) + 0.045 * v / Math.max(0.6, d / 2) + 0.07 * Math.exp(-v * 12);
+    if (W > H) return { z: 1 + (z - 1) * 0.7, cx: W / 2, cy: clamp(H * 0.5, H * 0.5 / z, H - H * 0.5 / z), an: 0.5 };
     return { z, cx: W / 2, cy: clamp(H * 0.455, H * 0.62 / z, H - H * 0.38 / z) };
   }
   if (p.gros_plan || p.ecran || !(p.type === "pixel" || p.type == null || !["texte", "cartes", "liste", "scene", "terrain"].includes(p.type))) return null;
@@ -1078,12 +1080,16 @@ function cadrePixel(p, u, d, idx) {
   const AN = idx > 0 && !p.coupe && t0plan(p) > 1.4 ? 0.53 : 0.62;      // après le titre, l'action remonte au milieu : la foule passe sous le tiers de l'écran
   const n = Math.max(1, Math.round(d / (cfg.nerveux ? 0.85 : 1.5))), i = Math.min(n - 1, Math.floor(u / (d / n))), v = u - i * d / n, L = d / n;
   const k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1)), x = lerp(c.x ?? 0.5, c.vers ?? c.x ?? 0.5, k) * W;
-  const y = (Math.round(ph() * 0.58) + 12 + (c.prof ?? 0.5) * 100 - 14 * (c.taille || 2)) / ph() * H;
+  const y = (Math.round(ph() * 0.58) + 12 + (c.prof ?? 0.5) * PRF() - 14 * (c.taille || 2)) / ph() * H;
   const zs = p.coupe ? [2.1] : idx === 0 ? [2.5, 1.5, 1.9] : [1.45, 2.05, 1.65], z = zs[i % 3] * (1 + 0.05 * v / L) + 0.10 * Math.exp(-v * 12);
   const objs = (p.objets || []).flatMap((o) => { const m = Math.max(0, (o.taille || 1) - 1) * 0.055 + (["chien", "serviette", "voiture"].includes(o.type) ? 0.07 : 0); return [(o.x ?? 0.5) - m, (o.x ?? 0.5) + m]; });
   const vedette = (p.objets || []).some((o) => (o.taille || 1) >= 1.8);      // accessoire au cœur de l'histoire : visible dès la 1re image
   const stars = (p.personnages || []).filter((q) => (q.taille || 2) >= 1.8);
   const tous = (stars.length ? stars : p.personnages || []).flatMap((q) => [q.x ?? 0.5, q.vers ?? q.x ?? 0.5]).concat(objs);
+  if (W > H) {                                             // film large : cadres plus calmes, tout le monde à l'image, on resserre une fois sur le héros
+    const o = [x / W].concat(p.serre_sur === "heros" ? [] : tous), A = Math.min(...o) - 0.1, B = Math.max(...o) + 0.1, zl = clamp(1 / Math.max(0.42, B - A), 1, 1.7) * (1 + 0.035 * u / Math.max(1, d)) * (n > 2 && i === n - 1 ? 1.18 : 1);
+    return { z: zl, cx: clamp((A + B) / 2 * W, W / 2 / zl, W - W / 2 / zl), cy: clamp(y - H * 0.06, H * 0.56 / zl, H - H * 0.44 / zl), an: 0.56 };
+  }
   if (tous.length > 2 && !p.coupe && (idx > 0 || u > 1.4 || vedette)) {        // plusieurs personnages : personne n'est coupé par le cadre
     const a = Math.min(...tous) - 0.1, b = Math.max(...tous) + 0.1, zm = clamp(1 / Math.max(0.3, b - a), 1, (p.personnages || []).length > stars.length ? 1.4 : 2.05), zz = Math.min(z, zm);
     return { z: zz, cx: clamp((a + b) / 2 * W, W / 2 / zz, W - W / 2 / zz), cy: clamp(y, H * AN / zz, H - H * (1 - AN) / zz), an: AN };

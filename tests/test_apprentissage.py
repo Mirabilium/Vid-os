@@ -445,3 +445,27 @@ def test_equilibre(monkeypatch):
     monkeypatch.setattr(equilibre, "all_runs", lambda: [run(i, "DELIRE") for i in range(10)])
     assert "⚠️" in equilibre.bilan()
     assert foot.base(foot.rotation_pick(h("14:00"))) == "DELIRE" and foot.base(foot.rotation_pick(h("20:00"))) in ("FICTION", "MOMENT", "TACTIQUE")
+
+
+def test_radar(tmp_path, monkeypatch):
+    """Une petite chaîne à 1 M passe devant une grosse ; les vidéos pour enfants et les trop grosses chaînes sont écartées ; un seul message par relevé."""
+    from usine import llm, niche, radar
+    now = dt.datetime.now(dt.timezone.utc)
+    j = (now - dt.timedelta(days=4)).isoformat().replace("+00:00", "Z")
+    v = lambda t, c, vues, ab, d=40: {"titre": t, "chaine": c, "vues": vues, "abonnes": ab, "date": j, "duree": d}  # noqa: E731
+    T = radar.classer([v("What if you", "petite", 1_000_000, 6000), v("Autre", "moyenne", 1_000_000, 200_000), v("Baby song", "bebe", 9_000_000, 100), v("Star", "geante", 9_000_000, 5_000_000), v("Bide", "x", 900, 10)], now)
+    assert [x["chaine"] for x in T] == ["petite", "moyenne"]
+    monkeypatch.setattr(radar, "FILE", tmp_path / "radar.json")
+    monkeypatch.setattr(radar, "secret", lambda k: "x")
+
+    def faux(route, **p):
+        if route == "search":
+            return [{"id": {"videoId": "a"}}]
+        if route == "videos":
+            return [{"id": "a", "snippet": {"title": "What if you", "channelTitle": "petite", "channelId": "c", "publishedAt": j}, "statistics": {"viewCount": "1000000"}, "contentDetails": {"duration": "PT10M"}}]
+        return [{"id": "c", "statistics": {"subscriberCount": "6000"}}]
+    monkeypatch.setattr(niche, "_get", faux)
+    monkeypatch.setattr(llm, "ask", lambda *a, **k: {"mecaniques": [{"mecanique": "tu es dans l'histoire", "numeros": [0, 9], "format": "long", "idee": "Called up by mistake", "histoire": "h", "pourquoi": "p"}]})
+    assert radar.etudier() == 1 and radar.etudier() == 0                     # une fois par semaine
+    assert "Called up by mistake" in radar.pour_redacteur("long") and radar.pour_redacteur("short") == ""
+    assert "6 000 abonnés" in radar.resume() and radar.resume() is None

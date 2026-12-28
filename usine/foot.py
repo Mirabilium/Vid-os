@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
+from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, radar, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -437,6 +437,7 @@ et reconnaissable. Format du jour : {keyword}.
 {prolonger(keyword) if not sujet else ""}
 {signaux(sp) if not sujet else ""}
 {niche.pour_redacteur() if not sujet and sp != "basket" else ""}
+{radar.pour_redacteur() if not sujet and look != "tableau" else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 {"Idées refusées ces derniers jours (interdit de les reprendre, et change de joueur ET d'équipe) : " + json.dumps(rates, ensure_ascii=False) if rates else ""}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
