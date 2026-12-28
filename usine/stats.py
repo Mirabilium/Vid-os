@@ -533,6 +533,9 @@ def report() -> str:
         lines.append(f"🪜 {f}")
     if f := frequence_reussites():
         lines.append(f"🎯 {f}")
+    from . import equilibre
+    if f := equilibre.bilan():
+        lines.append(f"⚖️ {f}")
     if L.get("accroches_top"):
         lines.append("Accroches qui marchent : " + " | ".join(L["accroches_top"][:3]))
     if "correlation_qualite_perf" in L:

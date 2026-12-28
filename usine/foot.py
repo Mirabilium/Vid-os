@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import accroche, croissance, demarrage, evolue, francais, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
+from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, scriptlint, soin, sources, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -1147,7 +1147,7 @@ def part_basket() -> float:
     return float(FC.get("part_basket", 0.3))
 
 
-def rotation_pick() -> str:
+def rotation_pick(heure: str | None = None) -> str:
     """Créneau automatique. Sur une fenêtre glissante de 10 vidéos auto (2 jours), chaque format passe au moins une
     fois : un format absent des 9 dernières est prioritaire (le plus ancien d'abord). Sinon, tirage de Thompson sur
     les notes réelles (vues relatives + partages/enregistrements/commentaires) : ce qui marche revient plus souvent,
@@ -1160,7 +1160,7 @@ def rotation_pick() -> str:
     postees = [sport(r["keyword"]) for r in auto if r.get("status") == "stock" or any(v.get("statut") for v in (r.get("videos") or {}).values())]
     quota = round(fen * part_basket())
     sp = "basket" if postees[-(fen - 1):].count("basket") < quota and "basket" not in postees[-2:] else "foot"
-    cands = [k for k in THEMES if k in LOOKS and sport(k) == sp]
+    cands = equilibre.formats([k for k in THEMES if k in LOOKS and sport(k) == sp], heure)       # une vidéo pour les vues, une solide
     if sp == "foot":                                     # vrai football (joueurs et matchs réels) : part visée sur les vidéos envoyées, jamais deux essais réels de suite
         reels = [k for k in cands if base(k) in ("TACTIQUE", "MOMENT")]
         envoyees = [r["keyword"] in reels for r in auto if r.get("status") == "stock" or any(v.get("statut") for v in (r.get("videos") or {}).values())][-8:]
@@ -1404,6 +1404,12 @@ def series_du_creneau(heure: str | None) -> list[str]:
     for i, r in enumerate(all_runs()):
         if r.get("serie") and r.get("status") != "failed":
             dernier[r["serie"]] = i
+    # alternance : après une vidéo « pour les vues », une vidéo solide pour la monétisation, et inversement
+    if noms and (veut := equilibre.attendu(heure)):
+        bon = [n for n in noms if equilibre.role_de(_serie(n).get("nom", "")) == veut and episodes_restants(n, heure)]
+        if not bon and veut == "solide":
+            bon = [n for n in (FC.get("equilibre") or {}).get("secours") or [] if episodes_restants(n, heure)][:1]
+        noms = bon or noms
     # la moins récente d'abord ; un épisode d'actualité passe devant
     L = sorted((n for n in noms if episodes_restants(n, heure)),
                key=lambda n: (not episodes_restants(n, heure)[0].get("de"), dernier.get(_serie(n).get("nom"), -1), noms.index(n)))
@@ -1464,7 +1470,7 @@ def ecrire_stock() -> None:
             break
         essais += 1
         llm._ko.clear()
-        run = run_foot(rotation_pick(), False, auto=True, heure=a_faire[0], ecrire=True)
+        run = run_foot(rotation_pick(a_faire[0]), False, auto=True, heure=a_faire[0], ecrire=True)
         if run.d["status"] == "stopped":
             break
         if run.d["status"] == "stock":
@@ -1576,7 +1582,7 @@ def run_slot(heure: str | None) -> Run | None:
             log.info("Bons modèles épuisés : réserve directement")
             break
         llm._ko.clear()                                    # un modèle en panne tout à l'heure peut être revenu
-        run = run_foot(stock.d["keyword"], False, resume=stock, auto=True, heure=heure) if stock else run_foot(rotation_pick(), False, auto=True, heure=heure)
+        run = run_foot(stock.d["keyword"], False, resume=stock, auto=True, heure=heure) if stock else run_foot(rotation_pick(heure), False, auto=True, heure=heure)
         envoye = any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values())
         if envoye or run.d["status"] == "stopped" or run.d.get("step") == "publication":
             return run

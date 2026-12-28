@@ -143,6 +143,12 @@ foot:
   part_etincelle: 0.66          # 2 fois sur 3, on prolonge un Short qui a fait 2 fois la normale ou plus (45 chaînes étudiées, 28/12/2026)
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
   formats_rares: [MOTIVATION, REMISE]   # 28/12/2026 : médiane 146 et 304 vues contre 789 pour FICTION ; nouveau dessin à juger après 10 vidéos
+  equilibre:                    # une vidéo sur deux pour les vues, une sur deux solide pour la monétisation (usine/equilibre.py, 28/12/2026)
+    heures: {"14:00": vues, "16:00": solide, "18:00": vues, "20:00": solide, "22:00": solide}   # 2 pour les vues, 3 solides par jour
+    vues: ["What If", "What do you do?", DELIRE, BWHATIF, BDEBAT]
+    solide: ["True Story", "One Match", "One Choice", "Big Dave", MOMENT, TACTIQUE, FICTION, LEGENDE, BASKET, PROMO]
+    pause: [REMISE, MOTIVATION, BREMISE, BMOTIVATION]   # même moule, même morale, et les moins vus. La motivation passe par One Choice
+    secours: [true_story, one_match]                   # séries solides qui dépannent n'importe quel créneau
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 
 # ANALYSE LONGUE YouTube (usine/longfoot.py) : 2 par semaine, rien sous 95/100 ni avec un fait non prouvé.

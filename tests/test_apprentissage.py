@@ -430,3 +430,18 @@ def test_moules(monkeypatch):
     assert foot.moule("The Bench Press Reality") == "la regle de" and foot.moule("Wall vs Story") == "duel" and foot.moule("The Goalkeeper Who Stopped Time") == "celui qui" and foot.moule("149-0") == ""
     monkeypatch.setattr(core, "all_runs", lambda: [{"script": {"titre": t}} for t in ("A vs B", "The Sulker vs The Spark", "Why Ronaldo left", "3-0 down")])
     assert foot.moules_uses() == {"duel"}
+
+
+def test_equilibre(monkeypatch):
+    """Une vidéo pour les vues, une solide pour la monétisation ; les formats au même moule ne sortent plus."""
+    from usine import equilibre, foot
+    h = lambda x: f"2027-02-20T{x}:00+01:00"  # noqa: E731
+    F = ["REMISE", "MOTIVATION", "DELIRE", "FICTION", "MOMENT", "TACTIQUE"]
+    assert equilibre.formats(F, h("14:00")) == ["DELIRE"] and equilibre.formats(F, h("16:00")) == ["FICTION", "MOMENT", "TACTIQUE"]
+    assert equilibre.formats(["REMISE"], h("16:00")) == ["REMISE"]                    # jamais un créneau vide
+    run = lambda i, k: {"foot": True, "status": "done", "heure": f"2027-01-{i + 1:02d}T14:00:00+01:00", "keyword": k}  # noqa: E731
+    monkeypatch.setattr(equilibre, "all_runs", lambda: [run(i, "DELIRE" if i % 2 else "FICTION") for i in range(10)])
+    assert equilibre.attendu() == "solide" and "5 solides, 5 pour les vues" in equilibre.bilan() and "✅" in equilibre.bilan()
+    monkeypatch.setattr(equilibre, "all_runs", lambda: [run(i, "DELIRE") for i in range(10)])
+    assert "⚠️" in equilibre.bilan()
+    assert foot.base(foot.rotation_pick(h("14:00"))) == "DELIRE" and foot.base(foot.rotation_pick(h("20:00"))) in ("FICTION", "MOMENT", "TACTIQUE")
