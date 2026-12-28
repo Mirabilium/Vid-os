@@ -127,6 +127,28 @@ def sans_lien(t: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
 
 
+def playlist_serie(nom: str) -> str | None:
+    """Playlist YouTube de la série, créée au premier épisode. Un épisode en appelle un autre, et la playlist deviendra une « série de Shorts »
+    (saisons, lecture à la suite, YouTube 23/09/2026) dès que « Nouvelle émission » apparaît dans Studio. Jamais bloquant : None au moindre souci."""
+    cfg = (YT.get("playlists_series") or {}).get(nom)
+    if not cfg:
+        return None
+    try:
+        url = f"{ZERNIO}/accounts/{account_id('youtube')}/youtube-playlists"
+        r = requests.get(url, headers=_zh(), timeout=30)
+        r.raise_for_status()
+        voulu = cfg["titre"].strip().lower()
+        for x in r.json().get("playlists") or []:            # relue à chaque fois : jamais de doublon, jamais une playlist supprimée
+            if str(x.get("title", "")).strip().lower() == voulu:
+                return x.get("id")
+        r = requests.post(url, headers=_zh(), json={"title": cfg["titre"], "description": cfg.get("description", ""), "privacy": "public"}, timeout=60)
+        r.raise_for_status()
+        return (r.json().get("playlist") or {}).get("id")
+    except Exception as e:                                   # une playlist ne vaut pas une vidéo en retard
+        log.warning("playlist %s : %s", nom, e)
+        return None
+
+
 def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     """Crée le post. Renvoie {"url"} si publié, {"post_id", "statut"} s'il est programmé ou encore en traitement."""
     entry: dict = {"platform": platform, "accountId": account_id(platform)}
@@ -144,8 +166,8 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
                "categoryId": str(YT.get("categorie_long" if long else "categorie_short", "27")),
                # YouTube impose de signaler le contenu réaliste modifié/synthétique (voix IA, reconstitutions)
                "containsSyntheticMedia": bool(YT.get("divulgation_ia", True))}
-        if long and YT.get("playlist_long"):
-            psd["playlistId"] = YT["playlist_long"]
+        if pl := (YT.get("playlist_long") or playlist_serie("Longues")) if long else playlist_serie(meta.get("serie") or ""):
+            psd["playlistId"] = pl
         if meta.get("premier_commentaire") and YT.get("premier_commentaire", True):
             psd["firstComment"] = meta["premier_commentaire"][:10000]
         entry["platformSpecificData"] = psd

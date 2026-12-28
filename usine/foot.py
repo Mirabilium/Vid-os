@@ -1221,7 +1221,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
             meta = {"titre": pm.get("titre") or sp.get("titre", ""), "langue": "fr" if fr else "en",
                     "description": francais.legende(pm.get("description") or "", run.d.get("serie") or "", mention.startswith(("Fictional", "Hypothetical"))) if fr
                     else croissance.legende(p, pm.get("description") or "", run.id, run.d.get("serie") or "", [x["url"] for x in src], mention),
-                    "hashtags": pm.get("hashtags") or [],
+                    "hashtags": pm.get("hashtags") or [], "serie": run.d.get("serie") or "",
                     "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else "",
                     **({"musique": vp["musique"]} if vp.get("musique") else {})}
             run.d["videos"][p] = {"path": croissance.badge(vp["path"], p, vp["duration"], run.id, sp.get("question") or "", LOOKS[keyword], "fr" if fr else "en"), "duration": vp["duration"], "qa": q, "decision": q["decision"],

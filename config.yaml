@@ -110,7 +110,7 @@ reponses:                       # réponses automatiques aux commentaires sous n
 posts_images:
   actif: true
   avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)
-  creneaux: ["10:00", "13:00", "18:30"]   # Instagram : 3 par jour, heure de Paris (que des carrousels)
+  creneaux: ["08:00", "10:00", "12:00"]   # Instagram : 3 par jour (carrousels), le matin. 28/12/2026 : 18:30 tombait 30 min après un Reel, Instagram conseille d'espacer
   creneaux_youtube: ["18:30"]   # YouTube : 1 sondage ou quiz par jour (décision du propriétaire, 23/12/2026)
   ecriture_auto: true           # usine/posts_auto.py écrit la suite tout seul (POSTSAUTO), sans news
   reserve: 10                   # moins de 10 posts Instagram d'avance (3 jours) : 2 jours de plus sont écrits
@@ -236,11 +236,18 @@ publication:
   # et la commande PUBLIER la postera plus tard, une fois le compte connecté.
   youtube:
     visibilite: public
-    categorie_short: "27"       # 27 = Éducation (24 = Divertissement)
-    categorie_long: "27"
+    categorie_short: "17"       # 17 = Sports (27 = Éducation jusqu'au 28/12/2026 : faux pour une chaîne de foot)
+    categorie_long: "17"
     divulgation_ia: true        # « contenu modifié ou synthétique » : obligatoire avec voix IA / reconstitutions
     premier_commentaire: true   # question au spectateur postée en 1er commentaire (vidéo longue)
     playlist_long: ""           # id d'une playlist où ranger les épisodes (facultatif)
+    playlists_series:           # une playlist publique par série, créée au premier épisode (publish.playlist_serie). Que des Shorts dedans, sauf « Longues »
+      "What do you do?": {titre: "What Do You Do? | You're in the match", description: "One real situation. One second to decide. What would you have done?"}
+      "True Story": {titre: "True Story | Football stories that really happened", description: "It sounds made up. It isn't. Real football stories, checked and animated."}
+      "One Match": {titre: "One Match | The strangest games ever played", description: "One real match, one minute, one ending nobody expected."}
+      "Big Dave": {titre: "Big Dave | Sunday league's finest", description: "He has never made a save on purpose. He is still our number one."}
+      "One Choice": {titre: "One Choice | Football stories", description: "One moment, one decision, and nothing is the same after."}
+      "Longues": {titre: "Full Football Films", description: "The big stories, told properly. Start anywhere."}
     chaine_verifiee: false      # passer à true après youtube.com/verify : > 15 min + miniatures perso
 
 # ============================================================

@@ -387,3 +387,21 @@ def test_etincelles_et_note_idee():
     assert "1 sur 11" in stats.frequence_reussites(rows)
     bon = {"potentiel_viral": 7, "clarte": 7, "connu": 9, "inattendu": 8}
     assert foot.note_idee(bon) > foot.note_idee(dict(bon, connu=2)) and foot.note_idee({"potentiel_viral": "x"}) == 0
+
+
+def test_playlist_serie_sans_doublon_ni_blocage(monkeypatch):
+    from usine import publish
+    class R:
+        def __init__(s, d): s.d = d
+        def raise_for_status(s): pass
+        def json(s): return s.d
+    faites = []
+    monkeypatch.setattr(publish, "account_id", lambda p: "a")
+    monkeypatch.setattr(publish, "_zh", lambda: {})
+    monkeypatch.setattr(publish.requests, "get", lambda *a, **k: R({"playlists": [{"id": f"PL{i}", "title": t} for i, t in enumerate(faites)]}))
+    monkeypatch.setattr(publish.requests, "post", lambda *a, json=None, **k: (faites.append(json["title"]), R({"playlist": {"id": "PL0"}}))[1])
+    assert publish.playlist_serie("One Match") == publish.playlist_serie("One Match") == "PL0" and len(faites) == 1
+    assert publish.playlist_serie("") is None and publish.playlist_serie("Inconnue") is None
+    def panne(*a, **k): raise OSError("coupure")
+    monkeypatch.setattr(publish.requests, "get", panne)
+    assert publish.playlist_serie("One Match") is None
