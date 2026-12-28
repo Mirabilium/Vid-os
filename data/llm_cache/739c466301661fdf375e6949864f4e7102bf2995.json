@@ -1,0 +1,459 @@
+{
+  "accroches_testees": [
+    "You want to beat five defenders, but you panic.",
+    "You cannot dribble past five players without losing the ball.",
+    "You face five defenders and instantly lose possession.",
+    "You try to take on five opponents all by yourself.",
+    "You want to score the greatest goal ever."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Slalom",
+  "accroche": {
+    "petit": "Five defenders",
+    "grand": "ZERO CHANCE"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE START",
+      "ballon": "a10",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 75
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 75
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 24,
+          "y": 60
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 44,
+          "y": 60
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 10,
+          "y": 45
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 58,
+          "y": 45
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 48,
+          "y": 30
+        },
+        {
+          "id": "a10",
+          "nom": "Maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 53,
+          "y": 25
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 24,
+          "y": 40
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 44,
+          "y": 40
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 30,
+          "y": 52
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 38,
+          "y": 52
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 20,
+          "y": 45
+        },
+        {
+          "id": "b9",
+          "equipe": "B",
+          "n": 9,
+          "x": 48,
+          "y": 45
+        },
+        {
+          "id": "b10",
+          "equipe": "B",
+          "n": 10,
+          "x": 34,
+          "y": 58
+        },
+        {
+          "id": "b11",
+          "equipe": "B",
+          "n": 11,
+          "x": 34,
+          "y": 35
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a10",
+          "a": [
+            34,
+            45
+          ]
+        },
+        {
+          "id": "b6",
+          "a": [
+            32,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a10",
+          "a": "b6",
+          "style": "danger"
+        }
+      ],
+      "texte": "You want to beat five defenders, but you panic immediately."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE TURN",
+      "ballon": "a10",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a10",
+          "nom": "Maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 32,
+          "y": 48
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 38,
+          "y": 52
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a10",
+          "a": [
+            30,
+            40
+          ]
+        },
+        {
+          "id": "b6",
+          "a": [
+            34,
+            52
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a10",
+          "a": [
+            30,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Twenty-five-year-old Diego turns away from two opponents."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE WEAVE",
+      "ballon": "a10",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a10",
+          "nom": "Maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 30,
+          "y": 40
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 24,
+          "y": 40
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 44,
+          "y": 40
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a10",
+          "a": [
+            34,
+            25
+          ]
+        },
+        {
+          "id": "b4",
+          "a": [
+            28,
+            35
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a10",
+          "a": [
+            34,
+            25
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "He weaves past every challenge in Mexico."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE FINISH",
+      "ballon": "a10",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a10",
+          "nom": "Maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "b1",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a10",
+          "a": [
+            34,
+            12
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            34,
+            8
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "a10",
+          "a": "b1",
+          "style": "tir"
+        }
+      ],
+      "texte": "Five goals total during the entire tournament."
+    },
+    {
+      "type": "terrain",
+      "titre": "THE GLORY",
+      "ballon": "a10",
+      "pions": [
+        {
+          "id": "g1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "a10",
+          "nom": "Maradona",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 12
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "a10",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [],
+      "texte": "Goal of the Century."
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Turn away",
+        "Beat five",
+        "Score now"
+      ],
+      "texte": "Send this to your teammate who never passes."
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Slalom",
+    "description": "Watch the legendary Goal of the Century scored in Mexico.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup"
+    ]
+  },
+  "tiktok": {
+    "description": "Can you beat five defenders like Diego? Send this to your least cooperative teammate.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The ultimate slalom run from Mexico 1986. Tag the friend who holds onto the ball too long.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#GoalOfTheCentury"
+    ]
+  }
+}

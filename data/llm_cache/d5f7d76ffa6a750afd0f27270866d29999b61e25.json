@@ -1,0 +1,432 @@
+{
+  "accroches_testees": [
+    "You face five defenders and lose the ball instantly.",
+    "You try a five-man slalom and get stopped instantly.",
+    "You want to beat five defenders, but you panic.",
+    "You take on five players and get dispossessed immediately.",
+    "You receive the ball behind the halfway line and freeze."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Slalom",
+  "accroche": {
+    "petit": "BEAT FIVE MEN",
+    "grand": "WITHOUT PANIC"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You receive the ball behind the halfway line, facing five opponents.",
+      "type": "terrain",
+      "titre": "HALFWAY LINE",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "d1",
+          "equipe": "A",
+          "n": 3,
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "d2",
+          "equipe": "A",
+          "n": 6,
+          "x": 48,
+          "y": 70
+        },
+        {
+          "id": "c1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "o1",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 48
+        },
+        {
+          "id": "o2",
+          "equipe": "B",
+          "n": 6,
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "o3",
+          "equipe": "B",
+          "n": 5,
+          "x": 25,
+          "y": 35
+        },
+        {
+          "id": "o4",
+          "equipe": "B",
+          "n": 10,
+          "x": 43,
+          "y": 35
+        },
+        {
+          "id": "o5",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [],
+      "fleches": [
+        {
+          "de": "o1",
+          "a": "c1",
+          "style": "danger"
+        }
+      ],
+      "ballon": "c1",
+      "focus": "c1",
+      "effet": "impact"
+    },
+    {
+      "texte": "You spin away from two closing midfielders in one motion.",
+      "type": "terrain",
+      "titre": "SPIN AWAY",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "c1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "o1",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 48
+        },
+        {
+          "id": "o2",
+          "equipe": "B",
+          "n": 6,
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "o3",
+          "equipe": "B",
+          "n": 5,
+          "x": 25,
+          "y": 35
+        },
+        {
+          "id": "o4",
+          "equipe": "B",
+          "n": 10,
+          "x": 43,
+          "y": 35
+        },
+        {
+          "id": "o5",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c1",
+          "a": [
+            34,
+            42
+          ]
+        },
+        {
+          "id": "o1",
+          "a": [
+            28,
+            49
+          ]
+        },
+        {
+          "id": "o2",
+          "a": [
+            40,
+            49
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "c1",
+          "a": [
+            34,
+            42
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "c1",
+      "focus": "c1"
+    },
+    {
+      "texte": "You weave past three more defenders near the box.",
+      "type": "terrain",
+      "titre": "WEAVE THROUGH",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "c1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 42
+        },
+        {
+          "id": "o3",
+          "equipe": "B",
+          "n": 5,
+          "x": 25,
+          "y": 35
+        },
+        {
+          "id": "o4",
+          "equipe": "B",
+          "n": 10,
+          "x": 43,
+          "y": 35
+        },
+        {
+          "id": "o5",
+          "equipe": "B",
+          "n": 9,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c1",
+          "a": [
+            34,
+            20
+          ]
+        },
+        {
+          "id": "o3",
+          "a": [
+            28,
+            32
+          ]
+        },
+        {
+          "id": "o4",
+          "a": [
+            40,
+            32
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "c1",
+          "a": [
+            34,
+            20
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "c1",
+      "focus": "c1"
+    },
+    {
+      "texte": "Diego Maradona scored five goals in Mexico nineteen eighty-six.",
+      "type": "terrain",
+      "titre": "FIVE GOALS",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "c1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "c1",
+          "a": [
+            34,
+            12
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "c1",
+          "a": [
+            34,
+            12
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "c1",
+      "focus": "c1",
+      "stats": [
+        {
+          "label": "Total goals",
+          "valeur": "5",
+          "unite": "goals"
+        }
+      ]
+    },
+    {
+      "texte": "And Argentina won the final three to two against West Germany.",
+      "type": "terrain",
+      "titre": "THE FINAL",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 95
+        },
+        {
+          "id": "c1",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 5
+        }
+      ],
+      "mouvements": [],
+      "fleches": [],
+      "ballon": [
+        34,
+        10
+      ],
+      "focus": "c1",
+      "stats": [
+        {
+          "label": "Score",
+          "valeur": "3-2",
+          "unite": "win"
+        }
+      ]
+    },
+    {
+      "texte": "Pass or shoot?",
+      "type": "liste",
+      "items": [
+        "Pass the ball.",
+        "Shoot directly.",
+        "Try the slalom."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Slalom",
+    "description": "Watch how Diego Maradona dribbled past five defenders in Mexico 1986.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Can you recreate the Goal of the Century slalom?",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to the teammate who refuses to pass the ball.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#GoalOfTheCentury"
+    ]
+  }
+}

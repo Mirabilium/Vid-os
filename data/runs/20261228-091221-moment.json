@@ -1,0 +1,539 @@
+{
+  "id": "20261228-091221-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-28T09:12:21+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52263451464",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": "2026-12-28T14:00:00+01:00",
+  "concept": {
+    "titre": "The 1986 Maradona Slalom",
+    "histoire": "You watch Player 10 receive the ball behind the halfway line, turn away from two opponents, and weave through five defenders to score the goal of the century.",
+    "premiere_phrase": "You want to beat five defenders, but you panic the second the first opponent touches your arm.",
+    "recherche_wikipedia": [
+      "1986 FIFA World Cup",
+      "Argentina v England (1986 FIFA World Cup)",
+      "Goal of the Century"
+    ],
+    "potentiel_viral": 10,
+    "clarte": 10,
+    "fingerprint": "22c49e1cb185"
+  },
+  "facts": {
+    "verdict": "partiellement_vrai",
+    "titre_histoire": "Diego Maradona's Goal of the Century at the 1986 FIFA World Cup",
+    "faits_verifies": [
+      "The 1986 FIFA World Cup was played in Mexico from May thirty-first to June twenty-ninth, 1986. [A1]",
+      "Argentina was captained by twenty-five-year-old Diego Maradona during the tournament. [A1]",
+      "Diego Maradona scored his famous Hand of God goal and the Goal of the Century in the same quarter-final match against England. [A1]",
+      "Diego Maradona scored a total of five goals during the tournament. [A1]",
+      "Diego Maradona created another five goals for his teammates during the tournament. [A1]",
+      "Diego Maradona was given his favoured number ten shirt for Argentina. [A2]",
+      "Argentina won the final by beating West Germany three to two at Mexico City's Estadio Azteca. [A1]",
+      "(anecdote) As 1986 had been declared the International Year of Peace by the United Nations, advertising boards displayed Football for Peace and Peace Year legends. [A1]",
+      "(anecdote) The tournament saw the worldwide popularization of the Mexican wave spectator phenomenon. [A1]"
+    ],
+    "anecdotes": [
+      "As 1986 had been declared the International Year of Peace by the United Nations, advertising boards displayed Football for Peace and Peace Year legends. [A1]",
+      "The tournament saw the worldwide popularization of the Mexican wave spectator phenomenon. [A1]"
+    ],
+    "personnages": [
+      {
+        "nom": "Diego Maradona",
+        "etiquette": "Argentina captain and goalscorer"
+      }
+    ],
+    "citations": [],
+    "nuances": "The provided Wikipedia articles mention that Maradona scored a goal voted the Goal of the Century against England in the quarter-finals, but they do not describe the specific physical details of the slalom run such as receiving the ball behind the halfway line or weaving through five defenders.",
+    "archives": [
+      "Diego Maradona 1986 World Cup",
+      "Estadio Azteca 1986",
+      "Argentina World Cup 1986 celebration"
+    ],
+    "sources": [
+      {
+        "titre": "1986 FIFA World Cup",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+      },
+      {
+        "titre": "1986 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      },
+      {
+        "titre": "Coupe intercontinentale de la FIFA",
+        "url": "https://fr.wikipedia.org/wiki/Coupe_intercontinentale_de_la_FIFA"
+      }
+    ],
+    "articles_images": [
+      "2025_FIFA_Intercontinental_Cup.webp"
+    ]
+  },
+  "script": {
+    "accroches_testees": [
+      "You face five defenders and lose the ball instantly.",
+      "You try a five-man slalom and get stopped instantly.",
+      "You want to beat five defenders, but you panic.",
+      "You take on five players and get dispossessed immediately.",
+      "You receive the ball behind the halfway line and freeze."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The 1986 Maradona Slalom",
+    "accroche": {
+      "petit": "BEAT FIVE MEN",
+      "grand": "WITHOUT PANIC"
+    },
+    "equipes": {
+      "A": {
+        "nom": "Argentina",
+        "couleur": "#75aadb"
+      },
+      "B": {
+        "nom": "England",
+        "couleur": "#ffffff"
+      }
+    },
+    "plans": [
+      {
+        "texte": "You receive the ball behind the halfway line, facing five opponents.",
+        "type": "terrain",
+        "titre": "HALFWAY LINE",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "d1",
+            "equipe": "A",
+            "n": 3,
+            "x": 20.0,
+            "y": 70.0
+          },
+          {
+            "id": "d2",
+            "equipe": "A",
+            "n": 6,
+            "x": 48.0,
+            "y": 70.0
+          },
+          {
+            "id": "c1",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 52.0
+          },
+          {
+            "id": "o1",
+            "equipe": "B",
+            "n": 4,
+            "x": 30.0,
+            "y": 48.0
+          },
+          {
+            "id": "o2",
+            "equipe": "B",
+            "n": 6,
+            "x": 38.0,
+            "y": 48.0
+          },
+          {
+            "id": "o3",
+            "equipe": "B",
+            "n": 5,
+            "x": 25.0,
+            "y": 35.0
+          },
+          {
+            "id": "o4",
+            "equipe": "B",
+            "n": 10,
+            "x": 43.0,
+            "y": 35.0
+          },
+          {
+            "id": "o5",
+            "equipe": "B",
+            "n": 9,
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [],
+        "fleches": [
+          {
+            "de": "o1",
+            "a": "c1",
+            "style": "danger"
+          }
+        ],
+        "ballon": "c1",
+        "focus": "c1",
+        "effet": "impact",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "You spin away from two closing midfielders in one motion.",
+        "type": "terrain",
+        "titre": "SPIN AWAY",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "c1",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 52.0
+          },
+          {
+            "id": "o1",
+            "equipe": "B",
+            "n": 4,
+            "x": 30.0,
+            "y": 48.0
+          },
+          {
+            "id": "o2",
+            "equipe": "B",
+            "n": 6,
+            "x": 38.0,
+            "y": 48.0
+          },
+          {
+            "id": "o3",
+            "equipe": "B",
+            "n": 5,
+            "x": 25.0,
+            "y": 35.0
+          },
+          {
+            "id": "o4",
+            "equipe": "B",
+            "n": 10,
+            "x": 43.0,
+            "y": 35.0
+          },
+          {
+            "id": "o5",
+            "equipe": "B",
+            "n": 9,
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c1",
+            "a": [
+              34.0,
+              42.0
+            ]
+          },
+          {
+            "id": "o1",
+            "a": [
+              28.0,
+              49.0
+            ]
+          },
+          {
+            "id": "o2",
+            "a": [
+              40.0,
+              49.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "c1",
+            "a": [
+              34,
+              42
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": "c1",
+        "focus": "c1",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "You weave past three more defenders near the box.",
+        "type": "terrain",
+        "titre": "WEAVE THROUGH",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "c1",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 42.0
+          },
+          {
+            "id": "o3",
+            "equipe": "B",
+            "n": 5,
+            "x": 25.0,
+            "y": 35.0
+          },
+          {
+            "id": "o4",
+            "equipe": "B",
+            "n": 10,
+            "x": 43.0,
+            "y": 35.0
+          },
+          {
+            "id": "o5",
+            "equipe": "B",
+            "n": 9,
+            "x": 34.0,
+            "y": 25.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c1",
+            "a": [
+              34.0,
+              20.0
+            ]
+          },
+          {
+            "id": "o3",
+            "a": [
+              28.0,
+              32.0
+            ]
+          },
+          {
+            "id": "o4",
+            "a": [
+              40.0,
+              32.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "c1",
+            "a": [
+              34,
+              20
+            ],
+            "style": "course"
+          }
+        ],
+        "ballon": "c1",
+        "focus": "c1",
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Diego Maradona scored five goals in Mexico nineteen eighty-six.",
+        "type": "terrain",
+        "titre": "FIVE GOALS",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "c1",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 20.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [
+          {
+            "id": "c1",
+            "a": [
+              34.0,
+              12.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "c1",
+            "a": [
+              34,
+              12
+            ],
+            "style": "tir"
+          }
+        ],
+        "ballon": "c1",
+        "focus": "c1",
+        "stats": [
+          {
+            "label": "Total goals",
+            "valeur": "5",
+            "unite": "goals"
+          }
+        ],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "And Argentina won the final three to two against West Germany.",
+        "type": "terrain",
+        "titre": "THE FINAL",
+        "pions": [
+          {
+            "id": "gk1",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 95.0
+          },
+          {
+            "id": "c1",
+            "equipe": "A",
+            "n": 10,
+            "x": 34.0,
+            "y": 10.0
+          },
+          {
+            "id": "gk2",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 5.0
+          }
+        ],
+        "mouvements": [],
+        "fleches": [],
+        "ballon": [
+          34.0,
+          10.0
+        ],
+        "focus": "c1",
+        "stats": [
+          {
+            "label": "Score",
+            "valeur": "3-2",
+            "unite": "win"
+          }
+        ],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Pass or shoot?",
+        "type": "liste",
+        "items": [
+          "Pass the ball.",
+          "Shoot directly.",
+          "Try the slalom."
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "The 1986 Maradona Slalom",
+      "description": "Watch how Diego Maradona dribbled past five defenders in Mexico 1986.",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#Football"
+      ]
+    },
+    "tiktok": {
+      "description": "Can you recreate the Goal of the Century slalom?",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#Soccer"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to the teammate who refuses to pass the ball.",
+      "hashtags": [
+        "#Maradona",
+        "#Argentina",
+        "#WorldCup",
+        "#GoalOfTheCentury"
+      ]
+    },
+    "narration": "You receive the ball behind the halfway line, facing five opponents. You spin away from two closing midfielders in one motion. You weave past three more defenders near the box. Diego Maradona scored five goals in Mexico nineteen eighty-six. And Argentina won the final three to two against West Germany. Pass or shoot?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 12,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche échoue à capter l'attention sans le son car le texte répète exactement la voix off et le premier plan manque cruellement d'action visuelle percutante. Le scénario est correct mais l'intégration des faits historiques (Maradona en 86) arrive de manière un peu artificielle au milieu de l'action interactive."
+    },
+    "note": 82,
+    "sain": true
+  },
+  "refus": "82/100 au mieux"
+}

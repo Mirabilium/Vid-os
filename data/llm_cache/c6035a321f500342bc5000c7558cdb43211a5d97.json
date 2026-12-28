@@ -1,0 +1,631 @@
+{
+  "accroches_testees": [
+    "You want to beat five defenders, but you panic.",
+    "You try a slalom, but you lose the ball instantly.",
+    "You face five players and instantly pass backward.",
+    "You want the Goal of the Century, but you stop.",
+    "You receive the ball behind the halfway line and freeze."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Slalom",
+  "accroche": {
+    "petit": "BEAT FIVE DEFENDERS",
+    "grand": "YOU FREEZE INSTEAD"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You receive the ball behind the halfway line, but you turn away from two opponents instantly.",
+      "type": "terrain",
+      "titre": "HALF-WAY TURN",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "m10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 48,
+          "y": 55
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 38,
+          "y": 35
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 22,
+          "y": 40
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 46,
+          "y": 40
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 48
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 43,
+          "y": 60
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 65
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m10",
+          "a": [
+            34,
+            45
+          ]
+        },
+        {
+          "id": "b4",
+          "a": [
+            32,
+            50
+          ]
+        },
+        {
+          "id": "b5",
+          "a": [
+            36,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b4",
+          "a": "m10",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "m10",
+      "focus": "m10",
+      "zones": [
+        {
+          "x": 20,
+          "y": 45,
+          "w": 28,
+          "h": 15,
+          "couleur": "rouge",
+          "label": "PRESSURE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "turn away",
+          "sur": "m10"
+        }
+      ]
+    },
+    {
+      "texte": "Five defenders wait, yet you weave right through them all.",
+      "type": "terrain",
+      "titre": "THE SLALOM",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "m10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 45
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 48,
+          "y": 55
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 38,
+          "y": 35
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 22,
+          "y": 30
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 3,
+          "x": 46,
+          "y": 30
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 32,
+          "y": 38
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 36,
+          "y": 38
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 43,
+          "y": 60
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 65
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m10",
+          "a": [
+            34,
+            25
+          ]
+        },
+        {
+          "id": "b2",
+          "a": [
+            24,
+            28
+          ]
+        },
+        {
+          "id": "b3",
+          "a": [
+            44,
+            28
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m10",
+          "a": [
+            34,
+            25
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "m10",
+      "focus": "m10",
+      "zones": [
+        {
+          "x": 20,
+          "y": 25,
+          "w": 28,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "five beaten",
+          "sur": "m10"
+        }
+      ]
+    },
+    {
+      "texte": "Diego Maradona scored five goals total in Mexico 1986.",
+      "type": "terrain",
+      "titre": "MEXICO 1986",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "a2",
+          "equipe": "A",
+          "n": 2,
+          "x": 15,
+          "y": 80
+        },
+        {
+          "id": "a3",
+          "equipe": "A",
+          "n": 3,
+          "x": 53,
+          "y": 80
+        },
+        {
+          "id": "a4",
+          "equipe": "A",
+          "n": 4,
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "a5",
+          "equipe": "A",
+          "n": 5,
+          "x": 20,
+          "y": 55
+        },
+        {
+          "id": "m10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "a7",
+          "equipe": "A",
+          "n": 7,
+          "x": 48,
+          "y": 55
+        },
+        {
+          "id": "a8",
+          "equipe": "A",
+          "n": 8,
+          "x": 30,
+          "y": 35
+        },
+        {
+          "id": "a11",
+          "equipe": "A",
+          "n": 11,
+          "x": 38,
+          "y": 35
+        },
+        {
+          "id": "a6",
+          "equipe": "A",
+          "n": 6,
+          "x": 34,
+          "y": 20
+        },
+        {
+          "id": "a9",
+          "equipe": "A",
+          "n": 9,
+          "x": 34,
+          "y": 10
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 4
+        },
+        {
+          "id": "b2",
+          "equipe": "B",
+          "n": 2,
+          "x": 24,
+          "y": 28
+        },
+        {
+          "id": "b3",
+          "equipe": "B",
+          "n": 4,
+          "x": 44,
+          "y": 28
+        },
+        {
+          "id": "b4",
+          "equipe": "B",
+          "n": 4,
+          "x": 30,
+          "y": 18
+        },
+        {
+          "id": "b5",
+          "equipe": "B",
+          "n": 5,
+          "x": 38,
+          "y": 18
+        },
+        {
+          "id": "b6",
+          "equipe": "B",
+          "n": 6,
+          "x": 25,
+          "y": 60
+        },
+        {
+          "id": "b7",
+          "equipe": "B",
+          "n": 7,
+          "x": 43,
+          "y": 60
+        },
+        {
+          "id": "b8",
+          "equipe": "B",
+          "n": 8,
+          "x": 34,
+          "y": 65
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "m10",
+          "a": [
+            34,
+            12
+          ]
+        },
+        {
+          "id": "gk2",
+          "a": [
+            34,
+            6
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "m10",
+          "a": [
+            34,
+            12
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "m10",
+      "focus": "m10",
+      "zones": [
+        {
+          "x": 25,
+          "y": 5,
+          "w": 18,
+          "h": 12,
+          "couleur": "vert",
+          "label": "GOAL"
+        }
+      ],
+      "etiquettes": [
+        {
+          "texte": "five goals",
+          "sur": "m10"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Total goals",
+          "valeur": "5",
+          "unite": ""
+        }
+      ]
+    },
+    {
+      "texte": "Send this to your teammate who never passes. Pass or dribble?",
+      "type": "liste",
+      "items": [
+        "Receive behind halfway.",
+        "Beat five defenders.",
+        "Score the century goal."
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Slalom",
+    "description": "How Diego Maradona dribbled past five players against England in 1986.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "When you try the 1986 Maradona slalom in real life. Send to your teammate.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The exact 1986 Maradona slalom broken down in three seconds. Send this to a teammate who always tries to dribble everyone.",
+    "hashtags": [
+      "#Maradona",
+      "#WorldCup",
+      "#Football"
+    ]
+  }
+}

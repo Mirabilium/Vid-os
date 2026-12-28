@@ -1,0 +1,275 @@
+{
+  "accroches_testees": [
+    "You want to beat five defenders, but you panic.",
+    "You can't even dribble past your brother.",
+    "You walk past five players like traffic cones.",
+    "You face five defenders and freeze instantly.",
+    "You think you are Maradona against England."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 1986 Maradona Slalom Breakdown",
+  "accroche": {
+    "petit": "Five defenders",
+    "grand": "Zero answers"
+  },
+  "equipes": {
+    "A": {
+      "nom": "Argentina",
+      "couleur": "#75aadb"
+    },
+    "B": {
+      "nom": "England",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "BEHIND THE LINE",
+      "pions": [
+        {
+          "id": "gk1",
+          "equipe": "A",
+          "n": 1,
+          "x": 34,
+          "y": 98
+        },
+        {
+          "id": "p10",
+          "equipe": "A",
+          "n": 10,
+          "x": 34,
+          "y": 52,
+          "nom": "Maradona"
+        },
+        {
+          "id": "d1",
+          "equipe": "B",
+          "n": 6,
+          "x": 30,
+          "y": 48
+        },
+        {
+          "id": "d2",
+          "equipe": "B",
+          "n": 4,
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "d3",
+          "equipe": "B",
+          "n": 5,
+          "x": 25,
+          "y": 40
+        },
+        {
+          "id": "d4",
+          "equipe": "B",
+          "n": 12,
+          "x": 43,
+          "y": 40
+        },
+        {
+          "id": "d5",
+          "equipe": "B",
+          "n": 14,
+          "x": 34,
+          "y": 30
+        },
+        {
+          "id": "gk2",
+          "equipe": "B",
+          "n": 1,
+          "x": 34,
+          "y": 6
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "p10",
+          "a": [
+            34,
+            46
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p10",
+          "a": [
+            34,
+            46
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "p10",
+      "texte": "You receive the ball behind the halfway line."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p10",
+          "a": [
+            30,
+            42
+          ]
+        },
+        {
+          "id": "d1",
+          "a": [
+            28,
+            48
+          ]
+        },
+        {
+          "id": "d2",
+          "a": [
+            40,
+            48
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p10",
+          "a": "d1",
+          "style": "danger"
+        }
+      ],
+      "ballon": "p10",
+      "texte": "Two opponents rush in to close you down."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p10",
+          "a": [
+            34,
+            35
+          ]
+        },
+        {
+          "id": "d3",
+          "a": [
+            27,
+            38
+          ]
+        },
+        {
+          "id": "d4",
+          "a": [
+            41,
+            38
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p10",
+          "a": [
+            34,
+            35
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "p10",
+      "texte": "You twist away and leave them behind."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p10",
+          "a": [
+            34,
+            20
+          ]
+        },
+        {
+          "id": "d5",
+          "a": [
+            34,
+            25
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p10",
+          "a": "d5",
+          "style": "tir"
+        }
+      ],
+      "ballon": "p10",
+      "texte": "Five total defenders beaten on one single run."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "p10",
+          "a": [
+            34,
+            10
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "p10",
+          "a": [
+            34,
+            10
+          ],
+          "style": "tir"
+        }
+      ],
+      "ballon": "p10",
+      "texte": "Only twenty-five years old in Mexico."
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [],
+      "ballon": "gk2",
+      "texte": "Send this to a friend who needs five touches just to control a pass."
+    }
+  ],
+  "youtube": {
+    "titre": "The 1986 Maradona Slalom",
+    "description": "How twenty-five-year-old Diego Maradona beat five defenders in Mexico.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "You want to beat five defenders, but you panic instantly. Send this to a teammate.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "The exact moment twenty-five-year-old Diego Maradona rewrote football history in Mexico. Send to your least technical friend.",
+    "hashtags": [
+      "#Maradona",
+      "#Argentina",
+      "#WorldCup",
+      "#Football"
+    ]
+  }
+}
