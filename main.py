@@ -23,7 +23,7 @@ from usine.core import CFG, DATA, STOP_FILE, THEMES, Run, all_runs, budget_state
 HELP = ("Commandes : TACTIQUE (tactique en pions), MOMENT (vrai moment de foot décortiqué), MOTIVATION, "
         "REMISE (remise en question), FICTION (histoire de joueur inventé), DELIRE (histoire absurde et drôle), "
         "AUTO (le système choisit), TEST <FORMAT> (sans publier), STATUS, STATS, BUDGET, STOP, START, RETRY, "
-        "PUBLIER [id] [FORCE], ETUDE, AUDIT, COMMENTAIRES, REPONSES [ON|OFF], POSTS")
+        "PUBLIER [id] [FORCE], ETUDE, AUDIT, RADAR, COMMENTAIRES, REPONSES [ON|OFF], POSTS")
 
 
 def cmd_status() -> str:
@@ -204,6 +204,9 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine import radar
         if radar.etudier() and (r := radar.resume()):      # une fois par semaine : ce qui explose HORS du foot, et comment l'adapter
             notify.send(r)
+        from usine import statsniche
+        if statsniche.etudier() and (r := statsniche.resume()):
+            notify.send(r[:3900])
         etude = stats.study_winners()
         if etude:
             notify.send(etude)
@@ -234,6 +237,16 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         if not commentaires.du_jour(force=True):
             notify.send("💬 Rien trouvé cette fois (clé YouTube, quota de l'IA ou aucune vidéo adaptée).")
         return None
+    if c == "RADAR":                                       # relevé des niches et statistiques titres + images, tout de suite
+        if from_poller:
+            return "📡 Je mesure environ 1 000 vidéos, ça arrive dans 10 min." if dispatch_github("RADAR", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import radar, statsniche
+        radar.etudier(force=True)
+        d = statsniche.etudier(force=True)
+        for r in (radar.resume(), statsniche.resume(d)):
+            if r:
+                notify.send(r[:3900])
+        return None if d else "📡 Relevé impossible (clé YouTube ou quota du jour)."
     if c == "AUDIT":                                       # bilan de mes posts, comparés à la médiane du compte
         from usine import audit, evolue, niche
         return "\n\n".join(x for x in (audit.rapport(), evolue.texte(), niche.resume()) if x)

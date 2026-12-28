@@ -469,3 +469,28 @@ def test_radar(tmp_path, monkeypatch):
     assert radar.etudier() == 1 and radar.etudier() == 0                     # une fois par semaine
     assert "Called up by mistake" in radar.pour_redacteur("long") and radar.pour_redacteur("short") == ""
     assert "6 000 abonnés" in radar.resume() and radar.resume() is None
+
+
+def test_statistiques_niche():
+    """Un vrai effet est trouvé, à taille de chaîne égale ; le hasard ne l'est pas. Les mesures d'image voient un projecteur."""
+    import random
+
+    import cv2
+    import numpy as np
+    from usine import statsniche as s
+    rng, V = random.Random(4), []
+    for i in range(500):
+        toi, lum, ab = rng.random() < .5, rng.gauss(0, 1), 10 ** rng.uniform(1, 6)
+        V.append({"format": "short", "duree": rng.randint(10, 100), "age": rng.uniform(3, 28), "abonnes": ab, "vues": int(10 ** (1 + .5 * np.log10(ab + 10) + .5 * toi + .35 * lum + rng.gauss(0, .6))), "sujet": "a",
+                  "t": {n: (toi if n == "s'adresse à toi" else rng.random() < .4) for n in s.TITRE}, "i": {"centre plus clair que les bords": lum, "bruit": rng.random()}})
+    R = {x["mesure"]: x for x in s.comparer(V)}
+    assert R["s'adresse à toi"]["sur"] and 2 < R["s'adresse à toi"]["fois"] < 5 and R["centre plus clair que les bords"]["fois"] > 2
+    assert sum(x["sur"] for x in R.values()) <= 4 and not R["bruit"]["sur"]
+    noir = np.full((360, 640, 3), 15, np.uint8)
+    spot = noir.copy()
+    cv2.circle(spot, (320, 180), 80, (90, 220, 250), -1)
+    octets = lambda im: cv2.imencode(".png", im)[1].tobytes()  # noqa: E731
+    a, b = s.image(octets(spot)), s.image(octets(np.full((360, 640, 3), (60, 200, 60), np.uint8)))
+    assert a["centre plus clair que les bords"] > 40 and abs(b["centre plus clair que les bords"]) < 2 and b["part de vert"] > .9 and s.image(b"x") == {}
+    t = s.resume({"videos": 500, "chaines": 400, "mesures": list(R.values()), "sujets": []})
+    assert "fois plus de vues" in t and "s'adresse à toi" in t

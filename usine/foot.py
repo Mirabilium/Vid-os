@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, radar, scriptlint, soin, sources, studio, terrain, writer
+from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, radar, scriptlint, soin, sources, statsniche, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -438,6 +438,7 @@ et reconnaissable. Format du jour : {keyword}.
 {signaux(sp) if not sujet else ""}
 {niche.pour_redacteur() if not sujet and sp != "basket" else ""}
 {radar.pour_redacteur() if not sujet and look != "tableau" else ""}
+{statsniche.pour_redacteur() if not sujet else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 {"Idées refusées ces derniers jours (interdit de les reprendre, et change de joueur ET d'équipe) : " + json.dumps(rates, ensure_ascii=False) if rates else ""}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}
@@ -1004,7 +1005,7 @@ def _rafale(plans: list[dict], coup: float = 0.55) -> list[dict]:
 
 def essais_faits(p: str, v: dict) -> dict:
     """Ce que la vidéo contient VRAIMENT (un visage demandé mais absent de l'histoire compte comme un début sur la scène)."""
-    faits = {"ouverture": "rafale" if v.get("rafale") else "visage" if v.get("ouverture_visage") else "scène", "bandeau": v.get("bandeau") or "avec", "tempo": str(v.get("tempo", 1.0)), "musique": "moment" if v.get("musique") else "maison"}
+    faits = {"ouverture": "rafale" if v.get("rafale") else "visage" if v.get("ouverture_visage") else "scène", "bandeau": v.get("bandeau") or "avec", "lumiere": "projecteur" if v.get("lumiere") else "plate", "tempo": str(v.get("tempo", 1.0)), "musique": "moment" if v.get("musique") else "maison"}
     return {k: faits[k] for k in evolue._reglages().get(p) or {} if k in faits}
 
 
@@ -1049,7 +1050,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
             a, hook_d = {**a, "coups": [[0, a.get("petit") or a["grand"]], [0.6, a["grand"]], [1.2, a["rester"]]]}, 1.9
         else:
             a, hook_d = {**a, "relance": 1.45}, 2.55
-    plan = {"look": look, "seed": seed, "plans": plans, "words": words, "ambiance": reglage.get("ambiance", ""), "nerveux": bool(reglage.get("nerveux")),
+    plan = {"look": look, "seed": seed, "plans": plans, "words": words, "ambiance": reglage.get("ambiance", ""), "nerveux": bool(reglage.get("nerveux")), "lumiere": bool(reglage.get("lumiere")),
             "accroche": {**a, "duree": hook_d} if hook_d else None, "sigle": script.get("sigle") or SIGLE.get(keyword, ""), "titre": script["accroche"].get("grand") or script.get("titre", ""),
             "compteur": script.get("compteur") or 0, "sport": sport(keyword), "equipes": script.get("equipes") if isinstance(script.get("equipes"), dict) else None}
     spath = run.dir / f"{tag}.sfx.wav"
@@ -1083,7 +1084,7 @@ def produce(run: Run, keyword: str, script: dict, seed: int, voice: dict | None 
     if rc != 0:
         raise RuntimeError(f"ffmpeg foot code {rc}")
     return {"path": str(out), "duration": total, "moteur_voix": voice.get("moteur", "aucun"), "plans": len(plans),
-            "look": look, "ouverture_visage": bool(reglage.get("fait")) and not reglage.get("rafale"), "rafale": bool(reglage.get("rafale")), "tempo": reglage.get("tempo_fait", 1.0), "voix": origine, "accroche": script["accroche"].get("grand", "")}
+            "look": look, "ouverture_visage": bool(reglage.get("fait")) and not reglage.get("rafale"), "rafale": bool(reglage.get("rafale")), "lumiere": bool(reglage.get("lumiere")) and look == "pixel", "tempo": reglage.get("tempo_fait", 1.0), "voix": origine, "accroche": script["accroche"].get("grand", "")}
 
 
 def evaluate(video: dict, editorial: dict, keyword: str, facts: dict) -> dict:
@@ -1277,7 +1278,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
         graine = random.randint(1, 10**6)
         # YouTube : début sur un visage ou sur trois images fortes, réglé par les résultats (usine/evolue.py)
         ouv = evolue.choisir("youtube", "ouverture", run.id)
-        video = produce(run, keyword, script, graine, reglage={"eclat": ouv if ouv in ("visage", "rafale") else ""})
+        video = produce(run, keyword, script, graine, reglage={"eclat": ouv if ouv in ("visage", "rafale") else "", "lumiere": evolue.choisir("youtube", "lumiere", run.id, "projecteur") == "projecteur"})
         q = evaluate(video, ed, keyword, facts)
         if run.d.get("secours") and q["decision"] == "corriger" and not q["eliminatoire"] and q["score"] >= run.d["secours"]:
             q["decision"] = "publier"                          # filet : créneau sinon vide (voir _filet)

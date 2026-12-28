@@ -855,13 +855,53 @@ function objetPx(type, x, y, u) {                       // accessoires des histo
   else if (type === "voiture") { P(x - 24, y - 16, 48, 11, "#3fb950"); P(x - 14, y - 26, 27, 10, "#3fb950"); P(x - 11, y - 24, 10, 8, "#bfe6ff"); P(x + 1, y - 24, 9, 8, "#bfe6ff"); P(x + 20, y - 14, 4, 4, "#fff3b8"); P(x - 24, y - 14, 3, 4, "#e3262f"); for (const k of [-15, 9]) { P(x + k, y - 8, 9, 9, "#15171f"); P(x + k + 3, y - 5, 3, 3, "#9aa3b5"); } }
   else if (type === "banc") { P(x - 34, y - 14, 68, 5, "#a8763f"); P(x - 30, y - 9, 4, 10, "#6d4a26"); P(x + 26, y - 9, 4, 10, "#6d4a26"); }
 }
+// Lumière (28/12/2026) : les animations qui font des millions isolent un héros dans une seule lumière et changent de couleur à chaque scène ;
+// celles qui font 5 000 vues sont éclairées partout pareil. [couleur du noir, force du noir, couleur de la lumière, force, voile de couleur, force]
+const LUM = {
+  nuit: ["6,8,34", 0.86, "200,225,255", 0.40, "120,130,235", 0.30], rouge: ["34,3,8", 0.86, "255,190,150", 0.42, "235,80,80", 0.42], froid: ["5,16,40", 0.84, "185,225,255", 0.34, "95,150,225", 0.40],
+  or: ["48,20,4", 0.66, "255,236,170", 0.52, "255,190,95", 0.42], violet: ["24,6,44", 0.84, "255,205,245", 0.38, "185,105,225", 0.40], jour: ["8,14,34", 0.60, "255,252,230", 0.34, "255,246,220", 0.05],
+};
+function lumiereDe(p, idx) {
+  if (p.lumiere) return p.lumiere;
+  const n = plans.length, e = (p.gros_plan || {}).expression, A = (p.personnages || []).map((q) => q.action);
+  if (idx >= n - 1) return e === "triste" || e === "pleure" ? "froid" : "or";                       // la fin s'éclaire
+  if (e) return { choc: "rouge", colere: "rouge", triste: "froid", pleure: "froid", sourire: "or", determine: "violet" }[e] || "nuit";
+  if (A.length && A.every((x) => x === "triste" || x === "tombe")) return "froid";
+  if ((p.objets || []).some((o) => o.type === "rouge")) return "rouge";
+  if (A.includes("celebre") && !A.includes("triste")) return "or";
+  if (p.ballon && p.ballon.a === "but") return "nuit";
+  return ["nuit", "violet", "jour", "froid", "or"][idx % 5];                                      // 1re image : la nuit et un projecteur
+}
+// Peinte sur le décor, AVANT les personnages : le fond s'assombrit et se colore, le héros garde ses couleurs et se détache.
+function eclaire(p, u, d, idx) {
+  const [n, fn, l, fl, v, fv] = LUM[lumiereDe(p, idx)] || LUM.nuit, stars = (p.personnages || []).filter((q) => (q.taille || 2) >= 1.8), w = pw(), h = ph(), large = W > H;
+  const L = (stars.length ? stars : p.personnages || []).concat((p.objets || []).map((o) => ({ x: o.x, prof: o.prof, taille: 2 }))), k = ease(clamp(u / Math.max(0.4, d * 0.8), 0, 1));
+  let cx = w / 2, cy = h * (large ? 0.5 : 0.46), rx = w * (large ? 0.3 : 0.5);
+  if (!p.gros_plan && L.length) {
+    const X = L.map((q) => lerp(q.x ?? 0.5, q.vers ?? q.x ?? 0.5, k)), Y = L.map((q) => Math.round(h * 0.58) + 12 + (q.prof ?? 0.5) * PRF() - 8 * (q.taille || 2));
+    cx = (Math.min(...X) + Math.max(...X)) / 2 * w; cy = (Math.min(...Y) + Math.max(...Y)) / 2; rx = Math.max(w * (large ? 0.16 : 0.3), (Math.max(...X) - Math.min(...X)) / 2 * w + w * (large ? 0.1 : 0.2));
+  }
+  const R = rx * (1 + 0.02 * Math.sin(u * 2.1));
+  px.save();
+  px.globalCompositeOperation = "multiply"; px.fillStyle = `rgba(${v},${fv + 0.3})`; px.fillRect(0, 0, w, h);
+  px.globalCompositeOperation = "source-over"; px.translate(cx, cy); px.scale(1, large ? 0.8 : 0.72);
+  let g = px.createRadialGradient(0, 0, R * 0.5, 0, 0, R * 2.1); g.addColorStop(0, `rgba(${n},0)`); g.addColorStop(0.5, `rgba(${n},${fn * 0.6})`); g.addColorStop(1, `rgba(${n},${fn})`);
+  px.fillStyle = g; px.fillRect(-w * 2, -h * 3, w * 4, h * 6);
+  px.globalCompositeOperation = "soft-light"; g = px.createRadialGradient(0, 0, 0, 0, 0, R * 1.3); g.addColorStop(0, `rgba(${l},${Math.min(1, fl * 2)})`); g.addColorStop(1, `rgba(${l},0)`); px.fillStyle = g; px.fillRect(-w * 2, -h * 3, w * 4, h * 6);
+  px.restore();
+  if (!p.gros_plan) {                                     // deux faisceaux de projecteur, du haut vers le héros
+    px.save(); px.globalCompositeOperation = "screen"; const fx = /stade|tunnel|pluie/.test(p.decor || "") ? 0.6 : 0.22, f = px.createLinearGradient(0, 0, 0, cy); f.addColorStop(0, `rgba(${l},${fl * fx})`); f.addColorStop(1, `rgba(${l},${fl * fx * 0.2})`); px.fillStyle = f;
+    for (const o of [-1, 1]) { const x0 = cx + o * w * 0.34; px.beginPath(); px.moveTo(x0 - 3, 0); px.lineTo(x0 + 3, 0); px.lineTo(cx + R * 0.75, cy); px.lineTo(cx - R * 0.75, cy); px.fill(); } px.restore();
+  }
+}
 function drawPixel(p, u, d, t, idx) {
   const w = pw(), h = ph(), G = Math.round(h * 0.58);
   px.imageSmoothingEnabled = false;
   px.clearRect(0, 0, w, h);
   decor(p.decor || "quartier", t, (cfg.seed || 1) + idx * 7);
   if (p.gros_plan) {
-    px.fillStyle = "rgba(10,12,20,0.35)"; px.fillRect(0, 0, w, h);
+    if (!cfg.lumiere) { px.fillStyle = "rgba(10,12,20,0.35)"; px.fillRect(0, 0, w, h); }
+    if (cfg.lumiere) eclaire(p, u, d, idx);
     // réplique entre guillemets : la bouche suit les mots de la voix
     let parle = 0;
     if (/^["“]/.test(p.texte || "")) { const m = (cfg.words || []).find((x) => t >= x.s && t < x.e); if (m) { const k = (t - m.s) / Math.max(0.08, m.e - m.s); parle = Math.abs(Math.sin(Math.PI * k * Math.max(1, Math.round((m.w || "").length / 4)))) * 0.9 + 0.1; } }
@@ -870,6 +910,7 @@ function drawPixel(p, u, d, t, idx) {
     const goal = p.but;                               // {x: 0..1, taille}
     const rim = goal && BASKET ? hoopPx(goal.x * w, G + 12, goal.taille || 1, p.ballon && p.ballon.a === "but" && u > (p.ballon.t ?? 0.35) * d + 0.6 ? Math.round(Math.sin(u * 30)) : 0) : 0;
     if (goal && !BASKET) goalPx(goal.x * w, G + 10, 56 * (goal.taille || 1), 30 * (goal.taille || 1), p._goalHit && u > p._goalHit ? Math.round(Math.sin(u * 30)) : 0);
+    if (cfg.lumiere) eclaire(p, u, d, idx);
     // frappe : à la 1re image de la vidéo le ballon part tout de suite (la moitié des gens décident avant 1 s)
     const tb = p.ballon ? (p.coupe ? 0.03 : idx === 0 ? Math.min(p.ballon.t ?? 0.35, 0.05) : p.ballon.t ?? 0.35) * d : 0, vise = p.ballon && p.ballon.a === "but" && goal && !BASKET;
     const garde = vise && (p.personnages || []).some((q) => q.action === "tombe" || q.action === "garde");

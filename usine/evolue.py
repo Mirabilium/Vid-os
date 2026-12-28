@@ -25,7 +25,7 @@ from .core import CFG, DATA, all_runs, log, now, read_json, write_json
 FICHIER = DATA / "evolution.json"
 MIN_PAR_OPTION = 5            # avant : on alterne, sans rien conclure
 PLANCHER = 0.10               # part minimale d'une option qui perd
-LIBELLES = {"bandeau": "bandeau abonnement", "avec": "avec", "question": "question", "sans": "sans", "ouverture": "première image", "tempo": "vitesse de la voix", "musique": "musique", "serie": "séries", "triple": "triple accroche", "compteur": "compteur",
+LIBELLES = {"bandeau": "bandeau abonnement", "avec": "avec", "question": "question", "lumiere": "lumière", "projecteur": "projecteur", "plate": "plate", "sans": "sans", "ouverture": "première image", "tempo": "vitesse de la voix", "musique": "musique", "serie": "séries", "triple": "triple accroche", "compteur": "compteur",
             "visage": "visage", "rafale": "rafale de 3 images", "scène": "scène", "maison": "la nôtre", "moment": "musique du moment"}
 
 

@@ -139,7 +139,7 @@ foot:
   # Une vidéo différente par plateforme, faite avec la même voix (28/12/2026). YouTube = la version de base.
   # TikTok : plus rapide, s'ouvre sur un visage choc du milieu de l'histoire. Instagram : autre accroche, lumière dorée, autre musique.
   # TikTok en français : 86 % des spectateurs sont en France (TikTok Studio, 28/12). « langue: en » pour revenir.
-  declinaisons: {tiktok: {langue: fr, tempo: 1.15, eclat: rafale, nerveux: true}, instagram: {tempo: 1.0, ambiance: doree}}
+  declinaisons: {tiktok: {langue: fr, tempo: 1.15, eclat: rafale, nerveux: true, lumiere: true}, instagram: {tempo: 1.0, lumiere: true}}   # lumière : un projecteur sur le héros, une couleur par scène (28/12/2026)
   part_etincelle: 0.66          # 2 fois sur 3, on prolonge un Short qui a fait 2 fois la normale ou plus (45 chaînes étudiées, 28/12/2026)
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
   formats_rares: [MOTIVATION, REMISE]   # 28/12/2026 : médiane 146 et 304 vues contre 789 pour FICTION ; nouveau dessin à juger après 10 vidéos
@@ -201,7 +201,7 @@ conversation:
 evolution:
   actif: true
   reglages:
-    youtube: {ouverture: [rafale, visage], bandeau: [question, sans]}   # question de 2 s aux deux tiers, à la place de « Like + subscribe » : utile ou elle fait partir ? (28/12/2026). « scène » retirée : 40 % seulement restaient à la 1re image
+    youtube: {ouverture: [rafale, visage], bandeau: [question, sans], lumiere: [projecteur, plate]}   # question de 2 s aux deux tiers, à la place de « Like + subscribe » : utile ou elle fait partir ? (28/12/2026). « scène » retirée : 40 % seulement restaient à la 1re image
     tiktok: {tempo: ["1.08", "1.15", "1.22"], ouverture: [rafale]}   # 28/12/2026, demande du propriétaire : de l'excitation tout de suite
     instagram: {musique: [maison, moment], ouverture: [scène, visage]}
 
