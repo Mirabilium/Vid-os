@@ -146,8 +146,21 @@ def _age_h(r: dict) -> float:
         return 0.0
 
 
+def _heure(r: dict) -> int | None:
+    """Heure de Paris prévue pour la vidéo (créneau auto)."""
+    try:
+        return datetime.fromisoformat(r["heure"]).hour
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
 def _platform(plat: str) -> str:
     return "youtube" if plat.startswith("youtube") else plat
+
+
+def _cle_titre(t: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())[:40]
 
 
 def _samples() -> list[dict]:
@@ -167,9 +180,12 @@ def _samples() -> list[dict]:
             rows.append({"plat": _platform(plat), "format": "long" if plat == "youtube_long" else "short",
                          "theme": theme, "direction": direction, "vues": vu, "engagement": inter / max(vu, 1),
                          "look": (r.get("script") or {}).get("look") or v.get("format_video") or r.get("format_video") or ("conversation" if r.get("conversation") else "studio"),
+                         "musique": ("musique du moment" if v["musique"] != "maison" else "musique maison") if v.get("musique") else "",
+                         "ouverture": f"début sur {v['ouverture']}" if v.get("ouverture") else "",
                          "triple": "triple accroche" if (r.get("script") or {}).get("triple") else "accroche simple",
                          "compteur": "avec compteur" if (r.get("script") or {}).get("compteur") else "sans compteur",
                          "premiere_phrase": str((((r.get("script") or {}).get("plans") or [{}])[0] or {}).get("texte", ""))[:160],
+                         "essais": v.get("essais") or {}, "serie": r.get("serie") or "", "heure": _heure(r), "reste_prevu": (r.get("regard") or {}).get("reste"),
                          "type_accroche": v.get("type_accroche", ""), "rythme": v.get("rythme"),
                          "sujet": v.get("sujet") or (r.get("concept") or {}).get("titre", ""),
                          "date": r.get("created", "")[:10], "stats": v.get("stats"),
@@ -182,6 +198,11 @@ def _samples() -> list[dict]:
                      "vues": x["vues"], "engagement": 0.0, "look": x.get("look", ""), "type_accroche": x.get("type_accroche", ""),
                      "rythme": None, "sujet": x["titre"], "date": x["date"], "stats": {"vues": x["vues"]},
                      "duree": int(x["duree"] // 15 * 15), "accroche": x.get("accroche", ""), "titre": x["titre"], "qa": None})
+    # relevé YouTube Studio (data/studio.json, écrit par Claude) : la part qui reste et la part regardée complètent les vues
+    rel = {_cle_titre(x["titre"]): x for x in read_json(DATA / "studio.json", {}).get("videos", [])}
+    for x in rows:
+        if x["plat"] == "youtube" and x["format"] == "short" and (s := rel.get(_cle_titre(x["titre"]))):
+            x.update(vues=max(x["vues"], s["vues"]), pct=s.get("pct"), reste=s.get("reste"))
     # une plateforme qui ne montre pas encore nos vidéos (compte neuf à 0 vue) n'apprend rien : on l'ignore
     for pl in {x["plat"] for x in rows}:
         if max(x["vues"] for x in rows if x["plat"] == pl) < 20:
@@ -195,6 +216,10 @@ def _samples() -> list[dict]:
         emed = st.median(x["engagement"] for x in grp) or 1e-6
         for x in grp:
             x["note"] = (math.log1p(x["vues"]) - med) + 0.4 * math.tanh(math.log((x["engagement"] + 1e-6) / emed))
+            if x.get("reste"):                               # 40 % restent = notre moyenne ; +0,5 à 60 %, -0,5 à 20 %
+                x["note"] += max(-0.6, min(0.8, (x["reste"] - 40) / 40))
+            if x.get("pct"):                                 # regardée jusqu'au bout ou revue
+                x["note"] += max(-0.4, min(0.4, (x["pct"] - 65) / 100))
     return rows
 
 
@@ -228,6 +253,8 @@ def learn() -> dict:
         den = math.sqrt(sum((a - mq) ** 2 for a, _ in q) * sum((b - mn) ** 2 for _, b in q)) or 1
         out["correlation_qualite_perf"] = round(cov / den, 2)
     write_json(LEARN, out)
+    from . import evolue
+    evolue.maj(rows)                                       # les réglages des prochaines vidéos suivent les résultats
     return out
 
 

@@ -32,6 +32,10 @@ def decision(run_d: dict, runs: list[dict] | None = None, aujourdhui: dt.date | 
         return "publier"
     if (aujourdhui or dt.datetime.now(TZ).date()) >= dt.date.fromisoformat(str(c["fin"])):
         return "publier"
+    # 1 ou 2 envois par jour seulement : on y met les formats que les gens regardent, pas les moins regardés (constat du 28/12/2026)
+    bons = c.get("formats")
+    if bons and not run_d.get("serie") and run_d.get("keyword") and run_d["keyword"] not in bons:
+        return "retenir"
     jour, envois, kits = _jour(run_d), 0, 0
     for r in all_runs() if runs is None else runs:
         v = (r.get("videos") or {}).get("tiktok") or {}

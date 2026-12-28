@@ -45,3 +45,26 @@ def defauts(phrase: str, deja: list[str] = ()) -> list[str]:
 def consigne(phrase: str, deja: list[str] = ()) -> str | None:
     d = defauts(phrase, deja)
     return f"ACCROCHE À RÉÉCRIRE (« {phrase[:120]} ») : " + " ; ".join(d) + "." if d else None
+
+
+# ------------------------------------------------------------------ texte affiché pendant la 1re seconde
+COUPE = re.compile(r"\b(the|a|an|of|to|and|or|in|on|at|for|with|is|are|was|were|you|he|she|they|his|her|your|their|want|get|vs|versus|while)$", re.I)      # ligne qui attend la suite
+SUITE = re.compile(r"^(and|or|but|of|with|while|than|into|for|is|are|do|does|the exact)\b", re.I)                                     # ligne qui n'est qu'une fin de phrase
+VAGUE = re.compile(r"^(this|that|it|watching this|the highlight|the mindset|the truth|the difference|the standard)$", re.I)
+
+
+def ecran(a: dict | None) -> list[str]:
+    """Défauts du texte à l'écran (petit + grand), sans IA. Relevé du 28/12/2026 : « WATCHING THIS », « ZEROS TOUCH », « You want / THE HIGHLIGHT » étaient partis en ligne."""
+    p, g = (str((a or {}).get(k) or "").strip().rstrip(".,!") for k in ("petit", "grand"))
+    if not p and not g:
+        return []
+    out = []
+    if not g:
+        out.append("le grand texte est vide")
+    if COUPE.search(p) and not re.search(r"coming on$", p, re.I):
+        out.append(f"« {p} » est une phrase coupée : chaque ligne doit se comprendre seule")
+    if g and (VAGUE.match(g) or (SUITE.match(g) and not g.endswith("?"))):
+        out.append(f"« {g} » ne veut rien dire tout seul")
+    if len(_mots(g)) > 5:
+        out.append(f"« {g} » : 5 mots maximum")
+    return out

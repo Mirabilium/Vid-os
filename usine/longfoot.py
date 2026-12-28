@@ -236,6 +236,12 @@ def ecrire(k: int, P: dict, c: dict, D: dict, run, avant: str, critique: str | N
                     "incroyable ; donne le nom de la tactique. Zéro présentation, zéro contexte avant l'action : le 1er plan montre déjà le "
                     "moment où l'adversaire est piégé, puis on remonte. Promets une réponse précise qui n'arrive qu'à la fin. Avant-dernier plan : demande de s'abonner en UNE phrase naturelle liée au sujet "
                     "(« If you want to see the game like a coach, leave a like and subscribe. ») avec \"cta\":true sur ce plan.")
+        consigne += (" MESURÉ SUR NOS FILMS : la moitié du public part avant 30 secondes et les trois quarts avant 2 minutes. Donc : le moment exact annoncé par le titre "
+                     "est raconté et montré dans les 5 premières secondes ; chaque phrase avant 0:30 contient une action ou une surprise, jamais une date ou un palmarès seul ; "
+                     "à 25-30 secondes, une question précise dont la réponse est repoussée. L'appel à s'abonner n'arrive jamais avant 45 secondes.")
+    if k == 1:
+        consigne = ("CHAPITRE CRITIQUE (de 1 à 2 minutes, là où le public part) : ouvre sur un NOUVEL enjeu, plus grand que celui de l'introduction, donne une première "
+                    "vraie réponse avant la fin du chapitre, et termine sur une question que le spectateur n'avait pas vue venir. Aucun rappel de ce qui a été dit.")
     if fin:
         consigne = ("CONCLUSION : la réponse complète en 3 idées (plan \"liste\"), une phrase qui reste en tête, UNE phrase pour liker, s'abonner et regarder une autre vidéo longue de la chaîne "
                     "(\"cta\":true sur ce plan terrain), puis la question au public. Aucun nouveau fait.")

@@ -1,0 +1,1818 @@
+{
+ "nom": "One Choice",
+ "sigle": "One Choice",
+ "format": "FICTION",
+ "type_accroche": "serie_one_choice",
+ "episodes": [
+  {
+   "id": "choice-pen",
+   "titre": "The Captain Gave His Penalty Away",
+   "petit": "Last penalty",
+   "grand": "You take it",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "cap",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.45
+      },
+      {
+       "id": "kid",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Last penalty. You're the captain. You give the ball to the kid."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "He's seventeen. He's shaking."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "zoom",
+     "texte": "The whole stadium is screaming at you."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*9 YEARS*",
+      "AGO."
+     ],
+     "texte": "Nine years ago, you were seventeen."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "old",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Your captain said: \"I'll take it.\" He missed.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": [
+       0.95,
+       0.0
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "cap",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You never got to find out."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "cap",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.7,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So. \"Go on, kid.\"",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.4,
+      "lob": false
+     }
+    }
+   ],
+   "question": "Would you give it to him? 👇",
+   "description": "Nine years later, he finally gets his answer. Send this to your captain.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "He is 17",
+     "grand": "You give him the ball"
+    },
+    "instagram": {
+     "petit": "A real captain",
+     "grand": "Gives it away"
+    }
+   }
+  },
+  {
+   "id": "choice-sub",
+   "titre": "38 Games. 0 Minutes.",
+   "petit": "38 games",
+   "grand": "0 minutes",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Thirty-eight games. Zero minutes."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.08,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.85
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He warmed up every single week. Same sprint. Same touchline."
+    },
+    {
+     "type": "cartes",
+     "cartes": [
+      {
+       "haut": "Week 12",
+       "grand": "0 MIN",
+       "coin": "bench"
+      },
+      {
+       "haut": "Week 25",
+       "grand": "0 MIN",
+       "coin": "bench"
+      },
+      {
+       "haut": "Week 38",
+       "grand": "0 MIN",
+       "coin": "bench"
+      }
+     ],
+     "texte": "Another name on the board. Never his."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      }
+     ],
+     "effet": "impact",
+     "texte": "Final day. The stadium empties. He walks on alone.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dad",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "celebre",
+       "maillot": "#6a7391",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "In the top row, one old man is still clapping."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "He'd come to all thirty-eight."
+    }
+   ],
+   "question": "Who would you play for? 👇",
+   "description": "Somebody always came. Send this to the person who never missed your games.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One man",
+     "grand": "Still clapping"
+    },
+    "instagram": {
+     "petit": "The person",
+     "grand": "Who never missed a game"
+    }
+   }
+  },
+  {
+   "id": "choice-own",
+   "titre": "He Scored in the Wrong Net",
+   "petit": "Last minute",
+   "grand": "Wrong net",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He scored in the last minute. In the wrong net.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.2,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "Two hundred kilometres home. Nobody on the bus said a word."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He sat at the front, so he wouldn't see their faces."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "THEN",
+      "*A SEAT MOVED*."
+     ],
+     "texte": "Then a knee touched his seat. Then another."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "He turned round."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "cap",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "t1",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "t2",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "t3",
+       "x": 0.82,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The whole team had moved up to sit with him."
+    }
+   ],
+   "question": "Best teammate you ever had? 👇",
+   "description": "Nobody said a word. They did something better. Send this to your team.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Own goal",
+     "grand": "The bus is silent"
+    },
+    "instagram": {
+     "petit": "Own goal",
+     "grand": "Real teammates"
+    }
+   }
+  },
+  {
+   "id": "choice-brothers",
+   "titre": "Your Brother Plays for Them",
+   "petit": "90th minute",
+   "grand": "He's your brother",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.62,
+       "prof": 0.35,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      },
+      {
+       "id": "bro",
+       "x": 0.2,
+       "prof": 0.6,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.42
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ninetieth minute. He's through on goal. You're the last man.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "He's your brother."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "k1",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.5
+      },
+      {
+       "id": "k2",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You shared a bedroom for sixteen years."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.55,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      },
+      {
+       "id": "bro",
+       "x": 0.45,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "You know exactly which way he goes. You slide. Clean."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "He looks up. He's laughing."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "mum",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#a05ac0",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Mum cheered for both of you."
+    }
+   ],
+   "question": "Do you tackle your own brother? 👇",
+   "description": "Same bedroom. Different shirts. Send this to your brother.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Last man",
+     "grand": "You slide on your brother"
+    },
+    "instagram": {
+     "petit": "Two brothers",
+     "grand": "Two shirts"
+    }
+   }
+  },
+  {
+   "id": "choice-boots",
+   "titre": "Everyone Laughed at His Boots",
+   "petit": "Taped boots",
+   "grand": "Everyone laughed",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Everyone laughed at his boots. Taped up. Two sizes too big."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      },
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Then the trial started.",
+     "ballon": {
+      "de": [
+       0.2,
+       0.6
+      ],
+      "a": [
+       0.75,
+       0.6
+      ],
+      "t": 0.05,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He scored three.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": "but",
+      "t": 0.2,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#26345f",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "zoom",
+     "texte": "The scout asked about the boots."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "\"They're my dad's. He had a trial here too.\""
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "HE NEVER HAD",
+      "*THE BUS FARE*."
+     ],
+     "texte": "\"He never had the bus fare.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "sc",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#111111",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The scout put his list away. \"Same time tomorrow?\""
+    }
+   ],
+   "question": "Whose boots would you wear? 👇",
+   "description": "Two sizes too big, and worth more than any new pair. Send this to your dad.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "He scored three",
+     "grand": "In his dad's boots"
+    },
+    "instagram": {
+     "petit": "Dad's boots",
+     "grand": "Two sizes too big"
+    }
+   }
+  },
+  {
+   "id": "choice-friend",
+   "titre": "Your Best Friend Takes the Penalty",
+   "petit": "He shoots left",
+   "grand": "He always does",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fr",
+       "x": 0.45,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Your best friend against you. Penalty. You know he shoots left.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.5
+      },
+      {
+       "id": "fr",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You played in the same garden for fifteen years.",
+     "ballon": {
+      "de": [
+       0.42,
+       0.65
+      ],
+      "a": [
+       0.6,
+       0.65
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "But he knows that you know."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.74
+      },
+      {
+       "id": "fr",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He runs. You choose. Right.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.5,
+       0.35
+      ],
+      "t": 0.2,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "DOWN THE",
+      "*MIDDLE*."
+     ],
+     "texte": "He goes down the middle."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "fr",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Goal. He does not celebrate. He helps you up.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "\"You always go right.\""
+    }
+   ],
+   "question": "Left, right or middle? 👇",
+   "description": "Fifteen years in the same garden. Now one of you loses. Send this to your best friend.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "He knows",
+     "grand": "That you know"
+    },
+    "instagram": {
+     "petit": "Your best friend",
+     "grand": "On the penalty spot"
+    }
+   }
+  },
+  {
+   "id": "choice-honest",
+   "titre": "Nobody Touched You. The Ref Says Penalty.",
+   "petit": "No contact at all",
+   "grand": "Penalty given",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "You fall in the box. Nobody touched you. The referee gives a penalty.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Ninetieth minute. Nil-nil. Your whole team is celebrating."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Only two people know. You. And him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "\"Ref. He never touched me.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "No penalty. They score one minute later. You lose."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "cap",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "t1",
+       "x": 0.84,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "In the dressing room, nobody talks to you."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then someone knocks. The whole other team is outside."
+    }
+   ],
+   "question": "Do you tell the referee? 👇",
+   "description": "The hardest sentence in football. Send this to the most honest player you know.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Only two people",
+     "grand": "Know the truth"
+    },
+    "instagram": {
+     "petit": "The hardest sentence",
+     "grand": "In football"
+    }
+   }
+  },
+  {
+   "id": "choice-ten",
+   "titre": "They Offered Him the Number 10",
+   "petit": "Number 10 is free",
+   "grand": "He says no",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "cap",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They offer you the number ten. You say no."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "\"Why? It is free.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "old",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You were six. You waited for the old number ten after every match."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "old",
+       "x": 0.44,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.58,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He always stopped. Even in the rain. Even when they lost."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#5b6472",
+       "barbe": true
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "Today, he washes the shirts. Nobody asks him for anything."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "old",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#5b6472",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "You take thirty-one. And you give him the ten."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "It still fits."
+    }
+   ],
+   "question": "Which number would you wear? 👇",
+   "description": "Some shirts are never really free. Send this to a player who left something behind.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "They offer the ten",
+     "grand": "He says no"
+    },
+    "instagram": {
+     "petit": "The old number ten",
+     "grand": "Still here"
+    }
+   }
+  },
+  {
+   "id": "choice-bus",
+   "titre": "The Last Bus Home",
+   "petit": "The last bus",
+   "grand": "One kid still waiting",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      },
+      {
+       "id": "co",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Training is over. Your last bus leaves in two minutes. One kid is still waiting."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "His dad is late. Again."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "You let the bus go."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You play one against one. In the rain. Until the car comes.",
+     "ballon": {
+      "de": [
+       0.42,
+       0.65
+      ],
+      "a": [
+       0.56,
+       0.65
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*12 YEARS*",
+      "LATER."
+     ],
+     "texte": "Twelve years later."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.9,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.66
+      }
+     ],
+     "effet": "zoom",
+     "texte": "You are at the same bus stop. A car pulls over."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "\"Get in, coach. I will wait with you this time.\""
+    }
+   ],
+   "question": "Who waited with you? 👇",
+   "description": "Some coaches never know what they did. Send this to yours.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballstory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Two minutes",
+     "grand": "He lets it go"
+    },
+    "instagram": {
+     "petit": "Thank you, coach",
+     "grand": "Read to the end"
+    }
+   }
+  }
+ ]
+}

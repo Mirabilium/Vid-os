@@ -185,7 +185,7 @@ def test_ask_video(monkeypatch, tmp_path):
 def test_serie_que_fais_tu(monkeypatch):
     """Série écrite à la main : épisodes complets, un seul par jour à son heure, jamais deux fois."""
     from usine import core, foot
-    eps = foot.read_json(foot.SERIE, {})["episodes"] if hasattr(foot, "read_json") else core.read_json(foot.SERIE, {})["episodes"]
+    eps = foot._serie("what_do_you_do")["episodes"]
     assert len({e["id"] for e in eps}) == len(eps) >= 10
     for e in eps:
         s = foot.script_episode(e)
@@ -195,7 +195,25 @@ def test_serie_que_fais_tu(monkeypatch):
         assert len(s["youtube"]["titre"]) <= 100 and "http" not in s["tiktok"]["description"] + s["instagram"]["description"]
     monkeypatch.setattr(core, "all_runs", lambda *a: [{"episode": eps[0]["id"], "status": "done"}])
     assert foot.episodes_restants()[0]["id"] == eps[1]["id"]
-    assert foot.serie_run("2026-12-28T14:00:00+01:00") is None and foot.serie_run(None) is None
+    assert foot.serie_run("2026-12-28T00:00:00+01:00") is None and foot.serie_run(None) is None
+
+
+def test_series_histoires(monkeypatch):
+    """Big Dave et One Choice : alternance à 20 h, look pixel, textes courts, aucun fait à prouver."""
+    from usine import accroche, core, foot
+    for nom in ("big_dave", "one_choice", "true_story"):
+        S = foot._serie(nom)
+        assert len(S["episodes"]) >= 5
+        for e in S["episodes"]:
+            s = foot.script_episode(e, S)
+            assert s["look"] == "pixel" and s["sigle"] == S["nom"] and 30 <= len(s["narration"].split()) <= 85 and len(s["plans"]) == len(e["plans"]), e["id"]
+            assert not any(accroche.ecran(a) for a in [s["accroche"], *s["variantes"].values()]) and set(s["variantes"]) == {"tiktok", "instagram"}, e["id"]
+            assert S["format"] != "LEGENDE" or (len(e["faits"]) >= 2 and len(e["sources"]) >= 2), e["id"]
+    monkeypatch.setattr(core, "all_runs", lambda *a: [])
+    assert foot.series_du_creneau("2026-12-29T20:00:00+01:00") == ["big_dave", "one_choice"]
+    monkeypatch.setattr(core, "all_runs", lambda *a: [{"episode": "dave-var", "serie": "Big Dave", "status": "done"}])
+    assert foot.series_du_creneau("2027-02-20T20:00:00+01:00")[0] == "one_choice"
+    assert foot.series_du_creneau("2026-12-30T00:00:00+01:00") == []
 
 
 def test_pause_basket(monkeypatch):
@@ -208,3 +226,70 @@ def test_pause_basket(monkeypatch):
     assert foot.base(foot.rotation_pick()) not in ("TACTIQUE", "MOMENT")          # jamais deux essais réels de suite
     monkeypatch.setitem(foot.FC, "basket_pause_jusqu_au", "2020-01-01")
     assert foot.part_basket() == 0.3
+
+
+def test_versions_par_plateforme():
+    """TikTok : ni lien, ni YouTube, ni appel au tag. Instagram : jamais « like ». YouTube : sources."""
+    from usine import croissance as c
+    t = c.legende("tiktok", "He kept the note. Send this to your keeper!", "a", "True Story", ["https://x.y"], "Animated with code.")
+    assert "youtube" not in t.lower() and "http" not in t and "send this" not in t.lower()
+    assert "https://x.y" in c.legende("youtube", "x", "a", "", ["https://x.y"], "m")
+    assert all("like" not in c.legende("instagram", "x", str(i)).lower() for i in range(20))
+
+
+def test_eclat_tiktok():
+    from usine import foot
+    P = [{"s": i * 2.0, "e": i * 2.0 + 2, "texte": "x"} for i in range(6)]
+    P[3]["gros_plan"] = {"expression": "choc"}
+    E = foot._eclat(P)
+    assert E[0]["gros_plan"] and E[0]["e"] == E[1]["s"] == 0.9 and len(E) == 7 and foot._eclat([dict(p, gros_plan=None) for p in P])[0]["s"] == 0 
+
+
+def test_musique_instagram(monkeypatch, tmp_path):
+    """Sans page Facebook : aucune musique et pas de nouvel essai pendant 2 jours. Avec : la 1re piste utilisable. Refusée : la vidéo part quand même."""
+    from usine import buffer_api as b
+    monkeypatch.setattr(b, "_MUSIQUE", tmp_path / "m.json")
+    monkeypatch.setattr(b, "secret", lambda k: "x")
+    monkeypatch.setattr(b, "canal", lambda: ("o", "c"))
+    n = []
+    monkeypatch.setattr(b, "gql", lambda q, v=None: n.append(1) or {"instagramAudioCatalog": {"__typename": "ChannelRefreshRequired"}})
+    assert b.choisir_musique(20) is None and b.choisir_musique(20) is None and len(n) == 1
+    (tmp_path / "m.json").unlink()
+    A = [{"id": "1", "title": "Short one", "duration": 5000, "type": "music"}, {"id": "2", "title": "Beat", "duration": 60000, "type": "music"}]
+    envois = []
+
+    def faux(q, v=None):
+        if "Catalog" in q:
+            return {"instagramAudioCatalog": {"__typename": "InstagramAudioCatalogSuccess", "audio": A}}
+        envois.append(v["i"]["metadata"]["instagram"])
+        return {"createPost": {"__typename": "InvalidInputError", "message": "piste"} if "audio" in envois[-1] else {"post": {"id": "9", "status": "scheduled"}}}
+    monkeypatch.setattr(b, "gql", faux)
+    monkeypatch.setattr(b, "envoyer", lambda p, o: "v")
+    m = b.choisir_musique(20)
+    assert m["id"] == "2"
+    r = b.poster(tmp_path / "x.mp4", "t", "2027-01-01T10:00:00+01:00", m)
+    assert r["statut"] == "programmée" and "audio" in envois[0] and "audio" not in envois[1]
+
+
+def test_evolution(tmp_path, monkeypatch):
+    from usine import evolue
+    monkeypatch.setattr(evolue, "FICHIER", tmp_path / "evolution.json")
+    monkeypatch.setattr(evolue, "all_runs", lambda: [])
+    v = lambda plat, note, h=18, **e: {"plat": plat, "format": "short", "note": note, "heure": h, "essais": e, "serie": "", "triple": "accroche simple", "compteur": "sans compteur"}  # noqa: E731
+    # trop peu de vidéos : on alterne, aucune conclusion
+    E = evolue.bilan([v("youtube", 1.4, ouverture="visage"), v("youtube", -1, ouverture="scène")])
+    assert set(E["reglages"]["youtube/ouverture"]["parts"].values()) == {.5} and "pas assez" in E["reglages"]["youtube/ouverture"]["avis"]
+    # une option nettement meilleure sort beaucoup plus souvent, l'autre jamais sous 10 %
+    E = evolue.bilan([v("youtube", .9 + i % 3 * .1, ouverture="visage") for i in range(12)] + [v("youtube", -.8 + i % 3 * .1, ouverture="scène") for i in range(12)])
+    p = E["reglages"]["youtube/ouverture"]["parts"]
+    assert p["visage"] >= .85 and p["scène"] >= .1 and "gagne" in E["reglages"]["youtube/ouverture"]["avis"]
+    t = [evolue.choisir("youtube", "ouverture", f"run{i}") for i in range(300)]
+    assert 240 < t.count("visage") < 295 and evolue.choisir("youtube", "ouverture", "run1") == t[1] and "YouTube, première image" in evolue.texte()
+    # l'heure ne se fait pas passer pour une idée : même écart partout entre 18 h et 22 h, options réparties pareil
+    E = evolue.bilan([v("tiktok", 1.0 if h == 18 else -1.0, h, tempo=o) for h in (18, 22) for o in ("1.0", "1.08", "1.15") for _ in range(6)])
+    assert "pas de différence" in E["reglages"]["tiktok/tempo"]["avis"] or max(E["reglages"]["tiktok/tempo"]["parts"].values()) < .6
+    # sans recul : la moins essayée d'abord
+    (tmp_path / "evolution.json").unlink()
+    monkeypatch.setattr(evolue, "all_runs", lambda: [{"videos": {"tiktok": {"essais": {"tempo": o}}}} for o in ("1.0", "1.08")])
+    assert evolue.choisir("tiktok", "tempo", "x") == "1.15"
+    assert evolue.part("triple", 1 / 3) == 1 / 3 and evolue.classer_series(["a", "b"], "h", {"a": "A", "b": "B"}) == ["a", "b"]

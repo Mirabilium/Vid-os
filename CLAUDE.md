@@ -83,3 +83,9 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-28 · MOMENT · **Empty goal. The keeper is hurt. What do you do?** : Everton-West Ham 1-1, 16/12/2000 Di Canio attrape le ballon, Gerrard blessé ovation de Goodison Park Prix du fair-play FIFA 2001 Redknapp furieux (youtube, tiktok, instagram)
 - 2026-12-28 · MOTIVATION · **The Training Ground Wall vs The Instagram Story** : One player hits a hundred clean passes against a brick wall in the pouring rain, while the other posts a filter-heavy gym selfie. (youtube, instagram)
 <!-- videos-postees:fin -->
+
+## Outils de contrôle et réglages automatiques (28/12/2026)
+- `python3 outils/verifier.py` : tous les épisodes écrits à la main (longueur, accroches, sources, objets) et le programme des 16 jours. À lancer avant chaque envoi.
+- `node outils/planche.js <série>.json [ids]` : planche d'images dans /tmp/planche_*.png, à REGARDER. `python3 outils/simuler.py <heure ISO>` : un créneau complet sans publier.
+- Les épisodes s'écrivent dans `scripts_series/fabrique.py`, puis `python3 scripts_series/fabrique.py` refait les JSON.
+- `usine/evolue.py` règle seul l'ouverture, la vitesse de voix, la musique, le choix des séries, d'après les vues (`evolution` dans config.yaml, résultat dans `data/evolution.json` et la commande AUDIT). Ne pas régler ces points à la main sans désactiver l'essai.

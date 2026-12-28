@@ -106,7 +106,46 @@ def oublier_canal():
     write_json(_MEMO, {})
 
 
-def poster(path: Path, texte: str, programmer: str | None = None) -> dict:
+# ------------------------------------------------------------------ musique tendance sur les Reels (API audio officielle de Meta, par Buffer)
+_MUSIQUE = DATA / "musique_instagram.json"      # {"sans_facebook": t, "titres": [...]} : pistes déjà utilisées, et date du dernier refus
+HORS_SAISON = ("christmas", "snow", "santa", "xmas", "noel", "noël", "navidad", "jingle", "holiday", "mistletoe")
+
+
+def musiques(chan: str) -> list[dict]:
+    """Pistes qui montent sur Instagram, autorisées pour ce compte. [] si le canal n'est pas relié par une page Facebook (exigé par Meta)."""
+    m = read_json(_MUSIQUE, {})
+    if time.time() - m.get("sans_facebook", 0) < 2 * 86400:
+        return []
+    try:
+        d = gql("query($i: InstagramAudioCatalogInput!) { instagramAudioCatalog(input: $i) { __typename "
+                "... on InstagramAudioCatalogSuccess { audio { id title duration type displayArtist creatorUsername } } } }", {"i": {"channelId": chan}})
+        c = d.get("instagramAudioCatalog") or {}
+    except (BufferError, requests.RequestException) as e:
+        log.warning("musiques Instagram indisponibles : %s", e)
+        c = {}
+    if c.get("__typename") != "InstagramAudioCatalogSuccess":
+        write_json(_MUSIQUE, {**m, "sans_facebook": time.time()})
+        return []
+    return [a for a in c.get("audio") or [] if a.get("type") == "music" and a.get("id") and a.get("title") and a.get("duration")]
+
+
+def choisir_musique(duree_s: float) -> dict | None:
+    """La mieux classée qu'on n'a pas déjà mise récemment, assez longue pour la vidéo, jamais une chanson de Noël en janvier."""
+    if not (CFG["publication"].get("musique_instagram") or {}).get("actif") or not secret("BUFFER_API_KEY"):
+        return None
+    try:
+        c = canal()
+        pistes = musiques(c[1]) if c else []
+    except (BufferError, requests.RequestException) as e:
+        log.warning("musique Instagram : %s", e)
+        return None
+    vues = read_json(_MUSIQUE, {}).get("titres") or []
+    noel = dt.date.today().month == 12 and dt.date.today().day <= 25
+    ok = [a for a in pistes if a["title"] not in vues[-6:] and a["duration"] >= duree_s * 1000 and (noel or not any(x in a["title"].lower() for x in HORS_SAISON))]
+    return ok[0] if ok else None
+
+
+def poster(path: Path, texte: str, programmer: str | None = None, musique: dict | None = None) -> dict:
     org, chan = canal()
     asset = envoyer(path, org)
     entree = {"channelId": chan, "text": texte[:2200], "schedulingType": "automatic",
@@ -115,12 +154,22 @@ def poster(path: Path, texte: str, programmer: str | None = None) -> dict:
               "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True}}}
     if programmer:
         entree["dueAt"] = en_utc(programmer)
+    if musique:
+        v = int((CFG["publication"].get("musique_instagram") or {}).get("volume", 14))
+        entree["metadata"]["instagram"]["audio"] = {"audioId": musique["id"], "title": musique["title"], "duration": int(musique["duration"]), "type": musique["type"],
+                                                    "audioVolume": v, "videoVolume": 100, **{k: musique[k] for k in ("displayArtist", "creatorUsername") if musique.get(k)}}
     try:
         d = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { __typename "
                 "... on PostActionSuccess { post { id status } } ... on MutationError { message } } }", {"i": entree})
     except requests.RequestException as e:
         raise BufferIncertain(f"Buffer : réponse perdue, vérifie la file dans Buffer avant de reposter ({e.__class__.__name__})")
     res = d.get("createPost") or {}
+    if not res.get("post") and musique:                    # piste refusée (retirée du catalogue, droits) : la vidéo part sans elle, jamais un créneau perdu
+        log.warning("musique « %s » refusée : %s", musique["title"], res.get("message"))
+        return poster(path, texte, programmer)
+    if musique and res.get("post"):
+        m = read_json(_MUSIQUE, {})
+        write_json(_MUSIQUE, {**m, "titres": ((m.get("titres") or []) + [musique["title"]])[-40:]})
     if not res.get("post"):
         oublier_canal()
         raise BufferError(f"Buffer {res.get('__typename')}: {res.get('message')}")

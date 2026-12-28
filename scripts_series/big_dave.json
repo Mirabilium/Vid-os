@@ -1,0 +1,3277 @@
+{
+ "nom": "Big Dave",
+ "sigle": "Big Dave",
+ "format": "DELIRE",
+ "type_accroche": "serie_big_dave",
+ "episodes": [
+  {
+   "id": "dave-var",
+   "titre": "Big Dave vs VAR",
+   "petit": "VAR check",
+   "grand": "Four minutes",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The referee checks the monitor. Big Dave checks his sandwich.",
+     "objets": [
+      {
+       "type": "ecran",
+       "x": 0.13,
+       "prof": 0.5
+      },
+      {
+       "type": "sandwich",
+       "x": 0.82,
+       "prof": 0.62
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.18,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Four minutes. Nobody knows what they are looking at.",
+     "objets": [
+      {
+       "type": "ecran",
+       "x": 0.64,
+       "prof": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "maillot": "#f2d024",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "He zooms in. He turns pale."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "It's not offside. It's not handball."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*12*",
+      "PLAYERS."
+     ],
+     "texte": "There are twelve players on the pitch."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Dave slowly puts the sandwich down.",
+     "objets": [
+      {
+       "type": "sandwich",
+       "x": 0.66,
+       "prof": 0.75
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.9
+      }
+     ],
+     "effet": "impact",
+     "texte": "He was subbed off in the first half."
+    }
+   ],
+   "question": "What would you do with twelve players? 👇",
+   "description": "Nobody noticed him. Send this to the friend who never leaves the pitch.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "VAR check",
+     "grand": "He turns pale"
+    },
+    "instagram": {
+     "petit": "Every team",
+     "grand": "Has a Big Dave"
+    }
+   }
+  },
+  {
+   "id": "dave-notes",
+   "titre": "Big Dave's Penalty Notes",
+   "petit": "Penalty shootout",
+   "grand": "He's got notes",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.45,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Shootout. The keeper has notes on his bottle: who shoots where.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "objets": [
+      {
+       "type": "bouteille",
+       "x": 0.66,
+       "prof": 0.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "a",
+       "x": 0.55,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "First penalty. He reads. Dives left. Saved.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.45,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Second one. Stays in the middle. Saved.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.45,
+       0.9
+      ],
+      "a": [
+       0.5,
+       0.4
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.72
+      },
+      {
+       "id": "c",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Third one. Right. Saved. They win.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.7,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The coach grabs the bottle.",
+     "objets": [
+      {
+       "type": "bouteille",
+       "x": 0.58,
+       "prof": 0.55
+      }
+     ]
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "MILK. EGGS.",
+      "*BREAD*."
+     ],
+     "texte": "It says: milk, eggs, bread."
+    }
+   ],
+   "question": "Milk first or eggs first? 👇",
+   "description": "Three saves. One shopping list. Send this to your goalkeeper.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "How does he know",
+     "grand": "Three saves in a row"
+    },
+    "instagram": {
+     "petit": "Your goalkeeper",
+     "grand": "Has a system"
+    }
+   }
+  },
+  {
+   "id": "dave-wall",
+   "titre": "Big Dave Builds a Wall",
+   "petit": "Free kick",
+   "grand": "Not enough men",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.2,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w1",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w2",
+       "x": 0.52,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Free kick. Big Dave builds the wall. Two men. Not enough.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "w1",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w2",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w3",
+       "x": 0.54,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w4",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Four men. Not enough.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "w1",
+       "x": 0.14,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w2",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w3",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w4",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ffffff",
+       "short": "#c4202e",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "w5",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He calls the bench. The physio. The burger van man."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "The striker looks up. He can't see the goal."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.5,
+       "prof": 0.5,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He can't see the stadium. He passes it backwards.",
+     "ballon": {
+      "de": [
+       0.5,
+       0.6
+      ],
+      "a": [
+       0.2,
+       1.1
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Clean sheet.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    }
+   ],
+   "question": "How many men in YOUR wall? 👇",
+   "description": "The biggest wall in Sunday league history. Send this to your defence.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Free kick",
+     "grand": "Seven in the wall"
+    },
+    "instagram": {
+     "petit": "Your keeper",
+     "grand": "On every free kick"
+    }
+   }
+  },
+  {
+   "id": "dave-talk",
+   "titre": "Big Dave's Team Talk",
+   "petit": "Half-time. 0-4.",
+   "grand": "Dave stands up",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nil-four at half-time. Nobody speaks. Big Dave stands up."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "\"Lads. Look around this room.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.62
+      },
+      {
+       "id": "a",
+       "x": 0.18,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.84,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"Somebody in here still believes. Somebody in here is a winner.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Silence. One hand goes up."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "WRONG",
+      "*DRESSING ROOM*."
+     ],
+     "texte": "\"Dave. This is the other team's dressing room.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.95
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They still clapped."
+    }
+   ],
+   "question": "Worst team talk you ever heard? 👇",
+   "description": "Inspiring. Almost. Send this to your captain.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Best speech ever",
+     "grand": "Wrong room"
+    },
+    "instagram": {
+     "petit": "Your captain",
+     "grand": "At half-time"
+    }
+   }
+  },
+  {
+   "id": "dave-corner",
+   "titre": "Big Dave Goes Up for the Corner",
+   "petit": "94th minute",
+   "grand": "Keeper goes up",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.1,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.55
+      },
+      {
+       "id": "a",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ninety-fourth minute. The keeper comes up for the corner.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.3,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Big Dave wins the header. It hits the bar.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.9,
+       0.4
+      ],
+      "a": "but",
+      "t": 0.1,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "It flies the length of the pitch, over everybody.",
+     "ballon": {
+      "de": [
+       0.1,
+       0.2
+      ],
+      "a": [
+       0.95,
+       0.1
+      ],
+      "t": 0.05,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Towards his own empty goal."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.05,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "He turns round. He starts to run."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.1,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.9
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's still running. That was Tuesday."
+    }
+   ],
+   "question": "Does he get back in time? 👇",
+   "description": "He is still running. Send this to a keeper who loves going up.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Empty goal",
+     "grand": "Run, Dave, run"
+    },
+    "instagram": {
+     "petit": "Your keeper",
+     "grand": "In the 94th minute"
+    }
+   }
+  },
+  {
+   "id": "dave-etude",
+   "titre": "A Study About Goalkeepers",
+   "petit": "New study",
+   "grand": "Goalkeepers are better",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "New study. Goalkeepers are smarter, funnier and better looking.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "The strikers are not happy."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*100%*",
+      "AGREED."
+     ],
+     "texte": "One hundred percent of people agreed."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"How many people did you ask?\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "\"One.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"Who?\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "\"A goalkeeper.\""
+    }
+   ],
+   "question": "Which position is the smartest? 👇",
+   "description": "According to a study Dave just made up.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Science says",
+     "grand": "Goalkeepers win"
+    },
+    "instagram": {
+     "petit": "Tell your strikers",
+     "grand": "Goalkeepers are better"
+    }
+   },
+   "de": "2026-12-29",
+   "a": "2027-01-20"
+  },
+  {
+   "id": "dave-2027",
+   "titre": "Big Dave's 2027 Resolutions",
+   "petit": "New year",
+   "grand": "New Dave",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "January first. Big Dave has three resolutions."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "One. No more sandwiches.",
+     "objets": [
+      {
+       "type": "sandwich",
+       "x": 0.72,
+       "prof": 0.7,
+       "taille": 1.5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.75
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Two. Train every day."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Three. Never shout at the referee again."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "January second."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "\"REF! That is NEVER a foul!\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He said it with his mouth full.",
+     "objets": [
+      {
+       "type": "sandwich",
+       "x": 0.66,
+       "prof": 0.62,
+       "taille": 1.5
+      }
+     ]
+    }
+   ],
+   "question": "Which one will you break first? 👇",
+   "description": "It lasted until lunch. What is your football resolution?",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "It lasted",
+     "grand": "One day"
+    },
+    "instagram": {
+     "petit": "My resolutions",
+     "grand": "Lasted one day"
+    }
+   },
+   "de": "2026-12-31",
+   "a": "2027-01-05"
+  },
+  {
+   "id": "dave-mercato",
+   "titre": "The Transfer Window Is Open",
+   "petit": "Transfer window",
+   "grand": "His phone rings",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The transfer window is open. Big Dave puts his phone on the table.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "It rings. The whole team stops."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.82,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"Yes. Yes. I understand.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "He hangs up. He is crying."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"Big club?\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "\"Mum.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "\"Dinner is ready.\""
+    }
+   ],
+   "question": "Which club should sign Big Dave? 👇",
+   "description": "The transfer window is open. So is the oven.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "He is crying",
+     "grand": "Big club?"
+    },
+    "instagram": {
+     "petit": "Every January",
+     "grand": "Same phone call"
+    }
+   },
+   "de": "2027-01-02",
+   "a": "2027-01-12"
+  },
+  {
+   "id": "dave-toty",
+   "titre": "Big Dave for Team of the Year",
+   "petit": "Team of the Year",
+   "grand": "Vote for Dave",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Team of the Year. Everybody can vote."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Big Dave voted."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Goalkeeper: Big Dave. Defence: Big Dave, four times."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Midfield: Dave. Dave. And Dave."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Up front? Nobody. He never passes the ball anyway.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He got eleven votes."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "All from the same phone.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    }
+   ],
+   "question": "Who is YOUR goalkeeper of the year? 👇",
+   "description": "Eleven votes. One suspicious voter. Who is in your team of the year?",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One team",
+     "grand": "Eleven Big Daves"
+    },
+    "instagram": {
+     "petit": "Team of the Year",
+     "grand": "According to Dave"
+    }
+   },
+   "de": "2027-01-05",
+   "a": "2027-01-15"
+  },
+  {
+   "id": "dave-nan",
+   "titre": "Big Dave Explains Offside to His Nan",
+   "petit": "Nan asks Dave",
+   "grand": "What is offside?",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "nan",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#a05ac0",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Big Dave's nan asks him to explain offside.",
+     "objets": [
+      {
+       "type": "ketchup",
+       "x": 0.85,
+       "prof": 0.62
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "nan",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#a05ac0",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "\"Right. The salt is the striker. The pepper is the defender.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#a05ac0",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "Nan nods."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "nan",
+       "x": 0.52,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#a05ac0",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Twenty minutes later. \"So the ketchup is offside?\"",
+     "objets": [
+      {
+       "type": "ketchup",
+       "x": 0.8,
+       "prof": 0.65,
+       "taille": 1.8
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "\"No, Nan. The ketchup is the referee.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "nan",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#a05ac0",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nan is a lineswoman now. Every Sunday."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "She has given him offside twice. He is a goalkeeper."
+    }
+   ],
+   "question": "Can YOU explain offside in one sentence? 👇",
+   "description": "Salt, pepper, ketchup. Send this to someone who still does not get it.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Salt and pepper",
+     "grand": "Offside explained"
+    },
+    "instagram": {
+     "petit": "Your nan",
+     "grand": "Knows the rules now"
+    }
+   }
+  },
+  {
+   "id": "dave-gloves",
+   "titre": "Big Dave's Lucky Gloves",
+   "petit": "Eleven clean sheets",
+   "grand": "Lucky gloves",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven matches. No goals conceded. Big Dave says it is the gloves.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He has not washed them since August."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "kid",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.55
+      },
+      {
+       "id": "dave",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The striker runs at him. Then stops."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Then turns around."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.25,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.12,
+       "prof": 0.9,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.86,
+       "prof": 0.9,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Corner. Nobody wants to stand near the goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Not even his own defenders.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    }
+   ],
+   "question": "What is YOUR lucky item? Be honest 👇",
+   "description": "Never washed. Never beaten. Send this to a superstitious teammate.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Not washed",
+     "grand": "Since August"
+    },
+    "instagram": {
+     "petit": "That teammate",
+     "grand": "Lucky gloves"
+    }
+   }
+  },
+  {
+   "id": "dave-wind",
+   "titre": "The Longest Goal Kick Ever",
+   "petit": "Goal kick",
+   "grand": "Very windy",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Big Dave takes a goal kick. It is a bit windy.",
+     "ballon": {
+      "de": [
+       0.55,
+       0.7
+      ],
+      "a": [
+       0.6,
+       0.02
+      ],
+      "t": 0.2,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The ball goes up."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "Everybody waits."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kid",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The referee checks his watch. Four minutes."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      },
+      {
+       "id": "a",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Half-time. They change ends. They start again."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then it comes down.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.0
+      ],
+      "a": [
+       0.5,
+       0.5
+      ],
+      "t": 0.2,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "OWN GOAL?",
+      "*NOBODY KNOWS*."
+     ],
+     "texte": "Behind him. Own goal? Nobody is sure."
+    }
+   ],
+   "question": "Worst weather you ever played in? 👇",
+   "description": "It went up. It is still going. Send this to someone who plays in the wind.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "The ball went up",
+     "grand": "Still waiting"
+    },
+    "instagram": {
+     "petit": "Sunday league",
+     "grand": "In January"
+    }
+   }
+  },
+  {
+   "id": "dave-scout",
+   "titre": "A Scout Came to Watch Big Dave",
+   "petit": "A scout is here",
+   "grand": "Taking notes",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "sc",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#111111",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "A man with a notebook is watching Big Dave.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.84,
+       "prof": 0.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Dave has waited twenty years for this."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "He saves one. The man writes something.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.72
+      }
+     ],
+     "effet": "impact",
+     "texte": "He saves ten.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.7,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "sc",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#111111",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.42
+      },
+      {
+       "id": "dave",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Final whistle. The man walks up to him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#26345f",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "\"Is that your car? The green one?\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He works for the car park.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.66,
+       "prof": 0.62,
+       "taille": 1.6
+      }
+     ]
+    }
+   ],
+   "question": "Would you sign him? 👇",
+   "description": "Ten saves. One notebook. Send this to a player waiting to be discovered.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Twenty years",
+     "grand": "He waited for this"
+    },
+    "instagram": {
+     "petit": "When the scout",
+     "grand": "Finally comes"
+    }
+   }
+  },
+  {
+   "id": "dave-toss",
+   "titre": "Big Dave's Best Catch",
+   "petit": "Big Dave is captain",
+   "grand": "Heads or tails?",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The captain is ill. Today, it is Big Dave."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The referee takes out the coin. \"Heads or tails?\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Dave has never been asked before."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ref",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "dave",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The coin goes up.",
+     "objets": [
+      {
+       "type": "piece",
+       "x": 0.5,
+       "prof": 0.6,
+       "taille": 1.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.4
+      },
+      {
+       "id": "ref",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2d024",
+       "short": "#111111",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Big Dave dives. Full stretch. One hand. He has got it."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "maillot": "#f2d024",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "\"That is not how it works.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Still his best save of the season."
+    }
+   ],
+   "question": "Heads or tails? 👇",
+   "description": "Heads, tails, or Dave. Send this to a keeper with safe hands.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Coin in the air",
+     "grand": "He dives"
+    },
+    "instagram": {
+     "petit": "Never let your keeper",
+     "grand": "Be captain"
+    }
+   }
+  },
+  {
+   "id": "dave-mascot",
+   "titre": "One of Them Is Shaking",
+   "petit": "Hand in hand",
+   "grand": "Someone is scared",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.47,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "mas",
+       "x": 0.585,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "impact",
+     "texte": "Cup final. The keeper walks out with the mascot. One of them is shaking."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "It is not the kid."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "\"Breathe, Dave.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.45,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ninetieth minute. Penalty against them.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "mas",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.4
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He looks at the stand. The kid takes a big breath."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So does Dave.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "dave",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "a",
+       "x": 0.55,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Saved.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "\"Told you.\""
+    }
+   ],
+   "question": "Who told YOU to breathe? 👇",
+   "description": "The bravest person on the pitch is seven years old. Send this to someone who needs it today.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Penalty",
+     "grand": "He looks at the kid"
+    },
+    "instagram": {
+     "petit": "Breathe",
+     "grand": "The kid told him"
+    }
+   }
+  }
+ ]
+}

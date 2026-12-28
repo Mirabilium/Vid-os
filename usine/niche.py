@@ -15,7 +15,8 @@ from .core import DATA, log, read_json, secret, write_json
 FILE = DATA / "niche.json"
 CONSTRUCTIONS = DATA / "constructions.json"
 API = "https://www.googleapis.com/youtube/v3/"
-REQUETES = ("football tactics explained", "football story shorts", "soccer what would you do", "football legends explained")
+REQUETES = ("football tactics explained", "soccer legends story shorts", "ronaldo nazario story", "soccer what would you do", "football legends explained")
+AUTRES_SPORTS = re.compile(r"\b(nfl|nba|mlb|nhl|wr|quarterback|touchdown|super ?bowl|linebacker|wide receiver|college football|cricket|rugby|mermaid|mukbang|roblox|minecraft)\b", re.I)
 CHAINES, MIN_VIDEOS, SEUIL, JOURS = 30, 8, 2.5, 3
 
 
@@ -42,7 +43,9 @@ def classer(videos: list[dict], now: dt.datetime) -> list[dict]:
         if len(xs) < MIN_VIDEOS:
             continue
         med = max(st.median(x["vues"] for x in xs), 1)
-        out += [{**x, "format": "short" if court else "long", "multiple": round(x["vues"] / med, 1)} for x in xs if x["vues"] >= SEUIL * med and x["vues"] >= 5000]
+        if sum(bool(AUTRES_SPORTS.search(x["titre"])) for x in xs) * 4 >= len(xs):      # chaîne de foot américain ou hors sujet : ses succès ne nous apprennent rien
+            continue
+        out += [{**x, "format": "short" if court else "long", "multiple": round(x["vues"] / med, 1)} for x in xs if x["vues"] >= SEUIL * med and x["vues"] >= 5000 and not AUTRES_SPORTS.search(x["titre"])]
     out.sort(key=lambda x: -x["multiple"])
     vu, tri = {}, []
     for x in out:                                         # 3 par chaîne au plus : une seule chaîne ne fait pas la tendance

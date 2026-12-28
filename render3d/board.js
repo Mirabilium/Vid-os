@@ -327,7 +327,7 @@ drawAccroche = function (t) {
   if (mots.length > 1) { let best = 1e9; for (let i = 1; i < mots.length; i++) { const c = [mots.slice(0, i).join(" "), mots.slice(i).join(" ")], m = Math.max(c[0].length, c[1].length); if (m < best) { best = m; L = c; } } }
   ctx.textAlign = "center"; ctx.fillStyle = CREAM; const s = Math.min(...L.map((l) => ajuste(l, anton, L.length > 1 ? 112 : 170, w - 80))); ctx.font = anton(s); L.forEach((l, i) => ctx.fillText(l, 0, 232 + (i - (L.length - 1) / 2) * s * 1.02)); ctx.restore();
 };
-const _sigle = drawSigle; drawSigle = function () { if (cfg.look !== "tableau") _sigle(); };
+const _sigle = drawSigle; drawSigle = function (t) { if (cfg.look !== "tableau") _sigle(t); };
 const _texte = drawTexte;
 drawTexte = function (p, u, d) {
   if (cfg.look !== "tableau") return _texte(p, u, d);

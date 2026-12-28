@@ -284,7 +284,7 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
                     raise NotConnected("BUFFER_API_KEY manquante")
                 if not buffer_api.canal():
                     raise NotConnected("Instagram non connecté dans Buffer")
-                return {"ok": True, **buffer_api.poster(path, _caption(meta), meta.get("programmer"))}
+                return {"ok": True, **buffer_api.poster(path, _caption(meta), meta.get("programmer"), meta.get("musique"))}
             via_meta = (platform == "instagram" and P.get("instagram_via", "meta") == "meta"
                         and bool(secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")))   # sinon : Zernio
             if via_meta:

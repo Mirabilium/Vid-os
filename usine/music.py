@@ -166,9 +166,80 @@ def generate(duration: float, path: Path, mood: str = "sombre", seed: int = 0) -
     return path
 
 
+# Musiques rythmées des Shorts (28/12/2026) : tout est synthétisé ici, donc aucun droit et aucun risque de blocage.
+#   malice : pizzicato et claquements de doigts (histoires vraies, humour) ; elan : basse et caisse claire qui poussent (motivation, exploits) ; doux : guitare pincée lente (émotion)
+STYLES = {"malice": (104, [[45, 48, 52, 48], [43, 47, 50, 47], [41, 45, 48, 45], [40, 44, 47, 50]]),
+          "elan": (92, [[38, 41, 45, 41], [34, 38, 41, 38], [41, 45, 48, 45], [36, 40, 43, 40]]),
+          "doux": (76, [[48, 52, 55, 59], [45, 48, 52, 55], [41, 45, 48, 52], [43, 47, 50, 53]])}
+
+
+def rythmee(duration: float, path: Path, style: str, seed: int = 0) -> Path:
+    bpm, acc = STYLES[style]
+    bpm += (seed % 3) * 2
+    dec, rng = [0, 2, -3, 5, -2, 3, 0][seed % 7], np.random.default_rng(seed)
+    n, b = int((duration + 0.5) * SR), 60 / bpm
+    L, R = np.zeros(n, np.float32), np.zeros(n, np.float32)
+
+    def pose(x, t, g, pan=0.5):
+        i = int(t * SR)
+        if 0 <= i < n:
+            y = x[: n - i]
+            L[i:i + len(y)] += y * g * (1 - pan) * 2
+            R[i:i + len(y)] += y * g * pan * 2
+
+    def corde(f, d, brillant):                              # corde pincée (Karplus-Strong)
+        p = max(2, int(SR / f))
+        buf, out = rng.uniform(-1, 1, p), np.zeros(int(d * SR), np.float32)
+        for i in range(0, len(out), p):
+            m = min(p, len(out) - i)
+            out[i:i + m] = buf[:m]
+            buf = brillant * (0.5 * buf + 0.5 * np.roll(buf, 1))
+        return out * np.minimum(1, np.arange(len(out))[::-1] / (0.02 * SR))
+
+    q = lambda d: np.arange(int(d * SR)) / SR               # noqa: E731
+    kick = np.sin(2 * np.pi * (46 * q(.35) + 60 * (1 - np.exp(-q(.35) * 30)) / 30)) * np.exp(-q(.35) * 11)
+    bruit = rng.standard_normal(int(.18 * SR))
+    clap = sosfilt(butter(2, [1100, 4200], btype="band", fs=SR, output="sos"), bruit) * np.exp(-q(.18) * 34)
+    hat = sosfilt(butter(2, 7000, btype="high", fs=SR, output="sos"), bruit[: int(.05 * SR)]) * np.exp(-q(.05) * 90)
+    cache = {}
+    pas, k = b / 2, 0
+    while k * pas < duration:
+        t, mes = k * pas, (k // 8) % len(acc)
+        c, h = acc[mes], k % 8
+        note = c[(h // 2 + (k // 32)) % len(c)] + dec
+        joue = {"malice": h in (0, 3, 4, 6, 7), "elan": True, "doux": True}[style]
+        if joue:
+            m = note + (24 if style != "elan" else 24) + (12 if h in (3, 7) and style == "malice" else 0)
+            if m not in cache:
+                cache[m] = corde(_hz(m), {"malice": .22, "elan": .4, "doux": 1.3}[style], {"malice": .975, "elan": .985, "doux": .996}[style])
+            pose(cache[m], t, 0.30 if h % 4 else 0.42, 0.35 + 0.3 * ((k * 7) % 5) / 4)
+        if h in (0, 4) or (style == "elan" and h == 3):      # basse
+            f, d = _hz(c[0] + dec - (0 if style != "doux" else 12)), {"malice": .28, "elan": .5, "doux": 1.2}[style]
+            pose((np.sin(2 * np.pi * f * q(d)) + .3 * np.sin(4 * np.pi * f * q(d))) * np.exp(-q(d) * (7 if style == "malice" else 3)), t, .5)
+        if style != "doux" and t > b * 4 * (style == "elan") - 0.01:
+            if h in (0, 4) or (style == "elan" and h == 5):
+                pose(kick, t, .75)
+            if h in (2, 6):
+                pose(clap, t, .30 if style == "malice" else .5, .55)
+            pose(hat, t, .10 if h % 2 else .05, .62)
+        k += 1
+    env = np.minimum(1, (duration + .4 - np.arange(n) / SR) / .5).clip(0, 1)
+    st = np.tanh(np.stack([L * env, R * env], 1) * .8)
+    raw = path.with_suffix(".dry.wav")
+    with wave.open(str(raw), "wb") as wf:
+        wf.setnchannels(2), wf.setsampwidth(2), wf.setframerate(SR)
+        wf.writeframes((st * 30000).astype(np.int16).tobytes())
+    af = "aecho=0.85:0.6:60|130:0.16|0.09,equalizer=f=2600:t=q:w=1.2:g=-5,highpass=f=38,loudnorm=I=-20:TP=-3"
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", af, "-ar", str(SR), str(path)], capture_output=True)
+    if r.returncode:
+        raw.replace(path)
+    raw.unlink(missing_ok=True)
+    return path
+
+
 def for_theme(keyword: str, duration: float, out_dir: Path, seed: int = 0, mood: str | None = None) -> Path:
     mood = mood or THEME_MOOD.get((keyword or "").upper(), "sombre")
     p = out_dir / f"musique-{mood}-{int(duration)}-{seed}.wav"
     if not p.exists():
-        generate(duration, p, mood, seed)
+        (rythmee if mood in STYLES else generate)(duration, p, mood, seed)
     return p

@@ -1,0 +1,6718 @@
+{
+ "nom": "True Story",
+ "sigle": "True Story",
+ "format": "LEGENDE",
+ "type_accroche": "serie_histoire_vraie",
+ "episodes": [
+  {
+   "id": "vrai-r9",
+   "titre": "Why Ronaldo Had THAT Haircut",
+   "petit": "World Cup 2002",
+   "grand": "That haircut",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Football's most famous bad haircut was a trick."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "World Cup 2002. Ronaldo is hurt. He says he is only at sixty percent."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "j1",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "j2",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3a3f4a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "And every journalist asks about one thing. The injury."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So before the semi-final, he shaves his head. Except the front.",
+     "objets": [
+      {
+       "type": "tondeuse",
+       "x": 0.72,
+       "prof": 0.6,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#f6d021",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "His teammates tell him it is horrible."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "j1",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "j2",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3a3f4a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "But nobody asks about the injury anymore."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r9",
+       "x": 0.45,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He scores in the semi-final. Twice in the final. World champion.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "r9",
+       "maillot": "#f6d021",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Years later, he apologised to all the mothers.",
+     "eclat": true
+    }
+   ],
+   "question": "Did you ever get this haircut? 👇",
+   "description": "Ronaldo Nazário, 2002. The most copied bad haircut in football had a job to do.",
+   "hashtags": [
+    "#ronaldo",
+    "#r9",
+    "#brazil",
+    "#worldcup"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Ronaldo, 2002",
+     "grand": "He did it on purpose"
+    },
+    "instagram": {
+     "petit": "Every 2002 kid",
+     "grand": "Had this haircut"
+    }
+   },
+   "faits": [
+    "Before the 2002 semi-final, Ronaldo shaved all his hair except a triangle at the front",
+    "He said he was at 60 percent and that journalists stopped talking about his injury",
+    "He scored the only goal against Turkey and both goals in the final",
+    "He later apologised to all the mothers"
+   ],
+   "sources": [
+    "https://www.90min.com/posts/ronaldo-apologises-all-mothers-2002-world-cup-haircut",
+    "https://foxsports.com/stories/soccer/ronaldo-reveals-the-real-reason-for-his-wedge-haircut-at-the-2002-world-cup"
+   ]
+  },
+  {
+   "id": "vrai-pickles",
+   "titre": "A Dog Found the Stolen World Cup",
+   "petit": "World Cup 1966",
+   "grand": "Trophy stolen",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "v",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "bonnet",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.18
+      }
+     ],
+     "effet": "impact",
+     "texte": "1966. Four months before the World Cup, somebody steals it.",
+     "objets": [
+      {
+       "type": "trophee",
+       "x": 0.62,
+       "prof": 0.65,
+       "taille": 1.9
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "p1",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "p2",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "London. The police look everywhere. Nothing."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "One week later, a man walks his dog.",
+     "objets": [
+      {
+       "type": "chien",
+       "x": 0.6,
+       "prof": 0.65,
+       "taille": 1.4
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The dog stops. He smells something. A parcel.",
+     "objets": [
+      {
+       "type": "chien",
+       "x": 0.5,
+       "prof": 0.65,
+       "taille": 1.4
+      },
+      {
+       "type": "papier",
+       "x": 0.8,
+       "prof": 0.65,
+       "taille": 1.1
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Wrapped in newspaper. And inside..."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.24,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The World Cup. Found by a dog called Pickles.",
+     "objets": [
+      {
+       "type": "chien",
+       "x": 0.52,
+       "prof": 0.65,
+       "taille": 1.4
+      },
+      {
+       "type": "trophee",
+       "x": 0.8,
+       "prof": 0.65,
+       "taille": 1.4
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "e",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "That summer, England win it."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "e",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And Pickles is invited to the party. With the players.",
+     "objets": [
+      {
+       "type": "chien",
+       "x": 0.58,
+       "prof": 0.65,
+       "taille": 1.6
+      }
+     ]
+    }
+   ],
+   "question": "Best signing of 1966? 👇",
+   "description": "Pickles, London, 27 March 1966. Good boy.",
+   "hashtags": [
+    "#worldcup",
+    "#1966",
+    "#footballhistory",
+    "#dog"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Police: nothing",
+     "grand": "The dog: found it"
+    },
+    "instagram": {
+     "petit": "Man of the tournament",
+     "grand": "Was a dog"
+    }
+   },
+   "faits": [
+    "The World Cup trophy was stolen in London in March 1966",
+    "A dog called Pickles found it on 27 March 1966, wrapped in newspaper, while out with his owner",
+    "Pickles was invited to the players' celebration banquet after England won"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pickles_(dog)",
+    "https://www.si.com/soccer/dog-saved-1966-world-cup-pickles-stolen-trophy"
+   ]
+  },
+  {
+   "id": "vrai-crete",
+   "titre": "What Beckham Hid From Ferguson",
+   "petit": "What is Beckham",
+   "grand": "Hiding?",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "bonnet",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "David Beckham wore a hat to breakfast. He was hiding something."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "bonnet",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.65
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He trained in the hat. He had dinner in the hat."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "crete",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Under it? A brand new mohawk."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "crete",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "sf",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "August 2000. Wembley. The hat comes off. Alex Ferguson sees it."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "\"Go and shave it off.\"",
+     "eclat": true
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "crete",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "sf",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Beckham laughs. Ferguson does not."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So he finds some clippers. At Wembley. Just before the match.",
+     "objets": [
+      {
+       "type": "tondeuse",
+       "x": 0.72,
+       "prof": 0.6,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "They lost two-nil. It was not the hair."
+    }
+   ],
+   "question": "Would you have shaved it? 👇",
+   "description": "David Beckham, Wembley, August 2000. One hat, one mohawk, one very serious manager.",
+   "hashtags": [
+    "#beckham",
+    "#manutd",
+    "#ferguson",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One hour before kick-off",
+     "grand": "Shave it off"
+    },
+    "instagram": {
+     "petit": "When the boss says no",
+     "grand": "He means it"
+    }
+   },
+   "faits": [
+    "Beckham wore a beanie in training, at dinner and at breakfast to hide a mohawk from Alex Ferguson",
+    "Ferguson made him shave it off at Wembley before the 2000 Charity Shield",
+    "Chelsea won 2-0"
+   ],
+   "sources": [
+    "https://www.skysports.com/football/news/11095/11721274/david-beckham-says-sir-alex-ferguson-made-him-shave-his-head-before-manchester-united-game",
+    "https://www.sportsmole.co.uk/off-the-pitch/man-utd/news/beckham-ferguson-made-me-shave-off-mohawk_207867.html"
+   ]
+  },
+  {
+   "id": "vrai-bus",
+   "titre": "A Bus Ticket Cost Them Ronaldo",
+   "petit": "He passed the trial",
+   "grand": "No bus money",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "A big club lost Ronaldo. Because of a bus ticket."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Rio de Janeiro. He gets a trial at Flamengo. His favourite club.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "They like him. They say: come back."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "But there is no money for the bus."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "r",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "He asks the club for help. The answer is no."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 1.6,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So he plays for a small club, closer to home.",
+     "ballon": {
+      "de": [
+       0.36,
+       0.6
+      ],
+      "a": [
+       0.76,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "At seventeen, he goes to the World Cup. In 2002, he scores twice in the final."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "zoom",
+     "texte": "Somebody at Flamengo saved a few coins."
+    }
+   ],
+   "question": "Worst decision a club ever made? 👇",
+   "description": "Ronaldo Nazário, Flamengo and the price of a bus ride, Rio de Janeiro.",
+   "hashtags": [
+    "#ronaldo",
+    "#r9",
+    "#brazil",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One bus ticket",
+     "grand": "Worst saving ever"
+    },
+    "instagram": {
+     "petit": "The boy they sent home",
+     "grand": "Won two World Cups"
+    }
+   },
+   "faits": [
+    "As a boy Ronaldo Nazário had a trial with Flamengo but could not afford the bus fares and the club did not help",
+    "He joined São Cristóvão instead",
+    "He won the World Cup in 1994 and 2002"
+   ],
+   "sources": [
+    "https://www.planetfootball.com/in-depth/the-making-of-o-fenomeno-in-brazil-it-was-as-if-he-had-come-from-the-moon",
+    "https://www.theringer.com/2022/8/17/23302934/22-goals-ronaldo-2002-south-korea-japan-world-cup"
+   ]
+  },
+  {
+   "id": "vrai-serviette",
+   "titre": "Messi's First Contract Was a Napkin",
+   "petit": "Sold for $965,000",
+   "grand": "A paper napkin",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "This napkin sold for almost a million dollars.",
+     "objets": [
+      {
+       "type": "serviette",
+       "x": 0.68,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Barcelona, December 2000. A boy of thirteen. Very small. Very good.",
+     "ballon": {
+      "de": [
+       0.56,
+       0.6
+      ],
+      "a": [
+       0.6,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "p",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "m",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He did the trial. Now his father waits. And waits."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "He is losing patience. He could take his son home."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ag",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "A Barcelona director meets the agent. At a tennis club. There's no paper."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So he takes a napkin. And he writes: we sign the boy.",
+     "objets": [
+      {
+       "type": "serviette",
+       "x": 0.68,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "m",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He becomes the top scorer in the history of the club."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#7a2a55",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Keep your napkins."
+    }
+   ],
+   "question": "What would you have written on it? 👇",
+   "description": "Barcelona, 14 December 2000. Messi is 13.",
+   "hashtags": [
+    "#messi",
+    "#barcelona",
+    "#footballhistory",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "No paper",
+     "grand": "So he took a napkin"
+    },
+    "instagram": {
+     "petit": "The best thing",
+     "grand": "Ever written on a napkin"
+    }
+   },
+   "faits": [
+    "On 14 December 2000 Barcelona director Carles Rexach committed the club to signing Lionel Messi on a napkin at a tennis club",
+    "Messi was 13",
+    "The napkin was sold at auction in May 2024 for £762,400, about $965,000"
+   ],
+   "sources": [
+    "https://www.npr.org/2024/05/18/1252319131/lionel-messi-first-contract-barcelona-auction-soccer-napkin",
+    "https://global.espn.com/football/story/_/id/40164590/lionel-messi-famous-barcelona-napkin-sold-auction"
+   ]
+  },
+  {
+   "id": "vrai-note",
+   "titre": "The Note in the Goalkeeper's Sock",
+   "petit": "Penalty shootout",
+   "grand": "The note in his sock",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#f2a93b",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "This goalkeeper hid a note in his sock. It sold for one million euros.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.72,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#f2a93b",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "World Cup 2006. Germany, Argentina. Penalties.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [],
+     "effet": "zoom",
+     "texte": "The note says where each Argentinian likes to shoot.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.5,
+       "prof": 1.0,
+       "taille": 4
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#f2a93b",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "a",
+       "x": 0.55,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Jens Lehmann reads it before every kick. He saves one.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ca",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Last chance. Cambiasso. He has to score."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#f2a93b",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Lehmann checks the note. Cambiasso isn't on it."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#f2a93b",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "ca",
+       "x": 0.5,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He guesses. He saves it. Germany go through.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f2a93b",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The best part of the note was the bluff.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.72,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    }
+   ],
+   "question": "Bluff or genius? 👇",
+   "description": "Jens Lehmann, World Cup 2006. The most famous cheat sheet in football.",
+   "hashtags": [
+    "#worldcup",
+    "#germany",
+    "#argentina",
+    "#goalkeeper"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "His name",
+     "grand": "Isn't on the list"
+    },
+    "instagram": {
+     "petit": "The most expensive",
+     "grand": "Piece of paper"
+    }
+   },
+   "faits": [
+    "Lehmann kept a note on Argentina penalty takers in his sock in the 2006 quarter-final",
+    "He saved from Ayala and Cambiasso; Cambiasso was not on the list",
+    "The note raised one million euros for charity"
+   ],
+   "sources": [
+    "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+    "https://www.footballshirtculture.com/collecting/lehmann-world-cup-penalty-note-fetches-one-million-euros.html"
+   ]
+  },
+  {
+   "id": "vrai-23",
+   "titre": "23-0. One Kid Scored All 23.",
+   "petit": "Final score: 23-0",
+   "grand": "Same scorer",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Twenty-three nil. And the same kid scored every goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Brazil. He is thirteen."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g",
+       "x": 0.62,
+       "prof": 0.2,
+       "action": "tombe",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "One. Two. Three.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "brun",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "Imagine being the goalkeeper."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Nineteen. Twenty. Twenty-one."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*23*",
+      "- 0."
+     ],
+     "texte": "Twenty-three."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#f6d021",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "The local press writes about the boy. Always smiling."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven years later, he is voted best player in the world."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#7a2a55",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Ronaldinho."
+    }
+   ],
+   "question": "Who is he? You know. 👇",
+   "description": "Ronaldinho, Porto Alegre, age 13. Still smiling.",
+   "hashtags": [
+    "#ronaldinho",
+    "#brazil",
+    "#footballstories",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "He is 13",
+     "grand": "Goal number 20"
+    },
+    "instagram": {
+     "petit": "The friend",
+     "grand": "Who never passes"
+    }
+   },
+   "faits": [
+    "At 13 Ronaldinho scored all 23 goals in a 23-0 win for a local team",
+    "He was named FIFA World Player of the Year in 2004 and 2005"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ronaldinho",
+    "https://www.encyclopedia.com/people/sports-and-games/sports-biographies/ronaldinho"
+   ]
+  },
+  {
+   "id": "vrai-lacets",
+   "titre": "Pelé Was Paid to Tie His Shoes",
+   "petit": "$120,000",
+   "grand": "To tie his shoes",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "pe",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Pelé was reportedly paid a hundred and twenty thousand dollars. To tie his shoes.",
+     "objets": [
+      {
+       "type": "chaussure",
+       "x": 0.7,
+       "prof": 0.7,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "pe",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "p1",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "1970. World Cup quarter-final. Brazil, Peru. The world is watching."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "pe",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "re",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The referee is ready. Pelé says: wait."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [],
+     "effet": "zoom",
+     "texte": "He bends down. He ties his laces. Slowly.",
+     "objets": [
+      {
+       "type": "chaussure",
+       "x": 0.5,
+       "prof": 0.95,
+       "taille": 5
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "pe",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The cameras zoom in. Right on the boots."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "zoom",
+     "texte": "Two rival brands had promised: nobody signs Pelé. Too expensive."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#5b2230",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "One of them broke the promise."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "pe",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Brazil won four-two. The boots won before kick-off."
+    }
+   ],
+   "question": "What would you do for $120,000? 👇",
+   "description": "Pelé, World Cup 1970. The smartest pair of laces in football.",
+   "hashtags": [
+    "#pele",
+    "#brazil",
+    "#worldcup",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "The referee is waiting",
+     "grand": "He ties his shoes"
+    },
+    "instagram": {
+     "petit": "The easiest $120,000",
+     "grand": "In football history"
+    }
+   },
+   "faits": [
+    "Before the 1970 quarter-final against Peru, Pelé asked for time to tie his Puma boots and was reportedly paid 120,000 dollars",
+    "Adidas and Puma had agreed not to sign him",
+    "Brazil won 4-2"
+   ],
+   "sources": [
+    "https://nowiknow.com/?p=6806",
+    "https://balls.ie/football/pele-adidas-puma-537997"
+   ]
+  },
+  {
+   "id": "vrai-tunnel",
+   "titre": "What Roy Keane Said in the Tunnel",
+   "petit": "Highbury, 2005",
+   "grand": "Before kick-off",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "rk",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "pv",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8e1a2e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "England's most famous argument happened before kick-off."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "gn",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "pv",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8e1a2e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "February 2005. Arsenal against Manchester United. The tunnel."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "maillot": "#8e1a2e",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "Vieira has a problem with Gary Neville. He tells him."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "gn",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "rk",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.5
+      },
+      {
+       "id": "pv",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8e1a2e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then Roy Keane arrives. Neville's captain."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "rk",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ref",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#111111",
+       "short": "#111111",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "pv",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8e1a2e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The referee has to stand between them."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "noir",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "\"I'll see you out there.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "pv",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#8e1a2e",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Vieira scores first."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "rk",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "gn",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Final score. Arsenal, two. United, four."
+    }
+   ],
+   "question": "Keane or Vieira? 👇",
+   "description": "Arsenal vs Manchester United, 1 February 2005.",
+   "hashtags": [
+    "#roykeane",
+    "#vieira",
+    "#premierleague",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Two captains",
+     "grand": "One tunnel"
+    },
+    "instagram": {
+     "petit": "Your captain",
+     "grand": "When someone pushes you"
+    }
+   },
+   "faits": [
+    "Before Arsenal v Manchester United on 1 February 2005 Patrick Vieira confronted Gary Neville in the Highbury tunnel",
+    "Roy Keane stepped in and pointed at the pitch: \"I'll see you out there\"",
+    "Referee Graham Poll stood between them",
+    "Vieira scored first, Manchester United won 4-2"
+   ],
+   "sources": [
+    "https://www.manutd.com/en/news/detail/looking-back-at-the-keane-v-vieira-rivalry-on-anniversary-of-highbury-tunnel-game",
+    "https://www.skysports.com/football/news/11670/11823404/manchester-united-vs-arsenal-how-the-battle-of-minds-boiled-over"
+   ]
+  },
+  {
+   "id": "vrai-six",
+   "titre": "Six Minutes. Then His Knee Gave Way.",
+   "petit": "Ronaldo is back",
+   "grand": "Six minutes later",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2456b8",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.62
+      }
+     ],
+     "effet": "impact",
+     "texte": "He waited five months to come back. It lasted six minutes.",
+     "ballon": {
+      "de": [
+       0.55,
+       0.6
+      ],
+      "a": [
+       0.68,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2456b8",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Rome, April 2000. Ronaldo. Best player in the world. One bad knee."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2456b8",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      },
+      {
+       "id": "l",
+       "x": 0.82,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He runs at the defence. A stepover. Nobody touches him.",
+     "ballon": {
+      "de": [
+       0.44,
+       0.6
+      ],
+      "a": [
+       0.64,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#2456b8",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He falls. The knee is gone."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "chauve",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "Doctors tell him: you will never play again."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He misses a whole season. He starts again from zero."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "r9",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "World Cup 2002. The final. Two goals.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "r9",
+       "maillot": "#f6d021",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Eight goals. World champion. On that knee."
+    }
+   ],
+   "question": "Greatest comeback in football? 👇",
+   "description": "Ronaldo Nazário, Rome, 12 April 2000. Then the World Cup, 2002.",
+   "hashtags": [
+    "#ronaldo",
+    "#r9",
+    "#comeback",
+    "#worldcup"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Doctors told him",
+     "grand": "Never again"
+    },
+    "instagram": {
+     "petit": "For anyone injured",
+     "grand": "Read this one"
+    }
+   },
+   "faits": [
+    "On 12 April 2000, in the Coppa Italia final first leg against Lazio, Ronaldo came back from a knee injury and lasted about six minutes",
+    "Doctors told him he would not play again, he said",
+    "He scored eight goals at the 2002 World Cup, two of them in the final against Germany"
+   ],
+   "sources": [
+    "https://www.fourfourtwo.com/performance/training/ronaldos-kneecap-exploded-it-was-his-thigh",
+    "https://www.fourfourtwo.com/features/ronaldos-2002-world-cup-redemption-according-him-moment-i-felt-complete"
+   ]
+  },
+  {
+   "id": "vrai-kaiser",
+   "titre": "The Striker Who Never Played",
+   "petit": "Signed by giants",
+   "grand": "Never played",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ck",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "This striker signed for some of Brazil's biggest clubs. He never played a match."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Carlos Kaiser had one small problem. He wasn't good enough."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "ck",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So he signs. He trains. And he falls. Injured. Again."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ck",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "co",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Then one day his team is losing two-nil. The coach says: warm up."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": true
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "He is going to have to play."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ck",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.55
+      },
+      {
+       "id": "f1",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f2",
+       "x": 0.86,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He hears some fans shouting. He jumps the fence and starts a fight."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Red card. Before he even stepped on the pitch.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.66,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ck",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Career goals: zero. Career matches: zero. Perfect plan."
+    }
+   ],
+   "question": "Genius or fraud? 👇",
+   "description": "Carlos Kaiser, Brazil. The greatest footballer never to play football.",
+   "hashtags": [
+    "#carloskaiser",
+    "#brazil",
+    "#footballstories",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "You are coming on",
+     "grand": "He can't play"
+    },
+    "instagram": {
+     "petit": "The best career",
+     "grand": "Zero matches"
+    }
+   },
+   "faits": [
+    "Carlos Kaiser signed for clubs such as Flamengo and Bangu and never played a regular game",
+    "He hid his limited ability with fake injuries",
+    "At Bangu, sent to warm up, he fought with fans and got a red card before coming on"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carlos_Kaiser_(footballer)",
+    "https://www.fourfourtwo.com/features/confessions-carlos-kaiser-footballs-biggest-conman"
+   ]
+  },
+  {
+   "id": "vrai-rayures",
+   "titre": "Why Cruyff's Shirt Was Different",
+   "petit": "Count the stripes",
+   "grand": "Cruyff's shirt",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jc",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Count the stripes on Johan Cruyff's sleeve.",
+     "objets": [
+      {
+       "type": "manche2",
+       "x": 0.7,
+       "prof": 0.85,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "jc",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "World Cup 1974. The Netherlands. Everybody in the same shirt."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [],
+     "effet": "zoom",
+     "texte": "His teammates have three stripes. He has two.",
+     "objets": [
+      {
+       "type": "manche3",
+       "x": 0.3,
+       "prof": 0.95,
+       "taille": 3
+      },
+      {
+       "type": "manche2",
+       "x": 0.7,
+       "prof": 0.95,
+       "taille": 3
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#ff7a1a",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Three stripes means Adidas. Cruyff is paid by Puma."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "jc",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "bo",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He refuses to wear them. The World Cup is coming."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "So they make a shirt just for him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [],
+     "effet": "zoom",
+     "texte": "Same orange. One stripe less.",
+     "objets": [
+      {
+       "type": "manche2",
+       "x": 0.5,
+       "prof": 1.0,
+       "taille": 4
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jc",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "impact",
+     "texte": "He wore two stripes all the way to the final."
+    }
+   ],
+   "question": "Had you ever noticed? 👇",
+   "description": "Johan Cruyff, World Cup 1974. Look at the sleeves.",
+   "hashtags": [
+    "#cruyff",
+    "#netherlands",
+    "#worldcup",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Look closely",
+     "grand": "Wrong shirt"
+    },
+    "instagram": {
+     "petit": "Same team",
+     "grand": "Different shirt"
+    }
+   },
+   "faits": [
+    "In 1974 Cruyff, sponsored by Puma, refused the three Adidas stripes and played with two",
+    "His teammates wore three stripes",
+    "The Netherlands lost the final"
+   ],
+   "sources": [
+    "https://historicalkits.co.uk/international/tournaments/fifa-world-cup/1974/1974-group-3.html",
+    "https://www.flashscore.com/news/forever-johan-14-short-stories-to-remember-the-legendary-johan-cruyff/4M61Xdme"
+   ]
+  },
+  {
+   "id": "vrai-glass",
+   "titre": "The Goalkeeper Who Saved His Club... by Scoring",
+   "petit": "Ten seconds left",
+   "grand": "The keeper goes up",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jg",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Ten seconds left. If they do not score, the club goes down.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1f6f43",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "May 1999. Carlisle, one. Plymouth, one. Corner."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jg",
+       "x": 0.15,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      }
+     ],
+     "effet": "impact",
+     "texte": "And the goalkeeper starts running. The wrong way."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Jimmy Glass is only on loan. It is his third match for the club."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jg",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1f6f43",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The ball drops. Right in front of him.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.7,
+       0.1
+      ],
+      "a": [
+       0.52,
+       0.75
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jg",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Goal. By the goalkeeper. With the last kick of the season.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jg",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The club is saved."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "He never played for them again."
+    }
+   ],
+   "question": "Best last-minute goal ever? 👇",
+   "description": "Jimmy Glass, Carlisle United, 8 May 1999. On loan, three matches, one goal.",
+   "hashtags": [
+    "#carlisle",
+    "#goalkeeper",
+    "#footballstories",
+    "#lastminute"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Last kick of the season",
+     "grand": "Who is that?"
+    },
+    "instagram": {
+     "petit": "On loan. Three games.",
+     "grand": "Hero forever"
+    }
+   },
+   "faits": [
+    "On 8 May 1999 goalkeeper Jimmy Glass, on loan, scored in stoppage time for Carlisle against Plymouth (2-1)",
+    "Carlisle needed to win to stay in the Football League",
+    "It was his third and last match for the club"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jimmy_Glass",
+    "https://www.fourfourtwo.com/news/jimmy-glass-20-years-goal-which-sealed-greatest-escapes"
+   ]
+  },
+  {
+   "id": "vrai-audition",
+   "titre": "Zlatan Said No to Arsenal",
+   "petit": "Zlatan, still a teenager",
+   "grand": "Number nine",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "z",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Arsenal had his shirt ready. Name on it. Number nine."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "z",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "co",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The year 2000. A teenager from Malmö flies to London."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#8ec5ee",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Zlatan. He is not famous yet."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "z",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#ffffff",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Wenger likes him. But first, he wants a trial."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#8ec5ee",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "\"Zlatan doesn't do auditions.\""
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "z",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      }
+     ],
+     "effet": "impact",
+     "texte": "And he leaves. Without the club. Without the contract."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "z",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "One year later, he signs for Ajax. Then Juventus. Inter. Barcelona. Milan."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "zoom",
+     "texte": "The best audition he never did."
+    }
+   ],
+   "question": "Would you have done the trial? 👇",
+   "description": "Zlatan Ibrahimović and Arsenal, 2000. The transfer that never happened.",
+   "hashtags": [
+    "#zlatan",
+    "#arsenal",
+    "#ajax",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Arsenal want him",
+     "grand": "One condition"
+    },
+    "instagram": {
+     "petit": "Know your worth",
+     "grand": "Like a young Zlatan"
+    }
+   },
+   "faits": [
+    "In 2000 Arsenal gave the young Zlatan Ibrahimović a number 9 shirt with his name",
+    "Arsène Wenger wanted him to do a trial first",
+    "Ibrahimović: \"Zlatan doesn't do auditions\"",
+    "He joined Ajax in 2001"
+   ],
+   "sources": [
+    "https://www.skysports.com/football/news/7568008/ibra-claims-arsenal-snub",
+    "https://english.ahram.org.eg/News/36004.aspx"
+   ]
+  },
+  {
+   "id": "vrai-cousin",
+   "titre": "The Fake Cousin in the Premier League",
+   "petit": "One phone call",
+   "grand": "Premier League debut",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "ad",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "One phone call put this man in the Premier League.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "1996. Southampton. The voice says it is George Weah."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ad",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Weah is a superstar. And he says: sign my cousin."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "lt",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Saturday. Against Leeds. The star player gets injured."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ad",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "On comes the cousin."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "It does not go well."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ad",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "co",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Fifty-three minutes later, they take him off again."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "NOT HIS",
+      "*COUSIN*."
+     ],
+     "texte": "He was not Weah's cousin."
+    }
+   ],
+   "question": "How long would YOU last? 👇",
+   "description": "Southampton, November 1996. The strangest debut the Premier League has seen.",
+   "hashtags": [
+    "#premierleague",
+    "#southampton",
+    "#footballstories",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Nobody checked",
+     "grand": "The fake cousin"
+    },
+    "instagram": {
+     "petit": "The best CV",
+     "grand": "Was a phone call"
+    }
+   },
+   "faits": [
+    "In November 1996 Southampton got a call claiming to be from George Weah recommending his cousin Ali Dia",
+    "Dia replaced the injured Matt Le Tissier after 32 minutes against Leeds and was taken off after 53 minutes on the pitch",
+    "The claims were false"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ali_Dia",
+    "https://fourfourtwo.com/features/what-really-happened-ali-dia-trail-premier-leagues-worst-player"
+   ]
+  },
+  {
+   "id": "vrai-jaunes",
+   "titre": "Three Yellow Cards. One Player.",
+   "petit": "World Cup 2006",
+   "grand": "Three yellow cards",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "js",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8453c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Two yellow cards, you go home. Unless you are Josip Simunic.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "js",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8453c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "World Cup 2006. Croatia, Australia. Minute sixty-one. Yellow.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.54,
+       "prof": 0.55,
+       "taille": 1
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "js",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8453c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Minute ninety. Another foul. Another yellow.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.54,
+       "prof": 0.55,
+       "taille": 1
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#e8453c",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Everybody waits for the red. It never comes."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The referee wrote down the wrong name.",
+     "objets": [
+      {
+       "type": "papier",
+       "x": 0.68,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "js",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8453c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So Simunic just keeps playing."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "js",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8453c",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Final whistle. He pushes the referee. Third yellow.",
+     "objets": [
+      {
+       "type": "jaune",
+       "x": 0.56,
+       "prof": 0.55,
+       "taille": 1
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "re",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And finally... the red.",
+     "objets": [
+      {
+       "type": "rouge",
+       "x": 0.66,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    }
+   ],
+   "question": "What would you do if the ref forgot? 👇",
+   "description": "Croatia vs Australia, World Cup 2006. The referee lost count.",
+   "hashtags": [
+    "#worldcup",
+    "#referee",
+    "#croatia",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Second yellow",
+     "grand": "He keeps playing"
+    },
+    "instagram": {
+     "petit": "The referee",
+     "grand": "Forgot to count"
+    }
+   },
+   "faits": [
+    "Graham Poll booked Josip Simunic in the 61st, 90th and 93rd minutes of Croatia-Australia in 2006 before sending him off",
+    "Poll said he wrote down the right number but the wrong name"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_2006_FIFA_World_Cup_controversies",
+    "https://soccerladuma.co.za/local/archive/top-50-world-cup-moments-three-yellow-cards-for-simunic-20140516"
+   ]
+  },
+  {
+   "id": "vrai-chilavert",
+   "titre": "The Goalkeeper Who Scored a Hat-Trick",
+   "petit": "The goalkeeper",
+   "grand": "Scored a hat-trick",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Three goals in one match. And he is the goalkeeper."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.75
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Argentina, 1999. Velez get a penalty. Chilavert leaves his goal."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He walks past everybody. He scores.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Second penalty. Here he comes again. Goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.15,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "The other goalkeeper has seen enough."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Third penalty. Guess who."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "ch",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#6b3fa0",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Hat-trick."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#6b3fa0",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "No goalkeeper had ever done that before."
+    }
+   ],
+   "question": "Would you let your keeper take them? 👇",
+   "description": "José Luis Chilavert, Vélez, 28 November 1999.",
+   "hashtags": [
+    "#chilavert",
+    "#goalkeeper",
+    "#footballhistory",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Penalty number three",
+     "grand": "Same keeper"
+    },
+    "instagram": {
+     "petit": "Your keeper",
+     "grand": "After one good game"
+    }
+   },
+   "faits": [
+    "On 28 November 1999 José Luis Chilavert scored three penalties for Vélez in a 6-1 win over Ferro Carril Oeste",
+    "He was the first goalkeeper known to score a hat-trick in professional football"
+   ],
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/73511-most-goals-scored-by-a-goalkeeper-in-one-game",
+    "https://www.planetfootball.com/nostalgia/jose-luis-chilavert-hat-trick-penalties-velez-sarsfield-ferril-paraguay"
+   ]
+  },
+  {
+   "id": "vrai-robson",
+   "titre": "The Goal That Broke His Own Coach",
+   "petit": "Watch the coach",
+   "grand": "Not the goal",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "br",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "His own coach could not believe this goal."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "October 1996. Ronaldo is twenty. He gets the ball in his own half.",
+     "ballon": {
+      "de": [
+       0.36,
+       0.6
+      ],
+      "a": [
+       0.36,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d",
+       "x": 0.14,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.42
+      },
+      {
+       "id": "r",
+       "x": 0.26,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "One pulls his shirt. He keeps running.",
+     "ballon": {
+      "de": [
+       0.3,
+       0.6
+      ],
+      "a": [
+       0.66,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "claire",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "r",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      },
+      {
+       "id": "d2",
+       "x": 0.76,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Two more. He goes between them.",
+     "ballon": {
+      "de": [
+       0.44,
+       0.6
+      ],
+      "a": [
+       0.66,
+       0.62
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "r",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#7a2a55",
+       "short": "#26345f",
+       "peau": "mate",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then the box. Then the net.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "On the bench, Bobby Robson holds his head in his hands."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*47* GOALS.",
+      "ONE SEASON."
+     ],
+     "texte": "Forty-seven goals that season. His only season there."
+    }
+   ],
+   "question": "Best solo goal ever? 👇",
+   "description": "Ronaldo Nazário, Compostela v Barcelona, 12 October 1996.",
+   "hashtags": [
+    "#ronaldo",
+    "#r9",
+    "#barcelona",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "They pull his shirt",
+     "grand": "He keeps running"
+    },
+    "instagram": {
+     "petit": "Your face",
+     "grand": "When your friend does that"
+    }
+   },
+   "faits": [
+    "On 12 October 1996 Ronaldo ran from his own half through the Compostela defence and scored for Barcelona, who won 5-1",
+    "Coach Bobby Robson put his hands on his head",
+    "He scored 47 goals that season, his only one at Barcelona"
+   ],
+   "sources": [
+    "https://www.fcbarcelona.com/en/news/2286801/on-this-day-25-years-ago-ronaldos-legendary-goal-against-compostela",
+    "https://www.fourfourtwo.com/us/features/year-zero-making-ronaldo-barcelona-199697"
+   ]
+  },
+  {
+   "id": "vrai-grece",
+   "titre": "150-1. They Won the Euro.",
+   "petit": "Odds: 150 to 1",
+   "grand": "Euro champions",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "They had never won a single match at a big tournament. Not one."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g2",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g3",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Euro 2004. Greece. The bookmakers say: a hundred and fifty to one."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "First match. Against the hosts, Portugal. Greece win.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Just luck. Right?"
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Quarter-final. France, the holders. One-nil. Out."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "p",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1f6f43",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g1",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The final. Portugal again. In Lisbon."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "g1",
+       "x": 0.5,
+       "prof": 0.4,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Fifty-seventh minute. One corner. One header.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.95,
+       0.4
+      ],
+      "a": [
+       0.5,
+       0.6
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "The hosts lost to Greece. Twice."
+    }
+   ],
+   "question": "Bigger shock: Greece or Leicester? 👇",
+   "description": "Greece, Euro 2004. The hosts lost to them twice.",
+   "hashtags": [
+    "#greece",
+    "#euro2004",
+    "#footballhistory",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "They beat the hosts",
+     "grand": "Twice"
+    },
+    "instagram": {
+     "petit": "Nobody believed",
+     "grand": "Except one dressing room"
+    }
+   },
+   "faits": [
+    "Greece had never won a match at a final tournament before Euro 2004",
+    "Bookmakers offered odds of up to 150-1",
+    "They beat hosts Portugal in the opening match and in the final",
+    "They beat France 1-0 in the quarter-final",
+    "Angelos Charisteas scored the only goal of the final in the 57th minute"
+   ],
+   "sources": [
+    "https://www.uefa.com/uefaeuro/history/news/025f-0fc9efea527b-e034aa1fe430-1000--stars-recall-greece-s-euro-2004-triumph-against-the-odds",
+    "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+   ]
+  },
+  {
+   "id": "vrai-vardy",
+   "titre": "£30 a Week to Premier League Champion",
+   "petit": "£30 a week",
+   "grand": "Then champion",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jv",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Jamie Vardy earned thirty pounds a week. Six years later, he was champion of England."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "At sixteen, his club lets him go."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "jv",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So he works in a factory. And plays in the eighth division."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "jv",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "co",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Leicester pay one million pounds for him. He is twenty-five."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jv",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "2015. He scores. The next match, he scores.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*11*",
+      "IN A ROW."
+     ],
+     "texte": "Eleven matches in a row."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "jv",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "A Premier League record. And Leicester win the league."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Still think it is too late for you?"
+    }
+   ],
+   "question": "Best rise in football? 👇",
+   "description": "Jamie Vardy. Released at 16. Champion of England at 29.",
+   "hashtags": [
+    "#vardy",
+    "#leicester",
+    "#premierleague",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Factory by day",
+     "grand": "Breaks the record"
+    },
+    "instagram": {
+     "petit": "For everyone told",
+     "grand": "Too small, too late"
+    }
+   },
+   "faits": [
+    "Vardy was released by Sheffield Wednesday at 16",
+    "He earned about £30 a week at Stocksbridge and worked in a factory making medical splints",
+    "Leicester paid Fleetwood £1 million in 2012",
+    "He scored in 11 consecutive Premier League matches in 2015 and won the title in 2016"
+   ],
+   "sources": [
+    "https://www.uefa.com/uefachampionsleague/news/0253-0d816f9afcee-549adcca5392-1000--the-rise-of-leicester-and-england-s-jamie-vardy",
+    "https://www.guinnessworldrecords.com/news/2025/4/jamie-vardys-rags-to-riches-record-breaking-football-career-as-he-quits-leicester-city"
+   ]
+  },
+  {
+   "id": "vrai-scorpion",
+   "titre": "He Could Have Just Caught It",
+   "petit": "Wembley, 1995",
+   "grand": "Just catch it",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#e8742c",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "The easiest save of his life. He didn't use his hands.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#26304f",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f6d021",
+       "short": "#2a56b0",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Wembley, 1995. England, Colombia. A friendly. Nothing is happening."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "jr",
+       "x": 0.3,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#f4f4f4",
+       "short": "#26304f",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Jamie Redknapp hits a bad cross. It floats towards goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.35,
+       0.85
+      ],
+      "a": [
+       0.5,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "foncee",
+       "cheveux": "noir",
+       "maillot": "#e8742c",
+       "barbe": true
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "René Higuita can catch it. With his eyes closed."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8742c",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He lets it go over his head...",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.8
+      ],
+      "a": [
+       0.5,
+       0.2
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rh",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#e8742c",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "impact",
+     "texte": "...dives forward, and kicks it away with his heels.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.3
+      ],
+      "a": [
+       0.8,
+       0.9
+      ],
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#5b6472",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "The whole stadium looks like this."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#e8742c",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "And the flag was already up for offside. He did it for nothing."
+    }
+   ],
+   "question": "Genius or crazy? 👇",
+   "description": "René Higuita, Wembley, 6 September 1995. The scorpion kick.",
+   "hashtags": [
+    "#higuita",
+    "#scorpionkick",
+    "#wembley",
+    "#goalkeeper"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Easy save",
+     "grand": "He jumps forward"
+    },
+    "instagram": {
+     "petit": "Every keeper",
+     "grand": "When someone is filming"
+    }
+   },
+   "faits": [
+    "On 6 September 1995 René Higuita cleared a Jamie Redknapp ball with a scorpion kick at Wembley",
+    "The linesman had already flagged for offside",
+    "England-Colombia ended 0-0; his nickname was El Loco"
+   ],
+   "sources": [
+    "https://inside.fifa.com/news/colombia-s-scorpion-king-25-years-on",
+    "https://www.thescore.com/chlg/news/824493"
+   ]
+  },
+  {
+   "id": "vrai-danemark",
+   "titre": "They Won a Euro They Never Qualified For",
+   "petit": "Not qualified",
+   "grand": "Champions anyway",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "This team wasn't even qualified. They won the whole thing."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d2",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Euro 1992. Denmark finished second in their group. They are out."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then, about ten days before the tournament, a call.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.7,
+       "prof": 0.65,
+       "taille": 2
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#d4212f",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "The team ahead of them is excluded. Denmark are in."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d2",
+       "x": 0.65,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "First two matches: no goals. Nobody is worried about them."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.5,
+       "prof": 0.8,
+       "action": "tir",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then they beat France. Then the Netherlands, on penalties.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "d1",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d2",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#d4212f",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The final. Germany, world champions. Two-nil. For Denmark."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#d4212f",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Always answer the phone."
+    }
+   ],
+   "question": "Biggest surprise ever? 👇",
+   "description": "Denmark, Euro 1992. Eliminated in qualifying. Champions of Europe.",
+   "hashtags": [
+    "#denmark",
+    "#euro92",
+    "#footballhistory",
+    "#football"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Ten days before",
+     "grand": "The phone rings"
+    },
+    "instagram": {
+     "petit": "Not even invited",
+     "grand": "Won the party"
+    }
+   },
+   "faits": [
+    "Denmark finished second behind Yugoslavia in qualifying for Euro 1992",
+    "They were invited about ten days before the tournament when Yugoslavia were excluded",
+    "They beat the Netherlands on penalties and Germany 2-0 in the final"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/UEFA_Euro_1992_final",
+    "https://www.uefa.com/uefaeuro/history/news/0253-0d80be152a3e-f695744c6a2f-1000--peter-schmeichel-on-denmark-s-euro-92-win"
+   ]
+  },
+  {
+   "id": "vrai-avion",
+   "titre": "The Footballer Who Refused to Fly",
+   "petit": "World-class player",
+   "grand": "He never flies",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He could control any ball in the world. He could not take a plane.",
+     "ballon": {
+      "de": [
+       0.55,
+       0.6
+      ],
+      "a": [
+       0.56,
+       0.5
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "1994. The World Cup, in America. The Dutch team is on a plane."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "j",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "db",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#ff7a1a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Engine trouble. And a journalist makes a joke. About a bomb."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#ff7a1a",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Dennis Bergkamp decides. Never again."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "co",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "db",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Arsenal sign him anyway. It is even in his contract."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      }
+     ],
+     "effet": "zoom",
+     "texte": "When the team flies, he takes the car. Or the train. Or he stays home."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "db",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Eleven seasons. Three league titles."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "On the ground."
+    }
+   ],
+   "question": "Plane, train or car? 👇",
+   "description": "Dennis Bergkamp. The fear, the clause, the career anyway.",
+   "hashtags": [
+    "#bergkamp",
+    "#arsenal",
+    "#netherlands",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "The team flies",
+     "grand": "He takes the car"
+    },
+    "instagram": {
+     "petit": "That one friend",
+     "grand": "Who drives 12 hours"
+    }
+   },
+   "faits": [
+    "After the 1994 World Cup in the United States Dennis Bergkamp stopped flying",
+    "A flight with the Dutch team had engine trouble and a journalist joked about a bomb",
+    "His Arsenal contract accepted that he would not fly to matches"
+   ],
+   "sources": [
+    "https://www.irishtimes.com/sport/hold-the-back-page-1.590021",
+    "https://www.sportsmole.co.uk/off-the-pitch/ajax/news/bergkamp-ill-never-fly-again_107098.html"
+   ]
+  },
+  {
+   "id": "vrai-buffon",
+   "titre": "Buffon Was a Midfielder",
+   "petit": "Buffon, age 12",
+   "grand": "Still a midfielder",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "gb",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Buffon wasn't a goalkeeper. He was a midfielder."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He is twelve. He wants to score goals."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "gb",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Summer 1990. The World Cup is on TV. Cameroon are playing."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "tn",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      }
+     ],
+     "effet": "impact",
+     "texte": "And their goalkeeper is flying. His name is Thomas N'Kono.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.6,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "The kid decides, right there. I want to do that."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "gb",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f2c230",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Sixteen years later, he wins the World Cup. In goal.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "gb",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ls",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f2c230",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 1
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Then his first son is born."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "tres_foncee",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "He names him Louis Thomas."
+    }
+   ],
+   "question": "Which player made YOU start? 👇",
+   "description": "Gianluigi Buffon and Thomas N’Kono. One World Cup, one idea, one career.",
+   "hashtags": [
+    "#buffon",
+    "#nkono",
+    "#cameroon",
+    "#goalkeeper"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One match on TV",
+     "grand": "He changes position"
+    },
+    "instagram": {
+     "petit": "The player",
+     "grand": "Who changed your life"
+    }
+   },
+   "faits": [
+    "Buffon played in midfield as a child and became a goalkeeper after watching Thomas N'Kono at the 1990 World Cup when he was 12",
+    "He won the 2006 World Cup and named his first son Louis Thomas after N'Kono"
+   ],
+   "sources": [
+    "https://myjoyonline.com/gianluigi-buffon-how-cameroon-great-thomas-nkono-inspired-the-italy-legends-career",
+    "https://en.wikipedia.org/wiki/Thomas_N%27Kono"
+   ]
+  },
+  {
+   "id": "vrai-pizza",
+   "titre": "The Pizza Behind the 5,000-1 Title",
+   "petit": "5,000 to 1",
+   "grand": "He promised pizza",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Leicester kept letting in goals. So the coach promised pizza."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "gk",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "2015. Match after match, they concede. Every time.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.5,
+       0.9
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Claudio Ranieri tries everything. Then he remembers he is Italian."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "No goals against, and pizza is on me."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "gk",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Next match. Crystal Palace. One-nil. Clean sheet.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "He takes them to the pizzeria. And there is no pizza."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He says: you work for everything. Make your own."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.75,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "That season, they won the league. At five thousand to one."
+    }
+   ],
+   "question": "What would your coach have to promise? 👇",
+   "description": "Claudio Ranieri, Leicester, October 2015. The best motivation in football.",
+   "hashtags": [
+    "#ranieri",
+    "#leicester",
+    "#premierleague",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "No clean sheet",
+     "grand": "No pizza"
+    },
+    "instagram": {
+     "petit": "No goals against",
+     "grand": "Free pizza"
+    }
+   },
+   "faits": [
+    "Ranieri promised Leicester players pizza for their first clean sheet in 2015-16",
+    "It came in a 1-0 win over Crystal Palace; he then made them make their own pizzas",
+    "Leicester won the 2015-16 Premier League at 5000-1"
+   ],
+   "sources": [
+    "https://www.lcfc.com/news/432264",
+    "https://www.eurosport.co.uk/football/premier-league/2015-2016/leicester-city-s-premier-league-title-win-the-greatest-underdog-story-of-all_sto5521114/story.shtml"
+   ]
+  },
+  {
+   "id": "vrai-ceni",
+   "titre": "The Goalkeeper With More Than 100 Goals",
+   "petit": "Over 100 goals",
+   "grand": "Goalkeeper",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rc",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#d9b43a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He has scored more than a hundred goals. Look at his gloves."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rc",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#d9b43a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Rogério Ceni. São Paulo. Goalkeeper.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "rc",
+       "x": 0.12,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#d9b43a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.8
+      }
+     ],
+     "effet": "impact",
+     "texte": "Free kick? He leaves his goal. He crosses the whole pitch."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "rc",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#d9b43a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c1",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c2",
+       "x": 0.76,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "March 2011. Against Corinthians. The big rivals."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#d9b43a",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "He has ninety-nine goals."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "rc",
+       "x": 0.5,
+       "prof": 0.9,
+       "action": "tir",
+       "maillot": "#d9b43a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Over the wall. Top corner.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.52,
+       0.9
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": true
+     }
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*100*",
+      "GOALS."
+     ],
+     "texte": "One hundred."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#d9b43a",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "zoom",
+     "texte": "Then he has to run back. Fast."
+    }
+   ],
+   "question": "Does your striker have more goals than him? 👇",
+   "description": "Rogério Ceni, São Paulo. Goal number 100: 27 March 2011, a free kick against Corinthians.",
+   "hashtags": [
+    "#rogerioceni",
+    "#saopaulo",
+    "#goalkeeper",
+    "#footballhistory"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "The keeper",
+     "grand": "Takes the free kick"
+    },
+    "instagram": {
+     "petit": "Your striker",
+     "grand": "Has fewer goals"
+    }
+   },
+   "faits": [
+    "On 27 March 2011 goalkeeper Rogério Ceni scored the 100th goal of his career, a free kick in a 2-1 win over Corinthians",
+    "He finished with about 130 goals"
+   ],
+   "sources": [
+    "https://www.fourfourtwo.com/news/goalkeeper-rogerio-scores-100th-goal",
+    "https://www.lance.com.br/sao-paulo/video-centesimo-gol-de-rogerio-ceni-pelo-sao-paulo-completa-12-anos-relembre.html"
+   ]
+  },
+  {
+   "id": "vrai-hadary",
+   "titre": "First World Cup Match. Age 45.",
+   "petit": "World Cup debut",
+   "grand": "Age 45",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "eh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "garde",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "His first World Cup match. He is forty-five years old.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "eh",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Essam El Hadary first played for Egypt in 1996. And he waited."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*22*",
+      "YEARS."
+     ],
+     "texte": "Twenty-two years."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "eh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "2018. Saudi Arabia, Egypt. Finally, he starts."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Then the referee points to the spot. Penalty. Against him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "eh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "s",
+       "x": 0.55,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He flies. He saves it.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.15,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "eh",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The oldest player the World Cup had ever seen."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#3fb950",
+       "barbe": true
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "Too old for what, exactly?"
+    }
+   ],
+   "question": "Too old? Never? 👇",
+   "description": "Essam El Hadary, Egypt, World Cup 2018. The oldest player the World Cup had ever seen.",
+   "hashtags": [
+    "#elhadary",
+    "#egypt",
+    "#worldcup",
+    "#goalkeeper"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "45 years old",
+     "grand": "Penalty against him"
+    },
+    "instagram": {
+     "petit": "Too old?",
+     "grand": "Penalty saved"
+    }
+   },
+   "faits": [
+    "Essam El Hadary made his World Cup debut on 25 June 2018 aged 45 years and 161 days",
+    "He saved a penalty against Saudi Arabia; Egypt lost 2-1",
+    "He made his Egypt debut in 1996"
+   ],
+   "sources": [
+    "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/el-hadary-world-cup-history-2968573",
+    "https://www.guinnessworldrecords.com/world-records/oldest-player-to-make-a-fifa-world-cup-finals-debut"
+   ]
+  },
+  {
+   "id": "vrai-krul",
+   "titre": "The Goalkeeper Who Came On Just for Penalties",
+   "petit": "120th minute",
+   "grand": "He changes his keeper",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "jc",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "vg",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "World Cup quarter-final. One minute left. The coach takes off his goalkeeper."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "a",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff7a1a",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "2014. Netherlands, Costa Rica. Nil-nil. Penalties are coming.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "Jasper Cillessen is furious. Nobody had told him."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "tk",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#3a7bff",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      }
+     ],
+     "effet": "zoom",
+     "texte": "On comes Tim Krul. He has saved two penalties out of twenty for Newcastle."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#3a7bff",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "But he tells the Costa Ricans he knows where they will shoot."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "tk",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3a7bff",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.3
+      },
+      {
+       "id": "b",
+       "x": 0.55,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "One save.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.55,
+       0.9
+      ],
+      "a": [
+       0.32,
+       0.3
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "tk",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#3a7bff",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.72
+      },
+      {
+       "id": "b",
+       "x": 0.45,
+       "prof": 0.95,
+       "action": "tir",
+       "maillot": "#c4202e",
+       "short": "#2a56b0",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Two saves. Semi-final.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.45,
+       0.9
+      ],
+      "a": [
+       0.7,
+       0.3
+      ],
+      "t": 0.1,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "tk",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3a7bff",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Next match? Back on the bench.",
+     "objets": [
+      {
+       "type": "banc",
+       "x": 0.5,
+       "prof": 0.62
+      }
+     ]
+    }
+   ],
+   "question": "Would you make this sub? 👇",
+   "description": "Netherlands vs Costa Rica, World Cup 2014. One substitution, two saves.",
+   "hashtags": [
+    "#worldcup",
+    "#netherlands",
+    "#timkrul",
+    "#goalkeeper"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Nobody told him",
+     "grand": "He is coming off"
+    },
+    "instagram": {
+     "petit": "The bravest sub",
+     "grand": "In World Cup history"
+    }
+   },
+   "faits": [
+    "Van Gaal replaced Cillessen with Tim Krul at the end of extra time against Costa Rica in 2014 after a 0-0 draw",
+    "Cillessen had not been told of the plan",
+    "Krul had saved 2 of 20 penalties for Newcastle and saved two in the shootout"
+   ],
+   "sources": [
+    "https://www.espn.com/soccer/report/_/gameId/383243",
+    "https://gulfnews.com/sport/football/fifa-world-cup-2014-keeper-not-warned-about-tim-krul-substitution-1.1356330"
+   ],
+   "de": "2027-01-25",
+   "a": "2027-03-01"
+  }
+ ]
+}

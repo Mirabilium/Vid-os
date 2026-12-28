@@ -45,9 +45,9 @@ def cmd_stats() -> str:
         lessons_update()
     except Exception as e:
         print(f"leçons : {e}")
-    from usine import audit, niche
+    from usine import audit, evolue, niche
     niche.etudier()
-    notify.send("\n\n".join(x for x in (audit.rapport(), niche.resume()) if x))      # message à part : Telegram coupe à 4 000 signes
+    notify.send("\n\n".join(x for x in (audit.rapport(), evolue.texte(), niche.resume()) if x))      # message à part : Telegram coupe à 4 000 signes
     from usine.bilan import rapport
     return (rapport() + "\n\n" + f"Stats mises à jour ({n} vidéos).\n" + stats.report()
             + (f"\n\n{etude}" if etude else ""))
@@ -232,8 +232,8 @@ def handle(text: str, from_poller: bool = False) -> str | None:
             notify.send("💬 Rien trouvé cette fois (clé YouTube, quota de l'IA ou aucune vidéo adaptée).")
         return None
     if c == "AUDIT":                                       # bilan de mes posts, comparés à la médiane du compte
-        from usine import audit, niche
-        return "\n\n".join(x for x in (audit.rapport(), niche.resume()) if x)
+        from usine import audit, evolue, niche
+        return "\n\n".join(x for x in (audit.rapport(), evolue.texte(), niche.resume()) if x)
     if c in ("ETUDE", "GAGNANTES"):                        # forcer l'étude des gagnantes maintenant
         if from_poller:
             ok = dispatch_github("ETUDE", False, raw=True)

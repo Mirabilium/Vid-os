@@ -28,6 +28,50 @@ def _note(evenement: str):
     log.info("[soin] %s", evenement)
 
 
+# ------------------------------------------------------------------ les 2 premières secondes : c'est là que 60 % des gens balaient (relevé YouTube du 28/12/2026)
+def premieres_secondes(video: str, script: dict, run) -> dict:
+    """{'reste': 0-100 ou None, 'graves': [...], 'conseils': [...], 'sombre': 0-1, 'bouge': n}. Mesures sans IA, puis un spectateur sévère (Gemini)."""
+    import numpy as np
+    from PIL import Image
+    from .llm import ask
+    base, T, ims = Path(video), (0.05, 0.6, 1.2, 2.0), []
+    for i, t in enumerate(T):
+        p = base.with_suffix(f".s{i}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t}", "-i", video, "-frames:v", "1", "-vf", "scale=300:-2", "-q:v", "3", str(p)], check=True)
+        ims.append(Image.open(p).convert("RGB"))
+    A = [np.asarray(im.convert("L"), float) for im in ims]
+    sombre = float(np.mean([(a < 45).mean() for a in A]))
+    bouge = float(np.mean([np.abs(x - y).mean() for x, y in zip(A, A[1:])]))
+    out = {"reste": None, "graves": [], "conseils": [], "sombre": round(sombre, 2), "bouge": round(bouge, 1)}
+    if sombre > 0.72:
+        out["graves"].append(f"debut_noir : {sombre:.0%} de l'image presque noire dans les 2 premières secondes")
+    if bouge < 2.0:
+        out["graves"].append("debut_fige : rien ne bouge dans les 2 premières secondes")
+    w, h = ims[0].size
+    pl = Image.new("RGB", (w * 4 + 24, h), "white")
+    for i, im in enumerate(ims):
+        pl.paste(im, (i * (w + 8), 0))
+    f = base.with_suffix(".debut.jpg")
+    pl.save(f, quality=88)
+    a = script.get("accroche") or {}
+    try:
+        d = ask(f"""Tu fais défiler TikTok d'un pouce, vite. Voici les images à 0 s, 0,6 s, 1,2 s et 2 s d'une vidéo de sport. Texte à l'écran : « {a.get('petit', '')} / {a.get('grand', '')} ». Voix : « {(script.get('plans') or [{}])[0].get('texte', '')} ».
+Sois SÉVÈRE : en moyenne 6 personnes sur 10 balaient avant 2 secondes.
+- reste : sur 100 fans de foot, combien restent après 2 secondes (moyenne 40, très bon 70) ;
+- sujet_clair : comprend-on en 1 seconde de quoi ça parle ? (true/false)
+- texte_ok : les mots affichés sont-ils de l'anglais correct qui veut dire quelque chose ? (true/false)
+- raison : la première raison de balayer ;
+- conseil : une consigne concrète pour la 1re image.
+JSON : {{"reste":0,"sujet_clair":true,"texte_ok":true,"raison":"…","conseil":"…"}}""", run=run, temperature=0.1, images=[str(f)], use_cache=False, leger=True)
+        out["reste"] = max(0, min(100, int(d.get("reste", 0))))
+        if d.get("texte_ok") is False:
+            out["graves"].append(f"accroche_absurde : « {a.get('grand', '')} » ({d.get('raison', '')})")
+        out["conseils"] = [f"1re seconde : {c}" for c in (d.get("conseil"), None if d.get("sujet_clair", True) else "le sujet doit se comprendre en 1 seconde") if c]
+    except Exception as e:
+        log.warning("premières secondes, avis indisponible : %s", e)
+    return out
+
+
 # ------------------------------------------------------------------ regard sur la vidéo finie
 def planche(video: str, duree: float, out: Path, n: int = 9) -> Path:
     pas = max(0.5, duree / n)
@@ -37,6 +81,19 @@ def planche(video: str, duree: float, out: Path, n: int = 9) -> Path:
 
 
 def regard(video: dict, script: dict, run) -> dict:
+    """Regard sur toute la vidéo + les 2 premières secondes, qui bloquent aussi (début noir, figé ou accroche absurde)."""
+    r = _regard(video, script, run)
+    try:
+        r["debut"] = d = premieres_secondes(video["path"], script, run)
+        if script.get("accroche"):                          # Shorts seulement : une vidéo longue peut s'ouvrir dans le noir
+            r["graves"] = r["graves"] + d["graves"]
+        r["conseils"] = (d["conseils"] + r["conseils"])[:4]
+    except Exception as e:
+        log.warning("premières secondes non mesurées : %s", e)
+    return r
+
+
+def _regard(video: dict, script: dict, run) -> dict:
     """Renvoie {'note':0-10,'graves':[…],'conseils':[…]}. Jamais bloquant si l'IA ne répond pas."""
     from .llm import ask
     try:

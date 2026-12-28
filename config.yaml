@@ -118,13 +118,13 @@ posts_images:
 # Ligne FOOT (usine/foot.py, render3d/foot.html) : TACTIQUE, MOMENT, MOTIVATION, REMISE, FICTION, DELIRE
 foot:
   fps: 30
-  duree: [12, 40]               # secondes acceptées par la QA
+  duree: [11, 42]               # secondes acceptées par la QA
   duree_visee: 22               # durée visée : plus court = plus souvent vu en entier (réglage automatique du nombre de mots)
   debit: {tableau: "+6%", neon: "-4%", pixel: "+4%"}
   voix_edge: {tableau: "en-US-AndrewMultilingualNeural", neon: "en-US-BrianMultilingualNeural", pixel: "en-US-AndrewMultilingualNeural"}
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
   # Une idée envoyée au bot (FORMAT sujet / IDEE sujet) est EN PLUS : 6 ce jour-là.
-  creneaux: ["14:00", "18:00", "20:00", "22:00", "00:00"]   # heure de MISE EN LIGNE (Paris)
+  creneaux: ["14:00", "16:00", "18:00", "20:00", "22:00"]   # heure de MISE EN LIGNE (Paris). Minuit remplacé par 16 h le 28/12/2026 : médiane YouTube 125 vues à minuit contre 450 à 600 entre 14 h et 18 h (7 vidéos)
   avance_min: 300               # fabrication lancée jusqu'à 5 h avant (GitHub ne réveille le poller que toutes les 45-140 min), mise en ligne programmée pile à l'heure
   tours: 4                      # réécritures maximum d'un script
   reserve_scripts: 10           # scripts d'avance à garder (2 jours), complétés chaque matin
@@ -133,8 +133,13 @@ foot:
   part_basket: 0.3              # 3 vidéos auto sur 10 en basket, 7 en foot
   basket_pause_jusqu_au: "2027-01-10"   # d'ici là, que du foot : une chaîne plus nette pour trouver son public
   part_reel: 0.5                # moitié des vidéos sur de vrais joueurs et de vrais matchs, le reste en humour, motivation et histoires
-  creneau_serie: "18:00"        # série quotidienne « What do you do? » (scripts_series/), écrite et vérifiée à la main
+  # Séries écrites à la main (scripts_series/<nom>.json). Plusieurs noms sur une heure : elles alternent. Série finie = le créneau redevient normal.
+  series: {"14:00": [true_story], "18:00": [what_do_you_do], "20:00": [big_dave, one_choice], "22:00": [true_story]}
+  # Une vidéo différente par plateforme, faite avec la même voix (28/12/2026). YouTube = la version de base.
+  # TikTok : plus rapide, s'ouvre sur un visage choc du milieu de l'histoire. Instagram : autre accroche, lumière dorée, autre musique.
+  declinaisons: {tiktok: {tempo: 1.08, eclat: true}, instagram: {tempo: 1.0, ambiance: doree}}
   part_actuel: 0.6              # analyses : 60 % sujets actuels, 40 % équipes légendaires récentes
+  formats_rares: [MOTIVATION, REMISE]   # 28/12/2026 : médiane 146 et 304 vues contre 789 pour FICTION ; nouveau dessin à juger après 10 vidéos
   rotation_fenetre: 10          # sur 10 vidéos auto (2 jours), chacun des 6 formats passe au moins une fois
 
 # ANALYSE LONGUE YouTube (usine/longfoot.py) : 2 par semaine, rien sous 95/100 ni avec un fait non prouvé.
@@ -182,6 +187,15 @@ conversation:
   repliques_par_appel: 24
   dans_auto: true               # AUTO peut choisir ce format (selon tes stats)
 
+# Les vidéos se règlent toutes seules (usine/evolue.py) : chaque vidéo essaie une option par ligne, ses vues la notent 30 h plus tard,
+# l'option gagnante sort plus souvent, les perdantes gardent 10 %. Résultat visible avec AUDIT. actif: false = tout redevient fixe.
+evolution:
+  actif: true
+  reglages:
+    youtube: {ouverture: [scène, visage]}
+    tiktok: {tempo: ["1.0", "1.08", "1.15"], ouverture: [visage, scène]}
+    instagram: {musique: [maison, moment], ouverture: [scène, visage]}
+
 apprentissage:
   # Chaque vidéo publiée depuis > 48 h reçoit une note relative à ton compte (vues vs ta médiane + engagement).
   # AUTO choisit le thème par tirage de Thompson : ce qui marche sort plus souvent, le reste garde sa chance.
@@ -199,6 +213,9 @@ publication:
   fuseau: Europe/Paris
   # Zernio gratuit = 2 comptes : TikTok + YouTube. Instagram passe par Buffer gratuit (secret BUFFER_API_KEY).
   # Autres valeurs : zernio (3e compte = 6 $/mois), meta (API Meta directe, jetons IG_* requis).
+  # Un Reel sur deux reçoit une musique qui monte sur Instagram (catalogue officiel de Meta). Marche dès que le canal Buffer est relié par une page Facebook ;
+  # d'ici là, rien ne change. Comparé avec notre musique dans le bilan (AUDIT).
+  musique_instagram: {actif: true, volume: 14}
   instagram_via: buffer
   tiktok_confidentialite: PUBLIC_TO_EVERYONE
   tiktok_etiquette_ia: true     # obligatoire chez TikTok : la voix est synthétique et réaliste
@@ -207,7 +224,8 @@ publication:
   tiktok_demarrage:
     actif: true                 # false = 5 par jour tout de suite
     kit_appli: false            # true = la 1re vidéo retenue du jour arrive sur Telegram, à poster à la main dans l'appli
-    par_jour: 2                 # envois automatiques par jour pendant le démarrage (2 depuis le 26/12 : TikTok montre enfin les vidéos)
+    par_jour: 3                 # les 3 séries du jour (14 h, 18 h, 20 h) ; 2 du 26 au 28/12, 1 avant
+    formats: [FICTION, DELIRE, MOMENT, TACTIQUE, PROMO]   # 28/12 : TikTok ne recevait presque que REMISE et MOTIVATION, les moins regardés
     vues_ok: 200                # dès qu'une vidéo TikTok atteint ce nombre de vues : fin du démarrage
     fin: "2027-01-31"           # au plus tard ce jour-là, retour à 5 par jour quoi qu'il arrive
   heure_long: "18:00"           # vidéo longue programmée au prochain 18h (heure de Paris) ; "" = tout de suite
