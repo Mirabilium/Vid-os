@@ -399,8 +399,9 @@ def poll():
     try:                                                  # vidéo longue déposée toute montée (data/envois.json)
         from usine.fichier import a_lancer
         nom = a_lancer()
-        if nom and not dispatch_github(f"FICHIER {nom}", False, raw=True):
-            notify.send(f"❌ Envoi « {nom} » : workflow non lancé. Écris FICHIER {nom} pour réessayer.")
+        cmd = f"{'POSTER' if nom and (DATA.parent / 'a_publier' / nom).is_dir() else 'FICHIER'} {nom}"      # Short prêt partout, ou vidéo longue
+        if nom and not dispatch_github(cmd, False, raw=True):
+            notify.send(f"❌ Envoi « {nom} » : workflow non lancé. Écris {cmd} pour réessayer.")
     except Exception as e:
         print(f"envois : {e}")
     try:                                                  # voix off longue demandée (data/voix.json)
