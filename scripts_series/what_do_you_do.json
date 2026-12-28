@@ -3481,6 +3481,1272 @@
     "Euro 1976, finale 2-2, 5-3 tab",
     "Maier plonge à gauche"
    ]
+  },
+  {
+   "id": "kolo-muani",
+   "titre": "Last minute of the World Cup final. Shoot or pass?",
+   "petit": "You're through on goal",
+   "equipes": {
+    "A": {
+     "nom": "France",
+     "couleur": "#1f3c88"
+    },
+    "B": {
+     "nom": "Argentina",
+     "couleur": "#75bfe8"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Last minute of the World Cup final. And you're alone with the keeper.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "kol",
+       "equipe": "A",
+       "n": 12,
+       "x": 38,
+       "y": 19,
+       "nom": "Kolo Muani"
+      },
+      {
+       "id": "mba",
+       "equipe": "A",
+       "n": 10,
+       "x": 24,
+       "y": 20,
+       "nom": "Mbappé"
+      },
+      {
+       "id": "gk",
+       "equipe": "B",
+       "n": 23,
+       "x": 34,
+       "y": 7,
+       "nom": "Martínez"
+      },
+      {
+       "id": "d1",
+       "equipe": "B",
+       "n": 19,
+       "x": 42,
+       "y": 25,
+       "nom": "Otamendi"
+      },
+      {
+       "id": "d2",
+       "equipe": "B",
+       "n": 13,
+       "x": 29,
+       "y": 28
+      },
+      {
+       "id": "a3",
+       "equipe": "A",
+       "n": 20,
+       "x": 50,
+       "y": 34
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 1,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": "kol",
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "kol"
+      }
+     ],
+     "focus": "kol",
+     "camera": {
+      "x": 34,
+      "y": 18,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Three-three. Score, and you're world champions.",
+     "type": "terrain",
+     "ballon": "kol",
+     "mouvements": [
+      {
+       "id": "kol",
+       "a": [
+        38,
+        17
+       ]
+      },
+      {
+       "id": "d1",
+       "a": [
+        42,
+        22
+       ]
+      },
+      {
+       "id": "mba",
+       "a": [
+        24,
+        18
+       ]
+      },
+      {
+       "id": "d2",
+       "a": [
+        29,
+        25
+       ]
+      }
+     ],
+     "zones": [
+      {
+       "x": 30.5,
+       "y": 0,
+       "w": 7.5,
+       "h": 3,
+       "couleur": "vert",
+       "label": "GOAL"
+      }
+     ],
+     "focus": "kol",
+     "camera": {
+      "x": 34,
+      "y": 14,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Shoot now, and the keeper's coming straight at you.",
+     "type": "terrain",
+     "ballon": "kol",
+     "mouvements": [
+      {
+       "id": "gk",
+       "a": [
+        36,
+        9
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "kol",
+       "a": [
+        36.5,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "gk",
+     "camera": {
+      "x": 35,
+      "y": 12,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "Or pass. Mbappé is on your left. He's already scored three.",
+     "type": "terrain",
+     "ballon": "kol",
+     "mouvements": [
+      {
+       "id": "mba",
+       "a": [
+        25,
+        15
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "kol",
+       "a": "mba",
+       "style": "passe"
+      }
+     ],
+     "focus": "mba",
+     "camera": {
+      "x": 31,
+      "y": 15,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Randal Kolo Muani shot.",
+     "type": "terrain",
+     "ballon": [
+      36.3,
+      9.5
+     ],
+     "mouvements": [
+      {
+       "id": "kol",
+       "a": [
+        38,
+        15.5
+       ]
+      },
+      {
+       "id": "d1",
+       "a": [
+        42,
+        19
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "kol",
+       "a": "gk",
+       "style": "tir"
+      }
+     ],
+     "focus": "kol",
+     "camera": {
+      "x": 36,
+      "y": 11,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "Emiliano Martínez saved it with his left foot.",
+     "type": "terrain",
+     "ballon": [
+      41,
+      8
+     ],
+     "mouvements": [
+      {
+       "id": "gk",
+       "a": [
+        36,
+        8.2
+       ]
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "left foot",
+       "sur": "gk"
+      }
+     ],
+     "focus": "gk",
+     "camera": {
+      "x": 36,
+      "y": 10,
+      "zoom": 2.2
+     }
+    },
+    {
+     "texte": "Argentina won on penalties. So, shoot or pass?",
+     "type": "terrain",
+     "ballon": [
+      44,
+      7
+     ],
+     "mouvements": [
+      {
+       "id": "mba",
+       "a": [
+        26,
+        13
+       ]
+      },
+      {
+       "id": "d2",
+       "a": [
+        30,
+        20
+       ]
+      }
+     ],
+     "focus": "mba",
+     "camera": {
+      "x": 33,
+      "y": 14,
+      "zoom": 1.6
+     }
+    }
+   ],
+   "description": "Argentina v France, 2022 World Cup final. Kolo Muani says he only saw Mbappé when he watched the video.",
+   "question": "Shoot or pass? 👇",
+   "hashtags": [
+    "#WorldCup",
+    "#Mbappe",
+    "#football"
+   ],
+   "sources": [
+    "https://www.goal.com/en-za/news/there-for-life-france-kolo-muani-haunted-miss-world-cup-final-argentina/blteef07d7bb5c17ebe",
+    "https://www.sportskeeda.com/football/i-still-choked-throat-will-life-kolo-muani-opens-missed-chance-argentina-world-cup-final"
+   ],
+   "faits": [
+    "Argentine-France 3-3 ap, tab Argentine, 18/12/2022",
+    "123e minute, arrêt du pied gauche de Martínez",
+    "Kolo Muani : Mbappé était à sa gauche, il ne l'a pas vu"
+   ]
+  },
+  {
+   "id": "aguero",
+   "titre": "Fall and maybe get a penalty. Or stay up?",
+   "petit": "Added time. Title on the line",
+   "equipes": {
+    "A": {
+     "nom": "Man City",
+     "couleur": "#6cabdd"
+    },
+    "B": {
+     "nom": "QPR",
+     "couleur": "#e2574c"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Added time. You need one goal to win the league. And a defender kicks your ankle.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "agu",
+       "equipe": "A",
+       "n": 16,
+       "x": 41,
+       "y": 14,
+       "nom": "Agüero"
+      },
+      {
+       "id": "tai",
+       "equipe": "B",
+       "n": 3,
+       "x": 38.5,
+       "y": 15.5,
+       "nom": "Taiwo"
+      },
+      {
+       "id": "bal",
+       "equipe": "A",
+       "n": 45,
+       "x": 34,
+       "y": 17,
+       "nom": "Balotelli"
+      },
+      {
+       "id": "d1",
+       "equipe": "B",
+       "n": 35,
+       "x": 33,
+       "y": 14.5,
+       "nom": "Ferdinand"
+      },
+      {
+       "id": "d2",
+       "equipe": "B",
+       "n": 6,
+       "x": 29,
+       "y": 12
+      },
+      {
+       "id": "gk",
+       "equipe": "B",
+       "n": 1,
+       "x": 35.5,
+       "y": 3,
+       "nom": "Kenny"
+      },
+      {
+       "id": "dz",
+       "equipe": "A",
+       "n": 10,
+       "x": 28,
+       "y": 15,
+       "nom": "Džeko"
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 25,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": "agu",
+     "fleches": [
+      {
+       "de": "bal",
+       "a": "agu",
+       "style": "passe"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "agu"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 14,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Go down, and maybe it's a penalty.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "d2",
+       "a": [
+        30,
+        11
+       ]
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "penalty?",
+       "sur": "agu"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 13,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "Maybe it isn't. And your season's over.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "d1",
+       "a": [
+        35,
+        13
+       ]
+      },
+      {
+       "id": "d2",
+       "a": [
+        31,
+        10
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 36,
+      "y": 12,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Stay up, and you've got about one second to shoot.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "tai",
+       "a": [
+        39,
+        14.5
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "agu",
+       "a": [
+        36,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 10,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Sergio Agüero stayed on his feet.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "agu",
+       "a": [
+        42.5,
+        11.5
+       ]
+      },
+      {
+       "id": "tai",
+       "a": [
+        40,
+        14.5
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 40,
+      "y": 11,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "One touch. One shot. Goal.",
+     "type": "terrain",
+     "ballon": [
+      36.5,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "gk",
+       "a": [
+        37.5,
+        2.5
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "agu",
+       "a": [
+        36.5,
+        0.8
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 8,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "City were champions, on goal difference. So, would you have gone down?",
+     "type": "terrain",
+     "ballon": [
+      36.5,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "agu",
+       "a": [
+        46,
+        16
+       ]
+      },
+      {
+       "id": "bal",
+       "a": [
+        40,
+        18
+       ]
+      },
+      {
+       "id": "dz",
+       "a": [
+        34,
+        18
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 12,
+      "zoom": 1.6
+     }
+    }
+   ],
+   "description": "Manchester City v QPR, May 2012. The clock said 93:20.",
+   "question": "Would you have gone down? Yes or no 👇",
+   "hashtags": [
+    "#ManCity",
+    "#Aguero",
+    "#football"
+   ],
+   "sources": [
+    "https://www.mancity.com/news/mens/nigel-de-jong-9320-63787791",
+    "https://premierleague.com/news/2746491"
+   ],
+   "faits": [
+    "Man City-QPR 3-2, 13/05/2012, but à 93:20",
+    "De Jong se souvient du tacle de Taiwo sur la cheville",
+    "titre à la différence de buts devant United"
+   ]
+  },
+  {
+   "id": "solskjaer",
+   "titre": "He's through on goal. Do you foul him?",
+   "petit": "You're the last hope",
+   "equipes": {
+    "A": {
+     "nom": "Man United",
+     "couleur": "#d3222a"
+    },
+    "B": {
+     "nom": "Newcastle",
+     "couleur": "#2b2f3a"
+    }
+   },
+   "plans": [
+    {
+     "texte": "He's running at your goal. Nobody's between him and the keeper. And you're chasing him.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "sol",
+       "equipe": "A",
+       "n": 20,
+       "x": 37,
+       "y": 31,
+       "nom": "Solskjaer"
+      },
+      {
+       "id": "lee",
+       "equipe": "B",
+       "n": 7,
+       "x": 34,
+       "y": 26,
+       "nom": "Lee"
+      },
+      {
+       "id": "gk",
+       "equipe": "A",
+       "n": 17,
+       "x": 34,
+       "y": 6,
+       "nom": "Van der Gouw"
+      },
+      {
+       "id": "bec",
+       "equipe": "A",
+       "n": 7,
+       "x": 48,
+       "y": 46,
+       "nom": "Beckham"
+      },
+      {
+       "id": "d1",
+       "equipe": "A",
+       "n": 5,
+       "x": 22,
+       "y": 42
+      },
+      {
+       "id": "n2",
+       "equipe": "B",
+       "n": 9,
+       "x": 24,
+       "y": 34,
+       "nom": "Shearer"
+      },
+      {
+       "id": "gkb",
+       "equipe": "B",
+       "n": 1,
+       "x": 34,
+       "y": 99
+      }
+     ],
+     "ballon": "lee",
+     "fleches": [
+      {
+       "de": "lee",
+       "a": [
+        34,
+        13
+       ],
+       "style": "adverse"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "sol"
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 34,
+      "y": 26,
+      "zoom": 1.5
+     }
+    },
+    {
+     "texte": "One-one. One minute left. You're fighting for the title.",
+     "type": "terrain",
+     "ballon": "lee",
+     "mouvements": [
+      {
+       "id": "lee",
+       "a": [
+        34,
+        23.5
+       ]
+      },
+      {
+       "id": "sol",
+       "a": [
+        36,
+        27.5
+       ]
+      },
+      {
+       "id": "n2",
+       "a": [
+        25,
+        31
+       ]
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 34,
+      "y": 24,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Let him go, and he probably scores.",
+     "type": "terrain",
+     "ballon": "lee",
+     "mouvements": [
+      {
+       "id": "gk",
+       "a": [
+        34,
+        8
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "lee",
+       "a": [
+        32,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "lee",
+     "camera": {
+      "x": 34,
+      "y": 14,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Bring him down, and it's a red card. For sure.",
+     "type": "terrain",
+     "ballon": "lee",
+     "mouvements": [
+      {
+       "id": "lee",
+       "a": [
+        34,
+        21.5
+       ]
+      },
+      {
+       "id": "sol",
+       "a": [
+        35,
+        24
+       ]
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "red card",
+       "sur": "sol"
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 34,
+      "y": 22,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Ole Gunnar Solskjaer brought him down.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      17
+     ],
+     "mouvements": [
+      {
+       "id": "lee",
+       "a": [
+        34,
+        20
+       ]
+      },
+      {
+       "id": "sol",
+       "a": [
+        34.6,
+        22
+       ]
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 34,
+      "y": 21,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "The fans applauded him off. Ferguson fined him.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      17
+     ],
+     "mouvements": [
+      {
+       "id": "sol",
+       "a": [
+        44,
+        30
+       ]
+      },
+      {
+       "id": "bec",
+       "a": [
+        45,
+        34
+       ]
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 38,
+      "y": 26,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "It stayed one-one. So, smart or dirty?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      17
+     ],
+     "mouvements": [
+      {
+       "id": "sol",
+       "a": [
+        52,
+        31
+       ]
+      },
+      {
+       "id": "n2",
+       "a": [
+        30,
+        24
+       ]
+      }
+     ],
+     "focus": "sol",
+     "camera": {
+      "x": 40,
+      "y": 28,
+      "zoom": 1.5
+     }
+    }
+   ],
+   "description": "Manchester United v Newcastle, April 1998. The only red card of his United career.",
+   "question": "Smart or dirty? 👇",
+   "hashtags": [
+    "#ManUtd",
+    "#PremierLeague",
+    "#football"
+   ],
+   "sources": [
+    "https://www.manutd.com/en/news/detail/does-solskjaer-regret-his-only-man-utd-red-card-v-newcastle",
+    "https://sportbible.com/football/football-news/man-utd/ole-gunnar-solskjaer-man-utd-premier-league-468180-20231123",
+    "https://www.sportsmole.co.uk/football/premier-league/man-utd-vs-newcastle-united_game_17296.html"
+   ],
+   "faits": [
+    "Man United-Newcastle 1-1, 18/04/1998, rouge à la 89e",
+    "ovation du public, amende de Ferguson"
+   ]
+  },
+  {
+   "id": "bielsa",
+   "titre": "Your team scored an unfair goal. Do you give it back?",
+   "petit": "You're the coach",
+   "equipes": {
+    "A": {
+     "nom": "Leeds",
+     "couleur": "#f2f2f2"
+    },
+    "B": {
+     "nom": "Aston Villa",
+     "couleur": "#7b1f3f"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Your team just scored. But an opponent was on the floor, injured. And they'd stopped playing.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "kli",
+       "equipe": "A",
+       "n": 43,
+       "x": 31,
+       "y": 8,
+       "nom": "Klich"
+      },
+      {
+       "id": "kod",
+       "equipe": "B",
+       "n": 26,
+       "x": 40,
+       "y": 36,
+       "nom": "Kodjia"
+      },
+      {
+       "id": "gk",
+       "equipe": "B",
+       "n": 1,
+       "x": 36,
+       "y": 3
+      },
+      {
+       "id": "d1",
+       "equipe": "B",
+       "n": 40,
+       "x": 42,
+       "y": 14,
+       "nom": "Mings"
+      },
+      {
+       "id": "d2",
+       "equipe": "B",
+       "n": 14,
+       "x": 27,
+       "y": 15,
+       "nom": "Hourihane"
+      },
+      {
+       "id": "ado",
+       "equipe": "B",
+       "n": 37,
+       "x": 47,
+       "y": 40,
+       "nom": "Adomah"
+      },
+      {
+       "id": "a2",
+       "equipe": "A",
+       "n": 9,
+       "x": 46,
+       "y": 24
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 1,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": [
+      34,
+      0.8
+     ],
+     "fleches": [
+      {
+       "de": "kli",
+       "a": [
+        34,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "hurt",
+       "sur": "kod"
+      }
+     ],
+     "focus": "kli",
+     "camera": {
+      "x": 34,
+      "y": 20,
+      "zoom": 1.35
+     }
+    },
+    {
+     "texte": "You need this win to stay in the race for promotion.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "d2",
+       "a": [
+        29,
+        10
+       ]
+      },
+      {
+       "id": "d1",
+       "a": [
+        37,
+        11
+       ]
+      }
+     ],
+     "focus": "kli",
+     "camera": {
+      "x": 34,
+      "y": 14,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Keep the goal? The referee gave it. It counts.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "d1",
+       "a": [
+        35,
+        10
+       ]
+      }
+     ],
+     "zones": [
+      {
+       "x": 30.5,
+       "y": 0,
+       "w": 7.5,
+       "h": 3,
+       "couleur": "vert",
+       "label": "1-0"
+      }
+     ],
+     "focus": "kli",
+     "camera": {
+      "x": 34,
+      "y": 10,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Or tell your players to let them score?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      52
+     ],
+     "mouvements": [
+      {
+       "id": "ado",
+       "a": [
+        34,
+        51
+       ]
+      },
+      {
+       "id": "kli",
+       "a": [
+        28,
+        58
+       ]
+      },
+      {
+       "id": "a2",
+       "a": [
+        42,
+        60
+       ]
+      },
+      {
+       "id": "d1",
+       "a": [
+        40,
+        42
+       ]
+      },
+      {
+       "id": "d2",
+       "a": [
+        26,
+        42
+       ]
+      },
+      {
+       "id": "gk",
+       "a": [
+        34,
+        6
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        54
+       ],
+       "a": [
+        34,
+        96
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "ado",
+     "camera": {
+      "x": 34,
+      "y": 62,
+      "zoom": 1.3
+     }
+    },
+    {
+     "texte": "Marcelo Bielsa gave the goal back.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      84
+     ],
+     "mouvements": [
+      {
+       "id": "ado",
+       "a": [
+        34,
+        82
+       ]
+      },
+      {
+       "id": "gka",
+       "a": [
+        41,
+        96
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "ado",
+       "a": [
+        34,
+        104
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "ado",
+     "camera": {
+      "x": 34,
+      "y": 86,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "One-one. Leeds weren't promoted that season.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      104
+     ],
+     "mouvements": [
+      {
+       "id": "ado",
+       "a": [
+        34,
+        92
+       ]
+      }
+     ],
+     "focus": "ado",
+     "camera": {
+      "x": 34,
+      "y": 88,
+      "zoom": 1.5
+     }
+    },
+    {
+     "texte": "FIFA gave them its Fair Play Award. So, would you have done it?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      104
+     ],
+     "mouvements": [
+      {
+       "id": "ado",
+       "a": [
+        38,
+        86
+       ]
+      },
+      {
+       "id": "kli",
+       "a": [
+        30,
+        70
+       ]
+      }
+     ],
+     "focus": "ado",
+     "camera": {
+      "x": 34,
+      "y": 84,
+      "zoom": 1.4
+     }
+    }
+   ],
+   "description": "Leeds v Aston Villa, April 2019. One of the strangest equalisers in English football.",
+   "question": "Would you give the goal back? Yes or no 👇",
+   "hashtags": [
+    "#Leeds",
+    "#AstonVilla",
+    "#football"
+   ],
+   "sources": [
+    "https://www.skysports.com/football/news/11715/11818045/marcelo-bielsa-and-leeds-united-win-fifa-fair-play-award",
+    "https://www.espn.com/soccer/report/_/gameId/515142"
+   ],
+   "faits": [
+    "Leeds-Villa 1-1, 28/04/2019",
+    "but de Klich avec Kodjia au sol, Bielsa ordonne de laisser marquer Adomah",
+    "Prix du fair-play FIFA 2019"
+   ]
   }
  ]
 }
