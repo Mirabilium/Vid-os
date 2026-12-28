@@ -319,3 +319,40 @@ def test_tiktok_francais(monkeypatch):
     assert "Histoire vraie" in francais.legende("x", "True Story", False)
     T = core.read_json(francais.TEXTES, {})
     assert len(T) >= 60
+
+
+def test_voix_off(tmp_path, monkeypatch):
+    """Demande lancée une fois, incomplète refaite plus tard, et les sons arrivent sur une branche à part sans toucher au reste."""
+    import json as js
+    import shutil as sh
+    import subprocess as sp
+    from usine import voixlongue, voixoff
+    if not sh.which("ffmpeg"):
+        return
+    g = lambda *a, c=None: sp.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=c, check=True, capture_output=True, text=True).stdout  # noqa: E731
+    g("init", "-q", "--bare", str(tmp_path / "o.git"))
+    d = tmp_path / "d"
+    g("clone", "-q", str(tmp_path / "o.git"), str(d))
+    (d / "voix").mkdir()
+    (d / "voix/essai.json").write_text(js.dumps({"voix": "Achird", "parties": {"p0": "a", "p1": "b"}}))
+    (d / "code.py").write_text("x")
+    g("add", "-A", c=d); g("commit", "-qm", "1", c=d); g("push", "-q", "origin", "HEAD:main", c=d)  # noqa: E702
+    for k, v in {"ROOT": d, "DEMANDES": d / "voix", "FILE": d / "voix.json"}.items():
+        monkeypatch.setattr(voixoff, k, v)
+    vrai = voixoff._git
+    monkeypatch.setattr(voixoff, "_git", lambda *a, cwd=d, check=True: vrai(*a, cwd=cwd, check=check))
+    (d / "voix.json").write_text(js.dumps({"essai": {"statut": "a_lancer"}}))
+    assert voixoff.a_lancer() == "essai" and voixoff.a_lancer() is None
+    ok = {"a"}
+
+    def faux(texte, modele, voix, style, out):
+        if texte not in ok:
+            return False
+        sp.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=d=1", str(out)], check=True)
+        return True
+    monkeypatch.setattr(voixlongue, "gemini", faux)
+    assert "1/2" in voixoff.enregistrer("essai")
+    ok.add("b")
+    assert "2/2" in voixoff.enregistrer("essai")
+    assert set(g("ls-tree", "--name-only", "voix-essai", c=tmp_path / "o.git").split()) == {"p0.ogg", "p1.ogg", "etat.json"} and (d / "code.py").exists()
+    assert "invalide" in voixoff.enregistrer("../x")

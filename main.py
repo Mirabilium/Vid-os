@@ -290,6 +290,13 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine.demarrage import a_la_main
         notify.send(a_la_main(n))
         return None
+    if c == "VOIX" and len(parts) > 1:                    # VOIX mourinho : voix off longue enregistrée avec la clé gratuite, sons sur la branche voix-mourinho
+        nom = parts[1].lower()
+        if from_poller:
+            return "🎙️ Enregistrement lancé." if dispatch_github(f"VOIX {nom}", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine.voixoff import enregistrer
+        notify.send(enregistrer(nom))
+        return None
     if c == "FICHIER" and len(parts) > 1:                 # FICHIER messi : vidéo longue déjà montée, déposée sur la branche envoi-messi
         nom = parts[1].lower()
         if from_poller:
@@ -396,6 +403,13 @@ def poll():
             notify.send(f"❌ Envoi « {nom} » : workflow non lancé. Écris FICHIER {nom} pour réessayer.")
     except Exception as e:
         print(f"envois : {e}")
+    try:                                                  # voix off longue demandée (data/voix.json)
+        from usine import voixoff
+        nom = voixoff.a_lancer()
+        if nom and not dispatch_github(f"VOIX {nom}", False, raw=True):
+            print(f"voix {nom} : workflow non lancé, nouvel essai plus tard")
+    except Exception as e:
+        print(f"voix : {e}")
     try:                                                  # posts Instagram en images (carrousels, débats, quiz)
         from usine.posts import passage
         passage()
