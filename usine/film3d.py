@@ -17,18 +17,18 @@ from pathlib import Path
 from . import chaines, notify
 from .core import DATA, ROOT, log, read_json, write_json
 
-FILMS, ETAT = ROOT / "films3d", DATA / "films3d.json"     # {nom: {"statut": "lancé" | "prêt" | "raté", "essais": n}}
+FILMS, ETAT = ROOT / "films3d", DATA / "films3d.json"     # {nom: {"statut": "lancé" | "prêt" | "raté", "erreur": texte}}
 NOM = re.compile(r"[a-z0-9-]{2,40}")
 
 
 def a_lancer() -> str | None:
-    """Pour le poller : un film dont la voix est complète et qui n'a pas encore été fabriqué. Marqué AVANT le lancement, 2 essais au plus."""
+    """Pour le poller : un film dont la voix est complète et qui n'a pas encore été fabriqué. Marqué AVANT le lancement, un seul essai."""
     voix, e = read_json(DATA / "voix.json", {}), read_json(ETAT, {})
     for d in sorted(FILMS.iterdir()) if FILMS.exists() else []:
         f = read_json(d / "film.json", {}) if d.is_dir() else {}
         x = e.get(d.name, {})
-        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and x.get("statut") not in ("lancé", "prêt") and x.get("essais", 0) < 2:
-            write_json(ETAT, {**e, d.name: {"statut": "lancé", "essais": x.get("essais", 0) + 1}})
+        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and not x.get("statut"):      # raté = on répare d'abord, jamais de boucle
+            write_json(ETAT, {**e, d.name: {"statut": "lancé"}})
             return d.name
     return None
 
@@ -89,7 +89,7 @@ def fabriquer(nom: str) -> str:
         e.setdefault(nom, {})["statut"] = "prêt"
     except Exception as x:                                # noqa: BLE001
         log.exception("film %s", nom)
-        e.setdefault(nom, {})["statut"] = "raté"
+        e[nom] = {"statut": "raté", "erreur": str(x)[-400:]}
         txt = f"❌ Film « {nom} » : {str(x)[:300]}"
     write_json(ETAT, {**read_json(ETAT, {}), nom: e[nom]})
     return txt
