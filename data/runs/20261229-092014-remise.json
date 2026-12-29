@@ -1,0 +1,36 @@
+{
+  "id": "20261229-092014-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-29T09:20:14+00:00",
+  "status": "failed",
+  "step": "script (tour 2)",
+  "videos": {},
+  "errors": [
+    {
+      "t": "2026-12-29T09:25:39+00:00",
+      "msg": "LLMError: Aucun modèle Gemini n'a répondu: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)"
+    }
+  ],
+  "llm_calls": 2,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Manchester United Defender Who Checked His Watch During a Counter-Attack",
+    "histoire": "Two center-backs face a three-on-one breakaway. One panics and hacks down the runner for a red card, while the veteran checks his watch, steps backward at walking pace to screen the passing lane, and lets the striker run straight into a dead end.",
+    "premiere_phrase": "You are three defenders down with twenty seconds left on the clock.",
+    "recherche_wikipedia": [
+      "Manchester United F.C.",
+      "Defender"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "2e8e8203a4ec"
+  },
+  "facts": {}
+}

@@ -1,0 +1,337 @@
+{
+  "id": "20261229-084236-legende",
+  "keyword": "LEGENDE",
+  "test": false,
+  "created": "2026-12-29T08:42:36+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-29T22:00:00+01:00",
+  "serie": "True Story",
+  "episode": "vrai-pickles",
+  "script": {
+    "titre": "A Dog Found the Stolen World Cup",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "v",
+            "x": 0.32,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "bonnet",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.18
+          }
+        ],
+        "effet": "impact",
+        "texte": "1966. Four months before the World Cup, somebody steals it.",
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.62,
+            "prof": 0.65,
+            "taille": 1.9
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "rue_nuit",
+        "personnages": [
+          {
+            "id": "p1",
+            "x": 0.32,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#26345f",
+            "short": "#26345f",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "p2",
+            "x": 0.68,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#26345f",
+            "short": "#26345f",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "London. The police look everywhere. Nothing."
+      },
+      {
+        "type": "pixel",
+        "decor": "rue_nuit",
+        "personnages": [
+          {
+            "id": "m",
+            "x": 0.34,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "One week later, a man walks his dog.",
+        "objets": [
+          {
+            "type": "chien",
+            "x": 0.6,
+            "prof": 0.65,
+            "taille": 1.4
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "m",
+            "x": 0.26,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "The dog stops. He smells something. A parcel.",
+        "objets": [
+          {
+            "type": "chien",
+            "x": 0.5,
+            "prof": 0.65,
+            "taille": 1.4
+          },
+          {
+            "type": "papier",
+            "x": 0.8,
+            "prof": 0.65,
+            "taille": 1.1
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#5b6472",
+            "barbe": false
+          },
+          "expression": "choc"
+        },
+        "effet": "impact",
+        "texte": "Wrapped in newspaper. And inside..."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "m",
+            "x": 0.24,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "The World Cup. Found by a dog called Pickles.",
+        "objets": [
+          {
+            "type": "chien",
+            "x": 0.52,
+            "prof": 0.65,
+            "taille": 1.4
+          },
+          {
+            "type": "trophee",
+            "x": 0.8,
+            "prof": 0.65,
+            "taille": 1.4
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "e",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "f",
+            "x": 0.62,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "That summer, England win it."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "e",
+            "x": 0.26,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "And Pickles is invited to the party. With the players.",
+        "objets": [
+          {
+            "type": "chien",
+            "x": 0.58,
+            "prof": 0.65,
+            "taille": 1.6
+          }
+        ]
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "World Cup 1966",
+      "grand": "Trophy stolen",
+      "rester": "Who found it?"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Police: nothing",
+        "grand": "The dog: found it"
+      },
+      "instagram": {
+        "petit": "Man of the tournament",
+        "grand": "Was a dog"
+      }
+    },
+    "youtube": {
+      "titre": "A Dog Found the Stolen World Cup",
+      "description": "Pickles, London, 27 March 1966. Good boy.\n\nBest signing of 1966? 👇",
+      "hashtags": [
+        "#worldcup",
+        "#1966",
+        "#footballhistory",
+        "#dog"
+      ]
+    },
+    "tiktok": {
+      "titre": "A Dog Found the Stolen World Cup",
+      "description": "A Dog Found the Stolen World Cup\nBest signing of 1966? 👇",
+      "hashtags": [
+        "#worldcup",
+        "#1966",
+        "#footballhistory",
+        "#dog"
+      ]
+    },
+    "instagram": {
+      "titre": "A Dog Found the Stolen World Cup",
+      "description": "A Dog Found the Stolen World Cup\nPickles, London, 27 March 1966. Good boy.\n\nBest signing of 1966? 👇",
+      "hashtags": [
+        "#worldcup",
+        "#1966",
+        "#footballhistory",
+        "#dog"
+      ]
+    },
+    "narration": "1966. Four months before the World Cup, somebody steals it. London. The police look everywhere. Nothing. One week later, a man walks his dog. The dog stops. He smells something. A parcel. Wrapped in newspaper. And inside... The World Cup. Found by a dog called Pickles. That summer, England win it. And Pickles is invited to the party. With the players.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "True Story",
+    "question": "Best signing of 1966?",
+    "type_accroche": "serie_histoire_vraie"
+  },
+  "concept": {
+    "titre": "A Dog Found the Stolen World Cup",
+    "histoire": "The World Cup trophy was stolen in London in March 1966 A dog called Pickles found it on 27 March 1966, wrapped in newspaper, while out with his owner Pickles was invited to the players' celebration banquet after England won",
+    "fingerprint": "45e632795d06"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "The World Cup trophy was stolen in London in March 1966",
+      "A dog called Pickles found it on 27 March 1966, wrapped in newspaper, while out with his owner",
+      "Pickles was invited to the players' celebration banquet after England won"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pickles_(dog)"
+      },
+      {
+        "url": "https://www.si.com/soccer/dog-saved-1966-world-cup-pickles-stolen-trophy"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

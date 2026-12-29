@@ -1,0 +1,234 @@
+{
+  "triple": true,
+  "promesse": "Wait until you see the offside call.",
+  "accroches_testees": [
+    "Big Dave saves a rainy penalty.",
+    "Big Dave just made the save of his life.",
+    "You just saved a 90th-minute penalty in torrential rain.",
+    "The referee spent eight minutes checking a mud puddle.",
+    "Never save a penalty in heavy rain."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Ref Just Checked VAR on a Mud Puddle",
+  "accroche": {
+    "petit": "Rainy Penalty Save",
+    "grand": "8 Minute Mud VAR",
+    "rester": "Earthworm Offside Call"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Sunday League VAR",
+      "grand": "Offside Earthworm Retake"
+    },
+    "instagram": {
+      "petit": "Tag Your Goalkeeper",
+      "grand": "Sinking In Mud"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Big Dave saves a rainy penalty.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.45,
+          "prof": 0.5,
+          "vers": 0.3,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The ref pauses for eight minutes.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "dispute",
+          "maillot": "#e0e020",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir"
+        }
+      ]
+    },
+    {
+      "texte": "Wait until you see the offside call.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.3,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.7,
+          "vers": 0.3,
+          "action": "debout",
+          "maillot": "#e0e020",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir"
+        }
+      ],
+      "objets": [
+        {
+          "type": "ecran",
+          "x": 0.7,
+          "prof": 0.7,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "The ball floats on a mud puddle.",
+      "type": "pixel",
+      "decor": "pluie",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e0e020",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Big Dave slowly sinks into the earth.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.3,
+          "prof": 0.9,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "The ref orders a penalty retake.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "dispute",
+          "maillot": "#e0e020",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir"
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.6,
+          "prof": 0.6,
+          "taille": 1.8
+        }
+      ]
+    },
+    {
+      "texte": "An earthworm was offside.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.3,
+          "prof": 0.9,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "saute",
+          "maillot": "#e0e020",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Ref Who Checked VAR on Mud",
+    "description": "Big Dave makes the save of the season in torrential rain. But the referee takes eight minutes to call offside on an earthworm.",
+    "hashtags": [
+      "#SundayLeague",
+      "#FootballHumor",
+      "#VAR"
+    ]
+  },
+  "tiktok": {
+    "description": "Sunday league VAR hits different in heavy rain. Was the worm offside?",
+    "hashtags": [
+      "#sundayleague",
+      "#footballmemes",
+      "#grassrootsfootball"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to the goalkeeper who gets robbed by terrible referee decisions every Sunday.",
+    "hashtags": [
+      "#sundayleaguefootball",
+      "#goalkeeperlife",
+      "#grassroots"
+    ]
+  }
+}

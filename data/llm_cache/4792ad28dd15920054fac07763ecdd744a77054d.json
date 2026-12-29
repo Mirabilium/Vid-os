@@ -1,0 +1,223 @@
+{
+  "accroches_testees": [
+    "Big Dave just saved the hardest penalty ever.",
+    "Did Big Dave save that penalty in a puddle?",
+    "That penalty save took eight minutes to check.",
+    "Why is the referee checking a mud puddle?",
+    "Big Dave sank in mud for an eight minute VAR."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Ref Checked VAR on a Mud Puddle",
+  "triple": true,
+  "promesse": "wait for the worm",
+  "accroche": {
+    "petit": "Muddy save",
+    "grand": "Eight minute VAR",
+    "rester": "Wait for the worm"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Penalty saved",
+      "grand": "Sinking in deep mud"
+    },
+    "instagram": {
+      "petit": "Sunday league",
+      "grand": "When your keeper gets stuck"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Big Dave just stopped the penalty.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.2,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Then the ref paused the game.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Ref",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He inspected a floating patch of mud.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Ref",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Big Dave sank up to his chest.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Because an earthworm was offside.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.5,
+          "prof": 0.9,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.9
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": false
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Ref Checked VAR on a Mud Puddle",
+    "description": "When the VAR review takes eight minutes in Sunday league.",
+    "hashtags": [
+      "#goalkeeper",
+      "#sundayleague",
+      "#var",
+      "#funny"
+    ]
+  },
+  "tiktok": {
+    "description": "That moment the referee checks a mud puddle for an earthworm offside.",
+    "hashtags": [
+      "#goalkeeper",
+      "#sundayleague",
+      "#var",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who gets stuck in every puddle.",
+    "hashtags": [
+      "#goalkeeper",
+      "#sundayleague",
+      "#var",
+      "#football"
+    ]
+  }
+}

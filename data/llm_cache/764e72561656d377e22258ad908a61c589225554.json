@@ -1,0 +1,135 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "You are three defenders down with twenty seconds left on the clock.",
+    "Your center-back just checked his watch during a three-on-one breakaway.",
+    "Panicking on a three-on-one counter-attack is how careers end.",
+    "Standing completely still while three strikers charge at you is illegal.",
+    "The veteran defender who ignored the breakaway completely broke the striker."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Manchester United Defender Who Checked His Watch",
+  "accroche": {
+    "petit": "Last minute break",
+    "grand": "He checks his watch",
+    "rester": "and lets them crash"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Three on one",
+      "grand": "The ultimate defensive disrespect"
+    },
+    "instagram": {
+      "petit": "Counter attack",
+      "grand": "That one teammate who never runs"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You are three defenders down with twenty seconds left on the clock.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.3,
+          "label": "RUNNER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 0.5,
+          "texte": "20"
+        }
+      ],
+      "effet": "impact",
+      "accent": true,
+      "etape": 1
+    },
+    {
+      "texte": "Panic makes you hack the runner and walk off with a red card.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "agenouille",
+          "vers": 0.3,
+          "label": "PANICKING CB",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "porte",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "RED"
+        }
+      ],
+      "effet": "zoom",
+      "accent": false,
+      "etape": 2
+    },
+    {
+      "texte": "The third one ends careers without even touching the ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.4,
+          "label": "VETERAN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "TIME"
+        }
+      ],
+      "effet": "impact",
+      "accent": true,
+      "etape": 3
+    }
+  ],
+  "youtube": {
+    "titre": "The Defender Who Checked His Watch During a Counter-Attack",
+    "description": "Watch what happens when a veteran defender completely ignores a three-on-one breakaway.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#Defender",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "The ultimate defensive masterclass or pure madness.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#Defender",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate handles pressure completely differently.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#Defender",
+      "#Football"
+    ]
+  }
+}

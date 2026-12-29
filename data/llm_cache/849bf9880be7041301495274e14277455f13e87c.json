@@ -1,0 +1,189 @@
+{
+  "accroches_testees": [
+    "Your phone lights up with twenty notifications blaming the referee.",
+    "Nobody is coming to save your career.",
+    "Talent without work ends on the bench.",
+    "You missed the tackle and everyone saw it.",
+    "The silence in the locker room is deafening."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Defender Who Stayed Behind",
+  "accroche": {
+    "petit": "Losing the derby",
+    "grand": "The silent screen",
+    "rester": "Until the whistle blows again"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Late night regret",
+      "grand": "Rewind every mistake"
+    },
+    "instagram": {
+      "petit": "Locker room silence",
+      "grand": "Tag the teammate who never tracks back"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Your phone lights up with twenty notifications blaming the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": "20"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save your career from the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.7,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.82,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly where you stopped running.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "RUNNER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The clock ticks past midnight on the empty training pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "SOLO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Your phone lights up with twenty notifications blaming the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": "20"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Defender Who Stayed Behind",
+    "description": "After a brutal derby defeat, the real work starts in silence. No excuses accepted.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#soccer",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "The silence in the locker room hits different when you know you stopped running.",
+    "hashtags": [
+      "#football",
+      "#derby",
+      "#hardwork",
+      "#training"
+    ]
+  },
+  "instagram": {
+    "description": "Tag the teammate who stays on the pitch after everyone else leaves.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#grind"
+    ]
+  }
+}

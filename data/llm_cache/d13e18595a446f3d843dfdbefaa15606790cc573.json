@@ -1,0 +1,179 @@
+{
+  "accroches_testees": [
+    "Big Dave saved the penalty under rain.",
+    "The referee stopped play for eight minutes.",
+    "Why did the ref check that mud?",
+    "That mud patch decided the entire match.",
+    "Big Dave sank while the ref stared."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Waited Eight Minutes",
+  "accroche": {
+    "petit": "Penalty saved.",
+    "grand": "Eight minutes VAR.",
+    "rester": "The worm offside."
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Penalty saved.",
+      "grand": "VAR madness begins."
+    },
+    "instagram": {
+      "petit": "Penalty saved.",
+      "grand": "When your teammate stalls."
+    }
+  },
+  "triple": true,
+  "promesse": "The offside worm",
+  "plans": [
+    {
+      "texte": "Big Dave saved the penalty perfectly.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "garde",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.8,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      }
+    },
+    {
+      "texte": "But the referee pauses for eight minutes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "He is inspecting a floating mud puddle.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "piece",
+          "x": 0.6,
+          "prof": 0.65,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "Dave sinks to his chest in mud.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The referee finally signals a retake.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "gris",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "colere"
+      }
+    },
+    {
+      "texte": "Because an earthworm was clearly offside.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "worm",
+          "x": 0.5,
+          "prof": 0.4,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper vs The Mud Puddle VAR",
+    "description": "Big Dave makes the save of his life only to be stalled by a referee checking a mud patch. You won't believe why they ordered a retake.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#var",
+      "#sundayleague"
+    ]
+  },
+  "tiktok": {
+    "description": "When the referee checks the mud during a penalty. Who is your teammate that always argues with the ref?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#sundayleague"
+    ]
+  },
+  "instagram": {
+    "description": "That teammate who takes ten minutes to move back into position. Big Dave didn't deserve this.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#sundayleague"
+    ]
+  }
+}

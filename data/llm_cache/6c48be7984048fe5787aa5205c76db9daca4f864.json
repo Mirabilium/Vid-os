@@ -1,0 +1,180 @@
+{
+  "accroches_testees": [
+    "Big Dave just saved the penalty.",
+    "Why is the referee staring at mud?",
+    "Eighty minutes for a muddy puddle?",
+    "Penalty saved, but the game stopped.",
+    "The ref is measuring the mud."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Lost in the Mud",
+  "accroche": {
+    "petit": "Penalty saved",
+    "grand": "Ref checks mud",
+    "rester": "Watch the worm"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Penalty saved",
+      "grand": "Ref measuring mud"
+    },
+    "instagram": {
+      "petit": "Penalty saved",
+      "grand": "The ref's logic"
+    }
+  },
+  "triple": true,
+  "promesse": "The earthworm is shown offside in the final shot.",
+  "plans": [
+    {
+      "texte": "Big Dave just saved the penalty.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.6,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Why pause for a muddy puddle?",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "dispute",
+          "maillot": "#1b1f2a",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Watch the worm's position.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.4,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "chien",
+          "x": 0.7,
+          "prof": 0.6,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "Dave is sinking in the mud.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The ref calls for a retake.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "dispute",
+          "maillot": "#1b1f2a",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Because the earthworm was offside.",
+      "type": "pixel",
+      "decor": "stade",
+      "objets": [
+        {
+          "type": "papier",
+          "x": 0.5,
+          "prof": 0.5,
+          "taille": 2
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper vs The Offside Worm",
+    "description": "Big Dave saves a penalty only for VAR to intervene on a mud puddle. You won't believe the call.",
+    "hashtags": [
+      "#football",
+      "#var",
+      "#sundayleague"
+    ]
+  },
+  "tiktok": {
+    "description": "When the ref hates your save. Tag that teammate who always blames the pitch.",
+    "hashtags": [
+      "#football",
+      "#referee",
+      "#comedy"
+    ]
+  },
+  "instagram": {
+    "description": "VAR is getting out of hand. Does your teammate blame the grass too?",
+    "hashtags": [
+      "#sundayleague",
+      "#goalkeeper",
+      "#var"
+    ]
+  }
+}

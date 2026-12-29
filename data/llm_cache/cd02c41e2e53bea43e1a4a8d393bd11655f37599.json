@@ -1,0 +1,209 @@
+{
+  "accroches_testees": [
+    "Twenty notifications blame the referee.",
+    "Your boots still carry the grass of a lost derby.",
+    "No one is coming to save your career.",
+    "The silence in the locker room tells the truth.",
+    "You missed your runner in the ninetieth minute."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Locker Room Silence",
+  "accroche": {
+    "petit": "Losing the derby",
+    "grand": "The silent screen",
+    "rester": "Until you face the mirror"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Derby defeat",
+      "grand": "Staring at the boots"
+    },
+    "instagram": {
+      "petit": "After the final whistle",
+      "grand": "When your teammate blames the ref"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Your boots still carry the grass of a lost derby.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "assis",
+          "puis": "doute",
+          "vers": 0.7,
+          "label": "PARTNER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "OFF"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Twenty notifications blame the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "doute",
+          "puis": "allonge",
+          "vers": 0.7,
+          "label": "PARTNER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "20"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "An emoji types itself onto the screen.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "pousse",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "PARTNER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "SORRY"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "You sit completely still.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Replaying the exact minute you stopped running.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "agenouille",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "90'"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "No one is coming to save you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "courant",
+          "puis": "frappe",
+          "vers": 0.7,
+          "label": "SOLO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Locker Room Silence",
+    "description": "The exact second the derby defeat hits home. Watch until the final frame.",
+    "hashtags": [
+      "#derby",
+      "#football",
+      "#mindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Two players after losing the derby. Who are you sending this to?",
+    "hashtags": [
+      "#derbyday",
+      "#football",
+      "#motivation"
+    ]
+  },
+  "instagram": {
+    "description": "When the final whistle blows and the phone starts buzzing.",
+    "hashtags": [
+      "#matchday",
+      "#football",
+      "#mindset"
+    ]
+  }
+}

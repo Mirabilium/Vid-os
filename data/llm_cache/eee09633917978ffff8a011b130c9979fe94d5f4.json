@@ -1,0 +1,179 @@
+{
+  "accroches_testees": [
+    "Thirty thousand fans scream your name.",
+    "The winning goal feels like nothing.",
+    "Your teammates celebrate a hollow victory.",
+    "You just scored the final goal.",
+    "Winning the game leaves you empty."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Forgot Joy",
+  "accroche": {
+    "petit": "Stadium is screaming.",
+    "grand": "You feel nothing.",
+    "rester": "See why he froze."
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Winning goal scored.",
+      "grand": "The silence inside."
+    },
+    "instagram": {
+      "petit": "Crucial playoff winner.",
+      "grand": "The empty celebration."
+    }
+  },
+  "triple": true,
+  "promesse": "The striker stands motionless while teammates pile on top of him.",
+  "plans": [
+    {
+      "texte": "Thirty thousand fans scream your name.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "One goal changes everything forever.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Watch what happens after the whistle.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "They pile on, shouting in triumph.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "t1",
+          "x": 0.4,
+          "prof": 0.4,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "But the fear consumes his mind.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "He forgot how to be happy.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Forgot Joy",
+    "description": "A veteran striker realizes the game has replaced his joy with fear. He stands frozen while his team celebrates the winner.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#fiction"
+    ]
+  },
+  "tiktok": {
+    "description": "When the pressure kills the joy of winning. #football #soccer #striker",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "That moment when victory feels empty because you only fear the next miss. #football #soccer #pressure",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#pressure"
+    ]
+  }
+}

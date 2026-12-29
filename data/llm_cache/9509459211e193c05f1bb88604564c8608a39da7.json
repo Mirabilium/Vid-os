@@ -1,0 +1,214 @@
+{
+  "accroches_testees": [
+    "Your coach hates your guts.",
+    "Four goals conceded, zero answers given.",
+    "He watched the replay sixty times.",
+    "You blamed the system, he fixed his feet.",
+    "The bench isn't for the worst players."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why You Got Dropped On Saturday",
+  "accroche": {
+    "petit": "Four goals conceded.",
+    "grand": "The bench is waiting.",
+    "rester": "Only one stays starting."
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Four goals conceded.",
+      "grand": "The bench is waiting."
+    },
+    "instagram": {
+      "petit": "Four goals conceded.",
+      "grand": "Tag your lazy teammate."
+    }
+  },
+  "plans": [
+    {
+      "texte": "The coach didn't drop you for the result.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "THE WHINER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "He dropped you for the silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "THE WHINER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "court",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You sat in the lot texting.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "THE WHINER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": "AGENT"
+        }
+      ]
+    },
+    {
+      "texte": "He replayed every transition error.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You built excuses.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "THE WHINER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 0.5,
+          "texte": "EXCUSES",
+          "gris": true
+        }
+      ]
+    },
+    {
+      "texte": "He built a foundation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.8,
+          "texte": "DRILLS",
+          "gris": false
+        }
+      ]
+    },
+    {
+      "texte": "One stays on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "BENCHED",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "STARTING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Why You Got Dropped From The Starting Eleven",
+    "description": "The difference between blaming the system and fixing your game. Are you the one building or the one fading?",
+    "hashtags": [
+      "#football",
+      "#coaching",
+      "#tactics"
+    ]
+  },
+  "tiktok": {
+    "description": "The truth about why you were benched after the derby. Stop blaming the coach.",
+    "hashtags": [
+      "#soccer",
+      "#footballcoach",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "We all know a teammate who blames the agent while the rest are in the gym. Which one are you?",
+    "hashtags": [
+      "#footballplayer",
+      "#training",
+      "#derby"
+    ]
+  }
+}

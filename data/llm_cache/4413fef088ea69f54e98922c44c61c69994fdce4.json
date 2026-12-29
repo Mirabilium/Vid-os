@@ -1,0 +1,170 @@
+{
+  "accroches_testees": [
+    "Twenty messages blame the referee for your loss.",
+    "Silence in the locker room burns louder today.",
+    "You stare at your boots while others talk.",
+    "One emoji won't fix your missed defensive assignment.",
+    "The derby is over, but your mistake remains."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Defender Who Stopped Running",
+  "accroche": {
+    "petit": "Derby Day Loss",
+    "grand": "The Missing Track",
+    "rester": "Why silence wins"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "90th Minute Error",
+      "grand": "The Ghost Runner"
+    },
+    "instagram": {
+      "petit": "Lost The Derby",
+      "grand": "Staring At Boots"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Twenty notifications blame the referee for the loss.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "THE APOLOGIZER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.27,
+          "de": 0,
+          "a": 1,
+          "texte": "BLAME"
+        }
+      ]
+    },
+    {
+      "texte": "He taps an emoji to clear his conscience.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.27,
+          "label": "THE APOLOGIZER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You remain completely still in the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Replaying the exact minute you stopped tracking him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.72,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.72,
+          "label": "THE ANALYST",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.8,
+          "a": 0.9,
+          "texte": "89'"
+        }
+      ]
+    },
+    {
+      "texte": "The referee didn't lose this match for you.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TRUTH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "You quit on the play.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "THE ANALYST",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "Why You Lost The Derby",
+    "description": "Stop blaming the ref. Face your own mistakes.",
+    "hashtags": [
+      "#football",
+      "#mentality",
+      "#training"
+    ]
+  },
+  "tiktok": {
+    "description": "The silent truth after a big loss.",
+    "hashtags": [
+      "#football",
+      "#mindset",
+      "#derby"
+    ]
+  },
+  "instagram": {
+    "description": "The difference between an excuse and an analyst.",
+    "hashtags": [
+      "#football",
+      "#motivation",
+      "#discipline"
+    ]
+  }
+}

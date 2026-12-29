@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "Your phone lights up with twenty notifications blaming the referee.",
+    "You missed the runner in the ninetieth minute.",
+    "Nobody is coming to save your career.",
+    "The referee didn't miss that tackle, you did.",
+    "Twenty notifications won't rewrite the final whistle."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Defender Who Stopped Scrolling",
+  "accroche": {
+    "petit": "Derby defeat",
+    "grand": "Twenty notifications",
+    "rester": "Delete the excuse"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Losing the derby",
+      "grand": "The silent locker room"
+    },
+    "instagram": {
+      "petit": "Post-match silence",
+      "grand": "When your phone lights up"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Your phone lights up with twenty notifications blaming the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.55,
+          "de": 0,
+          "a": 1,
+          "texte": "20"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody is coming to save you from the tape.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You stopped tracking your runner in the eighty-ninth minute.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "MISTAKE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "89'"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The emoji apology takes three seconds to type.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.5,
+          "label": "POST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "..."
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The silence in the room is the only truth left.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Defender Who Stopped Scrolling",
+    "description": "Twenty notifications won't rewrite the final whistle. Watch what happens when the excuses stop.",
+    "hashtags": [
+      "#football",
+      "#defender",
+      "#mindset",
+      "#derby"
+    ]
+  },
+  "tiktok": {
+    "description": "When the derby is lost and the phone starts buzzing.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#motivation",
+      "#derby"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who blames everyone except himself after a derby.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mindset",
+      "#training"
+    ]
+  }
+}

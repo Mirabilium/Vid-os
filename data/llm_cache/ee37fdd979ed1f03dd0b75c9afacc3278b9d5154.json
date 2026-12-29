@@ -1,0 +1,259 @@
+{
+  "accroches_testees": [
+    "The coach benched you over one clip.",
+    "Four conceded goals just exposed your ego.",
+    "You blamed the tactics after four goals.",
+    "Derby day exposes who actually works.",
+    "One bench decision divided the entire locker."
+  ],
+  "type_accroche": "erreur",
+  "titre": "The Winger Who Texted His Agent",
+  "accroche": {
+    "petit": "Conceded 4 Goals",
+    "grand": "Benched On Monday",
+    "rester": "The Sunday Tape"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Derby Day Silence",
+      "grand": "Who Starts Saturday"
+    },
+    "instagram": {
+      "petit": "Sunday Film Review",
+      "grand": "Excuses Vs Early Drills"
+    }
+  },
+  "plans": [
+    {
+      "texte": "The coach benched you over one clip.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "label": "BLAMES TACTICS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Four conceded derby goals hurt.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "tete_basse",
+          "label": "BLAMES TACTICS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "doute",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "4",
+        "unite": "GOALS",
+        "label": "derby away"
+      }
+    },
+    {
+      "texte": "You sat outside blaming the manager's tactics.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "vers": 0.27,
+          "label": "BLAMES TACTICS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "agenouille",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "telephone",
+          "x": 0.27
+        },
+        {
+          "type": "telephone",
+          "x": 0.72
+        }
+      ]
+    },
+    {
+      "texte": "He replayed every defensive transition alone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "label": "BLAMES TACTICS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.4
+        }
+      ]
+    },
+    {
+      "texte": "Monday at dawn, he was already drilling.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "vers": 0.35,
+          "label": "BLAMES TACTICS",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "court",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.4,
+          "a": 0.75
+        }
+      ]
+    },
+    {
+      "texte": "While you walked in complaining.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "label": "BLAMES TACTICS",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "label": "REVIEWS FILM",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0.75,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "texte": "One built a wall, one vanished.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "allonge",
+          "label": "BENCHED",
+          "couleur": "gris",
+          "taille": 0.9
+        },
+        {
+          "x": 0.72,
+          "pose": "bras_leves",
+          "label": "STARTER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 1,
+          "a": 1
+        }
+      ],
+      "accent": true
+    },
+    {
+      "texte": "Next matchday, you'll still wonder why...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "label": "STARTING ELEVEN",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Winger Who Texted His Agent",
+    "description": "Two starters got dismantled away from home. Only one analyzed the transition tape before Monday practice.",
+    "hashtags": [
+      "#footballtraining",
+      "#footballmindset",
+      "#soccertips"
+    ]
+  },
+  "tiktok": {
+    "description": "Blaming tactics or showing up at dawn. Who starts next weekend?",
+    "hashtags": [
+      "#footballmindset",
+      "#soccerplayer",
+      "#coachingtips"
+    ]
+  },
+  "instagram": {
+    "description": "That teammate who texts his agent in the parking lot while the other is already running recovery drills.",
+    "hashtags": [
+      "#footballmindset",
+      "#soccerdrills",
+      "#tacticalanalysis"
+    ]
+  }
+}

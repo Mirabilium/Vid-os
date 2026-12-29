@@ -1,0 +1,191 @@
+{
+  "accroches_testees": [
+    "Thirty thousand people are screaming your name.",
+    "You just scored the winning playoff goal.",
+    "Your teammates are crushing your ribs.",
+    "The net still ripples behind you.",
+    "You feel absolutely nothing at all."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Forgot How to Celebrate",
+  "triple": true,
+  "promesse": "Watch him stare right through the final whistle.",
+  "accroche": {
+    "petit": "Playoff final",
+    "grand": "Winner scored",
+    "rester": "Watch him freeze"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "90th minute",
+      "grand": "Total numbness"
+    },
+    "instagram": {
+      "petit": "Pure silence",
+      "grand": "When victory feels empty"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thirty thousand people are screaming your name.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "You just buried the ultimate playoff winner.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Why does your chest feel completely hollow?",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Teammates pile on top of your shoulders.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Joy was replaced by missing the next chance.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Thirty thousand people are screaming your name.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Forgot How to Celebrate",
+    "description": "When scoring the biggest goal of your life feels like absolute nothing.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#fiction",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "When victory just feels empty inside.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker",
+      "#pov"
+    ]
+  },
+  "instagram": {
+    "description": "That moment when the fear of missing out beats the joy of scoring.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker",
+      "#fiction"
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "triple": true,
+  "promesse": "Watch the scout look.",
+  "accroches_testees": [
+    "Midnight frost on the training pitch.",
+    "Floodlights turn off in the dark.",
+    "Every academy player walks away now.",
+    "You are the last one running.",
+    "Nobody chases a lost ball here."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Winger Who Ran Past the Final Whistle",
+  "accroche": {
+    "petit": "Academy training",
+    "grand": "Lights go out",
+    "rester": "Watch the scout look"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Carrington night",
+      "grand": "Never stop running"
+    },
+    "instagram": {
+      "petit": "Winter session",
+      "grand": "That teammate who stays late"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Floodlights snap off across Carrington at midnight.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "WINGER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.9,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single teammate left twenty minutes ago.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.1,
+          "label": "OTHERS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You still chase every lost ball into the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The shadow in the stands is not grading your footwork.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "SCOUT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He is watching your willingness to run without applause.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "puis": "court",
+          "vers": 0.7,
+          "label": "WINGER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.9,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Right before the final whistle blows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "celebre",
+          "puis": "court",
+          "vers": 0.9,
+          "label": "WINGER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2027"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Winger Who Ran Past the Final Whistle",
+    "description": "Midnight at Carrington changes everything. Why do some players never stop running?",
+    "hashtags": [
+      "#manchesterunited",
+      "#academy",
+      "#football",
+      "#motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "When the lights turn off and you keep running. Who is your hardest working teammate?",
+    "hashtags": [
+      "#manchesterunited",
+      "#winger",
+      "#football",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who stays after everyone leaves. Tag the hardest worker you know.",
+    "hashtags": [
+      "#manchesterunited",
+      "#football",
+      "#training",
+      "#grind"
+    ]
+  }
+}

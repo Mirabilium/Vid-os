@@ -1,0 +1,269 @@
+{
+  "id": "20261229-084237-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-29T08:42:37+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Winger Who Ran Past the Final Whistle",
+    "histoire": "During a freezing winter training session at Manchester United, a young academy winger refuses to stop running drills long after the floodlights turn off. He realizes that the scout watching from the shadows isn't grading his footwork, but his willingness to chase a lost cause in the dark.",
+    "premiere_phrase": "Why do scouts turn away the second you stop chasing a ball you think you'll never reach?",
+    "recherche_wikipedia": [
+      "Manchester United F.C.",
+      "Scout (association football)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "6b9a82c93e95"
+  },
+  "facts": {},
+  "script": {
+    "triple": true,
+    "promesse": "You will see who finds the ball.",
+    "accroches_testees": [
+      "Carrington never sleeps.",
+      "Running in the dark.",
+      "The floodlights are off.",
+      "Nobody is watching you.",
+      "Chasing lost balls."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Winger Who Ran Past the Final Whistle",
+    "accroche": {
+      "petit": "Midnight training",
+      "grand": "Floodlights off",
+      "rester": "Watch who stays."
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Endless drills",
+        "grand": "Running in the dark"
+      },
+      "instagram": {
+        "petit": "Academy winter",
+        "grand": "The boy who refused to stop"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Midnight frost.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "court",
+            "puis": "court",
+            "vers": 0.5,
+            "label": "WINGER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 0.8,
+            "gris": true
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      },
+      {
+        "texte": "Floodlights dead.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "frappe",
+            "vers": 0.5,
+            "label": "DRILL",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "vers": [
+              0.8,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "zoom",
+        "accent": false
+      },
+      {
+        "texte": "Watch who stays.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.2,
+            "label": "SCOUT",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.7,
+            "pose": "court",
+            "puis": "court",
+            "vers": 0.8,
+            "label": "PLAYER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      },
+      {
+        "texte": "Footwork means nothing.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.5,
+            "label": "THE TEST",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0,
+            "a": 0.5,
+            "texte": "2026"
+          }
+        ],
+        "effet": "zoom",
+        "accent": false
+      },
+      {
+        "texte": "Chasing lost causes.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "court",
+            "puis": "court",
+            "vers": 0.8,
+            "label": "TARGET",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.1,
+            "vers": [
+              0.9,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "impact",
+        "accent": true
+      },
+      {
+        "texte": "Right before...",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.6,
+            "pose": "pointe",
+            "puis": "pointe",
+            "vers": 0.6,
+            "label": "CONTRACT",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0,
+            "a": 1,
+            "texte": "2027"
+          }
+        ],
+        "effet": "zoom",
+        "accent": true
+      }
+    ],
+    "youtube": {
+      "titre": "The Winger Who Ran Past the Final Whistle",
+      "description": "When the lights go out, who keeps running? The untold story of academy grit.",
+      "hashtags": [
+        "#manchesterunited",
+        "#academy",
+        "#football",
+        "#motivation"
+      ]
+    },
+    "tiktok": {
+      "description": "Training doesn't stop when the lights go out.",
+      "hashtags": [
+        "#manchesterunited",
+        "#academy",
+        "#football",
+        "#winger"
+      ]
+    },
+    "instagram": {
+      "description": "Tag that teammate who never stops running after training.",
+      "hashtags": [
+        "#manchesterunited",
+        "#academy",
+        "#football",
+        "#motivation"
+      ]
+    },
+    "narration": "Midnight frost. Floodlights dead. Watch who stays. Footwork means nothing. Chasing lost causes. Right before...",
+    "compteur": 0,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche nécessite un contexte abstrait ('Midnight frost') ce qui pénalise la note maximale fixée à 14. Le scénario monte en intensité correctement mais le texte à l'écran fait parfois doublon avec la narration sans apporter de réelle plus-value visuelle. Les plans finaux respectent la dynamique globale mais la structure narrative reste très classique pour une chaîne de motivation."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

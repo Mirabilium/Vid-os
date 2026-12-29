@@ -1,0 +1,251 @@
+{
+  "accroches_testees": [
+    "Why do scouts turn away the second you stop chasing a ball you think you'll never reach?",
+    "You sprint after a dead ball while everyone else walks inside.",
+    "Ten o'clock at Carrington and the floodlights just died.",
+    "The scout isn't watching your feet hit the grass.",
+    "One winger refuses to stop running in the dark."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Winger Who Ran Past the Final Whistle",
+  "triple": true,
+  "promesse": "Watch who steps out of the shadows.",
+  "accroche": {
+    "petit": "Carrington winter night",
+    "grand": "Floodlights turn off",
+    "rester": "The scout in shadows"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Midnight training",
+      "grand": "He refuses to stop running"
+    },
+    "instagram": {
+      "petit": "Academy winter",
+      "grand": "That teammate who never quits"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Midnight frost on the training pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "WINGER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The stadium lights shut down completely.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CARRINGTON",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "22:00"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch who stays to chase the dark.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "pousse",
+          "vers": 0.8,
+          "label": "ACADEMY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.85,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Every teammate walked away an hour ago.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "A silent figure watches from the shadows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.8,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.8,
+          "label": "SCOUT",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "WINGER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He isn't grading your clean footwork.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "tete_basse",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "EVALUATION",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He wants the one who chases lost causes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "court",
+          "puis": "celebre",
+          "vers": 0.9,
+          "label": "DESIRE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Right before the final whistle blows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "court",
+          "vers": 0.3,
+          "label": "MIDNIGHT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Winger Who Ran Past the Final Whistle",
+    "description": "During a freezing winter training session at Manchester United, a young academy winger refuses to stop running drills long after the floodlights turn off.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#Academy",
+      "#Football",
+      "#Motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "When training never really stops in the dark.",
+    "hashtags": [
+      "#manutd",
+      "#academy",
+      "#football",
+      "#mindset"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who stays on the pitch after everyone leaves.",
+    "hashtags": [
+      "#manchesterunited",
+      "#football",
+      "#training",
+      "#grind"
+    ]
+  }
+}

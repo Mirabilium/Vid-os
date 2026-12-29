@@ -1,0 +1,439 @@
+{
+  "id": "20261229-084236-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-29T08:42:36+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-29T18:00:00+01:00",
+  "serie": "What do you do?",
+  "episode": "mbappe",
+  "script": {
+    "titre": "Mbappé is running at you. What do you do?",
+    "plans": [
+      {
+        "texte": "You're the defender. And Mbappé's running straight at you.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "mba",
+            "equipe": "A",
+            "n": 10,
+            "x": 38.0,
+            "y": 48.0,
+            "nom": "Mbappé"
+          },
+          {
+            "id": "roj",
+            "equipe": "B",
+            "n": 16,
+            "x": 36.0,
+            "y": 24.0,
+            "nom": "Rojo"
+          },
+          {
+            "id": "m1",
+            "equipe": "B",
+            "n": 14,
+            "x": 33.0,
+            "y": 51.0
+          },
+          {
+            "id": "m2",
+            "equipe": "B",
+            "n": 15,
+            "x": 43.0,
+            "y": 53.0
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 3,
+            "x": 20.0,
+            "y": 26.0
+          },
+          {
+            "id": "a1",
+            "equipe": "A",
+            "n": 7,
+            "x": 24.0,
+            "y": 46.0,
+            "nom": "Griezmann"
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 9,
+            "x": 50.0,
+            "y": 40.0
+          },
+          {
+            "id": "gkb",
+            "equipe": "B",
+            "n": 12,
+            "x": 34.0,
+            "y": 4.0
+          },
+          {
+            "id": "gka",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 98.0
+          }
+        ],
+        "ballon": "mba",
+        "mouvements": [
+          {
+            "id": "mba",
+            "a": [
+              37.0,
+              34.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "mba",
+            "a": [
+              37,
+              34
+            ],
+            "style": "course"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "you",
+            "sur": "roj"
+          }
+        ],
+        "focus": "mba",
+        "camera": {
+          "x": 36,
+          "y": 32,
+          "zoom": 1.3
+        },
+        "zones": []
+      },
+      {
+        "texte": "World Cup, last sixteen. Nil-nil. He's leaving everyone behind.",
+        "type": "terrain",
+        "ballon": "mba",
+        "mouvements": [
+          {
+            "id": "mba",
+            "a": [
+              36.0,
+              24.0
+            ]
+          },
+          {
+            "id": "roj",
+            "a": [
+              34.0,
+              17.0
+            ]
+          },
+          {
+            "id": "m1",
+            "a": [
+              33.0,
+              36.0
+            ]
+          },
+          {
+            "id": "m2",
+            "a": [
+              41.0,
+              38.0
+            ]
+          }
+        ],
+        "focus": "mba",
+        "camera": {
+          "x": 36,
+          "y": 24,
+          "zoom": 1.6
+        },
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Let him go, and it's him against your keeper.",
+        "type": "terrain",
+        "ballon": "mba",
+        "fleches": [
+          {
+            "de": "mba",
+            "a": [
+              34,
+              8
+            ],
+            "style": "course"
+          }
+        ],
+        "zones": [
+          {
+            "x": 26,
+            "y": 3,
+            "w": 16,
+            "h": 10,
+            "couleur": "rouge",
+            "label": "ALONE"
+          }
+        ],
+        "camera": {
+          "x": 35,
+          "y": 15,
+          "zoom": 1.7
+        },
+        "pions": [],
+        "mouvements": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Pull him down, and it's a penalty.",
+        "type": "terrain",
+        "ballon": "mba",
+        "mouvements": [
+          {
+            "id": "mba",
+            "a": [
+              36.0,
+              14.0
+            ]
+          },
+          {
+            "id": "roj",
+            "a": [
+              35.0,
+              15.5
+            ]
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "foul?",
+            "sur": "roj"
+          }
+        ],
+        "focus": "roj",
+        "camera": {
+          "x": 35,
+          "y": 14,
+          "zoom": 1.9
+        },
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Marcos Rojo pulled him down.",
+        "type": "terrain",
+        "ballon": "mba",
+        "focus": "roj",
+        "camera": {
+          "x": 35,
+          "y": 14,
+          "zoom": 2.2
+        },
+        "mouvements": [
+          {
+            "id": "gkb",
+            "a": [
+              35.8,
+              2.8
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              18.2,
+              24.8
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Griezmann scored the penalty. And later, Mbappé scored two more.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          1.0
+        ],
+        "mouvements": [
+          {
+            "id": "a1",
+            "a": [
+              34.0,
+              13.0
+            ]
+          },
+          {
+            "id": "mba",
+            "a": [
+              46.0,
+              20.0
+            ]
+          },
+          {
+            "id": "roj",
+            "a": [
+              24.0,
+              20.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              34,
+              12
+            ],
+            "a": [
+              34,
+              1
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "a1",
+        "camera": {
+          "x": 34,
+          "y": 12,
+          "zoom": 1.8
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "France won four-three. So, how do you stop him?",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          1.0
+        ],
+        "focus": "mba",
+        "camera": {
+          "x": 36,
+          "y": 16,
+          "zoom": 1.5
+        },
+        "mouvements": [
+          {
+            "id": "m2",
+            "a": [
+              42.8,
+              36.8
+            ]
+          },
+          {
+            "id": "gkb",
+            "a": [
+              34.0,
+              1.6
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "equipes": {
+      "A": {
+        "nom": "France",
+        "couleur": "#1f3f9e"
+      },
+      "B": {
+        "nom": "Argentina",
+        "couleur": "#8cc8ee"
+      }
+    },
+    "accroche": {
+      "petit": "You're the defender",
+      "grand": "What do you do?",
+      "rester": "One man tried this"
+    },
+    "variantes": {},
+    "youtube": {
+      "titre": "Mbappé is running at you. What do you do?",
+      "description": "France v Argentina, 2018 World Cup. Mbappé, aged 19, running at Marcos Rojo from his own half.\n\nFoul him or let him go? 👇",
+      "hashtags": [
+        "#Mbappe",
+        "#WorldCup",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "titre": "Mbappé is running at you. What do you do?",
+      "description": "Mbappé is running at you. What do you do?\nFoul him or let him go? 👇",
+      "hashtags": [
+        "#Mbappe",
+        "#WorldCup",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "titre": "Mbappé is running at you. What do you do?",
+      "description": "Mbappé is running at you. What do you do?\nFrance v Argentina, 2018 World Cup. Mbappé, aged 19, running at Marcos Rojo from his own half.\n\nFoul him or let him go? 👇",
+      "hashtags": [
+        "#Mbappe",
+        "#WorldCup",
+        "#football"
+      ]
+    },
+    "narration": "You're the defender. And Mbappé's running straight at you. World Cup, last sixteen. Nil-nil. He's leaving everyone behind. Let him go, and it's him against your keeper. Pull him down, and it's a penalty. Marcos Rojo pulled him down. Griezmann scored the penalty. And later, Mbappé scored two more. France won four-three. So, how do you stop him?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau",
+    "sigle": "What do you do?",
+    "question": "Foul him or let him go?",
+    "type_accroche": "serie_que_fais_tu"
+  },
+  "concept": {
+    "titre": "Mbappé is running at you. What do you do?",
+    "histoire": "France-Argentine 4-3, 30/06/2018 faute de Rojo, penalty de Griezmann 13e Mbappé 64e et 68e",
+    "fingerprint": "8091357604a5"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "France-Argentine 4-3, 30/06/2018",
+      "faute de Rojo, penalty de Griezmann 13e",
+      "Mbappé 64e et 68e"
+    ],
+    "sources": [
+      {
+        "url": "https://www.skysports.com/football/france-vs-argentina/385218"
+      },
+      {
+        "url": "https://www.si.com/soccer/2018/06/29/france-argentina-world-cup-goals-video-highlights-messi-mbappe-griezmann"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

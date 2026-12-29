@@ -1,0 +1,219 @@
+{
+  "id": "20261229-091710-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-29T09:17:10+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Locker Room Silence After a Derby",
+    "histoire": "Two players stare at their boots after losing a local derby. One reaches for his phone to post an apology emoji, while the other sits completely still, replaying the exact minute he stopped tracking his runner.",
+    "premiere_phrase": "Your phone lights up with twenty notifications blaming the referee.",
+    "recherche_wikipedia": [
+      "Association football"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "d2d6086146d7"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Twenty messages blame the referee for your loss.",
+      "Silence in the locker room burns louder today.",
+      "You stare at your boots while others talk.",
+      "One emoji won't fix your missed defensive assignment.",
+      "The derby is over, but your mistake remains."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Defender Who Stopped Running",
+    "accroche": {
+      "petit": "Derby Day Loss",
+      "grand": "The Missing Track",
+      "rester": "Why silence wins"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "90th Minute Error",
+        "grand": "The Ghost Runner"
+      },
+      "instagram": {
+        "petit": "Lost The Derby",
+        "grand": "Staring At Boots"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Twenty notifications blame the referee for the loss.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "tete_basse",
+            "puis": "tete_basse",
+            "vers": 0.27,
+            "label": "THE APOLOGIZER",
+            "couleur": "blanc",
+            "taille": 1
+          },
+          {
+            "x": 0.72,
+            "pose": "assis",
+            "puis": "assis",
+            "vers": 0.72,
+            "label": "THE ANALYST",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.27,
+            "de": 0,
+            "a": 1,
+            "texte": "BLAME"
+          }
+        ]
+      },
+      {
+        "texte": "He taps an emoji to clear his conscience.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.27,
+            "pose": "pousse",
+            "puis": "pousse",
+            "vers": 0.27,
+            "label": "THE APOLOGIZER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "You remain completely still in the dark.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.72,
+            "pose": "doute",
+            "puis": "doute",
+            "vers": 0.72,
+            "label": "THE ANALYST",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "Replaying the exact minute you stopped tracking him.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.72,
+            "pose": "court",
+            "puis": "court",
+            "vers": 0.72,
+            "label": "THE ANALYST",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.5,
+            "de": 0.8,
+            "a": 0.9,
+            "texte": "89'"
+          }
+        ]
+      },
+      {
+        "texte": "The referee didn't lose this match for you.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "debout",
+            "vers": 0.5,
+            "label": "TRUTH",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ]
+      },
+      {
+        "texte": "You quit on the play.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "allonge",
+            "puis": "allonge",
+            "vers": 0.5,
+            "label": "THE ANALYST",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "Why You Lost The Derby",
+      "description": "Stop blaming the ref. Face your own mistakes.",
+      "hashtags": [
+        "#football",
+        "#mentality",
+        "#training"
+      ]
+    },
+    "tiktok": {
+      "description": "The silent truth after a big loss.",
+      "hashtags": [
+        "#football",
+        "#mindset",
+        "#derby"
+      ]
+    },
+    "instagram": {
+      "description": "The difference between an excuse and an analyst.",
+      "hashtags": [
+        "#football",
+        "#motivation",
+        "#discipline"
+      ]
+    },
+    "narration": "Twenty notifications blame the referee for the loss. He taps an emoji to clear his conscience. You remain completely still in the dark. Replaying the exact minute you stopped tracking him. The referee didn't lose this match for you. You quit on the play.",
+    "compteur": 0,
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un texte à l'écran un peu trop descriptif et une scène d'ouverture trop classique qui demande d'attendre pour comprendre l'enjeu psychologique. Le scénario montre une bonne montée en tension sur l'abandon en fin de match, mais le rythme visuel des plans intermédiaires manque de dynamisme percutant pour de la motivation pure."
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

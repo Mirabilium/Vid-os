@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Manchester United lights go out.",
+    "Why run when everyone leaves?",
+    "Scouts ignore your best tricks.",
+    "The pitch is pitch black.",
+    "Stop running after the whistle."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Winger Who Ran Past the Final Whistle",
+  "triple": true,
+  "promesse": "Watch what scouts actually measure.",
+  "accroche": {
+    "petit": "Manchester United Academy",
+    "grand": "RUNNING IN DARKNESS",
+    "rester": "WHAT SCOUTS MEASURE"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Pitch Black Drill",
+      "grand": "NEVER STOP RUNNING"
+    },
+    "instagram": {
+      "petit": "Cold Winter Night",
+      "grand": "THE HIDDEN TEST"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Manchester United lights go out.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "WINGA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.65,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "One academy winger keeps sprinting.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.8,
+          "label": "ACADEMY BOY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch what scouts actually measure.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "pointe",
+          "vers": 0.2,
+          "label": "SCOUT",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.85,
+          "label": "WINGA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "DARKNESS"
+      },
+      "accent": true
+    },
+    {
+      "texte": "The training session ended hours ago.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "court",
+          "vers": 0.7,
+          "label": "WINGA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "22:00"
+        }
+      ]
+    },
+    {
+      "texte": "He still slides for dead balls.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "allonge",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "WINGA",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.75,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Scouts never grade your footwork here.",
+      "type": "texte",
+      "lignes": [
+        "TECHNIQUE IS *NOTHING*",
+        "IN THE DARK"
+      ]
+    },
+    {
+      "texte": "They measure hunger when nobody watches.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.3,
+          "label": "SCOUT",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "court",
+          "puis": "bras_leves",
+          "vers": 0.75,
+          "label": "WINGA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "0",
+        "unite": "EXCUSES",
+        "label": "MENTALITY"
+      },
+      "accent": true
+    },
+    {
+      "texte": "Right before...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "WINGA",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Winger Who Ran Past the Final Whistle",
+    "description": "Why do scouts evaluate players when the floodlights go off? Real mentality shows up when nobody is watching on the cold training pitch.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#FootballMotivation",
+      "#AcademyFootball"
+    ]
+  },
+  "tiktok": {
+    "description": "What scouts really grade when lights turn off at Carrington. Send this to your teammate who quits early. #ManUnited #FootballMindset #Academy",
+    "hashtags": [
+      "#ManUnited",
+      "#FootballMindset",
+      "#Academy"
+    ]
+  },
+  "instagram": {
+    "description": "Talent gets you noticed, but chasing lost causes in the dark gets you signed. Send this to the winger who gives up after losing the ball once.",
+    "hashtags": [
+      "#ManchesterUnited",
+      "#FootballGrind",
+      "#WingerLife"
+    ]
+  }
+}

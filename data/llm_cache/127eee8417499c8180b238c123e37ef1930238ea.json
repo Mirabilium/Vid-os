@@ -1,0 +1,186 @@
+{
+  "accroches_testees": [
+    "Thirty thousand people are screaming your name.",
+    "Winning the final feels like losing everything.",
+    "The striker scored but felt no joy.",
+    "Fear killed the celebration of his life.",
+    "He won the match, he lost himself."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Forgot How to Celebrate",
+  "accroche": {
+    "petit": "Playoff final winner.",
+    "grand": "He felt nothing.",
+    "rester": "See why he froze."
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "The winning goal.",
+      "grand": "Dead inside celebration."
+    },
+    "instagram": {
+      "petit": "Perfect team goal.",
+      "grand": "The silent striker."
+    }
+  },
+  "triple": true,
+  "promesse": "The final shot shows the cycle repeating with another player feeling the same void.",
+  "plans": [
+    {
+      "texte": "Thirty thousand people are screaming your name.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "But one feeling is completely gone.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Watch how the silence grows inside.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "The stadium is pure chaos now.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "team",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He only thinks of the next chance.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Fear replaced the joy of winning.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "new_player",
+          "x": 0.5,
+          "prof": 0.8,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "blanche",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Forgot Joy",
+    "description": "A veteran striker stands still after a winning goal. The pressure of perfection has replaced his love for the game.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#shortfilm",
+      "#strikers"
+    ]
+  },
+  "tiktok": {
+    "description": "When the fear of missing outweighs the joy of scoring. #football #soccer #mentalgame",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#mentalgame"
+    ]
+  },
+  "instagram": {
+    "description": "That moment when you realize you're just playing for the next mistake. #football #soccer #striker",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#striker"
+    ]
+  }
+}

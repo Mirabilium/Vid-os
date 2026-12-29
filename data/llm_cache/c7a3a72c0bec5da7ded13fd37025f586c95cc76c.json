@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "Thirty thousand people are screaming your name.",
+    "The winning goal feels like a funeral.",
+    "He scored the winner but felt nothing.",
+    "Winning the final was a complete mistake.",
+    "The trophy is here, but he's gone."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Forgot How to Celebrate",
+  "triple": true,
+  "promesse": "Witness the cycle of the joyless goal scorer.",
+  "accroche": {
+    "petit": "Stadium is screaming.",
+    "grand": "You feel nothing.",
+    "rester": "See the cycle repeat."
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "The final goal.",
+      "grand": "Dead inside celebration."
+    },
+    "instagram": {
+      "petit": "Scored the winner.",
+      "grand": "Staring into emptiness."
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thirty thousand people are screaming your name.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "But one feeling is missing completely.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Watch what happens next to him.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "team",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The fear of missing replaced the joy.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "triste"
+      }
+    },
+    {
+      "texte": "A new kid enters the pitch.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "kid",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "He scores, and the cycle continues.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "kid",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Forgot How to Celebrate",
+    "description": "A veteran striker loses the joy of scoring. Can the next generation escape the same fate?",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#fiction"
+    ]
+  },
+  "tiktok": {
+    "description": "Scored the winner but felt nothing. Why does the pressure kill the joy?",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#storytime"
+    ]
+  },
+  "instagram": {
+    "description": "When the fear of missing outweighs the win. Do you remember your first goal?",
+    "hashtags": [
+      "#football",
+      "#proplayer",
+      "#mindset"
+    ]
+  }
+}

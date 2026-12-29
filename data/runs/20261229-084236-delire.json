@@ -1,0 +1,232 @@
+{
+  "id": "20261229-084236-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-29T08:42:36+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-29T20:00:00+01:00",
+  "serie": "Big Dave",
+  "episode": "dave-etude",
+  "script": {
+    "titre": "A Study About Goalkeepers",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "New study. Goalkeepers are smarter, funnier and better looking.",
+        "objets": [
+          {
+            "type": "papier",
+            "x": 0.7,
+            "prof": 0.65,
+            "taille": 2
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "foncee",
+            "cheveux": "noir",
+            "maillot": "#2a56b0",
+            "barbe": false
+          },
+          "expression": "colere"
+        },
+        "effet": "impact",
+        "texte": "The strikers are not happy."
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*100%*",
+          "AGREED."
+        ],
+        "texte": "One hundred percent of people agreed."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "a",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "dave",
+            "x": 0.68,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "\"How many people did you ask?\""
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "roux",
+            "maillot": "#3fb950",
+            "barbe": true
+          },
+          "expression": "neutre"
+        },
+        "effet": "impact",
+        "texte": "\"One.\""
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "a",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "dave",
+            "x": 0.68,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "\"Who?\""
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "roux",
+            "maillot": "#3fb950",
+            "barbe": true
+          },
+          "expression": "sourire"
+        },
+        "effet": "impact",
+        "texte": "\"A goalkeeper.\""
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "New study",
+      "grand": "Goalkeepers are better",
+      "rester": "Who did they ask?"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Science says",
+        "grand": "Goalkeepers win"
+      },
+      "instagram": {
+        "petit": "Tell your strikers",
+        "grand": "Goalkeepers are better"
+      }
+    },
+    "youtube": {
+      "titre": "A Study About Goalkeepers",
+      "description": "According to a study Dave just made up.\n\nWhich position is the smartest? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "tiktok": {
+      "titre": "A Study About Goalkeepers",
+      "description": "A Study About Goalkeepers\nWhich position is the smartest? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "instagram": {
+      "titre": "A Study About Goalkeepers",
+      "description": "A Study About Goalkeepers\nAccording to a study Dave just made up.\n\nWhich position is the smartest? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "narration": "New study. Goalkeepers are smarter, funnier and better looking. The strikers are not happy. One hundred percent of people agreed. \"How many people did you ask?\" \"One.\" \"Who?\" \"A goalkeeper.\"",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "Big Dave",
+    "question": "Which position is the smartest?",
+    "type_accroche": "serie_big_dave"
+  },
+  "concept": {
+    "titre": "A Study About Goalkeepers",
+    "histoire": "According to a study Dave just made up.",
+    "fingerprint": "9ade44c1e540"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

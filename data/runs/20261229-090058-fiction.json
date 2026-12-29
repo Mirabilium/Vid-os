@@ -1,0 +1,235 @@
+{
+  "id": "20261229-090058-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-29T09:00:58+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52483865744",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Striker Who Forgot How to Celebrate",
+    "histoire": "After scoring the winner in a crucial playoff match, a veteran striker stands completely motionless while his teammates pile on top of him. He realizes he has forgotten the feeling of joy because the fear of missing the next chance replaced it entirely.",
+    "premiere_phrase": "Thirty thousand people are screaming your name, and you feel absolutely nothing.",
+    "recherche_wikipedia": [
+      "Association football",
+      "Penalty shootout"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 9,
+    "inattendu": 9,
+    "fingerprint": "a9a10618fdba"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Thirty thousand people are screaming your name.",
+      "The winning goal feels like a funeral.",
+      "He scored the winner but felt nothing.",
+      "Winning the final was a complete mistake.",
+      "The trophy is here, but he's gone."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Striker Who Forgot How to Celebrate",
+    "triple": true,
+    "promesse": "Witness the cycle of the joyless goal scorer.",
+    "accroche": {
+      "petit": "Stadium is screaming.",
+      "grand": "You feel nothing.",
+      "rester": "See the cycle repeat."
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "The final goal.",
+        "grand": "Dead inside celebration."
+      },
+      "instagram": {
+        "petit": "Scored the winner.",
+        "grand": "Staring into emptiness."
+      }
+    },
+    "plans": [
+      {
+        "texte": "Thirty thousand people are screaming your name.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        }
+      },
+      {
+        "texte": "But one feeling is missing completely.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Watch what happens next to him.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "leo",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "team",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "The fear of missing replaced the joy.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "triste"
+        }
+      },
+      {
+        "texte": "A new kid enters the pitch.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "kid",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "He scores, and the cycle continues.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "kid",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true
+          }
+        ]
+      }
+    ],
+    "youtube": {
+      "titre": "The Striker Who Forgot How to Celebrate",
+      "description": "A veteran striker loses the joy of scoring. Can the next generation escape the same fate?",
+      "hashtags": [
+        "#football",
+        "#striker",
+        "#fiction"
+      ]
+    },
+    "tiktok": {
+      "description": "Scored the winner but felt nothing. Why does the pressure kill the joy?",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#storytime"
+      ]
+    },
+    "instagram": {
+      "description": "When the fear of missing outweighs the win. Do you remember your first goal?",
+      "hashtags": [
+        "#football",
+        "#proplayer",
+        "#mindset"
+      ]
+    },
+    "narration": "Thirty thousand people are screaming your name. But one feeling is missing completely. Watch what happens next to him. The fear of missing replaced the joy. A new kid enters the pitch. He scores, and the cycle continues.",
+    "compteur": 0,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "promesse_tenue": true,
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop générique et manque d'un élément visuel fort dès la première seconde pour stopper le scroll. Le scénario est cohérent, mais la transition entre le but et le vestiaire est trop abrupte. Il manque un plan de transition montrant le public qui se détourne de 'Leo' pour se concentrer sur le 'Kid' afin de renforcer visuellement le concept du cycle. La promesse est tenue, mais le rythme émotionnel doit être plus marqué par des changements de cadrage plus dynamiques."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}
