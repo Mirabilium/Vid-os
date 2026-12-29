@@ -210,7 +210,9 @@ def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:
         return f"⚠️ Short « {f['titre']} » à revoir : {', '.join(defauts)}. Rien n'est publié."
     from . import buffer_youtube
     from .rotation import reserver_short
-    quand = reserver_short(nom, f["chaine"])
+    import datetime as dt
+    fixe = f.get("quand")                                 # heure choisie à la main (sujet daté) ; dépassée = prochaine place
+    quand = fixe if fixe and dt.datetime.fromisoformat(fixe) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30) else reserver_short(nom, f["chaine"])
     if f["chaine"] == chaines.ICI and f.get("accord"):    # le propriétaire a dit oui à CE Short : YouTube, TikTok et Instagram, une seule fois (data/postes.json)
         return _mirabilium(nom, f, film, quand)
     if ch.get("validation") != "aucune":
