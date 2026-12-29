@@ -1,0 +1,572 @@
+{
+  "langue": "fr",
+  "voix": {
+    "T": "toi",
+    "B": "basile",
+    "A": "achille",
+    "P": "papa",
+    "M": "maman",
+    "G": "mamie",
+    "R": "prof",
+    "D": "dame",
+    "V": "vieux",
+    "O": "ado",
+    "K": "maire",
+    "N": "boulangere"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "groove"
+    ],
+    [
+      "0.12",
+      "tension"
+    ],
+    [
+      "0.13",
+      "piano"
+    ],
+    [
+      "0.16",
+      "espoir"
+    ],
+    [
+      "0.18",
+      "com"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.8
+        }
+      ],
+      "effet": "tremble",
+      "mot": "OUAF",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.1",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 1.2
+        }
+      ]
+    },
+    {
+      "l": "0.1",
+      "apres": 2.6,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.2
+        }
+      ]
+    },
+    {
+      "l": "0.2",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dame",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "fier"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "dame",
+        "t": "Trente ans."
+      },
+      "fondu": true
+    },
+    {
+      "l": "0.2",
+      "apres": 2.4,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dame",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "blase",
+          "taille": 0.8
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 3
+        }
+      ]
+    },
+    {
+      "l": "0.3",
+      "decor": "accueil",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "maire",
+          "ou": "gauche",
+          "pose": "croise",
+          "e": "malin"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.4
+        }
+      ],
+      "mot": "QUEL CHIEN ?",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.4",
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "tendre"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 0.45
+        },
+        {
+          "n": "chaussure",
+          "ou": "loin_droite",
+          "taille": 1.5
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.5",
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "fier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.6",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "gauche",
+          "pose": "hanches",
+          "e": "doute"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "Oui."
+      },
+      "fondu": true
+    },
+    {
+      "l": "0.7",
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "gratte",
+          "e": "doute"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 1.1
+        },
+        {
+          "n": "chaussure",
+          "ou": "loin_droite",
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "l": "0.8",
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "gauche",
+          "pose": "croise",
+          "e": "colere"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "bras_ouverts",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "Le vent."
+      }
+    },
+    {
+      "l": "0.9",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.1
+        }
+      ],
+      "mot": "POUSSE",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.10",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "gauche",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.4
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.11",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "Non."
+      }
+    },
+    {
+      "l": "0.12",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "saute",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.8
+        }
+      ],
+      "effet": "tremble",
+      "mot": "CRAC",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.13",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dame",
+          "ou": "gauche",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        },
+        {
+          "n": "vieux",
+          "ou": "droite",
+          "pose": "montre",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.13",
+      "apres": 2.2,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.8
+        }
+      ]
+    },
+    {
+      "l": "0.14",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.15",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.4
+        }
+      ]
+    },
+    {
+      "l": "0.15",
+      "apres": 2,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "aie"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.16",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 0.6
+        }
+      ],
+      "effet": "confettis",
+      "mot": "POUF",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.17",
+      "decor": "chambre",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "tendre"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 0.45
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.18",
+      "decor": "chambre",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "gauche",
+          "pose": "croise",
+          "e": "malin"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 0.45
+        }
+      ]
+    },
+    {
+      "l": "0.19",
+      "decor": "chambre",
+      "lumiere": "soir",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "gauche",
+          "pose": "mains_bouche",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "droite",
+          "taille": 2.9
+        }
+      ],
+      "effet": "boum",
+      "mot": "MENTEUSE",
+      "mot_couleur": "rouge"
+    }
+  ]
+}

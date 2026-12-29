@@ -1,0 +1,504 @@
+{
+  "langue": "en",
+  "voix": {
+    "T": "you",
+    "B": "theo",
+    "P": "dad",
+    "M": "mum",
+    "D": "nurse",
+    "V": "man",
+    "O": "p1",
+    "K": "driver",
+    "N": "baker"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.7",
+      "piano"
+    ],
+    [
+      "0.13",
+      "chaud"
+    ],
+    [
+      "0.17",
+      "espoir"
+    ],
+    [
+      "0.18",
+      "com"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "content"
+        },
+        {
+          "n": "nurse",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "pluie": "coeur",
+      "mot": "$0",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.0",
+      "apres": 2.2,
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "baker",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "droite"
+        }
+      ]
+    },
+    {
+      "l": "0.1",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "nurse",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "content"
+        },
+        {
+          "n": "baker",
+          "ou": "droite",
+          "pose": "tient",
+          "e": "tendre",
+          "tient": "tasse"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "nurse",
+        "t": "Nice shoes."
+      }
+    },
+    {
+      "l": "0.2",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "gauche",
+          "pose": "bras_ouverts",
+          "e": "content"
+        },
+        {
+          "n": "driver",
+          "ou": "droite",
+          "pose": "croise",
+          "e": "dodo"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.2",
+      "apres": 2.2,
+      "decor": "rue",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "mot": "SINCE MONDAY",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.3",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "malin"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "you",
+        "t": "Nice hat!"
+      }
+    },
+    {
+      "l": "0.4",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "baker",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.4",
+      "apres": 2.2,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "mot": "NO CAKE",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.5",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "content"
+        },
+        {
+          "n": "nurse",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "tendre"
+        },
+        {
+          "n": "man",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "pluie": "coeur",
+      "fondu": true
+    },
+    {
+      "l": "0.6",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "droite",
+          "taille": 1.6
+        }
+      ]
+    },
+    {
+      "l": "0.7",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.8",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "droite",
+          "taille": 1.4
+        }
+      ]
+    },
+    {
+      "l": "0.9",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "bras_ouverts",
+          "e": "content"
+        },
+        {
+          "n": "p1",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.10",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.11",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.12",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "doute"
+        },
+        {
+          "n": "p1",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.13",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.13",
+      "apres": 2.2,
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.14",
+      "decor": "rue",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "effet": "rayons"
+    },
+    {
+      "l": "0.15",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "doute"
+        },
+        {
+          "n": "baker",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "doute"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.16",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "baker",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "pleure"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "apres": 1.8,
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "objets": [],
+      "pluie": "gateau",
+      "effet": "confettis",
+      "mot": "ALL OF IT",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.18",
+      "decor": "rue",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "aie"
+        },
+        {
+          "n": "driver",
+          "ou": "droite",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "mot": "306 / 400",
+      "mot_couleur": "jaune",
+      "fondu": true
+    }
+  ]
+}

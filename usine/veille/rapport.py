@@ -32,6 +32,11 @@ def ecrire(d: dict) -> str:
     noms |= {f"{k}_shorts": f"{v}, Shorts" for k, v in noms.items()}
     L = [f"# Veille YouTube du {d['jour']}", "", f"Source : API YouTube officielle, relevé du {d['jour']}. {d['unites']} unités utilisées, {d['suivi']} vidéos remesurées. Taux de clic, rétention et revenus des autres chaînes : privés, donc absents.", ""]
     L += ["## Vidéos qui dépassent leur chaîne", *[f"{i}. [{v['titre']}]({URL}{v['id']}) : {n(v['vues'])} vues en {v['heures'] / 24:.0f} j, {n(v['ab'])} abonnés, {str(v['x']) + ' fois sa chaîne' if v.get('x') else 'dépassement inconnu'}, score {v['score']}, {v['phase']}" for i, v in enumerate(T[:10], 1)], ""]
+    L += ["## Explose en ce moment", f"{d['sentinelles']} chaînes relues toutes les 6 h. Vidéo de moins de 48 h qui a déjà 2 fois les vues habituelles de sa chaîne.", *([f"- [{a['titre']}]({URL}{a['id']}) ({a['chaine']}, {n(a['ab'])} abonnés) : {n(a['vues'])} vues en {a['heures']} h, {a['x']} fois sa chaîne" for a in d["explosions"][:12]] or ["Rien pour l'instant."]), ""]
+    L += ["## Ce que le public réclame", "Regroupé par l'IA depuis les commentaires les plus aimés, preuves recomptées.", *([f"- {noms.get(e, e)} : {q['demande']} ({q['personnes']} personnes, {q['aime']} j'aime)" for e, Q in d["demandes"].items() for q in Q] or ["Rien de net."]), ""]
+    L += ["## Marche dans une autre langue", *([f"- [{v['titre']}]({URL}{v['id']}) [{v['langue']}{', Short' if v['court'] else ''}] : {n(v['vues'])} vues, {n(v['ab'])} abonnés" for v in d["ailleurs"][:12]] or ["Rien pour l'instant."]), ""]
+    L += ["## Ce qui intrigue les gens (Wikipédia)", *([f"- {lg} : " + " ; ".join(f"{s['page']} ({n(s['lectures'])} lectures, {'nouveau' if s['neuf'] else str(s['x']) + ' fois'})" for s in S) for lg, S in d["curiosite"].items() if S] or ["Pas de relevé."]), ""]
+    L += ["## Recherches inventées par la veille", *([f"- « {r['recherche']} » ({noms.get(r['equipe'], r['equipe'])}) : {r['neufs']} vidéo(s) neuve(s) en {r['essais']} essai(s), {'gardée' if r['garde'] else 'abandonnée'}" for r in d["recherches"][:15]] or ["Aucune encore."]), ""]
     for c, x in d["chaines"].items():
         L.append(f"## {noms.get(c, c)}")
         for m in x["mecaniques"]:
@@ -75,6 +80,10 @@ def ecrire(d: dict) -> str:
         if x["mecaniques"]:
             M.append("Ça monte : " + " ; ".join(f"{m['nom']} ({n(m['vues'])} vues)" for m in x["mecaniques"][:2]))
         M += [f"💡 {i['note']}/100 : {i['titre']}\n{i['concept']}" for i in x["idees"][:2]] or ["Aucune idée assez forte aujourd'hui."]
+    if d["explosions"]:
+        M.append("\n🚨 Explose : " + " ; ".join(f"{a['titre']} ({a['x']} fois sa chaîne)" for a in d["explosions"][:2]))
+    if Q := sorted((q for x in d["demandes"].values() for q in x), key=lambda q: -q["aime"])[:2]:
+        M.append("🙋 Le public réclame : " + " ; ".join(q["demande"] for q in Q))
     if d["niches"]:
         M.append("\nNiches : " + ", ".join(f"{x['niche']} {x['nette']}/100" for x in d["niches"][:3]))
     for c, r in d["recettes"].items():

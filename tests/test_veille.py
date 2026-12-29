@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from usine import chaines, llm, niche  # noqa: E402
 from usine import veille  # noqa: E402
-from usine.veille import agents, api, creation, formules, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
+from usine.veille import agents, antennes, api, creation, formules, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 VUES = {}
@@ -24,6 +24,8 @@ def fausse(route, **p):
         return [{"id": {"videoId": f"v{rnd.randrange(400)}"}} for _ in range(p["maxResults"])]
     if route == "playlistItems":
         return [{"contentDetails": {"videoId": f"v{i}"}} for i in range(int(p["playlistId"][2:]), 400, 13)][:30]
+    if route == "commentThreads":
+        return [{"snippet": {"topLevelComment": {"snippet": {"textDisplay": f"please do one about the grandma {i} @quelquun", "likeCount": 40}}}} for i in range(9)]
     if route == "channels":
         return [{"id": i, "snippet": {"title": i, "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"subscriberCount": "3000", "videoCount": "30"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU" + i[1:]}}} for i in p["id"].split(",")]
     out = []
@@ -38,6 +40,8 @@ def fausse(route, **p):
 def ia(prompt, **k):
     if "Tu es monteur" in prompt:
         return {**{c: v[0] for c, v in formules.CASES.items()}, "enjeu_s": 8, "relance_s": 25, "plan_s": True, "mots_min": 160, "mecanisme": "m", "accroche": "a"}
+    if "ce que le public RÉCLAME" in prompt:
+        return {"demandes": [{"equipe": "pancake", "demande": "une suite avec la grand-mère", "preuves": [0, 1, 9, 999, "x"]}, {"equipe": "pancake", "demande": "vu une fois", "preuves": [2]}, "cassé"]}
     if "Compare NOTRE" in prompt:
         return {"note": 70, "suit": ["x"], "corrections": [{"ou": "o", "probleme": "p", "remplacement": "r"}, "cassé"]}
     if "miniatures YouTube" in prompt:
@@ -57,7 +61,7 @@ def bac(tmp_path, monkeypatch):
             monkeypatch.setattr(m, x, tmp_path if x == "DOSSIER" else tmp_path / v.name)
     monkeypatch.setattr(niche, "_get", fausse)
     monkeypatch.setattr(llm, "ask", ia)
-    monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"ok": True, "content": b"x"})())
+    monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"ok": True, "content": b"x", "raise_for_status": lambda s: None, "json": lambda s: {"items": [{"articles": [{"article": "Main_Page", "views": 9}, {"article": f"Page_{a[0][-2:]}", "views": 900}, {"article": "Stable", "views": 300}]}]}})())
     monkeypatch.setattr(memoire, "all_runs", list)
     monkeypatch.setattr(rapport, "all_runs", list)
     VUES.clear()
@@ -81,7 +85,7 @@ def test_panne_isolee(bac, monkeypatch):
     monkeypatch.setattr(llm, "ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("plus de quota")))
     veille.tourner()
     e = json.loads((bac / "historique.json").read_text())[-1]
-    assert set(e["pannes"]) == {f"création {c}" for c in agents.EQUIPES} | {"miniatures"} and e["top"] and e["niches"]
+    assert set(e["pannes"]) == {f"création {c}" for c in agents.EQUIPES} | {"miniatures", "demandes du public"} and e["top"] and e["niches"]
 
 
 def test_plafond(monkeypatch):
@@ -425,3 +429,29 @@ def test_extrait_du_film(tmp_path, monkeypatch):
     r = film3d.extrait("x", f, {}, m, tmp_path, tmp_path / "film.mp4")
     assert r.startswith("x-extrait|Il pleut des chats|short") and vus[0][0][4] == "19.15" and vus[0][1]["env"]["F"] == "f=x.js&v=1"      # jamais un mot du chapitre suivant
     assert "pas d'extrait" in film3d.extrait("x", {**f, "extrait": {"a": "0.0"}}, {}, m, tmp_path, tmp_path / "film.mp4")
+
+
+def test_antennes(bac, monkeypatch):
+    # sentinelles : une chaîne à 1 000 vues par film, un nouveau film à 9 000 en 20 h
+    monkeypatch.setattr(niche, "_get", lambda route, **p: [{"contentDetails": {"videoId": f"z{i}"}} for i in range(7)] if route == "playlistItems" else [
+        {"id": i, "snippet": {"title": f"T{i}", "channelId": "UCabc", "channelTitle": "Petite", "publishedAt": (NOW - dt.timedelta(hours=20 if i == "z0" else 200)).isoformat()}, "contentDetails": {"duration": "PT9M"}, "statistics": {"viewCount": "9000" if i == "z0" else "1000"}} for i in p["id"].split(",")])
+    assert antennes.veiller() == []                        # personne à surveiller
+    antennes.recruter([{"cid": "UCabc", "ab": 4000, "x": 5.0, "score": 60, "equipe": "pancake", "chaine": "Petite"}, {"cid": "UCgeant", "ab": 9_000_000, "x": 9.0, "score": 90, "equipe": "pancake"}])
+    M = []
+    a, = antennes.veiller(M.append)
+    assert a["x"] == 9 and len(M) == 1 and "9 000 vues" in M[0] and antennes.veiller(M.append) == []          # pas deux fois en 6 h
+    assert antennes.explosions("pancake") and not antennes.explosions("pancake_shorts") and "T" in antennes.pour_redacteur("pancake")
+    # éclaireurs : l'expression doit venir de 2 chaînes ; sans trouvaille neuve elle est abandonnée
+    api.ecrire_suivi({k: {"m": [[NOW.date().isoformat(), 9]], "titre": t, "cid": c, "ab": 1, "ne": NOW.date().isoformat(), "eq": "pancake", "x": 4} for k, c, t in (("a", "1", "My Evil Landlord Diary"), ("b", "2", "The EVIL landlord Returns"), ("c", "3", "Haunted Lighthouse Keeper"))})
+    q = antennes.recherche_du_jour("pancake", ("what if you",))
+    assert q == "evil landlord"
+    for _ in range(2):
+        antennes.noter_recherche("pancake", q, 0)
+    assert not antennes.recherches()[0]["garde"] and antennes.recherche_du_jour("pancake", ("what if you",)) is None
+
+
+def test_demandes_recomptees(bac):
+    T = [{"id": f"v{i}", "equipe": "pancake", "comm": 50, "score": 80} for i in range(3)]
+    d = antennes.demandes(api.Budget(50), T, ["pancake"])
+    assert [q["demande"] for q in d["pancake"]] == ["une suite avec la grand-mère"] and d["pancake"][0]["personnes"] == 3 and d["pancake"][0]["videos"] == 2
+    assert "@quelquun" not in (bac / "demandes.json").read_text()

@@ -639,8 +639,10 @@ def main(argv):
             _watchdog(argv)
             try:                                          # signaux forts remesurés à chaque passage, au plus toutes les 5 h (1 unité YouTube)
                 if os.environ.get("GITHUB_ACTIONS") and os.environ.get("YOUTUBE_API_KEY"):
-                    from usine.veille import signaux
+                    from usine import notify
+                    from usine.veille import antennes, signaux
                     signaux.rapide()
+                    antennes.veiller(notify.send)
             except Exception as e:
                 print(f"suivi rapide : {e.__class__.__name__}")
         out = handle(" ".join(argv))

@@ -1,7 +1,7 @@
 """Studio de veille YouTube : des agents qui se passent le relais une fois par jour. Mode d'emploi : docs/VEILLE.md.
 
-mesures (API, sans IA) : tendances et dépassement -> durable -> concurrents -> opportunités et saturation -> contradicteur -> signaux faibles
-création (Gemini)      : analyste -> stratège -> juge -> chasseur de clones (API) ; miniatures
+mesures (API, sans IA) : tendances et dépassement -> antennes (sentinelles, éclaireurs, ailleurs, curiosité) -> durable -> concurrents -> opportunités et saturation -> contradicteur -> signaux faibles
+création (Gemini)      : demandes du public -> analyste -> stratège -> juge -> chasseur de clones (API) ; miniatures
 mémoire (sans IA)      : prédictions -> vérification -> autopsies -> comparaison des méthodes -> rapport et tableau de bord
 
 Aucun agent ne publie, ne télécharge une vidéo, ni ne garde le texte de quelqu'un d'autre."""
@@ -28,7 +28,7 @@ def noter_lancement() -> None:
 
 def tourner() -> str:
     """Un agent qui rate est noté dans le rapport et n'arrête pas les autres."""
-    from . import agents, api, creation, formules, memoire, methodes, rapport, signaux, tableau
+    from . import agents, antennes, api, creation, formules, memoire, methodes, rapport, signaux, tableau
     b, d, pannes = Budget(), {"jour": dt.date.today().isoformat()}, {}
 
     def etape(nom, f, vide):
@@ -41,6 +41,10 @@ def tourner() -> str:
 
     d["suivi"] = etape("suivi", lambda: agents.suivre(b), 0)
     d["tendances"] = etape("tendances", lambda: agents.tendances(b), [])
+    d["sentinelles"] = etape("sentinelles", lambda: antennes.recruter(d["tendances"]), 0)
+    d["explosions"] = antennes.explosions()
+    d["ailleurs"] = etape("ailleurs", lambda: antennes.ailleurs(b), [])
+    d["curiosite"] = etape("curiosité", antennes.curiosite, {})
     d["durable"] = etape("durable", lambda: agents.durable(b), [])
     d["concurrents"] = etape("concurrents", lambda: agents.concurrents(b, d["tendances"]), [])
     d["niches"] = etape("opportunités", lambda: agents.opportunites(b), [])
@@ -48,6 +52,8 @@ def tourner() -> str:
     from ..quotas import chaine
     with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette
         d["regardees"] = etape("formules", lambda: formules.regarder(d["tendances"], {**agents.EQUIPES, **agents.COURTS}), 0)
+        d["demandes"] = etape("demandes du public", lambda: antennes.demandes(b, d["tendances"], [*agents.EQUIPES, *agents.COURTS]), {})
+    d["recherches"] = antennes.recherches()
     for c in agents.EQUIPES:
         with chaine("veille"):                            # la veille a sa part, elle ne mange pas celle des vidéos
             d["chaines"][c] = etape(f"création {c}", lambda: creation.pour(c, b, d), {"mecaniques": [], "idees": [], "ecartees": 0})

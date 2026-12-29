@@ -6,7 +6,7 @@ import statistics as st
 from collections import Counter
 
 from ..core import log, read_json, write_json
-from . import api, methodes, signaux
+from . import antennes, api, methodes, signaux
 from .api import DOSSIER, Budget
 
 NICHES, DURABLES, CONCU = DOSSIER / "niches.json", DOSSIER / "durables.json", DOSSIER / "concurrents.json"
@@ -59,8 +59,13 @@ def tendances(b: Budget) -> list[dict]:
     s, out = api.lire_suivi(), []
     for eq, (langue, qs) in {**EQUIPES, **COURTS}.items():
         ids = [i for q in qs for d in (("short",) if eq in COURTS else ("medium", "long")) for i in api.chercher(b, q, langue, duree=d, jours=JOURS)]
-        par = {}
-        for v in sorted(api.videos(b, ids, langue), key=lambda v: -api.viralite(v)):
+        ids += [a["id"] for a in antennes.explosions(eq)]            # vues par les sentinelles, parfois avant les recherches
+        essai = antennes.recherche_du_jour(eq, qs)
+        trouve = set(api.chercher(b, essai, langue, duree="short" if eq in COURTS else "medium", jours=JOURS)) - set(ids) - set(s) if essai else set()
+        par, V = {}, api.videos(b, [*ids, *trouve], langue)
+        if essai:
+            antennes.noter_recherche(eq, essai, sum(v["id"] in trouve and v["vues"] >= MIN_VUES for v in V))
+        for v in sorted(V, key=lambda v: -api.viralite(v)):
             if eq in COURTS and v["duree"] > 180:
                 continue
             if v["vues"] >= MIN_VUES and len(par.setdefault(v["cid"], [])) < 3:      # une seule grosse chaîne ne fait pas une tendance

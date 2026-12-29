@@ -88,12 +88,13 @@ def ecrire(ch: str) -> dict:
     T, F = TROUPE[ch], faits()
     c = chaines.toutes()[ch]
     deja = [f"{f['titre']} {f['regle']}" for f in F] + [x["titre"] for L in read_json(garde.FILMS, {}).values() for x in L]
-    from .veille.formules import pour_redacteur
+    from .veille import antennes, formules
     d = _ask(f"""Tu écris des Shorts en dessin animé 3D pour « {c['nom']} ». Identité : {c['identite']}
 Langue du texte et du titre : {'français de France, tutoiement, parlé' if T['langue'] == 'fr' else 'spoken American English'}. Tout le reste de ta réponse en français.
 FORMAT : une ville où tout est normal, sauf UNE règle absurde. Le héros, c'est « {'tu' if T['langue'] == 'fr' else 'you'} ».
 Personnages disponibles : {({k: v[1] for k, v in T['qui'].items()})}
-{pour_redacteur(ch + '_shorts')}
+{formules.pour_redacteur(ch + '_shorts')}
+{antennes.pour_redacteur(ch + '_shorts')}
 
 Invente 6 règles très différentes, puis écris un texte complet pour les 3 meilleures.
 Une bonne règle : se comprend en une seconde ; se VOIT (quelqu'un s'envole, une maison s'en va, les gens rétrécissent) ; touche quelque chose que tout le monde vit (famille, école, manque, mensonge, politesse) ; a un prix cruel mais doux.

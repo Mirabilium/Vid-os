@@ -13,6 +13,11 @@
 | Chasseur de clones | creation.chasseur | non | l'idée existe-t-elle déjà ? |
 | Dépassement | signaux.depassement | non | vues divisées par la médiane des films récents de la même chaîne |
 | Formules | formules.py | 9 vidéos regardées et 1 film relu par jour, Gemini | gagnantes et ratées décrites avec la même fiche ; recette comptée par le programme, donnée au stratège et à l'écriture des films longs de Mirabilium ; nos textes de films relus devant elle (conseils seulement) |
+| Sentinelles | antennes.veiller | non | jusqu'à 100 chaînes relues toutes les 6 h ; une vidéo de moins de 48 h qui a déjà 2 fois sa chaîne est signalée (Telegram à partir de 5 fois, un message par jour au plus) |
+| Éclaireurs | antennes.recherche_du_jour | non | invente une recherche par équipe et par jour à partir des titres gagnants ; gardée si elle trouve au moins 2 vidéos neuves par essai |
+| Demandes du public | antennes.demandes | 1 appel Gemini | commentaires les plus aimés : ce que les gens réclament, preuves recomptées |
+| Ailleurs | antennes.ailleurs | non | 2 recherches par jour dans 9 autres langues : la mécanique qui marche là-bas et pas encore ici |
+| Curiosité | antennes.curiosite | non | pages Wikipédia dont les lectures bondissent (anglais, français) |
 | Signaux faibles | signaux.faibles | non | mot repris par 3 chaînes ou plus, sur plusieurs jours ; « à confirmer » les 14 premiers jours |
 | Saturation et contradicteur | signaux.saturation, contredire | non | cherche pourquoi une niche est mauvaise : 5 points de moins par objection |
 | Titres, miniatures | signaux.titres, miniatures | miniatures : 1 appel Gemini | traits des vidéos qui dépassent leur chaîne ; pas un taux de clic |
@@ -26,6 +31,7 @@ Ajouter une niche ou un éclaireur : une ligne dans `MARCHES` ou `EQUIPES` (agen
 Limites : 6 500 unités YouTube par jour ; clics et rétention des autres chaînes sont privés ; production et argent sont des estimations ; prédictions contrôlées dès 30 vidéos suivies 5 jours.
 
 Changer de méthode de notation : `data/veille/methode.json` → `{"active": "v2"}`.
+Tendances officielles de YouTube (`mostPopular`) : depuis juillet 2025, musique, films et jeux seulement, donc inutiles pour nous.
 Pas branchés : Google Trends (pas d'accès officiel ouvert à tous), Reddit (clé et accord nécessaires), historique d'abonnés des autres chaînes (YouTube ne donne que le total du jour).
 
 ## Une vidéo, une chaîne
