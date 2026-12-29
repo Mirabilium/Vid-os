@@ -36,6 +36,25 @@ SEUILS = [("Dons des fans YouTube", "youtube", 500, "et 3 000 h de vues longues 
           ("Primes TikTok", "tiktok", 10000, "et 100 000 vues en 30 jours ; seules les vidéos de plus d'1 min paient")]
 
 
+def dernier_film() -> tuple[str, str] | None:
+    """(titre, lien) du dernier film long de Mirabilium EN LIGNE. Demande du propriétaire (30/12/2026) : chaque Short lui fait de la pub."""
+    try:
+        for r in sorted(all_runs(), key=lambda r: r.get("created", ""), reverse=True):
+            x = (r.get("videos") or {}).get("youtube_long") or {}
+            m = re.search(r"(?:v=|youtu\.be/)([\w-]{11})", x.get("post_url") or "")
+            if m and x.get("statut") == "publiée" and (x.get("meta") or {}).get("titre"):
+                return x["meta"]["titre"], f"https://youtu.be/{m[1]}"
+    except Exception as e:                                  # noqa: BLE001  (la pub ne bloque jamais une sortie)
+        log.warning("dernier film : %s", str(e)[:100])
+    return None
+
+
+def pub_film(texte: str) -> str:
+    """Ajoute le dernier film à une description ou à un premier commentaire YouTube, jamais deux fois."""
+    f = dernier_film()
+    return texte if not f or f[1] in texte else f"{texte.rstrip()}\n\n🎬 Our latest film: {f[0]} {f[1]}".strip()
+
+
 def _choix(liste: list[str], cle: str) -> str:
     return liste[int(hashlib.sha1(cle.encode()).hexdigest(), 16) % len(liste)]
 
@@ -69,7 +88,7 @@ def legende(p: str, texte: str, cle: str, serie: str = "", liens: list[str] = ()
     texte = texte.strip()
     fiction = [mention] if mention.startswith(("Fictional", "Hypothetical")) else []
     if p == "youtube":
-        return "\n".join([texte, suivre(p, cle, serie)] + (["Sources: " + " ".join(liens)] if liens else []) + [mention])
+        return "\n".join([pub_film(texte + "\n" + suivre(p, cle, serie))] + (["Sources: " + " ".join(liens)] if liens else []) + [mention])
     if p == "tiktok":
         texte = re.sub(r"\s*(send this to|tag (a|your|the)|share this)[^.!?\n]*[.!?]?", "", texte, flags=re.I).strip() or texte
         return "\n".join([texte] + ([f"More “{serie}” on this page."] if serie else []) + ["Fictional story."] * bool(fiction))
@@ -131,7 +150,7 @@ def derniere_longue() -> str | None:
 def commentaire(cle: str, sport: str, question: str = "") -> str:
     """1er commentaire d'un Short : une question, et la vidéo longue quand elle existe (foot seulement)."""
     q = question or _choix(["Agree or not? Tell us why.", "What would you have done?", "Who does this better than anyone?", "Which one should we explain next?"], cle + "q")
-    t = derniere_longue() if sport == "foot" else None
+    t = derniere_longue() if sport == "foot" and not dernier_film() else None        # sinon pub_film ajoute le titre et le lien
     return q + (f"\n\nFull film on our channel: “{t}”" if t else "")
 
 

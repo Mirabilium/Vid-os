@@ -50,6 +50,8 @@ def a_lancer() -> str | None:
     from .quotas import ordre_voix
     for nom in ordre_voix(list(d)):                        # partage entre les chaînes
         x = d[nom]
+        if x.get("essais") and time.strftime("%j", time.gmtime(float(x.get("t") or 0))) != time.strftime("%j", time.gmtime()):
+            x["essais"] = 0                                # quota neuf chaque jour : une voix en attente n'est jamais abandonnée
         repos = time.time() - float(x.get("t") or 0) > ATTENTE_H * 3600
         if NOM.fullmatch(nom) and (x.get("statut") == "a_lancer" or (x.get("statut") in ("lancé", "incomplet") and repos and x.get("essais", 0) < ESSAIS)):
             x.update(statut="lancé", essais=x.get("essais", 0) + 1, t=time.time())

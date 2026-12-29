@@ -1332,7 +1332,7 @@ def run_foot(keyword: str, test: bool = False, resume: Run | None = None, sujet:
                     "description": francais.legende(pm.get("description") or "", run.d.get("serie") or "", mention.startswith(("Fictional", "Hypothetical"))) if fr
                     else croissance.legende(p, pm.get("description") or "", run.id, run.d.get("serie") or "", [x["url"] for x in src], mention),
                     "hashtags": pm.get("hashtags") or [], "serie": run.d.get("serie") or "",
-                    "premier_commentaire": croissance.commentaire(run.id, sport(keyword), script.get("question") or "") if p == "youtube" else "",
+                    "premier_commentaire": croissance.pub_film(croissance.commentaire(run.id, sport(keyword), script.get("question") or "")) if p == "youtube" else "",
                     **({"musique": vp["musique"]} if vp.get("musique") else {})}
             if p == "youtube":
                 vp = {**vp, "bandeau": evolue.choisir("youtube", "bandeau", run.id, "question")}

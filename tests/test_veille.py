@@ -85,7 +85,7 @@ def test_panne_isolee(bac, monkeypatch):
     monkeypatch.setattr(llm, "ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("plus de quota")))
     veille.tourner()
     e = json.loads((bac / "historique.json").read_text())[-1]
-    assert set(e["pannes"]) == {f"création {c}" for c in agents.EQUIPES} | {"miniatures", "demandes du public"} and e["top"] and e["niches"]
+    assert set(e["pannes"]) - {"formules"} == {f"création {c}" for c in agents.EQUIPES} | {"miniatures", "demandes du public"} and e["top"] and e["niches"]
 
 
 def test_plafond(monkeypatch):

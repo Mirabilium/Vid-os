@@ -14,16 +14,57 @@ from .core import secret
 CATEGORIE = "1"                                           # Films et animation
 
 
+def _identifiant(poignee: str) -> str:
+    """Identifiant YouTube (UC…) de la chaîne, pour la reconnaître dans Buffer même si le nom affiché diffère."""
+    try:
+        from .niche import _get
+        r = _get("channels", part="id", forHandle="@" + poignee.lstrip("@"))
+        return r[0]["id"] if r else ""
+    except Exception:                                       # noqa: BLE001
+        return ""
+
+
+def _comptes() -> list[tuple[str, dict]]:
+    out = []
+    for o in gql("query { account { organizations { id } } }")["account"]["organizations"]:
+        q = "query($i: ChannelsInput!) { channels(input: $i) { id service name displayName isDisconnected isLocked%s } }"
+        try:
+            L = gql(q % " serviceId", {"i": {"organizationId": o["id"]}})["channels"]
+        except Exception:                                   # noqa: BLE001  (champ refusé : l'ancienne question)
+            L = gql(q % "", {"i": {"organizationId": o["id"]}})["channels"]
+        out += [(o["id"], c) for c in L]
+    return out
+
+
+def _dire(chaine: str, comptes: list) -> None:
+    """Explique au propriétaire, une fois par jour et seulement sur Telegram (dépôt public), ce que Buffer montre."""
+    import datetime as dt
+
+    from . import notify
+    from .core import DATA, read_json, write_json
+    f, j = DATA / "buffer_vu.json", dt.date.today().isoformat()
+    if read_json(f, {}).get(chaine) == j:
+        return
+    write_json(f, {**read_json(f, {}), chaine: j})
+    L = [f"• {c['service']} : {c.get('displayName') or c.get('name')}" + (" (à reconnecter)" if c["isDisconnected"] else "") + (" (bloqué : trop de comptes pour l'offre gratuite)" if c["isLocked"] else "") for _, c in comptes]
+    notify.send(f"⚠️ Buffer : je ne trouve pas « {chaines.toutes()[chaine]['nom']} ». Voici ce que Buffer me montre :\n" + ("\n".join(L) or "aucun compte") + "\nRelie la bonne chaîne YouTube dans Buffer : ses Shorts partiront alors tout seuls.")
+
+
 def canal(chaine: str) -> tuple[str, str] | None:
     """(organisation, compte YouTube) de cette chaîne dans Buffer. None = pas reliée. Un doute = rien."""
     if not secret("BUFFER_API_KEY") or chaine == chaines.ICI:                # Mirabilium passe par Zernio
         return None
     f = chaines.toutes()[chaine]
-    voulus, bons = {chaines._net(f["nom"]), chaines._net(f["poignee"])}, []
-    for o in gql("query { account { organizations { id } } }")["account"]["organizations"]:
-        for c in gql("query($i: ChannelsInput!) { channels(input: $i) { id service name displayName isDisconnected isLocked } }", {"i": {"organizationId": o["id"]}})["channels"]:
-            if c["service"] == "youtube" and not c["isDisconnected"] and not c["isLocked"] and voulus & {chaines._net(c.get("name")), chaines._net(c.get("displayName"))}:
-                bons.append((o["id"], c["id"]))
+    voulus, comptes = {chaines._net(f["nom"]), chaines._net(f["poignee"])}, _comptes()
+    yt = [(o, c) for o, c in comptes if c["service"] == "youtube" and not c["isDisconnected"] and not c["isLocked"]]
+    bons = [(o, c["id"]) for o, c in yt if voulus & {chaines._net(c.get("name")), chaines._net(c.get("displayName"))}]
+    if not bons and yt and (uc := _identifiant(f["poignee"])):
+        bons = [(o, c["id"]) for o, c in yt if c.get("serviceId") == uc]
+    if not bons:
+        try:
+            _dire(chaine, comptes)
+        except Exception:                                   # noqa: BLE001
+            pass
     return bons[0] if len(bons) == 1 else None
 
 

@@ -25,11 +25,18 @@ NOM = re.compile(r"[a-z0-9-]{2,40}")
 def a_lancer() -> str | None:
     """Pour le poller : un film dont la voix est complète et qui n'a pas encore été fabriqué. Marqué AVANT le lancement, un seul essai."""
     voix, e = read_json(DATA / "voix.json", {}), read_json(ETAT, {})
-    for d in sorted(FILMS.iterdir()) if FILMS.exists() else []:
+    import datetime as dt
+    demain = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=20)).isoformat()
+    def rang(d: Path) -> tuple:                           # le plus pressé d'abord ; un Short sans date sort dès demain, un film long passe après les Shorts datés du jour
+        f = read_json(d / "film.json", {}) if d.is_dir() else {}
+        q = f.get("quand")
+        t = dt.datetime.fromisoformat(q).astimezone(dt.timezone.utc).isoformat() if q else demain
+        return t, sum(1 for n in e if n.startswith(f"{f.get('chaine')}-")), d.name       # à égalité, la chaîne la moins servie
+    for d in sorted(FILMS.iterdir(), key=rang) if FILMS.exists() else []:
         f = read_json(d / "film.json", {}) if d.is_dir() else {}
         x = e.get(d.name, {})
-        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and not x.get("statut"):      # raté = on répare d'abord, jamais de boucle
-            write_json(ETAT, {**e, d.name: {"statut": "lancé"}})
+        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and (not x.get("statut") or (x["statut"] == "raté" and f.get("format") == "short" and not x.get("repris"))):      # un Short raté est refait UNE fois, un film long jamais
+            write_json(ETAT, {**e, d.name: {"statut": "lancé", **({"repris": True} if x else {})}})
             return d.name
     if n := a_reprendre(e, voix):
         write_json(ETAT, {**e, n: {"statut": "lancé"}})
@@ -113,7 +120,7 @@ def fabriquer(nom: str) -> str:
             e[nom]["manuel"] = True                       # la chaîne n'était pas dans Buffer : refait et programmé tout seul dès qu'elle y est (a_reprendre)
     except Exception as x:                                # noqa: BLE001
         log.exception("film %s", nom)
-        e[nom] = {"statut": "raté", "erreur": str(x)[-400:]}
+        e[nom] = {**({"repris": True} if e.get(nom, {}).get("repris") else {}), "statut": "raté", "erreur": str(x)[-400:]}
         txt = f"❌ Film « {nom} » : {str(x)[:300]}"
     write_json(ETAT, {**read_json(ETAT, {}), nom: e[nom]})
     return txt
@@ -256,6 +263,9 @@ def _mirabilium(nom: str, f: dict, film: Path, quand: str) -> str:
     shutil.copy(film, d / "video.mp4")
     _sh(["ffmpeg", "-y", "-v", "error", "-ss", str(f.get("couverture", 1.0)), "-i", film, "-frames:v", "1", "-q:v", "2", d / "couverture.jpg"], d)
     base = {"titre": f["titre"], "programmer": quand}
+    from .croissance import pub_film
+    if y := f["publie"].get("youtube"):                   # pub du dernier film long, description et premier commentaire
+        f = {**f, "publie": {**f["publie"], "youtube": {**y, "description": pub_film(y.get("description", "")), "premier_commentaire": pub_film(y.get("premier_commentaire", ""))}}}
     write_json(d / "meta.json", {"chaine": f["chaine"], "theme": "3D", **{p: {**base, **f["publie"][p]} for p in ("youtube", "tiktok", "instagram") if p in f["publie"]}})
     return poster.run(nom) + f"\nPrévu {dire(quand)}."
 
