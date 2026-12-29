@@ -1,0 +1,19 @@
+{
+  "note": 8,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 6,
+      "detail": "Le texte 'And shoots into' est partiellement superposé par la barre transversale des buts."
+    },
+    {
+      "type": "texte_illisible",
+      "image": 8,
+      "detail": "Le texte 'It counts double.' est placé sur la ligne de but blanche, ce qui nuit légèrement à la lisibilité."
+    }
+  ],
+  "conseils": [
+    "Vérifiez systématiquement que les sous-titres générés par code ne se superposent jamais aux lignes blanches du terrain ou aux barres des buts.",
+    "Maintenez une cohérence visuelle de la taille des personnages et des angles de caméra pour fluidifier la lecture sur mobile."
+  ]
+}
