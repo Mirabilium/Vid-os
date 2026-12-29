@@ -211,6 +211,8 @@ def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:
     from . import buffer_youtube
     from .rotation import reserver_short
     quand = reserver_short(nom, f["chaine"])
+    if f["chaine"] == chaines.ICI and f.get("accord"):    # le propriétaire a dit oui à CE Short : YouTube, TikTok et Instagram, une seule fois (data/postes.json)
+        return _mirabilium(nom, f, film, quand)
     if ch.get("validation") != "aucune":
         return f"📱 Short « {f['titre']} » prêt. Il attend ton accord."
     try:
@@ -220,6 +222,17 @@ def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:
     except Exception as e:                                # noqa: BLE001
         return f"⚠️ {ch['nom']} : « {f['titre']} » n'est pas parti ({str(e)[:200]}). La vidéo est juste au-dessus, à mettre en ligne {dire(quand)}."
     return f"📱 {ch['nom']} : « {f['titre']} » est prêt, à mettre en ligne {dire(quand)}. La vidéo est juste au-dessus.\nTitre :\n{f['titre']}\n\nDescription :\n{f['description']}"
+
+
+def _mirabilium(nom: str, f: dict, film: Path, quand: str) -> str:
+    from . import poster
+    d = ROOT / "a_publier" / nom                          # jamais envoyé dans le dépôt : l'usine n'enregistre que data/
+    d.mkdir(parents=True, exist_ok=True)
+    shutil.copy(film, d / "video.mp4")
+    _sh(["ffmpeg", "-y", "-v", "error", "-ss", str(f.get("couverture", 1.0)), "-i", film, "-frames:v", "1", "-q:v", "2", d / "couverture.jpg"], d)
+    base = {"titre": f["titre"], "programmer": quand}
+    write_json(d / "meta.json", {"chaine": f["chaine"], "theme": "3D", **{p: {**base, **f["publie"][p]} for p in ("youtube", "tiktok", "instagram") if p in f["publie"]}})
+    return poster.run(nom) + f"\nPrévu {dire(quand)}."
 
 
 def _chapitres(f: dict, lignes: list[dict]) -> str:

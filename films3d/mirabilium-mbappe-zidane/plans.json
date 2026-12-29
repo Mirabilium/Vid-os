@@ -1,357 +1,314 @@
 {
-  "langue": "en",
-  "voix": {
-    "T": "mbappeK",
-    "V": "zidane"
-  },
-  "musique": [
-    [
-      "0.0",
-      "com"
-    ],
-    [
-      "0.2",
-      "piano"
-    ],
-    [
-      "0.4",
-      "com"
-    ],
-    [
-      "0.8",
-      "chaud"
-    ],
-    [
-      "0.9",
-      "piano"
-    ],
-    [
-      "0.10",
-      "tension"
-    ],
-    [
-      "0.12",
-      "espoir"
-    ]
+ "langue": "en",
+ "voix": {},
+ "musique": [
+  [
+   "0.0",
+   "com"
   ],
-  "plans": [
-    {
-      "l": "0.0",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "large",
-      "qui": [
-        {
-          "n": "zidane",
-          "ou": "centre",
-          "pose": "montre",
-          "e": "content"
-        },
-        {
-          "n": "mbappeK",
-          "ou": "gauche",
-          "pose": "mains_bouche",
-          "e": "surpris"
-        }
-      ],
-      "objets": [
-        {
-          "n": "voiture",
-          "ou": "loin_droite"
-        }
-      ]
-    },
-    {
-      "l": "0.0",
-      "apres": 1.7,
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "gros",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "mains_bouche",
-          "e": "surpris"
-        }
-      ],
-      "objets": [],
-      "mot": "ZIDANE ?!",
-      "mot_couleur": "jaune"
-    },
-    {
-      "l": "0.1",
-      "decor": "stade",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "fete",
-          "e": "rire"
-        }
-      ],
-      "objets": [],
-      "mot": "13 YEARS OLD",
-      "mot_couleur": "jaune"
-    },
-    {
-      "l": "0.2",
-      "decor": "chambre",
-      "lumiere": "nuit",
-      "cadre": "large",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "assis",
-          "e": "surpris"
-        }
-      ],
-      "objets": [
-        {
-          "n": "ballon",
-          "ou": "droite"
-        }
-      ],
-      "fondu": true
-    },
-    {
-      "l": "0.3",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "zidane",
-          "ou": "centre",
-          "pose": "croise",
-          "e": "content"
-        }
-      ],
-      "objets": [
-        {
-          "n": "voiture",
-          "ou": "loin_droite"
-        }
-      ],
-      "fondu": true
-    },
-    {
-      "l": "0.4",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "large",
-      "qui": [
-        {
-          "n": "zidane",
-          "ou": "gauche",
-          "pose": "montre",
-          "e": "content"
-        },
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "debout",
-          "e": "surpris"
-        }
-      ],
-      "objets": [
-        {
-          "n": "voiture",
-          "ou": "loin_droite"
-        }
-      ]
-    },
-    {
-      "l": "0.5",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "gros",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "debout",
-          "e": "doute"
-        }
-      ],
-      "objets": []
-    },
-    {
-      "l": "0.6",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "gros",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "montre",
-          "e": "aie"
-        }
-      ],
-      "objets": []
-    },
-    {
-      "l": "0.6",
-      "apres": 1.2,
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "gauche",
-          "pose": "debout",
-          "e": "doute"
-        }
-      ],
-      "objets": [
-        {
-          "n": "chaussure",
-          "ou": "droite",
-          "taille": 1.8
-        }
-      ],
-      "mot": "SHOES ?",
-      "mot_couleur": "jaune"
-    },
-    {
-      "l": "0.7",
-      "decor": "rue",
-      "lumiere": "jour",
-      "cadre": "gros",
-      "qui": [
-        {
-          "n": "zidane",
-          "ou": "centre",
-          "pose": "bras_ouverts",
-          "e": "rire"
-        }
-      ],
-      "objets": []
-    },
-    {
-      "l": "0.8",
-      "decor": "rue",
-      "lumiere": "soir",
-      "cadre": "large",
-      "qui": [],
-      "objets": [
-        {
-          "n": "voiture",
-          "ou": "centre",
-          "anim": "part"
-        }
-      ]
-    },
-    {
-      "l": "0.9",
-      "decor": "entree",
-      "lumiere": "soir",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "mbappeK",
-          "ou": "centre",
-          "pose": "debout",
-          "e": "triste"
-        }
-      ],
-      "objets": [
-        {
-          "n": "valise",
-          "ou": "droite"
-        }
-      ],
-      "fondu": true
-    },
-    {
-      "l": "0.10",
-      "decor": "stade",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "man",
-          "ou": "gauche",
-          "pose": "cherche",
-          "e": "doute"
-        }
-      ],
-      "objets": [
-        {
-          "n": "panneau",
-          "ou": "droite",
-          "texte": "COACH WANTED"
-        }
-      ],
-      "mot": "2026",
-      "mot_couleur": "jaune",
-      "fondu": true
-    },
-    {
-      "l": "0.11",
-      "decor": "stade",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "mbappe",
-          "ou": "centre",
-          "pose": "marche",
-          "e": "fier"
-        }
-      ],
-      "objets": [],
-      "mot": "CAPTAIN",
-      "mot_couleur": "jaune"
-    },
-    {
-      "l": "0.12",
-      "decor": "stade",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "zidaneF",
-          "ou": "centre",
-          "pose": "croise",
-          "e": "malin"
-        }
-      ],
-      "objets": [],
-      "effet": "rayons"
-    },
-    {
-      "l": "0.13",
-      "decor": "stade",
-      "lumiere": "jour",
-      "cadre": "moyen",
-      "qui": [
-        {
-          "n": "zidaneF",
-          "ou": "gauche",
-          "pose": "hanches",
-          "e": "rire"
-        },
-        {
-          "n": "mbappe",
-          "ou": "droite",
-          "pose": "montre",
-          "e": "rire"
-        }
-      ],
-      "objets": [
-        {
-          "n": "chaussure",
-          "ou": "centre",
-          "taille": 1.2
-        }
-      ],
-      "effet": "confettis"
-    }
+  [
+   "0.2",
+   "tension"
+  ],
+  [
+   "0.3",
+   "chaud"
+  ],
+  [
+   "0.4",
+   "drive"
+  ],
+  [
+   "0.5",
+   "espoir"
+  ],
+  [
+   "0.7",
+   "silence"
+  ],
+  [
+   "0.8",
+   "com"
+  ],
+  [
+   "0.9",
+   "silence"
+  ],
+  [
+   "0.11",
+   "com"
+  ],
+  [
+   "0.12",
+   "drive"
+  ],
+  [
+   "0.13",
+   "tension"
+  ],
+  [
+   "0.14",
+   "com"
   ]
+ ],
+ "plans": [],
+ "bruits": [
+  [
+   "0.0",
+   0,
+   "portiere",
+   0.35
+  ],
+  [
+   "0.0",
+   0.1,
+   "ding",
+   0.1
+  ],
+  [
+   "0.0",
+   1.5,
+   "impact",
+   0.22
+  ],
+  [
+   "0.0",
+   3.0,
+   "boing",
+   0.1
+  ],
+  [
+   "0.0",
+   3.7,
+   "goutte",
+   0.22
+  ],
+  [
+   "0.0",
+   0,
+   "oiseaux",
+   0.05,
+   4
+  ],
+  [
+   "0.1",
+   0.1,
+   "sonnerie",
+   0.22
+  ],
+  [
+   "0.1",
+   0.9,
+   "sonnerie",
+   0.22
+  ],
+  [
+   "0.1",
+   0.0,
+   "rebond",
+   0.1
+  ],
+  [
+   "0.1",
+   1.9,
+   "souffle",
+   0.2,
+   0.35
+  ],
+  [
+   "0.2",
+   1.2,
+   "monte",
+   0.14
+  ],
+  [
+   "0.2",
+   2.7,
+   "boing",
+   0.13
+  ],
+  [
+   "0.2",
+   3.1,
+   "impact",
+   0.18
+  ],
+  [
+   "0.3",
+   0.05,
+   "ding",
+   0.14
+  ],
+  [
+   "0.4",
+   0,
+   "pas",
+   0.12,
+   1.5
+  ],
+  [
+   "0.4",
+   1.45,
+   "souffle",
+   0.22,
+   0.3
+  ],
+  [
+   "0.4",
+   1.9,
+   "ding",
+   0.1
+  ],
+  [
+   "0.5",
+   0,
+   "gong",
+   0.28
+  ],
+  [
+   "0.6",
+   0.35,
+   "portiere",
+   0.4
+  ],
+  [
+   "0.6",
+   0.8,
+   "ding",
+   0.1
+  ],
+  [
+   "0.7",
+   0,
+   "descend",
+   0.14
+  ],
+  [
+   "0.7",
+   0.3,
+   "tictac",
+   0.2,
+   1.5
+  ],
+  [
+   "0.8",
+   0.0,
+   "ding",
+   0.14
+  ],
+  [
+   "0.8",
+   1.45,
+   "prout",
+   0.1
+  ],
+  [
+   "0.8",
+   2.0,
+   "goutte",
+   0.25
+  ],
+  [
+   "0.9",
+   1.35,
+   "tictac",
+   0.14,
+   1.2
+  ],
+  [
+   "0.9",
+   1.5,
+   "corbeau",
+   0.07
+  ],
+  [
+   "0.10",
+   0,
+   "boing",
+   0.07
+  ],
+  [
+   "0.11",
+   0.1,
+   "impact",
+   0.18
+  ],
+  [
+   "0.11",
+   0.55,
+   "tremble",
+   0.05,
+   0.8
+  ],
+  [
+   "0.11",
+   1.7,
+   "boing",
+   0.12
+  ],
+  [
+   "0.12",
+   -0.95,
+   "vroum",
+   0.16,
+   1.2
+  ],
+  [
+   "0.12",
+   -0.5,
+   "pop",
+   0.2
+  ],
+  [
+   "0.12",
+   0,
+   "gong",
+   0.22
+  ],
+  [
+   "0.12",
+   0,
+   "foule",
+   0.1,
+   9
+  ],
+  [
+   "0.12",
+   2.35,
+   "impact",
+   0.2
+  ],
+  [
+   "0.13",
+   0.0,
+   "souffle",
+   0.22,
+   0.4
+  ],
+  [
+   "0.13",
+   0.5,
+   "ding",
+   0.16
+  ],
+  [
+   "0.14",
+   0.0,
+   "pop",
+   0.18
+  ],
+  [
+   "0.14",
+   1.8,
+   "impact",
+   0.24
+  ],
+  [
+   "0.14",
+   1.9,
+   "applaud",
+   0.1,
+   2.4
+  ]
+ ]
 }

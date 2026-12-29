@@ -108,7 +108,7 @@ reponses:                       # réponses automatiques aux commentaires sous n
   max_jour: 20
 
 longs:                          # 29/12/2026 : 2 films longs par jour, une chaîne différente à chaque fois (usine/rotation.py)
-  shorts: {pompon: "17:00", pancake: "20:00"}   # un Short par jour et par chaîne (usine/ville.py)
+  shorts: {pompon: "17:00", pancake: "20:00", mirabilium: "12:00"}   # un Short par jour et par chaîne (usine/ville.py)
   ecriture: [pompon, pancake]     # chaînes dont l'usine écrit aussi les films longs (usine/filmauto.py). [] pour arrêter
   buffer: false                   # true : les films de ces chaînes partent seuls par Buffer, mais sans miniature (à poser à la main après)
   reserve: 4                      # films d'avance : en dessous, un nouveau par jour au plus
