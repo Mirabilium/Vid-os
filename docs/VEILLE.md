@@ -15,6 +15,7 @@
 | Formules | formules.py | 9 vidéos regardées et 1 film relu par jour, Gemini | gagnantes et ratées décrites avec la même fiche ; recette comptée par le programme, donnée au stratège et à l'écriture des films longs de Mirabilium ; nos textes de films relus devant elle (conseils seulement) |
 | Sentinelles | antennes.veiller | non | jusqu'à 100 chaînes relues toutes les 6 h ; une vidéo de moins de 48 h qui a déjà 2 fois sa chaîne est signalée (Telegram à partir de 5 fois, un message par jour au plus) |
 | Éclaireurs | antennes.recherche_du_jour | non | invente une recherche par équipe et par jour à partir des titres gagnants ; gardée si elle trouve au moins 2 vidéos neuves par essai |
+| Shorts de foot | COURTS `mirabilium_shorts` | non | mêmes agents pour les Shorts de Mirabilium ; ce qui bouge est donné au rédacteur (`foot._antennes`) |
 | Demandes du public | antennes.demandes | 1 appel Gemini | commentaires les plus aimés : ce que les gens réclament, preuves recomptées |
 | Ailleurs | antennes.ailleurs | non | 2 recherches par jour dans 9 autres langues : la mécanique qui marche là-bas et pas encore ici |
 | Curiosité | antennes.curiosite | non | pages Wikipédia dont les lectures bondissent (anglais, français) |

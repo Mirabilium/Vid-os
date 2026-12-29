@@ -96,7 +96,7 @@ def _expressions(titres: list[tuple[str, str]], connues: list[str]) -> list[str]
     """Suites de 2 à 4 mots reprises par 2 chaînes ou plus, et que nos recherches ne contiennent pas encore."""
     vues, deja = defaultdict(set), [api.mots(q) for q in connues]
     for cid, t in titres:
-        M = re.findall(r"[^\W_]+(?:['’][^\W_]+)?", t.lower())
+        M = re.findall(r"[^\W_]+(?:['’][^\W_]+)?", re.sub(r"#\S+|\b(shorts?|viral|trending|edit)\b", " | ", t.lower()).replace("|", " "))
         for n in (4, 3, 2):
             for i in range(len(M) - n + 1):
                 q = M[i:i + n]

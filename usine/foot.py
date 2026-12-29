@@ -219,6 +219,15 @@ Types de plan :
 - {"type":"texte","lignes":["*2 YEARS*","LATER."]} : carton de transition.""",
 }
 
+def _antennes() -> str:
+    """Ce que la veille voit bouger aujourd'hui dans les Shorts de foot. Un fichier absent ou cassé n'arrête jamais une vidéo."""
+    try:
+        from .veille import antennes, formules
+        return "\n".join(x for x in (antennes.pour_redacteur("mirabilium_shorts"), formules.pour_redacteur("mirabilium_shorts")) if x)
+    except Exception:
+        return ""
+
+
 SCHEMA_BASKET = """PLANS (look « tableau » : demi-terrain NBA vu du dessus, unités en PIEDS, x = 0-50 de gauche à droite, y = 0-47,
 y = 0 = ligne de fond sous le panier, panier en (25, 5.25), ligne médiane à y = 47. Équipe A (orange) attaque, B (violette) défend).
 Repères : raquette x 17-33, y 0-19 ; lancer franc y=19 ; ligne à 3 points : corners x 3 et 47 (y 0-14), sommet (25, 29) ;
@@ -583,6 +592,7 @@ def write(keyword: str, concept: dict, facts: dict, run, critique: str | None = 
 {chr(10).join("- " + x for x in lessons()[1].get(keyword, []))}
 {writer.recipe_guide()}
 {niche.constructions() if sport(keyword) != "basket" else ""}
+{_antennes() if sport(keyword) != "basket" else ""}
 {schema(keyword)}
 {COMPTEUR if veut_compteur(keyword, concept) else ""}
 {consigne_triple(look) if veut_triple(keyword, concept) else ""}

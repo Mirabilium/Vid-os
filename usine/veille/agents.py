@@ -6,6 +6,7 @@ import statistics as st
 from collections import Counter
 
 from ..core import log, read_json, write_json
+from ..niche import AUTRES_SPORTS
 from . import antennes, api, methodes, signaux
 from .api import DOSSIER, Budget
 
@@ -17,8 +18,8 @@ EQUIPES = {
     "pompon": ("fr", ("et si tu histoire animée", "et si ta famille histoire animée", "et si tout le monde sauf toi", "imagine que tu te réveilles animation")),
     "mirabilium": ("en", ("football what if animated", "football story explained", "football legend story documentary", "football tactics masterclass explained")),
 }
-# Shorts à étudier pour les chaînes 3D (recette seulement : usine/ville.py les écrit)
-COURTS = {"pompon_shorts": ("fr", ("dans cette ville animation", "dans ma ville histoire animée", "et si tu animation courte")), "pancake_shorts": ("en", ("in this town animated", "the city where animated story", "what if you animated short"))}
+# Shorts à étudier : la recette sert à usine/ville.py (chaînes 3D) et à usine/foot.py (Mirabilium)
+COURTS = {"mirabilium_shorts": ("en", ("what if you ronaldo messi", "football story animated", "soccer what would you do")), "pompon_shorts": ("fr", ("dans cette ville animation", "dans ma ville histoire animée", "et si tu animation courte")), "pancake_shorts": ("en", ("in this town animated", "the city where animated story", "what if you animated short"))}
 # niches surveillées pour d'autres chaînes : 5 par jour, à tour de rôle
 MARCHES = {
     "what if (histoire)": "what if you animated story", "survivre à": "how long would you survive", "chaque X expliqué": "every type explained in minutes", "avions et accidents": "plane crash explained animation", "horreur animée": "animated horror stories",
@@ -66,7 +67,7 @@ def tendances(b: Budget) -> list[dict]:
         if essai:
             antennes.noter_recherche(eq, essai, sum(v["id"] in trouve and v["vues"] >= MIN_VUES for v in V))
         for v in sorted(V, key=lambda v: -api.viralite(v)):
-            if eq in COURTS and v["duree"] > 180:
+            if (eq in COURTS and v["duree"] > 180) or (eq.startswith("mirabilium") and AUTRES_SPORTS.search(v["titre"])):
                 continue
             if v["vues"] >= MIN_VUES and len(par.setdefault(v["cid"], [])) < 3:      # une seule grosse chaîne ne fait pas une tendance
                 par[v["cid"]].append(v)
