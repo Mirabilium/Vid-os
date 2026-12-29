@@ -28,7 +28,7 @@ def noter_lancement() -> None:
 
 def tourner() -> str:
     """Un agent qui rate est noté dans le rapport et n'arrête pas les autres."""
-    from . import agents, api, creation, memoire, methodes, rapport, signaux, tableau
+    from . import agents, api, creation, formules, memoire, methodes, rapport, signaux, tableau
     b, d, pannes = Budget(), {"jour": dt.date.today().isoformat()}, {}
 
     def etape(nom, f, vide):
@@ -46,12 +46,16 @@ def tourner() -> str:
     d["niches"] = etape("opportunités", lambda: agents.opportunites(b), [])
     d["chaines"] = {}
     from ..quotas import chaine
+    with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette
+        d["regardees"] = etape("formules", lambda: formules.regarder(d["tendances"], agents.EQUIPES), 0)
     for c in agents.EQUIPES:
         with chaine("veille"):                            # la veille a sa part, elle ne mange pas celle des vidéos
             d["chaines"][c] = etape(f"création {c}", lambda: creation.pour(c, b, d), {"mecaniques": [], "idees": [], "ecartees": 0})
     s = api.lire_suivi()
     with chaine("veille"):
+        d["relu"] = etape("relecture d'un film", formules.controler_film, None)
         d["miniatures"] = etape("miniatures", lambda: signaux.miniatures(d["tendances"]), [])
+    d["recettes"] = {c: etape(f"recette {c}", lambda: formules.recette(c), {"gagnantes": 0, "ratees": 0, "sure": [], "piste": [], "mecanismes": [], "accroches": [], "nombres": {}}) for c in agents.EQUIPES}
     d["faibles"] = etape("signaux faibles", lambda: signaux.faibles(s, [q for _, qs in agents.EQUIPES.values() for q in qs]), [])
     d["titres"] = etape("titres", lambda: signaux.titres(list(s.values())), [])
     d["mecanismes"] = etape("mécaniques", lambda: signaux.mecanismes(d["chaines"]), [])

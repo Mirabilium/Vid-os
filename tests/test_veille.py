@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from usine import chaines, llm, niche  # noqa: E402
 from usine import veille  # noqa: E402
-from usine.veille import agents, api, creation, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
+from usine.veille import agents, api, creation, formules, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 VUES = {}
@@ -36,6 +36,10 @@ def fausse(route, **p):
 
 
 def ia(prompt, **k):
+    if "Tu es monteur" in prompt:
+        return {**{c: v[0] for c, v in formules.CASES.items()}, "enjeu_s": 8, "relance_s": 25, "plan_s": True, "mots_min": 160, "mecanisme": "m", "accroche": "a"}
+    if "Compare NOTRE" in prompt:
+        return {"note": 70, "suit": ["x"], "corrections": [{"ou": "o", "probleme": "p", "remplacement": "r"}, "cassé"]}
     if "miniatures YouTube" in prompt:
         return {"images": [{"n": i, "personnages": "2", "texte": "aucun", "visage": "choc", "plan": "scène", "fond": "clair"} for i in range(99)] + [{"n": 1, "fond": "violet"}, "cassé"]}
     if "MÉCANIQUES qui reviennent" in prompt:
@@ -281,3 +285,31 @@ def test_tableau_protege(bac):
     h = (bac / "tableau.html").read_text()
     assert "Les 3 meilleures pistes" in h and "None" not in h
     assert "<script" not in tableau.table(["a"], [["<script>x"], [tableau.lien("i", "<script>")]])
+
+
+def _fiches(n, bien, ouv, x):
+    return [{"id": f"{bien}{i}", "cid": f"c{i % 5}", "titre": "t", "x": x, "bien": bien, "duree": 600, "jour": "2026-12-29", **{k: None for k in (*formules.CASES, *formules.NOMBRES)}, "ouverture": ouv, "fin": "victoire", "relance_s": 20 if bien else 60, "accroche": "a", "mecanisme": "m", "faiblesse": ""} for i in range(n)]
+
+
+def test_recette_compare_aux_ratees(bac, tmp_path):
+    from usine.core import write_json
+    a, b = formules.CASES["ouverture"][:2]
+    write_json(bac / "formules.json", {"pancake": _fiches(3, True, a, 5)})
+    assert not formules.recette("pancake")["sure"] and not formules.recette("pancake")["piste"]      # trop peu : aucune règle
+    write_json(bac / "formules.json", {"pancake": _fiches(6, True, a, 5) + _fiches(4, False, b, .5)})
+    r = formules.recette("pancake")
+    assert [t["quoi"] for t in r["sure"]] == ["ouverture"] and [t["quoi"] for t in r["piste"]] == ["fin"]      # la même fin partout n'explique pas le succès
+    assert r["nombres"]["relance_s"] == {"gagnantes": 20, "ratees": 60} and "RECETTE" in formules.pour_redacteur("pancake")
+    f = tmp_path / "f" / "mom"
+    f.mkdir(parents=True)
+    write_json(f / "film.json", {"chaine": "pancake", "titre": "T"})
+    (f / "texte.py").write_text('CH=[("A","""Hello."""),]\nraise SystemExit')
+    assert formules._texte(f / "texte.py") == "[A]\nHello."                 # lu, jamais exécuté
+    c = formules.controler_film(tmp_path / "f")
+    assert c["film"] == "mom" and len(c["corrections"]) == 1 and formules.controler_film(tmp_path / "f") is None
+
+
+def test_formules_gagnantes_et_ratees(bac):
+    V = [{"id": f"i{k}", "cid": f"c{k}", "titre": "t", "x": x, "duree": 700, "equipe": "pancake"} for k, x in enumerate((9, 4, 3.5, 2, .5, .2))] + [{"id": "long", "cid": "z", "titre": "t", "x": 50, "duree": 9000, "equipe": "pancake"}]
+    assert [(v["id"], b) for v, b in formules._candidats(V, "pancake", set())] == [("i0", True), ("i1", True), ("i5", False)]
+    assert formules.regarder(V, ["pancake"]) == 3 and formules.regarder(V, ["pancake"]) == 2                # jamais deux fois la même

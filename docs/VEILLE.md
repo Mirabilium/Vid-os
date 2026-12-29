@@ -12,6 +12,7 @@
 | Garde monétisation | garde.py | non | refuse une idée qui répète les derniers films, ou déjà sur une autre chaîne |
 | Chasseur de clones | creation.chasseur | non | l'idée existe-t-elle déjà ? |
 | Dépassement | signaux.depassement | non | vues divisées par la médiane des films récents de la même chaîne |
+| Formules | formules.py | 9 vidéos regardées et 1 film relu par jour, Gemini | gagnantes et ratées décrites avec la même fiche ; recette comptée par le programme, donnée au stratège et à l'écriture des films longs de Mirabilium ; nos textes de films relus devant elle (conseils seulement) |
 | Signaux faibles | signaux.faibles | non | mot repris par 3 chaînes ou plus, sur plusieurs jours ; « à confirmer » les 14 premiers jours |
 | Saturation et contradicteur | signaux.saturation, contredire | non | cherche pourquoi une niche est mauvaise : 5 points de moins par objection |
 | Titres, miniatures | signaux.titres, miniatures | miniatures : 1 appel Gemini | traits des vidéos qui dépassent leur chaîne ; pas un taux de clic |

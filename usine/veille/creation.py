@@ -5,7 +5,7 @@ import datetime as dt
 
 from .. import chaines
 from ..core import read_json, write_json
-from . import api, garde
+from . import api, formules, garde
 from .agents import EQUIPES
 from .api import DOSSIER, Budget
 
@@ -45,6 +45,7 @@ def stratege(nom: str, meca: list[dict], deja: list[str], niches: list[dict]) ->
     d = _ask(f"""Tu inventes des vidéos pour « {c['nom']} » (titres en {'français' if c['langue'] == 'fr' else 'anglais'}, le reste en français). Identité : {c['identite']}
 MÉCANIQUES PROUVÉES
 {chr(10).join(f"- {m['nom']} : {m['promesse']} ; {m['structure']} ; émotion : {m['emotion']} ({m['vues']} vues, {m['chaines']} chaînes, copies : {m['copies']})" for m in meca)}
+{formules.pour_redacteur(nom)}
 AILLEURS SUR YOUTUBE, ça marche aussi : {[n['niche'] for n in niches[:5]]}
 
 Donne {NB} idées ORIGINALES, en utilisant au moins 5 de ces méthodes, une par idée :

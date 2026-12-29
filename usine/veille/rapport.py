@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from ..chaines import toutes
 from ..core import all_runs, read_json, write_json
-from . import methodes
+from . import formules, methodes
 from .api import DOSSIER
 
 URL = "https://www.youtube.com/watch?v="
@@ -46,6 +46,11 @@ def ecrire(d: dict) -> str:
     L += ["## Petites chaînes étudiées", *([f"- {c['nom']} : {n(c['ab'])} abonnés, médiane {n(c['mediane'])} vues, {c['par_semaine']} films par semaine de {c['minutes']} min, {round(100 * c['regulier'])} % des films dépassent son nombre d'abonnés" for c in d["concurrents"]] or ["Aucune nouvelle."]), ""]
     L += ["## Nos dernières vidéos", *(nos_resultats() or ["Pas de vues relevées."]), ""]
     trait = lambda R: [f"- {r['trait']} : {r['avec']} fois la chaîne avec, {r['sans']} sans ({r['n'][0]} et {r['n'][1]} vidéos)" for r in R[:8]] or ["Pas encore 8 vidéos de chaque côté."]
+    L += ["## La recette de ce qui marche", "Vidéos regardées en entier par Gemini. Une règle demande 4 gagnantes de 3 chaînes ; « différence nette » veut dire que les ratées le font nettement moins.", ""]
+    for c, r in d["recettes"].items():
+        L += [f"### {noms.get(c, c)} ({r['gagnantes']} gagnantes, {r['ratees']} ratées étudiées)", *(["- " + x for x in formules.lignes(r)] or ["Pas encore assez de vidéos pour une règle."]), *[f"- Mécanique vue : {m}" for m in r["mecanismes"][:4]], ""]
+    if f := d["relu"]:
+        L += [f"### Notre film « {f['film']} » devant la recette : {f['note'] if f['note'] is not None else '?'}/100", *[f"- Déjà bien : {x}" for x in f["suit"]], *[f"- {x['ou']} : {x['probleme']} Proposition : {x['remplacement']}" for x in f["corrections"]], ""]
     L += ["## Signaux faibles", "Un mot repris par plusieurs chaînes sur plusieurs jours.", *([f"- {s['signal']} : {s['chaines']} chaînes dont {s['petites']} petites, {s['etat']}" for s in d["faibles"]] or ["Aucun."]), ""]
     L += ["## Titres", "Lien observé, pas une cause.", *trait(d["titres"]), "", "## Miniatures", *trait(d["miniatures"]), ""]
     L += ["## Dates à préparer", *([f"- {e['date']} (dans {e['dans']} j) : {e['quoi']} [{e['chaines']}]" for e in d["calendrier"]] or ["Rien dans les 60 jours."]), ""]
@@ -71,6 +76,11 @@ def ecrire(d: dict) -> str:
         M += [f"💡 {i['note']}/100 : {i['titre']}\n{i['concept']}" for i in x["idees"][:2]] or ["Aucune idée assez forte aujourd'hui."]
     if d["niches"]:
         M.append("\nNiches : " + ", ".join(f"{x['niche']} {x['nette']}/100" for x in d["niches"][:3]))
+    for c, r in d["recettes"].items():
+        if r["sure"]:
+            M.append(f"🧪 Recette {noms.get(c, c)} : " + " ; ".join(f"{t['valeur']}" for t in r["sure"][:3]))
+    if d["relu"] and d["relu"]["corrections"]:
+        M.append(f"✏️ Film {d['relu']['film']} : {len(d['relu']['corrections'])} correction(s) proposée(s) dans le rapport.")
     if d["methodes"].get("propose"):
         M.append(f"La méthode {d['methodes']['propose']} prédit mieux que {d['methodes']['active']} : à toi de dire si on change.")
     if d["pannes"]:

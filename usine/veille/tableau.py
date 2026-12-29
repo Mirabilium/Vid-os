@@ -5,7 +5,7 @@ from html import escape
 
 from ..chaines import toutes
 from ..core import read_json
-from . import api, methodes
+from . import api, formules, methodes
 from .rapport import URL, n
 
 CSS = """:root{--f:#f6f5f1;--c:#fff;--t:#1d1c22;--d:#66636f;--l:#e2dfd6;--a:#1f6f5c;--b:#d9efe8;--r:#a63d2a}@media(prefers-color-scheme:dark){:root{--f:#16161a;--c:#202026;--t:#efeef2;--d:#a3a0ad;--l:#34343d;--a:#6fcdb2;--b:#23443b;--r:#f0917d}}
@@ -47,6 +47,7 @@ def ecrire(d: dict) -> None:
                       + "".join(f'<p class="non">Contre : {e(o)}</p>' for o in x["contre"][:3]) + "</div>")
     H.append('<div class="trois">' + "".join(cartes) + "</div>")
     s("Idées de vidéos à nous", "Note donnée par une IA : un avis, pas une mesure.", table(["Chaîne", "Titre", "Idée", "Note", "Défaut"], [[noms.get(c, c), i["titre"], i["concept"], f"={i['note']}", i.get("defaut", "")] for c, i in idees], "Aucune idée assez forte aujourd'hui."))
+    s("La recette de ce qui marche", "Traits qui reviennent dans les vidéos gagnantes, comparées aux ratées de la même niche.", table(["Chaîne", "Étudiées", "Recette", "Mécaniques"], [[noms.get(c, c), f"={r['gagnantes']} + {r['ratees']}", ("<br>".join(e(x) for x in formules.lignes(r)) or "Pas encore assez de vidéos.",), ("<br>".join(e(x) for x in r["mecanismes"][:3]),)] for c, r in d["recettes"].items()]))
     s("Vidéos qui dépassent leur chaîne", "« Fois » = vues divisées par la médiane des films récents de la même chaîne.", table(["Vidéo", "Vues", "Abonnés", "Fois", "Âge", "Phase"], [[lien(v["id"], v["titre"]), f"={n(v['vues'])}", f"={n(v['ab'])}", f"={v.get('x') or '?'}", f"={v['heures'] / 24:.0f} j", v["phase"]] for v in sorted({v["id"]: v for v in d["tendances"]}.values(), key=lambda v: -(v.get("x") or 0))[:15]]))
     s("Signaux faibles", "Un mot repris par plusieurs chaînes sur plusieurs jours.", table(["Signal", "Chaînes", "Petites", "Vues", "État", "Exemple"], [[x["signal"], f"={x['chaines']}", f"={x['petites']}", f"={n(x['vues'])}", x["etat"], lien(x["ex"][0]["id"], x["ex"][0]["titre"])] for x in d["faibles"]]))
     s("Ce qui bouge vite", "24 dernières heures contre les 24 d'avant.", table(["Vidéo", "Vues par jour", "Fois", "Sens"], [[lien(x["id"], x["titre"]), f"={n(x['parjour'])}", f"={x['x']}", x["sens"]] for x in d["rapides"][:8]], "Il faut 48 h de relevés."))
