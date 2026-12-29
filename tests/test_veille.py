@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from usine import chaines, llm, niche  # noqa: E402
 from usine import veille  # noqa: E402
-from usine.veille import agents, antennes, api, creation, formules, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
+from usine.veille import agents, antennes, api, creation, formules, garde, memoire, methodes, percer, rapport, signaux, tableau  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 VUES = {}
@@ -23,7 +23,7 @@ def fausse(route, **p):
     if route == "search":
         return [{"id": {"videoId": f"v{rnd.randrange(400)}"}} for _ in range(p["maxResults"])]
     if route == "playlistItems":
-        return [{"contentDetails": {"videoId": f"v{i}"}} for i in range(int(p["playlistId"][2:]), 400, 13)][:30]
+        return [{"contentDetails": {"videoId": f"v{i}"}} for i in range(int(p["playlistId"][2:]) if p["playlistId"][2:].isdigit() else 3, 400, 13)][:30]
     if route == "commentThreads":
         return [{"snippet": {"topLevelComment": {"snippet": {"textDisplay": f"please do one about the grandma {i} @quelquun", "likeCount": 40}}}} for i in range(9)]
     if route == "channels":
@@ -455,3 +455,20 @@ def test_demandes_recomptees(bac):
     d = antennes.demandes(api.Budget(50), T, ["pancake"])
     assert [q["demande"] for q in d["pancake"]] == ["une suite avec la grand-mère"] and d["pancake"][0]["personnes"] == 3 and d["pancake"][0]["videos"] == 2
     assert "@quelquun" not in (bac / "demandes.json").read_text()
+
+
+def test_percer_compare_dans_la_meme_chaine(bac, monkeypatch):
+    fiche = lambda i, t, v, h=200: {"id": i, "titre": t, "cid": "c", "vues": v, "heures": h, "duree": 60}
+    V = [fiche(f"a{i}", f"Race a giant {i}", 100_000 + i) for i in range(6)] + [fiche(f"b{i}", f"Small steps {i}", 100 + i) for i in range(6)] + [fiche("jeune", "Race a giant now", 1, 5)]
+    monkeypatch.setattr(api, "videos", lambda b, ids, abonnes=True: V)
+    monkeypatch.setattr(percer, "_chaines", lambda: {f"UC{i}": "mirabilium" if i < 2 else "pancake" for i in range(6)})
+    assert percer.mesurer(api.Budget()) == 6
+    r = percer.bilan()
+    g = next(t for t in r["traits"] if t["trait"] == "géant ou énorme quantité")
+    assert r["chaines"] == 6 and r["videos"] == 72 and g["ecart"] == 50 and g["sur"]       # la vidéo de 5 h n'est pas comptée
+    assert "[sûr]" in percer.pour_redacteur("pancake_shorts") and "FOOT" in percer.pour_redacteur("mirabilium_shorts") and "FOOT" not in percer.pour_redacteur("pompon")
+    assert "Shorts de 6 chaînes" in percer.en_clair()[0]
+
+
+def test_percer_vide_ne_bloque_rien(bac):
+    assert percer.bilan()["traits"] == [] and percer.pour_redacteur("pompon").startswith("CE QUI SÉPARE") and percer.en_clair() == ["Première mesure au prochain passage."]

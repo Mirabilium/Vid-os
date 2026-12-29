@@ -1,6 +1,6 @@
 """Studio de veille YouTube : des agents qui se passent le relais une fois par jour. Mode d'emploi : docs/VEILLE.md.
 
-mesures (API, sans IA) : tendances et dépassement -> antennes (sentinelles, éclaireurs, ailleurs, curiosité) -> durable -> concurrents -> opportunités et saturation -> contradicteur -> signaux faibles
+mesures (API, sans IA) : tendances et dépassement -> antennes (sentinelles, éclaireurs, ailleurs, curiosité) -> percer (gagnantes et ratées d'une même chaîne) -> durable -> concurrents -> opportunités et saturation -> contradicteur -> signaux faibles
 création (Gemini)      : demandes du public -> analyste -> stratège -> juge -> chasseur de clones (API) ; miniatures
 mémoire (sans IA)      : prédictions -> vérification -> autopsies -> comparaison des méthodes -> rapport et tableau de bord
 
@@ -28,7 +28,7 @@ def noter_lancement() -> None:
 
 def tourner() -> str:
     """Un agent qui rate est noté dans le rapport et n'arrête pas les autres."""
-    from . import agents, antennes, api, creation, formules, memoire, methodes, rapport, signaux, tableau
+    from . import agents, antennes, api, creation, formules, memoire, methodes, percer, rapport, signaux, tableau
     b, d, pannes = Budget(), {"jour": dt.date.today().isoformat()}, {}
 
     def etape(nom, f, vide):
@@ -48,6 +48,7 @@ def tourner() -> str:
     d["durable"] = etape("durable", lambda: agents.durable(b), [])
     d["concurrents"] = etape("concurrents", lambda: agents.concurrents(b, d["tendances"]), [])
     d["niches"] = etape("opportunités", lambda: agents.opportunites(b), [])
+    d["percer"] = etape("percer ou rater", lambda: percer.mesurer(b), 0)
     d["chaines"] = {}
     from ..quotas import chaine
     with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette

@@ -62,7 +62,7 @@ def juge(nom: str, idees: list[dict]) -> list[dict]:
     c = chaines.toutes()[nom]
     d = _ask(f"""Tu es un juge sévère, tu n'as pas écrit ces idées. Chaîne « {c['nom']} » : {c['identite']}
 {[{'n': k, **{x: i.get(x) for x in ('titre', 'concept', 'ouverture', 'escalade', 'fin', 'miniature', 'replique')}} for k, i in enumerate(idees)]}
-Note sur 100 : envie de cliquer 30, envie de savoir la suite 25, compris en 2 secondes 15, escalade 15, émotion de fin 15. Une idée correcte vaut 60. Au-dessus de 80, elle doit être évidente.
+Note sur 100 : comprise en 1 seconde sans explication, une chose que tout le monde a vécue + UNE seule bizarrerie 30, envie de cliquer 20, envie de savoir la suite 20, escalade 15, détail du début qui paie à la fin 15. Une idée qui a besoin de deux règles ou d'un monde à expliquer ne dépasse pas 50. Une idée correcte vaut 60. Au-dessus de 80, elle doit être évidente.
 {garde.pour_redacteur(nom)}
 "repetitif" : de 0 (tout est différent des derniers films) à 10 (même histoire au fond, seul le décor change).
 JSON : {{"notes":[{{"n":0,"note":0,"repetitif":0,"defaut":"le plus gros défaut, une phrase"}}]}}""", 0.2)

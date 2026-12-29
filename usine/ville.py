@@ -97,13 +97,13 @@ Personnages disponibles : {({k: v[1] for k, v in T['qui'].items()})}
 {antennes.pour_redacteur(ch + '_shorts')}
 
 Invente 6 règles très différentes, puis écris un texte complet pour les 3 meilleures.
-Une bonne règle : se comprend en une seconde ; se VOIT (quelqu'un s'envole, une maison s'en va, les gens rétrécissent) ; touche quelque chose que tout le monde vit (famille, école, manque, mensonge, politesse) ; a un prix cruel mais doux.
+Une bonne règle : se comprend en une seconde ; se VOIT (quelqu'un s'envole, une maison s'en va, les gens rétrécissent) ; part d'une chose que tout le monde a vécue (un jeu de cour de récré, son prénom, son crush, sa mère, sa chaise, un câlin) et y ajoute UNE seule bizarrerie ; a un prix cruel mais doux. S'il faut expliquer une deuxième règle, l'idée est mauvaise.
 Structure de 60 à 80 secondes ({MOTS[0] + 15} à {MOTS[1] - 25} mots, {LIGNES[0] + 2} à {LIGNES[1] - 4} lignes, une phrase courte par ligne) :
 1. Ligne 1 : « {T['phrase']} … » + la règle. Ligne 2 : ce qui arrive si on l'oublie, en image, tout de suite.
 2. Deux ou trois exemples drôles de la vie avec cette règle, de plus en plus fous.
 3. Au tiers : le problème du héros avec QUELQU'UN qu'il aime. Une vraie envie, un vrai risque.
 4. Il désobéit ou il triche. Ça tourne mal, en grand.
-5. Une idée maligne qui utilise la règle elle-même (jamais un miracle, jamais un discours).
+5. Une idée maligne qui utilise la règle elle-même ET un détail banal déjà montré dans les cinq premières lignes (jamais un miracle, jamais un discours).
 6. Dernière ligne : une petite phrase qui retourne la règle, drôle ou tendre, et qui donne envie de revoir le début.
 Interdits : question au public, « abonne-toi », morale expliquée, vraie personne, marque, violence, un chiffre écrit en chiffres, une idée déjà vue ailleurs (« 3 mots par jour », « tenir la main contre le vent », « celui qui te manque t'attire », « portail ouvert »).
 Déjà faits, à ne pas refaire : {[f['regle'] for f in F][-60:] or 'aucun'}
@@ -120,7 +120,7 @@ JSON : {{"textes":[{{"regle":"la règle en une phrase","titre":"60 signes au plu
         raise ValueError(f"aucun texte valable : {[x['defauts'] for x in X]}")
     n = _ask(f"""Juge sévère, tu n'as rien écrit. {len(bons)} textes de Shorts animés :
 {json.dumps([{'n': k, 'regle': x['regle'], 'lignes': x['lignes']} for k, x in enumerate(bons)], ensure_ascii=False)}
-Note sur 100 : la règle se comprend et se voit en 2 secondes 25 ; chaque phrase donne une image 20 ; on veut savoir la suite 20 ; humour ou émotion vraie 20 ; fin surprenante et logique 15. Un texte correct vaut 65. Enlève 20 si la règle se contredit.
+Note sur 100 : une chose connue de tous + une seule bizarrerie, comprise en 1 seconde 25 ; chaque phrase donne une image 20 ; on veut savoir la suite 20 ; humour ou émotion vraie 20 ; fin surprenante, qui sert d'un détail du début 15. Un texte correct vaut 65. Enlève 20 si la règle se contredit.
 JSON : {{"notes":[{{"n":0,"note":0,"defaut":"une phrase"}}]}}""", 0.2)
     N = {z.get("n"): z for z in n.get("notes", []) if isinstance(z, dict)}
     for k, x in enumerate(bons):

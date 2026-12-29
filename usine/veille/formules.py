@@ -101,10 +101,12 @@ def lignes(r: dict) -> list[str]:
 
 
 def pour_redacteur(eq: str) -> str:
-    r = recette(eq)
+    """Ce qui sépare gagnantes et ratées d'une même chaîne, puis la recette de la niche dès qu'elle existe."""
+    from . import percer
+    r, base = recette(eq), percer.pour_redacteur(eq)
     if not r["mecanismes"]:
-        return ""
-    return ("RECETTE DES VIDÉOS QUI MARCHENT DANS CETTE NICHE (construction seulement ; à appliquer à une histoire à nous, sans rendre nos films identiques entre eux) :\n" + "\n".join("- " + l for l in lignes(r)) + "\nMécaniques vues : " + " ; ".join(r["mecanismes"][:4]))
+        return base
+    return base + "\n" + ("RECETTE DES VIDÉOS QUI MARCHENT DANS CETTE NICHE (construction seulement ; à appliquer à une histoire à nous, sans rendre nos films identiques entre eux) :\n" + "\n".join("- " + l for l in lignes(r)) + "\nMécaniques vues : " + " ; ".join(r["mecanismes"][:4]))
 
 
 # ------------------------------------------------------------------ nos films devant la recette

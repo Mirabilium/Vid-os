@@ -219,6 +219,16 @@ Types de plan :
 - {"type":"texte","lignes":["*2 YEARS*","LATER."]} : carton de transition.""",
 }
 
+def _percer() -> str:
+    """Ce qui sépare une vidéo qui perce d'une ratée de la même chaîne : sert dès le choix du sujet."""
+    try:
+        from .veille import percer
+        return percer.pour_redacteur("mirabilium_shorts")
+    except Exception as e:                                # un fichier cassé n'arrête jamais une vidéo
+        log.warning("percer : %s", str(e)[:100])
+        return ""
+
+
 def _antennes() -> str:
     """Ce que la veille voit bouger aujourd'hui dans les Shorts de foot. Un fichier absent ou cassé n'arrête jamais une vidéo."""
     try:
@@ -448,6 +458,7 @@ et reconnaissable. Format du jour : {keyword}.
 {niche.pour_redacteur() if not sujet and sp != "basket" else ""}
 {radar.pour_redacteur() if not sujet and look != "tableau" else ""}
 {statsniche.pour_redacteur() if not sujet else ""}
+{_percer() if not sujet and sp != "basket" else ""}
 Sujets déjà faits (ne pas refaire) : {json.dumps(recent_titles(), ensure_ascii=False)}
 {"Idées refusées ces derniers jours (interdit de les reprendre, et change de joueur ET d'équipe) : " + json.dumps(rates, ensure_ascii=False) if rates else ""}
 {"Pour un débat : recherche_wikipedia = 1 article par camp (les 2 joueurs ou les 2 équipes)." if base(keyword) == "DEBAT" else ""}

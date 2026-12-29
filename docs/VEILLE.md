@@ -16,6 +16,7 @@
 | Sentinelles | antennes.veiller | non | jusqu'à 100 chaînes relues toutes les 6 h ; une vidéo de moins de 48 h qui a déjà 2 fois sa chaîne est signalée (Telegram à partir de 5 fois, un message par jour au plus) |
 | Éclaireurs | antennes.recherche_du_jour | non | invente une recherche par équipe et par jour à partir des titres gagnants ; gardée si elle trouve au moins 2 vidéos neuves par essai |
 | Shorts de foot | COURTS `mirabilium_shorts` | non | mêmes agents pour les Shorts de Mirabilium ; ce qui bouge est donné au rédacteur (`foot._antennes`) |
+| Percer ou rater | percer.mesurer | non | 40 chaînes par jour : chaque Short est classé dans SA chaîne, puis on compare avec et sans 14 traits (tu, crush, géant, suite, grand club…). « Sûr » = écart très au-dessus du hasard et vrai dans 7 chaînes sur 10. Donné à tout ce qui écrit et au juge |
 | Demandes du public | antennes.demandes | 1 appel Gemini | commentaires les plus aimés : ce que les gens réclament, preuves recomptées |
 | Ailleurs | antennes.ailleurs | non | 2 recherches par jour dans 9 autres langues : la mécanique qui marche là-bas et pas encore ici |
 | Curiosité | antennes.curiosite | non | pages Wikipédia dont les lectures bondissent (anglais, français) |
