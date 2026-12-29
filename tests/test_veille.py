@@ -313,3 +313,14 @@ def test_formules_gagnantes_et_ratees(bac):
     V = [{"id": f"i{k}", "cid": f"c{k}", "titre": "t", "x": x, "duree": 700, "equipe": "pancake"} for k, x in enumerate((9, 4, 3.5, 2, .5, .2))] + [{"id": "long", "cid": "z", "titre": "t", "x": 50, "duree": 9000, "equipe": "pancake"}]
     assert [(v["id"], b) for v, b in formules._candidats(V, "pancake", set())] == [("i0", True), ("i1", True), ("i5", False)]
     assert formules.regarder(V, ["pancake"]) == 3 and formules.regarder(V, ["pancake"]) == 2                # jamais deux fois la même
+
+
+def test_rotation(tmp_path, monkeypatch):
+    from usine import rotation as r
+    monkeypatch.setattr(r, "FILE", tmp_path / "p.json")
+    t = dt.datetime(2026, 12, 30, 10, tzinfo=r.PARIS)
+    q = [r.reserver(n, c, t)[:16] for n, c in (("a", "pompon"), ("b", "pompon"), ("c", "pancake"), ("d", "mirabilium"), ("a", "pompon"))]
+    assert q == ["2026-12-30T18:00", "2026-12-31T18:00", "2026-12-30T21:00", "2026-12-31T21:00", "2026-12-30T18:00"]
+    assert r.reserver("a", "pompon", t + dt.timedelta(days=2))[:10] == "2027-01-01"      # place ratée : la suivante
+    assert r.reserver("e", "pancake", dt.datetime(2027, 1, 5, 17, 0, tzinfo=r.PARIS))[11:16] == "21:00"      # 18 h trop proche pour l'envoi
+    assert "Réserve" in r.bilan(t) and r.dire("2026-12-30T18:00:00+01:00") == "le 30/12 à 18 h"

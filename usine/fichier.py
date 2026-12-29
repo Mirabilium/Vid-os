@@ -1,9 +1,10 @@
 """FICHIER <nom> : publie sur YouTube une vidéo longue montée à part (fichier final déjà validé par le propriétaire).
 
 Dépôt : une branche `envoi-<nom>` avec envois/<nom>/video.mp4.000, .001… (morceaux < 100 Mo), miniature.jpg et fiche.json
-{"titre", "description", "tags", "octets", "sha256", "duree"}. La branche est supprimée une fois la vidéo en ligne."""
+{"titre", "description", "tags", "octets", "sha256", "duree", "chaine", "programmer" (facultatif, avec le fuseau)}. La branche est supprimée une fois la vidéo en ligne."""
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
 import json
 import re
@@ -105,6 +106,11 @@ def publier(nom: str) -> str:
             f.setdefault("chaine", "mirabilium")
         chaine = exiger(f)                                 # bonne chaîne, sinon rien ne part
         meta = {"titre": f["titre"], "description": f["description"], "tags": f["tags"], "hashtags": [], "chaine": chaine}
+        if not f.get("programmer"):                        # sans heure choisie : la prochaine place de la rotation
+            from .rotation import reserver
+            f["programmer"] = reserver(nom, chaine)
+        if dt.datetime.fromisoformat(f["programmer"]) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=15):      # heure choisie par le propriétaire ; passée, on publie tout de suite
+            meta["programmer"] = f["programmer"]
         run.d["concept"] = {"titre": f["titre"], "format": "analyse"}
         x = run.d["videos"]["youtube_long"] = {"path": str(video), "miniature": str(mini), "duration": f["duree"], "meta": meta, "decision": "publier",
                                                "format": "long", "sujet": f["titre"], "reconstitution": True,

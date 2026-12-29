@@ -107,6 +107,9 @@ reponses:                       # réponses automatiques aux commentaires sous n
   actif: true                   # ou REPONSES OFF / ON sur Telegram
   max_jour: 20
 
+longs:                          # 29/12/2026 : 2 films longs par jour, une chaîne différente à chaque fois (usine/rotation.py)
+  creneaux: ["18:00", "21:00"]  # heure de Paris ; 18 h pour la France, 21 h = 15 h à New York
+
 posts_images:
   actif: true
   avance_h: 5                   # envoyé à Buffer 5 h avant l'heure prévue (file gratuite limitée à 10)

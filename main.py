@@ -318,6 +318,8 @@ def handle(text: str, from_poller: bool = False) -> str | None:
             return "🔭 Les agents de veille partent. Rapport dans quelques minutes." if dispatch_github("VEILLE", False, raw=True) else "❌ Impossible de lancer le workflow."
         from usine import veille
         notify.send(veille.tourner())
+        from usine import rotation
+        notify.send(rotation.bilan())
         notify.send_document("data/veille/tableau.html", "Tableau de bord : ouvre-le, les 3 meilleures pistes sont en haut.")
         return None
     if c == "MARCHE":                                      # étude de marché hors foot (data/marche.json)

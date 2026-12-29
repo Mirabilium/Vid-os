@@ -15,6 +15,7 @@ import zipfile
 from pathlib import Path
 
 from . import chaines, notify
+from .rotation import dire, reserver
 from .core import DATA, ROOT, log, read_json, write_json
 
 FILMS, ETAT = ROOT / "films3d", DATA / "films3d.json"     # {nom: {"statut": "lancé" | "prêt" | "raté", "erreur": texte}}
@@ -150,7 +151,7 @@ def _fabriquer(nom: str) -> str:
             write_json(DATA / "envois.json", {**read_json(DATA / "envois.json", {}), nom: {"statut": "a_lancer"}})
             return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min), il part sur {ch['poignee']} dans quelques minutes."
         return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nLa vidéo : {lien} (en bas, « video-longue »).\nPour la publier, réponds : FICHIER {nom}"
-    return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
+    return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\n🗓 À mettre en ligne {dire(reserver(nom, f['chaine']))}.\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
 
 
 def _chapitres(f: dict, lignes: list[dict]) -> str:
