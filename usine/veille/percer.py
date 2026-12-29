@@ -13,11 +13,16 @@ import statistics as st
 from collections import defaultdict
 
 from ..core import log, read_json, write_json
-from . import api
+from . import api, moules
 from .api import Budget
 
 PAR_JOUR, MINI, SUR, GARDE = 40, 8, 3.0, 45                 # chaînes par jour, Shorts au moins, écart au hasard exigé, jours gardés
 FOOT = {"UCfzFatDLoCXyfPgwN-3LJag": "Bola Kok Gitu?", "UC4eo9Q5Z6e7x69umVbgxVBQ": "Football Comics", "UC16phVCXcrxszELFtukTiRw": "UFYT786", "UCBQYPJex4RAxI1cKvccN26w": "Histoire2foot"}
+# chaînes de Shorts ouvertes à la main le 29/12/2026 : le vivier de départ, les sentinelles s'y ajoutent
+SHORTS = {
+    "pompon": "UCZ2u9KxS6_ly5oEJVLL7O0g UCMt_nIC81EXXozHzTySbvqg UC5tknHd-PFrqipQNrxnByIg UCG1EmTMT-iFAcKo79p2S0jA UCVMgCkEZ4m86zqXdxxI3rEQ UCsrJrNbhAUZEGt2hxv5Ax9g UC4a7muVtwrb6tx7cBy6aHCw UCTqFR7s8wQ_wHsjz6FIl8tw UCr4oRDuKQG5tVoGryb5we0w UCKAYTf8rWkFb3K5wZq83D6g UC68iOZwyTIqWWxwyRXXYGcw UC8p02uDbCnE4KJayOwu5sEg UCAraH5idpl74Qa0uMFMIZSg UCso5BlOB0VRTlfcAZwQhbmQ UCk828kGYVDFUIB6k9bLdsVQ",
+    "pancake": "UCZJG6bfHt4r-chuEw-ZzBhw UCl_AkYU6TZlKtI1yxMKVliw UC95UMwwBaJnfEN12AHoKQ1Q UChnjd1yKgHv9LCXi9f3oDvw UCfGlacn0UsjpfVImQ2udZXg UC2gmHgSnxQHHbQROWIJjqHw UC6xq9M-oji4uMbZ44c4inAA UCk-MuAd0p2_AodurTibsXeg UCRebdHSR0v4fLqEz9PkbIAw",
+}
 _r = lambda p: re.compile(p, re.I)
 TRAITS = {
     "parle à « tu »": _r(r"\b(tu|te|toi|ton|ta|tes|you|your|youre)\b|\bt['’]"),
@@ -46,6 +51,12 @@ SOCLE_FOOT = """FOOT, même méthode (4 chaînes de foot animées ou racontées)
 - Ce qui marche : la vie des SUPPORTERS et la rivalité entre très grands clubs (5 vidéos sur 5 au-dessus de leur chaîne, jusqu'à 1,8 million), puis « ce club ou cette star peut-il… ? », puis une superstar qui a peur, qui cache ou qui veut quelque chose.
 - Ce qui rate : l'anecdote d'un joueur moins connu, le règlement, le match raconté dans l'ordre. Une belle histoire avec un inconnu fait 3 000 vues ; avec Beckham et Ferguson, 1,3 million."""
 
+SOCLE_NOUS = """NOS PROPRES CHIFFRES (YouTube Studio, 39 Shorts, 29/12/2026) : ce qui décide des vues chez nous, c'est la PREMIÈRE SECONDE.
+- Part des gens qui restent au lieu de balayer : corrélation de 0,83 avec les vues. La durée (0,1) et le pourcentage regardé (0,3) ne disent presque rien.
+- Moins de 30 % restent : 130 vues. 30 à 40 % : 660. Plus de 40 % : 920. Record : 67 % pour « Neymar Outran His Own Ball », personnage 3D connu, déjà en pleine action.
+- Premières phrases qui retiennent (45 à 53 %) : UN personnage et SON impossible, courte, sans contexte : « Every keeper dives to guess. Leo never moved. » / « He never missed a single shot in his entire career. » / « Football's most famous bad haircut was a trick. »
+- Premières phrases qui font fuir (15 à 27 %) : le reproche au spectateur (« You want the starting spot, but you skip the quiet work »), la situation à expliquer (« You are leading the final in injury time, and… »), le décor avant le héros (« The entire universe is fading away… »).
+- Première image : le héros en grand, visage visible, déjà en mouvement, avec l'objet étrange. Jamais un écran vide, un texte seul, un plan de tactique ou un fondu."""
 SOCLE_LONG = """FILMS LONGS « et si tu… », même méthode (9 chaînes, 215 films, 29/12/2026) :
 - Ce qui perce : un PROCHE (mamie, mère, papi) cache quelque chose d'énorme au héros, et le public le sait avant lui : 43 millions, 12 millions, 1,8 million, 1,3 million, chez 6 chaînes différentes. Attention, « entraîné en secret » est maintenant très copié : garder le secret d'un proche, changer le secret.
 - Puis : quelqu'un de très fort qui doit passer pour normal (13 millions deux fois, 1,2 million), et une progression qu'on peut compter, avec un objet lourd ou un lieu extrême (13 et 11 millions).
@@ -60,7 +71,7 @@ def _fichier():
 def _chaines() -> dict[str, str]:
     """Chaînes de foot fixes, puis les sentinelles pas trop grosses."""
     s = read_json(api.DOSSIER / "sentinelles.json", {}).get("chaines", {})
-    return {c: "mirabilium" for c in FOOT} | {c: x.get("eq", "") for c, x in s.items() if x.get("ab", 0) < 700_000}
+    return {c: "mirabilium" for c in FOOT} | {c: eq for eq, L in SHORTS.items() for c in L.split()} | {c: x.get("eq", "") for c, x in s.items() if x.get("ab", 0) < 700_000}
 
 
 def _rangs(V: list[dict]) -> list[tuple[str, float]]:
@@ -82,7 +93,7 @@ def mesurer(b: Budget) -> int:
             log.warning("percer : %s", e)
             break
         V = [v for v in api.videos(b, ids, abonnes=False) if 0 < v["duree"] <= 180 and v["heures"] >= 72]      # une vidéo trop jeune n'a pas fini sa course
-        fiche = {"eq": connues[c], "jour": jour, "n": len(V), "t": {}}
+        fiche = {"eq": connues[c], "jour": jour, "n": len(V), "t": {}, "m": moules.reperer(V) if len(V) >= MINI else {}}
         if len(V) >= MINI:
             R, med = _rangs(V), max(st.median(v["vues"] for v in V), 1)
             for k, r in TRAITS.items():
@@ -122,7 +133,7 @@ def lignes(r: dict, surs: bool = False) -> list[str]:
 def pour_redacteur(eq: str) -> str:
     foot = eq.startswith("mirabilium")
     L = lignes(bilan("mirabilium" if foot else None), surs=True)
-    return "\n".join([SOCLE, *([SOCLE_LONG] if not eq.endswith("_shorts") and not foot else []), *([SOCLE_FOOT] if foot else []), *(["Remesuré depuis (lien, pas forcément cause) :", *["- " + x for x in L]] if L else []), "Garde la construction, jamais l'histoire, la phrase ou l'image d'une autre chaîne."])
+    return "\n".join([SOCLE, *([SOCLE_LONG] if not eq.endswith("_shorts") and not foot else []), *([SOCLE_FOOT] if foot else []), *([SOCLE_NOUS] if foot or eq.endswith("_shorts") else []), *(["Remesuré depuis (lien, pas forcément cause) :", *["- " + x for x in L]] if L else []), *([m] if (m := moules.pour_redacteur()) else []), "Garde la construction, jamais l'histoire, la phrase ou l'image d'une autre chaîne."])
 
 
 def en_clair() -> list[str]:

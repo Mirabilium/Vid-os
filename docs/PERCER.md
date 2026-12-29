@@ -43,6 +43,21 @@ Les ratés commencent par la date, la compétition et le lieu, racontent dans l'
 - Ratés chez presque tous : le pouvoir seul (invisible, se transformer, contrôler les gens), le crush sans secret.
 - Notre film « What If Your MOM SECRETLY Had Every Job on Earth? » est pile dans la première famille : à sortir en premier chez Pancake.
 
+## Chez nous : tout se joue à la première seconde (YouTube Studio, 39 Shorts)
+| Restent au lieu de balayer | Shorts | Vues (médiane) |
+|---|---|---|
+| moins de 30 % | 15 | 132 |
+| 30 à 40 % | 8 | 662 |
+| 40 à 50 % | 12 | 916 |
+| plus de 50 % | 4 | 973 |
+
+- Corrélation avec les vues : **0,83**. Pourcentage regardé : 0,32. Durée : 0,1. Notre problème n'est pas la fin des vidéos, c'est la première image et la première phrase.
+- Record : « Neymar Outran His Own Ball », 67 % (3D, mis en scène à la main). Une seule vidéo de ce type mesurée : à confirmer avec les suivantes.
+- Par dessin : pixel 38 %, scène au néon 32 %, tableau tactique 26 %.
+- Retenir : un personnage et son impossible, tout de suite. Fuir : le reproche (« You want… but you… »), le contexte, le décor avant le héros.
+- Corrigé : les Shorts 3D commençaient par un flash blanc de 0,16 seconde, donc une première image délavée. Il est enlevé partout.
+- Données : `data/veille/rester.json`. À relever une fois par semaine dans YouTube Studio (l'accès gratuit ne donne pas ce chiffre).
+
 ## Ce qui a changé chez nous
 - `usine/veille/percer.py` refait cette mesure chaque jour sur 40 chaînes et donne le résultat à tout ce qui écrit (idées, scripts de foot, Shorts « ville », films) et au juge.
 - Séries : stars et grands clubs d'abord, histoires d'inconnus à la fin.

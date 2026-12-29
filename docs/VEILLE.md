@@ -17,6 +17,7 @@
 | Éclaireurs | antennes.recherche_du_jour | non | invente une recherche par équipe et par jour à partir des titres gagnants ; gardée si elle trouve au moins 2 vidéos neuves par essai |
 | Shorts de foot | COURTS `mirabilium_shorts` | non | mêmes agents pour les Shorts de Mirabilium ; ce qui bouge est donné au rédacteur (`foot._antennes`) |
 | Percer ou rater | percer.mesurer | non | 40 chaînes par jour : chaque Short est classé dans SA chaîne, puis on compare avec et sans 14 traits (tu, crush, géant, suite, grand club…). « Sûr » = écart très au-dessus du hasard et vrai dans 7 chaînes sur 10. Donné à tout ce qui écrit et au juge |
+| Moules | moules.relever | non | dit si une tendance qu'on suit (« Dans cette ville », « What if »…) monte, tient, s'essouffle ou s'épuise : récentes contre anciennes, au même âge, dans les mêmes chaînes. Épuisée deux jours de suite : Pompon ou Pancake change de moule tout seul, message Telegram. Revenir en arrière : effacer la chaîne dans « actif » de data/veille/moules.json |
 | Demandes du public | antennes.demandes | 1 appel Gemini | commentaires les plus aimés : ce que les gens réclament, preuves recomptées |
 | Ailleurs | antennes.ailleurs | non | 2 recherches par jour dans 9 autres langues : la mécanique qui marche là-bas et pas encore ici |
 | Curiosité | antennes.curiosite | non | pages Wikipédia dont les lectures bondissent (anglais, français) |

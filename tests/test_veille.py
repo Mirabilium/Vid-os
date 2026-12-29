@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from usine import chaines, llm, niche  # noqa: E402
 from usine import veille  # noqa: E402
-from usine.veille import agents, antennes, api, creation, formules, garde, memoire, methodes, percer, rapport, signaux, tableau  # noqa: E402
+from usine.veille import agents, antennes, api, creation, formules, garde, memoire, methodes, moules, percer, rapport, signaux, tableau  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 VUES = {}
@@ -472,3 +472,35 @@ def test_percer_compare_dans_la_meme_chaine(bac, monkeypatch):
 
 def test_percer_vide_ne_bloque_rien(bac):
     assert percer.bilan()["traits"] == [] and percer.pour_redacteur("pompon").startswith("CE QUI SÉPARE") and percer.en_clair() == ["Première mesure au prochain passage."]
+
+
+def _chaines_moules(bac, recent, ancien, autre=0.5):
+    from usine.core import write_json
+    write_json(bac / "percer.json", {"chaines": {f"c{i}": {"eq": "pompon", "jour": "2026-12-29", "n": 20, "t": {}, "m": {"ville_fr": {"r": [recent] * 4, "a": [ancien] * 4}, "etsi_fr": {"r": [autre] * 4, "a": [0.2] * 4}}} for i in range(4)}})
+
+
+def test_moule_epuise_change_au_deuxieme_jour(bac, monkeypatch):
+    from usine import ville
+    dits = []
+    _chaines_moules(bac, -1.2, 1.0)
+    assert moules.etats()[-1]["etat"] == "épuisé" and moules.relever([], dits.append)["actif"] == {} and not dits     # un seul mauvais relevé ne change rien
+    d = json.loads((bac / "moules.json").read_text()); d["epuise_depuis"]["pompon"] = "2026-12-01"; (bac / "moules.json").write_text(json.dumps(d))
+    assert moules.relever([], dits.append)["actif"] == {"pompon": "etsi_fr"} and "Et si" in dits[0]
+    assert ville.troupe("pompon")["phrase"] == "Et si" and ville.troupe("pancake")["phrase"] == "In this town," and "S'USENT" in moules.pour_redacteur()
+
+
+def test_moule_qui_tient_ne_bouge_pas(bac):
+    _chaines_moules(bac, 0.9, 1.0)
+    assert moules.relever([])["actif"] == {} and moules.actif("pompon") == "ville_fr"
+
+
+def test_moule_compare_au_meme_age():
+    v = lambda t, j, n: {"titre": t, "heures": j * 24, "vues": n}
+    V = [v("Dans cette ville, x", 5, 100), *[v("Autre", 5, 100)] * 3, v("Dans cette ville, y", 30, 9000), *[v("Autre", 30, 9000)] * 3]
+    m = moules.reperer(V)["ville_fr"]
+    assert m == {"r": [0.0], "a": [0.0]}                    # plus de vues parce que plus vieille : pas une chute
+
+
+def test_nouveau_moule():
+    E = [{"titre": f"My teacher is a dragon {i}", "cid": f"c{i}"} for i in range(3)] + [{"titre": "In this town, x y", "cid": f"d{i}"} for i in range(5)]
+    assert moules.nouveaux(E) == [{"debut": "my teacher is", "chaines": 3}]

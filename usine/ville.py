@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 from . import chaines
 from .core import CFG, DATA, ROOT, log, read_json, slug, write_json
-from .veille import api, garde
+from .veille import api, garde, moules
 
 ETAT, FILMS = DATA / "villes.json", ROOT / "films3d"      # {"faits": [{chaine, nom, titre, regle, note, jour}], "essais": {chaine: jour}}
 NOTE, MOTS, LIGNES = 82, (125, 225), (14, 28)
@@ -37,6 +37,11 @@ MODELES = {"pompon": "pompon-pardon", "pancake": "pancake-saying-i-m-fine-make"}
 TEXTES = {"pompon": "pompon-prenom-oublie", "pancake": "pancake-tag-never-ended"}      # nos meilleurs textes (une chose connue + une bizarrerie, un détail du début qui paie à la fin) ; mis en scène à la main, donc sans plans à montrer       # nos deux premiers, écrits et vérifiés image par image : le niveau attendu
 PLUIES = ("chaussure", "lettre", "piece", "argent", "flocon", "goutte", "coeur", "fleur", "poisson", "ballon", "livre", "etoile", "cadeau", "gateau")
 PAS_EN_ANGLAIS = {"cour"}                                 # enseigne en français dans le décor
+
+
+def troupe(ch: str) -> dict:
+    """La troupe, avec le moule du moment : usine/veille/moules.py en change quand la tendance s'épuise."""
+    return {**TROUPE[ch], **moules.reglage(ch)}
 
 
 def faits() -> list[dict]:
@@ -87,13 +92,13 @@ def defauts(x: dict, T: dict, deja: list[str]) -> list[str]:
 
 
 def ecrire(ch: str) -> dict:
-    T, F = TROUPE[ch], faits()
+    T, F = troupe(ch), faits()
     c = chaines.toutes()[ch]
     deja = [f"{f['titre']} {f['regle']}" for f in F] + [x["titre"] for L in read_json(garde.FILMS, {}).values() for x in L]
     from .veille import antennes, formules
     d = _ask(f"""Tu écris des Shorts en dessin animé 3D pour « {c['nom']} ». Identité : {c['identite']}
 Langue du texte et du titre : {'français de France, tutoiement, parlé' if T['langue'] == 'fr' else 'spoken American English'}. Tout le reste de ta réponse en français.
-FORMAT : une ville où tout est normal, sauf UNE règle absurde. Le héros, c'est « {'tu' if T['langue'] == 'fr' else 'you'} ».
+FORMAT : {T['format']}. Le héros, c'est « {'tu' if T['langue'] == 'fr' else 'you'} ».
 Personnages disponibles : {({k: v[1] for k, v in T['qui'].items()})}
 {formules.pour_redacteur(ch + '_shorts')}
 {antennes.pour_redacteur(ch + '_shorts')}
@@ -222,7 +227,7 @@ JSON : {{"compteur":null ou {{"nom":"2 mots","valeurs":[[ligne, valeur]]}},"musi
 
 
 def deposer(ch: str, x: dict, p: dict) -> str:
-    T, c = TROUPE[ch], chaines.toutes()[ch]
+    T, c = troupe(ch), chaines.toutes()[ch]
     sujet = slug(re.sub(T["debut"][1:], "", re.sub(r"[^\w\s'-]", " ", x["titre"]), flags=re.I).strip())[:20].strip("-") or "ville"
     nom = next(n for n in (f"{ch}-{sujet}", *(f"{ch}-{sujet}-{k}" for k in range(2, 50))) if not (FILMS / n).exists())
     d = FILMS / nom

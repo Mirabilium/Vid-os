@@ -28,7 +28,7 @@ def noter_lancement() -> None:
 
 def tourner() -> str:
     """Un agent qui rate est noté dans le rapport et n'arrête pas les autres."""
-    from . import agents, antennes, api, creation, formules, memoire, methodes, percer, rapport, signaux, tableau
+    from . import agents, antennes, api, creation, formules, memoire, methodes, moules, percer, rapport, signaux, tableau
     b, d, pannes = Budget(), {"jour": dt.date.today().isoformat()}, {}
 
     def etape(nom, f, vide):
@@ -49,6 +49,7 @@ def tourner() -> str:
     d["concurrents"] = etape("concurrents", lambda: agents.concurrents(b, d["tendances"]), [])
     d["niches"] = etape("opportunités", lambda: agents.opportunites(b), [])
     d["percer"] = etape("percer ou rater", lambda: percer.mesurer(b), 0)
+    d["moules"] = etape("moules", lambda: moules.relever(d["explosions"], _prevenir), {})
     d["chaines"] = {}
     from ..quotas import chaine
     with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette
@@ -80,6 +81,11 @@ def tourner() -> str:
     msg = rapport.ecrire(d)
     etape("tableau", lambda: tableau.ecrire(d), None)
     return msg
+
+
+def _prevenir(t: str) -> None:
+    from .. import notify
+    notify.send(t)
 
 
 def _journal(memoire, d: dict) -> int:

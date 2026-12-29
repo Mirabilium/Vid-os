@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from ..chaines import toutes
 from ..core import all_runs, read_json, write_json
-from . import formules, methodes, percer
+from . import formules, methodes, moules, percer
 from .api import DOSSIER
 
 URL = "https://www.youtube.com/watch?v="
@@ -53,6 +53,7 @@ def ecrire(d: dict) -> str:
     L += ["## Nos dernières vidéos", *(nos_resultats() or ["Pas de vues relevées."]), ""]
     trait = lambda R: [f"- {r['trait']} : {r['avec']} fois la chaîne avec, {r['sans']} sans ({r['n'][0]} et {r['n'][1]} vidéos)" for r in R[:8]] or ["Pas encore 8 vidéos de chaque côté."]
     L += ["## Percer ou rater : la différence dans une même chaîne", "Rang de chaque Short dans sa propre chaîne. Lien observé, pas une cause.", *percer.en_clair(), ""]
+    L += ["## Nos moules : est-ce que la tendance s'épuise ?", "Vidéos du moule comparées aux autres vidéos du même âge dans les mêmes chaînes. 1 = pareil que le reste.", *moules.en_clair(), ""]
     L += ["## La recette de ce qui marche", "Vidéos regardées en entier par Gemini. Une règle demande 4 gagnantes de 3 chaînes ; « différence nette » veut dire que les ratées le font nettement moins.", ""]
     for c, r in d["recettes"].items():
         L += [f"### {noms.get(c, c)} ({r['gagnantes']} gagnantes, {r['ratees']} ratées étudiées)", *(["- " + x for x in formules.lignes(r)] or ["Pas encore assez de vidéos pour une règle."]), *[f"- Mécanique vue : {m}" for m in r["mecanismes"][:4]], ""]
