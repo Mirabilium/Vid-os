@@ -318,6 +318,7 @@ def handle(text: str, from_poller: bool = False) -> str | None:
             return "🔭 Les agents de veille partent. Rapport dans quelques minutes." if dispatch_github("VEILLE", False, raw=True) else "❌ Impossible de lancer le workflow."
         from usine import veille
         notify.send(veille.tourner())
+        notify.send_document("data/veille/tableau.html", "Tableau de bord : ouvre-le, les 3 meilleures pistes sont en haut.")
         return None
     if c == "MARCHE":                                      # étude de marché hors foot (data/marche.json)
         if from_poller:
@@ -608,6 +609,12 @@ def main(argv):
         argv = " ".join(argv).split()
         if argv[0].upper() not in ("STATUS", "STATS", "BUDGET", "STOP", "START"):
             _watchdog(argv)
+            try:                                          # signaux forts remesurés à chaque passage, au plus toutes les 5 h (1 unité YouTube)
+                if os.environ.get("GITHUB_ACTIONS") and os.environ.get("YOUTUBE_API_KEY"):
+                    from usine.veille import signaux
+                    signaux.rapide()
+            except Exception as e:
+                print(f"suivi rapide : {e.__class__.__name__}")
         out = handle(" ".join(argv))
         if out:
             print(out)

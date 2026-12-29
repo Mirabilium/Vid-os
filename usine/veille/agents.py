@@ -5,8 +5,8 @@ import datetime as dt
 import statistics as st
 from collections import Counter
 
-from ..core import read_json, write_json
-from . import api
+from ..core import log, read_json, write_json
+from . import api, methodes, signaux
 from .api import DOSSIER, Budget
 
 NICHES, DURABLES, CONCU = DOSSIER / "niches.json", DOSSIER / "durables.json", DOSSIER / "concurrents.json"
@@ -25,6 +25,7 @@ MARCHES = {
     "insectes et animaux": "ant colony documentary", "océan profond": "deep sea creatures explained", "comment ça marche": "how it works 3d animation", "géographie": "geography explained map", "histoire sombre": "dark history facts explained",
     "argent animé": "animated money explained", "prison et évasion": "prison escape story animated", "mythologie": "mythology explained animated", "nourriture": "history of food explained", "métiers et niveaux": "every level explained animation",
     # autres langues : « code langue | recherche ». On va là où il y a du public et peu de bonnes vidéos.
+    "what if (français)": "fr|et si tu histoire animée", "what if (coréen)": "ko|만약에 애니메이션 이야기", "horreur (français)": "fr|histoires d'horreur animées", "foot (anglais)": "football story animated",
     "what if (espagnol)": "es|qué pasaría si historia animada", "what if (portugais)": "pt|e se você história animada", "what if (allemand)": "de|was wäre wenn du animiert", "what if (japonais)": "ja|もしも アニメ 解説", "what if (hindi)": "hi|अगर आप animated story hindi",
     "what if (indonésien)": "id|bagaimana jika kamu animasi", "what if (thaï)": "th|จะเกิดอะไรขึ้นถ้า อนิเมชั่น", "horreur (espagnol)": "es|historias de terror animadas", "horreur (portugais)": "pt|histórias de terror animadas", "histoire (allemand)": "de|geschichte animiert erklärt", "foot (espagnol)": "es|historia de fútbol animada", "foot (portugais)": "pt|história de futebol animada",
 }
@@ -61,9 +62,16 @@ def tendances(b: Budget) -> list[dict]:
             if v["vues"] >= MIN_VUES and len(par.setdefault(v["cid"], [])) < 3:      # une seule grosse chaîne ne fait pas une tendance
                 par[v["cid"]].append(v)
         top = sorted((v for l in par.values() for v in l), key=lambda v: -api.viralite(v))[:26]
+        try:
+            signaux.depassement(b, top)
+        except RuntimeError as e:                         # quota : la suite marche sans
+            log.warning("dépassement : %s", e)
+        note = methodes.VERSIONS[methodes.active()][1]
+        if methodes.active() == "v2":
+            top.sort(key=lambda v: -note(v))
         for v in top:
             api.noter(s, v, eq)
-            out.append({**v, "score": api.viralite(v), "phase": api.phase(s[v["id"]]), "equipe": eq})
+            out.append({**v, "score": round(note(v), 1) if methodes.active() == "v2" else api.viralite(v), "phase": api.phase(s[v["id"]]), "equipe": eq})
     api.ecrire_suivi(s)
     return out
 
@@ -151,7 +159,7 @@ def opportunites(b: Budget, n: int = 5) -> list[dict]:
             continue
         petits = [v for v in R if v["ab"] < 50_000]
         m = {"med_top": int(st.median(v["vues"] for v in T)), "petits_500k": len({v["cid"] for v in T if v["vues"] >= 500_000 and v["ab"] < 100_000}), "med_pert": int(st.median(v["vues"] for v in R)), "sous_1000": round(sum(v["vues"] < 1000 for v in R) / len(R), 2),
-             "petits_100k": sum(v["vues"] >= 100_000 for v in petits), "n_petits": len(petits)}
+             "petits_100k": sum(v["vues"] >= 100_000 for v in petits), "n_petits": len(petits), **signaux.mesurer_concurrence(T, R)}
         avant = d.get(k, {}).get("m", {})
         d[k] = {"m": m, "avant": avant.get("med_top"), "maj": api.maintenant().date().isoformat(), "ex": [{"titre": v["titre"], "vues": v["vues"], "ab": v["ab"]} for v in sorted(T, key=lambda v: -api.viralite(v))[:3]]}
     write_json(NICHES, d)
@@ -160,8 +168,10 @@ def opportunites(b: Budget, n: int = 5) -> list[dict]:
         if x.get("m"):
             r = noter_niche(k, {**x["m"], "durable": dur[k] / mesures[k] * 2 if mesures[k] >= 5 else None})
             a = x.get("avant")
-            out.append({**r, "maj": x["maj"], "sens": "" if not a else "monte" if x["m"]["med_top"] > 1.3 * a else "baisse" if x["m"]["med_top"] < 0.7 * a else "stable", "ex": x.get("ex", [])})
-    return sorted(out, key=lambda r: -r["note"])
+            out.append({**r, "maj": x["maj"], "sens": "" if not a else "monte" if x["m"]["med_top"] > 1.3 * a else "baisse" if x["m"]["med_top"] < 0.7 * a else "stable", "ex": x.get("ex", []), "m": x["m"], "med_top": x["m"]["med_top"], "saturation": signaux.saturation(x["m"])})
+            out[-1]["contre"] = signaux.contredire(out[-1])
+            out[-1]["nette"] = out[-1]["note"] - 5 * len(out[-1]["contre"])
+    return sorted(out, key=lambda r: (-r["nette"], -r["note"]))
 
 
 def _durables_connus() -> list[dict]:

@@ -62,7 +62,7 @@ def videos(b: Budget, ids: list[str], langue: str | None = None, abonnes: bool =
     if abonnes:
         A = {c["id"]: c for c in chaines(b, [v["cid"] for v in V])}
         for v in V:
-            v["ab"] = A.get(v["cid"], {}).get("ab", 0)
+            v["ab"], v["nee"] = A.get(v["cid"], {}).get("ab", 0), A.get(v["cid"], {}).get("nee", "")
     return V
 
 
@@ -115,6 +115,10 @@ def ecrire_suivi(s: dict) -> None:
 def noter(s: dict, v: dict, equipe: str) -> None:
     j = maintenant().date().isoformat()
     x = s.setdefault(v["id"], {"m": [], "titre": v["titre"], "cid": v["cid"], "ab": v.get("ab", 0), "ne": (maintenant() - dt.timedelta(hours=v["heures"])).date().isoformat(), "eq": equipe, "score0": viralite(v)})
+    if not x["m"] or x["m"][0][0] == j:                   # ce qu'on savait le premier jour, pour comparer les méthodes de notation sans tricher
+        x["f0"] = {k: v[k] for k in ("vues", "heures", "ab", "aimes", "comm", "x") if v.get(k) is not None} | ({"x": x["f0"]["x"]} if not v.get("x") and x.get("f0", {}).get("x") else {})
+    if v.get("x"):
+        x["x"] = v["x"]
     x["m"] = [m for m in x["m"] if m[0] != j][-13:] + [[j, v["vues"]]]
 
 

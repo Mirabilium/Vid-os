@@ -6,12 +6,13 @@ import sys
 from pathlib import Path
 
 import pytest
+import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from usine import chaines, llm, niche  # noqa: E402
 from usine import veille  # noqa: E402
-from usine.veille import agents, api, creation, garde, rapport  # noqa: E402
+from usine.veille import agents, api, creation, garde, memoire, methodes, rapport, signaux, tableau  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 VUES = {}
@@ -35,6 +36,8 @@ def fausse(route, **p):
 
 
 def ia(prompt, **k):
+    if "miniatures YouTube" in prompt:
+        return {"images": [{"n": i, "personnages": "2", "texte": "aucun", "visage": "choc", "plan": "scène", "fond": "clair"} for i in range(99)] + [{"n": 1, "fond": "violet"}, "cassé"]}
     if "MÉCANIQUES qui reviennent" in prompt:
         return {"mecaniques": [{"nom": "Parent secret", "promesse": "p", "preuves": [0, 1, 2, 3, 99, "x", True]}, {"nom": "Une seule chaîne", "preuves": [0]}]}
     if "Tu inventes" in prompt:
@@ -50,6 +53,9 @@ def bac(tmp_path, monkeypatch):
             monkeypatch.setattr(m, x, tmp_path if x == "DOSSIER" else tmp_path / v.name)
     monkeypatch.setattr(niche, "_get", fausse)
     monkeypatch.setattr(llm, "ask", ia)
+    monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"ok": True, "content": b"x"})())
+    monkeypatch.setattr(memoire, "all_runs", list)
+    monkeypatch.setattr(rapport, "all_runs", list)
     VUES.clear()
     return tmp_path
 
@@ -71,7 +77,7 @@ def test_panne_isolee(bac, monkeypatch):
     monkeypatch.setattr(llm, "ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("plus de quota")))
     veille.tourner()
     e = json.loads((bac / "historique.json").read_text())[-1]
-    assert set(e["pannes"]) == {f"création {c}" for c in agents.EQUIPES} and e["top"] and e["niches"]
+    assert set(e["pannes"]) == {f"création {c}" for c in agents.EQUIPES} | {"miniatures"} and e["top"] and e["niches"]
 
 
 def test_plafond(monkeypatch):
@@ -169,3 +175,109 @@ def test_quotas(tmp_path, monkeypatch):
     monkeypatch.setattr(quotas, "chaine_du_film", lambda n: n[0])
     quotas.noter_voix("a1", 5)
     assert quotas.ordre_voix(["a2", "b1", "a3"]) == ["b1", "a2", "a3"]
+
+
+# ------------------------------------------------------------------ mémoire, prédictions, méthodes (29/12/2026)
+def avancer(monkeypatch, j):
+    monkeypatch.setattr(api, "maintenant", lambda: NOW + dt.timedelta(days=j))
+
+
+def test_predictions_jugees_une_seule_fois(bac, monkeypatch):
+    veille.tourner()
+    P = memoire.lire("prediction")
+    assert P and all(p["bas"] <= p["valeur"] <= p["haut"] and p["source"] and p["confiance"] for p in P)
+    ids = [p["cle"][3:] for p in P if p["cle"].startswith("yt:")]
+    avancer(monkeypatch, 3)
+    assert memoire.verifier({i: 10**9 for i in ids}, []) == 0      # avant l'échéance : rien
+    avancer(monkeypatch, 7)
+    vues = {p["cle"][3:]: p["valeur"] for p in P if p["cle"].startswith("yt:")}
+    assert memoire.verifier(vues, []) == len(ids)
+    avancer(monkeypatch, 8)
+    assert memoire.verifier(vues, []) == 0                          # jamais jugée deux fois
+    b = {x["categorie"]: x for x in memoire.bilan()}["vidéo repérée"]
+    assert b["juste"] == 1 and b["erreur"] == 1.0
+
+
+def test_calibrage_apprend(bac):
+    assert memoire.calibrage()["origine"] == "hypothèse de départ"
+    memoire.noter("resultat", [{"cle": str(i), "pred": str(i), "categorie": "vidéo repérée", "reste": .2 + i / 1000, "source": "t", "confiance": "mesuré"} for i in range(20)])
+    c = memoire.calibrage()
+    assert c["origine"] == "mesuré" and .2 <= c["bas"] <= c["centre"] <= c["haut"] < .23
+
+
+def test_journal(bac):
+    with pytest.raises(ValueError):
+        memoire.noter("observation", [{"cle": "a"}])               # sans source : refusé
+    l = {"cle": "a", "source": "s", "confiance": "mesuré", "valeur": 3}
+    assert memoire.noter("observation", [l, l]) == 1 and memoire.noter("observation", [l]) == 0
+    with open(next((bac / "journal").glob("*.jsonl")), "a") as f:
+        f.write('{"coupé')                                          # arrêt brutal
+    assert memoire.base().execute("select valeur from journal").fetchall() == [(3,)]
+
+
+def test_depassement_compare_a_la_chaine(bac):
+    V = api.videos(api.Budget(), [f"v{i}" for i in (13, 26, 399)])
+    signaux.depassement(api.Budget(), V)
+    assert V[2]["x"] > V[0]["x"] > 0
+    b = api.Budget()
+    signaux.depassement(b, V)
+    assert b.pris == 0                                              # gardé 7 jours
+
+
+def _suivi(n, bon, jours=20):
+    """bon : la chaîne dépassée annonce la suite (x), pas la vitesse."""
+    rnd, s = random.Random(1), {}
+    for i in range(n):
+        d0, x = (NOW - dt.timedelta(days=40 - i * jours // n)).date(), rnd.uniform(.1, 16)
+        gain = 1000 * x if bon else rnd.uniform(1, 9999)
+        s[str(i)] = {"titre": f"t{i}", "cid": f"c{i}", "ab": 9, "ne": d0.isoformat(), "f0": {"vues": rnd.randint(50_000, 60_000), "heures": 48, "ab": 9000, "aimes": 9, "comm": 1, "x": x}, "m": [[d0.isoformat(), 50_000], [(d0 + dt.timedelta(days=7)).isoformat(), 50_000 + 7 * gain]]}
+    return s
+
+
+def test_methodes(bac):
+    assert "notes" not in methodes.comparer(_suivi(30, True))
+    r = methodes.comparer(_suivi(200, True))
+    assert r["propose"] in ("v2", "v4") and methodes.active() == "v1"      # proposé, jamais adopté tout seul
+    assert methodes.comparer(_suivi(200, False))["propose"] is None         # du hasard ne fait pas changer de méthode
+    assert methodes.rho([1, 2, 3], [1, 2, 3]) == 1 and methodes.rho([1, 1, 1], [1, 2, 3]) == 0
+
+
+def test_signal_faible_demande_plusieurs_chaines(bac):
+    j = lambda k: (NOW - dt.timedelta(days=k)).date().isoformat()
+    f = lambda k, c, t: {"titre": t, "cid": c, "ab": 500, "ne": j(k), "m": [[j(0), 9000]]}
+    s = {"vieux": {**f(20, "z", "zzz"), "m": [[j(20), 5]]}, **{f"a{k}": f(k, f"c{k}", "The haunted lighthouse") for k in (1, 2, 3)}, **{f"b{k}": f(k, "seule", "Dragon bakery") for k in (1, 2, 3, 4)}}
+    r = signaux.faibles(s, ["the story"])
+    assert len(r) == 1 and "lighthou" in r[0]["signal"] + "lighthou" and r[0]["etat"] == "émergent" and r[0]["chaines"] == 3
+    s.pop("vieux")
+    assert all(x["etat"].startswith("à confirmer") for x in signaux.faibles(s, []))
+
+
+def test_contradicteur_et_calendrier(bac, monkeypatch):
+    bouche = {"sous_1000": .6, "part_max": .5, "redite": .5, "n_petits": 30, "petits_100k": 0, "n_neufs": 9, "neufs_100k": 0}
+    libre = {"sous_1000": .1, "part_max": .1, "redite": .05, "n_petits": 30, "petits_100k": 15, "n_neufs": 9, "neufs_100k": 4}
+    assert signaux.saturation(bouche) > 70 and signaux.saturation(libre) < 15 and signaux.saturation({}) is None
+    p = {"points": {"production": 9}, "sens": ""}
+    assert len(signaux.contredire({"m": bouche, **p})) == 4 and signaux.contredire({"m": libre, **p}) == []
+    monkeypatch.setattr(api, "maintenant", lambda: dt.datetime(2027, 4, 20, tzinfo=dt.timezone.utc))
+    D = {e["quoi"]: e["date"] for e in signaux.calendrier()}
+    assert D["Fête des mères aux États-Unis"] == "2027-05-09" and D["Fête des mères en France"] == "2027-05-30"
+
+
+def test_suivi_rapide(bac, monkeypatch):
+    veille.tourner()
+    s = api.lire_suivi()
+    for x in s.values():
+        x["score0"] = 80
+    api.ecrire_suivi(s)
+    assert 0 < signaux.rapide() <= 50 and signaux.rapide() == 0     # pas deux fois en 5 h
+    for h in (24, 48):
+        monkeypatch.setattr(api, "maintenant", lambda h=h: NOW + dt.timedelta(hours=h))
+        signaux.rapide()
+    assert signaux.accelerations()
+
+
+def test_tableau_protege(bac):
+    veille.tourner()
+    h = (bac / "tableau.html").read_text()
+    assert "Les 3 meilleures pistes" in h and "None" not in h
+    assert "<script" not in tableau.table(["a"], [["<script>x"], [tableau.lien("i", "<script>")]])

@@ -11,9 +11,21 @@
 | Analyste, stratège, juge | creation.py | Gemini | mécaniques prouvées, puis idées à nous, puis note |
 | Garde monétisation | garde.py | non | refuse une idée qui répète les derniers films, ou déjà sur une autre chaîne |
 | Chasseur de clones | creation.chasseur | non | l'idée existe-t-elle déjà ? |
-| Rapport | rapport.py | non | data/veille/rapport.md et Telegram |
+| Dépassement | signaux.depassement | non | vues divisées par la médiane des films récents de la même chaîne |
+| Signaux faibles | signaux.faibles | non | mot repris par 3 chaînes ou plus, sur plusieurs jours ; « à confirmer » les 14 premiers jours |
+| Saturation et contradicteur | signaux.saturation, contredire | non | cherche pourquoi une niche est mauvaise : 5 points de moins par objection |
+| Titres, miniatures | signaux.titres, miniatures | miniatures : 1 appel Gemini | traits des vidéos qui dépassent leur chaîne ; pas un taux de clic |
+| Calendrier | signaux.calendrier | non | dates sûres des 60 prochains jours |
+| Suivi rapide | signaux.rapide | non | signaux forts remesurés au plus toutes les 5 h, pendant les autres passages de l'usine (1 unité) |
+| Mémoire | memoire.py | non | journal data/veille/journal/AAAA-MM.jsonl, jamais réécrit ; base SQLite refaite par `python -m usine.veille.memoire veille.sqlite` |
+| Prédictions, autopsies | memoire.py | non | fourchette écrite avant, jugée à 7 jours ; se règle seule dès 20 résultats |
+| Méthodes de notation | methodes.py | non | v1 à v4 comparées sur le passé (moitié ancienne, puis moitié récente) ; proposition seulement |
+| Rapport et tableau | rapport.py, tableau.py | non | rapport.md, tableau.html, Telegram |
 Ajouter une niche ou un éclaireur : une ligne dans `MARCHES` ou `EQUIPES` (agents.py).
 Limites : 6 500 unités YouTube par jour ; clics et rétention des autres chaînes sont privés ; production et argent sont des estimations ; prédictions contrôlées dès 30 vidéos suivies 5 jours.
+
+Changer de méthode de notation : `data/veille/methode.json` → `{"active": "v2"}`.
+Pas branchés : Google Trends (pas d'accès officiel ouvert à tous), Reddit (clé et accord nécessaires), historique d'abonnés des autres chaînes (YouTube ne donne que le total du jour).
 
 ## Une vidéo, une chaîne
 `data/chaines.json` + `usine/chaines.py`. Toute fiche doit porter `"chaine"`. Ce dépôt ne publie que pour Mirabilium. Compte Zernio retenu par empreinte (`data/comptes.json`). Contrôle du nom de la chaîne après publication.

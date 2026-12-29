@@ -1,7 +1,8 @@
 """Studio de veille YouTube : des agents qui se passent le relais une fois par jour. Mode d'emploi : docs/VEILLE.md.
 
-mesures (API, sans IA) : tendances -> durable -> concurrents -> opportunites -> validateur
-création (Gemini)      : analyste -> stratege -> juge -> chasseur de clones (API) -> rapport
+mesures (API, sans IA) : tendances et dépassement -> durable -> concurrents -> opportunités et saturation -> contradicteur -> signaux faibles
+création (Gemini)      : analyste -> stratège -> juge -> chasseur de clones (API) ; miniatures
+mémoire (sans IA)      : prédictions -> vérification -> autopsies -> comparaison des méthodes -> rapport et tableau de bord
 
 Aucun agent ne publie, ne télécharge une vidéo, ni ne garde le texte de quelqu'un d'autre."""
 from __future__ import annotations
@@ -27,7 +28,7 @@ def noter_lancement() -> None:
 
 def tourner() -> str:
     """Un agent qui rate est noté dans le rapport et n'arrête pas les autres."""
-    from . import agents, creation, rapport
+    from . import agents, api, creation, memoire, methodes, rapport, signaux, tableau
     b, d, pannes = Budget(), {"jour": dt.date.today().isoformat()}, {}
 
     def etape(nom, f, vide):
@@ -48,6 +49,34 @@ def tourner() -> str:
     for c in agents.EQUIPES:
         with chaine("veille"):                            # la veille a sa part, elle ne mange pas celle des vidéos
             d["chaines"][c] = etape(f"création {c}", lambda: creation.pour(c, b, d), {"mecaniques": [], "idees": [], "ecartees": 0})
+    s = api.lire_suivi()
+    with chaine("veille"):
+        d["miniatures"] = etape("miniatures", lambda: signaux.miniatures(d["tendances"]), [])
+    d["faibles"] = etape("signaux faibles", lambda: signaux.faibles(s, [q for _, qs in agents.EQUIPES.values() for q in qs]), [])
+    d["titres"] = etape("titres", lambda: signaux.titres(list(s.values())), [])
+    d["mecanismes"] = etape("mécaniques", lambda: signaux.mecanismes(d["chaines"]), [])
+    d["rapides"] = etape("accélérations", signaux.accelerations, [])
+    d["calendrier"] = signaux.calendrier()
+    jour = memoire.jour()                                 # d'abord juger les anciennes prédictions, ensuite en écrire de nouvelles
+    etape("vérification", lambda: memoire.verifier({k: x["m"][-1][1] for k, x in s.items() if x["m"][-1][0] == jour}, d["niches"]), 0)
+    etape("prédictions", lambda: memoire.predire(d["tendances"], d["niches"]), 0)
+    d["bilan"], d["autopsies"] = etape("bilan", memoire.bilan, []), etape("autopsies", memoire.autopsies, [])
+    d["essais"], d["calibrage"] = etape("essais", memoire.comparaisons, []), etape("calibrage", memoire.calibrage, {})
+    d["methodes"] = etape("méthodes", lambda: methodes.comparer(s), {"n": 0, "faut": 80, "active": "v1"})
     d["precision"] = etape("contrôle", agents.controler, {})
     d["unites"], d["pannes"] = b.pris, pannes
-    return rapport.ecrire(d)
+    etape("journal", lambda: _journal(memoire, d), 0)
+    msg = rapport.ecrire(d)
+    etape("tableau", lambda: tableau.ecrire(d), None)
+    return msg
+
+
+def _journal(memoire, d: dict) -> int:
+    src = "API YouTube"
+    n = memoire.noter("observation", [{"cle": f"yt:{v['id']}", "sujet": v["titre"], "mesure": "vues", "valeur": v["vues"], "x": v.get("x"), "ab": v["ab"], "score": v["score"], "source": src, "confiance": "mesuré"} for v in sorted(d["tendances"], key=lambda v: -v["score"])[:25]]
+                      + [{"cle": f"niche:{x['niche']}", "sujet": x["niche"], "mesure": "note nette", "valeur": x["nette"], "note": x["note"], "saturation": x["saturation"], "contre": x["contre"], "source": src, "confiance": x["confiance"]} for x in d["niches"] if x["maj"] == d["jour"]]
+                      + [{"cle": f"signal:{x['signal']}", "sujet": x["signal"], "mesure": "chaînes", "valeur": x["chaines"], "source": src, "confiance": "faible"} for x in d["faibles"] if x["etat"] == "émergent"])
+    n += memoire.noter("decision", [{"cle": f"idee:{c}:{i['titre']}", "sujet": i["titre"], "categorie": c, "mesure": "note du juge", "valeur": i["note"], "source": "Gemini (avis, pas une mesure)", "confiance": "faible"} for c, x in d["chaines"].items() for i in x["idees"]])
+    if d["methodes"].get("notes"):
+        n += memoire.noter("methode", [{"cle": "methodes", "source": "nos relevés", "confiance": "mesuré", **d["methodes"]}])
+    return n + memoire.noter("erreur", [{"cle": k, "sujet": v, "source": "programme", "confiance": "mesuré"} for k, v in d["pannes"].items()])

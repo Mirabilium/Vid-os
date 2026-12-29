@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from ..chaines import toutes
 from ..core import all_runs, read_json, write_json
+from . import methodes
 from .api import DOSSIER
 
 URL = "https://www.youtube.com/watch?v="
@@ -29,7 +30,7 @@ def ecrire(d: dict) -> str:
     T = sorted(d["tendances"], key=lambda v: -v["score"])
     noms = {k: v["nom"] for k, v in toutes().items()}
     L = [f"# Veille YouTube du {d['jour']}", "", f"Source : API YouTube officielle, relevé du {d['jour']}. {d['unites']} unités utilisées, {d['suivi']} vidéos remesurées. Taux de clic, rétention et revenus des autres chaînes : privés, donc absents.", ""]
-    L += ["## Vidéos qui dépassent leur chaîne", *[f"{i}. [{v['titre']}]({URL}{v['id']}) : {n(v['vues'])} vues en {v['heures'] / 24:.0f} j, {n(v['ab'])} abonnés, score {v['score']}, {v['phase']}" for i, v in enumerate(T[:10], 1)], ""]
+    L += ["## Vidéos qui dépassent leur chaîne", *[f"{i}. [{v['titre']}]({URL}{v['id']}) : {n(v['vues'])} vues en {v['heures'] / 24:.0f} j, {n(v['ab'])} abonnés, {str(v['x']) + ' fois sa chaîne' if v.get('x') else 'dépassement inconnu'}, score {v['score']}, {v['phase']}" for i, v in enumerate(T[:10], 1)], ""]
     for c, x in d["chaines"].items():
         L.append(f"## {noms.get(c, c)}")
         for m in x["mecaniques"]:
@@ -38,12 +39,21 @@ def ecrire(d: dict) -> str:
             L += ["", f"### {i['note']}/100 : {i['titre']}", i["concept"], "", *[f"- {a} : {i.get(b) or 'non précisé'}" for a, b in (("Public", "public"), ("Pourquoi on clique", "attraction"), ("Notre différence", "difference"), ("Pourquoi on reste", "retention"), ("Première phrase", "ouverture"), ("Fin", "fin"), ("Miniature", "miniature"), ("Réplique", "replique"), ("Difficulté", "difficulte"), ("Risque", "risque"), ("Défaut vu par le juge", "defaut"))],
                   f"- Escalade : {' → '.join(map(str, i.get('escalade') or []))}", f"- Autres vidéos : {' ; '.join(map(str, i.get('suites') or []))}", f"- Déjà fait ? {i['clones']['copies']} vidéo(s) proche(s), la plus vue : {n(i['clones']['plus_vue'])}"]
         L += ["", f"Idées écartées : {x['ecartees']}.", ""]
-    L += ["## Niches à surveiller", "Production et argent sont nos estimations ; le reste est mesuré.", "", "| Niche | Note | Confiance | Sens | Pourquoi |", "|---|---|---|---|---|", *[f"| {x['niche']} | {x['note']} | {x['confiance']} | {x['sens'] or 'première mesure'} | {x['raison']} |" for x in d["niches"][:10]], ""]
+    L += ["## Niches à surveiller", "Production et argent sont nos estimations ; le reste est mesuré.", "", "« Nette » = la note moins 5 points par objection du contradicteur.", "", "| Niche | Nette | Note | Bouché (sur 100) | Confiance | Sens | Pour | Contre |", "|---|---|---|---|---|---|---|---|", *[f"| {x['niche']} | {x['nette']} | {x['note']} | {x['saturation'] if x['saturation'] is not None else '?'} | {x['confiance']} | {x['sens'] or 'première mesure'} | {x['raison']} | {' ; '.join(x['contre']) or 'rien de mesuré'} |" for x in d["niches"][:10]], ""]
     sat = [x for x in d["niches"] if x["points"]["concurrence"] < 4][:5]
     L += ["## Saturé ou sans chance pour une petite chaîne", *([f"- {x['niche']} : {x['raison']}" for x in sat] or ["Rien de net pour l'instant."]), ""]
     L += ["## Ce qui dure (plus de 6 mois et toujours des vues)", *([f"- {x['titre']} ({x['niche']}, {x['age']} j) : {n(x['parjour'])} vues par jour en ce moment" for x in d["durable"][:10]] or ["Il faut au moins deux jours de mesures."]), ""]
     L += ["## Petites chaînes étudiées", *([f"- {c['nom']} : {n(c['ab'])} abonnés, médiane {n(c['mediane'])} vues, {c['par_semaine']} films par semaine de {c['minutes']} min, {round(100 * c['regulier'])} % des films dépassent son nombre d'abonnés" for c in d["concurrents"]] or ["Aucune nouvelle."]), ""]
     L += ["## Nos dernières vidéos", *(nos_resultats() or ["Pas de vues relevées."]), ""]
+    trait = lambda R: [f"- {r['trait']} : {r['avec']} fois la chaîne avec, {r['sans']} sans ({r['n'][0]} et {r['n'][1]} vidéos)" for r in R[:8]] or ["Pas encore 8 vidéos de chaque côté."]
+    L += ["## Signaux faibles", "Un mot repris par plusieurs chaînes sur plusieurs jours.", *([f"- {s['signal']} : {s['chaines']} chaînes dont {s['petites']} petites, {s['etat']}" for s in d["faibles"]] or ["Aucun."]), ""]
+    L += ["## Titres", "Lien observé, pas une cause.", *trait(d["titres"]), "", "## Miniatures", *trait(d["miniatures"]), ""]
+    L += ["## Dates à préparer", *([f"- {e['date']} (dans {e['dans']} j) : {e['quoi']} [{e['chaines']}]" for e in d["calendrier"]] or ["Rien dans les 60 jours."]), ""]
+    L += ["## Prédictions jugées", f"Réglage actuel : {d['calibrage'].get('origine', '?')}.", *([f"- {b['categorie']} : {round(100 * b['juste'])} % dans la fourchette sur {b['n']}, erreur habituelle {b['erreur']} fois, {b['penchant']}" for b in d["bilan"]] or ["Premiers résultats 7 jours après la première prédiction."]), ""]
+    L += ["## Nos vidéos : prévu et réel", *([f"- {a['sujet']} : prévu {n(a['prevu'])}, réel {n(a['valeur'])}, {a['verdict']} ({a['fiche']})" for a in d["autopsies"]] or ["Aucune vidéo jugée pour l'instant."]), ""]
+    L += ["## Nos essais", "Comparaisons entre nos vidéos, pas des tests contrôlés.", *([f"- {e['appli']}, {e['trait']} : {n(e['avec'])} vues avec, {n(e['sans'])} sans ({e['n'][0]} et {e['n'][1]}), {e['conclusion']}" for e in d["essais"] if e["conclusion"].startswith("semble")] or ["Aucune différence nette."]), ""]
+    m = d["methodes"]
+    L += ["## Méthodes de notation", *([f"- {k} ({methodes.VERSIONS[k][0]}) : {v[0]} sur l'ancien, {v[1]} sur le récent" for k, v in m["notes"].items()] + [f"Proposition : passer à {m['propose']}." if m["propose"] else f"On garde {m['active']}."] if m.get("notes") else [f"Comparaison possible à {m['faut']} vidéos suivies, {m['n']} pour l'instant."]), ""]
     p = d["precision"]
     L += ["## Nos prédictions valent-elles quelque chose ?", f"Corrélation entre notre score du premier jour et les vues gagnées ensuite : {p['rho']} sur {p['n']} vidéos (1 = parfait, 0 = hasard)." if "rho" in p else f"Trop tôt : {p.get('n', 0)} vidéos suivies au moins 5 jours, il en faut 30.", ""]
     if d["pannes"]:
@@ -60,7 +70,9 @@ def ecrire(d: dict) -> str:
             M.append("Ça monte : " + " ; ".join(f"{m['nom']} ({n(m['vues'])} vues)" for m in x["mecaniques"][:2]))
         M += [f"💡 {i['note']}/100 : {i['titre']}\n{i['concept']}" for i in x["idees"][:2]] or ["Aucune idée assez forte aujourd'hui."]
     if d["niches"]:
-        M.append("\nNiches : " + ", ".join(f"{x['niche']} {x['note']}/100" for x in d["niches"][:3]))
+        M.append("\nNiches : " + ", ".join(f"{x['niche']} {x['nette']}/100" for x in d["niches"][:3]))
+    if d["methodes"].get("propose"):
+        M.append(f"La méthode {d['methodes']['propose']} prédit mieux que {d['methodes']['active']} : à toi de dire si on change.")
     if d["pannes"]:
         M.append("⚠️ En panne : " + ", ".join(d["pannes"]))
     M.append("Détail : data/veille/rapport.md sur GitHub.")
