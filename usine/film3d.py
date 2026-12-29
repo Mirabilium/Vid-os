@@ -31,7 +31,28 @@ def a_lancer() -> str | None:
         if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and not x.get("statut"):      # raté = on répare d'abord, jamais de boucle
             write_json(ETAT, {**e, d.name: {"statut": "lancé"}})
             return d.name
+    if n := a_reprendre(e, voix):
+        write_json(ETAT, {**e, n: {"statut": "lancé"}})
+        return n
     return None
+
+
+def a_reprendre(e: dict, voix: dict) -> str | None:
+    """Un Short resté « à la main » faute de compte Buffer, dont l'heure n'est pas encore passée. Buffer est interrogé toutes les 6 h au plus (quota gratuit)."""
+    import datetime as dt
+    import time
+    P = {x["nom"]: x for x in read_json(DATA / "planning_shorts.json", [])}
+    L = [n for n, x in e.items() if isinstance(x, dict) and x.get("manuel") and n in P and dt.datetime.fromisoformat(P[n]["quand"]) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3)]
+    if not L or time.time() - e.get("_buffer", {}).get("t", 0) < 6 * 3600:
+        return None
+    from . import buffer_youtube
+    e["_buffer"] = {"t": time.time()}
+    write_json(ETAT, e)
+    try:
+        return next((n for n in sorted(L, key=lambda n: P[n]["quand"]) if buffer_youtube.canal(P[n]["chaine"])), None)
+    except Exception as x:                                # noqa: BLE001
+        log.warning("Buffer : %s", str(x)[:150])
+        return None
 
 
 def _sh(cmd: list, cwd: Path, timeout: int = 1800, env: dict | None = None) -> str:
@@ -88,6 +109,8 @@ def fabriquer(nom: str) -> str:
     try:
         txt = _fabriquer(nom)
         e.setdefault(nom, {}).update(statut="prêt", dit=re.sub(r"\s+", " ", txt)[-600:])          # ce que Buffer a répondu, relisible sans Telegram
+        if (FILMS / nom / "film.json").exists() and read_json(FILMS / nom / "film.json", {}).get("format") == "short" and "à mettre en ligne" in txt:
+            e[nom]["manuel"] = True                       # la chaîne n'était pas dans Buffer : refait et programmé tout seul dès qu'elle y est (a_reprendre)
     except Exception as x:                                # noqa: BLE001
         log.exception("film %s", nom)
         e[nom] = {"statut": "raté", "erreur": str(x)[-400:]}
