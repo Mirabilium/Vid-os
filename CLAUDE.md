@@ -85,6 +85,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-28 · REMISE · **The Bukayo Saka Recovery Sprint vs The Hands-On-Hips Winger** : A winger loses the ball in the final third. One immediately sprints back forty yards to shut down the counter-attack, while the other stands still complaining to the referee. (youtube, instagram)
 - 2026-12-28 · MOTIVATION · **The Training Ground Wall vs The Instagram Story** : One player hits a hundred clean passes against a brick wall in the pouring rain, while the other posts a filter-heavy gym selfie. (youtube, instagram)
 - 2026-12-28 · LEGENDE · **Why Ronaldo Had THAT Haircut** : Before the 2002 semi-final, Ronaldo shaved all his hair except a triangle at the front He said he was at 60 percent and that journalists stopped talking about his injury He scored the only goal against Turkey and both goals in the final He later apologised to  (youtube, tiktok, instagram)
+- 2026-12-29 · DELIRE · **11 Messis vs 11 Ronaldos** : Eleven Messis, eleven Ronaldos, one problem. (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
 ## Outils de contrôle et réglages automatiques (28/12/2026)
