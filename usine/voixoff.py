@@ -24,9 +24,29 @@ def _git(*a: str, cwd=ROOT, check=True) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *a], cwd=cwd, check=check, capture_output=True, text=True, timeout=600)
 
 
+def rattraper(d: dict) -> bool:
+    """Deux voix faites en même temps : l'état de l'une peut se perdre alors que le son est là. Après 20 min, on relit etat.json sur sa branche."""
+    change = False
+    for nom, x in d.items():
+        if x.get("statut") != "lancé" or time.time() - float(x.get("t") or 0) < 1200 or not NOM.fullmatch(nom):
+            continue
+        try:
+            if _git("fetch", "--depth", "1", "origin", f"voix-{nom}", check=False).returncode:
+                continue
+            e = json.loads(_git("show", "FETCH_HEAD:etat.json").stdout)
+        except Exception:                                   # pas de branche ou réseau absent : le réessai habituel suffit
+            continue
+        if e.get("faits") and not e.get("manque"):
+            x.update(statut="fini", faits=len(e["faits"]), t=time.time())
+            change = True
+    return change
+
+
 def a_lancer() -> str | None:
     """Pour le poller : une demande en attente, ou un travail resté incomplet depuis ATTENTE_H heures. Marquée AVANT le lancement."""
     d = read_json(FILE, {})
+    if rattraper(d):
+        write_json(FILE, d)
     from .quotas import ordre_voix
     for nom in ordre_voix(list(d)):                        # partage entre les chaînes
         x = d[nom]
