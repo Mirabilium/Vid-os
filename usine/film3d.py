@@ -152,6 +152,11 @@ def _fabriquer(nom: str) -> str:
     if f.get("format") == "short":
         return _short(nom, f, ch, film, defauts)
     notify.send_photo(str(W / "planche.jpg"), f"🎬 {ch['nom']} : {f['titre']}")
+    if not defauts and f["chaine"] != chaines.ICI:        # Mirabilium a déjà ses Shorts quotidiens
+        try:
+            notify.send(extrait(nom, f, ch, m, W, film))
+        except Exception as x:                            # noqa: BLE001
+            log.warning("extrait de %s : %s", nom, str(x)[:200])
     if mini.exists():
         notify.send_photo(str(mini), "Miniature")
     lien = f"{os.environ.get('GITHUB_SERVER_URL')}/{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{os.environ.get('GITHUB_RUN_ID')}"
@@ -175,6 +180,27 @@ def _fabriquer(nom: str) -> str:
         except Exception as x:                            # noqa: BLE001
             notify.send(f"⚠️ Buffer n'a pas pris le film « {f['titre']} » : {str(x)[:200]}. À mettre en ligne à la main.")
     return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\n🗓 À mettre en ligne {dire(reserver(nom, f['chaine']))}.\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
+
+
+def extrait(nom: str, f: dict, ch: dict, m: Path, W: Path, film: Path) -> str:
+    """L'ouverture du film refaite en vertical, avec la même voix : un Short gratuit qui mène au film. "extrait": {"a": "0.9", "titre": …} dans film.json, sinon tout le chapitre 0."""
+    L = json.loads((m / f["tl"]).read_text())["L"]
+    e = f.get("extrait") or {}
+    c0 = [l for l in L if l["c"] == 0]
+    fin = next((l for l in c0 if f"0.{l['i']}" == e.get("a")), c0[-1])
+    suite = min((l["t"] for l in L if l["t"] > fin["t"] + fin["d"]), default=fin["t"] + fin["d"] + .6)
+    t = round(min(fin["t"] + fin["d"] + .45, suite - .05), 3)
+    if not 12 <= t <= 75:
+        return f"(pas d'extrait : ouverture de {t:.0f} s)"
+    v = W / "extrait_images.mp4"
+    _sh(["node", "rendu.node.js", v, "0", str(t), "1", str(f.get("ips", 24))], m, timeout=9000, env={"F": (f.get("rendu") or "f=entier.js") + "&v=1" + ("&cadre=fixe&ec=.72" if not f.get("rendu") else "")})
+    s = W / f"long-{f['chaine']}-{nom}-s1.mp4"
+    _sh(["ffmpeg", "-y", "-v", "error", "-i", v, "-i", film, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", f"afade=t=out:st={t - .35:.2f}:d=0.35", "-t", str(t), "-movflags", "+faststart", s], W)
+    fr = f.get("titre", "")
+    titre = e.get("titre") or re.sub(r"\s+", " ", c0[0]["x"]).strip(" .")[:90]
+    ia = f["description"].strip().split("\n")[-1]
+    g = {**f, "format": "short", "titre": titre, "description": f"{fr}\n\n{ia}\n\n#shorts #animation"}
+    return _short(f"{nom}-extrait", g, ch, s, []) + "\n🔗 Dans YouTube Studio, mets le film en « vidéo associée » de ce Short."
 
 
 def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:

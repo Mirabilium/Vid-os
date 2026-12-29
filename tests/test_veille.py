@@ -412,3 +412,16 @@ def test_film_ecrit_tout_seul(bac, monkeypatch):
     (bac / "films.json").unlink()
     note["v"] = 70
     assert fa.fabriquer("pancake").startswith("❌") and len(list((bac / "films3d").iterdir())) == 1
+
+
+def test_extrait_du_film(tmp_path, monkeypatch):
+    from usine import film3d
+    m, vus = tmp_path / "m", []
+    m.mkdir()
+    (m / "tl.json").write_text(json.dumps({"L": [{"c": 0, "i": 0, "t": .3, "d": 9, "x": "Il pleut  des chats."}, {"c": 0, "i": 1, "t": 10, "d": 9, "x": "b"}, {"c": 1, "i": 0, "t": 19.2, "d": 2, "x": "c"}]}))
+    monkeypatch.setattr(film3d, "_sh", lambda c, d, **k: vus.append(([str(x) for x in c], k)))
+    monkeypatch.setattr(film3d, "_short", lambda nom, f, ch, s, d: f"{nom}|{f['titre']}|{f['format']}")
+    f = {"chaine": "pompon", "tl": "tl.json", "titre": "Film", "description": "a\n\nVoix IA.", "rendu": "f=x.js"}
+    r = film3d.extrait("x", f, {}, m, tmp_path, tmp_path / "film.mp4")
+    assert r.startswith("x-extrait|Il pleut des chats|short") and vus[0][0][4] == "19.15" and vus[0][1]["env"]["F"] == "f=x.js&v=1"      # jamais un mot du chapitre suivant
+    assert "pas d'extrait" in film3d.extrait("x", {**f, "extrait": {"a": "0.0"}}, {}, m, tmp_path, tmp_path / "film.mp4")
