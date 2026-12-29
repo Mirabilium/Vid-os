@@ -87,7 +87,7 @@ def fabriquer(nom: str) -> str:
     e = read_json(ETAT, {})
     try:
         txt = _fabriquer(nom)
-        e.setdefault(nom, {})["statut"] = "prêt"
+        e.setdefault(nom, {}).update(statut="prêt", dit=re.sub(r"\s+", " ", txt)[-600:])          # ce que Buffer a répondu, relisible sans Telegram
     except Exception as x:                                # noqa: BLE001
         log.exception("film %s", nom)
         e[nom] = {"statut": "raté", "erreur": str(x)[-400:]}

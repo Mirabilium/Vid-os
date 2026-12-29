@@ -646,8 +646,8 @@
   },
   {
    "id": "suarez",
-   "titre": "Last minute. The ball is going in. What do you do?",
-   "petit": "You're on the line",
+   "titre": "You're Suárez. The ball is going in. What do you do?",
+   "petit": "You're Suárez",
    "equipes": {
     "A": {
      "nom": "Ghana",
@@ -1319,9 +1319,1373 @@
    "rester": "He picked a side"
   },
   {
+   "id": "cavani",
+   "titre": "Neymar wants your penalty. Do you give him the ball?",
+   "petit": "Neymar wants it",
+   "equipes": {
+    "A": {
+     "nom": "Paris",
+     "couleur": "#14264f"
+    },
+    "B": {
+     "nom": "Lyon",
+     "couleur": "#f2f2f2"
+    }
+   },
+   "plans": [
+    {
+     "texte": "You take the penalties here. But the most expensive player ever wants this one.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "cav",
+       "equipe": "A",
+       "n": 9,
+       "x": 34,
+       "y": 15,
+       "nom": "Cavani"
+      },
+      {
+       "id": "ney",
+       "equipe": "A",
+       "n": 10,
+       "x": 38,
+       "y": 17,
+       "nom": "Neymar"
+      },
+      {
+       "id": "lop",
+       "equipe": "B",
+       "n": 1,
+       "x": 34,
+       "y": 1,
+       "nom": "Lopes"
+      },
+      {
+       "id": "a3",
+       "equipe": "A",
+       "n": 29,
+       "x": 45,
+       "y": 22
+      },
+      {
+       "id": "b1",
+       "equipe": "B",
+       "n": 5,
+       "x": 26,
+       "y": 21
+      },
+      {
+       "id": "b2",
+       "equipe": "B",
+       "n": 20,
+       "x": 42,
+       "y": 20
+      }
+     ],
+     "ballon": [
+      34,
+      11
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "cav"
+      }
+     ],
+     "focus": "cav",
+     "camera": {
+      "x": 34,
+      "y": 13,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Give him the ball, and everyone sees you back down.",
+     "type": "terrain",
+     "ballon": [
+      36.5,
+      13
+     ],
+     "mouvements": [
+      {
+       "id": "ney",
+       "a": [
+        37,
+        14.5
+       ]
+      },
+      {
+       "id": "cav",
+       "a": [
+        31,
+        17
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        13
+       ],
+       "a": [
+        36.5,
+        13
+       ],
+       "style": "passe"
+      }
+     ],
+     "focus": "ney",
+     "camera": {
+      "x": 35,
+      "y": 13,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "Keep it, and you'd better score.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      11
+     ],
+     "mouvements": [
+      {
+       "id": "cav",
+       "a": [
+        34,
+        14
+       ]
+      },
+      {
+       "id": "ney",
+       "a": [
+        40,
+        18
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "cav",
+       "a": [
+        31,
+        0.5
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "cav",
+     "camera": {
+      "x": 34,
+      "y": 9,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "September twenty seventeen. Neymar asks. Edinson Cavani says no.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      11
+     ],
+     "mouvements": [
+      {
+       "id": "ney",
+       "a": [
+        36.5,
+        14.5
+       ]
+      },
+      {
+       "id": "cav",
+       "a": [
+        33.5,
+        13.5
+       ]
+      }
+     ],
+     "focus": "cav",
+     "camera": {
+      "x": 35,
+      "y": 13,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "He shoots. And the keeper tips it onto the bar.",
+     "type": "terrain",
+     "ballon": [
+      31.5,
+      0.6
+     ],
+     "mouvements": [
+      {
+       "id": "lop",
+       "a": [
+        31.8,
+        1
+       ]
+      },
+      {
+       "id": "ney",
+       "a": [
+        41,
+        18
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        11
+       ],
+       "a": [
+        31.5,
+        0.6
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "lop",
+     "camera": {
+      "x": 34,
+      "y": 7,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "Paris still won. With two own goals.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      0.6
+     ],
+     "mouvements": [
+      {
+       "id": "b1",
+       "a": [
+        33,
+        6
+       ]
+      },
+      {
+       "id": "lop",
+       "a": [
+        36,
+        1.5
+       ]
+      },
+      {
+       "id": "cav",
+       "a": [
+        38,
+        12
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "b1",
+       "a": [
+        34,
+        0.6
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "b1",
+     "camera": {
+      "x": 34,
+      "y": 9,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "So, would you have given him the ball?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      11
+     ],
+     "mouvements": [
+      {
+       "id": "cav",
+       "a": [
+        33.5,
+        14
+       ]
+      },
+      {
+       "id": "ney",
+       "a": [
+        37,
+        14.5
+       ]
+      },
+      {
+       "id": "lop",
+       "a": [
+        34,
+        1
+       ]
+      },
+      {
+       "id": "b1",
+       "a": [
+        26,
+        21
+       ]
+      }
+     ],
+     "focus": "cav",
+     "camera": {
+      "x": 35,
+      "y": 13,
+      "zoom": 1.9
+     }
+    }
+   ],
+   "description": "Paris v Lyon, September 2017. The penalty two teammates both wanted.",
+   "question": "Give him the ball? Yes or no 👇",
+   "hashtags": [
+    "#Neymar",
+    "#Cavani",
+    "#football"
+   ],
+   "sources": [
+    "https://www.si.com/soccer/2017/09/17/psg-neymar-cavani-scores-results",
+    "https://english.ahram.org.eg/News/277424.aspx"
+   ],
+   "faits": [
+    "PSG-Lyon 2-0, 17/09/2017, deux buts contre son camp (Marcelo, Morel)",
+    "Cavani garde le penalty réclamé par Neymar, Lopes le détourne sur la barre"
+   ],
+   "rester": "Look what happens next"
+  },
+  {
+   "id": "sous-le-mur",
+   "titre": "You're Ronaldinho. Five players block your free kick.",
+   "petit": "You're Ronaldinho",
+   "equipes": {
+    "A": {
+     "nom": "Barcelona",
+     "couleur": "#8a1538"
+    },
+    "B": {
+     "nom": "Bremen",
+     "couleur": "#1d9053"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Win tonight, or you're out of the Champions League. Free kick, just outside the box.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "ron",
+       "equipe": "A",
+       "n": 10,
+       "x": 32,
+       "y": 25,
+       "nom": "Ronaldinho"
+      },
+      {
+       "id": "wie",
+       "equipe": "B",
+       "n": 1,
+       "x": 36.5,
+       "y": 1,
+       "nom": "Wiese"
+      },
+      {
+       "id": "m0",
+       "equipe": "B",
+       "n": 4,
+       "x": 30.4,
+       "y": 11.5
+      },
+      {
+       "id": "m1",
+       "equipe": "B",
+       "n": 5,
+       "x": 32,
+       "y": 11.5
+      },
+      {
+       "id": "m2",
+       "equipe": "B",
+       "n": 6,
+       "x": 33.6,
+       "y": 11.5
+      },
+      {
+       "id": "m3",
+       "equipe": "B",
+       "n": 8,
+       "x": 35.2,
+       "y": 11.5
+      },
+      {
+       "id": "m4",
+       "equipe": "B",
+       "n": 22,
+       "x": 36.8,
+       "y": 11.5
+      },
+      {
+       "id": "a2",
+       "equipe": "A",
+       "n": 20,
+       "x": 38,
+       "y": 24,
+       "nom": "Deco"
+      },
+      {
+       "id": "a3",
+       "equipe": "A",
+       "n": 9,
+       "x": 46,
+       "y": 13
+      },
+      {
+       "id": "b9",
+       "equipe": "B",
+       "n": 15,
+       "x": 45,
+       "y": 11
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 1,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": [
+      34,
+      20.5
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "ron"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 34,
+      "y": 14,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Over the wall? That's what the keeper's waiting for.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      20.5
+     ],
+     "mouvements": [
+      {
+       "id": "wie",
+       "a": [
+        35,
+        1
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        20.5
+       ],
+       "a": [
+        31.5,
+        0.5
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "wie",
+     "camera": {
+      "x": 34,
+      "y": 11,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Around it? There's barely any space.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      20.5
+     ],
+     "mouvements": [
+      {
+       "id": "wie",
+       "a": [
+        34.5,
+        1
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        20.5
+       ],
+       "a": [
+        27.5,
+        10
+       ],
+       "style": "tir"
+      },
+      {
+       "de": [
+        27.5,
+        10
+       ],
+       "a": [
+        31,
+        0.5
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "wie",
+     "camera": {
+      "x": 34,
+      "y": 11,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Or straight along the grass, and hope they all jump?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      20.5
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        20.5
+       ],
+       "a": [
+        34,
+        13
+       ],
+       "style": "tir"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "jump?",
+       "sur": "m2"
+      }
+     ],
+     "focus": "m2",
+     "camera": {
+      "x": 34,
+      "y": 12,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "December two thousand six. Ronaldinho runs up. All five of them jump.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      20.5
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        33.4,
+        21.8
+       ]
+      },
+      {
+       "id": "m0",
+       "a": [
+        30.4,
+        10.8
+       ]
+      },
+      {
+       "id": "m1",
+       "a": [
+        32.0,
+        10.8
+       ]
+      },
+      {
+       "id": "m2",
+       "a": [
+        33.6,
+        10.8
+       ]
+      },
+      {
+       "id": "m3",
+       "a": [
+        35.2,
+        10.8
+       ]
+      },
+      {
+       "id": "m4",
+       "a": [
+        36.8,
+        10.8
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        32,
+        25
+       ],
+       "a": [
+        33.4,
+        21.8
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 34,
+      "y": 15,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "And the ball rolls under their boots. Goal.",
+     "type": "terrain",
+     "ballon": [
+      31.5,
+      0.5
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        34,
+        20
+       ]
+      },
+      {
+       "id": "wie",
+       "a": [
+        33.5,
+        1.4
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        34,
+        20.5
+       ],
+       "a": [
+        31.5,
+        0.5
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "m1",
+     "camera": {
+      "x": 34,
+      "y": 9,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Barcelona won two-nil. Would you have dared?",
+     "type": "terrain",
+     "ballon": [
+      31.5,
+      0.5
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        26,
+        16
+       ]
+      },
+      {
+       "id": "a2",
+       "a": [
+        30,
+        19
+       ]
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 34,
+      "y": 15,
+      "zoom": 1.7
+     }
+    }
+   ],
+   "description": "Barcelona v Werder Bremen, December 2006. One of the cheekiest free kicks the Champions League has seen.",
+   "question": "Over, around or under? 👇",
+   "hashtags": [
+    "#Ronaldinho",
+    "#Barcelona",
+    "#football"
+   ],
+   "sources": [
+    "https://www.fcbarcelona.com/en/news/1138401/"
+   ],
+   "faits": [
+    "Barça-Werder Brême 2-0, 05/12/2006, coup franc de Ronaldinho à la 13e sous le mur de cinq joueurs qui saute"
+   ],
+   "rester": "The answer is cheeky"
+  },
+  {
+   "id": "serbie",
+   "titre": "You're Ronaldo. You score. The referee says no.",
+   "petit": "You're Ronaldo",
+   "equipes": {
+    "A": {
+     "nom": "Portugal",
+     "couleur": "#f2f2f2"
+    },
+    "B": {
+     "nom": "Serbia",
+     "couleur": "#b3202c"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Stoppage time. Two-two. Your shot crosses the line, and a defender hooks it away.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "ron",
+       "equipe": "A",
+       "n": 7,
+       "x": 43,
+       "y": 6,
+       "nom": "Ronaldo"
+      },
+      {
+       "id": "mit",
+       "equipe": "B",
+       "n": 13,
+       "x": 37,
+       "y": 2.5,
+       "nom": "Mitrović"
+      },
+      {
+       "id": "gk",
+       "equipe": "B",
+       "n": 23,
+       "x": 41,
+       "y": 9
+      },
+      {
+       "id": "b1",
+       "equipe": "B",
+       "n": 4,
+       "x": 30,
+       "y": 10
+      },
+      {
+       "id": "a2",
+       "equipe": "A",
+       "n": 8,
+       "x": 29,
+       "y": 20
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 1,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": [
+      36,
+      -0.6
+     ],
+     "fleches": [
+      {
+       "de": "ron",
+       "a": [
+        36,
+        -0.6
+       ],
+       "style": "tir"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "ron"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 35,
+      "y": 7,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "The referee says play on. And there's no VAR tonight.",
+     "type": "terrain",
+     "ballon": [
+      30,
+      8
+     ],
+     "mouvements": [
+      {
+       "id": "mit",
+       "a": [
+        35.5,
+        1
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        36,
+        -0.6
+       ],
+       "a": [
+        30,
+        8
+       ],
+       "style": "passe"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "no goal?",
+       "sur": "mit"
+      }
+     ],
+     "focus": "mit",
+     "camera": {
+      "x": 35,
+      "y": 7,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Do you stay calm, and play the last few seconds?",
+     "type": "terrain",
+     "ballon": [
+      30,
+      14
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        36,
+        14
+       ]
+      },
+      {
+       "id": "a2",
+       "a": [
+        29,
+        17
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "ron",
+       "a": [
+        31,
+        14
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 35,
+      "y": 13,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Or do you lose it, and get a yellow card?",
+     "type": "terrain",
+     "ballon": [
+      24,
+      16
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        54,
+        14
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "ron",
+       "a": [
+        64,
+        18
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 46,
+      "y": 12,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "March twenty twenty-one. Cristiano Ronaldo loses it. Yellow card.",
+     "type": "terrain",
+     "ballon": [
+      20,
+      20
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        62,
+        20
+       ]
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 58,
+      "y": 18,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "He leaves the pitch, and throws his captain's armband on the ground.",
+     "type": "terrain",
+     "ballon": [
+      20,
+      20
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        66,
+        28
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": [
+        62,
+        20
+       ],
+       "a": [
+        66,
+        28
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 58,
+      "y": 24,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "The referee said sorry afterwards. Would you have stayed calm?",
+     "type": "terrain",
+     "ballon": [
+      36,
+      -0.6
+     ],
+     "mouvements": [
+      {
+       "id": "ron",
+       "a": [
+        60,
+        24
+       ]
+      },
+      {
+       "id": "mit",
+       "a": [
+        37,
+        3
+       ]
+      }
+     ],
+     "focus": "ron",
+     "camera": {
+      "x": 52,
+      "y": 20,
+      "zoom": 1.3
+     }
+    }
+   ],
+   "description": "Serbia v Portugal, March 2021. The winning goal nobody gave.",
+   "question": "Calm or furious? 👇",
+   "hashtags": [
+    "#Ronaldo",
+    "#Portugal",
+    "#football"
+   ],
+   "sources": [
+    "https://www.si.com/soccer/2021/03/29/referee-apologizes-cristiano-ronaldo-disallowed-goal",
+    "https://global.espn.com/football/story/_/id/37615559"
+   ],
+   "faits": [
+    "Serbie-Portugal 2-2, 27/03/2021, but de Ronaldo non accordé dans le temps additionnel, sauvé derrière la ligne par Stefan Mitrović",
+    "pas de VAR ni de technologie sur la ligne",
+    "jaune, brassard jeté, excuses de Danny Makkelie"
+   ],
+   "rester": "He totally lost it"
+  },
+  {
+   "id": "robben",
+   "titre": "You know what Robben will do. Can you stop it?",
+   "petit": "You're the defender",
+   "equipes": {
+    "A": {
+     "nom": "Bayern",
+     "couleur": "#dc052d"
+    },
+    "B": {
+     "nom": "Defence",
+     "couleur": "#2b3a67"
+    }
+   },
+   "plans": [
+    {
+     "texte": "You know exactly what Robben's about to do. So does everyone in the stadium.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "rob",
+       "equipe": "A",
+       "n": 10,
+       "x": 60,
+       "y": 30,
+       "nom": "Robben"
+      },
+      {
+       "id": "lb",
+       "equipe": "B",
+       "n": 3,
+       "x": 55,
+       "y": 24
+      },
+      {
+       "id": "c1",
+       "equipe": "B",
+       "n": 4,
+       "x": 40,
+       "y": 15
+      },
+      {
+       "id": "c2",
+       "equipe": "B",
+       "n": 5,
+       "x": 29,
+       "y": 15
+      },
+      {
+       "id": "m1",
+       "equipe": "B",
+       "n": 6,
+       "x": 43,
+       "y": 27
+      },
+      {
+       "id": "a1",
+       "equipe": "A",
+       "n": 9,
+       "x": 34,
+       "y": 18
+      },
+      {
+       "id": "a2",
+       "equipe": "A",
+       "n": 21,
+       "x": 65,
+       "y": 42,
+       "nom": "Lahm"
+      },
+      {
+       "id": "gkb",
+       "equipe": "B",
+       "n": 1,
+       "x": 34,
+       "y": 4
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 1,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": "rob",
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "lb"
+      }
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 48,
+      "y": 24,
+      "zoom": 1.6
+     },
+     "mouvements": [
+      {
+       "id": "lb",
+       "a": [
+        56.8,
+        22.8
+       ]
+      },
+      {
+       "id": "m1",
+       "a": [
+        41.2,
+        25.8
+       ]
+      }
+     ]
+    },
+    {
+     "texte": "He's on the right. He only wants his left foot. What do you do?",
+     "type": "terrain",
+     "ballon": "rob",
+     "etiquettes": [
+      {
+       "texte": "left foot",
+       "sur": "rob"
+      }
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 52,
+      "y": 26,
+      "zoom": 1.8
+     },
+     "mouvements": [
+      {
+       "id": "lb",
+       "a": [
+        55.0,
+        24.0
+       ]
+      },
+      {
+       "id": "m1",
+       "a": [
+        43.0,
+        27.0
+       ]
+      }
+     ]
+    },
+    {
+     "texte": "Close the inside, and he runs past you down the line.",
+     "type": "terrain",
+     "ballon": "rob",
+     "mouvements": [
+      {
+       "id": "lb",
+       "a": [
+        54,
+        27
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "rob",
+       "a": [
+        63,
+        10
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "lb",
+     "camera": {
+      "x": 54,
+      "y": 22,
+      "zoom": 1.6
+     }
+    },
+    {
+     "texte": "Close the line, and he cuts in and shoots.",
+     "type": "terrain",
+     "ballon": "rob",
+     "mouvements": [
+      {
+       "id": "lb",
+       "a": [
+        59,
+        24
+       ]
+      },
+      {
+       "id": "rob",
+       "a": [
+        47,
+        22
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "rob",
+       "a": [
+        47,
+        22
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 48,
+      "y": 20,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Far corner. For years.",
+     "type": "terrain",
+     "ballon": [
+      31,
+      1
+     ],
+     "fleches": [
+      {
+       "de": "rob",
+       "a": [
+        31,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 40,
+      "y": 12,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "And in the twenty-thirteen Champions League final, he scored the winner in the eighty-ninth minute.",
+     "type": "terrain",
+     "ballon": [
+      34,
+      1
+     ],
+     "mouvements": [
+      {
+       "id": "rob",
+       "a": [
+        35,
+        11
+       ]
+      }
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 36,
+      "y": 12,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "With his left foot, of course. So, how do you stop him?",
+     "type": "terrain",
+     "ballon": [
+      34,
+      1
+     ],
+     "focus": "rob",
+     "camera": {
+      "x": 38,
+      "y": 14,
+      "zoom": 1.6
+     },
+     "mouvements": [
+      {
+       "id": "c1",
+       "a": [
+        41.8,
+        13.8
+       ]
+      },
+      {
+       "id": "a1",
+       "a": [
+        32.2,
+        16.8
+       ]
+      }
+     ]
+    }
+   ],
+   "description": "Arjen Robben, right wing, left foot. Everyone knew what was coming.",
+   "question": "Inside or outside? 👇",
+   "hashtags": [
+    "#Robben",
+    "#Bayern",
+    "#football"
+   ],
+   "sources": [
+    "https://www.uefa.com/uefachampionsleague/news/newsid=2452263.html",
+    "https://www.si.com/soccer/2019/09/16/arjen-robben-flying-dutchman-who-became-modern-legend-bayern-munich"
+   ],
+   "faits": [
+    "vainqueur LDC 2013, Dortmund-Bayern 1-2, 89e, pied gauche",
+    "geste signature côté droit rentrant pied gauche"
+   ],
+   "rester": "Nobody found the answer"
+  },
+  {
    "id": "klose",
-   "titre": "You scored with your hand. The referee gave it.",
-   "petit": "Only you know",
+   "titre": "You're Klose. You scored with your hand. Do you admit it?",
+   "petit": "You're Klose",
    "equipes": {
     "A": {
      "nom": "Lazio",
@@ -1635,74 +2999,74 @@
    "rester": "Then he spoke"
   },
   {
-   "id": "robben",
-   "titre": "You know what Robben will do. Can you stop it?",
+   "id": "cruyff",
+   "titre": "You're the defender. Cruyff is about to cross.",
    "petit": "You're the defender",
    "equipes": {
     "A": {
-     "nom": "Bayern",
-     "couleur": "#dc052d"
+     "nom": "Netherlands",
+     "couleur": "#f36c21"
     },
     "B": {
-     "nom": "Defence",
-     "couleur": "#2b3a67"
+     "nom": "Sweden",
+     "couleur": "#f2cc0c"
     }
    },
    "plans": [
     {
-     "texte": "You know exactly what Robben's about to do. So does everyone in the stadium.",
+     "texte": "You're the defender. Cruyff's about to cross it. What do you do?",
      "type": "terrain",
      "pions": [
       {
-       "id": "rob",
+       "id": "cru",
        "equipe": "A",
-       "n": 10,
-       "x": 60,
-       "y": 30,
-       "nom": "Robben"
+       "n": 14,
+       "x": 8,
+       "y": 16,
+       "nom": "Cruyff"
       },
       {
-       "id": "lb",
+       "id": "ols",
        "equipe": "B",
-       "n": 3,
-       "x": 55,
-       "y": 24
+       "n": 2,
+       "x": 12,
+       "y": 14,
+       "nom": "Olsson"
       },
       {
-       "id": "c1",
+       "id": "d1",
        "equipe": "B",
        "n": 4,
-       "x": 40,
-       "y": 15
+       "x": 30,
+       "y": 11
       },
       {
-       "id": "c2",
+       "id": "d2",
        "equipe": "B",
        "n": 5,
-       "x": 29,
-       "y": 15
+       "x": 38,
+       "y": 11
       },
       {
-       "id": "m1",
+       "id": "d3",
        "equipe": "B",
-       "n": 6,
-       "x": 43,
-       "y": 27
+       "n": 3,
+       "x": 52,
+       "y": 16
       },
       {
        "id": "a1",
        "equipe": "A",
        "n": 9,
        "x": 34,
-       "y": 18
+       "y": 14
       },
       {
        "id": "a2",
        "equipe": "A",
-       "n": 21,
-       "x": 65,
-       "y": 42,
-       "nom": "Lahm"
+       "n": 12,
+       "x": 50,
+       "y": 20
       },
       {
        "id": "gkb",
@@ -1714,235 +3078,515 @@
       {
        "id": "gka",
        "equipe": "A",
-       "n": 1,
+       "n": 8,
        "x": 34,
-       "y": 98
+       "y": 97
       }
      ],
-     "ballon": "rob",
+     "ballon": "cru",
+     "fleches": [
+      {
+       "de": [
+        8,
+        24
+       ],
+       "a": "cru",
+       "style": "course"
+      }
+     ],
      "etiquettes": [
       {
        "texte": "you",
-       "sur": "lb"
+       "sur": "ols"
       }
      ],
-     "focus": "rob",
+     "focus": "ols",
      "camera": {
-      "x": 48,
-      "y": 24,
-      "zoom": 1.6
-     },
-     "mouvements": [
-      {
-       "id": "lb",
-       "a": [
-        56.8,
-        22.8
-       ]
-      },
-      {
-       "id": "m1",
-       "a": [
-        41.2,
-        25.8
-       ]
-      }
-     ]
-    },
-    {
-     "texte": "He's on the right. He only wants his left foot. What do you do?",
-     "type": "terrain",
-     "ballon": "rob",
-     "etiquettes": [
-      {
-       "texte": "left foot",
-       "sur": "rob"
-      }
-     ],
-     "focus": "rob",
-     "camera": {
-      "x": 52,
-      "y": 26,
-      "zoom": 1.8
-     },
-     "mouvements": [
-      {
-       "id": "lb",
-       "a": [
-        55.0,
-        24.0
-       ]
-      },
-      {
-       "id": "m1",
-       "a": [
-        43.0,
-        27.0
-       ]
-      }
-     ]
-    },
-    {
-     "texte": "Close the inside, and he runs past you down the line.",
-     "type": "terrain",
-     "ballon": "rob",
-     "mouvements": [
-      {
-       "id": "lb",
-       "a": [
-        54,
-        27
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "rob",
-       "a": [
-        63,
-        10
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "lb",
-     "camera": {
-      "x": 54,
-      "y": 22,
-      "zoom": 1.6
-     }
-    },
-    {
-     "texte": "Close the line, and he cuts in and shoots.",
-     "type": "terrain",
-     "ballon": "rob",
-     "mouvements": [
-      {
-       "id": "lb",
-       "a": [
-        59,
-        24
-       ]
-      },
-      {
-       "id": "rob",
-       "a": [
-        47,
-        22
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "rob",
-       "a": [
-        47,
-        22
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "rob",
-     "camera": {
-      "x": 48,
-      "y": 20,
+      "x": 20,
+      "y": 16,
       "zoom": 1.7
      }
     },
     {
-     "texte": "Far corner. For years.",
+     "texte": "Go for it, and you can block the cross.",
      "type": "terrain",
-     "ballon": [
-      31,
-      1
-     ],
+     "ballon": "cru",
      "fleches": [
       {
-       "de": "rob",
+       "de": "cru",
        "a": [
-        31,
-        1
+        34,
+        9
        ],
-       "style": "tir"
+       "style": "passe"
       }
      ],
-     "focus": "rob",
+     "focus": "ols",
      "camera": {
-      "x": 40,
-      "y": 12,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "And in the twenty-thirteen Champions League final, he scored the winner in the eighty-ninth minute.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      1
-     ],
-     "mouvements": [
-      {
-       "id": "rob",
-       "a": [
-        35,
-        11
-       ]
-      }
-     ],
-     "focus": "rob",
-     "camera": {
-      "x": 36,
-      "y": 12,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "With his left foot, of course. So, how do you stop him?",
-     "type": "terrain",
-     "ballon": [
-      34,
-      1
-     ],
-     "focus": "rob",
-     "camera": {
-      "x": 38,
+      "x": 20,
       "y": 14,
-      "zoom": 1.6
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Wait, and he puts it right on someone's head.",
+     "type": "terrain",
+     "ballon": "cru",
+     "etiquettes": [
+      {
+       "texte": "free",
+       "sur": "a1"
+      }
+     ],
+     "focus": "a1",
+     "camera": {
+      "x": 24,
+      "y": 14,
+      "zoom": 1.7
      },
      "mouvements": [
       {
-       "id": "c1",
+       "id": "a1",
        "a": [
-        41.8,
-        13.8
+        35.8,
+        12.8
+       ]
+      },
+      {
+       "id": "d1",
+       "a": [
+        28.2,
+        9.8
+       ]
+      }
+     ]
+    },
+    {
+     "texte": "Jan Olsson went for it.",
+     "type": "terrain",
+     "ballon": "cru",
+     "mouvements": [
+      {
+       "id": "ols",
+       "a": [
+        13,
+        20
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "ols",
+       "a": [
+        13,
+        20
+       ],
+       "style": "adverse"
+      }
+     ],
+     "focus": "ols",
+     "camera": {
+      "x": 12,
+      "y": 16,
+      "zoom": 2.2
+     }
+    },
+    {
+     "texte": "But Cruyff never crossed it. He dragged it behind his own leg, and he was gone.",
+     "type": "terrain",
+     "ballon": "cru",
+     "mouvements": [
+      {
+       "id": "cru",
+       "a": [
+        7,
+        6
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "cru",
+       "a": [
+        7,
+        6
+       ],
+       "style": "course"
+      }
+     ],
+     "focus": "cru",
+     "camera": {
+      "x": 12,
+      "y": 13,
+      "zoom": 2.2
+     }
+    },
+    {
+     "texte": "World Cup, nineteen seventy-four. They still call it the Cruyff turn.",
+     "type": "terrain",
+     "ballon": "cru",
+     "mouvements": [
+      {
+       "id": "cru",
+       "a": [
+        14,
+        5
+       ]
+      }
+     ],
+     "focus": "cru",
+     "camera": {
+      "x": 16,
+      "y": 12,
+      "zoom": 1.8
+     }
+    },
+    {
+     "texte": "Olsson called it the proudest moment of his career. Would you have fallen for it?",
+     "type": "terrain",
+     "ballon": "cru",
+     "focus": "ols",
+     "camera": {
+      "x": 16,
+      "y": 14,
+      "zoom": 1.7
+     },
+     "mouvements": [
+      {
+       "id": "d1",
+       "a": [
+        30.0,
+        8.6
        ]
       },
       {
        "id": "a1",
        "a": [
-        32.2,
-        16.8
+        34.0,
+        11.6
        ]
       }
      ]
     }
    ],
-   "description": "Arjen Robben, right wing, left foot. Everyone knew what was coming.",
-   "question": "Inside or outside? 👇",
+   "description": "Netherlands v Sweden, 1974 World Cup. The Cruyff turn, and the man who was there.",
+   "question": "Would you have fallen for it? 👇",
    "hashtags": [
-    "#Robben",
-    "#Bayern",
+    "#Cruyff",
+    "#WorldCup",
     "#football"
    ],
    "sources": [
-    "https://www.uefa.com/uefachampionsleague/news/newsid=2452263.html",
-    "https://www.si.com/soccer/2019/09/16/arjen-robben-flying-dutchman-who-became-modern-legend-bayern-munich"
+    "https://en.wikipedia.org/wiki/Cruyff_turn",
+    "https://www.besoccer.com/new/cruyff-stylish-incarnation-of-total-football"
    ],
    "faits": [
-    "vainqueur LDC 2013, Dortmund-Bayern 1-2, 89e, pied gauche",
-    "geste signature côté droit rentrant pied gauche"
+    "Pays-Bas-Suède 0-0, 19/06/1974, défenseur Jan Olsson",
+    "« the proudest moment of my career » (Brilliant Orange, David Winner)"
    ],
-   "rester": "Nobody found the answer"
+   "rester": "He never saw it coming"
+  },
+  {
+   "id": "aguero",
+   "titre": "You're Agüero. Fall and get a penalty, or stay up?",
+   "petit": "You're Agüero",
+   "equipes": {
+    "A": {
+     "nom": "Man City",
+     "couleur": "#6cabdd"
+    },
+    "B": {
+     "nom": "QPR",
+     "couleur": "#e2574c"
+    }
+   },
+   "plans": [
+    {
+     "texte": "Added time. You need one goal to win the league. And a defender kicks your ankle.",
+     "type": "terrain",
+     "pions": [
+      {
+       "id": "agu",
+       "equipe": "A",
+       "n": 16,
+       "x": 41,
+       "y": 14,
+       "nom": "Agüero"
+      },
+      {
+       "id": "tai",
+       "equipe": "B",
+       "n": 3,
+       "x": 38.5,
+       "y": 15.5,
+       "nom": "Taiwo"
+      },
+      {
+       "id": "bal",
+       "equipe": "A",
+       "n": 45,
+       "x": 34,
+       "y": 17,
+       "nom": "Balotelli"
+      },
+      {
+       "id": "d1",
+       "equipe": "B",
+       "n": 35,
+       "x": 33,
+       "y": 14.5,
+       "nom": "Ferdinand"
+      },
+      {
+       "id": "d2",
+       "equipe": "B",
+       "n": 6,
+       "x": 29,
+       "y": 12
+      },
+      {
+       "id": "gk",
+       "equipe": "B",
+       "n": 1,
+       "x": 35.5,
+       "y": 3,
+       "nom": "Kenny"
+      },
+      {
+       "id": "dz",
+       "equipe": "A",
+       "n": 10,
+       "x": 28,
+       "y": 15,
+       "nom": "Džeko"
+      },
+      {
+       "id": "gka",
+       "equipe": "A",
+       "n": 25,
+       "x": 34,
+       "y": 98
+      }
+     ],
+     "ballon": "agu",
+     "fleches": [
+      {
+       "de": "bal",
+       "a": "agu",
+       "style": "passe"
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "you",
+       "sur": "agu"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 14,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Go down, and maybe it's a penalty.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "d2",
+       "a": [
+        30,
+        11
+       ]
+      }
+     ],
+     "etiquettes": [
+      {
+       "texte": "penalty?",
+       "sur": "agu"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 13,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "Maybe it isn't. And your season's over.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "d1",
+       "a": [
+        35,
+        13
+       ]
+      },
+      {
+       "id": "d2",
+       "a": [
+        31,
+        10
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 36,
+      "y": 12,
+      "zoom": 1.7
+     }
+    },
+    {
+     "texte": "Stay up, and you've got about one second to shoot.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "tai",
+       "a": [
+        39,
+        14.5
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "agu",
+       "a": [
+        36,
+        1
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 10,
+      "zoom": 1.9
+     }
+    },
+    {
+     "texte": "Sergio Agüero stayed on his feet.",
+     "type": "terrain",
+     "ballon": "agu",
+     "mouvements": [
+      {
+       "id": "agu",
+       "a": [
+        42.5,
+        11.5
+       ]
+      },
+      {
+       "id": "tai",
+       "a": [
+        40,
+        14.5
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 40,
+      "y": 11,
+      "zoom": 2.1
+     }
+    },
+    {
+     "texte": "One touch. One shot. Goal.",
+     "type": "terrain",
+     "ballon": [
+      36.5,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "gk",
+       "a": [
+        37.5,
+        2.5
+       ]
+      }
+     ],
+     "fleches": [
+      {
+       "de": "agu",
+       "a": [
+        36.5,
+        0.8
+       ],
+       "style": "tir"
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 8,
+      "zoom": 2.0
+     }
+    },
+    {
+     "texte": "City were champions, on goal difference. So, would you have gone down?",
+     "type": "terrain",
+     "ballon": [
+      36.5,
+      0.8
+     ],
+     "mouvements": [
+      {
+       "id": "agu",
+       "a": [
+        46,
+        16
+       ]
+      },
+      {
+       "id": "bal",
+       "a": [
+        40,
+        18
+       ]
+      },
+      {
+       "id": "dz",
+       "a": [
+        34,
+        18
+       ]
+      }
+     ],
+     "focus": "agu",
+     "camera": {
+      "x": 38,
+      "y": 12,
+      "zoom": 1.6
+     }
+    }
+   ],
+   "description": "Manchester City v QPR, May 2012. The clock said 93:20.",
+   "question": "Would you have gone down? Yes or no 👇",
+   "hashtags": [
+    "#ManCity",
+    "#Aguero",
+    "#football"
+   ],
+   "sources": [
+    "https://www.mancity.com/news/mens/nigel-de-jong-9320-63787791",
+    "https://premierleague.com/news/2746491"
+   ],
+   "faits": [
+    "Man City-QPR 3-2, 13/05/2012, but à 93:20",
+    "De Jong se souvient du tacle de Taiwo sur la cheville",
+    "titre à la différence de buts devant United"
+   ],
+   "rester": "He had one second"
   },
   {
    "id": "krul",
@@ -2272,294 +3916,6 @@
     "Krul 2 arrêts, bon côté à chaque fois"
    ],
    "rester": "The coach shocked everyone"
-  },
-  {
-   "id": "cruyff",
-   "titre": "You're the defender. Cruyff is about to cross.",
-   "petit": "You're the defender",
-   "equipes": {
-    "A": {
-     "nom": "Netherlands",
-     "couleur": "#f36c21"
-    },
-    "B": {
-     "nom": "Sweden",
-     "couleur": "#f2cc0c"
-    }
-   },
-   "plans": [
-    {
-     "texte": "You're the defender. Cruyff's about to cross it. What do you do?",
-     "type": "terrain",
-     "pions": [
-      {
-       "id": "cru",
-       "equipe": "A",
-       "n": 14,
-       "x": 8,
-       "y": 16,
-       "nom": "Cruyff"
-      },
-      {
-       "id": "ols",
-       "equipe": "B",
-       "n": 2,
-       "x": 12,
-       "y": 14,
-       "nom": "Olsson"
-      },
-      {
-       "id": "d1",
-       "equipe": "B",
-       "n": 4,
-       "x": 30,
-       "y": 11
-      },
-      {
-       "id": "d2",
-       "equipe": "B",
-       "n": 5,
-       "x": 38,
-       "y": 11
-      },
-      {
-       "id": "d3",
-       "equipe": "B",
-       "n": 3,
-       "x": 52,
-       "y": 16
-      },
-      {
-       "id": "a1",
-       "equipe": "A",
-       "n": 9,
-       "x": 34,
-       "y": 14
-      },
-      {
-       "id": "a2",
-       "equipe": "A",
-       "n": 12,
-       "x": 50,
-       "y": 20
-      },
-      {
-       "id": "gkb",
-       "equipe": "B",
-       "n": 1,
-       "x": 34,
-       "y": 4
-      },
-      {
-       "id": "gka",
-       "equipe": "A",
-       "n": 8,
-       "x": 34,
-       "y": 97
-      }
-     ],
-     "ballon": "cru",
-     "fleches": [
-      {
-       "de": [
-        8,
-        24
-       ],
-       "a": "cru",
-       "style": "course"
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "you",
-       "sur": "ols"
-      }
-     ],
-     "focus": "ols",
-     "camera": {
-      "x": 20,
-      "y": 16,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "Go for it, and you can block the cross.",
-     "type": "terrain",
-     "ballon": "cru",
-     "fleches": [
-      {
-       "de": "cru",
-       "a": [
-        34,
-        9
-       ],
-       "style": "passe"
-      }
-     ],
-     "focus": "ols",
-     "camera": {
-      "x": 20,
-      "y": 14,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "Wait, and he puts it right on someone's head.",
-     "type": "terrain",
-     "ballon": "cru",
-     "etiquettes": [
-      {
-       "texte": "free",
-       "sur": "a1"
-      }
-     ],
-     "focus": "a1",
-     "camera": {
-      "x": 24,
-      "y": 14,
-      "zoom": 1.7
-     },
-     "mouvements": [
-      {
-       "id": "a1",
-       "a": [
-        35.8,
-        12.8
-       ]
-      },
-      {
-       "id": "d1",
-       "a": [
-        28.2,
-        9.8
-       ]
-      }
-     ]
-    },
-    {
-     "texte": "Jan Olsson went for it.",
-     "type": "terrain",
-     "ballon": "cru",
-     "mouvements": [
-      {
-       "id": "ols",
-       "a": [
-        13,
-        20
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "ols",
-       "a": [
-        13,
-        20
-       ],
-       "style": "adverse"
-      }
-     ],
-     "focus": "ols",
-     "camera": {
-      "x": 12,
-      "y": 16,
-      "zoom": 2.2
-     }
-    },
-    {
-     "texte": "But Cruyff never crossed it. He dragged it behind his own leg, and he was gone.",
-     "type": "terrain",
-     "ballon": "cru",
-     "mouvements": [
-      {
-       "id": "cru",
-       "a": [
-        7,
-        6
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "cru",
-       "a": [
-        7,
-        6
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "cru",
-     "camera": {
-      "x": 12,
-      "y": 13,
-      "zoom": 2.2
-     }
-    },
-    {
-     "texte": "World Cup, nineteen seventy-four. They still call it the Cruyff turn.",
-     "type": "terrain",
-     "ballon": "cru",
-     "mouvements": [
-      {
-       "id": "cru",
-       "a": [
-        14,
-        5
-       ]
-      }
-     ],
-     "focus": "cru",
-     "camera": {
-      "x": 16,
-      "y": 12,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "Olsson called it the proudest moment of his career. Would you have fallen for it?",
-     "type": "terrain",
-     "ballon": "cru",
-     "focus": "ols",
-     "camera": {
-      "x": 16,
-      "y": 14,
-      "zoom": 1.7
-     },
-     "mouvements": [
-      {
-       "id": "d1",
-       "a": [
-        30.0,
-        8.6
-       ]
-      },
-      {
-       "id": "a1",
-       "a": [
-        34.0,
-        11.6
-       ]
-      }
-     ]
-    }
-   ],
-   "description": "Netherlands v Sweden, 1974 World Cup. The Cruyff turn, and the man who was there.",
-   "question": "Would you have fallen for it? 👇",
-   "hashtags": [
-    "#Cruyff",
-    "#WorldCup",
-    "#football"
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Cruyff_turn",
-    "https://www.besoccer.com/new/cruyff-stylish-incarnation-of-total-football"
-   ],
-   "faits": [
-    "Pays-Bas-Suède 0-0, 19/06/1974, défenseur Jan Olsson",
-    "« the proudest moment of my career » (Brilliant Orange, David Winner)"
-   ],
-   "rester": "He never saw it coming"
   },
   {
    "id": "fowler",
@@ -3803,308 +5159,6 @@
    "rester": "One second to decide"
   },
   {
-   "id": "aguero",
-   "titre": "Fall and maybe get a penalty. Or stay up?",
-   "petit": "Added time. Title on the line",
-   "equipes": {
-    "A": {
-     "nom": "Man City",
-     "couleur": "#6cabdd"
-    },
-    "B": {
-     "nom": "QPR",
-     "couleur": "#e2574c"
-    }
-   },
-   "plans": [
-    {
-     "texte": "Added time. You need one goal to win the league. And a defender kicks your ankle.",
-     "type": "terrain",
-     "pions": [
-      {
-       "id": "agu",
-       "equipe": "A",
-       "n": 16,
-       "x": 41,
-       "y": 14,
-       "nom": "Agüero"
-      },
-      {
-       "id": "tai",
-       "equipe": "B",
-       "n": 3,
-       "x": 38.5,
-       "y": 15.5,
-       "nom": "Taiwo"
-      },
-      {
-       "id": "bal",
-       "equipe": "A",
-       "n": 45,
-       "x": 34,
-       "y": 17,
-       "nom": "Balotelli"
-      },
-      {
-       "id": "d1",
-       "equipe": "B",
-       "n": 35,
-       "x": 33,
-       "y": 14.5,
-       "nom": "Ferdinand"
-      },
-      {
-       "id": "d2",
-       "equipe": "B",
-       "n": 6,
-       "x": 29,
-       "y": 12
-      },
-      {
-       "id": "gk",
-       "equipe": "B",
-       "n": 1,
-       "x": 35.5,
-       "y": 3,
-       "nom": "Kenny"
-      },
-      {
-       "id": "dz",
-       "equipe": "A",
-       "n": 10,
-       "x": 28,
-       "y": 15,
-       "nom": "Džeko"
-      },
-      {
-       "id": "gka",
-       "equipe": "A",
-       "n": 25,
-       "x": 34,
-       "y": 98
-      }
-     ],
-     "ballon": "agu",
-     "fleches": [
-      {
-       "de": "bal",
-       "a": "agu",
-       "style": "passe"
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "you",
-       "sur": "agu"
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 38,
-      "y": 14,
-      "zoom": 1.9
-     }
-    },
-    {
-     "texte": "Go down, and maybe it's a penalty.",
-     "type": "terrain",
-     "ballon": "agu",
-     "mouvements": [
-      {
-       "id": "d2",
-       "a": [
-        30,
-        11
-       ]
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "penalty?",
-       "sur": "agu"
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 38,
-      "y": 13,
-      "zoom": 2.0
-     }
-    },
-    {
-     "texte": "Maybe it isn't. And your season's over.",
-     "type": "terrain",
-     "ballon": "agu",
-     "mouvements": [
-      {
-       "id": "d1",
-       "a": [
-        35,
-        13
-       ]
-      },
-      {
-       "id": "d2",
-       "a": [
-        31,
-        10
-       ]
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 36,
-      "y": 12,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "Stay up, and you've got about one second to shoot.",
-     "type": "terrain",
-     "ballon": "agu",
-     "mouvements": [
-      {
-       "id": "tai",
-       "a": [
-        39,
-        14.5
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "agu",
-       "a": [
-        36,
-        1
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 38,
-      "y": 10,
-      "zoom": 1.9
-     }
-    },
-    {
-     "texte": "Sergio Agüero stayed on his feet.",
-     "type": "terrain",
-     "ballon": "agu",
-     "mouvements": [
-      {
-       "id": "agu",
-       "a": [
-        42.5,
-        11.5
-       ]
-      },
-      {
-       "id": "tai",
-       "a": [
-        40,
-        14.5
-       ]
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 40,
-      "y": 11,
-      "zoom": 2.1
-     }
-    },
-    {
-     "texte": "One touch. One shot. Goal.",
-     "type": "terrain",
-     "ballon": [
-      36.5,
-      0.8
-     ],
-     "mouvements": [
-      {
-       "id": "gk",
-       "a": [
-        37.5,
-        2.5
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "agu",
-       "a": [
-        36.5,
-        0.8
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 38,
-      "y": 8,
-      "zoom": 2.0
-     }
-    },
-    {
-     "texte": "City were champions, on goal difference. So, would you have gone down?",
-     "type": "terrain",
-     "ballon": [
-      36.5,
-      0.8
-     ],
-     "mouvements": [
-      {
-       "id": "agu",
-       "a": [
-        46,
-        16
-       ]
-      },
-      {
-       "id": "bal",
-       "a": [
-        40,
-        18
-       ]
-      },
-      {
-       "id": "dz",
-       "a": [
-        34,
-        18
-       ]
-      }
-     ],
-     "focus": "agu",
-     "camera": {
-      "x": 38,
-      "y": 12,
-      "zoom": 1.6
-     }
-    }
-   ],
-   "description": "Manchester City v QPR, May 2012. The clock said 93:20.",
-   "question": "Would you have gone down? Yes or no 👇",
-   "hashtags": [
-    "#ManCity",
-    "#Aguero",
-    "#football"
-   ],
-   "sources": [
-    "https://www.mancity.com/news/mens/nigel-de-jong-9320-63787791",
-    "https://premierleague.com/news/2746491"
-   ],
-   "faits": [
-    "Man City-QPR 3-2, 13/05/2012, but à 93:20",
-    "De Jong se souvient du tacle de Taiwo sur la cheville",
-    "titre à la différence de buts devant United"
-   ],
-   "rester": "He had one second"
-  },
-  {
    "id": "solskjaer",
    "titre": "He's through on goal. Do you foul him?",
    "petit": "You're the last hope",
@@ -4761,1060 +5815,6 @@
     "Prix du fair-play FIFA 2019"
    ],
    "rester": "His answer: unbelievable"
-  },
-  {
-   "id": "cavani",
-   "titre": "Two stars want the same penalty. Do you give the ball away?",
-   "petit": "It's your job",
-   "equipes": {
-    "A": {
-     "nom": "Paris",
-     "couleur": "#14264f"
-    },
-    "B": {
-     "nom": "Lyon",
-     "couleur": "#f2f2f2"
-    }
-   },
-   "plans": [
-    {
-     "texte": "You take the penalties here. But the most expensive player ever wants this one.",
-     "type": "terrain",
-     "pions": [
-      {
-       "id": "cav",
-       "equipe": "A",
-       "n": 9,
-       "x": 34,
-       "y": 15,
-       "nom": "Cavani"
-      },
-      {
-       "id": "ney",
-       "equipe": "A",
-       "n": 10,
-       "x": 38,
-       "y": 17,
-       "nom": "Neymar"
-      },
-      {
-       "id": "lop",
-       "equipe": "B",
-       "n": 1,
-       "x": 34,
-       "y": 1,
-       "nom": "Lopes"
-      },
-      {
-       "id": "a3",
-       "equipe": "A",
-       "n": 29,
-       "x": 45,
-       "y": 22
-      },
-      {
-       "id": "b1",
-       "equipe": "B",
-       "n": 5,
-       "x": 26,
-       "y": 21
-      },
-      {
-       "id": "b2",
-       "equipe": "B",
-       "n": 20,
-       "x": 42,
-       "y": 20
-      }
-     ],
-     "ballon": [
-      34,
-      11
-     ],
-     "etiquettes": [
-      {
-       "texte": "you",
-       "sur": "cav"
-      }
-     ],
-     "focus": "cav",
-     "camera": {
-      "x": 34,
-      "y": 13,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "Give him the ball, and everyone sees you back down.",
-     "type": "terrain",
-     "ballon": [
-      36.5,
-      13
-     ],
-     "mouvements": [
-      {
-       "id": "ney",
-       "a": [
-        37,
-        14.5
-       ]
-      },
-      {
-       "id": "cav",
-       "a": [
-        31,
-        17
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        13
-       ],
-       "a": [
-        36.5,
-        13
-       ],
-       "style": "passe"
-      }
-     ],
-     "focus": "ney",
-     "camera": {
-      "x": 35,
-      "y": 13,
-      "zoom": 2.0
-     }
-    },
-    {
-     "texte": "Keep it, and you'd better score.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      11
-     ],
-     "mouvements": [
-      {
-       "id": "cav",
-       "a": [
-        34,
-        14
-       ]
-      },
-      {
-       "id": "ney",
-       "a": [
-        40,
-        18
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "cav",
-       "a": [
-        31,
-        0.5
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "cav",
-     "camera": {
-      "x": 34,
-      "y": 9,
-      "zoom": 2.0
-     }
-    },
-    {
-     "texte": "September twenty seventeen. Neymar asks. Edinson Cavani says no.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      11
-     ],
-     "mouvements": [
-      {
-       "id": "ney",
-       "a": [
-        36.5,
-        14.5
-       ]
-      },
-      {
-       "id": "cav",
-       "a": [
-        33.5,
-        13.5
-       ]
-      }
-     ],
-     "focus": "cav",
-     "camera": {
-      "x": 35,
-      "y": 13,
-      "zoom": 2.1
-     }
-    },
-    {
-     "texte": "He shoots. And the keeper tips it onto the bar.",
-     "type": "terrain",
-     "ballon": [
-      31.5,
-      0.6
-     ],
-     "mouvements": [
-      {
-       "id": "lop",
-       "a": [
-        31.8,
-        1
-       ]
-      },
-      {
-       "id": "ney",
-       "a": [
-        41,
-        18
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        11
-       ],
-       "a": [
-        31.5,
-        0.6
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "lop",
-     "camera": {
-      "x": 34,
-      "y": 7,
-      "zoom": 2.1
-     }
-    },
-    {
-     "texte": "Paris still won. With two own goals.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      0.6
-     ],
-     "mouvements": [
-      {
-       "id": "b1",
-       "a": [
-        33,
-        6
-       ]
-      },
-      {
-       "id": "lop",
-       "a": [
-        36,
-        1.5
-       ]
-      },
-      {
-       "id": "cav",
-       "a": [
-        38,
-        12
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "b1",
-       "a": [
-        34,
-        0.6
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "b1",
-     "camera": {
-      "x": 34,
-      "y": 9,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "So, would you have given him the ball?",
-     "type": "terrain",
-     "ballon": [
-      34,
-      11
-     ],
-     "mouvements": [
-      {
-       "id": "cav",
-       "a": [
-        33.5,
-        14
-       ]
-      },
-      {
-       "id": "ney",
-       "a": [
-        37,
-        14.5
-       ]
-      },
-      {
-       "id": "lop",
-       "a": [
-        34,
-        1
-       ]
-      },
-      {
-       "id": "b1",
-       "a": [
-        26,
-        21
-       ]
-      }
-     ],
-     "focus": "cav",
-     "camera": {
-      "x": 35,
-      "y": 13,
-      "zoom": 1.9
-     }
-    }
-   ],
-   "description": "Paris v Lyon, September 2017. The penalty two teammates both wanted.",
-   "question": "Give him the ball? Yes or no 👇",
-   "hashtags": [
-    "#Neymar",
-    "#Cavani",
-    "#football"
-   ],
-   "sources": [
-    "https://www.si.com/soccer/2017/09/17/psg-neymar-cavani-scores-results",
-    "https://english.ahram.org.eg/News/277424.aspx"
-   ],
-   "faits": [
-    "PSG-Lyon 2-0, 17/09/2017, deux buts contre son camp (Marcelo, Morel)",
-    "Cavani garde le penalty réclamé par Neymar, Lopes le détourne sur la barre"
-   ],
-   "rester": "Look what happens next"
-  },
-  {
-   "id": "serbie",
-   "titre": "You score in the last minute. The referee says no. What do you do?",
-   "petit": "It crossed the line",
-   "equipes": {
-    "A": {
-     "nom": "Portugal",
-     "couleur": "#f2f2f2"
-    },
-    "B": {
-     "nom": "Serbia",
-     "couleur": "#b3202c"
-    }
-   },
-   "plans": [
-    {
-     "texte": "Stoppage time. Two-two. Your shot crosses the line, and a defender hooks it away.",
-     "type": "terrain",
-     "pions": [
-      {
-       "id": "ron",
-       "equipe": "A",
-       "n": 7,
-       "x": 43,
-       "y": 6,
-       "nom": "Ronaldo"
-      },
-      {
-       "id": "mit",
-       "equipe": "B",
-       "n": 13,
-       "x": 37,
-       "y": 2.5,
-       "nom": "Mitrović"
-      },
-      {
-       "id": "gk",
-       "equipe": "B",
-       "n": 23,
-       "x": 41,
-       "y": 9
-      },
-      {
-       "id": "b1",
-       "equipe": "B",
-       "n": 4,
-       "x": 30,
-       "y": 10
-      },
-      {
-       "id": "a2",
-       "equipe": "A",
-       "n": 8,
-       "x": 29,
-       "y": 20
-      },
-      {
-       "id": "gka",
-       "equipe": "A",
-       "n": 1,
-       "x": 34,
-       "y": 98
-      }
-     ],
-     "ballon": [
-      36,
-      -0.6
-     ],
-     "fleches": [
-      {
-       "de": "ron",
-       "a": [
-        36,
-        -0.6
-       ],
-       "style": "tir"
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "you",
-       "sur": "ron"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 35,
-      "y": 7,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "The referee says play on. And there's no VAR tonight.",
-     "type": "terrain",
-     "ballon": [
-      30,
-      8
-     ],
-     "mouvements": [
-      {
-       "id": "mit",
-       "a": [
-        35.5,
-        1
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        36,
-        -0.6
-       ],
-       "a": [
-        30,
-        8
-       ],
-       "style": "passe"
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "no goal?",
-       "sur": "mit"
-      }
-     ],
-     "focus": "mit",
-     "camera": {
-      "x": 35,
-      "y": 7,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "Do you stay calm, and play the last few seconds?",
-     "type": "terrain",
-     "ballon": [
-      30,
-      14
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        36,
-        14
-       ]
-      },
-      {
-       "id": "a2",
-       "a": [
-        29,
-        17
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "ron",
-       "a": [
-        31,
-        14
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 35,
-      "y": 13,
-      "zoom": 1.6
-     }
-    },
-    {
-     "texte": "Or do you lose it, and get a yellow card?",
-     "type": "terrain",
-     "ballon": [
-      24,
-      16
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        54,
-        14
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": "ron",
-       "a": [
-        64,
-        18
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 46,
-      "y": 12,
-      "zoom": 1.6
-     }
-    },
-    {
-     "texte": "March twenty twenty-one. Cristiano Ronaldo loses it. Yellow card.",
-     "type": "terrain",
-     "ballon": [
-      20,
-      20
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        62,
-        20
-       ]
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 58,
-      "y": 18,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "He leaves the pitch, and throws his captain's armband on the ground.",
-     "type": "terrain",
-     "ballon": [
-      20,
-      20
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        66,
-        28
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        62,
-        20
-       ],
-       "a": [
-        66,
-        28
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 58,
-      "y": 24,
-      "zoom": 1.7
-     }
-    },
-    {
-     "texte": "The referee said sorry afterwards. Would you have stayed calm?",
-     "type": "terrain",
-     "ballon": [
-      36,
-      -0.6
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        60,
-        24
-       ]
-      },
-      {
-       "id": "mit",
-       "a": [
-        37,
-        3
-       ]
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 52,
-      "y": 20,
-      "zoom": 1.3
-     }
-    }
-   ],
-   "description": "Serbia v Portugal, March 2021. The winning goal nobody gave.",
-   "question": "Calm or furious? 👇",
-   "hashtags": [
-    "#Ronaldo",
-    "#Portugal",
-    "#football"
-   ],
-   "sources": [
-    "https://www.si.com/soccer/2021/03/29/referee-apologizes-cristiano-ronaldo-disallowed-goal",
-    "https://global.espn.com/football/story/_/id/37615559"
-   ],
-   "faits": [
-    "Serbie-Portugal 2-2, 27/03/2021, but de Ronaldo non accordé dans le temps additionnel, sauvé derrière la ligne par Stefan Mitrović",
-    "pas de VAR ni de technologie sur la ligne",
-    "jaune, brassard jeté, excuses de Danny Makkelie"
-   ],
-   "rester": "He totally lost it"
-  },
-  {
-   "id": "sous-le-mur",
-   "titre": "Five players are blocking your free kick. Where do you shoot?",
-   "petit": "You must win tonight",
-   "equipes": {
-    "A": {
-     "nom": "Barcelona",
-     "couleur": "#8a1538"
-    },
-    "B": {
-     "nom": "Bremen",
-     "couleur": "#1d9053"
-    }
-   },
-   "plans": [
-    {
-     "texte": "Win tonight, or you're out of the Champions League. Free kick, just outside the box.",
-     "type": "terrain",
-     "pions": [
-      {
-       "id": "ron",
-       "equipe": "A",
-       "n": 10,
-       "x": 32,
-       "y": 25,
-       "nom": "Ronaldinho"
-      },
-      {
-       "id": "wie",
-       "equipe": "B",
-       "n": 1,
-       "x": 36.5,
-       "y": 1,
-       "nom": "Wiese"
-      },
-      {
-       "id": "m0",
-       "equipe": "B",
-       "n": 4,
-       "x": 30.4,
-       "y": 11.5
-      },
-      {
-       "id": "m1",
-       "equipe": "B",
-       "n": 5,
-       "x": 32,
-       "y": 11.5
-      },
-      {
-       "id": "m2",
-       "equipe": "B",
-       "n": 6,
-       "x": 33.6,
-       "y": 11.5
-      },
-      {
-       "id": "m3",
-       "equipe": "B",
-       "n": 8,
-       "x": 35.2,
-       "y": 11.5
-      },
-      {
-       "id": "m4",
-       "equipe": "B",
-       "n": 22,
-       "x": 36.8,
-       "y": 11.5
-      },
-      {
-       "id": "a2",
-       "equipe": "A",
-       "n": 20,
-       "x": 38,
-       "y": 24,
-       "nom": "Deco"
-      },
-      {
-       "id": "a3",
-       "equipe": "A",
-       "n": 9,
-       "x": 46,
-       "y": 13
-      },
-      {
-       "id": "b9",
-       "equipe": "B",
-       "n": 15,
-       "x": 45,
-       "y": 11
-      },
-      {
-       "id": "gka",
-       "equipe": "A",
-       "n": 1,
-       "x": 34,
-       "y": 98
-      }
-     ],
-     "ballon": [
-      34,
-      20.5
-     ],
-     "etiquettes": [
-      {
-       "texte": "you",
-       "sur": "ron"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 34,
-      "y": 14,
-      "zoom": 1.6
-     }
-    },
-    {
-     "texte": "Over the wall? That's what the keeper's waiting for.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      20.5
-     ],
-     "mouvements": [
-      {
-       "id": "wie",
-       "a": [
-        35,
-        1
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        20.5
-       ],
-       "a": [
-        31.5,
-        0.5
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "wie",
-     "camera": {
-      "x": 34,
-      "y": 11,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "Around it? There's barely any space.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      20.5
-     ],
-     "mouvements": [
-      {
-       "id": "wie",
-       "a": [
-        34.5,
-        1
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        20.5
-       ],
-       "a": [
-        27.5,
-        10
-       ],
-       "style": "tir"
-      },
-      {
-       "de": [
-        27.5,
-        10
-       ],
-       "a": [
-        31,
-        0.5
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "wie",
-     "camera": {
-      "x": 34,
-      "y": 11,
-      "zoom": 1.8
-     }
-    },
-    {
-     "texte": "Or straight along the grass, and hope they all jump?",
-     "type": "terrain",
-     "ballon": [
-      34,
-      20.5
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        20.5
-       ],
-       "a": [
-        34,
-        13
-       ],
-       "style": "tir"
-      }
-     ],
-     "etiquettes": [
-      {
-       "texte": "jump?",
-       "sur": "m2"
-      }
-     ],
-     "focus": "m2",
-     "camera": {
-      "x": 34,
-      "y": 12,
-      "zoom": 2.0
-     }
-    },
-    {
-     "texte": "December two thousand six. Ronaldinho runs up. All five of them jump.",
-     "type": "terrain",
-     "ballon": [
-      34,
-      20.5
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        33.4,
-        21.8
-       ]
-      },
-      {
-       "id": "m0",
-       "a": [
-        30.4,
-        10.8
-       ]
-      },
-      {
-       "id": "m1",
-       "a": [
-        32.0,
-        10.8
-       ]
-      },
-      {
-       "id": "m2",
-       "a": [
-        33.6,
-        10.8
-       ]
-      },
-      {
-       "id": "m3",
-       "a": [
-        35.2,
-        10.8
-       ]
-      },
-      {
-       "id": "m4",
-       "a": [
-        36.8,
-        10.8
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        32,
-        25
-       ],
-       "a": [
-        33.4,
-        21.8
-       ],
-       "style": "course"
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 34,
-      "y": 15,
-      "zoom": 1.9
-     }
-    },
-    {
-     "texte": "And the ball rolls under their boots. Goal.",
-     "type": "terrain",
-     "ballon": [
-      31.5,
-      0.5
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        34,
-        20
-       ]
-      },
-      {
-       "id": "wie",
-       "a": [
-        33.5,
-        1.4
-       ]
-      }
-     ],
-     "fleches": [
-      {
-       "de": [
-        34,
-        20.5
-       ],
-       "a": [
-        31.5,
-        0.5
-       ],
-       "style": "tir"
-      }
-     ],
-     "focus": "m1",
-     "camera": {
-      "x": 34,
-      "y": 9,
-      "zoom": 1.9
-     }
-    },
-    {
-     "texte": "Barcelona won two-nil. Would you have dared?",
-     "type": "terrain",
-     "ballon": [
-      31.5,
-      0.5
-     ],
-     "mouvements": [
-      {
-       "id": "ron",
-       "a": [
-        26,
-        16
-       ]
-      },
-      {
-       "id": "a2",
-       "a": [
-        30,
-        19
-       ]
-      }
-     ],
-     "focus": "ron",
-     "camera": {
-      "x": 34,
-      "y": 15,
-      "zoom": 1.7
-     }
-    }
-   ],
-   "description": "Barcelona v Werder Bremen, December 2006. One of the cheekiest free kicks the Champions League has seen.",
-   "question": "Over, around or under? 👇",
-   "hashtags": [
-    "#Ronaldinho",
-    "#Barcelona",
-    "#football"
-   ],
-   "sources": [
-    "https://www.fcbarcelona.com/en/news/1138401/"
-   ],
-   "faits": [
-    "Barça-Werder Brême 2-0, 05/12/2006, coup franc de Ronaldinho à la 13e sous le mur de cinq joueurs qui saute"
-   ],
-   "rester": "The answer is cheeky"
   },
   {
    "id": "plus-de-gardien",
