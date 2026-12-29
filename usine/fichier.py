@@ -88,6 +88,7 @@ def promo(nom: str, lien: str) -> str:
 
 
 def publier(nom: str) -> str:
+    from .chaines import exiger, verifier_youtube
     from .pipeline import record_publication
     from .publish import available, publish
     if not re.fullmatch(r"[a-z0-9-]{1,40}", nom):
@@ -100,7 +101,10 @@ def publier(nom: str) -> str:
     try:
         run.step("récupération du fichier")
         video, mini, f = recuperer(nom, run.dir)
-        meta = {"titre": f["titre"], "description": f["description"], "tags": f["tags"], "hashtags": []}
+        if nom == "mourinho":                             # déposé le 29/12, avant ce champ
+            f.setdefault("chaine", "mirabilium")
+        chaine = exiger(f)                                 # bonne chaîne, sinon rien ne part
+        meta = {"titre": f["titre"], "description": f["description"], "tags": f["tags"], "hashtags": [], "chaine": chaine}
         run.d["concept"] = {"titre": f["titre"], "format": "analyse"}
         x = run.d["videos"]["youtube_long"] = {"path": str(video), "miniature": str(mini), "duration": f["duree"], "meta": meta, "decision": "publier",
                                                "format": "long", "sujet": f["titre"], "reconstitution": True,
@@ -114,10 +118,12 @@ def publier(nom: str) -> str:
         run.save()
         if x["statut"] == "publiée":
             subprocess.run(["git", "push", "-q", "origin", "--delete", f"envoi-{nom}"], cwd=ROOT, capture_output=True, timeout=120)
+            if (autre := verifier_youtube(x["post_url"], chaine)):
+                notify.send(f"🚨 MAUVAISE CHAÎNE : « {f['titre']} » est sur « {autre} ». {x['post_url']}")
             notify.send(f"✅ En ligne : {f['titre']}\n{x['post_url']}\n📱 Le Short promo part dans 1 h environ.")
             _sauver()                                     # l'état est sur GitHub tout de suite, pas seulement à la fin du run
             time.sleep(60 * PAUSE_PROMO)
-            pub = promo(nom, x["post_url"])
+            pub = promo(nom, x["post_url"]) if chaine == "mirabilium" else ""
             return f"✅ En ligne : {f['titre']}\n{x['post_url']}{pub}"
         return f"⏳ {f['titre']} : {x['statut']} {x.get('publish_error') or ''}".strip()
     except Exception as e:                                # noqa: BLE001

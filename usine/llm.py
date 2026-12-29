@@ -110,6 +110,11 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
     if run is not None:
         if run.d["llm_calls"] >= CFG["llm"]["max_appels_par_video"]:
             raise LLMError("Plafond d'appels IA atteint pour cette vidéo (protection quota).")
+    from . import quotas
+    try:
+        quotas.compter()                                   # chaque chaîne a sa part ; Mirabilium passe d'abord
+    except quotas.Plafond as e:
+        raise LLMError(str(e)) from e
     def build_body(with_search: bool) -> dict:
         b = {"contents": [{"role": "user", "parts": [{"text": prompt}] + img_parts}],
              "generationConfig": {"temperature": temperature, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if video else {})}}

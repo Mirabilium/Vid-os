@@ -1,0 +1,192 @@
+"""FILMLONG <nom> : fabrique un film 3D de A à Z sur GitHub, à partir de films3d/<nom>/ et de sa voix (branche voix-<nom>).
+
+voix -> calage au mot près -> sous-titres -> musique et bruitages -> images 3D (un Chrome par cœur) -> montage -> contrôles -> livraison.
+Rien n'est publié ici. Chaîne automatique (Mirabilium) : le film attend sur la branche envoi-<nom> et part seulement avec FICHIER <nom>, écrit par le propriétaire.
+Autres chaînes : paquet à télécharger, avec le nom de la chaîne sur chaque fichier."""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import zipfile
+from pathlib import Path
+
+from . import chaines, notify
+from .core import DATA, ROOT, log, read_json, write_json
+
+FILMS, ETAT = ROOT / "films3d", DATA / "films3d.json"     # {nom: {"statut": "lancé" | "prêt" | "raté", "essais": n}}
+NOM = re.compile(r"[a-z0-9-]{2,40}")
+
+
+def a_lancer() -> str | None:
+    """Pour le poller : un film dont la voix est complète et qui n'a pas encore été fabriqué. Marqué AVANT le lancement, 2 essais au plus."""
+    voix, e = read_json(DATA / "voix.json", {}), read_json(ETAT, {})
+    for d in sorted(FILMS.iterdir()) if FILMS.exists() else []:
+        f = read_json(d / "film.json", {}) if d.is_dir() else {}
+        x = e.get(d.name, {})
+        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and x.get("statut") not in ("lancé", "prêt") and x.get("essais", 0) < 2:
+            write_json(ETAT, {**e, d.name: {"statut": "lancé", "essais": x.get("essais", 0) + 1}})
+            return d.name
+    return None
+
+
+def _sh(cmd: list, cwd: Path, timeout: int = 1800, env: dict | None = None) -> str:
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True, timeout=timeout, env={**os.environ, **(env or {})})
+    if r.returncode:
+        raise RuntimeError(f"{Path(str(cmd[1])).name if len(cmd) > 1 else cmd[0]} : {(r.stderr or r.stdout)[-300:]}")
+    return r.stdout
+
+
+def _voix(nom: str, dest: Path) -> None:
+    dest.mkdir(parents=True, exist_ok=True)
+    _sh(["git", "fetch", "-q", "--depth", "1", "origin", f"voix-{nom}"], ROOT)
+    for f in _sh(["git", "ls-tree", "--name-only", "FETCH_HEAD"], ROOT).split():
+        if re.fullmatch(r"p\d+\.(ogg|mots\.json)", f):
+            (dest / f).write_bytes(subprocess.run(["git", "show", f"FETCH_HEAD:{f}"], cwd=ROOT, capture_output=True, check=True).stdout)
+
+
+def _images(m: Path, f: dict, total: float, dest: Path) -> list[Path]:
+    """Le film coupé en tranches égales, une par cœur."""
+    k = max(1, int(os.environ.get("FILM_TRANCHES") or os.cpu_count() or 2))
+    ips = int(os.environ.get("FILM_IPS") or f.get("ips", 24))
+    N = round(total * ips)
+    bornes = [round(N * i / k) / ips for i in range(k)] + ["fin"]
+    P = [(dest / f"t{i}.mp4", subprocess.Popen(["node", "rendu.node.js", str(dest / f"t{i}.mp4"), str(bornes[i]), str(bornes[i + 1]), os.environ.get("FILM_ECHELLE", "1"), str(ips)], cwd=m,
+                                             env={**os.environ, **({"F": f["rendu"]} if f.get("rendu") else {})}, stdout=open(dest / f"t{i}.log", "w"), stderr=subprocess.STDOUT)) for i in range(k)]
+    for v, p in P:
+        if p.wait(timeout=17_000) or not v.exists() or "PE " in (dest / f"{v.stem}.log").read_text():
+            raise RuntimeError(f"image 3D en erreur ({v.stem}) : {(dest / (v.stem + '.log')).read_text()[-300:]}")
+    return [v for v, _ in P]
+
+
+def controler(sortie: str, total: float) -> list[str]:
+    """Défauts qui interdisent la livraison en l'état."""
+    out = []
+    d = re.search(r"format\|duration=([\d.]+)", sortie)
+    if not d or abs(float(d[1]) - total) > 1.5:
+        out.append(f"durée {d[1] if d else 'inconnue'} au lieu de {total:.1f} s")
+    if "black_start" in sortie:
+        out.append("écran noir")
+    if any(float(x) > 6 for x in re.findall(r"freeze_duration: ([\d.]+)", sortie)):
+        out.append("image figée plus de 6 s")
+    if any(float(x) > 4 for x in re.findall(r"silence_duration: ([\d.]+)", sortie)):
+        out.append("silence de plus de 4 s")
+    v = re.search(r"I:\s+(-?[\d.]+) LUFS", sortie)
+    if not v or abs(float(v[1]) + 14) > 1.5:
+        out.append(f"volume {v[1] if v else 'inconnu'} au lieu de -14")
+    return out
+
+
+def fabriquer(nom: str) -> str:
+    if not NOM.fullmatch(nom) or not (FILMS / nom / "film.json").exists():
+        return f"❌ Film « {nom} » inconnu."
+    e = read_json(ETAT, {})
+    try:
+        txt = _fabriquer(nom)
+        e.setdefault(nom, {})["statut"] = "prêt"
+    except Exception as x:                                # noqa: BLE001
+        log.exception("film %s", nom)
+        e.setdefault(nom, {})["statut"] = "raté"
+        txt = f"❌ Film « {nom} » : {str(x)[:300]}"
+    write_json(ETAT, {**read_json(ETAT, {}), nom: e[nom]})
+    return txt
+
+
+def _fabriquer(nom: str) -> str:
+    f = json.loads((FILMS / nom / "film.json").read_text(encoding="utf-8"))
+    ch = chaines.toutes()[f["chaine"]]                    # chaîne inconnue = erreur tout de suite
+    W, m, o = ROOT / "work" / f"film-{nom}", FILMS / "moteur", FILMS / "outils"
+    shutil.rmtree(W, ignore_errors=True)
+    W.mkdir(parents=True)
+    if not (m / "rendu.node.js").exists():                # moteur 3D et outils, rangés dans une seule archive
+        with zipfile.ZipFile(FILMS / "atelier.zip") as z:
+            z.extractall(FILMS)
+    if not (m / "node_modules").exists():
+        _sh(["npm", "install", "--no-audit", "--no-fund", "--silent"], m)
+    if not os.environ.get("CHROME") and shutil.which("google-chrome"):
+        os.environ["CHROME"] = shutil.which("google-chrome")
+    env = {"PYTHONPATH": str(FILMS / nom)}
+    if not os.environ.get("FILM_SANS_VOIX"):              # essai hors ligne : voix.wav et voix.json déjà dans FILM_SANS_VOIX
+        _voix(f["voix"], W / "gem")
+        r = _sh(["python3", o / "caler.py", "gem"], W, env=env)
+        reconnu = [int(x) for x in re.findall(r"'(\d+)%'", r)]
+        if not reconnu or min(reconnu) < 80:
+            raise RuntimeError(f"voix mal reconnue ({reconnu}) : à écouter avant de continuer")
+    else:
+        for x in ("voix.wav", "voix.json"):
+            shutil.copy(Path(os.environ["FILM_SANS_VOIX"]) / x, W / x)
+    _sh(["python3", o / "tl.py", "voix.json", "voix.wav", m / f["tl"]], W, env=env)
+    total = json.loads((m / f["tl"]).read_text())["total"]
+    base = f"long-{f['chaine']}-{nom}"
+    _sh(["python3", o / "srt.py", "voix.json", W / f"{base}.srt"], W)
+    _sh(["python3", FILMS / nom / "son.py", W / "voix.wav"], W, env=env)
+    shutil.move(FILMS / nom / "mix.wav", W / "mix.wav")
+    V = _images(m, f, total, W)
+    film = W / f"{base}.mp4"
+    s = _sh(["python3", o / "monte.py", film, W / "mix.wav", *V], W, timeout=3000)
+    defauts = controler(s, total)
+    f["description"] = f["description"].replace("{chapitres}", _chapitres(f, json.loads((m / f["tl"]).read_text())["L"]))
+    mini = W / f"{base}.miniature.jpg"
+    if (FILMS / nom / "miniature.jpg").exists():
+        shutil.copy(FILMS / nom / "miniature.jpg", mini)
+    (W / f"{base}.youtube.txt").write_text(f"CHAÎNE : {ch['nom']} ({ch['poignee']})\n\nTITRE\n{f['titre']}\n\nDESCRIPTION\n{f['description']}\n\nMOTS-CLÉS\n{', '.join(f['tags'])}\n", encoding="utf-8")
+    for p in V:
+        p.unlink()
+    _planche(film, total, W / "planche.jpg")
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return f"essai : {film} {defauts}"
+    notify.send_photo(str(W / "planche.jpg"), f"🎬 {ch['nom']} : {f['titre']}")
+    if mini.exists():
+        notify.send_photo(str(mini), "Miniature")
+    lien = f"{os.environ.get('GITHUB_SERVER_URL')}/{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{os.environ.get('GITHUB_RUN_ID')}"
+    if defauts:
+        return f"⚠️ {ch['nom']} : « {f['titre']} » est fabriqué, mais à revoir : {', '.join(defauts)}.\n{lien}"
+    if ch["publication"] == "auto":
+        _deposer(nom, f, film, mini, total)
+        if ch.get("validation") == "aucune":              # le propriétaire a donné carte blanche pour cette chaîne : le poller publie au passage suivant
+            write_json(DATA / "envois.json", {**read_json(DATA / "envois.json", {}), nom: {"statut": "a_lancer"}})
+            return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min), il part sur {ch['poignee']} dans quelques minutes."
+        return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nLa vidéo : {lien} (en bas, « video-longue »).\nPour la publier, réponds : FICHIER {nom}"
+    return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
+
+
+def _chapitres(f: dict, lignes: list[dict]) -> str:
+    """0:00 Titre… : l'instant vient de la vraie voix. YouTube en veut au moins 3, espacés de 10 s."""
+    out, prec = [], -99.0
+    for c, nom in enumerate(f.get("chapitres", [])):
+        t = min((l["t"] for l in lignes if l["c"] == c), default=None)
+        if t is None or nom == "" or t - prec < 10:
+            continue
+        s = 0 if not out else int(t)
+        out.append(f"{s // 60}:{s % 60:02d} {nom}")
+        prec = t
+    return "\n".join(out) if len(out) >= 3 else ""
+
+
+def _planche(film: Path, total: float, dest: Path) -> None:
+    _sh(["ffmpeg", "-y", "-v", "error", "-i", film, "-vf", f"fps=1/{total / 24:.3f},scale=320:-1,tile=4x6", "-frames:v", "1", dest], film.parent)
+
+
+def _deposer(nom: str, f: dict, film: Path, mini: Path, total: float) -> None:
+    """Branche envoi-<nom> : la même que pour les films montés à la main. Rien ne part sans FICHIER <nom>."""
+    a = film.parent / "depot"
+    _sh(["git", "worktree", "add", "--detach", a], ROOT)
+    try:
+        d = a / "envois" / nom
+        d.mkdir(parents=True)
+        h, n = hashlib.sha256(), 0
+        with open(film, "rb") as x:
+            while (b := x.read(90_000_000)):
+                h.update(b)
+                (d / f"video.mp4.{n:03d}").write_bytes(b)
+                n += 1
+        shutil.copy(mini, d / "miniature.jpg")
+        (d / "fiche.json").write_text(json.dumps({"chaine": f["chaine"], "titre": f["titre"], "description": f["description"], "tags": f["tags"], "octets": film.stat().st_size, "sha256": h.hexdigest(), "duree": total}, ensure_ascii=False, indent=1), encoding="utf-8")
+        _sh(["git", "add", "-A"], a)
+        _sh(["git", "-c", "user.name=usine-bot", "-c", "user.email=usine-bot@users.noreply.github.com", "commit", "-qm", f"film {nom}"], a)
+        _sh(["git", "push", "-q", "--force", "origin", f"HEAD:refs/heads/envoi-{nom}"], a)
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", str(a)], cwd=ROOT, check=False, capture_output=True)

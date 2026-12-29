@@ -27,7 +27,9 @@ def _git(*a: str, cwd=ROOT, check=True) -> subprocess.CompletedProcess:
 def a_lancer() -> str | None:
     """Pour le poller : une demande en attente, ou un travail resté incomplet depuis ATTENTE_H heures. Marquée AVANT le lancement."""
     d = read_json(FILE, {})
-    for nom, x in d.items():
+    from .quotas import ordre_voix
+    for nom in ordre_voix(list(d)):                        # partage entre les chaînes
+        x = d[nom]
         repos = time.time() - float(x.get("t") or 0) > ATTENTE_H * 3600
         if NOM.fullmatch(nom) and (x.get("statut") == "a_lancer" or (x.get("statut") in ("lancé", "incomplet") and repos and x.get("essais", 0) < ESSAIS)):
             x.update(statut="lancé", essais=x.get("essais", 0) + 1, t=time.time())
@@ -83,6 +85,8 @@ def enregistrer(nom: str) -> str:
             if D.get("mots"):
                 _horodater(son, D["mots"])
             faits.append(k)
+            from .quotas import noter_voix
+            noter_voix(nom, 1)
         (arbre / "etat.json").write_text(json.dumps({"nom": nom, "modele": MODELE, "voix": D.get("voix"), "faits": faits, "manque": manque, "maj": now()}, ensure_ascii=False, indent=1), encoding="utf-8")
         _git("add", "-A", cwd=arbre)
         _git("-c", "user.name=usine-bot", "-c", "user.email=usine-bot@users.noreply.github.com", "commit", "-qm", f"voix {nom} : {len(faits)}/{len(D['parties'])}", cwd=arbre)

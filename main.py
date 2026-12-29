@@ -306,6 +306,19 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine.demarrage import a_la_main
         notify.send(a_la_main(n))
         return None
+    if c == "FILMLONG" and len(parts) > 1:                # FILMLONG pound : film 3D fabriqué ici de A à Z (films3d/), jamais publié tout seul
+        nom = parts[1].lower()
+        if from_poller:
+            return f"🎬 Film « {nom} » lancé : environ 1 h." if dispatch_github(f"FILMLONG {nom}", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import film3d
+        notify.send(film3d.fabriquer(nom))
+        return None
+    if c == "VEILLE":                                      # agents de veille YouTube : tendances, niches, idées à nous (chaque jour à 10 h, docs/VEILLE.md)
+        if from_poller:
+            return "🔭 Les agents de veille partent. Rapport dans quelques minutes." if dispatch_github("VEILLE", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import veille
+        notify.send(veille.tourner())
+        return None
     if c == "MARCHE":                                      # étude de marché hors foot (data/marche.json)
         if from_poller:
             return "📊 Étude lancée." if dispatch_github("MARCHE", False, raw=True) else "❌ Impossible de lancer le workflow."
@@ -442,6 +455,18 @@ def poll():
             print("étude de marché : workflow non lancé")
     except Exception as e:
         print(f"marché : {e}")
+    try:                                                  # films 3D dont la voix vient d'arriver
+        from usine import film3d
+        if (nom := film3d.a_lancer()) and not dispatch_github(f"FILMLONG {nom}", False, raw=True):
+            print(f"film {nom} : workflow non lancé")
+    except Exception as e:
+        print(f"films 3D : {e}")
+    try:                                                  # agents de veille : une fois par jour, après 10 h
+        from usine import veille
+        if veille.besoin() and dispatch_github("VEILLE", False, raw=True):
+            veille.noter_lancement()
+    except Exception as e:
+        print(f"veille : {e}")
     try:                                                  # posts Instagram en images (carrousels, débats, quiz)
         from usine.posts import passage
         passage()

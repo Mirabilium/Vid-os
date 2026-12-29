@@ -9,6 +9,7 @@ from pathlib import Path
 
 from . import notify
 from .core import CFG, DATA, ROOT, log, now, read_json, write_json
+from .chaines import MauvaiseChaine, exiger
 from .publish import publish
 
 DOSSIER = ROOT / "a_publier"
@@ -51,6 +52,12 @@ def run(seulement: str | None = None) -> str:
         if seulement and seulement.lower() not in d.name.lower():
             continue
         video, meta = d / "video.mp4", json.loads((d / "meta.json").read_text(encoding="utf-8"))
+        try:
+            exiger(meta)                                   # bonne chaîne, sinon rien ne part
+        except MauvaiseChaine as e:
+            if d.name not in str(etat) or seulement:
+                lignes.append(f"⛔ {d.name} : {e}")
+            continue
         cover = d / "couverture.jpg"
         if not video.exists() and (d / "script.json").exists():
             video = render(d)
@@ -69,7 +76,7 @@ def run(seulement: str | None = None) -> str:
             m["titre"] = m.get("titre") or meta.get("youtube", {}).get("titre", d.name)
             if cover.exists():
                 m["miniature" if plat == "youtube" else "couverture"] = str(cover)
-            res = publish(plat, video, m, key=f"poster-{d.name}-{plat}")
+            res = publish(plat, video, {**m, "chaine": meta["chaine"]}, key=f"poster-{d.name}-{plat}")
             etat[k] = {**res, "titre": m["titre"], "theme": meta.get("theme", "3D"), "duree": _duree(video), "heure": now()}   # pour les statistiques
             write_json(ETAT, etat)
             if res.get("ok"):

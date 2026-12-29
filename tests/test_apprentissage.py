@@ -396,7 +396,7 @@ def test_playlist_serie_sans_doublon_ni_blocage(monkeypatch):
         def raise_for_status(s): pass
         def json(s): return s.d
     faites = []
-    monkeypatch.setattr(publish, "account_id", lambda p: "a")
+    monkeypatch.setattr(publish, "account_id", lambda *a: "a")
     monkeypatch.setattr(publish, "_zh", lambda: {})
     monkeypatch.setattr(publish.requests, "get", lambda *a, **k: R({"playlists": [{"id": f"PL{i}", "title": t} for i, t in enumerate(faites)]}))
     monkeypatch.setattr(publish.requests, "post", lambda *a, json=None, **k: (faites.append(json["title"]), R({"playlist": {"id": "PL0"}}))[1])
@@ -516,7 +516,7 @@ def _faux_zernio(monkeypatch, valide=True, creation=202, corps=None):
     monkeypatch.setattr(P.requests, "post", post)
     monkeypatch.setattr(P.requests, "get", lambda url, **k: R(200, {"data": [{"id": "p9", "status": "scheduled", "platforms": []}]}))
     monkeypatch.setattr(P, "_zh", lambda: {})
-    monkeypatch.setattr(P, "account_id", lambda p: "acc")
+    monkeypatch.setattr(P, "account_id", lambda *a: "acc")
     P._ENGAGES.clear()
     return P, appels
 

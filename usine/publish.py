@@ -56,8 +56,7 @@ def zernio_accounts() -> dict:
         r.raise_for_status()
         data = r.json()
         items = data.get("accounts", data if isinstance(data, list) else [])
-        _ACCOUNTS = {a.get("platform"): a.get("_id") or a.get("id") for a in items
-                     if a.get("isActive", True) and a.get("enabled", a.get("isEnabled", True))}
+        _ACCOUNTS = {"": items}
     return _ACCOUNTS
 
 
@@ -65,10 +64,16 @@ def _v2() -> bool:
     return bool(P.get("zernio_v2", True))
 
 
-def account_id(platform: str) -> str:
+def account_id(platform: str, chaine: str = "mirabilium") -> str:
     env = {"tiktok": "ZERNIO_TIKTOK_ACCOUNT_ID", "youtube": "ZERNIO_YOUTUBE_ACCOUNT_ID",
            "instagram": "ZERNIO_INSTAGRAM_ACCOUNT_ID"}[platform]
-    acc = secret(env) or zernio_accounts().get(platform)
+    acc = secret(env) if chaine == "mirabilium" else None  # le secret désigne le compte de Mirabilium, jamais celui d'une autre chaîne
+    if not acc:                                            # jamais « le premier compte venu » : seulement celui de Mirabilium
+        from .chaines import MauvaiseChaine, choisir_compte
+        try:
+            acc = choisir_compte(platform, zernio_accounts()[""], chaine)
+        except MauvaiseChaine as e:
+            raise NotConnected(str(e)) from e
     if not acc:
         raise NotConnected(f"Compte {platform} non connecté dans Zernio")
     return acc
@@ -178,7 +183,7 @@ def playlist_serie(nom: str) -> str | None:
 
 def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
     """Crée le post. Renvoie {"url"} si publié, {"post_id", "statut"} s'il est programmé ou encore en traitement."""
-    entry: dict = {"platform": platform, "accountId": account_id(platform)}
+    entry: dict = {"platform": platform, "accountId": account_id(platform, meta.get("chaine") or "mirabilium")}
     media: dict = {"type": "video", "url": video_url}
     texte = sans_lien(_caption(meta)) if platform == "tiktok" else _caption(meta)
     body: dict = {"content": texte[:5000], "mediaItems": [media], "platforms": [entry]}
@@ -193,7 +198,9 @@ def zernio_post(platform: str, video_url: str, meta: dict, key: str) -> dict:
                "categoryId": str(YT.get("categorie_long" if long else "categorie_short", "27")),
                # YouTube impose de signaler le contenu réaliste modifié/synthétique (voix IA, reconstitutions)
                "containsSyntheticMedia": bool(YT.get("divulgation_ia", True))}
-        if pl := (YT.get("playlist_long") or playlist_serie("Longues")) if long else playlist_serie(meta.get("serie") or ""):
+        ici = (meta.get("chaine") or "mirabilium") == "mirabilium"        # les listes de lecture sont celles de Mirabilium
+        pl = (YT.get("playlist_long") or playlist_serie("Longues") if long else playlist_serie(meta.get("serie") or "")) if ici else None
+        if pl:
             psd["playlistId"] = pl
         if meta.get("premier_commentaire") and YT.get("premier_commentaire", True):
             psd["firstComment"] = meta["premier_commentaire"][:10000]
@@ -387,6 +394,8 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
     last = None
     for attempt in range(retries + 1):
         try:
+            if (meta.get("chaine") or "mirabilium") != "mirabilium" and platform != "youtube":
+                raise NotConnected(f"« {meta['chaine']} » n'a pas de compte {platform}")          # TikTok et Instagram sont ceux de Mirabilium
             if platform == "instagram" and P.get("instagram_via") == "buffer":
                 if not secret("BUFFER_API_KEY"):
                     raise NotConnected("BUFFER_API_KEY manquante")
@@ -399,7 +408,7 @@ def publish(platform: str, path: Path, meta: dict, key: str | None = None, retri
                 if not (secret("IG_ACCESS_TOKEN") and secret("IG_USER_ID")):
                     raise NotConnected("Instagram non connecté (IG_ACCESS_TOKEN / IG_USER_ID)")
             else:
-                account_id(platform)                       # vérifie le compte AVANT d'envoyer 1 Go
+                account_id(platform, meta.get("chaine") or "mirabilium")   # vérifie le compte AVANT d'envoyer 1 Go
             m = dict(meta)
             if m.get("miniature") and platform == "youtube" and not m.get("miniature_url"):
                 try:
