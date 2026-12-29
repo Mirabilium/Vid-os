@@ -46,6 +46,12 @@ SOCLE_FOOT = """FOOT, même méthode (4 chaînes de foot animées ou racontées)
 - Ce qui marche : la vie des SUPPORTERS et la rivalité entre très grands clubs (5 vidéos sur 5 au-dessus de leur chaîne, jusqu'à 1,8 million), puis « ce club ou cette star peut-il… ? », puis une superstar qui a peur, qui cache ou qui veut quelque chose.
 - Ce qui rate : l'anecdote d'un joueur moins connu, le règlement, le match raconté dans l'ordre. Une belle histoire avec un inconnu fait 3 000 vues ; avec Beckham et Ferguson, 1,3 million."""
 
+SOCLE_LONG = """FILMS LONGS « et si tu… », même méthode (9 chaînes, 215 films, 29/12/2026) :
+- Ce qui perce : un PROCHE (mamie, mère, papi) cache quelque chose d'énorme au héros, et le public le sait avant lui : 43 millions, 12 millions, 1,8 million, 1,3 million, chez 6 chaînes différentes. Attention, « entraîné en secret » est maintenant très copié : garder le secret d'un proche, changer le secret.
+- Puis : quelqu'un de très fort qui doit passer pour normal (13 millions deux fois, 1,2 million), et une progression qu'on peut compter, avec un objet lourd ou un lieu extrême (13 et 11 millions).
+- Ce qui rate chez presque tous : un pouvoir tout seul (invisible, se transformer, tout contrôler, la chance) et une histoire de crush sans secret ni enjeu.
+- Le succès n'est jamais dû au seul thème : la même idée fait 1,4 million puis 100 000 à la dixième version."""
+
 
 def _fichier():
     return api.DOSSIER / "percer.json"
@@ -116,7 +122,7 @@ def lignes(r: dict, surs: bool = False) -> list[str]:
 def pour_redacteur(eq: str) -> str:
     foot = eq.startswith("mirabilium")
     L = lignes(bilan("mirabilium" if foot else None), surs=True)
-    return "\n".join([SOCLE, *([SOCLE_FOOT] if foot else []), *(["Remesuré depuis (lien, pas forcément cause) :", *["- " + x for x in L]] if L else []), "Garde la construction, jamais l'histoire, la phrase ou l'image d'une autre chaîne."])
+    return "\n".join([SOCLE, *([SOCLE_LONG] if not eq.endswith("_shorts") and not foot else []), *([SOCLE_FOOT] if foot else []), *(["Remesuré depuis (lien, pas forcément cause) :", *["- " + x for x in L]] if L else []), "Garde la construction, jamais l'histoire, la phrase ou l'image d'une autre chaîne."])
 
 
 def en_clair() -> list[str]:

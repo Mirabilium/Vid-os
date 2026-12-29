@@ -466,7 +466,7 @@ def test_percer_compare_dans_la_meme_chaine(bac, monkeypatch):
     r = percer.bilan()
     g = next(t for t in r["traits"] if t["trait"] == "géant ou énorme quantité")
     assert r["chaines"] == 6 and r["videos"] == 72 and g["ecart"] == 50 and g["sur"]       # la vidéo de 5 h n'est pas comptée
-    assert "[sûr]" in percer.pour_redacteur("pancake_shorts") and "FOOT" in percer.pour_redacteur("mirabilium_shorts") and "FOOT" not in percer.pour_redacteur("pompon")
+    assert "[sûr]" in percer.pour_redacteur("pancake_shorts") and "FOOT" in percer.pour_redacteur("mirabilium_shorts") and "FOOT" not in percer.pour_redacteur("pompon") and "FILMS LONGS" in percer.pour_redacteur("pompon") and "FILMS LONGS" not in percer.pour_redacteur("pompon_shorts")
     assert "Shorts de 6 chaînes" in percer.en_clair()[0]
 
 

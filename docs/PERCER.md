@@ -36,6 +36,13 @@ Limite : c'est un lien observé, pas une preuve de cause. La durée de visionnag
 5. La dernière phrase retourne la première, puis on coupe.
 Les ratés commencent par la date, la compétition et le lieu, racontent dans l'ordre, et personne n'y veut rien.
 
+## Films longs « et si tu… » (9 chaînes, 215 films)
+- **Le secret d'un proche** : « ta grand-mère t'entraînait en secret » 43 millions, « ta mère » 12 millions, « ton papi » 1,8 million, « ta mère, avec les corvées » 1,3 million. Six chaînes différentes, presque toujours leur meilleur film. Le public sait, le héros non.
+- **Le très fort qui passe pour normal** : 13 millions deux fois, 1,2 million.
+- **La progression qui se compte** (poids pendant 10 ans, gravité, entraînement caché) : 13, 11 et 9 millions.
+- Ratés chez presque tous : le pouvoir seul (invisible, se transformer, contrôler les gens), le crush sans secret.
+- Notre film « What If Your MOM SECRETLY Had Every Job on Earth? » est pile dans la première famille : à sortir en premier chez Pancake.
+
 ## Ce qui a changé chez nous
 - `usine/veille/percer.py` refait cette mesure chaque jour sur 40 chaînes et donne le résultat à tout ce qui écrit (idées, scripts de foot, Shorts « ville », films) et au juge.
 - Séries : stars et grands clubs d'abord, histoires d'inconnus à la fin.

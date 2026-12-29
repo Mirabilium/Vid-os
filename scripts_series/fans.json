@@ -1,0 +1,1237 @@
+{
+ "nom": "Fans",
+ "sigle": "Fans",
+ "format": "DELIRE",
+ "type_accroche": "serie_fans",
+ "episodes": [
+  {
+   "id": "fan-aout",
+   "titre": "Every Man United Fan in August",
+   "petit": "August",
+   "grand": "This is our year",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "August. A Man United fan says: this is our year."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's said it every August since twenty thirteen."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "September. He turns off his phone.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.68,
+       "prof": 0.62
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "October. He only watches matches from nineteen ninety-nine.",
+     "objets": [
+      {
+       "type": "ecran",
+       "x": 0.68,
+       "prof": 0.55
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "December. His son asks: Dad, are we good?"
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fils",
+       "x": 0.54,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He looks out of the window for a very long time."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "May. He folds the shirt. Slowly. Like a flag."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "August. New shirt."
+    }
+   ],
+   "question": "What does YOUR club say every August? 👇",
+   "description": "Same shirt. Same sentence. Send this to a United fan. They already know.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "rester": "He says it again",
+   "variantes": {
+    "tiktok": {
+     "petit": "Man United fans",
+     "grand": "Every single August"
+    },
+    "instagram": {
+     "petit": "Be kind",
+     "grand": "He's a United fan"
+    }
+   }
+  },
+  {
+   "id": "fan-poubelles",
+   "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+   "petit": "Barcelona fan",
+   "grand": "Three metres to go",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "moi",
+       "x": 0.72,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "I asked a Barcelona fan to take the bins out."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#7a2a55",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "The door's three metres away. He says: too direct."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "soeur",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So he passes the bag to his sister.",
+     "ballon": {
+      "de": [
+       0.34,
+       0.6
+      ],
+      "a": [
+       0.66,
+       0.6
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "soeur",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "She passes it back. Nobody was even near her.",
+     "ballon": {
+      "de": [
+       0.66,
+       0.6
+      ],
+      "a": [
+       0.34,
+       0.6
+      ],
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "nan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "soeur",
+       "x": 0.78,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "His nan drops deep to help."
+    },
+    {
+     "type": "texte",
+     "lignes": [
+      "*91%*",
+      "POSSESSION"
+     ],
+     "texte": "Forty minutes. Ninety-one percent possession."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#7a2a55",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The bag's still in the kitchen."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#7a2a55",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "The bin lorry's gone. He says: we controlled it."
+    }
+   ],
+   "question": "Who plays like this at home? 👇",
+   "description": "Beautiful football. Terrible housework. Send this to a Barcelona fan.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "rester": "Did the bin get out?",
+   "variantes": {
+    "tiktok": {
+     "petit": "One bin bag",
+     "grand": "Forty passes"
+    },
+    "instagram": {
+     "petit": "Your Barça friend",
+     "grand": "At home"
+    }
+   }
+  },
+  {
+   "id": "fan-jamais-seul",
+   "titre": "Liverpool Fans Never Walk Alone. Literally.",
+   "petit": "Liverpool fan",
+   "grand": "Never alone",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.6
+      },
+      {
+       "id": "a",
+       "x": 0.28,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.38
+      },
+      {
+       "id": "b",
+       "x": 0.74,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.84
+      }
+     ],
+     "effet": "impact",
+     "texte": "This Liverpool fan never walks alone. Ever."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "c",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "d",
+       "x": 0.85,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He goes to the dentist. With six friends."
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "boss",
+       "x": 0.85,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He has a job interview. They all answer."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#b01c2e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Then he meets a girl."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "a",
+       "x": 0.1,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "b",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fille",
+       "x": 0.7,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8a0b8",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "First date. He's terrified. He comes with all of them."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#e8a0b8",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "She looks at them. One by one."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.22,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fille",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#e8a0b8",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "e",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "f",
+       "x": 0.8,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "g",
+       "x": 0.92,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#b01c2e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then she turns round. Hers were behind the tree."
+    }
+   ],
+   "question": "Who would YOU bring? 👇",
+   "description": "Table for two, please. Send this to a Liverpool fan.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "rester": "She has a secret too",
+   "variantes": {
+    "tiktok": {
+     "petit": "First date",
+     "grand": "He's not alone"
+    },
+    "instagram": {
+     "petit": "Your Liverpool friend",
+     "grand": "Brought six friends"
+    }
+   }
+  },
+  {
+   "id": "fan-maillot-bleu",
+   "titre": "His Son Came Home in a City Shirt",
+   "petit": "A family of United fans",
+   "grand": "A blue shirt",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "papi",
+       "x": 0.24,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fan",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "maman",
+       "x": 0.76,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Grandad: United. Dad: United. Even the dog: United."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "fils",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "impact",
+     "texte": "One day, the boy comes home in a City shirt."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Grandad sits down."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.35,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The dog leaves the room.",
+     "objets": [
+      {
+       "type": "chien",
+       "x": 0.75,
+       "prof": 0.65
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "neutre"
+     },
+     "effet": "impact",
+     "texte": "Dad says nothing. All week."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "fils",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Saturday. The boy waits outside the City ground. Alone."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "fils",
+       "x": 0.6,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#8ec5ee",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "impact",
+     "texte": "A big hand takes his. It's Dad. In the blue end."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Still in red. Let's not get carried away."
+    }
+   ],
+   "question": "What would your dad do? 👇",
+   "description": "Football is football. Your son is your son. Send this to your dad.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "rester": "What does he do on Saturday?",
+   "variantes": {
+    "tiktok": {
+     "petit": "Dad supports United",
+     "grand": "His son doesn't"
+    },
+    "instagram": {
+     "petit": "Send this",
+     "grand": "To your dad"
+    }
+   }
+  },
+  {
+   "id": "fan-fantasy",
+   "titre": "Never Sit Next to a Fantasy Football Player",
+   "petit": "Your mate",
+   "grand": "He's screaming",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "colere"
+     },
+     "effet": "impact",
+     "texte": "My mate's screaming at a match. He hates both teams."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "lb",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's got the left-back in his fantasy team."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "but",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then his own club scores. In the last minute.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "roux",
+       "maillot": "#3fb950",
+       "barbe": false
+      },
+      "expression": "pleure"
+     },
+     "effet": "impact",
+     "texte": "He's crying. He had their goalkeeper."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "elle",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "At his wedding, she says: I do.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.2,
+       "prof": 0.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.38,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "elle",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "dispute",
+       "maillot": "#f4f4f4",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He says: one second, there's a line-up leak."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fan",
+       "x": 0.32,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#3fb950",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "roux",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "nan",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#a05ac0",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's second in the league. His nan's first."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "gris",
+       "maillot": "#a05ac0",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "She picked them by haircut."
+    }
+   ],
+   "question": "Who's captain this week? 👇",
+   "description": "He's crying because his own team scored. Send this to your league.",
+   "hashtags": [
+    "#football",
+    "#soccer",
+    "#footballfunny"
+   ],
+   "rester": "Who wins the league?",
+   "variantes": {
+    "tiktok": {
+     "petit": "His team scored",
+     "grand": "Why is he crying?"
+    },
+    "instagram": {
+     "petit": "That friend",
+     "grand": "Every weekend"
+    }
+   }
+  }
+ ]
+}
