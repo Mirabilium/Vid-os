@@ -33,7 +33,8 @@ CAT = {
     "e": ("neutre", "content", "rire", "surpris", "peur", "triste", "colere", "blase", "doute", "dodo", "aie", "tendre", "fier", "pleure", "malin"), "anim": ("vole", "flotte", "tourne", "traverse", "arrive", "part", "tombe", "sursaut"), "tient": ("tel", "papier", "crayon", "tasse", "brosse", "cle"),
     "objet": ("chien", "vache", "pigeon", "ballon", "cadeau", "carton", "panneau", "valise", "gateau", "porte", "argent", "piece", "chaise", "parapluie", "horloge", "etoile", "livre", "coeur", "fleur", "boite", "lettre", "chaussure", "poisson", "nuage", "flocon", "goutte", "verre"), "effet": ("confettis", "rayons", "sombre", "tremble", "boum"), "musique": ("com", "tension", "sombre", "piano", "chaud", "drive", "espoir", "groove", "silence"),
 }
-MODELES = {"pompon": "pompon-pardon", "pancake": "pancake-saying-i-m-fine-make"}       # nos deux premiers, écrits et vérifiés image par image : le niveau attendu
+MODELES = {"pompon": "pompon-pardon", "pancake": "pancake-saying-i-m-fine-make"}
+TEXTES = {"pompon": "pompon-prenom-oublie", "pancake": "pancake-tag-never-ended"}      # nos meilleurs textes (une chose connue + une bizarrerie, un détail du début qui paie à la fin) ; mis en scène à la main, donc sans plans à montrer       # nos deux premiers, écrits et vérifiés image par image : le niveau attendu
 PLUIES = ("chaussure", "lettre", "piece", "argent", "flocon", "goutte", "coeur", "fleur", "poisson", "ballon", "livre", "etoile", "cadeau", "gateau")
 PAS_EN_ANGLAIS = {"cour"}                                 # enseigne en français dans le décor
 
@@ -58,7 +59,8 @@ def modele(ch: str) -> tuple[str, str]:
         return "", ""
     from .veille.formules import _texte
     vide = {"objets": []}
-    return _texte(d / "texte.py").replace("[VILLE]\n", ""), json.dumps([{"ligne": int(p["l"][2:]), **{k: v for k, v in p.items() if k not in ("l", "fondu") and vide.get(k) != v}} for p in read_json(d / "plans.json", {})["plans"][:7]], ensure_ascii=False)
+    t = FILMS / TEXTES.get(ch, "") / "texte.py"
+    return _texte(t if TEXTES.get(ch) and t.exists() else d / "texte.py").replace("[VILLE]\n", ""), json.dumps([{"ligne": int(p["l"][2:]), **{k: v for k, v in p.items() if k not in ("l", "fondu") and vide.get(k) != v}} for p in read_json(d / "plans.json", {})["plans"][:7]], ensure_ascii=False)
 
 
 def defauts(x: dict, T: dict, deja: list[str]) -> list[str]:
