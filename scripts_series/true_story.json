@@ -1206,6 +1206,260 @@
    "rester": "Look who signed"
   },
   {
+   "id": "vrai-zizou",
+   "titre": "Mbappé Asked Zidane a Strange Question",
+   "petit": "Mbappé and Zidane",
+   "grand": "One question",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "kyl",
+       "x": 0.16,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "zz",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Zidane opens his car door. And Mbappé freezes.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.84,
+       "prof": 0.6,
+       "taille": 1.7
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "kyl",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's about to turn fourteen. And Real Madrid have invited him to train."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "chauve",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "In the car park, somebody's waiting for him. His hero."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "zz",
+       "x": 0.18,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kyl",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Zidane points at the front seat. Get in.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.86,
+       "prof": 0.6,
+       "taille": 1.7
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "kyl",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And the kid asks: should I take off my shoes?",
+     "objets": [
+      {
+       "type": "chaussure",
+       "x": 0.66,
+       "prof": 0.65,
+       "taille": 0.9
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "chauve",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "Zidane laughs. Of course not. Come on."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "zz",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "chauve",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "kyl",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Today, Zidane's the coach of France. And Mbappé's his captain."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "kyl",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#26345f",
+       "short": "#ffffff",
+       "peau": "foncee",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's allowed to keep his shoes on.",
+     "objets": [
+      {
+       "type": "chaussure",
+       "x": 0.66,
+       "prof": 0.65,
+       "taille": 0.9
+      }
+     ]
+    }
+   ],
+   "question": "What would you say to Zidane? 👇",
+   "description": "Kylian Mbappé, Zinedine Zidane, and a very nice car. Today one coaches the other.",
+   "hashtags": [
+    "#mbappe",
+    "#zidane",
+    "#realmadrid",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Mbappé is 13",
+     "grand": "Zidane is waiting"
+    },
+    "instagram": {
+     "petit": "When you meet",
+     "grand": "Your hero"
+    }
+   },
+   "faits": [
+    "Just before his 14th birthday Mbappé was invited to train at Real Madrid and Zidane met him by his car",
+    "Mbappé asked: Should I take off my shoes? Zidane laughed and told him to get in",
+    "Zidane took charge of France in September 2026, with Mbappé as captain"
+   ],
+   "sources": [
+    "https://www.fourfourtwo.com/news/real-madrid-kylian-mbappe-zinedine-zidane-car-quotes",
+    "https://www.ctvnews.ca/sports/article/mbappe-says-having-zidane-as-france-coach-like-a-film/"
+   ],
+   "rester": "What he asks is adorable"
+  },
+  {
    "id": "vrai-lacets",
    "titre": "Pelé Was Paid to Tie His Shoes",
    "petit": "$120,000",
@@ -1419,6 +1673,248 @@
    "rester": "It was a trick"
   },
   {
+   "id": "vrai-edna",
+   "titre": "Ronaldo Never Forgot the Burger Lady",
+   "petit": "Ronaldo was hungry",
+   "grand": "Who is Edna?",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Cristiano Ronaldo's looking for a woman. He only knows her first name."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "ed",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Edna."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1f8a4c",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Lisbon. He's a kid at Sporting. Far from his island. Not much money."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "cr",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#1f8a4c",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.55
+      }
+     ],
+     "effet": "zoom",
+     "texte": "At night, he's hungry. So he knocks at the burger place by the stadium."
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#1f8a4c",
+       "barbe": false
+      },
+      "expression": "triste"
+     },
+     "effet": "impact",
+     "texte": "Any burgers left?"
+    },
+    {
+     "type": "pixel",
+     "decor": "rue_nuit",
+     "personnages": [
+      {
+       "id": "ed",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "cr",
+       "x": 0.68,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#1f8a4c",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "And Edna gives him some. For free.",
+     "objets": [
+      {
+       "type": "sandwich",
+       "x": 0.5,
+       "prof": 0.6,
+       "taille": 0.9
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "cr2",
+       "x": 0.36,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Twenty nineteen. He's one of the richest players on earth. And he tells the story on TV.",
+     "objets": [
+      {
+       "type": "ecran",
+       "x": 0.7,
+       "prof": 0.55,
+       "taille": 1.8
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "cr2",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#1b1f2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "ed",
+       "x": 0.64,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He wants to invite her to dinner. And Edna comes forward."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#1b1f2a",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "zoom",
+     "texte": "This time, he's buying."
+    }
+   ],
+   "question": "Who helped you when you had nothing? 👇",
+   "description": "Cristiano Ronaldo, Lisbon, and a few leftover burgers.",
+   "hashtags": [
+    "#ronaldo",
+    "#cr7",
+    "#sporting",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Before the millions",
+     "grand": "Any burgers left?"
+    },
+    "instagram": {
+     "petit": "Kindness",
+     "grand": "He never forgot"
+    }
+   },
+   "faits": [
+    "As a boy at Sporting, Ronaldo knocked at a burger restaurant next to the stadium to ask for leftovers",
+    "In 2019 he said on TV that he wanted to find Edna and two other girls and invite them to dinner",
+    "Edna came forward after the interview"
+   ],
+   "sources": [
+    "https://www.gulftoday.ae/Sport/2019/09/20/Ronaldo-looking-for-Edna-girl-who-gave-him-free-burgers",
+    "https://www.dhakatribune.com/around-the-web/188197/ronaldo-finds-edna-his-burger-saviour"
+   ],
+   "rester": "She had no idea"
+  },
+  {
    "id": "vrai-audition",
    "titre": "Zlatan Said No to Arsenal",
    "petit": "Zlatan, still a teenager",
@@ -1624,6 +2120,209 @@
     "https://english.ahram.org.eg/News/36004.aspx"
    ],
    "rester": "His answer: legendary"
+  },
+  {
+   "id": "vrai-haaland",
+   "titre": "Haaland Had a World Record at Age Five",
+   "petit": "Haaland, age 5",
+   "grand": "World record",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "personnages": [
+      {
+       "id": "ha",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "impact",
+     "texte": "Erling Haaland already has a world record. He's five."
+    },
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "personnages": [
+      {
+       "id": "ha",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Not in football. In the standing long jump."
+    },
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#c4202e",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "January two thousand six. Norway. He bends his knees."
+    },
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "personnages": [
+      {
+       "id": "ha",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5,
+       "vers": 0.72
+      }
+     ],
+     "effet": "impact",
+     "texte": "One metre sixty-three."
+    },
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "personnages": [
+      {
+       "id": "ha",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#c4202e",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The best jump ever recorded for a five-year-old.",
+     "objets": [
+      {
+       "type": "trophee",
+       "x": 0.66,
+       "prof": 0.6,
+       "taille": 1.6
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "parquet",
+     "personnages": [
+      {
+       "id": "fi",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 1.5,
+       "vers": 0.7
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Four years later, a boy in Finland jumps exactly the same distance."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "blond",
+       "maillot": "#f4f4f4",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "But nobody tells him. He finds out ten years later. From a journalist."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "fi2",
+       "x": 0.42,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#f4f4f4",
+       "short": "#2a56b0",
+       "peau": "claire",
+       "cheveux": "blond",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "He shares a world record with Haaland. And he was just living his life.",
+     "objets": [
+      {
+       "type": "telephone",
+       "x": 0.64,
+       "prof": 0.6,
+       "taille": 1.6
+      }
+     ]
+    }
+   ],
+   "question": "What could you do at five? 👇",
+   "description": "Erling Haaland, January 2006. One jump, one metre sixty-three.",
+   "hashtags": [
+    "#haaland",
+    "#norway",
+    "#mancity",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Five years old",
+     "grand": "Already a record"
+    },
+    "instagram": {
+     "petit": "He was never",
+     "grand": "A normal kid"
+    }
+   },
+   "faits": [
+    "On 22 January 2006 Haaland jumped 1.63 m from standing, the best recorded mark for a five-year-old",
+    "A Finnish boy, Roope Tyynismaa, equalled it in 2010 and only learned it in 2020 from a journalist"
+   ],
+   "sources": [
+    "https://etusuora.com/en/news/athletics-erling-haaland-long-jump-world-record-5-year-olds",
+    "https://www.90min.com/posts/6560490-erling-haaland-revealed-as-world-s-best-jumper-in-history-of-5-year-olds"
+   ],
+   "rester": "The other boy had no idea"
   },
   {
    "id": "vrai-rayures",
@@ -1853,6 +2552,252 @@
    "rester": "One stripe is missing"
   },
   {
+   "id": "vrai-salah",
+   "titre": "Salah Spent Nine Hours a Day on the Bus",
+   "petit": "Salah is 14",
+   "grand": "Nine hours a day",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Mohamed Salah spends nine hours a day on the bus.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.7,
+       "prof": 0.6,
+       "taille": 2.4
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He's fourteen. He lives in a village in Egypt. Training's in Cairo."
+    },
+    {
+     "type": "pixel",
+     "decor": "quartier",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.25,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.75
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Nine in the morning. He leaves school early. First bus."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.2,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "Then a second one. A third. A fourth. Sometimes a fifth.",
+     "objets": [
+      {
+       "type": "voiture",
+       "x": 0.45,
+       "prof": 0.4,
+       "taille": 1.5
+      },
+      {
+       "type": "voiture",
+       "x": 0.68,
+       "prof": 0.5,
+       "taille": 1.8
+      },
+      {
+       "type": "voiture",
+       "x": 0.88,
+       "prof": 0.65,
+       "taille": 2.1
+      }
+     ]
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "He trains. And then he does it all again, to go home.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.42,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "sa",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#ff9a2a",
+       "short": "#1b1f2a",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Ten at night. Dinner. Bed. And tomorrow, the same thing."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "gros_plan": {
+      "perso": {
+       "peau": "mate",
+       "cheveux": "noir",
+       "maillot": "#ff9a2a",
+       "barbe": false
+      },
+      "expression": "determine"
+     },
+     "effet": "impact",
+     "texte": "Five days a week."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "sa2",
+       "x": 0.3,
+       "prof": 0.55,
+       "action": "court",
+       "maillot": "#c4202e",
+       "short": "#c4202e",
+       "peau": "mate",
+       "cheveux": "noir",
+       "numero": true,
+       "taille": 2,
+       "vers": 0.7
+      },
+      {
+       "id": "d1",
+       "x": 0.62,
+       "prof": 0.55,
+       "action": "tombe",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "So, dear defenders. You want to tire him out? Good luck."
+    }
+   ],
+   "question": "How long is your trip to training? 👇",
+   "description": "Mohamed Salah, from Nagrig to Cairo and back. Five days a week.",
+   "hashtags": [
+    "#salah",
+    "#egypt",
+    "#liverpool",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "Before Liverpool",
+     "grand": "Five buses"
+    },
+    "instagram": {
+     "petit": "To train every day",
+     "grand": "He did this"
+    }
+   },
+   "faits": [
+    "At 14 Salah travelled four to four and a half hours each way to train in Cairo, five days a week",
+    "He changed buses three, four or sometimes five times",
+    "He left at 9am and got home at 10 or 10.30pm"
+   ],
+   "sources": [
+    "https://liverpoolfc.com/news/first-team/283441-mohamed-salah-in-the-beginning",
+    "https://www.fourfourtwo.com/us/features/making-mohamed-salah-no-stage-did-i-believe-i-didnt-belong-level-absolutely-not"
+   ],
+   "rester": "Count the buses"
+  },
+  {
    "id": "vrai-buffon",
    "titre": "Buffon Was a Midfielder",
    "petit": "Buffon, age 12",
@@ -2064,6 +3009,217 @@
     "https://en.wikipedia.org/wiki/Thomas_N%27Kono"
    ],
    "rester": "One match changed him"
+  },
+  {
+   "id": "vrai-volcan",
+   "titre": "A Volcano Cancelled Lewandowski's Flight",
+   "petit": "Lewandowski, 2010",
+   "grand": "Then, a volcano",
+   "plans": [
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#2a56b0",
+       "barbe": false
+      },
+      "expression": "choc"
+     },
+     "effet": "impact",
+     "texte": "Lewandowski's got a flight to England. And a volcano says no."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.4,
+       "prof": 0.55,
+       "action": "tir",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "April twenty ten. He plays in Poland. He's twenty-one.",
+     "but": {
+      "x": 0.5,
+      "taille": 1.2
+     },
+     "ballon": {
+      "de": [
+       0.42,
+       0.8
+      ],
+      "a": "but",
+      "t": 0.3,
+      "lob": false
+     }
+    },
+    {
+     "type": "pixel",
+     "decor": "vestiaire",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.34,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      },
+      {
+       "id": "co",
+       "x": 0.66,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "Blackburn like him. He wants to go and see the club."
+    },
+    {
+     "type": "pixel",
+     "decor": "pluie",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "triste",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "But in Iceland, a volcano wakes up. Ash everywhere. No planes."
+    },
+    {
+     "type": "pixel",
+     "decor": "chambre",
+     "personnages": [
+      {
+       "id": "le",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#2a56b0",
+       "short": "#ffffff",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "So he stays at home. He never sees Blackburn."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "personnages": [
+      {
+       "id": "le2",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "celebre",
+       "maillot": "#f6d021",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "brun",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "impact",
+     "texte": "That summer, he signs for Dortmund. Then Bayern. Then Barcelona."
+    },
+    {
+     "type": "pixel",
+     "decor": "stade_nuit",
+     "gros_plan": {
+      "perso": {
+       "peau": "claire",
+       "cheveux": "brun",
+       "maillot": "#f6d021",
+       "barbe": false
+      },
+      "expression": "sourire"
+     },
+     "effet": "impact",
+     "texte": "He says the move was never that close."
+    },
+    {
+     "type": "pixel",
+     "decor": "coucher",
+     "personnages": [
+      {
+       "id": "jo",
+       "x": 0.5,
+       "prof": 0.55,
+       "action": "debout",
+       "maillot": "#5b6472",
+       "short": "#1b1f2a",
+       "peau": "claire",
+       "cheveux": "gris",
+       "numero": true,
+       "taille": 2
+      }
+     ],
+     "effet": "zoom",
+     "texte": "The volcano has no comment."
+    }
+   ],
+   "question": "Best excuse ever? 👇",
+   "description": "Robert Lewandowski, Blackburn and an Icelandic volcano. April 2010.",
+   "hashtags": [
+    "#lewandowski",
+    "#blackburn",
+    "#dortmund",
+    "#footballstories"
+   ],
+   "variantes": {
+    "tiktok": {
+     "petit": "One flight",
+     "grand": "One volcano"
+    },
+    "instagram": {
+     "petit": "The strangest reason",
+     "grand": "To miss a transfer"
+    }
+   },
+   "faits": [
+    "In April 2010 Lewandowski was due to fly to England to look at Blackburn Rovers",
+    "The ash cloud from an Icelandic volcano cancelled the flight",
+    "He joined Dortmund that summer and later said the Blackburn move was never that close"
+   ],
+   "sources": [
+    "https://skysports.com/football/news/11095/11843087/how-blackburn-rovers-almost-bought-robert-lewandowski",
+    "https://www.thisislancashire.co.uk/sport/19360936.lewandowski-sets-record-straight-failed-blackburn-rovers-move/"
+   ],
+   "rester": "The volcano wakes up"
   },
   {
    "id": "vrai-note",
