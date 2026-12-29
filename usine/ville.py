@@ -44,6 +44,24 @@ def troupe(ch: str) -> dict:
     return {**TROUPE[ch], **moules.reglage(ch)}
 
 
+RECETTES = {   # ce qui doit revenir chez chaque chaîne (l'ADN), et ce qui doit changer à chaque fois (docs/PERCER.md)
+    "pompon": "La famille française d'abord : maman, papa, mamie, le petit frère. La bizarrerie touche une phrase que tous les parents disent. On rit, puis une réplique courte serre la gorge, puis on rit encore.",
+    "pancake": "School, friends, crush (innocent, same age), mom, dad, phones and texts. Deadpan narrator, quick examples that escalate, and a small object shown early that comes back at the end.",
+}
+
+
+def fins(ch: str, n: int = 4) -> list[str]:
+    """Les dernières fins de la chaîne : la suivante doit finir autrement (YouTube refuse la monétisation des histoires interchangeables)."""
+    out = []
+    for f in [f for f in faits() if f.get("chaine") == ch][-n:]:
+        try:
+            L = [x for x in (FILMS / f["nom"] / "texte.py").read_text(encoding="utf-8").split("PARTIES")[0].split("\\n") if x.strip()]
+            out.append(re.sub(r"\{\w\|([^}]*)\}", r"\1", " ".join(L[-3:]).split("')]")[0].split('")]')[0])[:260])
+        except Exception:                                 # noqa: BLE001
+            continue
+    return out
+
+
 def faits() -> list[dict]:
     return read_json(ETAT, {}).get("faits", [])
 
@@ -112,6 +130,8 @@ Structure de 60 à 80 secondes ({MOTS[0] + 15} à {MOTS[1] - 25} mots, {LIGNES[0
 4. Il désobéit ou il triche. Ça tourne mal, en grand.
 5. Une idée maligne qui utilise la règle elle-même ET un détail banal déjà montré dans les cinq premières lignes (jamais un miracle, jamais un discours).
 6. Dernière ligne : une petite phrase qui retourne la règle, drôle ou tendre, et qui donne envie de revoir le début.
+RECETTE DE CETTE CHAÎNE : {RECETTES.get(ch, '')}
+VARIER : les 3 textes ont 3 ressorts différents (une farce, une revanche, une tendresse, un secret découvert). Nos dernières fins, à ne pas refaire, ni l'idée ni le ressort : {fins(ch) or 'aucune'}
 Interdits : question au public, « abonne-toi », morale expliquée, vraie personne, marque, violence, un chiffre écrit en chiffres, une idée déjà vue ailleurs (« 3 mots par jour », « tenir la main contre le vent », « celui qui te manque t'attire », « portail ouvert »).
 Déjà faits, à ne pas refaire : {[f['regle'] for f in F][-60:] or 'aucun'}
 NIVEAU ATTENDU (un de nos Shorts ; garde le rythme et la justesse, jamais l'idée ni la fin) :

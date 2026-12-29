@@ -1,0 +1,565 @@
+{
+ "langue": "fr",
+ "voix": {
+  "T": "toi",
+  "B": "basile",
+  "A": "achille",
+  "P": "papa",
+  "M": "maman",
+  "G": "mamie",
+  "R": "prof",
+  "D": "dame",
+  "V": "vieux",
+  "O": "ado",
+  "K": "maire",
+  "N": "boulangere"
+ },
+ "musique": [
+  [
+   "0.0",
+   "com"
+  ],
+  [
+   "0.6",
+   "tension"
+  ],
+  [
+   "0.8",
+   "com"
+  ],
+  [
+   "0.9",
+   "piano"
+  ],
+  [
+   "0.15",
+   "chaud"
+  ],
+  [
+   "0.19",
+   "com"
+  ]
+ ],
+ "plans": [
+  {
+   "l": "0.0",
+   "decor": "couloir",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "mains_bouche",
+     "e": "peur"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "montre",
+     "e": "malin",
+     "taille": 1.35
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.0",
+   "apres": 1.7,
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "montre_haut",
+     "e": "malin"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.1",
+   "decor": "classe",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "ecrit",
+     "e": "doute"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.1",
+   "apres": 1.8,
+   "decor": "montagne",
+   "lumiere": "jour",
+   "cadre": "large",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "cherche",
+     "e": "peur",
+     "taille": 0.6
+    }
+   ],
+   "objets": [],
+   "fondu": true
+  },
+  {
+   "l": "0.2",
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "assis",
+     "e": "blase"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "hanches",
+     "e": "blase"
+    }
+   ],
+   "objets": [],
+   "bulle": {
+    "n": "maman",
+    "t": "Tu finis."
+   }
+  },
+  {
+   "l": "0.3",
+   "decor": "rue",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "court",
+     "e": "surpris"
+    }
+   ],
+   "objets": [],
+   "pluie": "flocon"
+  },
+  {
+   "l": "0.3",
+   "apres": 2.2,
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "montre",
+     "e": "colere"
+    }
+   ],
+   "objets": [],
+   "effet": "tremble",
+   "mot": "MANTEAU !",
+   "mot_couleur": "rouge",
+   "fondu": true
+  },
+  {
+   "l": "0.4",
+   "decor": "cour",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "basile",
+     "ou": "centre",
+     "pose": "fete",
+     "e": "dodo"
+    }
+   ],
+   "objets": [
+    {
+     "n": "etoile",
+     "ou": "gauche",
+     "haut": 1.8,
+     "anim": "tourne"
+    },
+    {
+     "n": "etoile",
+     "ou": "droite",
+     "haut": 1.6,
+     "anim": "tourne"
+    }
+   ]
+  },
+  {
+   "l": "0.5",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "dame",
+     "ou": "centre",
+     "pose": "tremble",
+     "e": "aie"
+    }
+   ],
+   "objets": [
+    {
+     "n": "horloge",
+     "ou": "droite"
+    }
+   ],
+   "mot": "MARDI",
+   "mot_couleur": "rouge"
+  },
+  {
+   "l": "0.6",
+   "decor": "chambre",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "assis",
+     "e": "dodo"
+    }
+   ],
+   "objets": [],
+   "fondu": true
+  },
+  {
+   "l": "0.7",
+   "decor": "chambre",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "blase"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.7",
+   "apres": 2.0,
+   "decor": "couloir",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "gratte",
+     "e": "doute"
+    }
+   ],
+   "objets": [],
+   "bulle": {
+    "n": "maman",
+    "t": "Un mur ?"
+   }
+  },
+  {
+   "l": "0.8",
+   "decor": "chambre",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "recroqueville",
+     "e": "aie"
+    }
+   ],
+   "objets": [],
+   "mot": "RATÉ",
+   "mot_couleur": "rouge",
+   "fondu": true
+  },
+  {
+   "l": "0.9",
+   "decor": "chambre",
+   "lumiere": "nuit",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "croise",
+     "e": "colere"
+    }
+   ],
+   "objets": [],
+   "effet": "sombre"
+  },
+  {
+   "l": "0.10",
+   "decor": "chambre",
+   "lumiere": "nuit",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "mains_bouche",
+     "e": "peur"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.11",
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "large",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "triste",
+     "dos": true
+    }
+   ],
+   "objets": [],
+   "fondu": true
+  },
+  {
+   "l": "0.12",
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "debout",
+     "e": "triste"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "debout",
+     "e": "triste",
+     "dos": true
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.13",
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "pleure"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.14",
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "montre_haut",
+     "e": "surpris"
+    }
+   ],
+   "objets": [
+    {
+     "n": "nuage",
+     "ou": "droite",
+     "haut": 1.9,
+     "anim": "flotte"
+    }
+   ]
+  },
+  {
+   "l": "0.15",
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "triste"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.15",
+   "apres": 2.8,
+   "decor": "cuisine",
+   "lumiere": "nuit",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "mains_bouche",
+     "e": "tendre"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "tient",
+     "e": "triste",
+     "tient": "tasse"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.16",
+   "decor": "cuisine",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "debout",
+     "e": "tendre"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "debout",
+     "e": "surpris"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.17",
+   "decor": "cuisine",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "centre",
+     "pose": "mains_bouche",
+     "e": "peur"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.18",
+   "decor": "cuisine",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "hanches",
+     "e": "malin"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.19",
+   "decor": "cuisine",
+   "lumiere": "soir",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "fete",
+     "e": "rire"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "bras_ouverts",
+     "e": "rire"
+    }
+   ],
+   "objets": [],
+   "pluie": "coeur"
+  },
+  {
+   "l": "0.20",
+   "decor": "salon",
+   "lumiere": "soir",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "assis",
+     "e": "tendre"
+    },
+    {
+     "n": "maman",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "tendre"
+    }
+   ],
+   "objets": [
+    {
+     "n": "coeur",
+     "ou": "centre",
+     "haut": 1.9,
+     "anim": "flotte"
+    }
+   ]
+  },
+  {
+   "l": "0.21",
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "maman",
+     "ou": "gauche",
+     "pose": "montre",
+     "e": "malin"
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "blase"
+    }
+   ],
+   "objets": [],
+   "mot": "HARICOTS",
+   "mot_couleur": "jaune"
+  }
+ ]
+}

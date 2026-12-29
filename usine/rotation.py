@@ -45,10 +45,11 @@ def reserver_short(nom: str, chaine: str, maintenant: dt.datetime | None = None)
     P = read_json(f, [])
     if (x := next((x for x in P if x["nom"] == nom), None)) and dt.datetime.fromisoformat(x["quand"]) > now:
         return x["quand"]
+    pris = [{"nom": d.parent.name, "chaine": f.get("chaine"), "quand": f["quand"]} for d in (ROOT / "films3d").glob("*/film.json") if (f := read_json(d, {})).get("quand") and f.get("chaine") != "mirabilium" and d.parent.name != nom]
     P, h = [x for x in P if x["nom"] != nom], ((CFG.get("longs") or {}).get("shorts") or {}).get(chaine, "17:00")
     for j in range(60):
         t = dt.datetime.combine((now + dt.timedelta(days=j)).date(), dt.time.fromisoformat(h), PARIS)
-        if t > now + dt.timedelta(minutes=30) and not any(x["chaine"] == chaine and x["quand"][:10] == t.isoformat()[:10] for x in P):
+        if t > now + dt.timedelta(minutes=30) and not any(x["chaine"] == chaine and x["quand"][:10] == t.isoformat()[:10] for x in [*P, *pris]):
             write_json(f, [*P, {"nom": nom, "chaine": chaine, "quand": t.isoformat()}][-120:])
             return t.isoformat()
     raise RuntimeError("aucune place libre pour ce Short")

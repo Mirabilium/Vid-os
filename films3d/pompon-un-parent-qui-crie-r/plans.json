@@ -1,0 +1,559 @@
+{
+ "langue": "fr",
+ "voix": {
+  "T": "toi",
+  "B": "basile",
+  "A": "achille",
+  "P": "papa",
+  "M": "maman",
+  "G": "mamie",
+  "R": "prof",
+  "D": "dame",
+  "V": "vieux",
+  "O": "ado",
+  "K": "maire",
+  "N": "boulangere"
+ },
+ "musique": [
+  [
+   "0.0",
+   "com"
+  ],
+  [
+   "0.5",
+   "tension"
+  ],
+  [
+   "0.7",
+   "com"
+  ],
+  [
+   "0.11",
+   "piano"
+  ],
+  [
+   "0.14",
+   "espoir"
+  ],
+  [
+   "0.19",
+   "com"
+  ]
+ ],
+ "plans": [
+  {
+   "l": "0.0",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "gauche",
+     "pose": "tremble",
+     "e": "colere",
+     "taille": 0.5
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "mains_bouche",
+     "e": "surpris"
+    }
+   ],
+   "objets": [],
+   "effet": "tremble"
+  },
+  {
+   "l": "0.1",
+   "decor": "rue",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "vieux",
+     "ou": "gauche",
+     "pose": "debout",
+     "e": "aie",
+     "taille": 0.7
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "cherche",
+     "e": "doute"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.1",
+   "apres": 2.5,
+   "decor": "rue",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "montre",
+     "e": "surpris"
+    }
+   ],
+   "objets": [
+    {
+     "n": "chaussure",
+     "ou": "gauche",
+     "taille": 1.4
+    }
+   ]
+  },
+  {
+   "l": "0.2",
+   "decor": "entree",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "gauche",
+     "pose": "chut",
+     "e": "tendre"
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "debout",
+     "e": "blase"
+    }
+   ],
+   "objets": [],
+   "bulle": {
+    "n": "papa",
+    "t": "Chut..."
+   },
+   "fondu": true
+  },
+  {
+   "l": "0.3",
+   "decor": "rue",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "dame",
+     "ou": "centre",
+     "pose": "court",
+     "e": "peur",
+     "taille": 0.35
+    }
+   ],
+   "objets": [
+    {
+     "n": "pigeon",
+     "ou": "gauche",
+     "taille": 2.0
+    },
+    {
+     "n": "pigeon",
+     "ou": "droite",
+     "taille": 2.2
+    }
+   ]
+  },
+  {
+   "l": "0.4",
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "hanches",
+     "e": "fier"
+    }
+   ],
+   "objets": [],
+   "effet": "rayons",
+   "mot": "ZÉRO CRI",
+   "mot_couleur": "jaune"
+  },
+  {
+   "l": "0.5",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "achille",
+     "ou": "gauche",
+     "pose": "fete",
+     "e": "fier"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "bras_ouverts",
+     "e": "surpris"
+    }
+   ],
+   "objets": [],
+   "fondu": true
+  },
+  {
+   "l": "0.5",
+   "apres": 2.0,
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "achille",
+     "ou": "centre",
+     "pose": "montre",
+     "e": "malin"
+    }
+   ],
+   "objets": [],
+   "mot": "VERT",
+   "mot_couleur": "jaune"
+  },
+  {
+   "l": "0.6",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "montre",
+     "e": "colere"
+    }
+   ],
+   "objets": [],
+   "effet": "tremble",
+   "mot": "ACHILLE !",
+   "mot_couleur": "rouge"
+  },
+  {
+   "l": "0.7",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "gauche",
+     "pose": "debout",
+     "e": "surpris",
+     "taille": 0.6
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "mains_bouche",
+     "e": "surpris"
+    }
+   ],
+   "objets": [
+    {
+     "n": "chaise",
+     "ou": "centre"
+    }
+   ],
+   "effet": "boum"
+  },
+  {
+   "l": "0.8",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "achille",
+     "ou": "gauche",
+     "pose": "montre",
+     "e": "malin"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "bras_ouverts",
+     "e": "colere",
+     "taille": 0.6
+    }
+   ],
+   "objets": [],
+   "bulle": {
+    "n": "papa",
+    "t": "LE CHAT ?"
+   }
+  },
+  {
+   "l": "0.9",
+   "decor": "cuisine",
+   "lumiere": "jour",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "blase",
+     "taille": 0.3
+    }
+   ],
+   "objets": [
+    {
+     "n": "verre",
+     "ou": "droite",
+     "taille": 1.6
+    }
+   ],
+   "effet": "boum"
+  },
+  {
+   "l": "0.10",
+   "decor": "rue",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "maire",
+     "ou": "gauche",
+     "pose": "hanches",
+     "e": "colere"
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "gratte",
+     "e": "doute"
+    }
+   ],
+   "objets": [],
+   "fondu": true
+  },
+  {
+   "l": "0.11",
+   "decor": "classe",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "prof",
+     "ou": "gauche",
+     "pose": "montre",
+     "e": "neutre"
+    },
+    {
+     "n": "toi",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "doute"
+    }
+   ],
+   "objets": [],
+   "mot": "ÉCOUTER",
+   "mot_couleur": "jaune"
+  },
+  {
+   "l": "0.12",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "assis",
+     "e": "tendre"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "triste",
+     "taille": 0.35
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.13",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "triste"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.13",
+   "apres": 2.6,
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "assis",
+     "e": "tendre"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.14",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "assis",
+     "e": "tendre"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "tendre",
+     "taille": 0.7
+    }
+   ],
+   "objets": [],
+   "effet": "rayons"
+  },
+  {
+   "l": "0.15",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "assis",
+     "e": "content"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "tendre",
+     "taille": 0.92
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.16",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "gratte",
+     "e": "doute",
+     "taille": 0.92
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.17",
+   "decor": "chambre",
+   "lumiere": "soir",
+   "cadre": "gros",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "centre",
+     "pose": "debout",
+     "e": "triste"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "l": "0.18",
+   "decor": "chambre",
+   "lumiere": "nuit",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "toi",
+     "ou": "gauche",
+     "pose": "bras_ouverts",
+     "e": "content"
+    },
+    {
+     "n": "papa",
+     "ou": "droite",
+     "pose": "assis",
+     "e": "tendre"
+    }
+   ],
+   "objets": [
+    {
+     "n": "horloge",
+     "ou": "centre",
+     "haut": 1.5
+    }
+   ],
+   "pluie": "etoile"
+  },
+  {
+   "l": "0.19",
+   "decor": "entree",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "papa",
+     "ou": "centre",
+     "pose": "tremble",
+     "e": "aie",
+     "taille": 1.35
+    }
+   ],
+   "objets": [],
+   "effet": "boum",
+   "mot": "AÏE",
+   "mot_couleur": "jaune"
+  },
+  {
+   "l": "0.20",
+   "decor": "salon",
+   "lumiere": "jour",
+   "cadre": "moyen",
+   "qui": [
+    {
+     "n": "achille",
+     "ou": "centre",
+     "pose": "fete",
+     "e": "fier"
+    }
+   ],
+   "objets": [],
+   "effet": "confettis",
+   "bulle": {
+    "n": "achille",
+    "t": "De rien."
+   }
+  }
+ ]
+}

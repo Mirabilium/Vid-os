@@ -480,6 +480,8 @@ def _chaines_moules(bac, recent, ancien, autre=0.5):
 
 
 def test_moule_epuise_change_au_deuxieme_jour(bac, monkeypatch):
+    from usine import ville as _v
+    monkeypatch.setattr(_v, "faits", lambda: [])
     from usine import ville
     dits = []
     _chaines_moules(bac, -1.2, 1.0)
@@ -504,3 +506,14 @@ def test_moule_compare_au_meme_age():
 def test_nouveau_moule():
     E = [{"titre": f"My teacher is a dragon {i}", "cid": f"c{i}"} for i in range(3)] + [{"titre": "In this town, x y", "cid": f"d{i}"} for i in range(5)]
     assert moules.nouveaux(E) == [{"debut": "my teacher is", "chaines": 3}]
+
+
+def test_trois_histoires_puis_un_autre_moule(monkeypatch):
+    from usine import ville
+    from usine.veille import moules
+    F = [{"chaine": "pancake", "titre": f"In This Town, {i}"} for i in range(3)]
+    monkeypatch.setattr(ville, "faits", lambda: F)
+    monkeypatch.setattr(moules, "actif", lambda ch: moules.DEPART[ch])
+    assert moules.reglage("pancake")["phrase"] != "In this town," and moules.reglage("pompon")["phrase"] == "Dans cette ville,"
+    F.append({"chaine": "pancake", "titre": "What If your chair left"})
+    assert moules.reglage("pancake")["phrase"] == "In this town,"

@@ -103,8 +103,16 @@ def actif(ch: str) -> str:
 
 
 def reglage(ch: str) -> dict:
-    """Pour usine/ville.py."""
-    return ECRITS[ch][actif(ch)]
+    """Pour usine/ville.py. Le moule du moment, sauf après 3 histoires de suite dedans : une d'un autre moule.
+    YouTube refuse la monétisation aux vidéos « répétitives » (docs/PERCER.md), et ça essaie le format suivant avant que celui-ci s'use."""
+    from .. import ville
+    E, k = ECRITS[ch], actif(ch)
+    T = [str(f.get("titre")) for f in ville.faits() if f.get("chaine") == ch]
+    dans = lambda m, t: bool(re.match(E[m]["debut"], t, re.I))                 # noqa: E731
+    if len(T) < 3 or not all(dans(k, t) for t in T[-3:]):
+        return E[k]
+    vu = lambda m: max((i for i, t in enumerate(T) if dans(m, t)), default=-1)  # noqa: E731
+    return E[min((m for m in E if m != k), key=vu)]                            # celui qui n'a pas servi depuis le plus longtemps
 
 
 def relever(explosions: list[dict], prevenir=None) -> dict:
