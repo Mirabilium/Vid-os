@@ -1,0 +1,4 @@
+CH = [('VILLE', "This napkin's worth almost a million dollars.\nIt's the year two thousand. Messi's thirteen. He's tiny. And he's already better than everybody.\nBarcelona's director wants him. Right now.\nAnd then... nothing. For weeks. And weeks.\nHis dad's had enough. No contract? They're going home.\nSo the director meets the agent. At a tennis club.\nHe's ready to sign. One problem. There's no paper.\nSo the waiter gives him a napkin.\nAnd he writes: we're signing the kid.\nSix hundred and seventy-two goals later...\nThe napkin's sold. Nine hundred and sixty-five thousand dollars.\nAnd the waiter? Still waiting for his tip.")]
+LANGUE = 'en'
+PARTIES = {'p0': [0]}
+PAUSES = {(0, 0): 0.3, (0, 2): 0.3, (0, 3): 0.4, (0, 5): 0.2, (0, 6): 0.4, (0, 7): 0.5, (0, 8): 0.6, (0, 9): 0.6, (0, 10): 0.5, (0, 11): 1.7}
