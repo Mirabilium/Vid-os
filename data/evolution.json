@@ -1,0 +1,40 @@
+{
+  "maj": "2026-12-29T06:55:44+00:00",
+  "reglages": {
+    "toutes/compteur": {
+      "options": {
+        "non": {
+          "n": 59,
+          "note": 0.02
+        },
+        "oui": {
+          "n": 5,
+          "note": -0.1
+        }
+      },
+      "parts": {
+        "non": 0.573,
+        "oui": 0.427
+      },
+      "avis": "pas de différence nette"
+    },
+    "toutes/triple": {
+      "options": {
+        "non": {
+          "n": 61,
+          "note": 0.01
+        },
+        "oui": {
+          "n": 3,
+          "note": 0.07
+        }
+      },
+      "parts": {
+        "non": 0.5,
+        "oui": 0.5
+      },
+      "avis": "pas assez de vidéos"
+    }
+  },
+  "juge_ia": null
+}
