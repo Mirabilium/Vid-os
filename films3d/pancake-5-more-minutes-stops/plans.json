@@ -1,0 +1,526 @@
+{
+  "langue": "en",
+  "voix": {
+    "T": "you",
+    "B": "theo",
+    "P": "dad",
+    "M": "mum",
+    "D": "nurse",
+    "V": "man",
+    "O": "p1",
+    "K": "driver",
+    "N": "baker"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "piano"
+    ],
+    [
+      "0.10",
+      "silence"
+    ],
+    [
+      "0.11",
+      "chaud"
+    ],
+    [
+      "0.13",
+      "com"
+    ],
+    [
+      "0.15",
+      "tension"
+    ],
+    [
+      "0.16",
+      "piano"
+    ],
+    [
+      "0.19",
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "dodo"
+        },
+        {
+          "n": "driver",
+          "ou": "loin_gauche",
+          "pose": "court",
+          "e": "surpris",
+          "fige": true
+        },
+        {
+          "n": "nurse",
+          "ou": "loin_droite",
+          "pose": "saute",
+          "e": "rire",
+          "fige": true
+        }
+      ],
+      "objets": [
+        {
+          "n": "pigeon",
+          "ou": "droite",
+          "taille": 1.3,
+          "haut": 1.9
+        }
+      ],
+      "mot": "STOP",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.0",
+      "apres": 3.2,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "driver",
+          "ou": "centre",
+          "pose": "court",
+          "e": "surpris",
+          "fige": true
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.1",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "rire",
+          "fige": true
+        }
+      ],
+      "objets": [
+        {
+          "n": "pigeon",
+          "ou": "gauche",
+          "taille": 1.4,
+          "haut": 1.7
+        },
+        {
+          "n": "ballon",
+          "ou": "droite",
+          "haut": 1.4
+        }
+      ]
+    },
+    {
+      "l": "0.2",
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "dort",
+          "e": "dodo"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "haut": 1.2
+        }
+      ],
+      "heure": "7:00 AM",
+      "fondu": true
+    },
+    {
+      "l": "0.3",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "driver",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "mot": "STILL HERE",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.4",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "baker",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "centre",
+          "texte": "PIZZA",
+          "haut": 2.5
+        }
+      ]
+    },
+    {
+      "l": "0.5",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "blase"
+        },
+        {
+          "n": "nurse",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.6",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "valise",
+          "ou": "centre",
+          "taille": 1.2
+        }
+      ]
+    },
+    {
+      "l": "0.7",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.8",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "dodo"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.9",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "mot": "5 MORE MINUTES",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.10",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "theo",
+          "ou": "gauche",
+          "pose": "court",
+          "e": "surpris",
+          "fige": true
+        },
+        {
+          "n": "baker",
+          "ou": "droite",
+          "pose": "saute",
+          "e": "surpris",
+          "fige": true
+        }
+      ],
+      "objets": [
+        {
+          "n": "pigeon",
+          "ou": "centre",
+          "taille": 1.4,
+          "haut": 2.0
+        }
+      ]
+    },
+    {
+      "l": "0.11",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "neutre"
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.12",
+      "decor": "bus",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "dodo"
+        },
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "neutre"
+        }
+      ],
+      "objets": [],
+      "mot": "AGAIN",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.13",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "theo",
+          "ou": "centre",
+          "pose": "court",
+          "e": "blase",
+          "fige": true
+        }
+      ],
+      "objets": [
+        {
+          "n": "pigeon",
+          "ou": "droite",
+          "taille": 1.4,
+          "haut": 2.0
+        }
+      ],
+      "mot": "X 100",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.14",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.15",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "neutre"
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "doute"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.16",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        },
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "aie"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.18",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "pleure"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.19",
+      "decor": "bus",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "salue",
+          "e": "tendre"
+        },
+        {
+          "n": "driver",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "heure": "MIDNIGHT"
+    },
+    {
+      "l": "0.20",
+      "decor": "restaurant",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "baker",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "centre",
+          "texte": "PIZZA",
+          "haut": 2.2,
+          "anim": "tombe"
+        }
+      ],
+      "effet": "confettis",
+      "fondu": true
+    }
+  ]
+}

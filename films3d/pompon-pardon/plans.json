@@ -1,0 +1,520 @@
+{
+  "langue": "fr",
+  "voix": {
+    "T": [
+      "toi",
+      "toiN"
+    ],
+    "B": "basile",
+    "A": "achille",
+    "P": "papa",
+    "M": "maman",
+    "G": "mamie",
+    "R": "prof",
+    "D": "dame",
+    "V": "vieux",
+    "O": "ado",
+    "K": "maire",
+    "N": "boulangere"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "chaud"
+    ],
+    [
+      "0.8",
+      "com"
+    ],
+    [
+      "0.11",
+      "tension"
+    ],
+    [
+      "0.13",
+      "com"
+    ],
+    [
+      "0.14",
+      "piano"
+    ],
+    [
+      "0.18",
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaussure",
+          "ou": "centre",
+          "taille": 1.7,
+          "anim": "part"
+        }
+      ]
+    },
+    {
+      "l": "0.0",
+      "apres": 3.4,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "aie",
+          "anim": "sursaut"
+        }
+      ],
+      "objets": [],
+      "mot": "ADIEU",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.1",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "gauche",
+          "pose": "court",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaussure",
+          "ou": "centre",
+          "taille": 1.4,
+          "anim": "part"
+        },
+        {
+          "n": "chaussure",
+          "ou": "droite",
+          "taille": 1.4,
+          "anim": "part"
+        }
+      ]
+    },
+    {
+      "l": "0.2",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "vieux",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "haut": 1.4
+        }
+      ],
+      "bulle": {
+        "n": "vieux",
+        "t": "Pardon..."
+      },
+      "fondu": true
+    },
+    {
+      "l": "0.3",
+      "decor": "gymnase",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "ballon",
+          "ou": "droite",
+          "taille": 1.4
+        }
+      ]
+    },
+    {
+      "l": "0.3",
+      "apres": 2.4,
+      "decor": "gymnase",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "pluie": "chaussure"
+    },
+    {
+      "l": "0.4",
+      "decor": "accueil",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "maire",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "malin"
+        }
+      ],
+      "objets": [],
+      "mot": "PIEDS NUS",
+      "mot_couleur": "jaune",
+      "fondu": true
+    },
+    {
+      "l": "0.5",
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dame",
+          "ou": "gauche",
+          "pose": "gratte",
+          "e": "doute"
+        },
+        {
+          "n": "vieux",
+          "ou": "droite",
+          "pose": "cherche",
+          "e": "doute"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.6",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "mains_bouche",
+          "e": "peur"
+        },
+        {
+          "n": "achille",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "carton",
+          "ou": "centre",
+          "taille": 0.7
+        }
+      ]
+    },
+    {
+      "l": "0.7",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "gauche",
+          "pose": "hanches",
+          "e": "colere"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.8",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "Pardon."
+      }
+    },
+    {
+      "l": "0.9",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaussure",
+          "ou": "centre",
+          "taille": 1.5,
+          "anim": "part"
+        }
+      ],
+      "mot": "TOC",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.10",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.11",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "pluie": "flocon"
+    },
+    {
+      "l": "0.12",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "mot": "PARDON !",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.13",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "gauche",
+          "pose": "bras_ouverts",
+          "e": "colere"
+        }
+      ],
+      "objets": [],
+      "pluie": "chaussure",
+      "fondu": true
+    },
+    {
+      "l": "0.14",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "droite",
+          "pose": "montre",
+          "e": "tendre"
+        },
+        {
+          "n": "toiN",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaussure",
+          "ou": "centre",
+          "taille": 0.9
+        }
+      ],
+      "pluie": "flocon"
+    },
+    {
+      "l": "0.15",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.16",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "pluie": "flocon"
+    },
+    {
+      "l": "0.17",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "droite",
+          "pose": "marche",
+          "e": "tendre"
+        },
+        {
+          "n": "achille",
+          "ou": "gauche",
+          "pose": "salue",
+          "e": "rire",
+          "taille": 0.8
+        }
+      ],
+      "objets": [],
+      "pluie": "flocon"
+    },
+    {
+      "l": "0.18",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toiN",
+          "ou": "loin_droite",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaussure",
+          "ou": "gauche",
+          "taille": 1.4,
+          "anim": "vient"
+        },
+        {
+          "n": "chaussure",
+          "ou": "centre",
+          "taille": 1.4,
+          "anim": "vient"
+        },
+        {
+          "n": "chaussure",
+          "ou": "droite",
+          "taille": 1.4,
+          "anim": "vient"
+        }
+      ]
+    },
+    {
+      "l": "0.19",
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "fete",
+          "e": "rire"
+        },
+        {
+          "n": "achille",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "objets": [],
+      "pluie": "chaussure",
+      "effet": "confettis"
+    }
+  ]
+}

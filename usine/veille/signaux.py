@@ -15,14 +15,16 @@ def depassement(b: Budget, V: list[dict]) -> None:
     """Ajoute v["x"] (combien de fois la médiane) et v["repete"]. 2 unités par chaîne, gardé 7 jours. Moins de 6 vidéos comparables : on ne dit rien."""
     f = api.DOSSIER / "medianes.json"
     d, lim = read_json(f, {}), (api.maintenant() - dt.timedelta(days=7)).date().isoformat()
-    manque = [c for c in dict.fromkeys(v["cid"] for v in V) if d.get(c, {}).get("maj", "") < lim]
+    court = bool(V) and all(v["duree"] <= 180 for v in V)        # un Short se compare aux Shorts, un film aux films
+    cle = lambda c: f"{c}:s" if court else c
+    manque = [c for c in dict.fromkeys(v["cid"] for v in V) if d.get(cle(c), {}).get("maj", "") < lim]
     for c in api.chaines(b, manque):
-        x = d[c["id"]] = {"maj": api.maintenant().date().isoformat(), "vues": {}}
+        x = d[cle(c["id"])] = {"maj": api.maintenant().date().isoformat(), "vues": {}}
         if c["envois"]:
             ids = [i["contentDetails"]["videoId"] for i in b.get("playlistItems", part="contentDetails", playlistId=c["envois"], maxResults=25)]
-            x["vues"] = {w["id"]: w["vues"] for w in api.videos(b, ids, abonnes=False) if w["heures"] >= 48 and w["duree"] > 180}
+            x["vues"] = {w["id"]: w["vues"] for w in api.videos(b, ids, abonnes=False) if w["heures"] >= 48 and (w["duree"] <= 180) == court}
     for v in V:
-        L = [n for i, n in d.get(v["cid"], {}).get("vues", {}).items() if i != v["id"]]
+        L = [n for i, n in d.get(cle(v["cid"]), {}).get("vues", {}).items() if i != v["id"]]
         if len(L) >= 6:
             m = st.median(L)
             v["x"], v["repete"] = round(v["vues"] / max(m, 1), 1), sum(n >= 3 * m for n in L)
@@ -130,7 +132,7 @@ def miniatures(V: list[dict], n: int = 10) -> list[dict]:
     from ..llm import ask
     f = api.DOSSIER / "miniatures.json"
     d = read_json(f, {})
-    L = sorted((v for v in V if v.get("x") and v["id"] not in d and v["equipe"] != "mirabilium"), key=lambda v: v["x"])
+    L = sorted((v for v in V if v.get("x") and v["id"] not in d and v["equipe"] in ("pompon", "pancake")), key=lambda v: v["x"])
     choix = L[:n // 2] + L[max(n // 2, len(L) - n // 2):]
     with tempfile.TemporaryDirectory() as t:
         P = []

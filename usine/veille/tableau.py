@@ -38,6 +38,7 @@ def pistes(d: dict) -> list[dict]:
 
 def ecrire(d: dict) -> None:
     H, noms = [], {k: v["nom"] for k, v in toutes().items()}
+    noms |= {f"{k}_shorts": f"{v}, Shorts" for k, v in noms.items()}
     s = lambda t, sous, corps: H.append(f"<h2>{e(t)}</h2>" + (f'<p class="d">{e(sous)}</p>' if sous else "") + corps)
     idees = [(c, i) for c, x in d["chaines"].items() for i in x["idees"]]
     cartes = []

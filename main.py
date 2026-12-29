@@ -313,6 +313,20 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine import film3d
         notify.send(film3d.fabriquer(nom))
         return None
+    if c == "VILLE" and len(parts) > 1:                   # VILLE pompon : écrit un Short 3D « Dans cette ville… » (usine/ville.py)
+        ch = parts[1].lower()
+        if from_poller:
+            return f"🏙 Écriture d'un Short pour « {ch} »." if dispatch_github(f"VILLE {ch}", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import ville
+        notify.send(ville.fabriquer(ch))
+        return None
+    if c == "FILMECRIT" and len(parts) > 1:               # FILMECRIT pancake : écrit un film 3D long tout seul (usine/filmauto.py)
+        ch = parts[1].lower()
+        if from_poller:
+            return f"✍️ Écriture d'un film pour « {ch} »." if dispatch_github(f"FILMECRIT {ch}", False, raw=True) else "❌ Impossible de lancer le workflow."
+        from usine import filmauto
+        notify.send(filmauto.fabriquer(ch))
+        return None
     if c == "VEILLE":                                      # agents de veille YouTube : tendances, niches, idées à nous (chaque jour à 10 h, docs/VEILLE.md)
         if from_poller:
             return "🔭 Les agents de veille partent. Rapport dans quelques minutes." if dispatch_github("VEILLE", False, raw=True) else "❌ Impossible de lancer le workflow."
@@ -464,6 +478,18 @@ def poll():
             print(f"film {nom} : workflow non lancé")
     except Exception as e:
         print(f"films 3D : {e}")
+    try:                                                  # Shorts 3D « Dans cette ville… » des chaînes secondaires
+        from usine import ville
+        if (ch := ville.a_lancer()) and not dispatch_github(f"VILLE {ch}", False, raw=True):
+            print(f"ville {ch} : workflow non lancé")
+    except Exception as e:
+        print(f"villes : {e}")
+    try:                                                  # films 3D longs écrits par l'usine
+        from usine import filmauto
+        if (ch := filmauto.a_lancer()) and not dispatch_github(f"FILMECRIT {ch}", False, raw=True):
+            print(f"film écrit {ch} : workflow non lancé")
+    except Exception as e:
+        print(f"films écrits : {e}")
     try:                                                  # agents de veille : une fois par jour, après 10 h
         from usine import veille
         if veille.besoin() and dispatch_github("VEILLE", False, raw=True):

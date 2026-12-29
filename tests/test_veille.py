@@ -324,3 +324,91 @@ def test_rotation(tmp_path, monkeypatch):
     assert r.reserver("a", "pompon", t + dt.timedelta(days=2))[:10] == "2027-01-01"      # place ratée : la suivante
     assert r.reserver("e", "pancake", dt.datetime(2027, 1, 5, 17, 0, tzinfo=r.PARIS))[11:16] == "21:00"      # 18 h trop proche pour l'envoi
     assert "Réserve" in r.bilan(t) and r.dire("2026-12-30T18:00:00+01:00") == "le 30/12 à 18 h"
+
+
+# ------------------------------------------------------------------ Shorts « Dans cette ville… »
+def _histoire(phrase="Dans cette ville,"):
+    return {"regle": "si tu bâilles, tu changes de maison", "titre": f"{phrase} un bâillement te change de MAISON", "lignes": [f"{phrase} si tu bâilles, tu changes de maison."] + ["Et là, ta mère arrive dans le salon avec un très grand gâteau."] * 15 + ["{M|Pardon.}"]}
+
+
+def test_ville_ecrit_un_film_complet(bac, monkeypatch):
+    from usine import film3d, ville
+    monkeypatch.setattr(ville, "ETAT", bac / "villes.json")
+    monkeypatch.setattr(ville, "FILMS", bac / "films3d")
+    monkeypatch.setattr(ville, "ROOT", bac)
+    monkeypatch.setattr(ville, "DATA", bac)
+    (bac / "voix").mkdir()
+    T, x = ville.TROUPE["pompon"], _histoire()
+    assert ville.defauts(x, T, []) == []
+    assert ville.defauts({**x, "lignes": ["Bonjour.", *x["lignes"]]}, T, []) and ville.defauts({**x, "lignes": x["lignes"] + ["{Z|a}"]}, T, []) and ville.defauts({**x, "lignes": x["lignes"] + ["Il a 3 ans."]}, T, [])
+    assert "règle déjà faite" in " ".join(ville.defauts(x, T, [x["titre"] + " " + x["regle"]]))
+    plan = lambda i, **k: {"ligne": i, "decor": ("rue", "salon", "pas un décor", "cuisine")[i % 4], "cadre": "énorme", "qui": [{"n": "toi", "ou": "centre", "pose": "danse folle", "taille": 99}, {"n": "maman", "ou": "gauche"}, {"n": "Batman"}], "mot": "null", **k}
+    rep = [{"textes": [x, {"lignes": []}, "cassé"]}, {"notes": [{"n": 0, "note": 90}]}, {"plans": [plan(i) for i in range(17)] + [plan(2, apres=2), plan(2, apres=3), plan(99), "cassé"], "musique": [[3, "tension"], ["x"]], "compteur": {"nom": "a", "valeurs": []}}]
+    monkeypatch.setattr(ville, "_ask", lambda p, t: rep.pop(0))
+    r = ville.fabriquer("pompon")
+    assert "est écrit" in r, r
+    d = next((bac / "films3d").iterdir())
+    P, f = json.loads((d / "plans.json").read_text()), json.loads((d / "film.json").read_text())
+    assert len(P["plans"]) == 18 and P["musique"][0] == ["0.0", "com"] and "compteur" not in P
+    q = P["plans"][0]["qui"]
+    assert [z["n"] for z in q] == ["toi", "maman"] and q[0]["pose"] == "debout" and q[0]["taille"] == 3 and {z["ou"] for z in q} == {"droite", "gauche"}
+    assert f["chaine"] == "pompon" and f["format"] == "short" and film3d.NOM.fullmatch(d.name) and "« Pardon. »" in (bac / "voix" / f"{d.name}.json").read_text()
+    assert json.loads((bac / "voix.json").read_text())[d.name]["statut"] == "a_lancer"
+
+
+def test_ville_refuse_un_texte_moyen(bac, monkeypatch):
+    from usine import ville
+    monkeypatch.setattr(ville, "ETAT", bac / "villes.json")
+    monkeypatch.setattr(ville, "_ask", lambda p, t: {"textes": [_histoire()]} if "Tu écris" in p else {"notes": [{"n": 0, "note": 70}]})
+    assert ville.fabriquer("pompon").startswith("❌") and not (bac / "villes.json").exists() and ville.fabriquer("mirabilium").startswith("❌")
+
+
+def test_buffer_youtube_bonne_chaine(monkeypatch):
+    from usine import buffer_youtube as by
+    comptes = [{"id": "ig", "service": "instagram", "name": "cestlepomponfr"}, {"id": "p", "service": "youtube", "name": "C'est le Pompon"}, {"id": "k", "service": "youtube", "name": "autre", "displayName": "PancakeProblems"}, {"id": "i", "service": "youtube", "name": "Icare"}]
+    base = {"isDisconnected": False, "isLocked": False}
+    monkeypatch.setattr(by, "secret", lambda n: "x")
+    monkeypatch.setattr(by, "gql", lambda q, v=None: {"channels": [{**base, **c} for c in comptes]} if v else {"account": {"organizations": [{"id": "o"}]}})
+    assert by.canal("pompon") == ("o", "p") and by.canal("pancake") == ("o", "k") and by.canal("mirabilium") is None
+    comptes.append({"id": "p2", "service": "youtube", "name": "cestlepomponfr"})
+    assert by.canal("pompon") is None                              # deux comptes possibles : rien ne part
+
+
+def test_film_ecrit_tout_seul(bac, monkeypatch):
+    from usine import film3d, filmauto as fa, ville
+    for m in (ville, fa):
+        monkeypatch.setattr(m, "ETAT", bac / f"{m.__name__}.json")
+        monkeypatch.setattr(m, "FILMS", bac / "films3d")
+        monkeypatch.setattr(m, "ROOT", bac)
+        monkeypatch.setattr(m, "DATA", bac)
+    (bac / "voix").mkdir()
+    (bac / "films3d").mkdir()
+    (bac / "idees.json").write_text(json.dumps({"pancake": {"idees": [{"titre": "Your Dog Is the Mayor", "concept": "the dog runs the town", "retenue": True, "note": 80}, {"titre": "Refusée", "concept": "x", "retenue": False, "note": 99}]}}))
+    phrases = [f"The {a} {b} walks into the kitchen and quietly {c} your {e} before breakfast." for a in ("tall", "small", "tired") for b in ("mayor", "nurse", "baker") for c in ("steals", "paints", "sells", "hides") for e in ("sofa", "shoes", "spoon", "lamp")]
+    note = {"v": 88}
+
+    def ia(p, t):
+        if "Construis le plan" in p:
+            return {"titre": "Your Dog Is the Mayor", "chapitres": [{"nom": f"Part {k}", "evenements": "e"} for k in range(9)], "description": "d", "question": "q"}
+        if "Écris les chapitres" in p:
+            a = int(p.split("Écris les chapitres ")[1].split()[0])
+            return {"chapitres": [{"nom": f"Part {k}", "lignes": phrases[k * 14:k * 14 + 13] + ["{M|Sit.}"]} for k in range(a, a + 3)]}
+        if "relecteur" in p:
+            return {"chapitres": [{"n": 1, "lignes": ["trop court"]}, "cassé"]}
+        if "Juge sévère" in p:
+            return {"note": note["v"], "defaut": "x"}
+        n = p.split("TEXTE\n")[1].split("\nCATALOGUE")[0].count("\n") + 1
+        return {"plans": [{"ligne": i, "decor": ("rue", "salon", "cour")[i % 3], "qui": [{"n": "you", "ou": "gauche"}, {"n": "mum", "ou": "droite"}], "bulle": {"n": "mum", "t": "Sit."}} for i in range(n)], "musique": [[0, "com"]]}
+    monkeypatch.setattr(ville, "_ask", ia)
+    r = fa.fabriquer("pancake")
+    assert "est écrit" in r, r
+    d = next((bac / "films3d").iterdir())
+    P, f = json.loads((d / "plans.json").read_text()), json.loads((d / "film.json").read_text())
+    assert len(P["plans"]) == 9 * 14 and P["plans"][-1]["l"] == "8.13" and len(P["musique"]) == 9 and P["mini"]["bulle"]["t"] == "Sit." and {p["decor"] for p in P["plans"]} == {"rue", "salon"}
+    v = json.loads((bac / "voix" / f"{d.name}.json").read_text())
+    assert list(v["parties"]) == ["p0", "p1", "p2", "p3", "p4"] and film3d.NOM.fullmatch(d.name) and "&v=1" not in f["rendu"] and len(f["chapitres"]) == 9
+    assert "aucune bonne idée" in fa.fabriquer("pancake")              # une idée ne sert qu'une fois
+    (bac / "usine.filmauto.json").unlink()
+    (bac / "films.json").unlink()
+    note["v"] = 70
+    assert fa.fabriquer("pancake").startswith("❌") and len(list((bac / "films3d").iterdir())) == 1

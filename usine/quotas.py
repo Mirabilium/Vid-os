@@ -60,4 +60,5 @@ def ordre_voix(noms: list[str]) -> list[str]:
     for j, c, n in read_json(FILE, {}).get("voix", []):
         if j >= lim:
             pris[c] = pris.get(c, 0) + n
-    return sorted(noms, key=lambda x: pris.get(chaine_du_film(x), 0))
+    court = lambda x: read_json(ROOT / "films3d" / x / "film.json", {}).get("format") != "short"        # un Short = 1 seul enregistrement : il passe devant
+    return sorted(noms, key=lambda x: (court(x), pris.get(chaine_du_film(x), 0)))

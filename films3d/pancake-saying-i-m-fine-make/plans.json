@@ -1,0 +1,571 @@
+{
+  "langue": "en",
+  "voix": {
+    "T": "you",
+    "B": "theo",
+    "P": "dad",
+    "M": "mum",
+    "D": "nurse",
+    "V": "man",
+    "O": "p1",
+    "K": "driver",
+    "N": "baker"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "tension"
+    ],
+    [
+      "0.8",
+      "com"
+    ],
+    [
+      "0.10",
+      "sombre"
+    ],
+    [
+      "0.14",
+      "piano"
+    ],
+    [
+      "0.19",
+      "espoir"
+    ],
+    [
+      "0.20",
+      "com"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "nuage",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 2.35
+        }
+      ],
+      "pluie": "goutte",
+      "pluie_sur": "you"
+    },
+    {
+      "l": "0.0",
+      "apres": 2.6,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "you",
+      "mot": "I'M FINE",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.1",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        },
+        {
+          "n": "driver",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "content"
+        },
+        {
+          "n": "theo",
+          "ou": "loin_droite",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "nuage",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 2.35
+        }
+      ],
+      "pluie": "goutte",
+      "pluie_sur": "you"
+    },
+    {
+      "l": "0.2",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "nuage",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 2.35
+        }
+      ],
+      "pluie": "goutte",
+      "pluie_sur": "man",
+      "bulle": {
+        "n": "man",
+        "t": "I'm fine."
+      },
+      "fondu": true
+    },
+    {
+      "l": "0.3",
+      "decor": "infirmerie",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "nurse",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "blase",
+          "tient": "tasse"
+        }
+      ],
+      "objets": [
+        {
+          "n": "nuage",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 2.35
+        }
+      ],
+      "pluie": "goutte",
+      "pluie_sur": "nurse"
+    },
+    {
+      "l": "0.4",
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "rire",
+          "tient": "papier"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "you",
+        "t": "I'm fine!"
+      }
+    },
+    {
+      "l": "0.5",
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "you",
+      "mot": "SOGGY",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.6",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 1.35
+        }
+      ]
+    },
+    {
+      "l": "0.7",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "content",
+          "tient": "tasse"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 1.35
+        }
+      ],
+      "mot": "BREAKFAST",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.7",
+      "apres": 2.0,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 1.35
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.8",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "montre_haut",
+          "e": "doute"
+        },
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "droite",
+          "taille": 1.3,
+          "haut": 1.35
+        }
+      ]
+    },
+    {
+      "l": "0.9",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.10",
+      "decor": "couloir",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "doute"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.11",
+      "decor": "couloir",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "chut",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "porte",
+          "ou": "droite"
+        }
+      ]
+    },
+    {
+      "l": "0.12",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "droite",
+          "taille": 1.2
+        },
+        {
+          "n": "nuage",
+          "ou": "centre",
+          "taille": 1.3,
+          "haut": 2.35
+        }
+      ],
+      "pluie": "goutte",
+      "pluie_sur": "mum",
+      "eau": 0.39
+    },
+    {
+      "l": "0.13",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "mum",
+      "eau": 0.47
+    },
+    {
+      "l": "0.14",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        },
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "mum",
+      "eau": 0.44
+    },
+    {
+      "l": "0.15",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "eau": 0.44,
+      "bulle": {
+        "n": "mum",
+        "t": "I'm fine."
+      }
+    },
+    {
+      "l": "0.16",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "recroqueville",
+          "e": "aie"
+        },
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "effet": "boum",
+      "mot": "SPLASH",
+      "mot_couleur": "jaune",
+      "eau": 0.55
+    },
+    {
+      "l": "0.17",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "triste"
+        },
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "eau": 0.5
+    },
+    {
+      "l": "0.18",
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "pleure"
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "mum",
+      "eau": 0.44
+    },
+    {
+      "l": "0.19",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "rire"
+        },
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "effet": "rayons"
+    },
+    {
+      "l": "0.20",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "panneau",
+          "ou": "droite",
+          "texte": "UMBRELLAS CLOSED"
+        }
+      ]
+    }
+  ]
+}

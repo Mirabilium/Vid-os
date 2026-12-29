@@ -17,6 +17,8 @@ EQUIPES = {
     "pompon": ("fr", ("et si tu histoire animée", "et si ta famille histoire animée", "et si tout le monde sauf toi", "imagine que tu te réveilles animation")),
     "mirabilium": ("en", ("football what if animated", "football story explained", "football legend story documentary", "football tactics masterclass explained")),
 }
+# Shorts à étudier pour les chaînes 3D (recette seulement : usine/ville.py les écrit)
+COURTS = {"pompon_shorts": ("fr", ("dans cette ville animation", "dans ma ville histoire animée", "et si tu animation courte")), "pancake_shorts": ("en", ("in this town animated", "the city where animated story", "what if you animated short"))}
 # niches surveillées pour d'autres chaînes : 5 par jour, à tour de rôle
 MARCHES = {
     "what if (histoire)": "what if you animated story", "survivre à": "how long would you survive", "chaque X expliqué": "every type explained in minutes", "avions et accidents": "plane crash explained animation", "horreur animée": "animated horror stories",
@@ -55,10 +57,12 @@ def suivre(b: Budget) -> int:
 
 def tendances(b: Budget) -> list[dict]:
     s, out = api.lire_suivi(), []
-    for eq, (langue, qs) in EQUIPES.items():
-        ids = [i for q in qs for d in ("medium", "long") for i in api.chercher(b, q, langue, duree=d, jours=JOURS)]
+    for eq, (langue, qs) in {**EQUIPES, **COURTS}.items():
+        ids = [i for q in qs for d in (("short",) if eq in COURTS else ("medium", "long")) for i in api.chercher(b, q, langue, duree=d, jours=JOURS)]
         par = {}
         for v in sorted(api.videos(b, ids, langue), key=lambda v: -api.viralite(v)):
+            if eq in COURTS and v["duree"] > 180:
+                continue
             if v["vues"] >= MIN_VUES and len(par.setdefault(v["cid"], [])) < 3:      # une seule grosse chaîne ne fait pas une tendance
                 par[v["cid"]].append(v)
         top = sorted((v for l in par.values() for v in l), key=lambda v: -api.viralite(v))[:26]

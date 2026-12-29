@@ -1,0 +1,528 @@
+{
+  "langue": "fr",
+  "voix": {
+    "T": "toi",
+    "B": "basile",
+    "A": "achille",
+    "P": "papa",
+    "M": "maman",
+    "G": "mamie",
+    "R": "prof",
+    "D": "dame",
+    "V": "vieux",
+    "O": "ado",
+    "K": "maire",
+    "N": "boulangere"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "chaud"
+    ],
+    [
+      "0.8",
+      "tension"
+    ],
+    [
+      "0.10",
+      "com"
+    ],
+    [
+      "0.12",
+      "piano"
+    ],
+    [
+      "0.16",
+      "espoir"
+    ],
+    [
+      "0.19",
+      "com"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "peur"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "porte",
+          "ou": "loin_gauche"
+        }
+      ],
+      "bulle": {
+        "n": "toi",
+        "t": "Au revoir !"
+      }
+    },
+    {
+      "l": "0.0",
+      "apres": 3.0,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "mot": "COINCÉ",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.1",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "gauche",
+          "texte": "PIZZA",
+          "taille": 0.9
+        },
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "haut": 1.5
+        }
+      ],
+      "mot": "DEPUIS MARS",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.2",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "fier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.3",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dame",
+          "ou": "gauche",
+          "pose": "hanches",
+          "e": "tendre"
+        },
+        {
+          "n": "papa",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        },
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire",
+          "taille": 0.8
+        }
+      ],
+      "objets": [
+        {
+          "n": "coeur",
+          "ou": "centre",
+          "haut": 2.3,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "l": "0.4",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "blase"
+        },
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "aie"
+        },
+        {
+          "n": "vieux",
+          "ou": "loin_droite",
+          "pose": "gratte",
+          "e": "dodo"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "gauche",
+          "taille": 1.3
+        },
+        {
+          "n": "ballon",
+          "ou": "droite"
+        }
+      ],
+      "mot": "ENCORE LÀ",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.5",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "maire",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "neutre",
+          "anim": "part"
+        },
+        {
+          "n": "boulangere",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "neutre",
+          "dos": true
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.6",
+      "decor": "aeroport",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "valise",
+          "ou": "droite",
+          "taille": 1.2
+        }
+      ]
+    },
+    {
+      "l": "0.7",
+      "decor": "aeroport",
+      "lumiere": "soir",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "triste"
+        },
+        {
+          "n": "papa",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "triste"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.8",
+      "decor": "aeroport",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "peur"
+        }
+      ],
+      "objets": [],
+      "effet": "tremble"
+    },
+    {
+      "l": "0.9",
+      "decor": "aeroport",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "pleure"
+        }
+      ],
+      "objets": [],
+      "mot": "OUPS",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.10",
+      "decor": "aeroport",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "surpris"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "mains_bouche",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "valise",
+          "ou": "centre",
+          "taille": 1.2,
+          "anim": "tombe"
+        }
+      ]
+    },
+    {
+      "l": "0.11",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "gauche",
+          "pose": "tient",
+          "e": "content"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "taille": 1.1
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.12",
+      "decor": "chambre",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.13",
+      "decor": "chambre",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.14",
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "doute"
+        }
+      ],
+      "objets": [
+        {
+          "n": "livre",
+          "ou": "gauche",
+          "taille": 1.3
+        },
+        {
+          "n": "livre",
+          "ou": "droite",
+          "taille": 1.3
+        }
+      ]
+    },
+    {
+      "l": "0.15",
+      "decor": "aeroport",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "aie"
+        },
+        {
+          "n": "mamie",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "valise",
+          "ou": "centre",
+          "taille": 1.3
+        }
+      ]
+    },
+    {
+      "l": "0.16",
+      "decor": "aeroport",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "decor": "aeroport",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mamie",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "rire",
+          "anim": "part"
+        }
+      ],
+      "objets": [],
+      "effet": "confettis"
+    },
+    {
+      "l": "0.18",
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre",
+          "tient": "tel"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.19",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "fier"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "droite",
+          "texte": "PIZZA"
+        }
+      ]
+    }
+  ]
+}

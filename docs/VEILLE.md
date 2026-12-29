@@ -34,3 +34,13 @@ Pas branchés : Google Trends (pas d'accès officiel ouvert à tous), Reddit (cl
 ## Films 3D sans Claude (commande FILMLONG <nom>)
 `films3d/<nom>/` : texte.py, son.py, film.json (chaîne, titre, description, chapitres). La voix arrive (VOIX), le film se fabrique tout seul, Telegram reçoit la planche et le lien.
 Mirabilium : publié seulement après `FICHIER <nom>`. Autres chaînes : fichier à télécharger.
+
+## Films et Shorts écrits par l'usine (29/12/2026)
+| Commande | Fichier | Rôle |
+|---|---|---|
+| VILLE pompon / pancake | usine/ville.py | Short « Dans cette ville… » : 3 textes, juge (82 minimum), découpage dans un catalogue, voix demandée. Un par jour et par chaîne (`villes` dans config.yaml) |
+| FILMECRIT pompon / pancake | usine/filmauto.py | film de 8 à 11 min depuis la meilleure idée de la veille : plan, texte, relecture, juge (84 minimum), découpage, miniature. Un par jour au plus, si moins de 4 films d'avance |
+| FILMLONG nom | usine/film3d.py | voix prête -> film ou Short fini. `"decoupe": true` dans film.json : texte écrit à la main, images choisies par l'IA |
+Lecteur : `auto.js` dans films3d/atelier.zip lit `plans.json` (décors, poses, objets, eau, pluie, bulles). Vertical : `&v=1`, cadrage automatique sur les personnages et objets, mots à l'écran. Miniature : `&mini=1`.
+Son : `outils/son_auto.py`. Rotation : `usine/rotation.py`, 18 h et 21 h. Mise en ligne des Shorts : `usine/buffer_youtube.py`, seulement si le nom du compte Buffer est celui de la chaîne.
+Ajouter un objet : une ligne dans `OB` (auto.js) et son nom dans `CAT` (ville.py).

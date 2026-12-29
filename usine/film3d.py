@@ -16,7 +16,7 @@ from pathlib import Path
 
 from . import chaines, notify
 from .rotation import dire, reserver
-from .core import DATA, ROOT, log, read_json, write_json
+from .core import CFG, DATA, ROOT, log, read_json, write_json
 
 FILMS, ETAT = ROOT / "films3d", DATA / "films3d.json"     # {nom: {"statut": "lancé" | "prêt" | "raté", "erreur": texte}}
 NOM = re.compile(r"[a-z0-9-]{2,40}")
@@ -109,6 +109,9 @@ def _fabriquer(nom: str) -> str:
         _sh(["npm", "install", "--no-audit", "--no-fund", "--silent"], m)
     if not os.environ.get("CHROME") and shutil.which("google-chrome"):
         os.environ["CHROME"] = shutil.which("google-chrome")
+    if f.get("decoupe") and not (FILMS / nom / "plans.json").exists():
+        from .filmauto import decouper_film
+        decouper_film(nom, f)
     env = {"PYTHONPATH": str(FILMS / nom)}
     if not os.environ.get("FILM_SANS_VOIX"):              # essai hors ligne : voix.wav et voix.json déjà dans FILM_SANS_VOIX
         _voix(f["voix"], W / "gem")
@@ -123,8 +126,12 @@ def _fabriquer(nom: str) -> str:
     total = json.loads((m / f["tl"]).read_text())["total"]
     base = f"long-{f['chaine']}-{nom}"
     _sh(["python3", o / "srt.py", "voix.json", W / f"{base}.srt"], W)
-    _sh(["python3", FILMS / nom / "son.py", W / "voix.wav"], W, env=env)
-    shutil.move(FILMS / nom / "mix.wav", W / "mix.wav")
+    if (FILMS / nom / "plans.json").exists():             # film écrit par l'usine (usine/ville.py) : images et bruitages lus dans plans.json
+        shutil.copy(FILMS / nom / "plans.json", m / f"plans_{nom}.json")
+        _sh(["python3", o / "son_auto.py", W / "voix.wav", m / f["tl"], FILMS / nom / "plans.json"], W, env=env)
+    else:
+        _sh(["python3", FILMS / nom / "son.py", W / "voix.wav"], W, env=env)
+        shutil.move(FILMS / nom / "mix.wav", W / "mix.wav")
     V = _images(m, f, total, W)
     film = W / f"{base}.mp4"
     s = _sh(["python3", o / "monte.py", film, W / "mix.wav", *V], W, timeout=3000)
@@ -133,12 +140,17 @@ def _fabriquer(nom: str) -> str:
     mini = W / f"{base}.miniature.jpg"
     if (FILMS / nom / "miniature.jpg").exists():
         shutil.copy(FILMS / nom / "miniature.jpg", mini)
+    elif read_json(FILMS / nom / "plans.json", {}).get("mini"):               # miniature dessinée par le même moteur
+        _sh(["node", "rendu.node.js", W / "mini.mp4", "1", "1.05", "1", "24"], m, env={"F": f["rendu"] + "&mini=1"})
+        _sh(["ffmpeg", "-y", "-v", "error", "-i", W / "mini.mp4", "-frames:v", "1", "-vf", "scale=1280:720", "-q:v", "2", mini], W)
     (W / f"{base}.youtube.txt").write_text(f"CHAÎNE : {ch['nom']} ({ch['poignee']})\n\nTITRE\n{f['titre']}\n\nDESCRIPTION\n{f['description']}\n\nMOTS-CLÉS\n{', '.join(f['tags'])}\n", encoding="utf-8")
     for p in V:
         p.unlink()
     _planche(film, total, W / "planche.jpg")
     if not os.environ.get("GITHUB_ACTIONS"):
         return f"essai : {film} {defauts}"
+    if f.get("format") == "short":
+        return _short(nom, f, ch, film, defauts)
     notify.send_photo(str(W / "planche.jpg"), f"🎬 {ch['nom']} : {f['titre']}")
     if mini.exists():
         notify.send_photo(str(mini), "Miniature")
@@ -151,7 +163,37 @@ def _fabriquer(nom: str) -> str:
             write_json(DATA / "envois.json", {**read_json(DATA / "envois.json", {}), nom: {"statut": "a_lancer"}})
             return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min), il part sur {ch['poignee']} dans quelques minutes."
         return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nLa vidéo : {lien} (en bas, « video-longue »).\nPour la publier, réponds : FICHIER {nom}"
+    if (CFG.get("longs") or {}).get("buffer") and ch.get("validation") == "aucune":
+        try:
+            from . import buffer_youtube
+            if buffer_youtube.canal(f["chaine"]):
+                leger = W / "leger.mp4"                   # Buffer refuse plus de 100 Mo
+                _sh(["ffmpeg", "-y", "-v", "error", "-i", film, "-c:v", "libx264", "-preset", "slow", "-b:v", f"{int(88 * 8192 / total) - 160}k", "-maxrate", "2500k", "-bufsize", "5000k", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", leger], W, timeout=7200)
+                quand = reserver(nom, f["chaine"])
+                buffer_youtube.poster(f["chaine"], leger, f["titre"], f["description"], quand, "regularVideo")
+                return f"🎬 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, par Buffer.\n🖼 Buffer ne pose pas la miniature : ajoute-la dans YouTube dès qu'il est en ligne (elle est juste au-dessus)."
+        except Exception as x:                            # noqa: BLE001
+            notify.send(f"⚠️ Buffer n'a pas pris le film « {f['titre']} » : {str(x)[:200]}. À mettre en ligne à la main.")
     return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\n🗓 À mettre en ligne {dire(reserver(nom, f['chaine']))}.\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
+
+
+def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:
+    """Short d'une chaîne secondaire : programmé par Buffer si elle y est reliée, et toujours envoyé sur Telegram."""
+    notify.send_video(str(film), f"📱 {ch['nom']} : {f['titre']}" + (f"\n⚠️ {', '.join(defauts)}" if defauts else ""))
+    if defauts:
+        return f"⚠️ Short « {f['titre']} » à revoir : {', '.join(defauts)}. Rien n'est publié."
+    from . import buffer_youtube
+    from .rotation import reserver_short
+    quand = reserver_short(nom, f["chaine"])
+    if ch.get("validation") != "aucune":
+        return f"📱 Short « {f['titre']} » prêt. Il attend ton accord."
+    try:
+        if buffer_youtube.canal(f["chaine"]):
+            buffer_youtube.poster(f["chaine"], film, f["titre"], f["description"], quand)
+            return f"📱 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, par Buffer."
+    except Exception as e:                                # noqa: BLE001
+        return f"⚠️ {ch['nom']} : « {f['titre']} » n'est pas parti ({str(e)[:200]}). La vidéo est juste au-dessus, à mettre en ligne {dire(quand)}."
+    return f"📱 {ch['nom']} : « {f['titre']} » est prêt, à mettre en ligne {dire(quand)}. La vidéo est juste au-dessus.\nTitre :\n{f['titre']}\n\nDescription :\n{f['description']}"
 
 
 def _chapitres(f: dict, lignes: list[dict]) -> str:

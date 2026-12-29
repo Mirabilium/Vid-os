@@ -39,6 +39,21 @@ def reserver(nom: str, chaine: str, maintenant: dt.datetime | None = None) -> st
     raise RuntimeError("aucune place libre dans les 60 jours")
 
 
+def reserver_short(nom: str, chaine: str, maintenant: dt.datetime | None = None) -> str:
+    """Un Short par jour et par chaîne, à l'heure de config.yaml (longs.shorts)."""
+    now, f = maintenant or dt.datetime.now(PARIS), DATA / "planning_shorts.json"
+    P = read_json(f, [])
+    if (x := next((x for x in P if x["nom"] == nom), None)) and dt.datetime.fromisoformat(x["quand"]) > now:
+        return x["quand"]
+    P, h = [x for x in P if x["nom"] != nom], ((CFG.get("longs") or {}).get("shorts") or {}).get(chaine, "17:00")
+    for j in range(60):
+        t = dt.datetime.combine((now + dt.timedelta(days=j)).date(), dt.time.fromisoformat(h), PARIS)
+        if t > now + dt.timedelta(minutes=30) and not any(x["chaine"] == chaine and x["quand"][:10] == t.isoformat()[:10] for x in P):
+            write_json(f, [*P, {"nom": nom, "chaine": chaine, "quand": t.isoformat()}][-120:])
+            return t.isoformat()
+    raise RuntimeError("aucune place libre pour ce Short")
+
+
 def dire(quand: str) -> str:
     t = dt.datetime.fromisoformat(quand).astimezone(PARIS)
     return f"le {t:%d/%m} à {t:%H h %M}".replace(" h 00", " h")

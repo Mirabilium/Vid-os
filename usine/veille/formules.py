@@ -34,7 +34,7 @@ def _f():
 
 def _candidats(tend: list[dict], eq: str, faits: set) -> list[tuple[dict, bool]]:
     """2 gagnantes et 1 ratée par jour, d'une chaîne pas encore vue si possible."""
-    V = [v for v in tend if v["equipe"] == eq and v.get("x") and v["id"] not in faits and 180 < v["duree"] <= 1500]
+    V = [v for v in tend if v["equipe"] == eq and v.get("x") and v["id"] not in faits and (v["duree"] <= 180 if eq.endswith("_shorts") else 180 < v["duree"] <= 1500)]
     return [(v, True) for v in sorted((v for v in V if v["x"] >= GAGNE), key=lambda v: -v["x"])[:2]] + [(v, False) for v in sorted((v for v in V if v["x"] <= RATE), key=lambda v: v["x"])[:1]]
 
 
@@ -50,7 +50,7 @@ def regarder(tend: list[dict], equipes) -> int:
 Pour chaque case, EXACTEMENT une des valeurs : {CASES}
 Nombres : {NOMBRES}
 JSON : {{{", ".join(f'"{k}":""' for k in CASES)}, {", ".join(f'"{k}":0' for k in NOMBRES)}, "accroche":"comment les 10 premières secondes retiennent, en une phrase valable pour une autre histoire","mecanisme":"LA mécanique qui donne envie de rester, en une phrase valable pour une autre histoire","faiblesse":"le moment où on décroche et pourquoi"}}""",
-                        temperature=0.1, use_cache=False, leger=True, langue=False, timeout=300, video=f"https://www.youtube.com/watch?v={v['id']}", fps=0.5)
+                        temperature=0.1, use_cache=False, leger=True, langue=False, timeout=300, video=f"https://www.youtube.com/watch?v={v['id']}", fps=2 if v["duree"] <= 180 else 0.5)
             except Exception as e:                        # une vidéo illisible n'arrête pas les autres
                 err = e
                 log.warning("formule de %s : %s", v["id"], str(e)[:120])

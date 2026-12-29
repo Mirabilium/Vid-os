@@ -47,7 +47,7 @@ def tourner() -> str:
     d["chaines"] = {}
     from ..quotas import chaine
     with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette
-        d["regardees"] = etape("formules", lambda: formules.regarder(d["tendances"], agents.EQUIPES), 0)
+        d["regardees"] = etape("formules", lambda: formules.regarder(d["tendances"], {**agents.EQUIPES, **agents.COURTS}), 0)
     for c in agents.EQUIPES:
         with chaine("veille"):                            # la veille a sa part, elle ne mange pas celle des vidéos
             d["chaines"][c] = etape(f"création {c}", lambda: creation.pour(c, b, d), {"mecaniques": [], "idees": [], "ecartees": 0})
@@ -55,7 +55,7 @@ def tourner() -> str:
     with chaine("veille"):
         d["relu"] = etape("relecture d'un film", formules.controler_film, None)
         d["miniatures"] = etape("miniatures", lambda: signaux.miniatures(d["tendances"]), [])
-    d["recettes"] = {c: etape(f"recette {c}", lambda: formules.recette(c), {"gagnantes": 0, "ratees": 0, "sure": [], "piste": [], "mecanismes": [], "accroches": [], "nombres": {}}) for c in agents.EQUIPES}
+    d["recettes"] = {c: etape(f"recette {c}", lambda: formules.recette(c), {"gagnantes": 0, "ratees": 0, "sure": [], "piste": [], "mecanismes": [], "accroches": [], "nombres": {}}) for c in {**agents.EQUIPES, **agents.COURTS}}
     d["faibles"] = etape("signaux faibles", lambda: signaux.faibles(s, [q for _, qs in agents.EQUIPES.values() for q in qs]), [])
     d["titres"] = etape("titres", lambda: signaux.titres(list(s.values())), [])
     d["mecanismes"] = etape("mécaniques", lambda: signaux.mecanismes(d["chaines"]), [])

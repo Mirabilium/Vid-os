@@ -108,7 +108,13 @@ reponses:                       # réponses automatiques aux commentaires sous n
   max_jour: 20
 
 longs:                          # 29/12/2026 : 2 films longs par jour, une chaîne différente à chaque fois (usine/rotation.py)
+  shorts: {pompon: "17:00", pancake: "20:00"}   # un Short par jour et par chaîne (usine/ville.py)
+  ecriture: [pompon, pancake]     # chaînes dont l'usine écrit aussi les films longs (usine/filmauto.py). [] pour arrêter
+  buffer: false                   # true : les films de ces chaînes partent seuls par Buffer, mais sans miniature (à poser à la main après)
+  reserve: 4                      # films d'avance : en dessous, un nouveau par jour au plus
   creneaux: ["18:00", "21:00"]  # heure de Paris ; 18 h pour la France, 21 h = 15 h à New York
+
+villes: [pompon, pancake]        # Shorts 3D « Dans cette ville… » écrits tout seuls, un par jour et par chaîne. [] pour arrêter
 
 posts_images:
   actif: true
@@ -304,7 +310,7 @@ plateformes_regles:
 
 # Part de l'IA gratuite (appels de texte par jour). Mirabilium n'a pas de plafond : il passe d'abord. Les voix sont partagées toutes seules (usine/quotas.py).
 quotas_gemini:
-  veille: 26
-  pompon: 20
-  pancake: 20
+  veille: 34
+  pompon: 45
+  pancake: 45
   autre: 15

@@ -29,6 +29,7 @@ def nos_resultats(k: int = 6) -> list[str]:
 def ecrire(d: dict) -> str:
     T = sorted(d["tendances"], key=lambda v: -v["score"])
     noms = {k: v["nom"] for k, v in toutes().items()}
+    noms |= {f"{k}_shorts": f"{v}, Shorts" for k, v in noms.items()}
     L = [f"# Veille YouTube du {d['jour']}", "", f"Source : API YouTube officielle, relevé du {d['jour']}. {d['unites']} unités utilisées, {d['suivi']} vidéos remesurées. Taux de clic, rétention et revenus des autres chaînes : privés, donc absents.", ""]
     L += ["## Vidéos qui dépassent leur chaîne", *[f"{i}. [{v['titre']}]({URL}{v['id']}) : {n(v['vues'])} vues en {v['heures'] / 24:.0f} j, {n(v['ab'])} abonnés, {str(v['x']) + ' fois sa chaîne' if v.get('x') else 'dépassement inconnu'}, score {v['score']}, {v['phase']}" for i, v in enumerate(T[:10], 1)], ""]
     for c, x in d["chaines"].items():
