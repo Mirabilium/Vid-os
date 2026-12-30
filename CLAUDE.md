@@ -47,6 +47,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-20 ·  · **mirabilium-zlatan-essai** :  (youtube, tiktok, instagram)
 - 2026-12-20 ·  · **mirabilium-ronaldo-burger** :  (youtube, tiktok, instagram)
 - 2026-12-20 ·  · **mirabilium-beckham-bonnet** :  (youtube, tiktok, instagram)
+- 2026-12-20 ·  · **mirabilium-fan-ronaldo-messi** :  (youtube, tiktok, instagram)
 - 2026-12-20 · TACTIQUE · **The Half-Space Overload** : Why packing four players into the channel between the wing and center breaks defensive structures. You force the opponent into impossible marking choices. (tiktok)
 - 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
 - 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
@@ -98,6 +99,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-29 · LEGENDE · **They Scored an Own Goal on Purpose. To Win.** : 27 January 1994, Caribbean Cup qualifying: Barbados had to beat Grenada by two goals A golden goal in extra time counted double Barbados led 2-0, Grenada scored in the 83rd minute In the 87th minute Barbados scored an own goal on purpose: 2-2 Grenada then trie (youtube, tiktok, instagram)
 - 2026-12-29 · ANALYSE · **The Night Ten Men Stopped Prime Messi** :  (youtube_long)
 - 2026-12-29 · ANALYSE · **What If You Were Called Up to the World Cup by Mistake?** :  (youtube_long)
+- 2026-12-30 · DELIRE · **Every Man United Fan in August** : Same shirt. Same sentence. Send this to a United fan. They already know. (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
 ## Outils de contrôle et réglages automatiques (28/12/2026)
