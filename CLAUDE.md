@@ -45,6 +45,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-20 ·  · **mirabilium-mbappe-zidane** :  (youtube, tiktok, instagram)
 - 2026-12-20 ·  · **mirabilium-salah-bus** :  (youtube, tiktok, instagram)
 - 2026-12-20 ·  · **mirabilium-zlatan-essai** :  (youtube, tiktok, instagram)
+- 2026-12-20 ·  · **mirabilium-ronaldo-burger** :  (youtube, tiktok, instagram)
 - 2026-12-20 · TACTIQUE · **The Half-Space Overload** : Why packing four players into the channel between the wing and center breaks defensive structures. You force the opponent into impossible marking choices. (tiktok)
 - 2026-12-21 · MOMENT · **The 1999 Corner Trap** : How Manchester United stole the Champions League final in three minutes by abusing one single Bayern Munich defensive substitution. (youtube, tiktok)
 - 2026-12-21 · DELIRE · **The Goalkeeper Who Caught a Meteor** : A relegation-threatened keeper faces an incoming space rock instead of a penalty kick. He calmly claims it out of the air and immediately rolls it out to start a counter-attack. (youtube, tiktok, instagram)
