@@ -1,23 +1,29 @@
 {
-  "maj": "2026-12-29T06:55:44+00:00",
-  "nb_videos": 67,
+  "maj": "2026-12-30T06:33:57+00:00",
+  "nb_videos": 93,
   "theme": {
+    "TACTIQUE": {
+      "n": 2,
+      "note": -0.277,
+      "ecart": 1.806,
+      "fiable": false
+    },
     "MOMENT": {
-      "n": 5,
-      "note": -0.108,
-      "ecart": 1.566,
+      "n": 8,
+      "note": -0.373,
+      "ecart": 1.446,
       "fiable": true
     },
     "DELIRE": {
-      "n": 10,
-      "note": -0.171,
-      "ecart": 1.256,
+      "n": 13,
+      "note": -0.235,
+      "ecart": 1.236,
       "fiable": true
     },
     "BMOTIVATION": {
       "n": 7,
-      "note": -0.606,
-      "ecart": 0.768,
+      "note": -0.524,
+      "ecart": 0.65,
       "fiable": true
     },
     "ANALYSE": {
@@ -27,69 +33,81 @@
       "fiable": true
     },
     "REMISE": {
-      "n": 15,
-      "note": -0.264,
-      "ecart": 0.857,
+      "n": 21,
+      "note": -0.371,
+      "ecart": 1.0,
       "fiable": true
     },
     "PROMO": {
-      "n": 4,
-      "note": 0.323,
-      "ecart": 0.389,
+      "n": 6,
+      "note": -0.285,
+      "ecart": 1.517,
       "fiable": true
     },
     "FICTION": {
       "n": 10,
-      "note": 0.624,
-      "ecart": 0.806,
+      "note": 0.655,
+      "ecart": 0.79,
       "fiable": true
     },
     "MOTIVATION": {
-      "n": 8,
-      "note": -0.137,
-      "ecart": 1.203,
+      "n": 12,
+      "note": -0.044,
+      "ecart": 1.38,
       "fiable": true
     },
     "BREMISE": {
-      "n": 4,
-      "note": 0.169,
-      "ecart": 1.811,
+      "n": 7,
+      "note": 0.16,
+      "ecart": 1.757,
       "fiable": true
     },
-    "TACTIQUE": {
-      "n": 1,
-      "note": 0.238,
-      "ecart": 1.0,
+    "LEGENDE": {
+      "n": 2,
+      "note": 0.191,
+      "ecart": 0.372,
+      "fiable": false
+    },
+    "3D": {
+      "n": 2,
+      "note": 0.354,
+      "ecart": 0.731,
       "fiable": false
     }
   },
   "direction": {
     "documentaire": {
-      "n": 67,
-      "note": -0.058,
-      "ecart": 1.218,
+      "n": 93,
+      "note": -0.155,
+      "ecart": 1.316,
       "fiable": true
     }
   },
   "plat": {
+    "tiktok": {
+      "n": 16,
+      "note": -0.878,
+      "ecart": 1.288,
+      "fiable": true
+    },
     "youtube": {
-      "n": 41,
-      "note": -0.402,
-      "ecart": 1.236,
+      "n": 47,
+      "note": -0.299,
+      "ecart": 1.281,
       "fiable": true
     },
     "instagram": {
-      "n": 26,
-      "note": 0.471,
-      "ecart": 0.924,
+      "n": 30,
+      "note": 0.507,
+      "ecart": 0.971,
       "fiable": true
     }
   },
   "format": {
     "short": {
-      "n": 64,
-      "note": -0.043,
-      "ecart": 1.197,
+      "n": 90,
+      "note": -0.148,
+      "ecart": 1.306,
       "fiable": true
     },
     "long": {
@@ -101,15 +119,15 @@
   },
   "duree": {
     "45": {
-      "n": 4,
-      "note": -0.313,
-      "ecart": 0.518,
+      "n": 7,
+      "note": -0.927,
+      "ecart": 1.084,
       "fiable": true
     },
     "30": {
-      "n": 10,
-      "note": 0.139,
-      "ecart": 1.734,
+      "n": 12,
+      "note": 0.282,
+      "ecart": 1.558,
       "fiable": true
     },
     "765": {
@@ -119,114 +137,139 @@
       "fiable": false
     },
     "15": {
-      "n": 47,
-      "note": -0.04,
-      "ecart": 1.089,
+      "n": 64,
+      "note": -0.124,
+      "ecart": 1.176,
       "fiable": true
     },
     "585": {
       "n": 2,
       "note": 0.276,
-      "ecart": 0.575,
+      "ecart": 0.574,
       "fiable": false
     },
     "0": {
-      "n": 3,
-      "note": -0.087,
-      "ecart": 1.031,
+      "n": 7,
+      "note": -0.043,
+      "ecart": 1.456,
       "fiable": true
     }
   },
   "look": {
     "tableau": {
-      "n": 6,
-      "note": 0.01,
-      "ecart": 1.489,
+      "n": 10,
+      "note": -0.422,
+      "ecart": 1.527,
       "fiable": true
     },
     "pixel": {
-      "n": 20,
-      "note": 0.256,
-      "ecart": 1.175,
+      "n": 25,
+      "note": 0.204,
+      "ecart": 1.164,
       "fiable": true
     },
     "neon": {
-      "n": 34,
-      "note": -0.301,
-      "ecart": 1.132,
+      "n": 47,
+      "note": -0.264,
+      "ecart": 1.245,
       "fiable": true
     },
     "studio": {
-      "n": 7,
-      "note": 0.114,
-      "ecart": 1.169,
+      "n": 9,
+      "note": -0.307,
+      "ecart": 1.537,
       "fiable": true
+    },
+    "3d": {
+      "n": 2,
+      "note": 0.354,
+      "ecart": 0.731,
+      "fiable": false
     }
   },
   "type_accroche": {
-    "MOMENT": {
+    "TACTIQUE": {
       "n": 1,
-      "note": -0.198,
+      "note": -0.624,
       "ecart": 1.0,
+      "fiable": false
+    },
+    "MOMENT": {
+      "n": 2,
+      "note": -0.626,
+      "ecart": 0.934,
       "fiable": false
     },
     "DELIRE": {
-      "n": 2,
-      "note": -0.301,
-      "ecart": 0.497,
-      "fiable": false
+      "n": 3,
+      "note": -0.652,
+      "ecart": 0.9,
+      "fiable": true
     },
     "BMOTIVATION": {
       "n": 2,
-      "note": -0.5,
-      "ecart": 1.039,
+      "note": -0.482,
+      "ecart": 0.921,
       "fiable": false
     },
     "": {
-      "n": 8,
-      "note": 0.026,
-      "ecart": 1.144,
+      "n": 12,
+      "note": -0.174,
+      "ecart": 1.452,
       "fiable": true
     },
     "paradoxe": {
-      "n": 51,
-      "note": -0.003,
-      "ecart": 1.231,
+      "n": 64,
+      "note": -0.019,
+      "ecart": 1.22,
       "fiable": true
     },
     "question": {
-      "n": 2,
-      "note": 0.424,
-      "ecart": 0.108,
-      "fiable": false
+      "n": 3,
+      "note": 0.774,
+      "ecart": 0.469,
+      "fiable": true
     },
     "defi": {
-      "n": 1,
-      "note": -0.361,
-      "ecart": 1.0,
+      "n": 2,
+      "note": -0.752,
+      "ecart": 0.619,
+      "fiable": false
+    },
+    "serie_que_fais_tu": {
+      "n": 2,
+      "note": -0.182,
+      "ecart": 0.449,
+      "fiable": false
+    },
+    "serie_histoire_vraie": {
+      "n": 2,
+      "note": 0.191,
+      "ecart": 0.372,
       "fiable": false
     }
   },
   "accroches_top": [
     "Never scored.",
+    "ONE QUARTER",
     "VAR CHECK",
     "BALE'S INSANE SPRINT",
-    "ZERO DEFENSE",
-    "THE STATUE",
+    "WATCHING THIS",
     "ZERO DEFENSE"
   ],
   "titres_top": [
     "The Keeper's Contract",
+    "The Shot Clock Hero vs The Builder",
     "The Avengers Doomsday VAR Review",
     "The Out-of-Bounds Sprint",
-    "The Highlight Collector vs The Bricklayer",
-    "The Goalkeeper Who Refused to Dive",
-    "Highlight Hunter vs The Bricklayer"
+    "The N'Golo Kanté Tracking Rule Explained",
+    "The Highlight Collector vs The Bricklayer"
   ],
   "accroches_flop": [
-    "Doesn't build minutes",
+    "DIFFERENT FATE.",
+    "MAKE OR BREAK",
     "one genius.",
     "VAR CHECK"
   ],
-  "correlation_qualite_perf": -0.08
+  "correlation_qualite_perf": -0.11
 }

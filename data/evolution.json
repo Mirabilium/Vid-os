@@ -1,37 +1,76 @@
 {
-  "maj": "2026-12-29T06:55:44+00:00",
+  "maj": "2026-12-30T06:33:57+00:00",
   "reglages": {
-    "toutes/compteur": {
+    "tiktok/tempo": {
       "options": {
-        "non": {
-          "n": 59,
-          "note": 0.02
+        "1.08": {
+          "n": 1,
+          "note": 0.08
         },
-        "oui": {
-          "n": 5,
-          "note": -0.1
+        "1.15": {
+          "n": 0,
+          "note": null
+        },
+        "1.22": {
+          "n": 0,
+          "note": null
         }
       },
       "parts": {
-        "non": 0.573,
-        "oui": 0.427
+        "1.08": 0.3333333333333333,
+        "1.15": 0.3333333333333333,
+        "1.22": 0.3333333333333333
+      },
+      "avis": "pas assez de vidéos"
+    },
+    "toutes/compteur": {
+      "options": {
+        "non": {
+          "n": 81,
+          "note": -0.06
+        },
+        "oui": {
+          "n": 9,
+          "note": 0.01
+        }
+      },
+      "parts": {
+        "non": 0.425,
+        "oui": 0.575
       },
       "avis": "pas de différence nette"
     },
     "toutes/triple": {
       "options": {
         "non": {
-          "n": 61,
-          "note": 0.01
+          "n": 84,
+          "note": -0.07
         },
         "oui": {
-          "n": 3,
-          "note": 0.07
+          "n": 6,
+          "note": 0.18
         }
       },
       "parts": {
-        "non": 0.5,
-        "oui": 0.5
+        "non": 0.323,
+        "oui": 0.677
+      },
+      "avis": "« oui » devant, pas encore sûr"
+    },
+    "youtube/ouverture": {
+      "options": {
+        "rafale": {
+          "n": 0,
+          "note": null
+        },
+        "visage": {
+          "n": 1,
+          "note": 1.09
+        }
+      },
+      "parts": {
+        "rafale": 0.5,
+        "visage": 0.5
       },
       "avis": "pas assez de vidéos"
     }
