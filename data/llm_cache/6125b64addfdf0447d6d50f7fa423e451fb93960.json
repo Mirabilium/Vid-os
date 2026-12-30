@@ -1,0 +1,25 @@
+{
+  "note": 4,
+  "defauts": [
+    {
+      "type": "texte_coupe",
+      "image": 1,
+      "detail": "Le texte en bas 'And you're not' est fragmenté par rapport au rythme vocal et manque de contexte."
+    },
+    {
+      "type": "texte_illisible",
+      "image": 2,
+      "detail": "Le texte affiche 'of extra time' hors de toute phrase complète."
+    },
+    {
+      "type": "texte_illisible",
+      "image": 5,
+      "detail": "Le texte affiche 'card and' sans sens global immédiat."
+    }
+  ],
+  "conseils": [
+    "Synchronize subtitle chunks properly with the voiceover to display complete and coherent clauses.",
+    "Ensure the vertical mobile framing keeps the tactical top bar and bottom text boxes from overlapping key pitch action.",
+    "Maintain consistent top-bar UI elements across all frames instead of jumping from the hook box to 'What do you do?'."
+  ]
+}
