@@ -99,6 +99,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-29 · LEGENDE · **They Scored an Own Goal on Purpose. To Win.** : 27 January 1994, Caribbean Cup qualifying: Barbados had to beat Grenada by two goals A golden goal in extra time counted double Barbados led 2-0, Grenada scored in the 83rd minute In the 87th minute Barbados scored an own goal on purpose: 2-2 Grenada then trie (youtube, tiktok, instagram)
 - 2026-12-29 · ANALYSE · **The Night Ten Men Stopped Prime Messi** :  (youtube_long)
 - 2026-12-29 · ANALYSE · **What If You Were Called Up to the World Cup by Mistake?** :  (youtube_long)
+- 2026-12-30 · LEGENDE · **Six Minutes. Then His Knee Gave Way.** : On 12 April 2000, in the Coppa Italia final first leg against Lazio, Ronaldo came back from a knee injury and lasted about six minutes Doctors told him he would not play again, he said He scored eight goals at the 2002 World Cup, two of them in the final again (youtube, tiktok, instagram)
 - 2026-12-30 · DELIRE · **Every Man United Fan in August** : Same shirt. Same sentence. Send this to a United fan. They already know. (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
