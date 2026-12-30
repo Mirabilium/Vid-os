@@ -100,6 +100,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-29 · ANALYSE · **The Night Ten Men Stopped Prime Messi** :  (youtube_long)
 - 2026-12-29 · ANALYSE · **What If You Were Called Up to the World Cup by Mistake?** :  (youtube_long)
 - 2026-12-30 · LEGENDE · **Six Minutes. Then His Knee Gave Way.** : On 12 April 2000, in the Coppa Italia final first leg against Lazio, Ronaldo came back from a knee injury and lasted about six minutes Doctors told him he would not play again, he said He scored eight goals at the 2002 World Cup, two of them in the final again (youtube, tiktok, instagram)
+- 2026-12-30 · REMISE · **When Thierry Henry Just Walked Away** : Thierry Henry is waiting to take a corner kick while the opposing fans throw objects at him, so he calmly picks up a banana peel from the turf, eats it, and curls the ball straight onto his teammate's head for a goal. (youtube, instagram)
 - 2026-12-30 · DELIRE · **Every Man United Fan in August** : Same shirt. Same sentence. Send this to a United fan. They already know. (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
