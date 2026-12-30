@@ -1,0 +1,307 @@
+{
+  "id": "20261230-083618-legende",
+  "keyword": "LEGENDE",
+  "test": false,
+  "created": "2026-12-30T08:36:18+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-30T16:00:00+01:00",
+  "serie": "True Story",
+  "episode": "vrai-six",
+  "script": {
+    "titre": "Six Minutes. Then His Knee Gave Way.",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2456b8",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.62
+          }
+        ],
+        "effet": "impact",
+        "texte": "He waited five months to come back. It lasted six minutes.",
+        "ballon": {
+          "de": [
+            0.55,
+            0.6
+          ],
+          "a": [
+            0.68,
+            0.62
+          ],
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2456b8",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "Rome, April 2000. Ronaldo. Best player in the world. One bad knee."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2456b8",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.6
+          },
+          {
+            "id": "l",
+            "x": 0.82,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#8ec5ee",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "He runs at the defence. A stepover. Nobody touches him.",
+        "ballon": {
+          "de": [
+            0.44,
+            0.6
+          ],
+          "a": [
+            0.64,
+            0.62
+          ],
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "tombe",
+            "maillot": "#2456b8",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "He falls. The knee is gone."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "chauve",
+            "maillot": "#5b6472",
+            "barbe": false
+          },
+          "expression": "pleure"
+        },
+        "effet": "impact",
+        "texte": "Doctors tell him: you will never play again."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.15,
+            "prof": 0.55,
+            "action": "court",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.6
+          }
+        ],
+        "effet": "zoom",
+        "texte": "He misses a whole season. He starts again from zero."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "r",
+            "x": 0.5,
+            "prof": 0.8,
+            "action": "tir",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "mate",
+            "cheveux": "r9",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "World Cup 2002. The final. Two goals.",
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.52,
+            0.8
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "r9",
+            "maillot": "#f6d021",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "zoom",
+        "texte": "Eight goals. World champion. On that knee."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "Ronaldo is back",
+      "grand": "Six minutes later",
+      "rester": "The end is unreal"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Doctors told him",
+        "grand": "Never again"
+      },
+      "instagram": {
+        "petit": "For anyone injured",
+        "grand": "Read this one"
+      }
+    },
+    "youtube": {
+      "titre": "Six Minutes. Then His Knee Gave Way.",
+      "description": "Ronaldo Nazário, Rome, 12 April 2000. Then the World Cup, 2002.\n\nGreatest comeback in football? 👇",
+      "hashtags": [
+        "#ronaldo",
+        "#r9",
+        "#comeback",
+        "#worldcup"
+      ]
+    },
+    "tiktok": {
+      "titre": "Six Minutes. Then His Knee Gave Way.",
+      "description": "Six Minutes. Then His Knee Gave Way.\nGreatest comeback in football? 👇",
+      "hashtags": [
+        "#ronaldo",
+        "#r9",
+        "#comeback",
+        "#worldcup"
+      ]
+    },
+    "instagram": {
+      "titre": "Six Minutes. Then His Knee Gave Way.",
+      "description": "Six Minutes. Then His Knee Gave Way.\nRonaldo Nazário, Rome, 12 April 2000. Then the World Cup, 2002.\n\nGreatest comeback in football? 👇",
+      "hashtags": [
+        "#ronaldo",
+        "#r9",
+        "#comeback",
+        "#worldcup"
+      ]
+    },
+    "narration": "He waited five months to come back. It lasted six minutes. Rome, April 2000. Ronaldo. Best player in the world. One bad knee. He runs at the defence. A stepover. Nobody touches him. He falls. The knee is gone. Doctors tell him: you will never play again. He misses a whole season. He starts again from zero. World Cup 2002. The final. Two goals. Eight goals. World champion. On that knee.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "True Story",
+    "question": "Greatest comeback in football?",
+    "type_accroche": "serie_histoire_vraie"
+  },
+  "concept": {
+    "titre": "Six Minutes. Then His Knee Gave Way.",
+    "histoire": "On 12 April 2000, in the Coppa Italia final first leg against Lazio, Ronaldo came back from a knee injury and lasted about six minutes Doctors told him he would not play again, he said He scored eight goals at the 2002 World Cup, two of them in the final against Germany",
+    "fingerprint": "06aebfb0dee2"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "On 12 April 2000, in the Coppa Italia final first leg against Lazio, Ronaldo came back from a knee injury and lasted about six minutes",
+      "Doctors told him he would not play again, he said",
+      "He scored eight goals at the 2002 World Cup, two of them in the final against Germany"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fourfourtwo.com/performance/training/ronaldos-kneecap-exploded-it-was-his-thigh"
+      },
+      {
+        "url": "https://www.fourfourtwo.com/features/ronaldos-2002-world-cup-redemption-according-him-moment-i-felt-complete"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

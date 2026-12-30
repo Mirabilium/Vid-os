@@ -1,0 +1,164 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Haaland's left boot became a magic wand during a free kick.",
+    "Erling Haaland couldn't shoot because his boot was a wand.",
+    "A wizard's wand replaced Haaland's boot on the pitch.",
+    "Haaland stepped up to shoot and his boot turned into wood.",
+    "Erling Haaland tried to strike, but his boot cast a spell."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Cursed Free Kick",
+  "accroche": {
+    "petit": "Thirty yards out",
+    "grand": "The wand replaces the boot",
+    "rester": "The spell finally breaks"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Cursed wand",
+      "grand": "Haaland's foot refuses to strike"
+    },
+    "instagram": {
+      "petit": "Wand trouble",
+      "grand": "When your teammate brings a spellbook"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland stepped up, and his boot turned into a wand.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Magic blocked the strike.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "assis",
+          "vers": 0.4,
+          "label": "SPELL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0,
+          "a": 0.5,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The wand refused to hit the leather.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.35,
+          "pose": "pointe",
+          "puis": "tete_basse",
+          "vers": 0.35,
+          "label": "WAND",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "A single spell stopped thirty yards of power.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "GOAL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Cursed Free Kick",
+    "description": "Erling Haaland faces the ultimate magic trick on the pitch.",
+    "hashtags": [
+      "#Haaland",
+      "#FreeKick",
+      "#Magic",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "When your boot turns into a wand before a thirty yard free kick.",
+    "hashtags": [
+      "#Haaland",
+      "#Wizard",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Tag the teammate who would still try to shoot with a magic wand.",
+    "hashtags": [
+      "#Haaland",
+      "#FreeKick",
+      "#Magic",
+      "#Football"
+    ]
+  }
+}

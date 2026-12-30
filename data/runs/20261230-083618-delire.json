@@ -1,0 +1,258 @@
+{
+  "id": "20261230-083618-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-30T08:36:18+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-30T14:00:00+01:00",
+  "serie": "Fans",
+  "episode": "fan-aout",
+  "script": {
+    "titre": "Every Man United Fan in August",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "coucher",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#c4202e",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "impact",
+        "texte": "August. A Man United fan says: this is our year."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "He's said it every August since twenty thirteen."
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.42,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "September. He turns off his phone.",
+        "objets": [
+          {
+            "type": "telephone",
+            "x": 0.68,
+            "prof": 0.62
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.35,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "October. He only watches matches from nineteen ninety-nine.",
+        "objets": [
+          {
+            "type": "ecran",
+            "x": 0.68,
+            "prof": 0.55
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#c4202e",
+            "barbe": false
+          },
+          "expression": "triste"
+        },
+        "effet": "impact",
+        "texte": "December. His son asks: Dad, are we good?"
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.32,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "fils",
+            "x": 0.54,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true,
+            "taille": 1.5
+          }
+        ],
+        "effet": "zoom",
+        "texte": "He looks out of the window for a very long time."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#c4202e",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "May. He folds the shirt. Slowly. Like a flag."
+      },
+      {
+        "type": "pixel",
+        "decor": "coucher",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#c4202e",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "impact",
+        "texte": "August. New shirt."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "August",
+      "grand": "This is our year",
+      "rester": "He says it again"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Man United fans",
+        "grand": "Every single August"
+      },
+      "instagram": {
+        "petit": "Be kind",
+        "grand": "He's a United fan"
+      }
+    },
+    "youtube": {
+      "titre": "Every Man United Fan in August",
+      "description": "Same shirt. Same sentence. Send this to a United fan. They already know.\n\nWhat does YOUR club say every August? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "tiktok": {
+      "titre": "Every Man United Fan in August",
+      "description": "Every Man United Fan in August\nWhat does YOUR club say every August? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "instagram": {
+      "titre": "Every Man United Fan in August",
+      "description": "Every Man United Fan in August\nSame shirt. Same sentence. Send this to a United fan. They already know.\n\nWhat does YOUR club say every August? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "narration": "August. A Man United fan says: this is our year. He's said it every August since twenty thirteen. September. He turns off his phone. October. He only watches matches from nineteen ninety-nine. December. His son asks: Dad, are we good? He looks out of the window for a very long time. May. He folds the shirt. Slowly. Like a flag. August. New shirt.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "Fans",
+    "question": "What does YOUR club say every August?",
+    "type_accroche": "serie_fans"
+  },
+  "concept": {
+    "titre": "Every Man United Fan in August",
+    "histoire": "Same shirt. Same sentence. Send this to a United fan. They already know.",
+    "fingerprint": "1c11a00c1d8c"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

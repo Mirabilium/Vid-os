@@ -1,0 +1,282 @@
+{
+  "id": "20261230-083619-legende",
+  "keyword": "LEGENDE",
+  "test": false,
+  "created": "2026-12-30T08:36:19+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-30T22:00:00+01:00",
+  "serie": "True Story",
+  "episode": "vrai-lacets",
+  "script": {
+    "titre": "Pelé Was Paid to Tie His Shoes",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "pe",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "tres_foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Pelé was reportedly paid a hundred and twenty thousand dollars. To tie his shoes.",
+        "objets": [
+          {
+            "type": "chaussure",
+            "x": 0.7,
+            "prof": 0.7,
+            "taille": 2
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "pe",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "tres_foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "p1",
+            "x": 0.75,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#f4f4f4",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "1970. World Cup quarter-final. Brazil, Peru. The world is watching."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "pe",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "tres_foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "re",
+            "x": 0.68,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "The referee is ready. Pelé says: wait."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [],
+        "effet": "zoom",
+        "texte": "He bends down. He ties his laces. Slowly.",
+        "objets": [
+          {
+            "type": "chaussure",
+            "x": 0.5,
+            "prof": 0.95,
+            "taille": 5
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "pe",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "tres_foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "The cameras zoom in. Right on the boots."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "gris",
+            "maillot": "#1b1f2a",
+            "barbe": false
+          },
+          "expression": "determine"
+        },
+        "effet": "zoom",
+        "texte": "Two rival brands had promised: nobody signs Pelé. Too expensive."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#5b2230",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "impact",
+        "texte": "One of them broke the promise."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "pe",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#f6d021",
+            "short": "#2a56b0",
+            "peau": "tres_foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Brazil won four-two. The boots won before kick-off."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "$120,000",
+      "grand": "To tie his shoes",
+      "rester": "It was a trick"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "The referee is waiting",
+        "grand": "He ties his shoes"
+      },
+      "instagram": {
+        "petit": "The easiest $120,000",
+        "grand": "In football history"
+      }
+    },
+    "youtube": {
+      "titre": "Pelé Was Paid to Tie His Shoes",
+      "description": "Pelé, World Cup 1970. The smartest pair of laces in football.\n\nWhat would you do for $120,000? 👇",
+      "hashtags": [
+        "#pele",
+        "#brazil",
+        "#worldcup",
+        "#footballhistory"
+      ]
+    },
+    "tiktok": {
+      "titre": "Pelé Was Paid to Tie His Shoes",
+      "description": "Pelé Was Paid to Tie His Shoes\nWhat would you do for $120,000? 👇",
+      "hashtags": [
+        "#pele",
+        "#brazil",
+        "#worldcup",
+        "#footballhistory"
+      ]
+    },
+    "instagram": {
+      "titre": "Pelé Was Paid to Tie His Shoes",
+      "description": "Pelé Was Paid to Tie His Shoes\nPelé, World Cup 1970. The smartest pair of laces in football.\n\nWhat would you do for $120,000? 👇",
+      "hashtags": [
+        "#pele",
+        "#brazil",
+        "#worldcup",
+        "#footballhistory"
+      ]
+    },
+    "narration": "Pelé was reportedly paid a hundred and twenty thousand dollars. To tie his shoes. 1970. World Cup quarter-final. Brazil, Peru. The world is watching. The referee is ready. Pelé says: wait. He bends down. He ties his laces. Slowly. The cameras zoom in. Right on the boots. Two rival brands had promised: nobody signs Pelé. Too expensive. One of them broke the promise. Brazil won four-two. The boots won before kick-off.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "True Story",
+    "question": "What would you do for $120,000?",
+    "type_accroche": "serie_histoire_vraie"
+  },
+  "concept": {
+    "titre": "Pelé Was Paid to Tie His Shoes",
+    "histoire": "Before the 1970 quarter-final against Peru, Pelé asked for time to tie his Puma boots and was reportedly paid 120,000 dollars Adidas and Puma had agreed not to sign him Brazil won 4-2",
+    "fingerprint": "e49fa0b6da44"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Before the 1970 quarter-final against Peru, Pelé asked for time to tie his Puma boots and was reportedly paid 120,000 dollars",
+      "Adidas and Puma had agreed not to sign him",
+      "Brazil won 4-2"
+    ],
+    "sources": [
+      {
+        "url": "https://nowiknow.com/?p=6806"
+      },
+      {
+        "url": "https://balls.ie/football/pele-adidas-puma-537997"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

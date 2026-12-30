@@ -1,0 +1,159 @@
+{
+  "accroches_testees": [
+    "Prime Ronaldo never missed from the penalty spot.",
+    "The most feared defender in prime Ronaldo's era refused to tackle him.",
+    "Prime Ronaldo walked the entire pitch while defenders stepped aside.",
+    "Even prime Ronaldo couldn't score when nobody defended.",
+    "Prime Ronaldo once played an entire match without the referee blowing the whistle once."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Day Prime Ronaldo Refused to Stop",
+  "accroche": {
+    "petit": "Exhibition match",
+    "grand": "Prime Ronaldo joined",
+    "rester": "Nobody dared to stop him"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Friendly game",
+      "grand": "Every defender panicked"
+    },
+    "instagram": {
+      "petit": "Local team",
+      "grand": "That one teammate you never touch"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Prime Ronaldo joined the local team for one exhibition match.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "court",
+          "vers": 0.5,
+          "label": "RONALDO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "vers": [
+            0.5,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The opposing defenders were terrified to lay a single finger on him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "agenouille",
+          "puis": "doute",
+          "vers": 0.65,
+          "label": "DEFENDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Every time he approached, they dramatically pretended to slip.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.55,
+          "label": "SLIPPING",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He simply walked the ball past the ghost town defense.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.75,
+          "label": "RONALDO",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "And slotted it home without breaking a single sweat.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.8,
+          "pose": "bras_leves",
+          "puis": "celebre",
+          "vers": 0.8,
+          "label": "GOAL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Day Prime Ronaldo Played Midfield",
+    "description": "When prime Ronaldo joined a casual match, the opposing team had a strict rule: do not tackle.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer",
+      "#history"
+    ]
+  },
+  "tiktok": {
+    "description": "When nobody wants to be the guy who tackled prime Ronaldo.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one friend who would definitely pretend to slip.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

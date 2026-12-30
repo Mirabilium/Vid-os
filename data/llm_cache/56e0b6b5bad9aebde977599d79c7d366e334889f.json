@@ -1,0 +1,226 @@
+{
+  "accroches_testees": [
+    "Thierry Henry didn't wait for the wall to set up.",
+    "Every player argued with the ref for five minutes.",
+    "Two players faced the exact same defensive wall.",
+    "Thierry Henry just picked up the corner flag.",
+    "One player complains while Thierry Henry walks away."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Thierry Henry Stole the Corner Flag",
+  "accroche": {
+    "petit": "Stoppage time wall",
+    "grand": "Thierry took the flag",
+    "rester": "Two totally different mindsets"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "90th minute chaos",
+      "grand": "He literally walked away"
+    },
+    "instagram": {
+      "petit": "The argument vs action",
+      "grand": "Every team has both players"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry ignored the wall completely.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.35,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.8,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One player argues five minutes with the referee.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.72,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.5,
+          "de": 0.8,
+          "a": 0.8,
+          "gris": true
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "The brick wall builds up while you wait.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.27,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.85,
+          "label": "BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0.2,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He simply picks up the corner flag.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "agenouille",
+          "vers": 0.27,
+          "label": "COMPLAINER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "pousse",
+          "puis": "marche",
+          "vers": 0.9,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Never wait for permission to win.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "agenouille",
+          "puis": "tete_basse",
+          "vers": 0.27,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.9,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.9,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Stole the Corner Flag",
+    "description": "Two players face the exact same defensive wall in stoppage time. One argues with the referee while Thierry Henry simply walks away.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#FootballLogic"
+    ]
+  },
+  "tiktok": {
+    "description": "Some players complain to the referee. Thierry Henry took the flag instead.",
+    "hashtags": [
+      "#Henry",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who argues with the ref instead of playing.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#ArsenalFC",
+      "#FootballMoments"
+    ]
+  }
+}

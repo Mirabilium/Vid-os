@@ -1,0 +1,253 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Thierry Henry picked up a piece of trash on the pitch, ate it, and scored.",
+    "Every corner taker panics under objects thrown from the stands. Except Thierry.",
+    "Thierry Henry ate a banana peel mid-match and curled the winner.",
+    "Fans threw bottles at Thierry Henry so he casually ate a banana.",
+    "How did Thierry Henry turn fan projectiles into a clean assist?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Thierry Henry When He Walked Away",
+  "accroche": {
+    "petit": "90th minute corner",
+    "grand": "Banana peel assist",
+    "rester": "He ate the trash and scored"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Hostile stadium",
+      "grand": "He ate the peel"
+    },
+    "instagram": {
+      "petit": "The corner flag",
+      "grand": "Calm under pressure"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry stood still while the entire stadium threw objects at him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "vers": 0.3,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "y": 0.5
+        }
+      ],
+      "foule": {
+        "n": 30,
+        "rouges": [
+          5,
+          12,
+          19,
+          25
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "First, the crowd hurled coins directly at his feet.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "y": 0.6
+        }
+      ],
+      "foule": {
+        "n": 30,
+        "rouges": [
+          2,
+          8,
+          14,
+          22
+        ]
+      },
+      "accent": false,
+      "effet": "zoom",
+      "etape": 1
+    },
+    {
+      "texte": "Then, full water bottles rained down on the grass.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "vers": 0.3,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "y": 0.6
+        }
+      ],
+      "foule": {
+        "n": 30,
+        "rouges": [
+          1,
+          7,
+          15,
+          28
+        ]
+      },
+      "accent": false,
+      "effet": "zoom",
+      "etape": 2
+    },
+    {
+      "texte": "Finally, a banana peel landed right on the turf.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "agenouille",
+          "vers": 0.3,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "y": 0.6
+        }
+      ],
+      "foule": {
+        "n": 30,
+        "rouges": [
+          3,
+          11,
+          19,
+          27
+        ]
+      },
+      "accent": true,
+      "effet": "impact",
+      "etape": 3
+    },
+    {
+      "texte": "He picked it up, took a bite, and walked away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "vers": 0.6,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "y": 0.5
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          4,
+          12
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He curled the ball straight onto his teammate's head for a goal.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "celebre",
+          "vers": 0.6,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.8,
+          "y": 0.2,
+          "vers": [
+            0.9,
+            0.1
+          ]
+        }
+      ],
+      "foule": {
+        "n": 30,
+        "rouges": [
+          6,
+          13,
+          20
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Thierry Henry When He Walked Away",
+    "description": "Thierry Henry turned hostile fans throwing objects into an impossible assist.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football",
+      "#premierleague"
+    ]
+  },
+  "tiktok": {
+    "description": "When the crowd throws everything they have, just eat a banana and assist.",
+    "hashtags": [
+      "#thierryhenry",
+      "#football",
+      "#soccer",
+      "#legend"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate stays ice cold while the entire stadium throws objects.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football",
+      "#championsleague"
+    ]
+  }
+}

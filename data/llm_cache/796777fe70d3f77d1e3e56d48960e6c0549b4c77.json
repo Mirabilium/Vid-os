@@ -1,0 +1,200 @@
+{
+  "accroches_testees": [
+    "Big Dave moved the penalty spot ten yards closer.",
+    "The referee blinked as Big Dave dragged the penalty spot.",
+    "Every penalty is twelve yards except when Big Dave takes it.",
+    "Big Dave stood over the penalty spot.",
+    "No keeper expects the penalty spot to move."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Penalty Spot That Moved",
+  "accroche": {
+    "petit": "Penalty spot",
+    "grand": "Ten yards closer",
+    "rester": "He still missed it"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": " Sunday league ",
+      "grand": "Moved the spot"
+    },
+    "instagram": {
+      "petit": "Sunday league",
+      "grand": "Every team has one"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Big Dave nudged the penalty spot closer with his boot until it was inside the six-yard box.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "The tired coach looked away for one second.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Coach",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "dispute",
+          "maillot": "#1b1f2a",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "His teammates crossed their arms and waited.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Big Dave took a long run up.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then he completely missed the target.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "Dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Penalty Spot That Moved",
+    "description": "Big Dave tried to cheat the distance in Sunday league.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#keeper"
+    ]
+  },
+  "tiktok": {
+    "description": "When you need all the help you can get.",
+    "hashtags": [
+      "#football",
+      "#fails",
+      "#funny"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who would actually try this.",
+    "hashtags": [
+      "#sundayleague",
+      "#soccer",
+      "#funny"
+    ]
+  }
+}

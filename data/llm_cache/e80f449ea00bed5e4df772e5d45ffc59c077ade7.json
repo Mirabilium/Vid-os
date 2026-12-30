@@ -1,0 +1,237 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+    "The world's best striker found a wizard's wand on his left foot.",
+    "Erling Haaland ignored the wall and cast a spell instead.",
+    "A magic wand replaced Haaland's boot right before the biggest kick.",
+    "Haaland tried to blast the free kick, but his left boot sprouted a wand."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Cursed Free Kick",
+  "accroche": {
+    "petit": "Thirty-yard free kick",
+    "grand": "Left boot is a wand",
+    "rester": "The spell refuses to break"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Thirty-yard free kick",
+      "grand": "Wand replaces boot"
+    },
+    "instagram": {
+      "petit": "Thirty-yard free kick",
+      "grand": "Magic stops the strike"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "puis": "doute",
+          "vers": 0.4,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The magic wood refused to strike the ball, locking him frozen in place.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "assis",
+          "vers": 0.4,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody comes to save you from your own magic.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "tete_basse",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "REALITY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The stadium clock ticked backward into silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "TIME",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0.2,
+          "a": 0.9,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Talent without striking ends on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.7,
+          "label": "WORK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what to shoot. That is the problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "TARGET",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "etape": 2,
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The wand broke against the leather.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0.1,
+          "a": 0.9,
+          "texte": "",
+          "vers": [
+            0.9,
+            0.5
+          ]
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Cursed Free Kick",
+    "description": "Erling Haaland faced the ultimate test when his boot turned into a magic wand.",
+    "hashtags": [
+      "#Haaland",
+      "#FreeKick",
+      "#Football",
+      "#Magic"
+    ]
+  },
+  "tiktok": {
+    "description": "When your left boot becomes a wand right before a thirty-yard free kick.",
+    "hashtags": [
+      "#Haaland",
+      "#Football",
+      "#FreeKick",
+      "#Magic"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who tries to cast a spell instead of hitting the ball.",
+    "hashtags": [
+      "#Haaland",
+      "#Football",
+      "#FreeKick",
+      "#Magic"
+    ]
+  }
+}

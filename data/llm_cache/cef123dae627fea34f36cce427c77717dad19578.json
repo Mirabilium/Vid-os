@@ -1,0 +1,159 @@
+{
+  "accroches_testees": [
+    "Ronaldo swapped his boots at halftime.",
+    "He played the second half in old boots.",
+    "His brand new boots felt slightly wrong.",
+    "Ten goals weren't enough for his standards.",
+    "A legendary hat-trick in worn-out boots."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Cristiano Ronaldo Swapped His Boots At Halftime",
+  "triple": true,
+  "promesse": "Watch him score three goals.",
+  "accroche": {
+    "petit": "CR7 at halftime",
+    "grand": "Swapped his boots",
+    "rester": "Watch him score three"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Old boots",
+      "grand": "Pure magic on the pitch"
+    },
+    "instagram": {
+      "petit": "That one teammate",
+      "grand": "Who changes gear mid-game"
+    }
+  },
+  "plans": [
+    {
+      "texte": "His brand new boots felt slightly wrong.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#d91414",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He needed his rookie pair right now.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#d91414",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaussure",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Watch him score three goals in seconds.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.7,
+          "action": "tir",
+          "maillot": "#d91414",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "An unforgettable hat-trick sealed the win.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#d91414",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Cristiano Ronaldo Swapped His Boots At Halftime",
+    "description": "See how Cristiano Ronaldo changed his boots at halftime and scored a stunning hat-trick.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer",
+      "#shorts"
+    ]
+  },
+  "tiktok": {
+    "description": "When your boots feel wrong, you go back to the roots. Cristiano Ronaldo halftime boot swap.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#hattrick",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "The exact moment Ronaldo decided his new boots weren't working.",
+    "hashtags": [
+      "#cristianoronaldo",
+      "#football",
+      "#soccer",
+      "#legends"
+    ]
+  }
+}

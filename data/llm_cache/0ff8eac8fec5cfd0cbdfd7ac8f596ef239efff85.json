@@ -1,0 +1,261 @@
+{
+  "accroches_testees": [
+    "You drop a hat-trick on Madrid.",
+    "He scored three goals, then pulled out a marker.",
+    "Would you dare ask a referee to sign your ball?",
+    "The referee flashed yellow, but not for fouling.",
+    "Ninety-eight percent of strikers walk away with the ball."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Asked the Referee for Autographs",
+  "triple": true,
+  "promesse": "Watch what he writes on it.",
+  "accroche": {
+    "petit": "Survival match",
+    "grand": "Signs the card",
+    "rester": "See his reaction"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Hat-trick moment",
+      "grand": "Ref gives autograph"
+    },
+    "instagram": {
+      "petit": "That one teammate",
+      "grand": "Never ask the ref"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You drop a hat-trick on Madrid.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.75,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Then you ask the referee to sign.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.62,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#222222",
+          "short": "#111111",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch what he writes on it.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#222222",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Eighty thousand fans freeze in shock.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "fan1",
+          "x": 0.2,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        },
+        {
+          "id": "fan2",
+          "x": 0.8,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The referee pulls a yellow card.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.58,
+          "prof": 0.6,
+          "vers": 0.38,
+          "action": "debout",
+          "maillot": "#222222",
+          "short": "#111111",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        },
+        {
+          "id": "striker",
+          "x": 0.38,
+          "prof": 0.6,
+          "vers": 0.58,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.6,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "He writes his signature right across.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#222222",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    },
+    {
+      "texte": "Next time you want an autograph...",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.53,
+          "prof": 0.65,
+          "taille": 1.8
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Asked the Ref for Autographs",
+    "description": "Scoring a survival hat-trick against Madrid was not enough. He demanded the referee sign it right on the pitch.",
+    "hashtags": [
+      "#football",
+      "#hattrick",
+      "#referee"
+    ]
+  },
+  "tiktok": {
+    "description": "When you score three and demand an autograph mid-game. Would you do this?",
+    "hashtags": [
+      "#footballstories",
+      "#striker",
+      "#yellowcard"
+    ]
+  },
+  "instagram": {
+    "description": "Every squad has that one forward who will ask the referee for a souvenir mid-match.",
+    "hashtags": [
+      "#sundayleague",
+      "#hattrickhero",
+      "#refereelife"
+    ]
+  }
+}

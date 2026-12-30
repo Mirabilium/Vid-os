@@ -1,0 +1,257 @@
+{
+  "accroches_testees": [
+    "Erling Haaland scored three goals with five touches.",
+    "Haaland spent eighty minutes invisible before destroying you.",
+    "Haaland touches the ball five times and wins.",
+    "Your striker needs fifty touches to score once.",
+    "Haaland walked away with three goals in five touches."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Haaland Scored 3 Goals With 5 Touches",
+  "accroche": {
+    "petit": "5 TOUCHES ONLY",
+    "grand": "HAALAND'S SECRET",
+    "rester": "Efficiency over clout"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "89 MIN INVISIBLE",
+      "grand": "3 GOALS 5 TOUCHES"
+    },
+    "instagram": {
+      "petit": "TAG THAT STRIKER",
+      "grand": "LESS TOUCHES MORE GOALS"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland scored three goals with five touches.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "HAALAND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "5 TOUCHES"
+        }
+      ],
+      "chiffre": {
+        "valeur": "3",
+        "unite": "GOALS",
+        "label": "from 5 touches"
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Your average striker demands fifty touches to feel involved.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "vers": 0.27,
+          "label": "CLOUT STRIKER",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He drops deep, leaves the box empty, and complains.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "vers": 0.15,
+          "label": "DROPS DEEP",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": "EMPTY BOX"
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "Haaland stays invisible for eighty-nine minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.5,
+          "label": "GHOST MODE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 0.4,
+          "texte": "RUNS"
+        }
+      ],
+      "chiffre": {
+        "valeur": "89",
+        "unite": "MIN",
+        "label": "invisible"
+      },
+      "accent": true
+    },
+    {
+      "texte": "He builds a wall of relentless sprint runs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "OFF-BALL WORK",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.82,
+          "de": 0.4,
+          "a": 0.9,
+          "texte": "WORK"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "While others chase clout, he waits for impact.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "assis",
+          "vers": 0.27,
+          "label": "CLOUT",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "debout",
+          "vers": 0.72,
+          "label": "IMPACT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false
+    },
+    {
+      "texte": "One chance comes, and he buries it deep.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "vers": 0.4,
+          "label": "ONE TOUCH",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.85,
+            0.7
+          ],
+          "de": 0,
+          "a": 1,
+          "texte": "GOAL"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Stop asking for attention when you lack efficiency.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "EFFICIENCY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "100",
+        "unite": "%",
+        "label": "LETHAL"
+      },
+      "accent": true
+    }
+  ],
+  "youtube": {
+    "titre": "Haaland Scored 3 Goals With 5 Touches",
+    "description": "Erling Haaland doesn't need 50 touches to win matches. Learn why off-ball movement beats chasing clout every single time.",
+    "hashtags": [
+      "#Haaland",
+      "#ManCity",
+      "#FootballMindset"
+    ]
+  },
+  "tiktok": {
+    "description": "Haaland scored 3 goals with 5 touches. Who is the teammate that demands 50 touches and misses?",
+    "hashtags": [
+      "#haaland",
+      "#footballer",
+      "#striker"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to the striker who drops to midfield just to touch the ball once.",
+    "hashtags": [
+      "#haaland",
+      "#footballiq",
+      "#strikerlife"
+    ]
+  }
+}

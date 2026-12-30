@@ -1,0 +1,259 @@
+{
+  "id": "20261230-083618-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-30T08:36:18+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-30T20:00:00+01:00",
+  "serie": "One Choice",
+  "episode": "choice-pen",
+  "script": {
+    "titre": "The Captain Gave His Penalty Away",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "cap",
+            "x": 0.35,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.45
+          },
+          {
+            "id": "kid",
+            "x": 0.62,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Last penalty. You're the captain. You give the ball to the kid."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#c4202e",
+            "barbe": false
+          },
+          "expression": "triste"
+        },
+        "effet": "impact",
+        "texte": "He's seventeen. He's shaking."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "gros_plan": {
+          "perso": {
+            "peau": "foncee",
+            "cheveux": "noir",
+            "maillot": "#c4202e",
+            "barbe": true
+          },
+          "expression": "determine"
+        },
+        "effet": "zoom",
+        "texte": "The whole stadium is screaming at you."
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*9 YEARS*",
+          "AGO."
+        ],
+        "texte": "Nine years ago, you were seventeen."
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "personnages": [
+          {
+            "id": "old",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "tir",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "Your captain said: \"I'll take it.\" He missed.",
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.6
+          ],
+          "a": [
+            0.95,
+            0.0
+          ],
+          "t": 0.3,
+          "lob": true
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "personnages": [
+          {
+            "id": "cap",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "You never got to find out."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "cap",
+            "x": 0.25,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "kid",
+            "x": 0.5,
+            "prof": 0.7,
+            "action": "tir",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "So. \"Go on, kid.\"",
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.8
+          ],
+          "a": "but",
+          "t": 0.4,
+          "lob": false
+        }
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "Last penalty",
+      "grand": "You take it",
+      "rester": "You know why"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "He is 17",
+        "grand": "You give him the ball"
+      },
+      "instagram": {
+        "petit": "A real captain",
+        "grand": "Gives it away"
+      }
+    },
+    "youtube": {
+      "titre": "The Captain Gave His Penalty Away",
+      "description": "Nine years later, he finally gets his answer. Send this to your captain.\n\nWould you give it to him? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "tiktok": {
+      "titre": "The Captain Gave His Penalty Away",
+      "description": "The Captain Gave His Penalty Away\nWould you give it to him? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "instagram": {
+      "titre": "The Captain Gave His Penalty Away",
+      "description": "The Captain Gave His Penalty Away\nNine years later, he finally gets his answer. Send this to your captain.\n\nWould you give it to him? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "narration": "Last penalty. You're the captain. You give the ball to the kid. He's seventeen. He's shaking. The whole stadium is screaming at you. Nine years ago, you were seventeen. Your captain said: \"I'll take it.\" He missed. You never got to find out. So. \"Go on, kid.\"",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "One Choice",
+    "question": "Would you give it to him?",
+    "type_accroche": "serie_one_choice"
+  },
+  "concept": {
+    "titre": "The Captain Gave His Penalty Away",
+    "histoire": "Nine years later, he finally gets his answer. Send this to your captain.",
+    "fingerprint": "48e4a4c5ec3b"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

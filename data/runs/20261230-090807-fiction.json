@@ -1,0 +1,298 @@
+{
+  "id": "20261230-090807-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-30T09:08:07+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Striker Who Asked the Referee for Autographs",
+    "histoire": "During a tense relegation battle, a veteran forward walked up to the referee mid-game with a pen and asked him to sign his match ball after scoring a hat-trick. The referee whipped out a yellow card while the whole stadium watched in stunned silence.",
+    "premiere_phrase": "He scored three goals, then pulled a permanent marker out of his sock.",
+    "recherche_wikipedia": [
+      "Association football referee",
+      "Hat-trick"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "5571f1c2ec53"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "You score three goals to escape relegation.",
+      "He scored three goals, then pulled a marker.",
+      "You need one win to survive tonight.",
+      "Never ask this referee for an autograph.",
+      "Marco scored three, then challenged the referee."
+    ],
+    "type_accroche": "paradoxe",
+    "triple": true,
+    "promesse": "The referee writes his signature directly on the yellow card",
+    "titre": "The Striker Who Asked For An Autograph",
+    "accroche": {
+      "petit": "Stoppage time survival",
+      "grand": "Signing The Card",
+      "rester": "Watch the booking"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Hat trick hero",
+        "grand": "Sock Marker Drama"
+      },
+      "instagram": {
+        "petit": "Sunday league legend",
+        "grand": "Ref Signs Card"
+      }
+    },
+    "plans": [
+      {
+        "texte": "You score three goals to escape relegation.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "marco",
+            "x": 0.42,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "keeper",
+            "x": 0.78,
+            "prof": 0.3,
+            "vers": 0.4,
+            "action": "tombe",
+            "maillot": "#2874a6",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.82,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.42,
+            0.6
+          ],
+          "a": "but",
+          "t": 0.2,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Then you pull out a marker pen.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "marco",
+            "x": 0.42,
+            "prof": 0.8,
+            "vers": 0.58,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "ref",
+            "x": 0.58,
+            "prof": 0.8,
+            "vers": 0.42,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "chauve",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "Watch what the ref writes down.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "chauve",
+            "maillot": "#1b1f2a",
+            "barbe": false
+          },
+          "expression": "choc"
+        }
+      },
+      {
+        "texte": "Marco sealed survival in stoppage time.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "marco",
+            "x": 0.5,
+            "prof": 0.7,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "He demands the official sign his ball.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "marco",
+            "x": 0.4,
+            "prof": 0.8,
+            "vers": 0.6,
+            "action": "dispute",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "ref",
+            "x": 0.6,
+            "prof": 0.8,
+            "vers": 0.4,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "chauve",
+            "numero": false
+          }
+        ]
+      },
+      {
+        "texte": "The referee signs his yellow card.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "ref",
+            "x": 0.45,
+            "prof": 0.8,
+            "vers": 0.55,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "chauve",
+            "numero": false
+          },
+          {
+            "id": "marco",
+            "x": 0.65,
+            "prof": 0.8,
+            "vers": 0.45,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "objets": [
+          {
+            "type": "jaune",
+            "x": 0.48,
+            "prof": 0.8,
+            "taille": 2
+          }
+        ]
+      },
+      {
+        "texte": "Now every time you escape relegation...",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#e6603c",
+            "barbe": false
+          },
+          "expression": "sourire"
+        }
+      }
+    ],
+    "youtube": {
+      "titre": "The Striker Who Asked The Referee For Autographs",
+      "description": "A veteran striker saves his club from relegation and makes an unbelievable request to the referee. Watch how the referee responds on the pitch.",
+      "hashtags": [
+        "#footballstories",
+        "#relegationbattle",
+        "#footballhumor"
+      ]
+    },
+    "tiktok": {
+      "description": "Hat-trick hero asks the ref for an autograph mid game! Would you take that booking?",
+      "hashtags": [
+        "#football",
+        "#sundayleague",
+        "#hattrick"
+      ]
+    },
+    "instagram": {
+      "description": "Tag that one striker teammate who would pull a permanent marker out of his sock after scoring.",
+      "hashtags": [
+        "#strikerlife",
+        "#footballmemes",
+        "#referee"
+      ]
+    },
+    "narration": "You score three goals to escape relegation. Then you pull out a marker pen. Watch what the ref writes down. Marco sealed survival in stoppage time. He demands the official sign his ball. The referee signs his yellow card. Now every time you escape relegation...",
+    "compteur": 0,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche nécessite un peu de contexte sur le match, ce qui pèse sur sa note (max 14 appliqué). Le scénario s'enchaîne bien avec les plans visuels correspondants et la chute est respectée."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

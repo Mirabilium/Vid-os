@@ -1,0 +1,233 @@
+{
+  "id": "20261230-090009-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-30T09:00:09+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Why N'Golo Kanté Never Looks Back After a Tackle",
+    "histoire": "N'Golo Kanté intercepts a pass and sprints forward without ever turning his head to check where the opponent went. He knows the ball is already gone.",
+    "premiere_phrase": "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+    "recherche_wikipedia": [
+      "N'Golo Kanté",
+      "Leicester City F.C."
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "b8ccfa1dce66"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+      "N'Golo Kanté never looks back because the ball is already his.",
+      "Every player chases the ball. Kanté leaves it behind.",
+      "Midfielders hate N'Golo Kanté because he finishes tackles before they start.",
+      "N'Golo Kanté stole the ball and walked away without looking."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Why N'Golo Kanté Never Looks Back",
+    "compteur": 3,
+    "accroche": {
+      "petit": "N'Golo Kanté",
+      "grand": "never looks back",
+      "rester": "the third tackle ends careers"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Tackle and walk",
+        "grand": "he knew before you did"
+      },
+      "instagram": {
+        "petit": "That one teammate",
+        "grand": "who steals your soul instantly"
+      }
+    },
+    "plans": [
+      {
+        "texte": "N'Golo Kanté intercepts the pass and walks away without looking.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "court",
+            "puis": "marche",
+            "vers": 0.6,
+            "label": "KANTE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "de": 0,
+            "a": 0.8,
+            "vers": [
+              0.8,
+              0.5
+            ]
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "You check your shoulder, but the ball is already gone.",
+        "type": "scene",
+        "etape": 1,
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "doute",
+            "puis": "tete_basse",
+            "vers": 0.4,
+            "label": "YOU",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.7,
+            "de": 0,
+            "a": 1,
+            "gris": true
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "He solves the equation before you even touch the grass.",
+        "type": "scene",
+        "etape": 2,
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "marche",
+            "vers": 0.7,
+            "label": "KANTE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "cercle",
+            "x": 0.3,
+            "de": 0,
+            "a": 0.9,
+            "texte": "2026"
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The third tackle strips your confidence entirely.",
+        "type": "scene",
+        "etape": 3,
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "agenouille",
+            "puis": "allonge",
+            "vers": 0.2,
+            "label": "RIVAL",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "He leaves you questioning your entire career.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "marche",
+            "puis": "marche",
+            "vers": 0.9,
+            "label": "KANTE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Why N'Golo Kanté Never Looks Back",
+      "description": "N'Golo Kanté intercepts the pass and sprints forward without checking where the opponent went.",
+      "hashtags": [
+        "#Kante",
+        "#Football",
+        "#Midfield",
+        "#Soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "When N'Golo Kanté steals the ball and walks away without looking back.",
+      "hashtags": [
+        "#Kante",
+        "#Chelsea",
+        "#Football",
+        "#PremierLeague"
+      ]
+    },
+    "instagram": {
+      "description": "Tag that teammate who steals the ball and leaves you questioning everything.",
+      "hashtags": [
+        "#Kante",
+        "#Football",
+        "#Soccer",
+        "#Midfielder"
+      ]
+    },
+    "narration": "N'Golo Kanté intercepts the pass and walks away without looking. You check your shoulder, but the ball is already gone. He solves the equation before you even touch the grass. The third tackle strips your confidence entirely. He leaves you questioning your entire career.",
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 16,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche car le texte répète exactement la voix off sans apporter d'infos visuelles supplémentaires, et la limite des 14 max s'applique. Le scénario est bien rythmé et monte en puissance, mais attention aux incohérences de couleur (Kante passe du blanc au rouge au plan 3 sans raison logique)."
+    },
+    "note": 86,
+    "sain": true
+  },
+  "refus": "86/100 au mieux"
+}

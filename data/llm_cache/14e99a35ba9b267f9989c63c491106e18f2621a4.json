@@ -1,0 +1,184 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Why do midfielders freeze when N'Golo Kanté simply walks away?",
+    "N'Golo Kanté wins the ball and never looks back.",
+    "The hardest tackle in football leaves no opponent behind.",
+    "Every player checks his shoulder except N'Golo Kanté.",
+    "Why does N'Golo Kanté sprint away before the whistle?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why N'Golo Kanté Never Looks Back",
+  "accroche": {
+    "petit": "Tackling the ball",
+    "grand": "He never looks back",
+    "rester": "The final duel ends it"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "The stolen pass",
+      "grand": "Walking away instantly"
+    },
+    "instagram": {
+      "petit": "Midfield trap",
+      "grand": "He is already gone"
+    }
+  },
+  "plans": [
+    {
+      "texte": "N'Golo Kanté intercepts a pass and sprints forward instantly.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.8,
+          "label": "KANTE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He never checks where the opponent went.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.6,
+          "label": "NO LOOK",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Case one. The midfielder turns around looking for shadows.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.2,
+          "label": "LOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "etape": 1,
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Case two. The winger chases a ghost down the wing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.6,
+          "label": "CHASE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "etape": 2,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Case three. The third one breaks the entire press.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.5,
+          "label": "KANTE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He knows the ball is already gone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "CERTAINTY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Why N'Golo Kanté Never Looks Back",
+    "description": "The exact moment the midfield battle ends before it even starts.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Midfield",
+      "#Soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "He wins the ball and walks away.",
+    "hashtags": [
+      "#Kante",
+      "#Chelsea",
+      "#Football",
+      "#Skills"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate wins the tackle and leaves you behind.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Soccer",
+      "#Midfielder"
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Thierry Henry ate a banana peel and scored.",
+    "Thierry Henry picked up trash on the pitch.",
+    "Rivals threw objects at Thierry Henry.",
+    "Thierry Henry didn't even look at the corner flag.",
+    "The calmest player in football history."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Stopped Eating",
+  "accroche": {
+    "petit": "Corner kick chaos",
+    "grand": "A snack on the turf",
+    "rester": "The impossible finish"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Rivals throwing objects",
+      "grand": "The ultimate disrespect"
+    },
+    "instagram": {
+      "petit": "When fans attack",
+      "grand": "Pure Arsenal coldness"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry waited as objects rained from the angry stands.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "attends",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "First, the local derby crowd threw plastic cups.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.6,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 30,
+          "texte": "STEP 1"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then came the lighters and coins.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 30,
+          "a": 60,
+          "texte": "STEP 2"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Finally, someone launched a banana right at his feet.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 60,
+          "a": 100,
+          "texte": "STEP 3"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He picked up the peel with absolute zero hesitation.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He took a bite while the stadium watched in silence.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then he curled the ball straight onto his teammate's head for a goal.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "vers": 0.3,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        },
+        {
+          "x": 0.8,
+          "pose": "celebre",
+          "vers": 0.8,
+          "label": "GOAL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Just Walked Away",
+    "description": "Thierry Henry handles hostile away fans in the most unexpected way possible.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#PremierLeague",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Peak Thierry Henry calmness under pressure.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Nobody handled pressure quite like Thierry Henry.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#Football",
+      "#Icon"
+    ]
+  }
+}

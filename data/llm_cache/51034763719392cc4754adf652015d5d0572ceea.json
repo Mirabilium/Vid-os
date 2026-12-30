@@ -1,0 +1,236 @@
+{
+  "triple": true,
+  "promesse": "the veteran's unexpected final moment",
+  "accroches_testees": [
+    "The manager screamed his name, but Jonas zipped his jacket back up.",
+    "Jonas refused to enter the pitch with one minute left in the final.",
+    "He was called for his dream debut, then walked away.",
+    "Jonas refused his manager in the cup final.",
+    "One zipper pull cost Jonas his entire career debut."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Sub Who Zipped His Jacket Back Up",
+  "accroche": {
+    "petit": "90th Minute Final",
+    "grand": "He Refused to Play",
+    "rester": "The Veteran's Turn"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Cup Final Drama",
+      "grand": "Brotherhood Over Glory"
+    },
+    "instagram": {
+      "petit": "Last Minute Sub",
+      "grand": "Tag Your Loyal Teammate"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Jonas refused his manager in the cup final.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.35,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "coach",
+          "x": 0.65,
+          "prof": 0.7,
+          "vers": 0.3,
+          "action": "dispute",
+          "maillot": "#b01212",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond"
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Seconds away from his dream debut.",
+      "type": "pixel",
+      "decor": "stade",
+      "objets": [
+        {
+          "type": "banc",
+          "x": 0.5,
+          "prof": 0.75,
+          "taille": 2
+        }
+      ],
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.7,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "marcus",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "One silent look changed the final minute.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "Eight months ago, Marcus broke his knee for him.",
+      "type": "pixel",
+      "decor": "pluie",
+      "personnages": [
+        {
+          "id": "marcus",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "gris",
+          "numero": true
+        },
+        {
+          "id": "jonas",
+          "x": 0.65,
+          "prof": 0.5,
+          "vers": 0.3,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Jonas zipped his jacket back to his chin.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "neutre"
+      }
+    },
+    {
+      "texte": "He shoved the veteran onto the pitch.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.7,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "marcus",
+          "x": 0.65,
+          "prof": 0.6,
+          "vers": 0.9,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Now a forgotten hero takes the field.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marcus",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "foncee",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Sub Who Refused His Dream Debut",
+    "description": "With one minute left in the cup final, a young substitute makes an unbelievable sacrifice for his injured veteran teammate.",
+    "hashtags": [
+      "#football",
+      "#cupfinal",
+      "#sportsstory"
+    ]
+  },
+  "tiktok": {
+    "description": "He gave up his dream debut for the teammate who saved him. Respect level 100.",
+    "hashtags": [
+      "#football",
+      "#respect",
+      "#teammates"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who would give up his own moment for you. Tag him below.",
+    "hashtags": [
+      "#football",
+      "#loyalty",
+      "#teammates"
+    ]
+  }
+}

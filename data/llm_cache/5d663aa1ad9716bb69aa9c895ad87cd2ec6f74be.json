@@ -1,0 +1,168 @@
+{
+  "accroches_testees": [
+    "The 2026 final ball moves.",
+    "Stare at the final ball.",
+    "The drone ball is heavy.",
+    "Penalty spot, eyes locked tight.",
+    "The matchball only obeys you."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2026 World Cup Final Ball",
+  "accroche": {
+    "petit": "World Cup Final",
+    "grand": "The ball moves itself",
+    "rester": "Watch the drone fail"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Penalty pressure",
+      "grand": "Don't blink or lose"
+    },
+    "instagram": {
+      "petit": "Staring contest",
+      "grand": "The ball hates you"
+    }
+  },
+  "triple": true,
+  "promesse": "The drone drops the heavy ball and malfunctions under your gaze.",
+  "plans": [
+    {
+      "texte": "You are taking the penalty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.2,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The matchball starts rolling away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.2,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0.8
+        }
+      ]
+    },
+    {
+      "texte": "Watch if you can handle it.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "pointe",
+          "vers": 0.5,
+          "label": "DRONE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "It weighs twice the mass.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "It only moves when stared at.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "Don't blink or it stops.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "pousse",
+          "vers": 0.9,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    },
+    {
+      "texte": "The drone crashes on impact.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.9,
+          "pose": "celebre",
+          "puis": "celebre",
+          "vers": 0.9,
+          "label": "PLAYER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The 2026 World Cup Final Matchball",
+    "description": "The matchball behaves like a living creature. Only those who stare can score.",
+    "hashtags": [
+      "#WorldCup2026",
+      "#FootballTech",
+      "#Penalty"
+    ]
+  },
+  "tiktok": {
+    "description": "Penalty spot staring contest. Would you score?",
+    "hashtags": [
+      "#WorldCup",
+      "#Football",
+      "#Skills"
+    ]
+  },
+  "instagram": {
+    "description": "When the ball has more ego than the striker.",
+    "hashtags": [
+      "#Football",
+      "#Soccer",
+      "#2026"
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "accroches_testees": [
+    "Marco celebrated in the referee's face.",
+    "He scored three goals, then pulled a marker.",
+    "Marco asked the referee for an autograph.",
+    "Down two goals, Marco demanded a signature.",
+    "Marco scored three and mocked the official."
+  ],
+  "type_accroche": "paradoxe",
+  "triple": true,
+  "promesse": "the referee's savage autograph",
+  "titre": "The Striker Who Asked the Referee for Autographs",
+  "accroche": {
+    "petit": "90th minute survival",
+    "grand": "Demanded Ref Autograph",
+    "rester": "Watch the booking"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Hat-trick chaos",
+      "grand": "Ref pulled yellow"
+    },
+    "instagram": {
+      "petit": "Sunday league legend",
+      "grand": "Flex went wrong"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Marco celebrated in the referee's face.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.42,
+          "prof": 0.8,
+          "vers": 0.58,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.58,
+          "prof": 0.8,
+          "vers": 0.42,
+          "action": "dispute",
+          "maillot": "#ffe600",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He was holding a permanent marker.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.44,
+          "prof": 0.75,
+          "vers": 0.56,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.56,
+          "prof": 0.75,
+          "vers": 0.44,
+          "action": "dispute",
+          "maillot": "#ffe600",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Watch the referee's savage autograph.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.42,
+          "prof": 0.75,
+          "vers": 0.58,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.58,
+          "prof": 0.75,
+          "vers": 0.42,
+          "action": "dispute",
+          "maillot": "#ffe600",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Relegation was on the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.35,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "keeper",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.35,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "brun",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.7,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.35,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Three goals in five minutes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "\"Sign my match ball, ref.\"",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    },
+    {
+      "texte": "The referee pulled out pure yellow.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.38,
+          "prof": 0.75,
+          "vers": 0.62,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.62,
+          "prof": 0.75,
+          "vers": 0.38,
+          "action": "debout",
+          "maillot": "#ffe600",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.55,
+          "prof": 0.8,
+          "taille": 2
+        }
+      ]
+    },
+    {
+      "texte": "\"Here is your autograph, striker.\"",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#ffe600",
+          "barbe": false
+        },
+        "expression": "colere"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Asked the Ref for Autographs",
+    "description": "During a desperate survival clash, Marco scored a wild hat-trick and brought out a sharpie. The official gave him a signature he will never forget.",
+    "hashtags": [
+      "#footballstories",
+      "#referee",
+      "#hattrick",
+      "#yellowcard"
+    ]
+  },
+  "tiktok": {
+    "description": "Marco scored three and asked the referee to sign the ball. Bad idea.",
+    "hashtags": [
+      "#football",
+      "#soccer",
+      "#referee",
+      "#hattrick"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who scores once and completely loses his mind.",
+    "hashtags": [
+      "#footballmemes",
+      "#sundayleague",
+      "#referee",
+      "#striker"
+    ]
+  }
+}

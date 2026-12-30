@@ -1,0 +1,175 @@
+{
+  "accroches_testees": [
+    "When 2016 Messi faced the laws of physics, he didn't care.",
+    "2016 Messi moved through defenders like they were statues.",
+    "Every defender guessed left, but 2016 Messi went through them.",
+    "2016 Messi stopped the entire match by simply standing still.",
+    "Even prime Ronaldo couldn't stop 2016 Messi from walking past."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "2016 Messi's Impossible Walk",
+  "accroche": {
+    "petit": "2016 Messi",
+    "grand": "Never moved",
+    "rester": "The defenders parted"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "2016 Messi",
+      "grand": "Frozen time"
+    },
+    "instagram": {
+      "petit": "2016 Messi",
+      "grand": "Untouchable run"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Every defender prepared to tackle, but twenty sixteen Messi simply stopped.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.5,
+          "label": "MESSI",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": "2016"
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The entire defensive line froze in absolute terror.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "doute",
+          "vers": 0.7,
+          "label": "DEFENDERS",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.9,
+          "de": 0,
+          "a": 0.5,
+          "gris": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "No one dared to touch the greatest player alive.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "vers": 0.6,
+          "label": "MESSI",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "He calmly walked the ball directly into the open net.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "pousse",
+          "vers": 0.8,
+          "label": "MESSI",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Even physics surrendered when the referee blew the final whistle.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "GOAL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "2016"
+        }
+      ],
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Why 2016 Messi Was Impossible to Tackle",
+    "description": "When the greatest player faced a terrified defense, time simply stopped. Watch how he walked past everyone.",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "When 2016 Messi refused to run and defenders just let him score. #messi #football #soccer",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate decides walking is better than running. Tag someone who plays like this. #messi #football #soccer",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

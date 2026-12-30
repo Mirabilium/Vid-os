@@ -1,0 +1,300 @@
+{
+  "id": "20261230-084137-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-30T08:41:37+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "He Zipped His Warmup Back Up",
+    "histoire": "With one minute left in a cup final, the manager screams for Jonas to strip off his tracksuit and enter as the final substitute. Jonas looks over at his veteran teammate who spent eight months recovering without playing a single minute, pulls his zipper back up to his chin, and pushes the veteran toward the touchline.",
+    "premiere_phrase": "The manager screamed his name for the final sub, but Jonas zipped his jacket all the way back up.",
+    "recherche_wikipedia": [
+      "Substitute (association football)",
+      "FA Cup Final"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 9,
+    "inattendu": 9,
+    "fingerprint": "cbc25e45dcd9"
+  },
+  "facts": {},
+  "script": {
+    "triple": true,
+    "promesse": "See who got the final sub",
+    "accroches_testees": [
+      "The coach screamed for Jonas to enter.",
+      "With one minute left, Jonas refused.",
+      "He was ready, then he stopped.",
+      "The coach called Jonas to enter.",
+      "One sub left in the cup final."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Sub Who Refused to Play",
+    "accroche": {
+      "petit": "90th Minute Final",
+      "grand": "He Zipped It Back Up",
+      "rester": "Watch Who Steps On"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Final Substitute",
+        "grand": "He Gave Up His Spot"
+      },
+      "instagram": {
+        "petit": "Teammates Respect",
+        "grand": "The Ultimate Sacrifice"
+      }
+    },
+    "plans": [
+      {
+        "texte": "The coach called Jonas to enter.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "jonas",
+            "x": 0.35,
+            "prof": 0.7,
+            "vers": 0.8,
+            "action": "court",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "coach",
+            "x": 0.75,
+            "prof": 0.7,
+            "vers": 0.3,
+            "action": "dispute",
+            "maillot": "#000000",
+            "short": "#000000",
+            "peau": "claire",
+            "cheveux": "chauve",
+            "numero": false
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "He zipped his jacket back up.",
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#d62828",
+            "barbe": false
+          },
+          "expression": "determine"
+        }
+      },
+      {
+        "texte": "See who got the final sub.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "jonas",
+            "x": 0.4,
+            "prof": 0.7,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "ben",
+            "x": 0.6,
+            "prof": 0.7,
+            "vers": 0.4,
+            "action": "triste",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "His teammate waited eight long months.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "ben",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.5,
+            "action": "triste",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "Jonas pushed him to the touchline.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "jonas",
+            "x": 0.3,
+            "prof": 0.7,
+            "vers": 0.7,
+            "action": "court",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "ben",
+            "x": 0.65,
+            "prof": 0.7,
+            "vers": 0.9,
+            "action": "court",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true
+          }
+        ]
+      },
+      {
+        "texte": "The crowd cheered the real hero.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "ben",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true
+          },
+          {
+            "id": "fan1",
+            "x": 0.1,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "noir",
+            "taille": 1.4
+          },
+          {
+            "id": "fan2",
+            "x": 0.25,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "mate",
+            "cheveux": "blond",
+            "taille": 1.4
+          },
+          {
+            "id": "fan3",
+            "x": 0.75,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "foncee",
+            "cheveux": "brun",
+            "taille": 1.4
+          },
+          {
+            "id": "fan4",
+            "x": 0.9,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#d62828",
+            "short": "#111827",
+            "peau": "claire",
+            "cheveux": "roux",
+            "taille": 1.4
+          }
+        ],
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "The Player Who Refused His Cup Final Sub",
+      "description": "With seconds left in the final, Jonas made a decision no coach expected. Would you give up your dream moment for a teammate?",
+      "hashtags": [
+        "#football",
+        "#cupfinal",
+        "#teammates"
+      ]
+    },
+    "tiktok": {
+      "description": "He refused to enter in the final minute for his veteran teammate. Respect level 1000.",
+      "hashtags": [
+        "#footballstories",
+        "#respect",
+        "#cupfinal"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to the teammate who always puts the squad first.",
+      "hashtags": [
+        "#football",
+        "#sportsmanship",
+        "#teammates"
+      ]
+    },
+    "narration": "The coach called Jonas to enter. He zipped his jacket back up. See who got the final sub. His teammate waited eight long months. Jonas pushed him to the touchline. The crowd cheered the real hero.",
+    "compteur": 0,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 14,
+      "originalite": 4,
+      "affirmations_non_sourcees": [],
+      "promesse_tenue": true,
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop classique et manque d'impact visuel immédiat. L'histoire est belle et touchante, mais le plan 4 coupe inutilement le rythme en téléportant le personnage au vestiaire en plein milieu de l'action sur le bord du terrain, avant de revenir au stade au plan 5. Conservez le décor du stade pour le plan 4 afin de garder la continuité dramatique."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

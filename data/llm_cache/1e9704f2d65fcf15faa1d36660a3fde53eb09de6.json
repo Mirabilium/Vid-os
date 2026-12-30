@@ -1,0 +1,158 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+    "N'Golo Kanté never checks his shoulder because he already owns the pitch.",
+    "Every player turns to look except N'Golo Kanté.",
+    "The ball is gone before you even realize N'Golo Kanté arrived.",
+    "You never hear N'Golo Kanté coming from behind."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why N'Golo Kanté Never Looks Back After a Tackle",
+  "accroche": {
+    "petit": "N'Golo Kanté",
+    "grand": "never looks back",
+    "rester": "the final interception"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Midfield duel",
+      "grand": "he walked away"
+    },
+    "instagram": {
+      "petit": "That teammate",
+      "grand": "who steals everything"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You drop your shoulder. You search for space.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The air leaves your lungs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "assis",
+          "vers": 0.3,
+          "label": "YOU",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "etape": 2,
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He already knows where the pass is landing.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "marche",
+          "vers": 0.8,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The third one ends careers.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Why N'Golo Kanté Never Looks Back",
+    "description": "The physics of a clean midfield interception.",
+    "hashtags": [
+      "#Kante",
+      "#Chelsea",
+      "#Midfield",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "When you realize the ball was gone three seconds ago.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Soccer",
+      "#PremierLeague"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who steals the ball without even looking.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Midfielder",
+      "#SoccerSkills"
+    ]
+  }
+}

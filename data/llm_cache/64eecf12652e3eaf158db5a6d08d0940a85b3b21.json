@@ -1,0 +1,153 @@
+{
+  "accroches_testees": [
+    "Prime Ronaldo was never allowed to be tackled.",
+    "The defender who refused to touch prime Ronaldo.",
+    "Every defender ran away from prime Ronaldo.",
+    "Prime Ronaldo walked past every single defender.",
+    "Not a single player dared to tackle prime Ronaldo."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Match Where No One Tackled Prime Ronaldo",
+  "accroche": {
+    "petit": "Exhibition match",
+    "grand": "Zero tackles",
+    "rester": "Watch the ghosts move"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Exhibition match",
+      "grand": "Everyone moved away"
+    },
+    "instagram": {
+      "petit": "Exhibition match",
+      "grand": "That teammate nobody stops"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Prime Ronaldo received the ball in total open space.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "court",
+          "vers": 0.6,
+          "label": "RONALDO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.35,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.6,
+            0.5
+          ],
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The defenders stepped back before he even started running.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.6,
+          "label": "DEFENDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "But here is the rule nobody told you about.",
+      "type": "texte",
+      "lignes": [
+        "The hidden rule",
+        "of the *exhibition* match"
+      ]
+    },
+    {
+      "texte": "They tripped themselves up just to avoid touching him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.65,
+          "pose": "allonge",
+          "puis": "allonge",
+          "vers": 0.65,
+          "label": "FALL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He walked the ball right past the empty goal line.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.8,
+          "pose": "marche",
+          "puis": "celebre",
+          "vers": 0.85,
+          "label": "RONALDO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Match Where No One Tackled Prime Ronaldo",
+    "description": "An exhibition game where defenders literally moved out of the way. Watch how the play ends.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "When defenders are simply too terrified to make a single tackle.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#funny"
+    ]
+  },
+  "instagram": {
+    "description": "That one player your whole team refuses to challenge in training.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

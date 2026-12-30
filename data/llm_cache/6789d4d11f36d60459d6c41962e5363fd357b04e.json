@@ -1,0 +1,302 @@
+{
+  "triple": true,
+  "promesse": "the referee's shocking reaction to the signature request",
+  "accroches_testees": [
+    "He scored three goals, then pulled a permanent marker out of his sock.",
+    "Marco buries his third survival goal.",
+    "No striker ever asked the ref this.",
+    "He demanded an autograph mid-game.",
+    "Three goals in ninety seconds changed nothing."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Asked the Ref for Autographs",
+  "accroche": {
+    "petit": "Survival match",
+    "grand": "Signs the ball",
+    "rester": "Watch the ref's card"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Hat trick hero",
+      "grand": "Ref gives autograph"
+    },
+    "instagram": {
+      "petit": "Relegation battle",
+      "grand": "The cheekiest yellow"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Marco buries his third survival goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Then he reaches into his sock.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Watch what the referee pulls.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.4,
+          "prof": 0.7,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.7,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#ffd700",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "He hands the ref a marker.",
+      "type": "pixel",
+      "decor": "stade",
+      "duel": true,
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.45,
+          "prof": 0.7,
+          "vers": 0.55,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.55,
+          "prof": 0.7,
+          "vers": 0.45,
+          "action": "debout",
+          "maillot": "#ffd700",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "\"Sign this ball right now.\"",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    },
+    {
+      "texte": "Forty thousand fans freeze instantly.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "fan1",
+          "x": 0.2,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        },
+        {
+          "id": "fan2",
+          "x": 0.8,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The ref reaches for his pocket.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#ffd700",
+          "barbe": false
+        },
+        "expression": "colere"
+      }
+    },
+    {
+      "texte": "A yellow card marks the leather.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.55,
+          "prof": 0.7,
+          "vers": 0.45,
+          "action": "debout",
+          "maillot": "#ffd700",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        },
+        {
+          "id": "marco",
+          "x": 0.45,
+          "prof": 0.7,
+          "vers": 0.55,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.5,
+          "prof": 0.7,
+          "taille": 2
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single time...",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Asked the Ref for Autographs",
+    "description": "A veteran forward pulled a marker out of his sock during a relegation battle. The referee gave him a signature he will never forget.",
+    "hashtags": [
+      "#football",
+      "#striker",
+      "#referee"
+    ]
+  },
+  "tiktok": {
+    "description": "He asked the ref to sign his match ball mid game. Would you do this?",
+    "hashtags": [
+      "#footballstories",
+      "#hattrick",
+      "#referee"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who cares more about his hat-trick ball than staying up.",
+    "hashtags": [
+      "#footballhumor",
+      "#hattrick",
+      "#relegationbattle"
+    ]
+  }
+}

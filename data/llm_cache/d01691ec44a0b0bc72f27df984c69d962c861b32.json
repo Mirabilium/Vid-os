@@ -1,0 +1,191 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+    "Even magic wands refuse to strike the ball when Haaland shoots.",
+    "Harry Potter tried taking a free kick in Manchester.",
+    "A wizard's wand appeared on Haaland's left foot during a match.",
+    "The magic wand broke on Haaland's thirty-yard free kick."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Cursed Free Kick",
+  "accroche": {
+    "petit": "THIRTY YARDS OUT",
+    "grand": "THE WAND REFUSED",
+    "rester": "THE SPELL BREAKS"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "MAGIC WAND",
+      "grand": "THE LEFTOVER CURSE"
+    },
+    "instagram": {
+      "petit": "HAALAND'S BOOT",
+      "grand": "THAT FRIEND WHO CANNOT PASS"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "puis": "doute",
+          "vers": 0.5,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The magic spell broke before the strike even started.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.4,
+          "label": "WAND",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.7,
+          "de": 2026,
+          "a": 2027,
+          "texte": "2026"
+        }
+      ],
+      "etape": 1,
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody comes to save you from your own left foot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "puis": "assis",
+          "vers": 0.3,
+          "label": "SOLO",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.6,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "etape": 2,
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Talent without midnight work ends up sitting on the bench.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "BENCH",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "etape": 3,
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "You know exactly what to do. That is the real problem.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pointe",
+          "puis": "frappe",
+          "vers": 0.6,
+          "label": "THE TRUTH",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 0,
+          "vers": [
+            0.9,
+            0.5
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Cursed Free Kick",
+    "description": "Erling Haaland faces the ultimate test when his left boot turns into a magic wand.",
+    "hashtags": [
+      "#haaland",
+      "#mancity",
+      "#football",
+      "#magic"
+    ]
+  },
+  "tiktok": {
+    "description": "When your left boot becomes a magic wand right before a thirty-yard free kick.",
+    "hashtags": [
+      "#haaland",
+      "#football",
+      "#freekick",
+      "#magicwand"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that teammate who blames their boots every time they miss the target.",
+    "hashtags": [
+      "#haaland",
+      "#mancity",
+      "#football",
+      "#magicwand"
+    ]
+  }
+}

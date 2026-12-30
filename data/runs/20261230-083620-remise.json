@@ -1,0 +1,283 @@
+{
+  "id": "20261230-083620-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-30T08:36:20+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 8,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Haaland Touched The Ball Five Times Today",
+    "histoire": "One striker demands fifty touches a game to feel involved, dropping deep and leaving the penalty box empty. Erling Haaland spends eighty-nine minutes invisible, building a wall of relentless off-ball runs before smashing home his only chance.",
+    "premiere_phrase": "Erling Haaland touched the ball five times in ninety minutes and still walked away with the match ball.",
+    "recherche_wikipedia": [
+      "Erling Haaland",
+      "Manchester City F.C."
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "c19356d00b71"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Erling Haaland touched the ball five times and scored twice.",
+      "Most strikers need fifty touches, Haaland needs only one.",
+      "Haaland stayed invisible for eighty minutes before ruining everything.",
+      "One striker drops deep while Haaland builds a lethal wall.",
+      "Haaland barely touched the ball, yet defenders lost control."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Striker Who Ghosts for 90 Minutes",
+    "accroche": {
+      "petit": "5 touches only",
+      "grand": "2 Goals Scored",
+      "rester": "The ghost strike trick"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Ghost striker",
+        "grand": "5 Touches 2 Goals"
+      },
+      "instagram": {
+        "petit": "Tactical contrast",
+        "grand": "Your striker vs Haaland"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Erling Haaland touched the ball five times and scored twice.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "frappe",
+            "puis": "celebre",
+            "vers": 0.7,
+            "label": "HAALAND",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "vers": [
+              0.9,
+              0.5
+            ]
+          }
+        ],
+        "chiffre": {
+          "valeur": "5",
+          "unite": "TOUCHES",
+          "label": "MATCH STAT"
+        },
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Normal strikers drop deep to feel involved.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.7,
+            "pose": "marche",
+            "puis": "assis",
+            "vers": 0.3,
+            "label": "CLASSIC STRIKER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "canape",
+            "x": 0.3
+          }
+        ],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "They leave the penalty box completely empty.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.2,
+            "pose": "doute",
+            "puis": "tete_basse",
+            "label": "EMPTY BOX",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8
+          }
+        ],
+        "accent": false
+      },
+      {
+        "texte": "Haaland spends eighty minutes completely invisible.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "puis": "court",
+            "vers": 0.8,
+            "label": "HAALAND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "80",
+          "unite": "MIN",
+          "label": "OFF-BALL RUNS"
+        },
+        "accent": true
+      },
+      {
+        "texte": "He builds relentless runs behind your backline.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "pose_brique",
+            "puis": "court",
+            "vers": 0.7,
+            "label": "HAALAND",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "mur",
+            "x": 0.52,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true
+      },
+      {
+        "texte": "One single mistake, and he smashes it home.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.6,
+            "pose": "frappe",
+            "puis": "celebre",
+            "vers": 0.8,
+            "label": "HAALAND",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.6,
+            "vers": [
+              0.95,
+              0.4
+            ]
+          },
+          {
+            "type": "but",
+            "x": 0.95
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Defenders tracked a ghost, while...",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "tete_basse",
+            "label": "DEFENDERS",
+            "couleur": "gris",
+            "taille": 1
+          },
+          {
+            "x": 0.75,
+            "pose": "celebre",
+            "label": "HAALAND",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.75
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Striker Who Ghosts for 90 Minutes",
+      "description": "Erling Haaland redefines efficiency by ghosting defensive lines for entire matches. Five touches are all it takes to decide the game.",
+      "hashtags": [
+        "#Haaland",
+        "#ManCity",
+        "#FootballTactics"
+      ]
+    },
+    "tiktok": {
+      "description": "Haaland touch count vs efficiency explained. Which striker type is your teammate?",
+      "hashtags": [
+        "#haaland",
+        "#footballer",
+        "#striker"
+      ]
+    },
+    "instagram": {
+      "description": "Send this to your teammate who drops to midfield just to touch the ball once.",
+      "hashtags": [
+        "#erlinghaaland",
+        "#footballmindset",
+        "#strikerlife"
+      ]
+    },
+    "narration": "Erling Haaland touched the ball five times and scored twice. Normal strikers drop deep to feel involved. They leave the penalty box completely empty. Haaland spends eighty minutes completely invisible. He builds relentless runs behind your backline. One single mistake, and he smashes it home. Defenders tracked a ghost, while...",
+    "compteur": 0,
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 13,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est dynamique mais le texte incrusté ('5 TOUCHES') répète exactement la voix off ('touched the ball five times'), ce qui plafonne la note d'accroche à 13. Le scénario est visuellement très parlant avec de bonnes métaphores (le canapé, le mur de briques), mais la dernière phrase ('Defenders tracked a ghost, while...') s'interrompt brutalement au milieu de la pensée, ce qui gâche la chute."
+    },
+    "note": 84,
+    "sain": true
+  },
+  "refus": "84/100 au mieux"
+}

@@ -1,0 +1,181 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+    "N'Golo Kanté never looks back because the ball is already gone.",
+    "Every player checks their shoulder, except N'Golo Kanté.",
+    "You sprint to chase the ball, but Kanté is already celebrating.",
+    "How does N'Golo Kanté steal the ball without even turning around?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Why N'Golo Kanté Never Looks Back After a Tackle",
+  "accroche": {
+    "petit": "90th minute duel",
+    "grand": "Never checks behind",
+    "rester": "He already knows"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Ball intercepted",
+      "grand": "Walking away calm"
+    },
+    "instagram": {
+      "petit": "Clean tackle",
+      "grand": "That teammate everywhere"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Why do midfielders freeze when N'Golo Kanté simply walks away with the ball?",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "puis": "frappe",
+          "vers": 0.5,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.65,
+          "label": "RIVAL",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "First, you panic when your pass disappears into thin air.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "puis": "tete_basse",
+          "vers": 0.5,
+          "label": "VICTIM ONE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 50,
+          "texte": "2026"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then, you realize he predicted your exact touch three seconds ago.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "puis": "pointe",
+          "vers": 0.6,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The third one ends careers before you even finish your step.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "puis": "allonge",
+          "vers": 0.5,
+          "label": "THE SYSTEM",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He knows the ball is already gone.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.9,
+          "label": "KANTÉ",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Why N'Golo Kanté Never Looks Back",
+    "description": "The physics of a tackle that leaves opponents standing still. Watch how anticipation beats raw speed.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Midfield",
+      "#Soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "When the ball is gone before you even realize. Tag your slowest midfielder.",
+    "hashtags": [
+      "#Kante",
+      "#Football",
+      "#Tackle"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who intercepts everything without breaking a sweat.",
+    "hashtags": [
+      "#Kante",
+      "#Soccer",
+      "#Champions"
+    ]
+  }
+}

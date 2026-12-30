@@ -1,0 +1,237 @@
+{
+  "id": "20261230-091310-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-30T09:13:10+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Penalty Spot That Moved Ten Yards",
+    "histoire": "Big Dave carefully moved the penalty spot ten yards closer to the goal while the referee wasn't looking, only to miss the target completely.",
+    "premiere_phrase": "Big Dave nudged the penalty spot closer with his boot until it was inside the six-yard box.",
+    "recherche_wikipedia": [
+      "Penalty spot",
+      "Penalty kick"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "2ecda07db41c"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Big Dave nudged the spot inside the six-yard box.",
+      "Ten yards closer still wasn't close enough for Dave.",
+      "No one expected the penalty spot to shift.",
+      "The referee blinked as the penalty line moved.",
+      "Dave set the ball ten yards off the mark."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Penalty Spot That Moved Ten Yards",
+    "accroche": {
+      "petit": "Sunday league chaos",
+      "grand": "Ten yards closer",
+      "rester": "He still missed it"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Penalty spot trick",
+        "grand": "Moved ten yards forward"
+      },
+      "instagram": {
+        "petit": "Sunday league moments",
+        "grand": "When your teammate cheats"
+      }
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom",
+        "texte": "Big Dave dragged the penalty spot ten yards closer."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "effet": "impact",
+        "texte": "The referee looked away for just one second."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "coach",
+            "x": 0.3,
+            "prof": 0.7,
+            "vers": 0.5,
+            "action": "dispute",
+            "maillot": "#ffffff",
+            "short": "#000000",
+            "peau": "mate",
+            "cheveux": "gris",
+            "numero": false
+          }
+        ],
+        "effet": "zoom",
+        "texte": "The tired coach buried his face in his hands."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.48,
+            "prof": 0.4,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "ballon": {
+          "de": [
+            0.48,
+            0.4
+          ],
+          "a": "but",
+          "t": 0.2,
+          "lob": true
+        },
+        "effet": "impact",
+        "texte": "Dave stepped up with absolute confidence."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.5,
+            "prof": 0.3,
+            "vers": 0.2,
+            "action": "tombe",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "ballon": {
+          "de": [
+            0.5,
+            0.3
+          ],
+          "a": "but",
+          "t": 0.4,
+          "lob": true
+        },
+        "effet": "zoom",
+        "texte": "And somehow missed the entire goal."
+      }
+    ],
+    "youtube": {
+      "titre": "The Penalty Spot That Moved Ten Yards",
+      "description": "When you try to cheat at sunday league and still miss.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#funny",
+        "#fails"
+      ]
+    },
+    "tiktok": {
+      "description": "Sunday league striker at his absolute best.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#fail",
+        "#sundayleague"
+      ]
+    },
+    "instagram": {
+      "description": "Tag that one friend who would still miss from two yards out.",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#fail",
+        "#funny"
+      ]
+    },
+    "narration": "Big Dave dragged the penalty spot ten yards closer. The referee looked away for just one second. The tired coach buried his face in his hands. Dave stepped up with absolute confidence. And somehow missed the entire goal.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 13,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche nécessite un minimum de mise en contexte textuelle pour capter l'attention en mode muet dès la première seconde. Le plan d'ouverture montre Dave qui court mais la trajectoire du ballon est peu claire par rapport à la triche initiale (déplacer le point de penalty). Le scénario s'enchaîne correctement jusqu'à la chute, mais les actions des plans manquent de synchronisation nette avec le texte. Améliorer la lisibilité visuelle du déplacement du penalty."
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

@@ -1,0 +1,251 @@
+{
+  "id": "20261230-091645-remise",
+  "keyword": "REMISE",
+  "test": false,
+  "created": "2026-12-30T09:16:45+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The day Fidel Castro played midfield",
+    "histoire": "In an obscure exhibition match, Fidel Castro joins the local team, but the opposing players are terrified to tackle him. He ends up walking the ball into the net while the defenders pretend to slip.",
+    "premiere_phrase": "The only player on the pitch who wasn't allowed to be tackled was the Prime Minister.",
+    "recherche_wikipedia": [
+      "Fidel Castro",
+      "Cuba"
+    ],
+    "potentiel_viral": 8,
+    "clarte": 8,
+    "connu": 9,
+    "inattendu": 10,
+    "fingerprint": "44bfe91a9923"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "2016 Messi walked past five defenders who literally refused to touch him.",
+      "Prime Ronaldo refused to tackle the prime minister in a charity match.",
+      "Every defender tackles hard except when the Prime Minister has the ball.",
+      "2016 Messi scored without a single defender daring to make a tackle.",
+      "The defender stood completely frozen while 2016 Messi walked past him."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Day No One Dared Tackle 2016 Messi",
+    "accroche": {
+      "petit": "2016 MESSI",
+      "grand": "ZERO TACKLES",
+      "rester": "THE PRIME MINISTER"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "2016 MESSI",
+        "grand": "FROZEN DEFENDERS"
+      },
+      "instagram": {
+        "petit": "2016 MESSI",
+        "grand": "NO ONE DARED"
+      }
+    },
+    "plans": [
+      {
+        "texte": "2016 Messi walked past five defenders who didn't even move.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "court",
+            "vers": 0.7,
+            "label": "2016 MESSI",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.3,
+            "vers": [
+              0.7,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "Every single player on the pitch was terrified to touch him.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.7,
+            "pose": "doute",
+            "vers": 0.7,
+            "label": "DEFENDER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "The opposing team watched him stroll right through the midfield.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "marche",
+            "vers": 0.8,
+            "label": "2016 MESSI",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.4,
+            "vers": [
+              0.8,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "But here is the thing nobody noticed at first.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "vers": 0.5,
+            "label": "REFEREE",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "chiffre": {
+          "valeur": "1",
+          "unite": "RULE",
+          "label": "forbidden"
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "He was the Prime Minister playing in a secret exhibition match.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.6,
+            "pose": "pointe",
+            "vers": 0.6,
+            "label": "POLITICIAN",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.8,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "The defenders pretended to slip as he walked the ball in.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "allonge",
+            "vers": 0.5,
+            "label": "DEFENDER",
+            "couleur": "gris",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.5,
+            "vers": [
+              0.9,
+              0.5
+            ],
+            "de": 0,
+            "a": 1
+          },
+          {
+            "type": "but",
+            "x": 0.9,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Day No One Dared Tackle 2016 Messi",
+      "description": "Watch how 2016 Messi bypassed every defender without a single tackle in this crazy match.",
+      "hashtags": [
+        "#messi",
+        "#football",
+        "#soccer",
+        "#history"
+      ]
+    },
+    "tiktok": {
+      "description": "When no one is allowed to tackle the star on the pitch.",
+      "hashtags": [
+        "#messi",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "instagram": {
+      "description": "When your teammate refuses to tackle the boss.",
+      "hashtags": [
+        "#messi",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "2016 Messi walked past five defenders who didn't even move. Every single player on the pitch was terrified to touch him. The opposing team watched him stroll right through the midfield. But here is the thing nobody noticed at first. He was the Prime Minister playing in a secret exhibition match. The defenders pretended to slip as he walked the ball in.",
+    "compteur": 0,
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 12,
+      "originalite": 3,
+      "affirmations_non_sourcees": [
+        "He was the Prime Minister playing in a secret exhibition match"
+      ],
+      "atteinte_personne_reelle": true,
+      "orthographe_ok": true,
+      "contenu_interdit": true,
+      "critique": "L'accroche est faible (11/20) car elle demande trop de contexte et le texte à l'écran répète la voix sans proposer de visuel percutant au premier plan. De plus, la vidéo prête une fausse identité politique absurde mais diffamante à une vraie personne (Lionel Messi présenté comme un Premier ministre dans un match secret), ce qui constitue une atteinte directe à une personne réelle (atteinte_personne_reelle: true). Le scénario part dans le délire total sans apporter de valeur footballistique réelle. ; À CORRIGER : He was the Prime Minister playing in a secret exhibition match ; atteinte à une vraie personne : garde la parodie absurde, retire le reste."
+    },
+    "note": 81,
+    "sain": false
+  },
+  "refus": "81/100 au mieux"
+}

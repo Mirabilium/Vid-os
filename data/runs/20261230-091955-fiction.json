@@ -1,0 +1,279 @@
+{
+  "id": "20261230-091955-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-30T09:19:55+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Cristiano Ronaldo swapped his boots at halftime",
+    "histoire": "Cristiano Ronaldo notices his boots feel slightly off during a intense derby. He swaps them for an old, worn-out pair from his rookie season in the tunnel, and scores a hat-trick in the second half.",
+    "premiere_phrase": "Cristiano Ronaldo scored three goals in the second half, but he wasn't wearing his new boots.",
+    "recherche_wikipedia": [
+      "Cristiano Ronaldo"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "bc5498e802c8"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Cristiano missed three sitters in the first half.",
+      "Ronaldo changed his boots at halftime.",
+      "Why did the scoring machine switch shoes?",
+      "His new boots felt totally dead.",
+      "Ronaldo swapped his boots in the tunnel."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Cristiano Ronaldo swapped his boots at halftime",
+    "accroche": {
+      "petit": "halftime boot swap",
+      "grand": "scoring machine goes rogue",
+      "rester": "watch the rookie boots strike"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "tunnel panic",
+        "grand": "old boots reveal"
+      },
+      "instagram": {
+        "petit": "boot change",
+        "grand": "when your favorite gear betrays you"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Ronaldo felt his brand new boots slip.",
+        "type": "pixel",
+        "decor": "tunnel",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "dispute",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "objets": [
+          {
+            "type": "chaussure",
+            "x": 0.3,
+            "prof": 0.6,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom"
+      },
+      {
+        "texte": "He pulled an old pair from his rookie locker.",
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.5,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "objets": [
+          {
+            "type": "chaussure",
+            "x": 0.7,
+            "prof": 0.6,
+            "taille": 2
+          }
+        ],
+        "effet": "impact"
+      },
+      {
+        "texte": "Watch how the worn-out studs change the game.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.5,
+            "prof": 0.4,
+            "vers": 0.5,
+            "action": "court",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "He smashed his first goal from thirty yards out.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.4,
+            "prof": 0.3,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.4
+          ],
+          "a": "but",
+          "t": 0.2,
+          "lob": false
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Then he curled a free kick right into the top corner.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.6,
+            "prof": 0.3,
+            "vers": 0.5,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.6,
+            0.4
+          ],
+          "a": "but",
+          "t": 0.25,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "The rookie boots completed the legendary hat-trick.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "cr7",
+            "x": 0.5,
+            "prof": 0.3,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "effet": "impact"
+      }
+    ],
+    "youtube": {
+      "titre": "Ronaldo swapped his boots at halftime",
+      "description": "Cristiano Ronaldo switched to his rookie boots at halftime and scored a stunning hat-trick.",
+      "hashtags": [
+        "#ronaldo",
+        "#realmadrid",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "tiktok": {
+      "description": "When your new boots fail, go back to where it all started. #ronaldo #football #soccer #halftime",
+      "hashtags": [
+        "#ronaldo",
+        "#football",
+        "#soccer",
+        "#halftime"
+      ]
+    },
+    "instagram": {
+      "description": "That one teammate who blames his gear until he finds his old lucky pair. #ronaldo #football #soccer",
+      "hashtags": [
+        "#ronaldo",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "Ronaldo felt his brand new boots slip. He pulled an old pair from his rookie locker. Watch how the worn-out studs change the game. He smashed his first goal from thirty yards out. Then he curled a free kick right into the top corner. The rookie boots completed the legendary hat-trick.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est trop descriptive et manque de punch pour retenir un utilisateur qui fait défiler son fil sans le son. Le visuel dans le tunnel montre une action 'dispute' peu claire par rapport au texte sur les crampons glissants. Le scénario est bien rythmé mais la transition entre les plans nécessite plus de précision visuelle pour bien lier les tirs aux crampons usés."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

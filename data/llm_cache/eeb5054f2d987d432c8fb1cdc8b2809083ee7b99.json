@@ -1,0 +1,184 @@
+{
+  "accroches_testees": [
+    "Big Dave moved the penalty spot ten yards forward.",
+    "Every Sunday league keeper cheats, but Dave was sloppy.",
+    "The ref didn't see him move the penalty spot.",
+    "One yard, two yards, ten yards closer to victory.",
+    "Dave thought a shorter distance meant an easier save."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Moved The Penalty Spot",
+  "accroche": {
+    "petit": "Penalty spot hack",
+    "grand": "Ten yards closer",
+    "rester": "He still missed everything"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Penalty spot hack",
+      "grand": "He moved it ten yards"
+    },
+    "instagram": {
+      "petit": "Sunday league logic",
+      "grand": "That one teammate cheating"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Dave nudged the spot inside the six-yard box.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaussure",
+          "x": 0.45,
+          "prof": 0.65,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "The ref was busy tying his laces.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.2,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1b1f2a",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Dave felt like a genius.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    },
+    {
+      "texte": "The striker stepped up to the ball.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "striker",
+          "x": 0.8,
+          "prof": 0.4,
+          "vers": 0.3,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Dave dove early to the left.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.2,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The ball flew into the parking lot.",
+      "type": "pixel",
+      "decor": "stade",
+      "ballon": {
+        "de": [
+          0.8,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      }
+    },
+    {
+      "texte": "He moved the spot, then forgot the goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Moved The Penalty Spot",
+    "description": "Big Dave tried to cheat the distance by moving the spot ten yards closer. It didn't go as planned.",
+    "hashtags": [
+      "#sundayleague",
+      "#goalkeeper",
+      "#footballfails"
+    ]
+  },
+  "tiktok": {
+    "description": "That teammate who tries too hard to win. #sundayleague #football #goalkeeper",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#goalkeeper"
+    ]
+  },
+  "instagram": {
+    "description": "We all know that one guy who thinks he's clever. #sundayleague #footballfails #goalkeeper",
+    "hashtags": [
+      "#sundayleague",
+      "#footballfails",
+      "#goalkeeper"
+    ]
+  }
+}

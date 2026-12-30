@@ -1,0 +1,212 @@
+{
+  "triple": true,
+  "promesse": "Watch the drone drop the final ball.",
+  "accroches_testees": [
+    "You walk onto the pitch to take the winning penalty.",
+    "The 2026 World Cup final ball starts rolling away.",
+    "A drone delivers the matchball, but it weighs fifty pounds.",
+    "Nobody warned you about the heavy final ball.",
+    "The stadium goes silent when the ball refuses to move."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The 2026 World Cup Final Matchball",
+  "accroche": {
+    "petit": "World Cup Final",
+    "grand": "The heavy ball",
+    "rester": "Watch it finally move"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "World Cup Final",
+      "grand": "The ball weighs fifty pounds"
+    },
+    "instagram": {
+      "petit": "World Cup Final",
+      "grand": "When your teammate stares too hard"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You walk onto the pitch.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "marche",
+          "vers": 0.5,
+          "label": "PENALTY TAKER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The matchball starts rolling away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "DRONE DROP",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.2,
+            0.5
+          ],
+          "de": 0,
+          "a": 1,
+          "texte": "50 LBS"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "It weighs twice as much.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "vers": 0.4,
+          "label": "HEAVY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.45,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "It only moves when you stare.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "STARE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 100,
+          "texte": "2026"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody will help you kick it.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "tete_basse",
+          "vers": 0.3,
+          "label": "ALONE",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.7,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "Lock your eyes and shoot.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "vers": 0.8,
+          "label": "WINNER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The 2026 World Cup Final Matchball",
+    "description": "The matchball is delivered by an autonomous drone, but it weighs twice as much and only moves when you stare.",
+    "hashtags": [
+      "#worldcup",
+      "#football",
+      "#soccer",
+      "#motivation"
+    ]
+  },
+  "tiktok": {
+    "description": "When the World Cup final matchball refuses to move until you stare right at it.",
+    "hashtags": [
+      "#worldcup",
+      "#football",
+      "#soccer",
+      "#challenge"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one friend who would stare at the ball until it broke.",
+    "hashtags": [
+      "#worldcup",
+      "#football",
+      "#soccer",
+      "#stare"
+    ]
+  }
+}

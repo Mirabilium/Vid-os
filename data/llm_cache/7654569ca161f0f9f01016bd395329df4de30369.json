@@ -1,0 +1,201 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Every defender studies Ronaldo's explosive acceleration.",
+    "Ronaldo played the entire match in slow motion.",
+    "Half-speed Ronaldo scored a hat-trick today.",
+    "Defenders simply ran past half-speed Ronaldo.",
+    "Can you defend a man moving at half-speed?"
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+  "accroche": {
+    "petit": "UCL quarter-final",
+    "grand": "Half-speed Ronaldo",
+    "rester": "He scored a hat-trick"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "UCL quarter-final",
+      "grand": "Moving at half-speed"
+    },
+    "instagram": {
+      "petit": "Sunday league mood",
+      "grand": "Letting defenders run past"
+    }
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Every defender studies Ronaldo's explosive acceleration."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "defender",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.4,
+          "action": "court",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "etape": 1,
+      "texte": "He decided to move at half-speed."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "etape": 2,
+      "texte": "Defenders rushed past him into empty space."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "etape": 3,
+      "texte": "He simply scored a hat-trick anyway."
+    }
+  ],
+  "youtube": {
+    "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+    "description": "During a high-stakes quarter-final, Ronaldo moves at half-speed while everyone else rushes around him.",
+    "hashtags": [
+      "#Ronaldo",
+      "#ChampionsLeague",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "When you play at half-speed and still score a hat-trick.",
+    "hashtags": [
+      "#Ronaldo",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who never runs but always scores.",
+    "hashtags": [
+      "#Ronaldo",
+      "#ChampionsLeague",
+      "#Football"
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "accroches_testees": [
+    "Neither team brought a single usable ball to Sunday morning kickoff.",
+    "Every match ball was completely flat before Sunday kickoff.",
+    "Zero match balls inflated for Sunday kickoff.",
+    "Both teams showed up with zero playable match balls.",
+    "Not a single round ball existed on Sunday morning."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Nobody Brought the Match Ball",
+  "accroche": {
+    "petit": "Sunday League",
+    "grand": "Zero Usable Balls",
+    "rester": "Big Dave's giant turnip"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Sunday League",
+      "grand": "Every Single Ball Flat"
+    },
+    "instagram": {
+      "petit": "Sunday League",
+      "grand": "When No One Brings a Ball"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Neither team brought a single usable ball to Sunday morning kickoff.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "coach",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "duel": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single sphere in the bag was completely flat.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Big Dave calmly pulled a giant turnip straight out of his lunchbox.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "sandwich",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He placed the vegetable firmly on the center spot.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Nobody dared to object for ninety full minutes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": false
+        }
+      ],
+      "duel": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Nobody Brought the Match Ball",
+    "description": "When Sunday league teams show up with zero inflated balls, Big Dave solves the problem.",
+    "hashtags": [
+      "#SundayLeague",
+      "#Football",
+      "#BigDave"
+    ]
+  },
+  "tiktok": {
+    "description": "When every single ball is flat on Sunday morning.",
+    "hashtags": [
+      "#SundayLeague",
+      "#Football",
+      "#Turnip"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that teammate who would actually play a match with a vegetable.",
+    "hashtags": [
+      "#SundayLeague",
+      "#FootballLogic",
+      "#SundayFootball"
+    ]
+  }
+}

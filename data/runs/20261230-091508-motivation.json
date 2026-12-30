@@ -1,0 +1,238 @@
+{
+  "id": "20261230-091508-motivation",
+  "keyword": "MOTIVATION",
+  "test": false,
+  "created": "2026-12-30T09:15:08+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 6,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Harry Potter and the Cursed Free Kick",
+    "histoire": "Erling Haaland steps up to take a thirty-yard free kick, but his left boot turns into a magic wand that refuses to strike the ball.",
+    "premiere_phrase": "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+    "recherche_wikipedia": [
+      "Harry Potter (TV series)"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 9,
+    "connu": 10,
+    "inattendu": 9,
+    "fingerprint": "830b44d1cc2d"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Erling Haaland stepped up to take a free kick, and his boot turned into a wand.",
+      "Erling Haaland struck the thirty yard free kick, but his left boot whispered Latin.",
+      "Erling Haaland gripped his wand, but the thirty yard free kick refused to move.",
+      "Every penalty taker looks for the corner, but Erling Haaland started casting spells.",
+      "Erling Haaland lined up the shot, but his left foot suddenly sprouted wooden bark."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Cursed Free Kick",
+    "accroche": {
+      "petit": "Thirty yard free kick",
+      "grand": "Left boot became a wand",
+      "rester": "Until the spell breaks"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Haaland free kick",
+        "grand": "Magic wand left boot"
+      },
+      "instagram": {
+        "petit": "Thirty yards out",
+        "grand": "When your boot casts spells"
+      }
+    },
+    "compteur": 3,
+    "plans": [
+      {
+        "texte": "Erling Haaland stepped up, and his left boot turned into a wand.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.3,
+            "pose": "frappe",
+            "vers": 0.3,
+            "label": "HAALAND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.45,
+            "de": 0,
+            "a": 0
+          }
+        ],
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "The stadium fell silent as sparks replaced the laces.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.4,
+            "pose": "doute",
+            "vers": 0.4,
+            "label": "HAALAND",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "First attempt, he chanted ancient curses at the crossbar.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.35,
+            "pose": "pousse",
+            "vers": 0.4,
+            "label": "CASE ONE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "but",
+            "x": 0.7,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "etape": 1,
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Second attempt, a swarm of spectral owls blocked his view.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.35,
+            "pose": "agenouille",
+            "vers": 0.4,
+            "label": "CASE TWO",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [],
+        "etape": 2,
+        "accent": false,
+        "effet": "zoom"
+      },
+      {
+        "texte": "Third attempt, the magic wand refused to strike the ball.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.35,
+            "pose": "tete_basse",
+            "vers": 0.4,
+            "label": "CASE THREE",
+            "couleur": "rouge",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "ballon",
+            "x": 0.45,
+            "de": 0,
+            "a": 0
+          }
+        ],
+        "etape": 3,
+        "accent": true,
+        "effet": "impact"
+      },
+      {
+        "texte": "Because magic doesn't score thirty yard goals.",
+        "type": "scene",
+        "figures": [
+          {
+            "x": 0.5,
+            "pose": "debout",
+            "vers": 0.5,
+            "label": "STRIKER",
+            "couleur": "blanc",
+            "taille": 1
+          }
+        ],
+        "objets": [
+          {
+            "type": "trophee",
+            "x": 0.7,
+            "de": 0,
+            "a": 1
+          }
+        ],
+        "accent": true,
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "The Cursed Free Kick",
+      "description": "When Erling Haaland's left boot turns into a magic wand.",
+      "hashtags": [
+        "#haaland",
+        "#mancity",
+        "#football",
+        "#magic"
+      ]
+    },
+    "tiktok": {
+      "description": "Erling Haaland's boot turned into a wand.",
+      "hashtags": [
+        "#haaland",
+        "#mancity",
+        "#football",
+        "#magic"
+      ]
+    },
+    "instagram": {
+      "description": "When your striker brings a wand to a free kick.",
+      "hashtags": [
+        "#haaland",
+        "#mancity",
+        "#football",
+        "#magic"
+      ]
+    },
+    "narration": "Erling Haaland stepped up, and his left boot turned into a wand. The stadium fell silent as sparks replaced the laces. First attempt, he chanted ancient curses at the crossbar. Second attempt, a swarm of spectral owls blocked his view. Third attempt, the magic wand refused to strike the ball. Because magic doesn't score thirty yard goals.",
+    "triple": false,
+    "look": "neon"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 14,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche pèche par un texte à l'écran un peu trop narratif et une action visuelle classique (Haaland qui frappe), ce qui ne retient pas assez le swipe sans le son. Le scénario est original et la chute fonctionne bien, mais la synchronisation entre le texte et les plans de coupe (les 'CASE ONE, TWO, THREE') casse le rythme de la narration sur le football."
+    },
+    "note": 83,
+    "sain": true
+  },
+  "refus": "83/100 au mieux"
+}

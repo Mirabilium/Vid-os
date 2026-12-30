@@ -1,0 +1,441 @@
+{
+  "id": "20261230-083618-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-30T08:36:18+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-30T18:00:00+01:00",
+  "serie": "What do you do?",
+  "episode": "suarez",
+  "script": {
+    "titre": "You're Suárez. The ball is going in. What do you do?",
+    "plans": [
+      {
+        "texte": "You're Suárez. The ball's going in. And you're not the goalkeeper.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "gkb",
+            "equipe": "B",
+            "n": 1,
+            "x": 28.0,
+            "y": 7.0,
+            "nom": "Muslera"
+          },
+          {
+            "id": "sua",
+            "equipe": "B",
+            "n": 9,
+            "x": 34.0,
+            "y": 1.5,
+            "nom": "Suárez"
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 4,
+            "x": 40.0,
+            "y": 2.5
+          },
+          {
+            "id": "d2",
+            "equipe": "B",
+            "n": 3,
+            "x": 26.0,
+            "y": 11.0
+          },
+          {
+            "id": "ady",
+            "equipe": "A",
+            "n": 18,
+            "x": 33.0,
+            "y": 9.0,
+            "nom": "Adiyiah"
+          },
+          {
+            "id": "gya",
+            "equipe": "A",
+            "n": 3,
+            "x": 40.0,
+            "y": 12.0,
+            "nom": "Gyan"
+          },
+          {
+            "id": "a3",
+            "equipe": "A",
+            "n": 5,
+            "x": 24.0,
+            "y": 14.0
+          },
+          {
+            "id": "gka",
+            "equipe": "A",
+            "n": 22,
+            "x": 34.0,
+            "y": 98.0
+          }
+        ],
+        "ballon": [
+          33.0,
+          8.0
+        ],
+        "fleches": [
+          {
+            "de": [
+              33,
+              8
+            ],
+            "a": "sua",
+            "style": "tir"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "you",
+            "sur": "sua"
+          }
+        ],
+        "focus": "sua",
+        "camera": {
+          "x": 34,
+          "y": 10,
+          "zoom": 2.0
+        },
+        "mouvements": [],
+        "zones": []
+      },
+      {
+        "texte": "Last seconds of extra time. World Cup quarter final. One-one.",
+        "type": "terrain",
+        "ballon": [
+          33.6,
+          4.0
+        ],
+        "focus": "sua",
+        "camera": {
+          "x": 34,
+          "y": 10,
+          "zoom": 1.8
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              38.2,
+              3.7
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              27.8,
+              12.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Let it in, and your country's going home.",
+        "type": "terrain",
+        "ballon": [
+          33.6,
+          4.0
+        ],
+        "zones": [
+          {
+            "x": 30.5,
+            "y": 0,
+            "w": 7.5,
+            "h": 3,
+            "couleur": "rouge",
+            "label": "GOAL"
+          }
+        ],
+        "camera": {
+          "x": 34,
+          "y": 10,
+          "zoom": 2.0
+        },
+        "pions": [],
+        "mouvements": [],
+        "fleches": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Use your hands, and it's a red card and a penalty.",
+        "type": "terrain",
+        "ballon": [
+          33.8,
+          3.0
+        ],
+        "etiquettes": [
+          {
+            "texte": "red card",
+            "sur": "sua"
+          }
+        ],
+        "focus": "sua",
+        "camera": {
+          "x": 34,
+          "y": 10,
+          "zoom": 2.0
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              36.4,
+              4.9
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              29.6,
+              13.4
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Luis Suárez used his hands.",
+        "type": "terrain",
+        "ballon": [
+          36.0,
+          8.0
+        ],
+        "focus": "sua",
+        "camera": {
+          "x": 34,
+          "y": 8,
+          "zoom": 2.2
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              38.2,
+              3.7
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              27.8,
+              12.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Gyan took the penalty. He hit the crossbar.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          11.0
+        ],
+        "mouvements": [
+          {
+            "id": "gya",
+            "a": [
+              34.0,
+              13.0
+            ]
+          },
+          {
+            "id": "sua",
+            "a": [
+              60.0,
+              30.0
+            ]
+          },
+          {
+            "id": "gkb",
+            "a": [
+              34.0,
+              1.0
+            ]
+          },
+          {
+            "id": "ady",
+            "a": [
+              44.0,
+              20.0
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              46.0,
+              19.0
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              22.0,
+              19.0
+            ]
+          },
+          {
+            "id": "a3",
+            "a": [
+              24.0,
+              20.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "gya",
+            "a": [
+              34,
+              1
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "gya",
+        "camera": {
+          "x": 34,
+          "y": 12,
+          "zoom": 1.7
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Uruguay won the shootout. So, hero or cheat?",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          3.0
+        ],
+        "focus": "gkb",
+        "camera": {
+          "x": 34,
+          "y": 12,
+          "zoom": 1.6
+        },
+        "mouvements": [
+          {
+            "id": "a3",
+            "a": [
+              25.8,
+              18.8
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              44.2,
+              17.8
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "equipes": {
+      "A": {
+        "nom": "Ghana",
+        "couleur": "#d8a511"
+      },
+      "B": {
+        "nom": "Uruguay",
+        "couleur": "#5fb0e5"
+      }
+    },
+    "accroche": {
+      "petit": "You're Suárez",
+      "grand": "What do you do?",
+      "rester": "His choice shocked everyone"
+    },
+    "variantes": {},
+    "youtube": {
+      "titre": "You're Suárez. The ball is going in. What do you do?",
+      "description": "Uruguay v Ghana, 2010 World Cup quarter-final. A handball people still argue about.\n\nHero or cheat? 👇",
+      "hashtags": [
+        "#WorldCup",
+        "#Suarez",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "titre": "You're Suárez. The ball is going in. What do you do?",
+      "description": "You're Suárez. The ball is going in. What do you do?\nHero or cheat? 👇",
+      "hashtags": [
+        "#WorldCup",
+        "#Suarez",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "titre": "You're Suárez. The ball is going in. What do you do?",
+      "description": "You're Suárez. The ball is going in. What do you do?\nUruguay v Ghana, 2010 World Cup quarter-final. A handball people still argue about.\n\nHero or cheat? 👇",
+      "hashtags": [
+        "#WorldCup",
+        "#Suarez",
+        "#football"
+      ]
+    },
+    "narration": "You're Suárez. The ball's going in. And you're not the goalkeeper. Last seconds of extra time. World Cup quarter final. One-one. Let it in, and your country's going home. Use your hands, and it's a red card and a penalty. Luis Suárez used his hands. Gyan took the penalty. He hit the crossbar. Uruguay won the shootout. So, hero or cheat?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau",
+    "sigle": "What do you do?",
+    "question": "Hero or cheat?",
+    "type_accroche": "serie_que_fais_tu"
+  },
+  "concept": {
+    "titre": "You're Suárez. The ball is going in. What do you do?",
+    "histoire": "Uruguay-Ghana 1-1 ap, 4-2 tab, 02/07/2010 tête d'Adiyiah arrêtée de la main par Suárez, rouge, penalty de Gyan sur la barre",
+    "fingerprint": "3718fd5db69d"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Uruguay-Ghana 1-1 ap, 4-2 tab, 02/07/2010",
+      "tête d'Adiyiah arrêtée de la main par Suárez, rouge, penalty de Gyan sur la barre"
+    ],
+    "sources": [
+      {
+        "url": "https://www.skysports.com/football/uruguay-vs-ghana/live/218254"
+      },
+      {
+        "url": "https://www.11v11.com/matches/uruguay-v-ghana-02-july-2010-290010/"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

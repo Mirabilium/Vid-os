@@ -1,0 +1,249 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Every defender studies Ronaldo's explosive acceleration.",
+    "Ronaldo plays at half-speed while everyone else rushes.",
+    "Champions League defenders keep missing slow-motion Ronaldo.",
+    "Why does nobody catch slow-motion Cristiano Ronaldo?",
+    "Cristiano Ronaldo takes five seconds to take one step."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+  "accroche": {
+    "petit": "Champions quarter-final",
+    "grand": "Slow-motion Ronaldo",
+    "rester": "He scores a hat-trick anyway"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Slow-motion star",
+      "grand": "Defenders run right past him"
+    },
+    "instagram": {
+      "petit": "Sunday league pace",
+      "grand": "He never speeds up once"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Every defender studies Ronaldo's explosive acceleration.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Tonight he decides to move at half speed.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.55,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "While everyone rushes past him in normal time.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.7,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "ronaldo",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "etape": 1
+    },
+    {
+      "texte": "Defenders chase empty space that he just left.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.7,
+          "prof": 0.4,
+          "vers": 0.2,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "ronaldo",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact",
+      "etape": 2
+    },
+    {
+      "texte": "He scores a hat-trick without breaking a sweat.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "zoom",
+      "etape": 3
+    }
+  ],
+  "youtube": {
+    "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+    "description": "What happens when Cristiano Ronaldo decides to move at half-speed during a Champions League quarter-final?",
+    "hashtags": [
+      "#cristianoronaldo",
+      "#championsleague",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "Slow-motion Ronaldo breaks defenders without running.",
+    "hashtags": [
+      "#ronaldo",
+      "#championsleague",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate refuses to run but somehow scores every time.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer",
+      "#championsleague"
+    ]
+  }
+}

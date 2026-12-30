@@ -1,0 +1,279 @@
+{
+  "accroches_testees": [
+    "You get called for the cup final.",
+    "The manager screamed his name for the final sub.",
+    "He refused to enter in the final minute.",
+    "When a sub turns down the cup final.",
+    "Why this sub refused to play the final."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Sub Who Refused to Play",
+  "triple": true,
+  "promesse": "Watch who gets subbed on instead.",
+  "accroche": {
+    "petit": "90th Minute Final",
+    "grand": "He Refused To Play",
+    "rester": "Watch who steps up"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Cup Final Drama",
+      "grand": "He Zipped It Up"
+    },
+    "instagram": {
+      "petit": "Ultimate Respect",
+      "grand": "He Gave Up His Spot"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You get called for the cup final.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.35,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "manager",
+          "x": 0.65,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "dispute",
+          "maillot": "#000000",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "objets": [
+        {
+          "type": "banc",
+          "x": 0.2,
+          "prof": 0.7,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "The coach demands you enter now.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "noir",
+          "maillot": "#000000",
+          "barbe": true
+        },
+        "expression": "colere"
+      }
+    },
+    {
+      "texte": "Watch why Jonas refused to play.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.7,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "marco",
+          "x": 0.7,
+          "prof": 0.6,
+          "vers": 0.3,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "banc",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "Marco spent eight months in injury.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "triste",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "serviette",
+          "x": 0.7,
+          "prof": 0.6,
+          "taille": 1.5
+        }
+      ]
+    },
+    {
+      "texte": "Jonas zipped his tracksuit back up.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "He pushed the veteran onto field.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "marco",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.8,
+          "action": "court",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Marco scored the winning final goal.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Next year, Jonas waits again.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "jonas",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "banc",
+          "x": 0.5,
+          "prof": 0.65,
+          "taille": 1.5
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Sub Who Refused to Play",
+    "description": "With one minute left in the cup final, Jonas made a decision no manager expected. Who would you give your spot to?",
+    "hashtags": [
+      "#Football",
+      "#CupFinal",
+      "#Respect"
+    ]
+  },
+  "tiktok": {
+    "description": "He refused to enter in the 90th minute... but why? #Football #Respect #CupFinal",
+    "hashtags": [
+      "#Football",
+      "#Respect",
+      "#CupFinal"
+    ]
+  },
+  "instagram": {
+    "description": "When respect comes before personal glory on the pitch. Which teammate deserves this? #Football #Respect #CupFinal",
+    "hashtags": [
+      "#Football",
+      "#Respect",
+      "#CupFinal"
+    ]
+  }
+}

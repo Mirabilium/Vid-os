@@ -1,0 +1,287 @@
+{
+  "id": "20261230-084745-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-30T08:47:45+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 9,
+  "gh_run_id": "52713031502",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "Nobody Brought the Match Ball",
+    "histoire": "Both Sunday league teams show up only to discover every single match ball is deflated or missing. Big Dave pulls a giant turnip out of his lunchbox, places it on the center spot, and plays ninety minutes without anyone daring to object.",
+    "premiere_phrase": "Neither team brought a single usable ball to Sunday morning kickoff.",
+    "recherche_wikipedia": [
+      "Ball (association football)"
+    ],
+    "potentiel_viral": 8,
+    "clarte": 9,
+    "connu": 9,
+    "inattendu": 9,
+    "fingerprint": "ad5126c20d51"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Neither team brought a single usable ball to Sunday morning kickoff.",
+      "Every single match ball was flat before kickoff.",
+      "Big Dave forgot the balls and brought a turnip.",
+      "Zero match balls survived Sunday league warmup.",
+      "Twenty players stared at twenty flat footballs."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "Nobody Brought the Match Ball",
+    "accroche": {
+      "petit": "Sunday league kickoff",
+      "grand": "Every ball is flat",
+      "rester": "Play with a turnip"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "No match balls",
+        "grand": "Play with a vegetable"
+      },
+      "instagram": {
+        "petit": "Sunday league chaos",
+        "grand": "Big Dave's lunchbox"
+      }
+    },
+    "plans": [
+      {
+        "texte": "Neither team brought a single usable ball to Sunday morning kickoff.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "big_dave",
+            "x": 0.45,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "debout",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          },
+          {
+            "id": "coach",
+            "x": 0.3,
+            "prof": 0.5,
+            "vers": 0.6,
+            "action": "dispute",
+            "maillot": "#1d2a6b",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "Every single sphere in the bag was completely deflated.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "big_dave",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tombe",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "Big Dave pulled a giant turnip straight out of his lunchbox.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "big_dave",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "saute",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "objets": [
+          {
+            "type": "sandwich",
+            "x": 0.7,
+            "prof": 0.65,
+            "taille": 2
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      },
+      {
+        "texte": "He placed it proudly on the center spot.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "big_dave",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "tir",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact"
+      },
+      {
+        "texte": "No one dared to object for ninety minutes.",
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "big_dave",
+            "x": 0.5,
+            "prof": 0.6,
+            "vers": 0.6,
+            "action": "celebre",
+            "maillot": "#e6603c",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.7
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "zoom"
+      }
+    ],
+    "youtube": {
+      "titre": "Nobody Brought the Match Ball",
+      "description": "When Sunday league teams forget every ball, Big Dave brings out his lunchbox.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#funny"
+      ]
+    },
+    "tiktok": {
+      "description": "When every ball is flat on Sunday morning.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "instagram": {
+      "description": "That one teammate who solves every crisis with a vegetable.",
+      "hashtags": [
+        "#sundayleague",
+        "#football",
+        "#bants"
+      ]
+    },
+    "narration": "Neither team brought a single usable ball to Sunday morning kickoff. Every single sphere in the bag was completely deflated. Big Dave pulled a giant turnip straight out of his lunchbox. He placed it proudly on the center spot. No one dared to object for ninety minutes.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 11,
+      "scenario": 12,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche est pénalisée car le texte répète exactement la narration audio au lieu de créer un contraste visuel fort. De plus, le plan 3 montre un sandwich aléatoire alors que le texte parle d'un navet (turnip), ce qui crée une incohérence visuelle inacceptable pour notre standard de qualité."
+    },
+    "note": 81,
+    "sain": true
+  },
+  "refus": "81/100 au mieux"
+}

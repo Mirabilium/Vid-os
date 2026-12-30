@@ -1,0 +1,202 @@
+{
+  "accroches_testees": [
+    "Neither team brought a single usable ball to Sunday morning kickoff.",
+    "Big Dave opened his lunchbox and saved Sunday league kickoff.",
+    "Both Sunday league teams forgot the ball so Big Dave improvised.",
+    "A giant raw turnip replaced the match ball for ninety minutes.",
+    "Sunday morning kickoff was ruined until Big Dave stepped up."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Played 90 Minutes With A Turnip",
+  "accroche": {
+    "petit": "Sunday League Kickoff",
+    "grand": "NO MATCH BALL",
+    "rester": "Big Dave Saved Kickoff"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "No Ball No Problem",
+      "grand": "TURNIP AT CENTER SPOT"
+    },
+    "instagram": {
+      "petit": "Tag Your Goalkeeper",
+      "grand": "BIG DAVE'S MATCH BALL"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Neither team brought a single ball to Sunday morning kickoff.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "dispute",
+          "maillot": "#000000",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "duel": true
+    },
+    {
+      "texte": "Every match ball was flat or missing.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "Big Dave walked over to his lunchbox.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.7,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "banc",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ]
+    },
+    {
+      "texte": "He pulled out a giant raw turnip.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#e6603c",
+          "barbe": true
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "He slammed it onto the center spot.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "The referee blew the whistle.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#000000",
+          "short": "#000000",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "And for ninety minutes, nobody mentioned that...",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Played 90 Minutes With A Turnip",
+    "description": "Both Sunday league teams showed up with zero match balls. Big Dave solved it instantly. Send this to your Sunday league keeper.",
+    "hashtags": [
+      "#SundayLeague",
+      "#FootballHumor",
+      "#GrassrootsFootball"
+    ]
+  },
+  "tiktok": {
+    "description": "No match ball at kickoff? Big Dave fixed it in seconds. Which teammate is doing this?",
+    "hashtags": [
+      "#SundayLeague",
+      "#Football",
+      "#NonLeague"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who solves every Sunday morning crisis with supreme confidence.",
+    "hashtags": [
+      "#SundayLeague",
+      "#FootballHumor",
+      "#AmateurFootball"
+    ]
+  }
+}

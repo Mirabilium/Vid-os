@@ -1,0 +1,252 @@
+{
+  "accroches_testees": [
+    "Cristiano Ronaldo scored three goals, but he wasn't wearing his new boots.",
+    "Ronaldo switched his boots at halftime and destroyed the defense.",
+    "He played the first half in modern boots, then switched to rookie leather.",
+    "A pair of worn-out rookie boots won the derby.",
+    "Nobody noticed Ronaldo changing his boots in the dark tunnel."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Cristiano Ronaldo Swapped His Boots at Halftime",
+  "triple": true,
+  "promesse": "Watch him score three goals with rookie boots.",
+  "accroche": {
+    "petit": "Derby intensity",
+    "grand": "Boots felt wrong",
+    "rester": "Watch the rookie boots"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Halftime switch",
+      "grand": "Old boots destiny"
+    },
+    "instagram": {
+      "petit": "Derby pressure",
+      "grand": "When your lucky boots still fit"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Cristiano Ronaldo felt his boots were too tight during the intense derby.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "One quick swap in the tunnel changed everything.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaussure",
+          "x": 0.3,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He laced up his worn-out rookie shoes from years ago.",
+      "type": "pixel",
+      "decor": "vestiaire",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaussure",
+          "x": 0.7,
+          "prof": 0.65,
+          "taille": 2
+        }
+      ]
+    },
+    {
+      "texte": "The second half started with a sudden strike from outside the box.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Ten minutes later, he fired a rocket straight into the top corner.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.8,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then he sealed the hat-trick with a header in the dying minutes.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "saute",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Old leather still scores winners.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "celebre",
+          "maillot": "#d12626",
+          "short": "#ffffff",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Cristiano Ronaldo Swapped His Boots at Halftime",
+    "description": "When your boots feel wrong in a derby, you bring out the old pairs.",
+    "hashtags": [
+      "#Ronaldo",
+      "#Football",
+      "#Derby",
+      "#Soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "The exact moment Ronaldo swapped his boots and took over the second half.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer",
+      "#huntu"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who plays better in beat-up gear than brand new boots.",
+    "hashtags": [
+      "#cristianoronaldo",
+      "#football",
+      "#soccer",
+      "#champions"
+    ]
+  }
+}

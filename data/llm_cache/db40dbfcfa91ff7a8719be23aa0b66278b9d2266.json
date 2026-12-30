@@ -1,0 +1,173 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Thierry Henry caught a flying banana on the pitch.",
+    "Ronaldo never walked away when fans threw objects.",
+    "Thierry Henry waited to take a corner kick.",
+    "Opposing fans threw fruit at Thierry Henry.",
+    "Thierry Henry ate a banana mid-match."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Thierry Henry Just Walked Away",
+  "accroche": {
+    "petit": "Corner kick",
+    "grand": "Fans throw fruit",
+    "rester": "He eats the banana"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Corner kick",
+      "grand": "Pure disrespect"
+    },
+    "instagram": {
+      "petit": "Corner kick",
+      "grand": "Absolute calm"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Fans threw objects at Thierry Henry during a corner.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": ""
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He calmly picked up a banana peel from the turf.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "agenouille",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then he ate it right in front of the crowd.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He curled the ball straight onto his teammate's head.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "frappe",
+          "vers": 0.6,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 0.8,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "The header went straight into the back of the net.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "celebre",
+          "vers": 0.7,
+          "label": "GOAL",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1,
+          "texte": ""
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Just Walked Away",
+    "description": "Thierry Henry handles a hostile crowd in the calmest way possible before scoring.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Pure cold composure during a corner kick.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Football",
+      "#Soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When the crowd tries to distract the king.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#PremierLeague"
+    ]
+  }
+}

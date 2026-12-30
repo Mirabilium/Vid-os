@@ -1,0 +1,236 @@
+{
+  "accroches_testees": [
+    "Neither team brought a single usable ball to Sunday kickoff.",
+    "Every ball was completely flat before Sunday morning kickoff.",
+    "Big Dave opened his lunchbox instead of finding a match ball.",
+    "Sunday league started with zero balls and one giant turnip.",
+    "Nobody brought the match ball to the Sunday morning final."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Nobody Brought the Match Ball",
+  "accroche": {
+    "petit": "Sunday kickoff",
+    "grand": "Zero balls left",
+    "rester": "Played ninety minutes"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Flat balls everywhere",
+      "grand": "Lunchbox weapon"
+    },
+    "instagram": {
+      "petit": "Sunday league chaos",
+      "grand": "The turnip captain"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Neither team brought a single usable ball to Sunday morning kickoff.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single sphere in the bag was completely flat.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#ffffff",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        }
+      ],
+      "objets": [
+        {
+          "type": "bouteille",
+          "x": 0.3,
+          "prof": 0.65,
+          "taille": 1.5
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Big Dave calmly stepped forward with his massive lunchbox.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "sandwich",
+          "x": 0.7,
+          "prof": 0.55,
+          "taille": 2
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "He slammed a giant raw turnip right on the center spot.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "Nobody dared to argue with the vegetable.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.4,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#ffff00",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        },
+        {
+          "id": "player",
+          "x": 0.6,
+          "prof": 0.6,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#ffffff",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.5,
+          "prof": 0.5,
+          "taille": 1.5
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "They played a full ninety minutes without a single whistle.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "dave",
+          "x": 0.5,
+          "prof": 0.4,
+          "vers": 0.6,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "Nobody Brought the Match Ball",
+    "description": "When Sunday league teams show up with zero balls, Big Dave solves the problem.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer",
+      "#funny"
+    ]
+  },
+  "tiktok": {
+    "description": "When your Sunday league team forgets every single match ball.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that teammate who would actually play an entire match with a vegetable.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

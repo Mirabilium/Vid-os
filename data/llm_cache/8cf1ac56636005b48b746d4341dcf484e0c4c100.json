@@ -1,0 +1,185 @@
+{
+  "accroches_testees": [
+    "Thierry Henry didn't wait for the wall to set up.",
+    "Thierry Henry stole the corner flag in the ninetieth minute.",
+    "Two players face the exact same wall in stoppage time.",
+    "Thierry Henry walked away with the corner flag while the referee argued.",
+    "Thierry Henry left the defensive wall waiting alone."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Thierry Henry Stole The Corner Flag",
+  "accroche": {
+    "petit": "Ninetieth minute",
+    "grand": "He stole the flag",
+    "rester": "Why he walked away"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": " stoppage time",
+      "grand": "He took the flag"
+    },
+    "instagram": {
+      "petit": "That one teammate",
+      "grand": "Who just walks away"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry didn't wait for the wall to set up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "vers": 0.27,
+          "label": "BUILDER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "vers": 0.72,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.39,
+          "de": 0,
+          "a": 1,
+          "gris": true
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "He simply picked up the flag and walked away.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "marche",
+          "vers": 0.6,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "While everyone argued, the pitch was empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "doute",
+          "vers": 0.3,
+          "label": "REF",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.5,
+          "texte": "90'"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "One player waits for the perfect moment.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "vers": 0.5,
+          "label": "PATIENT",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "The other just changes the rules entirely.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "HENRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Thierry Henry Stole The Corner Flag",
+    "description": "When the wall is ready but the player is gone.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football",
+      "#premierleague"
+    ]
+  },
+  "tiktok": {
+    "description": "Thierry Henry didn't wait for the whistle. #thierryhenry #arsenal #football",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate rethinks the entire match instead of playing. #thierryhenry #arsenal #football",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football"
+    ]
+  }
+}

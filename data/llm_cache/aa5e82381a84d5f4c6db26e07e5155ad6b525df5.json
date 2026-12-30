@@ -1,0 +1,251 @@
+{
+  "accroches_testees": [
+    "Erling Haaland touched the ball five times and won everything.",
+    "Erling Haaland ghosted eighty-nine minutes before destroying the match.",
+    "Erling Haaland spent ninety minutes running away from the football.",
+    "Most strikers beg for passes, Erling Haaland waits for blood.",
+    "Erling Haaland needed five touches to ruin your entire weekend."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Striker Who Ghosted 89 Minutes",
+  "accroche": {
+    "petit": "89 MINUTES INVISIBLE",
+    "grand": "ONE SHOT KILLS",
+    "rester": "THE GHOST RUNNER"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "ZERO PASSES NEEDED",
+      "grand": "5 TOUCH GHOST"
+    },
+    "instagram": {
+      "petit": "FOR THAT ONE FRIEND",
+      "grand": "DROPS DEEP ALWAYS"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland touched the ball five times and won everything.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.9,
+            0.2
+          ]
+        },
+        {
+          "type": "but",
+          "x": 0.85,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "foule": {
+        "n": 15,
+        "rouges": [
+          2,
+          7
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Strikers drop deep just to feel involved.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "vers": 0.3,
+          "label": "OTHER STRIKER",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "They leave the penalty box completely empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.25,
+          "pose": "doute",
+          "vers": 0.25,
+          "label": "MIDFIELD",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Haaland builds a wall of relentless sprint runs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.6,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.72,
+          "de": 0,
+          "a": 0.8
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Invisible for eighty-nine minutes, he waits.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "89' GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.9,
+          "texte": "89 MIN"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One single strike shatters the entire defense.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "vers": 0.6,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.75,
+          "pose": "tete_basse",
+          "vers": 0.75,
+          "label": "DEFENSE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1,
+          "vers": [
+            0.9,
+            0.3
+          ]
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "And instantly...",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "celebre",
+          "vers": 0.5,
+          "label": "MATCH BALL",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "trophee",
+          "x": 0.5,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Ghosted 89 Minutes",
+    "description": "How Haaland breaks modern football by touching the ball only 5 times. Send this to the teammate who drops to midfield.",
+    "hashtags": [
+      "#Haaland",
+      "#ManCity",
+      "#FootballStriker"
+    ]
+  },
+  "tiktok": {
+    "description": "5 touches are all he needed to ruin your weekend. Which striker drops deep every game?",
+    "hashtags": [
+      "#haaland",
+      "#footballer",
+      "#mancity"
+    ]
+  },
+  "instagram": {
+    "description": "Tag the striker on your team who drops deep to midfield just to touch the ball.",
+    "hashtags": [
+      "#haaland",
+      "#striker",
+      "#football"
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "accroches_testees": [
+    "You score three goals to escape relegation.",
+    "He scored three goals, then pulled a marker.",
+    "You need one win to survive tonight.",
+    "Never ask this referee for an autograph.",
+    "Marco scored three, then challenged the referee."
+  ],
+  "type_accroche": "paradoxe",
+  "triple": true,
+  "promesse": "The referee writes his signature directly on the yellow card",
+  "titre": "The Striker Who Asked For An Autograph",
+  "accroche": {
+    "petit": "Stoppage time survival",
+    "grand": "Signing The Card",
+    "rester": "Watch the booking"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Hat trick hero",
+      "grand": "Sock Marker Drama"
+    },
+    "instagram": {
+      "petit": "Sunday league legend",
+      "grand": "Ref Signs Card"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You score three goals to escape relegation.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.42,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "keeper",
+          "x": 0.78,
+          "prof": 0.3,
+          "vers": 0.4,
+          "action": "tombe",
+          "maillot": "#2874a6",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "noir",
+          "numero": false
+        }
+      ],
+      "but": {
+        "x": 0.82,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.42,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Then you pull out a marker pen.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.42,
+          "prof": 0.8,
+          "vers": 0.58,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.58,
+          "prof": 0.8,
+          "vers": 0.42,
+          "action": "debout",
+          "maillot": "#1b1f2a",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "Watch what the ref writes down.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "chauve",
+          "maillot": "#1b1f2a",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Marco sealed survival in stoppage time.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.5,
+          "prof": 0.7,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "He demands the official sign his ball.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "marco",
+          "x": 0.4,
+          "prof": 0.8,
+          "vers": 0.6,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "ref",
+          "x": 0.6,
+          "prof": 0.8,
+          "vers": 0.4,
+          "action": "debout",
+          "maillot": "#1b1f2a",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        }
+      ]
+    },
+    {
+      "texte": "The referee signs his yellow card.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ref",
+          "x": 0.45,
+          "prof": 0.8,
+          "vers": 0.55,
+          "action": "debout",
+          "maillot": "#1b1f2a",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "chauve",
+          "numero": false
+        },
+        {
+          "id": "marco",
+          "x": 0.65,
+          "prof": 0.8,
+          "vers": 0.45,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "objets": [
+        {
+          "type": "jaune",
+          "x": 0.48,
+          "prof": 0.8,
+          "taille": 2
+        }
+      ]
+    },
+    {
+      "texte": "Now every time you escape relegation...",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Striker Who Asked The Referee For Autographs",
+    "description": "A veteran striker saves his club from relegation and makes an unbelievable request to the referee. Watch how the referee responds on the pitch.",
+    "hashtags": [
+      "#footballstories",
+      "#relegationbattle",
+      "#footballhumor"
+    ]
+  },
+  "tiktok": {
+    "description": "Hat-trick hero asks the ref for an autograph mid game! Would you take that booking?",
+    "hashtags": [
+      "#football",
+      "#sundayleague",
+      "#hattrick"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one striker teammate who would pull a permanent marker out of his sock after scoring.",
+    "hashtags": [
+      "#strikerlife",
+      "#footballmemes",
+      "#referee"
+    ]
+  }
+}

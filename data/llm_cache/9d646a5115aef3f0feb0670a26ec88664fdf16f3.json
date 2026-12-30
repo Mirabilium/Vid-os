@@ -1,0 +1,199 @@
+{
+  "accroches_testees": [
+    "2016 Messi walked past five defenders who literally refused to touch him.",
+    "Prime Ronaldo refused to tackle the prime minister in a charity match.",
+    "Every defender tackles hard except when the Prime Minister has the ball.",
+    "2016 Messi scored without a single defender daring to make a tackle.",
+    "The defender stood completely frozen while 2016 Messi walked past him."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Day No One Dared Tackle 2016 Messi",
+  "accroche": {
+    "petit": "2016 MESSI",
+    "grand": "ZERO TACKLES",
+    "rester": "THE PRIME MINISTER"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "2016 MESSI",
+      "grand": "FROZEN DEFENDERS"
+    },
+    "instagram": {
+      "petit": "2016 MESSI",
+      "grand": "NO ONE DARED"
+    }
+  },
+  "plans": [
+    {
+      "texte": "2016 Messi walked past five defenders who didn't even move.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "court",
+          "vers": 0.7,
+          "label": "2016 MESSI",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.3,
+          "vers": [
+            0.7,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "Every single player on the pitch was terrified to touch him.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.7,
+          "pose": "doute",
+          "vers": 0.7,
+          "label": "DEFENDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "effet": "zoom"
+    },
+    {
+      "texte": "The opposing team watched him stroll right through the midfield.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "marche",
+          "vers": 0.8,
+          "label": "2016 MESSI",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.4,
+          "vers": [
+            0.8,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "But here is the thing nobody noticed at first.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "REFEREE",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "chiffre": {
+        "valeur": "1",
+        "unite": "RULE",
+        "label": "forbidden"
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "He was the Prime Minister playing in a secret exhibition match.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.6,
+          "pose": "pointe",
+          "vers": 0.6,
+          "label": "POLITICIAN",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "impact"
+    },
+    {
+      "texte": "The defenders pretended to slip as he walked the ball in.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "allonge",
+          "vers": 0.5,
+          "label": "DEFENDER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "vers": [
+            0.9,
+            0.5
+          ],
+          "de": 0,
+          "a": 1
+        },
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Day No One Dared Tackle 2016 Messi",
+    "description": "Watch how 2016 Messi bypassed every defender without a single tackle in this crazy match.",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer",
+      "#history"
+    ]
+  },
+  "tiktok": {
+    "description": "When no one is allowed to tackle the star on the pitch.",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "instagram": {
+    "description": "When your teammate refuses to tackle the boss.",
+    "hashtags": [
+      "#messi",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

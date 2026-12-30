@@ -1,0 +1,160 @@
+{
+  "accroches_testees": [
+    "Thierry Henry didn't wait for the wall to set up.",
+    "Two players faced the exact same wall in stoppage time.",
+    "Every striker waits for the whistle. Thierry Henry took the flag.",
+    "Why argue with the referee when you can just steal the corner flag?",
+    "Ninety minutes gone. One player argues, Thierry Henry walks away."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Thierry Henry Stole the Corner Flag",
+  "accroche": {
+    "petit": " stoppage time",
+    "grand": " he stole the flag",
+    "rester": " the exact moment the game broke"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": " stoppage time",
+      "grand": " walking away with the flag"
+    },
+    "instagram": {
+      "petit": " stoppage time",
+      "grand": " when your teammate just leaves"
+    }
+  },
+  "plans": [
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "debout",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE ARGUER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "pousse",
+          "vers": 0.85,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.8,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "Thierry Henry didn't wait for the wall."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "debout",
+          "puis": "allonge",
+          "vers": 0.3,
+          "label": "THE ARGUER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.7,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.9,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "While everyone argued with the referee..."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "vers": [
+            0.9,
+            0.2
+          ],
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": true,
+      "effet": "impact",
+      "texte": "He simply picked up the flag."
+    },
+    {
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "sort",
+          "vers": 0.0,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom",
+      "texte": "And walked away with it."
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Stole the Corner Flag",
+    "description": "Two players face the exact same wall in stoppage time. One argues, Thierry Henry takes the flag.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#FootballLogic"
+    ]
+  },
+  "tiktok": {
+    "description": "When you refuse to argue with the referee.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#Football"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who solves problems differently.",
+    "hashtags": [
+      "#ThierryHenry",
+      "#Arsenal",
+      "#FootballMoments"
+    ]
+  }
+}

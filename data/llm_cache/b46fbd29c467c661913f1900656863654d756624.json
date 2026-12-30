@@ -1,0 +1,219 @@
+{
+  "accroches_testees": [
+    "Thierry Henry ate a banana on the pitch and scored.",
+    "Every corner taker panics. Thierry Henry took a snack.",
+    "Thierry Henry ignored the crowd and ate a snack.",
+    "Fans threw garbage at Thierry Henry. He ate it.",
+    "Thierry Henry caught a flying snack and scored."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Corner Kick Snack",
+  "compteur": 3,
+  "accroche": {
+    "petit": "90th minute corner",
+    "grand": "Fans threw a banana",
+    "rester": "He ate it and scored"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Corner kick chaos",
+      "grand": "He calmly ate the peel"
+    },
+    "instagram": {
+      "petit": "Pure composure",
+      "grand": "Zero pressure on him"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry waited for the corner kick.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "attends",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          3,
+          11
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Fans threw objects onto the pitch.",
+      "type": "scene",
+      "etape": 1,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "doute",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0,
+          "texte": "banana"
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          5,
+          12
+        ]
+      },
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "He picked up the banana peel.",
+      "type": "scene",
+      "etape": 2,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pousse",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          2,
+          8
+        ]
+      },
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He calmly took a bite.",
+      "type": "scene",
+      "etape": 3,
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "vers": 0.5,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          1,
+          15
+        ]
+      },
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Then he curved it straight for a goal.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "frappe",
+          "vers": 0.7,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.5,
+          "de": 0,
+          "a": [
+            0.9,
+            0.5
+          ],
+          "texte": "goal"
+        },
+        {
+          "type": "but",
+          "x": 0.9,
+          "de": 0,
+          "a": 0
+        }
+      ],
+      "foule": {
+        "n": 20,
+        "rouges": [
+          4,
+          19
+        ]
+      },
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Just Walked Away",
+    "description": "Thierry Henry shows ultimate composure during a chaotic corner kick.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football",
+      "#soccer"
+    ]
+  },
+  "tiktok": {
+    "description": "Zero pressure for Thierry Henry on this corner kick.",
+    "hashtags": [
+      "#thierryhenry",
+      "#football",
+      "#soccer",
+      "#premierleague"
+    ]
+  },
+  "instagram": {
+    "description": "When you have absolute zero pressure in the 90th minute.",
+    "hashtags": [
+      "#thierryhenry",
+      "#football",
+      "#arsenal",
+      "#legend"
+    ]
+  }
+}

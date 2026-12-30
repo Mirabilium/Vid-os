@@ -1,0 +1,192 @@
+{
+  "compteur": 3,
+  "accroches_testees": [
+    "Every defender studies Ronaldo's explosive acceleration.",
+    "Ronaldo decided to stop running fast during a quarter-final.",
+    "Half-speed Ronaldo scored a hat-trick effortlessly.",
+    "Defenders chase ghosts when Ronaldo moves in slow motion.",
+    "Ronaldo played the entire match in extreme slow motion."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+  "accroche": {
+    "petit": "Quarter-final match",
+    "grand": "Half-speed hat-trick",
+    "rester": "Why nobody could touch him"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Slow motion legend",
+      "grand": "Defenders ran past him"
+    },
+    "instagram": {
+      "petit": "Sunday league mood",
+      "grand": "That teammate who never runs"
+    }
+  },
+  "plans": [
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "texte": "Ronaldo walked while everyone else sprinted."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.3,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "etape": 1,
+      "texte": "First, center-backs flew past him into empty air."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.6,
+          "prof": 0.4,
+          "vers": 0.4,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.6,
+          0.4
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom",
+      "etape": 2,
+      "texte": "Then, the goalkeeper dived three seconds too early."
+    },
+    {
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "ronaldo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact",
+      "etape": 3,
+      "texte": "Finally, the entire defence retired from physics."
+    }
+  ],
+  "youtube": {
+    "titre": "Cristiano Ronaldo Played Entirely in Slow Motion",
+    "description": "When moving at half-speed becomes the ultimate tactical weapon.",
+    "hashtags": [
+      "#ronaldo",
+      "#championsleague",
+      "#football",
+      "#parody"
+    ]
+  },
+  "tiktok": {
+    "description": "Defenders never saw him coming because he arrived too late.",
+    "hashtags": [
+      "#ronaldo",
+      "#football",
+      "#soccer",
+      "#comedy"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that teammate who always plays in slow motion.",
+    "hashtags": [
+      "#ronaldo",
+      "#championsleague",
+      "#football",
+      "#soccer"
+    ]
+  }
+}

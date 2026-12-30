@@ -1,0 +1,224 @@
+{
+  "accroches_testees": [
+    "Big Dave moved the penalty spot ten yards.",
+    "No one saw Big Dave touch the penalty spot.",
+    "Big Dave brought the penalty spot into the six yard box.",
+    "Big Dave shifted the penalty spot right to the goal line.",
+    "Big Dave dragged the penalty spot inside the goal."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Penalty Spot That Moved",
+  "accroche": {
+    "petit": "Penalty spot",
+    "grand": "Moved ten yards",
+    "rester": "Misses the goal completely"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Sunday league",
+      "grand": "Cheating gone wrong"
+    },
+    "instagram": {
+      "petit": "That one teammate",
+      "grand": "Absolute Sunday league moment"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Big Dave dragged the penalty spot ten yards closer.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.45,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.45,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "The referee looked away for just one second.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "referee",
+          "x": 0.7,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "dispute",
+          "maillot": "#ffffff",
+          "short": "#000000",
+          "peau": "claire",
+          "cheveux": "gris",
+          "numero": false
+        },
+        {
+          "id": "big_dave",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "He placed the ball right on the goal line.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.6,
+          "action": "debout",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.8
+        ],
+        "a": "but",
+        "t": 0.2,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Big Dave stepped back and smashed it.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.6,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "And still missed the target completely.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "big_dave",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.2,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.1,
+        "lob": true
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Penalty Spot That Moved Ten Yards",
+    "description": "Big Dave thought he found the ultimate cheat code for Sunday league.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer",
+      "#funny"
+    ]
+  },
+  "tiktok": {
+    "description": "When you try to cheat in Sunday league and still miss.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer",
+      "#fail"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one teammate who would actually try this.",
+    "hashtags": [
+      "#sundayleague",
+      "#football",
+      "#soccer",
+      "#fail"
+    ]
+  }
+}

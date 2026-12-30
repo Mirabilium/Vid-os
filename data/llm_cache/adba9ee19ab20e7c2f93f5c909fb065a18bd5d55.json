@@ -1,0 +1,203 @@
+{
+  "accroches_testees": [
+    "Thierry Henry didn't wait for the wall to set up.",
+    "Two players faced the exact same wall in stoppage time.",
+    "One player argued for five minutes while Thierry Henry just walked away.",
+    "Thierry Henry stole the corner flag instead of taking the kick.",
+    "Every player waits for the whistle, except Thierry Henry."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "When Thierry Henry Stole the Corner Flag",
+  "accroche": {
+    "petit": "90th minute",
+    "grand": "Stoppage time wall",
+    "rester": "Why carry the flag"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Stoppage time",
+      "grand": "The ultimate time waste"
+    },
+    "instagram": {
+      "petit": "That one teammate",
+      "grand": "Who refuses to play normal"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Thierry Henry didn't wait for the wall to set up.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "marche",
+          "vers": 0.7,
+          "label": "THIERRY HENRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.8,
+          "de": 0,
+          "a": 0.8,
+          "gris": false,
+          "texte": "WALL"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Two players face the exact same defensive crisis.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "doute",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "THE ARGUER",
+          "couleur": "gris",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "marche",
+          "puis": "marche",
+          "vers": 0.72,
+          "label": "THE BUILDER",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One argues with the ref for five endless minutes.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pousse",
+          "puis": "agenouille",
+          "vers": 0.3,
+          "label": "THE ARGUER",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 1,
+          "texte": "5 MIN"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "While Thierry simply picks up the corner flag.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "pousse",
+          "puis": "marche",
+          "vers": 0.7,
+          "label": "THIERRY",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "chaine",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "FLAG"
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    },
+    {
+      "texte": "One stays stuck in place as the gray wall rises.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "pose_brique",
+          "puis": "debout",
+          "vers": 0.5,
+          "label": "STAGNANT",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.62,
+          "de": 0,
+          "a": 1,
+          "gris": true,
+          "texte": "BLOCKED"
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He walks away with it because rules are optional.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.2,
+          "pose": "marche",
+          "puis": "celebre",
+          "vers": 0.8,
+          "label": "THIERRY",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "accent": true,
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "When Thierry Henry Stole the Corner Flag",
+    "description": "Two players face the exact same wall in stoppage time. Only one redefines the rules.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football",
+      "#premierleague"
+    ]
+  },
+  "tiktok": {
+    "description": "When you refuse to play by standard rules in stoppage time.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who finds a loophole in every single stoppage time.",
+    "hashtags": [
+      "#thierryhenry",
+      "#arsenal",
+      "#football"
+    ]
+  }
+}

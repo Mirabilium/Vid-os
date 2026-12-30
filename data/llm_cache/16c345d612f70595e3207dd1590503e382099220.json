@@ -1,0 +1,220 @@
+{
+  "accroches_testees": [
+    "Erling Haaland touched the ball five times in ninety minutes and still walked away with the match ball.",
+    "Five touches in ninety minutes sounds like a disaster until the net starts shaking.",
+    "Erling Haaland spent eighty-nine minutes standing still before destroying the entire defense.",
+    "Most strikers demand fifty touches a game while Erling Haaland needs just five.",
+    "Erling Haaland ghosts for ninety minutes and still ruins your entire weekend."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "Haaland Touched The Ball Five Times Today",
+  "accroche": {
+    "petit": "Five touches",
+    "grand": "Match ball",
+    "rester": "Total silence"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Five touches",
+      "grand": "Zero mercy"
+    },
+    "instagram": {
+      "petit": "Five touches",
+      "grand": "Absolute ghost"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Erling Haaland touched the ball five times in ninety minutes and still walked away with the match ball.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "debout",
+          "puis": "frappe",
+          "vers": 0.7,
+          "label": "HAALAND",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.7,
+          "de": 0,
+          "a": 1,
+          "texte": "5"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "You demand fifty touches to feel involved.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.27,
+          "pose": "marche",
+          "puis": "doute",
+          "vers": 0.27,
+          "label": "DEMANDER",
+          "couleur": "blanc",
+          "taille": 1
+        },
+        {
+          "x": 0.72,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.72,
+          "label": "HAALAND",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.84,
+          "de": 0,
+          "a": 0.5,
+          "gris": false
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Dropping deep and leaving the penalty box empty.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "court",
+          "puis": "tete_basse",
+          "vers": 0.3,
+          "label": "ROAMING",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "but",
+          "x": 0.8,
+          "de": 0,
+          "a": 1
+        }
+      ],
+      "accent": false,
+      "effet": "impact"
+    },
+    {
+      "texte": "He spends eighty-nine minutes completely invisible.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.5,
+          "pose": "assis",
+          "puis": "assis",
+          "vers": 0.5,
+          "label": "GHOST",
+          "couleur": "gris",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "cercle",
+          "x": 0.5,
+          "de": 0,
+          "a": 0.89,
+          "texte": "89'"
+        }
+      ],
+      "accent": false,
+      "effet": "zoom"
+    },
+    {
+      "texte": "Building a wall of relentless off-ball runs.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.3,
+          "pose": "pose_brique",
+          "puis": "pose_brique",
+          "vers": 0.6,
+          "label": "BUILDING",
+          "couleur": "blanc",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "mur",
+          "x": 0.72,
+          "de": 0.2,
+          "a": 1,
+          "gris": false
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    },
+    {
+      "texte": "Before smashing home his only chance.",
+      "type": "scene",
+      "figures": [
+        {
+          "x": 0.4,
+          "pose": "frappe",
+          "puis": "celebre",
+          "vers": 0.6,
+          "label": "STRIKE",
+          "couleur": "rouge",
+          "taille": 1
+        }
+      ],
+      "objets": [
+        {
+          "type": "ballon",
+          "x": 0.6,
+          "de": 0,
+          "a": 1,
+          "texte": "GOAL"
+        }
+      ],
+      "accent": true,
+      "effet": "impact"
+    }
+  ],
+  "youtube": {
+    "titre": "Erling Haaland Touched The Ball Five Times Today",
+    "description": "Five touches in ninety minutes. How the ultimate striker destroys defenses without ever seeing the ball.",
+    "hashtags": [
+      "#Haaland",
+      "#ManchesterCity",
+      "#PremierLeague",
+      "#Football"
+    ]
+  },
+  "tiktok": {
+    "description": "Five touches is all it takes when you build the wall.",
+    "hashtags": [
+      "#Haaland",
+      "#ManCity",
+      "#Football",
+      "#Striker"
+    ]
+  },
+  "instagram": {
+    "description": "That one teammate who demands every pass while the ghost takes the match ball.",
+    "hashtags": [
+      "#Haaland",
+      "#ManchesterCity",
+      "#PremierLeague",
+      "#Soccer"
+    ]
+  }
+}
