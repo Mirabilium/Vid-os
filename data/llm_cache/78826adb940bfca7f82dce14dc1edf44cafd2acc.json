@@ -1,0 +1,189 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Swansea",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE HISTORIC PROOF",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "equipe": "A",
+          "n": 1,
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "equipe": "A",
+          "n": 28,
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "equipe": "A",
+          "n": 5,
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "equipe": "A",
+          "n": 6,
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "equipe": "A",
+          "n": 17,
+          "x": 90,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "equipe": "A",
+          "n": 14,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "equipe": "A",
+          "n": 26,
+          "x": 80,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "equipe": "A",
+          "n": 9,
+          "x": 50,
+          "y": 70
+        },
+        {
+          "id": "b1",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 4,
+          "x": 45,
+          "y": 80
+        },
+        {
+          "id": "b2",
+          "nom": "CB",
+          "equipe": "B",
+          "n": 5,
+          "x": 55,
+          "y": 80
+        }
+      ],
+      "texte": "You're the centre-back. You step up. *He waits*.",
+      "ballon": [
+        80,
+        60
+      ],
+      "focus": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "texte": "Then he cuts inside. Gone. How do you stop *that brilliance*?",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            75
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            45,
+            75
+          ]
+        }
+      ],
+      "ballon": "mahrez",
+      "focus": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "texte": "This Swansea win was different. Mahrez scored a *hat-trick*.",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            90
+          ]
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "*hat-trick*"
+    },
+    {
+      "type": "terrain",
+      "texte": "Clinical finishing. The counter-attacking machine was now *lethal*.",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            50,
+            95
+          ]
+        },
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            90
+          ]
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "*lethal*"
+    },
+    {
+      "type": "terrain",
+      "texte": "Leicester hit the top of the league. That's *the proof*.",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            50,
+            60
+          ]
+        }
+      ],
+      "ballon": "kante",
+      "choc": "*the proof*"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Clinical counter-attacks.",
+        "Mahrez takes control.",
+        "Top of the table.",
+        "Ready for the crash?"
+      ]
+    }
+  ]
+}

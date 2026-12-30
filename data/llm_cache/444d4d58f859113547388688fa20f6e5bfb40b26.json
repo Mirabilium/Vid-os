@@ -1,0 +1,235 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Ranieri's miracle wasn't luck, it was *pure discipline*.",
+      "type": "terrain",
+      "titre": "THE LASTING LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 75,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 25,
+          "y": 20
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 45,
+          "y": 40
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 55,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "opp1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 45,
+          "y": 90
+        },
+        {
+          "id": "opp2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 55,
+          "y": 90
+        }
+      ],
+      "ballon": [
+        50,
+        20
+      ],
+      "focus": "kante"
+    },
+    {
+      "texte": "Ferguson called Kante the best, and you see why.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            45,
+            55
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": [
+            55,
+            65
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": [
+        45,
+        55
+      ],
+      "titre": "KANTE'S ENGINE"
+    },
+    {
+      "texte": "He's the *absolute best* at winning it back.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            55,
+            65
+          ]
+        }
+      ],
+      "ballon": [
+        55,
+        65
+      ],
+      "titre": "BALL WINNER"
+    },
+    {
+      "texte": "Then, Vardy explodes into the space behind.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            50,
+            95
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "ligne_hj": true,
+      "ballon": "vardy",
+      "titre": "VARDY'S SPACE"
+    },
+    {
+      "texte": "Ranieri kept the *same lineup* every week.",
+      "type": "terrain",
+      "mouvements": [],
+      "titre": "CONSISTENCY"
+    },
+    {
+      "texte": "No Tinkerman games. Just pure trust.",
+      "type": "terrain",
+      "titre": "TRUST"
+    },
+    {
+      "texte": "Does this work today? Teams are smarter now.",
+      "type": "terrain",
+      "titre": "MODERN GAME"
+    },
+    {
+      "texte": "They don't bite on the trap anymore.",
+      "type": "terrain",
+      "titre": "EVOLUTION"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Compact defensive shape.",
+        "Rapid vertical transitions.",
+        "Elite clinical efficiency."
+      ]
+    },
+    {
+      "texte": "Leicester proved that defensive discipline topples giants.",
+      "type": "texte",
+      "lignes": [
+        "DISCIPLINE",
+        "TOPPLES",
+        "GIANTS"
+      ]
+    },
+    {
+      "texte": "Like, subscribe, and watch our deep dive on the 2016 tactical revolution.",
+      "type": "terrain",
+      "titre": "CTA",
+      "ballon": [
+        50,
+        50
+      ]
+    },
+    {
+      "texte": "Could a team pull this off in the Premier League again?",
+      "type": "terrain",
+      "titre": "YOUR TURN"
+    }
+  ]
+}

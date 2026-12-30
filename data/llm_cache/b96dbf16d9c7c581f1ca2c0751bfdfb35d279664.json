@@ -1,0 +1,172 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE LASTING LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "opp1",
+          "nom": "Opp1",
+          "n": 2,
+          "poste": "RB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "opp2",
+          "nom": "Opp2",
+          "n": 3,
+          "poste": "LB",
+          "x": 55,
+          "y": 80
+        },
+        {
+          "id": "opp3",
+          "nom": "Opp3",
+          "n": 4,
+          "poste": "CM",
+          "x": 45,
+          "y": 50
+        }
+      ],
+      "texte": "So, how'd they actually *pull it off*?",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "Ranieri kept the same guys every week.",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "ballon": "kante",
+      "choc": "*consistent starting lineup*"
+    },
+    {
+      "type": "terrain",
+      "texte": "You're the center-back, Vardy is already gone.",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": [
+            95,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "vardy",
+      "choc": "*exploit space*"
+    },
+    {
+      "type": "terrain",
+      "texte": "And Kanté? Ferguson called him the *best player* in the league.",
+      "focus": "kante",
+      "ballon": "kante"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Compact defensive shape.",
+        "Rapid vertical transitions.",
+        "Elite individual efficiency."
+      ]
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Could this *style* work today?",
+        "Probably not.",
+        "Teams learned."
+      ]
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Like the video.",
+        "Subscribe for more.",
+        "Check out my deep dive on the 2004 Arsenal defense."
+      ],
+      "cta": true
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Can any team *ever* repeat this?",
+        "What do you think?"
+      ]
+    }
+  ]
+}

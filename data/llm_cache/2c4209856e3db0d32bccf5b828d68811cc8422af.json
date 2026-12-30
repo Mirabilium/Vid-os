@@ -1,0 +1,226 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Low block",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Steve Walsh went to watch Ryan Mendes but found *raw talent* instead.",
+      "type": "terrain",
+      "titre": "THE MAHREZ FACTOR",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 35,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 45
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 60,
+          "y": 45
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 15,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "b1",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 45,
+          "y": 90
+        },
+        {
+          "id": "b2",
+          "nom": "Def",
+          "n": 3,
+          "poste": "CB",
+          "x": 55,
+          "y": 90
+        },
+        {
+          "id": "b3",
+          "nom": "Def",
+          "n": 4,
+          "poste": "LB",
+          "x": 30,
+          "y": 85
+        },
+        {
+          "id": "b4",
+          "nom": "Def",
+          "n": 5,
+          "poste": "RB",
+          "x": 70,
+          "y": 85
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "raw talent"
+    },
+    {
+      "texte": "Walsh noted poor defensive work. But that touch? *Pure magic*.",
+      "type": "terrain",
+      "ballon": "mahrez",
+      "focus": "mahrez",
+      "choc": "Pure magic"
+    },
+    {
+      "texte": "Ranieri took that raw spark. He refined it into a *priceless asset*.",
+      "type": "terrain",
+      "ballon": "mahrez",
+      "choc": "priceless asset"
+    },
+    {
+      "texte": "You're the centre-back. He's isolating you. *One-on-one*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            75,
+            75
+          ]
+        },
+        {
+          "id": "b2",
+          "a": [
+            60,
+            85
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": "b2",
+          "style": "danger"
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "One-on-one"
+    },
+    {
+      "texte": "He dips his shoulder. You shift your weight. *He's gone*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            85,
+            95
+          ]
+        },
+        {
+          "id": "b2",
+          "a": [
+            55,
+            80
+          ]
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "He's gone"
+    },
+    {
+      "texte": "When defenses sit deep, he kills them. *That's insane*.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 70,
+          "y": 70,
+          "w": 30,
+          "h": 30,
+          "couleur": "rouge",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "mahrez",
+      "choc": "That's insane"
+    },
+    {
+      "texte": "He forces you to commit. Then he finds the gap. *Every single time*.",
+      "type": "terrain",
+      "ballon": "mahrez",
+      "choc": "Every single time"
+    },
+    {
+      "texte": "Can you stop a player who thinks three moves ahead?",
+      "type": "terrain",
+      "ballon": "mahrez"
+    }
+  ]
+}

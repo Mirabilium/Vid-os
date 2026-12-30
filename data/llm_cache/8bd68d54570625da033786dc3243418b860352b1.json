@@ -1,0 +1,231 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053a0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "LURING THE PREY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 20,
+          "y": 15
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 20,
+          "y": 85
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "okaz",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 75,
+          "y": 50
+        },
+        {
+          "id": "b1",
+          "nom": "Opp",
+          "n": 2,
+          "poste": "RB",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "b2",
+          "nom": "Opp",
+          "n": 3,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "b3",
+          "nom": "Opp",
+          "n": 4,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "b4",
+          "nom": "Opp",
+          "n": 5,
+          "poste": "LB",
+          "x": 50,
+          "y": 20
+        }
+      ],
+      "texte": "You're the centre-back. Look at the space behind you.",
+      "choc": "*space behind*",
+      "ballon": "gk"
+    },
+    {
+      "type": "terrain",
+      "texte": "Leicester sits deep. They want you to commit bodies.",
+      "mouvements": [
+        {
+          "id": "b2",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "b3",
+          "x": 65,
+          "y": 40
+        }
+      ],
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 40,
+          "h": 60,
+          "couleur": "vert",
+          "label": "THE TRAP"
+        }
+      ],
+      "choc": "*commit bodies*",
+      "ballon": "gk"
+    },
+    {
+      "type": "terrain",
+      "texte": "Vardy starts his run. That's his *signature move*.",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "x": 95,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": [
+            95,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "choc": "*signature move*",
+      "ballon": "gk"
+    },
+    {
+      "type": "terrain",
+      "texte": "Defenders track him. Their line stretches.",
+      "mouvements": [
+        {
+          "id": "b2",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "b3",
+          "x": 85,
+          "y": 40
+        }
+      ],
+      "choc": "*line stretches*",
+      "ballon": "gk"
+    },
+    {
+      "type": "terrain",
+      "texte": "Constant pressure. Vardy creates chaos.",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "x": 90,
+          "y": 55
+        }
+      ],
+      "choc": "*creates chaos*",
+      "ballon": "gk"
+    },
+    {
+      "type": "terrain",
+      "texte": "Wait. What happens when the ball is lost?",
+      "choc": "*ball is lost*",
+      "ballon": "gk"
+    }
+  ]
+}

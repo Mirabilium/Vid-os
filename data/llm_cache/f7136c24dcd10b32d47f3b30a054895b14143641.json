@@ -1,0 +1,203 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester City",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponents",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "VARDY'S DEADLY SPACE",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "texte": "You're the centre-back, you're *holding the line*.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            90,
+            50
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            55,
+            40
+          ]
+        }
+      ],
+      "texte": "He's hunting. Gone.",
+      "choc": "*Gone.*",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 90,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "texte": "Kante fires it, Vardy *attacks the space*.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 90,
+          "y": 50
+        }
+      ],
+      "texte": "Why stay? He rejected Arsenal for this.",
+      "choc": "rejected *Arsenal*",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 90,
+          "y": 50
+        }
+      ],
+      "texte": "Possession ball doesn't fit his speed.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 90,
+          "y": 50
+        }
+      ],
+      "texte": "He broke the record, 11 games straight.",
+      "choc": "*record breaking*",
+      "ballon": "vardy"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "System built for speed.",
+        "Exploiting high lines.",
+        "Is this transition stoppable?"
+      ]
+    }
+  ]
+}

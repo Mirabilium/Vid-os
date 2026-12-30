@@ -1,0 +1,40 @@
+{
+  "id": "20261230-110439-long-analyse",
+  "keyword": "ANALYSE",
+  "test": false,
+  "created": "2026-12-30T11:04:39+00:00",
+  "status": "failed",
+  "step": "vérification des faits (tour 1)",
+  "videos": {},
+  "errors": [
+    {
+      "t": "2026-12-30T11:12:07+00:00",
+      "msg": "Aucun modèle Gemini n'a répondu: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)"
+    },
+    {
+      "t": "2026-12-30T11:23:00+00:00",
+      "msg": "Aucun modèle Gemini n'a répondu: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)"
+    },
+    {
+      "t": "2026-12-30T11:23:00+00:00",
+      "msg": "LLMError: aucun sujet n'a atteint le niveau exigé (faits 100 % prouvés et 95/100) : rien n'est publié"
+    }
+  ],
+  "llm_calls": 40,
+  "gh_run_id": "52736574529",
+  "long": true,
+  "sujet": null,
+  "heure": "2026-12-30T18:30:00+01:00",
+  "verifications": [
+    {
+      "adverse": false,
+      "verifiees": 0,
+      "refusees": 12
+    },
+    {
+      "adverse": true,
+      "verifiees": 0,
+      "refusees": 2
+    }
+  ]
+}

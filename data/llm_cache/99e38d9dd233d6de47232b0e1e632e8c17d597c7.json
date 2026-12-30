@@ -1,0 +1,236 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester City",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL ANCHORS",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 6,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "cm2",
+          "nom": "Drink",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "lw",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "opp1",
+          "nom": "Opp",
+          "n": 10,
+          "poste": "CM",
+          "x": 45,
+          "y": 50
+        },
+        {
+          "id": "opp2",
+          "nom": "Opp",
+          "n": 8,
+          "poste": "CM",
+          "x": 45,
+          "y": 55
+        }
+      ],
+      "texte": "You're the centre-back. Vardy is *pressing high*.",
+      "ballon": "vardy",
+      "focus": "vardy"
+    },
+    {
+      "type": "terrain",
+      "texte": "He sets the tempo, forcing the play.",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": "opp1",
+          "style": "danger"
+        }
+      ],
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "texte": "And look at this. Kante is *everywhere*.",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "focus": "kante",
+      "choc": "*everywhere*"
+    },
+    {
+      "type": "terrain",
+      "texte": "Ranieri joked about his lungs. That's insane.",
+      "stats": [
+        {
+          "label": "Stamina",
+          "valeur": "100",
+          "unite": "%"
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "If they step up, the lane opens.",
+      "zones": [
+        {
+          "x": 50,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "vert",
+          "label": "GAP"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "opp1",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "But they don't chase. They wait.",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            40,
+            50
+          ]
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "They're a *rigid shape*.",
+      "liens": [
+        [
+          "kante",
+          "cm2",
+          "cb1"
+        ],
+        [
+          "cb1",
+          "cb2",
+          "kante"
+        ]
+      ],
+      "choc": "*rigid shape*",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "Why don't they get pinned back?",
+      "ballon": "gk"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Vardy triggers the press.",
+        "Kante covers the gaps.",
+        "The team stays compact."
+      ]
+    }
+  ]
+}

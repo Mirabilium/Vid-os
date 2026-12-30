@@ -1,0 +1,223 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester City",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponents",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE FINAL LEGACY",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 75,
+          "y": 75
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 40,
+          "y": 75
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 60,
+          "y": 75
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 25,
+          "y": 75
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 15,
+          "y": 40
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "b1",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 45,
+          "y": 10
+        },
+        {
+          "id": "b2",
+          "nom": "Def",
+          "n": 3,
+          "poste": "CB",
+          "x": 55,
+          "y": 10
+        }
+      ],
+      "texte": "Leicester changed everything. Think about it, you're the centre-back, and look at this *tactical discipline*.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "titre": "CONSISTENT CORE",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            40,
+            40
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            45,
+            15
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "texte": "Ranieri kept a consistent starting line-up. Ferguson called Kante the *absolute best* player in the league.",
+      "ballon": "vardy",
+      "choc": "*absolute best*"
+    },
+    {
+      "type": "terrain",
+      "titre": "EXPLOITING THE SPACE",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            50,
+            5
+          ]
+        },
+        {
+          "id": "b2",
+          "a": [
+            55,
+            15
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 0,
+          "w": 40,
+          "h": 15,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Vardy's speed was lethal. The system relied on his ability to *exploit space* behind the line.",
+      "ballon": "vardy",
+      "choc": "*exploit space*"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Compact defensive shape.",
+        "Rapid vertical transitions.",
+        "Elite individual efficiency."
+      ],
+      "texte": "These three keys defined their historic run."
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "It's about simplicity.",
+        "Efficiency wins titles."
+      ],
+      "texte": "That's the lasting legacy."
+    },
+    {
+      "type": "terrain",
+      "titre": "SUBSCRIBE NOW",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 50
+        }
+      ],
+      "texte": "Like if you enjoyed this series, subscribe for more, and check out our deep dive on the Invincibles.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "texte",
+      "lignes": [
+        "Can this style",
+        "work in the",
+        "modern game today?"
+      ],
+      "texte": "So, tell me, could this low-block style actually survive in today's high-pressing era?"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE DEFENSIVE PARADOX",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 15
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 23,
+          "y": 15
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 8,
+          "y": 20
+        },
+        {
+          "id": "rm",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 60,
+          "y": 40
+        },
+        {
+          "id": "cm1",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 45,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 23,
+          "y": 35
+        },
+        {
+          "id": "lm",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LM",
+          "x": 8,
+          "y": 40
+        },
+        {
+          "id": "st1",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 45,
+          "y": 55
+        },
+        {
+          "id": "st2",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 23,
+          "y": 55
+        },
+        {
+          "id": "b1",
+          "nom": "CB",
+          "n": 4,
+          "poste": "CB",
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "b2",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 34,
+          "y": 80
+        }
+      ],
+      "texte": "Ranieri's four-four-two isn't just a formation, it's a *deliberate* choice."
+    },
+    {
+      "type": "terrain",
+      "texte": "Look at this. They don't press high. They *invite* the opponent closer.",
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            34,
+            60
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "b1",
+          "a": [
+            34,
+            60
+          ],
+          "style": "course"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Why? Because every meter they retreat, the space behind that high line grows.",
+      "zones": [
+        {
+          "x": 10,
+          "y": 40,
+          "w": 48,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "choc": "the space *grows*"
+    },
+    {
+      "type": "terrain",
+      "texte": "You're the centre-back. You see the gap, you *step* up to close it.",
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            34,
+            50
+          ]
+        }
+      ],
+      "focus": "b1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Suddenly, Vardy turns. The lane is wide open. It's *too* easy.",
+      "mouvements": [
+        {
+          "id": "st1",
+          "a": [
+            45,
+            65
+          ]
+        }
+      ],
+      "ballon": "st1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Ranieri's shape is compact. They don't chase, they wait for the *mistake*.",
+      "liens": [
+        [
+          "cm1",
+          "cm2"
+        ],
+        [
+          "rm",
+          "lm"
+        ]
+      ],
+      "choc": "wait for the *mistake*"
+    },
+    {
+      "type": "terrain",
+      "texte": "But wait. If they defend so deep, why don't they just get pinned back?",
+      "focus": "gk"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "The bait is set.",
+        "The trap is hungry.",
+        "Can they hold the line?"
+      ]
+    }
+  ]
+}

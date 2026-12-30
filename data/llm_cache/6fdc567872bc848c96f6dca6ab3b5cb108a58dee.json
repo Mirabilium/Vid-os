@@ -1,0 +1,430 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "VARDY'S DEADLY SPACE",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "texte": "You're the centre-back. Vardy is *hunting* you.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            50,
+            40
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": [
+            50,
+            40
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "He sprints. *Gone.* You're caught.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "texte": "Arsenal wanted him. But Vardy rejected them.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "zones": [
+        {
+          "x": 30,
+          "y": 10,
+          "w": 40,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "He needed *counter-attacking* space, not possession.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "texte": "He broke the record. Scoring in 11 straight games.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 50
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "id": "gk1",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "gk2",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        }
+      ],
+      "texte": "How? He forced you to track him. Then *he punished* you.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Vardy rejected Arsenal.",
+        "System built for his speed.",
+        "Perfect counter-attacking execution."
+      ]
+    }
+  ]
+}

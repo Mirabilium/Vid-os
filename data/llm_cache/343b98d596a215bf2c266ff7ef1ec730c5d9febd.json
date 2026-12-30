@@ -1,0 +1,225 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Vardy rejected Arsenal because he knew his *deadly pace* needed this system.",
+      "type": "terrain",
+      "titre": "THE PERFECT EXECUTIONER",
+      "pions": [
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB1",
+          "n": 4,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB2",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "cm2",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "lw",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "cb3",
+          "nom": "CB3",
+          "n": 6,
+          "poste": "CB",
+          "x": 30,
+          "y": 50
+        },
+        {
+          "id": "gk2",
+          "nom": "GK2",
+          "n": 1,
+          "poste": "GK",
+          "x": 95,
+          "y": 50
+        },
+        {
+          "id": "b1",
+          "nom": "Def1",
+          "n": 2,
+          "poste": "CB",
+          "x": 85,
+          "y": 40
+        },
+        {
+          "id": "b2",
+          "nom": "Def2",
+          "n": 3,
+          "poste": "CB",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "b3",
+          "nom": "Mid1",
+          "n": 6,
+          "poste": "CM",
+          "x": 70,
+          "y": 40
+        },
+        {
+          "id": "b4",
+          "nom": "Mid2",
+          "n": 8,
+          "poste": "CM",
+          "x": 70,
+          "y": 60
+        }
+      ],
+      "ballon": "kante",
+      "choc": "deadly pace"
+    },
+    {
+      "texte": "You're the centre-back, you're high up, and suddenly there's a *massive gap* behind.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 60,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "rouge",
+          "label": "VOID"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            90,
+            50
+          ]
+        }
+      ],
+      "choc": "massive gap"
+    },
+    {
+      "texte": "Vardy exploits that space. He's *always hunting*.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": [
+            95,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "vardy",
+      "choc": "always hunting"
+    },
+    {
+      "texte": "He broke the record for goals in *consecutive games*.",
+      "type": "texte",
+      "lignes": [
+        "11 GAMES",
+        "STREAK"
+      ]
+    },
+    {
+      "texte": "Is he just fast? No, he's a *tactical weapon*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            55,
+            50
+          ]
+        }
+      ],
+      "choc": "tactical weapon"
+    },
+    {
+      "texte": "The counter-attack is his home. Why change that for possession?",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "ballon": "vardy"
+    }
+  ]
+}

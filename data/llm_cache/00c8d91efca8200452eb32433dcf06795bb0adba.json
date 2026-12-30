@@ -1,0 +1,209 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE MAHREZ FACTOR",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 40,
+          "y": 30
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "albrighton",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 15,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 70
+        },
+        {
+          "id": "b1",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 45,
+          "y": 80
+        },
+        {
+          "id": "b2",
+          "nom": "Def",
+          "n": 3,
+          "poste": "CB",
+          "x": 55,
+          "y": 80
+        }
+      ],
+      "texte": "Steve Walsh went to scout Ryan Mendes. He found *pure magic* instead.",
+      "choc": "pure magic",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            95,
+            80
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": [
+            95,
+            80
+          ],
+          "style": "course"
+        }
+      ],
+      "texte": "Mahrez was raw. Poor defensive work, but *that touch*? Insane.",
+      "choc": "that touch",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "zones": [
+        {
+          "x": 75,
+          "y": 65,
+          "w": 25,
+          "h": 35,
+          "couleur": "vert",
+          "label": "ISOLATED"
+        }
+      ],
+      "texte": "Ranieri refined him. He turned raw talent into a *priceless asset*.",
+      "choc": "priceless asset",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "b1",
+          "a": "mahrez",
+          "style": "adverse"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            85,
+            70
+          ]
+        }
+      ],
+      "texte": "You're the centre-back. You step up. *He waits*.",
+      "choc": "He waits",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            65,
+            80
+          ]
+        }
+      ],
+      "texte": "Then he cuts inside. Gone. How do you stop *that brilliance*?",
+      "choc": "that brilliance",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Scout for raw skill.",
+        "Refine the defensive work.",
+        "Unlock the low block."
+      ]
+    }
+  ]
+}

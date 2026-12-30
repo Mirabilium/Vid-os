@@ -1,0 +1,216 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE DEFENSIVE PARADOX",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 55,
+          "y": 20
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 42,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 26,
+          "y": 20
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 13,
+          "y": 20
+        },
+        {
+          "id": "rm",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 55,
+          "y": 40
+        },
+        {
+          "id": "cm1",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 42,
+          "y": 40
+        },
+        {
+          "id": "cm2",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 26,
+          "y": 40
+        },
+        {
+          "id": "lm",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 13,
+          "y": 40
+        },
+        {
+          "id": "st1",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 42,
+          "y": 60
+        },
+        {
+          "id": "st2",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 26,
+          "y": 60
+        },
+        {
+          "id": "b1",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 42,
+          "y": 80
+        },
+        {
+          "id": "b2",
+          "nom": "Def",
+          "n": 3,
+          "poste": "CB",
+          "x": 26,
+          "y": 80
+        }
+      ],
+      "texte": "You're the center-back. Look at the space behind you.",
+      "ballon": "b1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Ranieri's four-four-two is *purposely* low.",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            42,
+            25
+          ]
+        }
+      ],
+      "focus": "cb1"
+    },
+    {
+      "type": "terrain",
+      "texte": "They invite the opponent, drawing them deep.",
+      "fleches": [
+        {
+          "de": "b1",
+          "a": [
+            42,
+            65
+          ]
+        }
+      ],
+      "ballon": "b1"
+    },
+    {
+      "type": "terrain",
+      "texte": "The pitch is massive. *Gone.*",
+      "zones": [
+        {
+          "x": 10,
+          "y": 30,
+          "w": 48,
+          "h": 30,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Why invite chaos? It's a calculated gamble.",
+      "liens": [
+        [
+          "st1",
+          "st2"
+        ]
+      ]
+    },
+    {
+      "type": "terrain",
+      "texte": "Kante recovers. The *trap* snaps shut.",
+      "mouvements": [
+        {
+          "id": "cm2",
+          "a": [
+            26,
+            50
+          ]
+        }
+      ],
+      "ballon": "cm2"
+    },
+    {
+      "type": "terrain",
+      "texte": "Vardy exploits the high line immediately.",
+      "mouvements": [
+        {
+          "id": "st1",
+          "a": [
+            42,
+            90
+          ]
+        }
+      ],
+      "ballon": "st1"
+    },
+    {
+      "type": "terrain",
+      "texte": "Is it just about speed? Think again.",
+      "etiquettes": [
+        {
+          "texte": "Wait.",
+          "sur": "st1"
+        }
+      ]
+    }
+  ]
+}

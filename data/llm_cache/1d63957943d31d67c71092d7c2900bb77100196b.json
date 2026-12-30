@@ -1,0 +1,312 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponents",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You’re the center-back. You’re *terrified*.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk1",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 30,
+          "y": 25
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 30,
+          "y": 45
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 45
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 10,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 35,
+          "y": 75
+        },
+        {
+          "id": "okazaki",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 45,
+          "y": 75
+        },
+        {
+          "id": "b1",
+          "nom": "Opp",
+          "n": 2,
+          "poste": "RB",
+          "x": 60,
+          "y": 80
+        },
+        {
+          "id": "b2",
+          "nom": "Opp",
+          "n": 3,
+          "poste": "CB",
+          "x": 45,
+          "y": 85
+        },
+        {
+          "id": "b3",
+          "nom": "Opp",
+          "n": 4,
+          "poste": "CB",
+          "x": 35,
+          "y": 85
+        },
+        {
+          "id": "b4",
+          "nom": "Opp",
+          "n": 5,
+          "poste": "LB",
+          "x": 10,
+          "y": 80
+        },
+        {
+          "id": "b5",
+          "nom": "Opp",
+          "n": 6,
+          "poste": "CM",
+          "x": 50,
+          "y": 65
+        },
+        {
+          "id": "b6",
+          "nom": "Opp",
+          "n": 7,
+          "poste": "CM",
+          "x": 25,
+          "y": 65
+        },
+        {
+          "id": "b7",
+          "nom": "Opp",
+          "n": 8,
+          "poste": "RW",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "b8",
+          "nom": "Opp",
+          "n": 9,
+          "poste": "LW",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "b9",
+          "nom": "Opp",
+          "n": 10,
+          "poste": "AM",
+          "x": 35,
+          "y": 55
+        },
+        {
+          "id": "b10",
+          "nom": "Opp",
+          "n": 11,
+          "poste": "ST",
+          "x": 35,
+          "y": 95
+        },
+        {
+          "id": "gk2",
+          "nom": "Opp",
+          "n": 12,
+          "poste": "GK",
+          "x": 35,
+          "y": 100
+        }
+      ],
+      "ballon": [
+        35,
+        75
+      ],
+      "titre": "THE TACTICAL FLAW"
+    },
+    {
+      "texte": "Look at Mahrez. He waits. He feints inside.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            65
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": [
+            50,
+            65
+          ],
+          "style": "course"
+        }
+      ],
+      "ballon": "mahrez",
+      "titre": "HE WAITS"
+    },
+    {
+      "texte": "Gone. One touch, he’s *past the defender*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            85
+          ]
+        },
+        {
+          "id": "b1",
+          "a": [
+            60,
+            75
+          ]
+        }
+      ],
+      "ballon": "mahrez",
+      "titre": "CLINICAL FINISHING"
+    },
+    {
+      "texte": "But relying on heavy pressing and fast counters is risky.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            35,
+            55
+          ]
+        }
+      ],
+      "ballon": "kante",
+      "titre": "THE RISK"
+    },
+    {
+      "texte": "Teams stopped pushing up. They *sat deep*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "b2",
+          "a": [
+            45,
+            90
+          ]
+        },
+        {
+          "id": "b3",
+          "a": [
+            35,
+            90
+          ]
+        }
+      ],
+      "ballon": [
+        35,
+        75
+      ],
+      "titre": "SITTING DEEP"
+    },
+    {
+      "texte": "Leicester had no Plan B. No possession, no *alternative style*.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "drink",
+          "a": [
+            35,
+            50
+          ]
+        }
+      ],
+      "ballon": "drink",
+      "titre": "THE GAP"
+    },
+    {
+      "texte": "When the space disappears, does the *system break*?",
+      "type": "liste",
+      "items": [
+        "Predictability kills.",
+        "Personnel dependency.",
+        "Possession vacuum."
+      ]
+    }
+  ]
+}

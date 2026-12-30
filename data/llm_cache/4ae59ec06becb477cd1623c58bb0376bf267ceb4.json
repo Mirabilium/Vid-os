@@ -1,0 +1,185 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE LURE",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 15,
+          "y": 35
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 15,
+          "y": 65
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "b1",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "b2",
+          "nom": "Def",
+          "n": 3,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "texte": "You're the center-back. You see the *box empty*.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            60,
+            40
+          ]
+        },
+        {
+          "id": "b2",
+          "a": [
+            60,
+            60
+          ]
+        }
+      ],
+      "texte": "So you step up. That's the trap.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            45,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": "b1",
+          "style": "danger"
+        }
+      ],
+      "texte": "Vardy starts *moving*. He's hunting.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "b1",
+          "a": [
+            45,
+            40
+          ]
+        }
+      ],
+      "texte": "He forces you to track him. He's *stretching* you.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "zones": [
+        {
+          "x": 45,
+          "y": 45,
+          "w": 15,
+          "h": 10,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "texte": "Gone. The space appears.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": [
+            55,
+            50
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "Now, what happens if they *lose the ball*?",
+      "ballon": "kante"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Invite the pressure.",
+        "Stretch the structure.",
+        "Wait for the mistake."
+      ]
+    }
+  ]
+}

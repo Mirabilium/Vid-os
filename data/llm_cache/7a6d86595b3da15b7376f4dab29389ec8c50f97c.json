@@ -1,0 +1,185 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Swansea",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE HISTORIC PROOF",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 35,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "s1",
+          "nom": "CB",
+          "n": 2,
+          "poste": "CB",
+          "x": 45,
+          "y": 90
+        },
+        {
+          "id": "s2",
+          "nom": "CB",
+          "n": 3,
+          "poste": "CB",
+          "x": 55,
+          "y": 90
+        },
+        {
+          "id": "s3",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 98
+        }
+      ],
+      "texte": "You're at the Liberty Stadium. Swansea's backline is high. *They're asking for trouble*.",
+      "ballon": [
+        50,
+        40
+      ]
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "focus": "mahrez",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            85,
+            75
+          ]
+        }
+      ],
+      "texte": "Mahrez picks the ball up deep. He sees the space. *He's pure venom*.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": [
+            50,
+            80
+          ],
+          "style": "passe"
+        }
+      ],
+      "texte": "He waits for Vardy to drag the center-backs away. *The gap opens*.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            65,
+            80
+          ]
+        }
+      ],
+      "texte": "Mahrez sprints into the hole. He's *gone*.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": "mahrez",
+          "style": "passe"
+        }
+      ],
+      "texte": "Vardy slips it back. One touch. *Clinical*.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": [
+            50,
+            98
+          ],
+          "style": "tir"
+        }
+      ],
+      "texte": "Mahrez nets his hat-trick. Leicester hit the top. *That's the title*.",
+      "ballon": [
+        50,
+        98
+      ]
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Defend deep.",
+        "Wait for the trigger.",
+        "Punish the space.",
+        "Is this really sustainable?"
+      ]
+    }
+  ]
+}

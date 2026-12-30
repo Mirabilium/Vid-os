@@ -1,0 +1,201 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL FLAW",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": "5",
+          "poste": "CB",
+          "x": 20,
+          "y": 30
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": "6",
+          "poste": "CB",
+          "x": 20,
+          "y": 70
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": "14",
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": "26",
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": "9",
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "opp1",
+          "nom": "Opp",
+          "n": "2",
+          "poste": "RB",
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "opp2",
+          "nom": "Opp",
+          "n": "3",
+          "poste": "LB",
+          "x": 60,
+          "y": 80
+        },
+        {
+          "id": "opp3",
+          "nom": "Opp",
+          "n": "4",
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "opp4",
+          "nom": "Opp",
+          "n": "5",
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "texte": "So, *the low-block* is working perfectly.",
+      "choc": "the low-block",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "titre": "PREDICTABLE PATTERNS",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "texte": "Kante wins it, feeds Vardy. Gone.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "titre": "ADAPTATION STARTS",
+      "mouvements": [
+        {
+          "id": "opp3",
+          "a": [
+            70,
+            40
+          ]
+        },
+        {
+          "id": "opp4",
+          "a": [
+            70,
+            60
+          ]
+        }
+      ],
+      "texte": "But look at this. The opponents *drop deeper*.",
+      "choc": "drop deeper",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "titre": "NO POSSESSION",
+      "zones": [
+        {
+          "x": 30,
+          "y": 20,
+          "w": 20,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "NO SPACE"
+        }
+      ],
+      "texte": "Suddenly, there's no room behind. You're the centre-back, you don't bite.",
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "titre": "SYSTEM DEPENDENCY",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            65,
+            50
+          ]
+        }
+      ],
+      "texte": "Leicester relies on Mahrez's magic. Ranieri's system is *too rigid*.",
+      "choc": "too rigid",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "titre": "THE WALL",
+      "liens": [
+        [
+          "opp3",
+          "opp4",
+          "opp1"
+        ]
+      ],
+      "texte": "If they don't counter, they struggle. Can they break a set defense?",
+      "ballon": "kante"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Teams stopped pushing up.",
+        "The counter-attack lost its edge.",
+        "Lack of creative alternatives."
+      ]
+    }
+  ]
+}

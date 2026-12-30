@@ -1,0 +1,225 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053a0"
+    },
+    "B": {
+      "nom": "Opposition",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE IMPOSSIBLE TRAP",
+      "texte": "Five thousand to one odds, and yet they *shattered* the league.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 20,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 20,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 30
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "albrighton",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "okazaki",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "opp1",
+          "nom": "Opp",
+          "n": 2,
+          "poste": "DF",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "id": "opp2",
+          "nom": "Opp",
+          "n": 3,
+          "poste": "DF",
+          "x": 90,
+          "y": 70
+        },
+        {
+          "id": "opp3",
+          "nom": "Opp",
+          "n": 4,
+          "poste": "DF",
+          "x": 95,
+          "y": 40
+        },
+        {
+          "id": "opp4",
+          "nom": "Opp",
+          "n": 5,
+          "poste": "DF",
+          "x": 95,
+          "y": 60
+        }
+      ],
+      "ballon": [
+        80,
+        50
+      ],
+      "choc": "shattered"
+    },
+    {
+      "texte": "Leicester finished with eighty-one points, but they didn't dominate possession.",
+      "type": "terrain",
+      "pions": [],
+      "ballon": [
+        40,
+        50
+      ],
+      "choc": "eighty-one points"
+    },
+    {
+      "texte": "They let you have the ball.",
+      "type": "terrain",
+      "pions": [],
+      "mouvements": [
+        {
+          "id": "opp1",
+          "a": [
+            60,
+            30
+          ]
+        },
+        {
+          "id": "opp2",
+          "a": [
+            60,
+            70
+          ]
+        }
+      ],
+      "ballon": [
+        60,
+        30
+      ]
+    },
+    {
+      "texte": "You're the center-back, and you think you're safe.",
+      "type": "terrain",
+      "pions": [],
+      "focus": "opp3",
+      "choc": "you're *safe*"
+    },
+    {
+      "texte": "Wait. The space behind you is a *deadly* mirage.",
+      "type": "terrain",
+      "pions": [],
+      "zones": [
+        {
+          "x": 60,
+          "y": 20,
+          "w": 30,
+          "h": 60,
+          "couleur": "rouge",
+          "label": "MIRAGE"
+        }
+      ],
+      "choc": "deadly"
+    },
+    {
+      "texte": "If you want to see the game like a coach, leave a like and subscribe.",
+      "type": "texte",
+      "lignes": [
+        "COACH'S VIEW",
+        "LIKE & SUBSCRIBE"
+      ],
+      "cta": true
+    },
+    {
+      "texte": "How did they sustain this for an entire season?",
+      "type": "terrain",
+      "pions": [],
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "danger"
+        }
+      ]
+    }
+  ]
+}

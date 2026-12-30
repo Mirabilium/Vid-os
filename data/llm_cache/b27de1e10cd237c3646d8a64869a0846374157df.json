@@ -1,0 +1,244 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester City",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Swansea City",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE HISTORIC PROOF",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 35,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 80,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "def1",
+          "nom": "Swansea",
+          "n": 2,
+          "poste": "CB",
+          "x": 45,
+          "y": 80
+        },
+        {
+          "id": "def2",
+          "nom": "Swansea",
+          "n": 3,
+          "poste": "CB",
+          "x": 55,
+          "y": 80
+        },
+        {
+          "id": "gk2",
+          "nom": "Fabianski",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        }
+      ],
+      "texte": "This win against Swansea changed everything. You're the centre-back, *you're terrified*.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 80,
+          "y": 60
+        },
+        {
+          "id": "def1",
+          "nom": "Swansea",
+          "n": 2,
+          "poste": "CB",
+          "x": 75,
+          "y": 70
+        }
+      ],
+      "texte": "Look at Mahrez. He waits. He *feints inside*.",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            70,
+            70
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "mahrez",
+          "a": "def1",
+          "style": "adverse"
+        }
+      ],
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 70,
+          "y": 70
+        },
+        {
+          "id": "def1",
+          "nom": "Swansea",
+          "n": 2,
+          "poste": "CB",
+          "x": 75,
+          "y": 70
+        }
+      ],
+      "texte": "Gone. One touch, he's past the defender.",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            60,
+            80
+          ]
+        }
+      ],
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 60,
+          "y": 80
+        },
+        {
+          "id": "gk2",
+          "nom": "Fabianski",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 95
+        }
+      ],
+      "texte": "That's *clinical finishing* at its peak.",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            50,
+            90
+          ]
+        }
+      ],
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 50,
+          "y": 90
+        }
+      ],
+      "texte": "A hat-trick. Leicester hit the top spot.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 50,
+          "y": 90
+        }
+      ],
+      "texte": "Why was this the turning point? It proved the *low-block works*.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Clinical counter-attacks.",
+        "Mahrez becomes elite.",
+        "Top of the table.",
+        "The tactical flaw?"
+      ]
+    }
+  ]
+}

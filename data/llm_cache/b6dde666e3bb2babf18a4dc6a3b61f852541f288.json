@@ -1,0 +1,231 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE TACTICAL FLAW",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 10,
+          "y": 30
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 40,
+          "y": 30
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "drink",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 80,
+          "y": 60
+        },
+        {
+          "id": "alb",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LW",
+          "x": 20,
+          "y": 60
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "opp1",
+          "nom": "Def",
+          "n": 1,
+          "poste": "CB",
+          "x": 40,
+          "y": 90
+        },
+        {
+          "id": "opp2",
+          "nom": "Def",
+          "n": 2,
+          "poste": "CB",
+          "x": 60,
+          "y": 90
+        }
+      ],
+      "texte": "You're the centre-back, *terrified* of Vardy.",
+      "ballon": [
+        50,
+        80
+      ]
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            80,
+            70
+          ]
+        },
+        {
+          "id": "opp1",
+          "a": [
+            40,
+            85
+          ]
+        }
+      ],
+      "texte": "But look at Mahrez. He waits. He *feints inside*.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "mahrez",
+          "a": [
+            60,
+            70
+          ]
+        }
+      ],
+      "texte": "Gone. One touch, he's past the defender.",
+      "ballon": "mahrez"
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            40,
+            60
+          ]
+        }
+      ],
+      "texte": "That's *clinical finishing* at its peak.",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "kante",
+          "a": [
+            50,
+            50
+          ]
+        },
+        {
+          "id": "drink",
+          "a": [
+            50,
+            60
+          ]
+        }
+      ],
+      "texte": "Wait. Why did this system fade?",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "opp1",
+          "a": [
+            50,
+            70
+          ]
+        },
+        {
+          "id": "opp2",
+          "a": [
+            50,
+            70
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 20,
+          "y": 60,
+          "w": 60,
+          "h": 20,
+          "couleur": "rouge",
+          "label": "PREDICTABLE"
+        }
+      ],
+      "texte": "Teams stopped falling for the *counter-attack* trap.",
+      "ballon": "opp1"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Reliance on specific personnel.",
+        "Lack of possession-based alternatives.",
+        "Can you win without the ball forever?"
+      ],
+      "texte": "Ranieri helped them adapt, but was it enough?"
+    }
+  ]
+}

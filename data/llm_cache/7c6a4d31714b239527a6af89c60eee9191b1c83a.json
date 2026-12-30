@@ -1,0 +1,157 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Look at Leicester. They sit deep, *baiting* the opponent to push up.",
+      "type": "terrain",
+      "titre": "THE BAIT",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 5,
+          "y": 50
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 80,
+          "y": 50
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 65,
+          "y": 80
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 50,
+          "y": 40
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "ballon": [
+        50,
+        50
+      ]
+    },
+    {
+      "texte": "You're the center-back. Vardy is *drifting* behind you. What do you do?",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            60,
+            50
+          ]
+        }
+      ],
+      "fleches": [
+        {
+          "de": "vardy",
+          "a": [
+            60,
+            50
+          ],
+          "style": "course"
+        }
+      ],
+      "focus": "vardy",
+      "titre": "THE STRETCH"
+    },
+    {
+      "texte": "He forces you to track back. Suddenly, there's *massive space* in midfield.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 30,
+          "y": 30,
+          "w": 20,
+          "h": 40,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "fleches": [
+        {
+          "de": "cb1",
+          "a": [
+            70,
+            40
+          ],
+          "style": "course"
+        }
+      ],
+      "titre": "OPENING LANES"
+    },
+    {
+      "texte": "They wait. They don't chase. That's *insane* discipline.",
+      "type": "terrain",
+      "focus": "kante",
+      "titre": "THE PATIENCE"
+    },
+    {
+      "texte": "Then, the ball is lost. Vardy *explodes* into the gap. Gone.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            85,
+            50
+          ]
+        }
+      ],
+      "ballon": "vardy",
+      "titre": "THE TRIGGER"
+    },
+    {
+      "texte": "If they're pinned so deep, why don't they just get *suffocated*?",
+      "type": "terrain",
+      "titre": "THE QUESTION"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Invite the pressure.",
+        "Stretch with Vardy.",
+        "Wait for the error."
+      ]
+    }
+  ]
+}

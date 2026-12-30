@@ -1,0 +1,179 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053A0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#FFFFFF"
+    }
+  },
+  "plans": [
+    {
+      "type": "terrain",
+      "titre": "THE KANTE CATALYST",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": 1,
+          "poste": "GK",
+          "x": 50,
+          "y": 5
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": 5,
+          "poste": "CB",
+          "x": 40,
+          "y": 20
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": 6,
+          "poste": "CB",
+          "x": 60,
+          "y": 20
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": 3,
+          "poste": "LB",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": 2,
+          "poste": "RB",
+          "x": 90,
+          "y": 20
+        },
+        {
+          "id": "cm1",
+          "nom": "CM",
+          "n": 8,
+          "poste": "CM",
+          "x": 40,
+          "y": 35
+        },
+        {
+          "id": "cm2",
+          "nom": "CM",
+          "n": 4,
+          "poste": "CM",
+          "x": 60,
+          "y": 35
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 50,
+          "y": 50
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RW",
+          "x": 80,
+          "y": 70
+        },
+        {
+          "id": "lw",
+          "nom": "LW",
+          "n": 11,
+          "poste": "LW",
+          "x": 20,
+          "y": 70
+        }
+      ],
+      "texte": "You're the centre-back. You see the *box empty*. So you step up.",
+      "choc": "box *empty*",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "That's the trap. Vardy starts *moving*. He's hunting.",
+      "choc": "starts *moving*",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            50,
+            95
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            40,
+            40
+          ]
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "He forces you to track him. He's *stretching* you. Gone.",
+      "choc": "*stretching*",
+      "mouvements": [
+        {
+          "id": "cb1",
+          "a": [
+            50,
+            80
+          ]
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "The space appears. Now, what happens if they *lose the ball*?",
+      "choc": "*lose the ball*",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "Kanté is a cheat code. He's an *extra half man* on the pitch.",
+      "choc": "*extra half man*",
+      "focus": "kante",
+      "ballon": "kante"
+    },
+    {
+      "type": "terrain",
+      "texte": "He regains possession and *launches vertical* passes instantly.",
+      "choc": "*launches vertical*",
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "ballon": "vardy"
+    },
+    {
+      "type": "terrain",
+      "texte": "Why is this phase impossible to stop? Wait.",
+      "ballon": "vardy"
+    }
+  ]
+}

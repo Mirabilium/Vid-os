@@ -1,0 +1,165 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#0053a0"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "texte": "You're the centre-back. You see the *box empty*. So you step up. That's the trap.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "cb1",
+          "nom": "CB",
+          "n": "5",
+          "poste": "CB",
+          "x": 25,
+          "y": 30
+        },
+        {
+          "id": "cb2",
+          "nom": "CB",
+          "n": "6",
+          "poste": "CB",
+          "x": 43,
+          "y": 30
+        },
+        {
+          "id": "lb",
+          "nom": "LB",
+          "n": "3",
+          "poste": "LB",
+          "x": 8,
+          "y": 30
+        },
+        {
+          "id": "rb",
+          "nom": "RB",
+          "n": "2",
+          "poste": "RB",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "kante",
+          "nom": "Kante",
+          "n": "14",
+          "poste": "CM",
+          "x": 34,
+          "y": 50
+        },
+        {
+          "id": "vardy",
+          "nom": "Vardy",
+          "n": "9",
+          "poste": "ST",
+          "x": 34,
+          "y": 70
+        },
+        {
+          "id": "mahrez",
+          "nom": "Mahrez",
+          "n": "26",
+          "poste": "RW",
+          "x": 55,
+          "y": 70
+        },
+        {
+          "id": "gka",
+          "nom": "GK",
+          "n": "1",
+          "poste": "GK",
+          "x": 34,
+          "y": 95
+        }
+      ],
+      "titre": "THE KANTE CATALYST",
+      "choc": "the box *empty*",
+      "ballon": "kante"
+    },
+    {
+      "texte": "Vardy starts moving. He's hunting. He forces you to track him. He's *stretching* you.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "vardy",
+          "a": [
+            34,
+            40
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            25,
+            45
+          ]
+        }
+      ],
+      "choc": "*stretching*",
+      "ballon": "kante"
+    },
+    {
+      "texte": "Gone. The space appears.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 20,
+          "y": 40,
+          "w": 30,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": "kante"
+    },
+    {
+      "texte": "Now, what happens if they lose the ball? Wait. Kante is everywhere.",
+      "type": "terrain",
+      "focus": "kante",
+      "faits": [
+        "F19",
+        "F22"
+      ],
+      "choc": "Kante is *everywhere*",
+      "ballon": "kante"
+    },
+    {
+      "texte": "He's an *extra half man*. He regains possession and launches. That's insane.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "kante",
+          "a": "vardy",
+          "style": "passe"
+        }
+      ],
+      "choc": "*extra half man*",
+      "ballon": "vardy"
+    },
+    {
+      "texte": "Why is this transition impossible to stop?",
+      "type": "liste",
+      "items": [
+        "Immediate verticality.",
+        "Constant defensive pressure.",
+        "The space between lines."
+      ]
+    }
+  ]
+}

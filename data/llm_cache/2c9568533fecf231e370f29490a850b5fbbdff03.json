@@ -1,0 +1,292 @@
+{
+  "equipes": {
+    "A": {
+      "nom": "Leicester",
+      "couleur": "#003090"
+    },
+    "B": {
+      "nom": "Opponent",
+      "couleur": "#ffffff"
+    }
+  },
+  "plans": [
+    {
+      "titre": "THE DEFENSIVE PARADOX",
+      "texte": "You're deep in your half, inviting the *entire* world inside.",
+      "type": "terrain",
+      "pions": [
+        {
+          "id": "gk",
+          "nom": "Schmeichel",
+          "n": 1,
+          "poste": "GK",
+          "x": 34,
+          "y": 5
+        },
+        {
+          "id": "lb",
+          "nom": "Fuchs",
+          "n": 28,
+          "poste": "LB",
+          "x": 8,
+          "y": 30
+        },
+        {
+          "id": "cb1",
+          "nom": "Morgan",
+          "n": 5,
+          "poste": "CB",
+          "x": 28,
+          "y": 25
+        },
+        {
+          "id": "cb2",
+          "nom": "Huth",
+          "n": 6,
+          "poste": "CB",
+          "x": 40,
+          "y": 25
+        },
+        {
+          "id": "rb",
+          "nom": "Simpson",
+          "n": 17,
+          "poste": "RB",
+          "x": 60,
+          "y": 30
+        },
+        {
+          "id": "lm",
+          "nom": "Albrighton",
+          "n": 11,
+          "poste": "LM",
+          "x": 8,
+          "y": 50
+        },
+        {
+          "id": "cm1",
+          "nom": "Kante",
+          "n": 14,
+          "poste": "CM",
+          "x": 28,
+          "y": 50
+        },
+        {
+          "id": "cm2",
+          "nom": "Drinkwater",
+          "n": 4,
+          "poste": "CM",
+          "x": 40,
+          "y": 50
+        },
+        {
+          "id": "rm",
+          "nom": "Mahrez",
+          "n": 26,
+          "poste": "RM",
+          "x": 60,
+          "y": 50
+        },
+        {
+          "id": "st1",
+          "nom": "Vardy",
+          "n": 9,
+          "poste": "ST",
+          "x": 28,
+          "y": 70
+        },
+        {
+          "id": "st2",
+          "nom": "Okazaki",
+          "n": 20,
+          "poste": "ST",
+          "x": 40,
+          "y": 70
+        },
+        {
+          "id": "opp1",
+          "nom": "FW",
+          "n": 9,
+          "poste": "ST",
+          "x": 34,
+          "y": 90
+        },
+        {
+          "id": "opp2",
+          "nom": "AM",
+          "n": 10,
+          "poste": "AM",
+          "x": 34,
+          "y": 80
+        }
+      ],
+      "ballon": [
+        34,
+        90
+      ],
+      "choc": "entire"
+    },
+    {
+      "texte": "Ranieri wants them high. *He* *wants* the chaos.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "opp1",
+          "a": [
+            34,
+            40
+          ]
+        },
+        {
+          "id": "cb1",
+          "a": [
+            28,
+            20
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ],
+      "choc": "He wants"
+    },
+    {
+      "texte": "It looks like a suicide mission. *It's* *not*.",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 10,
+          "y": 40,
+          "w": 48,
+          "h": 20,
+          "couleur": "vert",
+          "label": "SPACE"
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ],
+      "choc": "It's not"
+    },
+    {
+      "texte": "See this 4-4-2? It's a *compact* *spring*.",
+      "type": "terrain",
+      "liens": [
+        [
+          "lb",
+          "cb1"
+        ],
+        [
+          "cb1",
+          "cb2"
+        ],
+        [
+          "cb2",
+          "rb"
+        ]
+      ],
+      "ballon": [
+        34,
+        40
+      ],
+      "choc": "compact spring"
+    },
+    {
+      "texte": "They don't press. They just *wait* for the trigger.",
+      "type": "terrain",
+      "mouvements": [
+        {
+          "id": "cm1",
+          "a": [
+            28,
+            45
+          ]
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ],
+      "choc": "wait"
+    },
+    {
+      "texte": "As soon as the ball enters, Kante strikes. *Gone*.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "opp1",
+          "style": "danger"
+        }
+      ],
+      "ballon": [
+        34,
+        40
+      ],
+      "choc": "Gone"
+    },
+    {
+      "texte": "They create space behind the opponent. Why?",
+      "type": "terrain",
+      "zones": [
+        {
+          "x": 5,
+          "y": 70,
+          "w": 58,
+          "h": 30,
+          "couleur": "vert",
+          "label": "VARDY'S YARD"
+        }
+      ],
+      "ballon": [
+        28,
+        45
+      ]
+    },
+    {
+      "texte": "Because speed kills. And Vardy is *always* *there*.",
+      "type": "terrain",
+      "fleches": [
+        {
+          "de": "cm1",
+          "a": "st1",
+          "style": "passe"
+        }
+      ],
+      "mouvements": [
+        {
+          "id": "st1",
+          "a": [
+            28,
+            90
+          ]
+        }
+      ],
+      "ballon": [
+        28,
+        90
+      ],
+      "choc": "always there"
+    },
+    {
+      "texte": "So why risk the low block?",
+      "type": "liste",
+      "items": [
+        "Invite the pressure.",
+        "Stretch the field.",
+        "Exploit the transition."
+      ]
+    },
+    {
+      "texte": "Is this just about speed? *Think* *again*.",
+      "type": "terrain",
+      "focus": "st2",
+      "ballon": [
+        28,
+        90
+      ]
+    }
+  ]
+}
