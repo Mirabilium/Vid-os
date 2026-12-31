@@ -46,10 +46,10 @@ def _objet(data, prompt: str):
     return data
 
 
-def _thumb(path: str) -> bytes:
-    """Miniature JPEG (512 px de large) pour l'envoyer à Gemini sans gaspiller de quota."""
+def _thumb(path: str, largeur: int = 512) -> bytes:
+    """Miniature JPEG (512 px de large par défaut) pour l'envoyer à Gemini sans gaspiller de quota."""
     import subprocess
-    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=512:-2", "-frames:v", "1",
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"scale={largeur}:-2", "-frames:v", "1",
                         "-q:v", "4", "-f", "image2pipe", "-vcodec", "mjpeg", "-"], capture_output=True)
     if r.returncode != 0 or not r.stdout:
         raise LLMError(f"miniature impossible : {path}")
@@ -78,7 +78,7 @@ _ko: dict[str, int] = {}   # échecs (délai dépassé / 5xx) par modèle pendan
 
 def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0.9, use_cache=True,
         images: list[str] | None = None, timeout: int = 90, leger: bool = False, langue: bool = True,
-        video: str | None = None, fps: float = 1.0) -> dict:
+        video: str | None = None, fps: float = 1.0, largeur: int = 512) -> dict:
     """Envoie un prompt (+ images éventuelles), renvoie un objet JSON.
     grounded=True active la recherche Google (vérif des faits).
     leger=True : tâche simple, on garde le petit quota des meilleurs modèles pour écrire et juger.
@@ -91,7 +91,7 @@ def ask(prompt: str, *, run=None, grounded: bool = False, temperature: float = 0
         raise LLMError("GEMINI_API_KEY manquante (voir docs/API_CONFIGURATION.md)")
     img_parts = []
     for ip in images or []:
-        b = _thumb(ip)
+        b = _thumb(ip, largeur)
         img_parts.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(b).decode()}})
     ih = hashlib.sha1("".join(p["inlineData"]["data"] for p in img_parts).encode()).hexdigest()
     if video:

@@ -159,6 +159,43 @@ JSON : {{"notes":[{{"n":0,"note":0,"defaut":"une phrase"}}]}}""", 0.2)
     return m
 
 
+ok = lambda k, v, defaut=None: v if v in CAT[k] else defaut
+num = lambda v, a, b, e: min(b, max(a, float(v))) if isinstance(v, (int, float)) and not isinstance(v, bool) else e
+court = lambda s, m: str(s).strip()[:m] if s and str(s).strip().lower() not in ("null", "none") else None
+
+
+def nettoyer(T: dict, p: dict, l: str, a: float = 0) -> dict | None:
+    """Un plan proposé par l'IA -> un plan que le moteur sait jouer. Hors catalogue = jeté ou réparé. None = plan vide."""
+    noms = {v[0]: v[1] for v in T["qui"].values()}
+    qui = []
+    for q in (p.get("qui") or [])[:3]:
+        if isinstance(q, dict) and q.get("n") in noms and q["n"] not in [z["n"] for z in qui]:
+            libre = [o for o in ("centre", "gauche", "droite", "loin_droite", "loin_gauche") if o not in [z["ou"] for z in qui]]
+            o = ok("ou", q.get("ou"), libre[0])
+            qui.append({"n": q["n"], "ou": o if o in libre else libre[0], "pose": ok("pose", q.get("pose"), "debout"), "e": ok("e", q.get("e"), "neutre"), **({"anim": q["anim"]} if q.get("anim") in CAT["anim"] else {}), **({"tient": q["tient"]} if q.get("tient") in CAT["tient"] else {}),
+                        **({"taille": t} if (t := num(q.get("taille"), .3, 3, 1)) != 1 else {}), **({"dos": True} if q.get("dos") is True else {}), **({"fige": True} if q.get("fige") is True else {})})
+    if len(qui) == 2 and {z["ou"] for z in qui} == {"centre", "gauche"}:          # deux personnages : jamais collés
+        qui[[z["ou"] for z in qui].index("centre")]["ou"] = "droite"
+    if len(qui) == 2 and {z["ou"] for z in qui} == {"centre", "droite"}:
+        qui[[z["ou"] for z in qui].index("centre")]["ou"] = "gauche"
+    obj = [{"n": o["n"], "ou": ok("ou", o.get("ou"), "droite"), **({"texte": t} if (t := court(o.get("texte"), 40)) else {}), **({"taille": t} if (t := num(o.get("taille"), .3, 3, 1)) != 1 else {}), **({"haut": h} if (h := num(o.get("haut"), 0, 2.5, 0)) else {}), **({"anim": o["anim"]} if o.get("anim") in ("flotte", "tombe", "tourne", "part", "vient") else {})}
+           for o in (p.get("objets") or [])[:3] if isinstance(o, dict) and o.get("n") in CAT["objet"]]
+    dec = ok("decor", p.get("decor"), "rue")
+    b = p.get("bulle") if isinstance(p.get("bulle"), dict) else None
+    r = {"l": l, **({"apres": a} if a else {}), "decor": "rue" if T["langue"] == "en" and dec in PAS_EN_ANGLAIS else dec, "lumiere": ok("lumiere", p.get("lumiere"), "jour"), "cadre": ok("cadre", p.get("cadre"), "moyen"), "qui": qui, "objets": obj,
+         **({"pluie": p["pluie"], **({"pluie_sur": p["pluie_sur"]} if p.get("pluie_sur") in [z["n"] for z in qui] else {})} if p.get("pluie") in CAT["objet"] else {}), **({"effet": p["effet"]} if p.get("effet") in CAT["effet"] else {}), **({"mot": m.upper(), "mot_couleur": "rouge" if p.get("mot_couleur") == "rouge" else "jaune"} if (m := court(p.get("mot"), 24)) else {}),
+         **({"eau": w} if (w := num(p.get("eau"), 0, 1.6, 0)) >= .15 else {}),
+         **({"bulle": {"n": b["n"], "t": t}} if b and b.get("n") in [z["n"] for z in qui] and (t := court(b.get("t"), 30)) else {}), **({"heure": h} if (h := court(p.get("heure"), 12)) else {})}
+    if r.get("pluie") not in (None, *PLUIES):          # des portes ou des vaches qui tombent cachent tout
+        r.pop("pluie")
+        r.pop("pluie_sur", None)
+    if any(q.get("taille", 1) > 1.5 or q.get("anim") in ("vole", "traverse") for q in r["qui"]):
+        r["cadre"] = "large"
+    elif r["cadre"] == "gros":                        # en gros plan, personne ne sort du cadre
+        r["qui"] = [{k: v for k, v in q.items() if k != "anim" or v == "sursaut"} for q in r["qui"][:1]]
+    return r if r["qui"] or r["objets"] or r.get("pluie") else None
+
+
 def plans(ch: str, x: dict, c: int = 0, long: bool = False, avant: str = "") -> dict:
     """Le découpage d'un Short, ou d'un chapitre de film (c = son numéro) : l'IA choisit dans le catalogue, tout le reste est jeté ou réparé ici."""
     T = TROUPE[ch]
@@ -182,9 +219,6 @@ EXEMPLE de bon découpage (début d'un autre Short) : {modele(ch)[1]}
 JSON : {{"compteur":null ou {{"nom":"2 mots","valeurs":[[ligne, valeur]]}},"musique":[[0,"com"]],"plans":[{{"ligne":0,"apres":null,"decor":"rue","lumiere":"jour","cadre":"moyen","qui":[{{"n":"toi","ou":"centre","pose":"tremble","e":"peur","anim":null,"tient":null,"taille":1,"dos":false}}],"objets":[{{"n":"panneau","ou":"droite","texte":"","taille":1,"haut":0,"anim":null}}],"pluie":null,"mot":null,"mot_couleur":"jaune ou rouge","bulle":null,"effet":null,"heure":null}}]}}""", 0.6)
     n = len(x["lignes"])
     P, vus = [], set()
-    ok = lambda k, v, defaut=None: v if v in CAT[k] else defaut
-    num = lambda v, a, b, e: min(b, max(a, float(v))) if isinstance(v, (int, float)) and not isinstance(v, bool) else e
-    court = lambda s, m: str(s).strip()[:m] if s and str(s).strip().lower() not in ("null", "none") else None
     for p in d.get("plans") or []:
         if not isinstance(p, dict) or not isinstance(p.get("ligne"), int) or not 0 <= p["ligne"] < n:
             continue
@@ -193,33 +227,7 @@ JSON : {{"compteur":null ou {{"nom":"2 mots","valeurs":[[ligne, valeur]]}},"musi
         if (p["ligne"], a) in vus or len([v for v in vus if v[0] == p["ligne"]]) >= 2:
             continue
         vus.add((p["ligne"], a))
-        qui = []
-        for q in (p.get("qui") or [])[:3]:
-            if isinstance(q, dict) and q.get("n") in noms and q["n"] not in [z["n"] for z in qui]:
-                libre = [o for o in ("centre", "gauche", "droite", "loin_droite", "loin_gauche") if o not in [z["ou"] for z in qui]]
-                o = ok("ou", q.get("ou"), libre[0])
-                qui.append({"n": q["n"], "ou": o if o in libre else libre[0], "pose": ok("pose", q.get("pose"), "debout"), "e": ok("e", q.get("e"), "neutre"), **({"anim": q["anim"]} if q.get("anim") in CAT["anim"] else {}), **({"tient": q["tient"]} if q.get("tient") in CAT["tient"] else {}),
-                            **({"taille": t} if (t := num(q.get("taille"), .3, 3, 1)) != 1 else {}), **({"dos": True} if q.get("dos") is True else {}), **({"fige": True} if q.get("fige") is True else {})})
-        if len(qui) == 2 and {z["ou"] for z in qui} == {"centre", "gauche"}:          # deux personnages : jamais collés
-            qui[[z["ou"] for z in qui].index("centre")]["ou"] = "droite"
-        if len(qui) == 2 and {z["ou"] for z in qui} == {"centre", "droite"}:
-            qui[[z["ou"] for z in qui].index("centre")]["ou"] = "gauche"
-        obj = [{"n": o["n"], "ou": ok("ou", o.get("ou"), "droite"), **({"texte": t} if (t := court(o.get("texte"), 40)) else {}), **({"taille": t} if (t := num(o.get("taille"), .3, 3, 1)) != 1 else {}), **({"haut": h} if (h := num(o.get("haut"), 0, 2.5, 0)) else {}), **({"anim": o["anim"]} if o.get("anim") in ("flotte", "tombe", "tourne", "part", "vient") else {})}
-               for o in (p.get("objets") or [])[:3] if isinstance(o, dict) and o.get("n") in CAT["objet"]]
-        dec = ok("decor", p.get("decor"), "rue")
-        b = p.get("bulle") if isinstance(p.get("bulle"), dict) else None
-        r = {"l": f"{c}.{p['ligne']}", **({"apres": a} if a else {}), "decor": "rue" if T["langue"] == "en" and dec in PAS_EN_ANGLAIS else dec, "lumiere": ok("lumiere", p.get("lumiere"), "jour"), "cadre": ok("cadre", p.get("cadre"), "moyen"), "qui": qui, "objets": obj,
-             **({"pluie": p["pluie"], **({"pluie_sur": p["pluie_sur"]} if p.get("pluie_sur") in [z["n"] for z in qui] else {})} if p.get("pluie") in CAT["objet"] else {}), **({"effet": p["effet"]} if p.get("effet") in CAT["effet"] else {}), **({"mot": m.upper(), "mot_couleur": "rouge" if p.get("mot_couleur") == "rouge" else "jaune"} if (m := court(p.get("mot"), 24)) else {}),
-             **({"eau": w} if (w := num(p.get("eau"), 0, 1.6, 0)) >= .15 else {}),
-             **({"bulle": {"n": b["n"], "t": t}} if b and b.get("n") in [z["n"] for z in qui] and (t := court(b.get("t"), 30)) else {}), **({"heure": h} if (h := court(p.get("heure"), 12)) else {})}
-        if r.get("pluie") not in (None, *PLUIES):          # des portes ou des vaches qui tombent cachent tout
-            r.pop("pluie")
-            r.pop("pluie_sur", None)
-        if any(q.get("taille", 1) > 1.5 or q.get("anim") in ("vole", "traverse") for q in r["qui"]):
-            r["cadre"] = "large"
-        elif r["cadre"] == "gros":                        # en gros plan, personne ne sort du cadre
-            r["qui"] = [{k: v for k, v in q.items() if k != "anim" or v == "sursaut"} for q in r["qui"][:1]]
-        if r["qui"] or r["objets"] or r.get("pluie"):
+        if r := nettoyer(T, p, f"{c}.{p['ligne']}", a):
             P.append(r)
     ordre = lambda p: (int(p["l"].split(".")[1]), p.get("apres", 0))
     P.sort(key=ordre)

@@ -14,7 +14,7 @@ import subprocess
 import zipfile
 from pathlib import Path
 
-from . import chaines, notify
+from . import chaines, critique, notify
 from .rotation import dire, reserver
 from .core import CFG, DATA, ROOT, log, read_json, write_json
 
@@ -39,27 +39,24 @@ def a_lancer() -> str | None:
             write_json(ETAT, {**e, d.name: {"statut": "lancé", **({"repris": True} if x else {})}})
             return d.name
     if n := a_reprendre(e, voix):
-        write_json(ETAT, {**e, n: {"statut": "lancé"}})
+        write_json(ETAT, {**e, n: {"statut": "lancé", "reprises": e[n].get("reprises", 0) + 1}})
         return n
     return None
 
 
 def a_reprendre(e: dict, voix: dict) -> str | None:
-    """Un Short resté « à la main » faute de compte Buffer, dont l'heure n'est pas encore passée. Buffer est interrogé toutes les 6 h au plus (quota gratuit)."""
+    """Un Short resté « à la main » (chaîne pas encore reliée) dont l'heure n'est pas passée : refait et programmé dès que la chaîne est reliée à YouTube.
+    Pas de doublon : youtube_direct relit les titres de la chaîne avant d'envoyer. Un seul à la fois, 2 reprises au plus."""
     import datetime as dt
-    import time
-    P = {x["nom"]: x for x in read_json(DATA / "planning_shorts.json", [])}
-    L = [n for n, x in e.items() if isinstance(x, dict) and x.get("manuel") and n in P and dt.datetime.fromisoformat(P[n]["quand"]) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3)]
-    if not L or time.time() - e.get("_buffer", {}).get("t", 0) < 6 * 3600:
-        return None
-    from . import buffer_youtube
-    e["_buffer"] = {"t": time.time()}
-    write_json(ETAT, e)
-    try:
-        return next((n for n in sorted(L, key=lambda n: P[n]["quand"]) if buffer_youtube.canal(P[n]["chaine"])), None)
-    except Exception as x:                                # noqa: BLE001
-        log.warning("Buffer : %s", str(x)[:150])
-        return None
+    from . import youtube_direct
+    P, now = {x["nom"]: x["quand"] for x in read_json(DATA / "planning_shorts.json", [])}, dt.datetime.now(dt.timezone.utc)
+    L = []
+    for n, x in e.items():
+        f = read_json(FILMS / n / "film.json", {}) if isinstance(x, dict) and x.get("manuel") and x.get("reprises", 0) < 2 else {}
+        q = f.get("quand") or P.get(n)
+        if q and dt.datetime.fromisoformat(q) > now + dt.timedelta(hours=3) and youtube_direct.pret(f.get("chaine", "")):
+            L.append((dt.datetime.fromisoformat(q), n))
+    return min(L)[1] if L else None
 
 
 def _sh(cmd: list, cwd: Path, timeout: int = 1800, env: dict | None = None) -> str:
@@ -116,8 +113,8 @@ def fabriquer(nom: str) -> str:
     try:
         txt = _fabriquer(nom)
         e.setdefault(nom, {}).update(statut="prêt", dit=re.sub(r"\s+", " ", txt)[-600:])          # ce que Buffer a répondu, relisible sans Telegram
-        if (FILMS / nom / "film.json").exists() and read_json(FILMS / nom / "film.json", {}).get("format") == "short" and "à mettre en ligne" in txt:
-            e[nom]["manuel"] = True                       # la chaîne n'était pas dans Buffer : refait et programmé tout seul dès qu'elle y est (a_reprendre)
+        if (FILMS / nom / "film.json").exists() and read_json(FILMS / nom / "film.json", {}).get("format") == "short" and "à mettre en ligne" in txt and "déjà sur la chaîne" not in txt:
+            e[nom]["manuel"] = True                       # la chaîne n'est pas reliée : refait et programmé tout seul dès qu'elle l'est (a_reprendre)
     except Exception as x:                                # noqa: BLE001
         log.exception("film %s", nom)
         e[nom] = {**({"repris": True} if e.get(nom, {}).get("repris") else {}), "statut": "raté", "erreur": str(x)[-400:]}
@@ -156,6 +153,9 @@ def _fabriquer(nom: str) -> str:
     total = json.loads((m / f["tl"]).read_text())["total"]
     base = f"long-{f['chaine']}-{nom}"
     _sh(["python3", o / "srt.py", "voix.json", W / f"{base}.srt"], W)
+    bilan = None
+    if critique.concerne(nom, f):                         # les images sont jugées et corrigées AVANT le long calcul
+        bilan = critique.verifier(nom, f, m, W)
     if (FILMS / nom / "plans.json").exists():             # film écrit par l'usine (usine/ville.py) : images et bruitages lus dans plans.json
         shutil.copy(FILMS / nom / "plans.json", m / f"plans_{nom}.json")
         _sh(["python3", o / "son_auto.py", W / "voix.wav", m / f["tl"], FILMS / nom / "plans.json"], W, env=env)
@@ -165,7 +165,9 @@ def _fabriquer(nom: str) -> str:
     V = _images(m, f, total, W)
     film = W / f"{base}.mp4"
     s = _sh(["python3", o / "monte.py", film, W / "mix.wav", *V], W, timeout=3000)
-    defauts = controler(s, total)
+    defauts = controler(s, total) + critique.bloquants(bilan)
+    if bilan:
+        notify.send(critique.dire(f["titre"], bilan))
     f["description"] = f["description"].replace("{chapitres}", _chapitres(f, json.loads((m / f["tl"]).read_text())["L"]))
     mini = W / f"{base}.miniature.jpg"
     if (FILMS / nom / "miniature.jpg").exists():
@@ -198,6 +200,14 @@ def _fabriquer(nom: str) -> str:
             write_json(DATA / "envois.json", {**read_json(DATA / "envois.json", {}), nom: {"statut": "a_lancer"}})
             return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min), il part sur {ch['poignee']} dans quelques minutes."
         return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\nLa vidéo : {lien} (en bas, « video-longue »).\nPour la publier, réponds : FICHIER {nom}"
+    from . import youtube_direct
+    if ch.get("validation") == "aucune" and youtube_direct.pret(f["chaine"]):
+        try:
+            quand = reserver(nom, f["chaine"])
+            r = youtube_direct.poster(f["chaine"], film, f["titre"], f["description"], quand, f.get("tags"), mini)
+            return f"🎬 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, directement sur YouTube.\n{r['url']}" + ("\n🖼 Miniature refusée : ajoute-la dans Studio (chaîne à vérifier sur youtube.com/verify)." if r["miniature"] is False else "")
+        except Exception as x:                            # noqa: BLE001
+            return f"⚠️ {ch['nom']} : « {f['titre']} » n'est pas parti sur YouTube ({str(x)[:200]}).\nLa vidéo : « video-longue » en bas de {lien}"
     if (CFG.get("longs") or {}).get("buffer") and ch.get("validation") == "aucune":
         try:
             from . import buffer_youtube
@@ -209,7 +219,7 @@ def _fabriquer(nom: str) -> str:
                 return f"🎬 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, par Buffer.\n🖼 Buffer ne pose pas la miniature : ajoute-la dans YouTube dès qu'il est en ligne (elle est juste au-dessus)."
         except Exception as x:                            # noqa: BLE001
             notify.send(f"⚠️ Buffer n'a pas pris le film « {f['titre']} » : {str(x)[:200]}. À mettre en ligne à la main.")
-    return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\n🗓 À mettre en ligne {dire(reserver(nom, f['chaine']))}.\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs."
+    return f"🎬 {ch['nom']} : « {f['titre']} » est prêt ({total / 60:.0f} min).\n🗓 À mettre en ligne {dire(reserver(nom, f['chaine']))}.\nTélécharge « video-longue » en bas de {lien}\n⚠️ À mettre sur {ch['poignee']} et nulle part ailleurs.\n\nTitre :\n{f['titre']}\n\nDescription :\n{f.get('description', '')[:2500]}"
 
 
 def extrait(nom: str, f: dict, ch: dict, m: Path, W: Path, film: Path) -> str:
@@ -248,6 +258,10 @@ def _short(nom: str, f: dict, ch: dict, film: Path, defauts: list[str]) -> str:
     if ch.get("validation") != "aucune":
         return f"📱 Short « {f['titre']} » prêt. Il attend ton accord."
     try:
+        from . import youtube_direct
+        if youtube_direct.pret(f["chaine"]):
+            r = youtube_direct.poster(f["chaine"], film, f["titre"], f["description"], quand, f.get("tags"))
+            return f"📱 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, directement sur YouTube.\n{r['url']}"
         if buffer_youtube.canal(f["chaine"]):
             buffer_youtube.poster(f["chaine"], film, f["titre"], f["description"], quand)
             return f"📱 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, par Buffer."
