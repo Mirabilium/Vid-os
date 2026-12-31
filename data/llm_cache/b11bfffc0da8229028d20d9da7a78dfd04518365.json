@@ -1,0 +1,63 @@
+{
+  "plans": [
+    {
+      "n": 9,
+      "note": 4,
+      "defaut": "Pieds et action de tenir invisibles à l'écran.",
+      "plan": {
+        "n": 9,
+        "phrase": "Theo holds your feet. Who's it for? Nobody!",
+        "decor": "classe",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "theo",
+            "ou": "gauche",
+            "pose": "tient",
+            "e": "surpris"
+          },
+          {
+            "n": "you",
+            "ou": "centre",
+            "pose": "tremble",
+            "e": "peur"
+          }
+        ],
+        "bulle": {
+          "n": "you",
+          "t": "Nobody!"
+        }
+      }
+    },
+    {
+      "n": 24,
+      "note": 4,
+      "defaut": "L'objet cœur est coupé au bord de l'image.",
+      "plan": {
+        "n": 24,
+        "phrase": "It's a tiny heart. The smallest you've ever seen.",
+        "decor": "chambre",
+        "lumiere": "jour",
+        "cadre": "gros",
+        "qui": [
+          {
+            "n": "you",
+            "ou": "gauche",
+            "pose": "montre",
+            "e": "tendre"
+          }
+        ],
+        "objets": [
+          {
+            "n": "coeur",
+            "ou": "centre",
+            "taille": 0.3,
+            "haut": 1.2,
+            "anim": "flotte"
+          }
+        ]
+      }
+    }
+  ]
+}

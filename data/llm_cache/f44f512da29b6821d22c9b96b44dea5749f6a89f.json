@@ -1,0 +1,220 @@
+{
+  "plans": [
+    {
+      "n": 0,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 1,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 2,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 3,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 4,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 5,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 6,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 7,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 8,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 9,
+      "note": 5,
+      "defaut": "Theo ne tient pas les pieds du héros",
+      "plan": {
+        "n": 9,
+        "phrase": "Theo holds your feet. Who's it for? Nobody!",
+        "decor": "classe",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "theo",
+            "ou": "gauche",
+            "pose": "tient",
+            "e": "surpris"
+          },
+          {
+            "n": "you",
+            "ou": "centre",
+            "pose": "tremble",
+            "e": "peur",
+            "anim": "flotte"
+          }
+        ],
+        "bulle": {
+          "n": "you",
+          "t": "Nobody!"
+        }
+      }
+    },
+    {
+      "n": 10,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 11,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 12,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 13,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 14,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 15,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 16,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 17,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 18,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 19,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 20,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 21,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 22,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 23,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 24,
+      "note": 5,
+      "defaut": "Le coeur miniature est coupé hors de l'image",
+      "plan": {
+        "n": 24,
+        "phrase": "It's a tiny heart. The smallest you've ever seen.",
+        "decor": "chambre",
+        "lumiere": "jour",
+        "cadre": "gros",
+        "qui": [
+          {
+            "n": "you",
+            "ou": "gauche",
+            "pose": "cherche",
+            "e": "tendre"
+          }
+        ],
+        "objets": [
+          {
+            "n": "coeur",
+            "ou": "centre",
+            "taille": 0.45,
+            "haut": 1.5,
+            "anim": "flotte"
+          }
+        ]
+      }
+    },
+    {
+      "n": 25,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 26,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 27,
+      "note": 9,
+      "defaut": "",
+      "plan": null
+    }
+  ]
+}
