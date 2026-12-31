@@ -109,7 +109,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2026-12-30 · REMISE · **When Thierry Henry Just Walked Away** : Thierry Henry is waiting to take a corner kick while the opposing fans throw objects at him, so he calmly picks up a banana peel from the turf, eats it, and curls the ball straight onto his teammate's head for a goal. (youtube, instagram)
 - 2026-12-30 · DELIRE · **Every Man United Fan in August** : Same shirt. Same sentence. Send this to a United fan. They already know. (youtube, tiktok, instagram)
 - 2026-12-31 · DELIRE · **Messi vs 5 Defenders. Then 10. Then 40.** : Every time he beats them, we add more. (youtube, tiktok, instagram)
-- 2026-12-31 · LEGENDE · **3-0 Down at Half-Time. In the Champions League Final.** : 25 May 2005, Istanbul: AC Milan led 3-0 at half-time (Maldini 1, Crespo 39 and 44) Gerrard 54, Smicer 56, Alonso 60: his penalty was saved and he scored the rebound Dudek made a double save from Shevchenko late in extra time Liverpool won the shoot-out 3-2, Du (youtube, tiktok)
+- 2026-12-31 · LEGENDE · **3-0 Down at Half-Time. In the Champions League Final.** : 25 May 2005, Istanbul: AC Milan led 3-0 at half-time (Maldini 1, Crespo 39 and 44) Gerrard 54, Smicer 56, Alonso 60: his penalty was saved and he scored the rebound Dudek made a double save from Shevchenko late in extra time Liverpool won the shoot-out 3-2, Du (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
 ## Outils de contrôle et réglages automatiques (28/12/2026)
