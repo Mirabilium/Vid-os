@@ -1,0 +1,633 @@
+{
+  "langue": "en",
+  "voix": {
+    "T": "you",
+    "B": "theo",
+    "P": "dad",
+    "M": "mum",
+    "D": "nurse",
+    "V": "man",
+    "O": "p1",
+    "K": "driver",
+    "N": "baker"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.9",
+      "piano"
+    ],
+    [
+      "0.13",
+      "tension"
+    ],
+    [
+      "0.16",
+      "espoir"
+    ],
+    [
+      "0.20",
+      "groove"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "saute",
+          "e": "surpris",
+          "anim": "sursaut"
+        },
+        {
+          "n": "man",
+          "ou": "droite",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "effet": "boum"
+    },
+    {
+      "l": "0.0",
+      "apres": 2.0,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": [],
+      "mot": "SWAP!",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.1",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "saute",
+          "e": "surpris"
+        },
+        {
+          "n": "driver",
+          "ou": "droite",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.1",
+      "apres": 2.0,
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.2",
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "haut": 1.2
+        }
+      ]
+    },
+    {
+      "l": "0.3",
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "blase"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.4",
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "dad",
+        "t": "Nice work son"
+      }
+    },
+    {
+      "l": "0.5",
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "gauche",
+          "pose": "tient",
+          "e": "neutre",
+          "tient": "cle"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.6",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "theo",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "dodo"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.7",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "theo",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "theo",
+        "t": "Five me bro"
+      }
+    },
+    {
+      "l": "0.8",
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "theo",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "surpris",
+          "tient": "crayon"
+        }
+      ],
+      "objets": [],
+      "effet": "boum"
+    },
+    {
+      "l": "0.8",
+      "apres": 2.0,
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "dort",
+          "e": "dodo"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.9",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "loin_droite",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaise",
+          "ou": "loin_droite"
+        }
+      ],
+      "fondu": true
+    },
+    {
+      "l": "0.9",
+      "apres": 2.0,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.10",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "tendre"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "gauche",
+          "haut": 0.8
+        }
+      ]
+    },
+    {
+      "l": "0.10",
+      "apres": 2.0,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.11",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "content"
+        },
+        {
+          "n": "man",
+          "ou": "droite",
+          "pose": "salue",
+          "e": "rire"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.11",
+      "apres": 1.8,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "surpris",
+          "anim": "sursaut"
+        }
+      ],
+      "objets": [],
+      "effet": "boum"
+    },
+    {
+      "l": "0.12",
+      "decor": "infirmerie",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "doute"
+        },
+        {
+          "n": "nurse",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.12",
+      "apres": 2.0,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "court",
+          "e": "peur"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.13",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "court",
+          "e": "peur"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.13",
+      "apres": 1.8,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "mot": "TRIP!",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.14",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "surpris"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.15",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "salue",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "effet": "boum",
+      "mot": "SLAP!",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.16",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "loin_droite",
+          "pose": "assis",
+          "e": "surpris"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.16",
+      "apres": 2.0,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "surpris"
+        },
+        {
+          "n": "man",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "content"
+        },
+        {
+          "n": "theo",
+          "ou": "loin_droite",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "apres": 1.8,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.18",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "porte_haut",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "haut": 1.2
+        }
+      ]
+    },
+    {
+      "l": "0.19",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "rire"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.20",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "salue",
+          "e": "malin"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "p1",
+        "t": "High-five?"
+      }
+    },
+    {
+      "l": "0.21",
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.21",
+      "apres": 2.0,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "rire"
+        }
+      ],
+      "objets": [],
+      "mot": "NO WAY",
+      "mot_couleur": "jaune"
+    }
+  ]
+}
