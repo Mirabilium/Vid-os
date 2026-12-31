@@ -1,0 +1,246 @@
+{
+  "id": "20261231-083955-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2026-12-31T08:39:55+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52932939797",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-31T20:00:00+01:00",
+  "serie": "Big Dave",
+  "episode": "dave-2027",
+  "script": {
+    "titre": "Big Dave's 2027 Resolutions",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "January first. Big Dave has three resolutions."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "One. No more sandwiches.",
+        "objets": [
+          {
+            "type": "sandwich",
+            "x": 0.72,
+            "prof": 0.7,
+            "taille": 1.5
+          }
+        ]
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.25,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.75
+          }
+        ],
+        "effet": "zoom",
+        "texte": "Two. Train every day."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "roux",
+            "maillot": "#3fb950",
+            "barbe": true
+          },
+          "expression": "determine"
+        },
+        "effet": "impact",
+        "texte": "Three. Never shout at the referee again."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "ref",
+            "x": 0.72,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#f2d024",
+            "short": "#111111",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "January second."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "roux",
+            "maillot": "#3fb950",
+            "barbe": true
+          },
+          "expression": "colere"
+        },
+        "effet": "impact",
+        "texte": "\"REF! That is NEVER a foul!\""
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "dave",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#3fb950",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "He said it with his mouth full.",
+        "objets": [
+          {
+            "type": "sandwich",
+            "x": 0.66,
+            "prof": 0.62,
+            "taille": 1.5
+          }
+        ]
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "New year",
+      "grand": "New Dave",
+      "rester": ""
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "It lasted",
+        "grand": "One day"
+      },
+      "instagram": {
+        "petit": "My resolutions",
+        "grand": "Lasted one day"
+      }
+    },
+    "youtube": {
+      "titre": "Big Dave's 2027 Resolutions",
+      "description": "It lasted until lunch. What is your football resolution?\n\nWhich one will you break first? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "tiktok": {
+      "titre": "Big Dave's 2027 Resolutions",
+      "description": "Big Dave's 2027 Resolutions\nWhich one will you break first? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "instagram": {
+      "titre": "Big Dave's 2027 Resolutions",
+      "description": "Big Dave's 2027 Resolutions\nIt lasted until lunch. What is your football resolution?\n\nWhich one will you break first? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "narration": "January first. Big Dave has three resolutions. One. No more sandwiches. Two. Train every day. Three. Never shout at the referee again. January second. \"REF! That is NEVER a foul!\" He said it with his mouth full.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "Big Dave",
+    "question": "Which one will you break first?",
+    "type_accroche": "serie_big_dave"
+  },
+  "concept": {
+    "titre": "Big Dave's 2027 Resolutions",
+    "histoire": "It lasted until lunch. What is your football resolution?",
+    "fingerprint": "518af524c84c"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "id": "20261231-083955-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2026-12-31T08:39:55+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52932939797",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-31T18:00:00+01:00",
+  "serie": "What do you do?",
+  "episode": "boateng",
+  "script": {
+    "titre": "You're Boateng. Messi is running at you.",
+    "plans": [
+      {
+        "texte": "You're Jérôme Boateng. And Messi's running at you.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "mes",
+            "equipe": "A",
+            "n": 10,
+            "x": 52.0,
+            "y": 28.0,
+            "nom": "Messi"
+          },
+          {
+            "id": "boa",
+            "equipe": "B",
+            "n": 17,
+            "x": 46.0,
+            "y": 19.0,
+            "nom": "Boateng"
+          },
+          {
+            "id": "neu",
+            "equipe": "B",
+            "n": 1,
+            "x": 36.0,
+            "y": 5.0,
+            "nom": "Neuer"
+          },
+          {
+            "id": "d1",
+            "equipe": "B",
+            "n": 5,
+            "x": 30.0,
+            "y": 18.0
+          },
+          {
+            "id": "d2",
+            "equipe": "B",
+            "n": 21,
+            "x": 58.0,
+            "y": 34.0
+          },
+          {
+            "id": "a1",
+            "equipe": "A",
+            "n": 9,
+            "x": 30.0,
+            "y": 24.0,
+            "nom": "Suárez"
+          },
+          {
+            "id": "a2",
+            "equipe": "A",
+            "n": 11,
+            "x": 14.0,
+            "y": 28.0,
+            "nom": "Neymar"
+          },
+          {
+            "id": "gka",
+            "equipe": "A",
+            "n": 1,
+            "x": 34.0,
+            "y": 98.0
+          }
+        ],
+        "ballon": "mes",
+        "mouvements": [
+          {
+            "id": "mes",
+            "a": [
+              50.0,
+              23.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "mes",
+            "a": [
+              50,
+              23
+            ],
+            "style": "course"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "you",
+            "sur": "boa"
+          }
+        ],
+        "focus": "boa",
+        "camera": {
+          "x": 44,
+          "y": 20,
+          "zoom": 1.7
+        },
+        "zones": []
+      },
+      {
+        "texte": "Everybody knows he loves his left foot. What do you do?",
+        "type": "terrain",
+        "ballon": "mes",
+        "etiquettes": [
+          {
+            "texte": "left foot",
+            "sur": "mes"
+          }
+        ],
+        "focus": "mes",
+        "camera": {
+          "x": 46,
+          "y": 20,
+          "zoom": 1.9
+        },
+        "mouvements": [
+          {
+            "id": "d2",
+            "a": [
+              56.2,
+              35.2
+            ]
+          },
+          {
+            "id": "d1",
+            "a": [
+              31.8,
+              19.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Block his left, and he goes right.",
+        "type": "terrain",
+        "ballon": "mes",
+        "mouvements": [
+          {
+            "id": "boa",
+            "a": [
+              46.0,
+              20.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "mes",
+            "a": [
+              54,
+              14
+            ],
+            "style": "course"
+          }
+        ],
+        "focus": "boa",
+        "camera": {
+          "x": 47,
+          "y": 18,
+          "zoom": 1.9
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Dive in, and he's gone.",
+        "type": "terrain",
+        "ballon": "mes",
+        "etiquettes": [
+          {
+            "texte": "dive?",
+            "sur": "boa"
+          }
+        ],
+        "focus": "boa",
+        "camera": {
+          "x": 47,
+          "y": 18,
+          "zoom": 1.9
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              30.0,
+              20.4
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              58.0,
+              36.4
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Messi shaped to go left. Then he went right. And Boateng fell over.",
+        "type": "terrain",
+        "ballon": "mes",
+        "mouvements": [
+          {
+            "id": "mes",
+            "a": [
+              53.0,
+              13.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "mes",
+            "a": [
+              53,
+              13
+            ],
+            "style": "course"
+          }
+        ],
+        "etiquettes": [
+          {
+            "texte": "on the floor",
+            "sur": "boa"
+          }
+        ],
+        "focus": "mes",
+        "camera": {
+          "x": 47,
+          "y": 15,
+          "zoom": 2.0
+        },
+        "pions": [],
+        "zones": []
+      },
+      {
+        "texte": "Then he chipped Manuel Neuer. With his weaker foot.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          1.0
+        ],
+        "mouvements": [
+          {
+            "id": "neu",
+            "a": [
+              42.0,
+              6.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "mes",
+            "a": [
+              34,
+              1
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "neu",
+        "camera": {
+          "x": 43,
+          "y": 9,
+          "zoom": 1.9
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Left or right? What would you have done?",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          1.0
+        ],
+        "focus": "boa",
+        "camera": {
+          "x": 43,
+          "y": 13,
+          "zoom": 1.6
+        },
+        "mouvements": [
+          {
+            "id": "d1",
+            "a": [
+              31.8,
+              19.2
+            ]
+          },
+          {
+            "id": "d2",
+            "a": [
+              56.2,
+              35.2
+            ]
+          }
+        ],
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "equipes": {
+      "A": {
+        "nom": "Barcelona",
+        "couleur": "#2747c4"
+      },
+      "B": {
+        "nom": "Bayern",
+        "couleur": "#dc052d"
+      }
+    },
+    "accroche": {
+      "petit": "You're the defender",
+      "grand": "What do you do?",
+      "rester": "He picked a side"
+    },
+    "variantes": {},
+    "youtube": {
+      "titre": "You're Boateng. Messi is running at you.",
+      "description": "Barcelona v Bayern, 2015 Champions League semi-final. How Messi made Barça, then broke it: full film on the channel https://www.youtube.com/watch?v=j3Y2Zh6Bva4\n\nLeft or right? 👇",
+      "hashtags": [
+        "#Messi",
+        "#ChampionsLeague",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "titre": "You're Boateng. Messi is running at you.",
+      "description": "You're Boateng. Messi is running at you.\nLeft or right? 👇",
+      "hashtags": [
+        "#Messi",
+        "#ChampionsLeague",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "titre": "You're Boateng. Messi is running at you.",
+      "description": "You're Boateng. Messi is running at you.\nBarcelona v Bayern, 2015 Champions League semi-final. How Messi made Barça, then broke it: full film on the channel  or right? 👇",
+      "hashtags": [
+        "#Messi",
+        "#ChampionsLeague",
+        "#football"
+      ]
+    },
+    "narration": "You're Jérôme Boateng. And Messi's running at you. Everybody knows he loves his left foot. What do you do? Block his left, and he goes right. Dive in, and he's gone. Messi shaped to go left. Then he went right. And Boateng fell over. Then he chipped Manuel Neuer. With his weaker foot. Left or right? What would you have done?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau",
+    "sigle": "What do you do?",
+    "question": "Left or right?",
+    "type_accroche": "serie_que_fais_tu"
+  },
+  "concept": {
+    "titre": "You're Boateng. Messi is running at you.",
+    "histoire": "Barça-Bayern, demi-finale 2015, 80e",
+    "fingerprint": "6a1c31466fd7"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Barça-Bayern, demi-finale 2015, 80e"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

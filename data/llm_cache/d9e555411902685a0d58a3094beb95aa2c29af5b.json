@@ -1,0 +1,263 @@
+{
+  "accroches_testees": [
+    "Sam's defender just blasted their empty net.",
+    "Your center-back just shot on your goal.",
+    "Ninety-second minute, his own defender fired inside.",
+    "The striker missed, so his defender shot.",
+    "Never trust a panicked center-back backpass."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Blocked His Own Defender",
+  "accroche": {
+    "petit": "92nd minute playoff",
+    "grand": "Teammate shot on him",
+    "rester": "Watch the goal-line save"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Promotion playoff",
+      "grand": "Defender shoots on goal"
+    },
+    "instagram": {
+      "petit": "Panicked backpass",
+      "grand": "Tag your center-back"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Sam's defender just blasted their empty net.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "mark",
+          "x": 0.65,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "tir",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "sam",
+          "x": 0.35,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#2ecc71",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.65,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Ninety-second minute, promotion on the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#e6603c",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Total panic. Zero strikers nearby.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "mark",
+          "x": 0.6,
+          "prof": 0.5,
+          "vers": 0.5,
+          "action": "dispute",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.58,
+          0.45
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": false
+      }
+    },
+    {
+      "texte": "The ball soared toward the top corner.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.4,
+          "prof": 0.2,
+          "vers": 0.5,
+          "action": "court",
+          "maillot": "#2ecc71",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.48,
+          0.35
+        ],
+        "a": "but",
+        "t": 0.6,
+        "lob": true
+      }
+    },
+    {
+      "texte": "Sam dove headfirst across the chalk.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.5,
+          "prof": 0.1,
+          "vers": 0.52,
+          "action": "tombe",
+          "maillot": "#2ecc71",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "His forehead smashed it off the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#2ecc71",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "The whistle blew right after.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.45,
+          "prof": 0.3,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#2ecc71",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "mark",
+          "x": 0.65,
+          "prof": 0.4,
+          "vers": 0.45,
+          "action": "triste",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      }
+    },
+    {
+      "texte": "\"You almost scored on me, brother.\"",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "claire",
+          "cheveux": "blond",
+          "maillot": "#2ecc71",
+          "barbe": false
+        },
+        "expression": "sourire"
+      }
+    }
+  ],
+  "youtube": {
+    "titre": "The Goalkeeper Who Saved an Own Goal",
+    "description": "In the 92nd minute of a promotion playoff, an exhausted center-back panics and boots a bullet toward his own goal. Sam dives headfirst onto the line to preserve their dream.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#playoffs"
+    ]
+  },
+  "tiktok": {
+    "description": "When your defender panics in the 92nd minute. Would you save it?",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#owngoal"
+    ]
+  },
+  "instagram": {
+    "description": "Send this to the center-back who always passes back way too hard under pressure.",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#sundayleague"
+    ]
+  }
+}

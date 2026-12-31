@@ -1,0 +1,274 @@
+{
+  "accroches_testees": [
+    "Sam's defender fired straight at his empty net.",
+    "Your defender boots a rocket into your net.",
+    "Sam dove headfirst against his own defender.",
+    "Ninety-second minute, defender panics and shoots backward.",
+    "Sam had to save his own teammate's rocket."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Blocked His Own Defender's Shot",
+  "accroche": {
+    "petit": "92nd minute panic",
+    "grand": "Defender shoots backward",
+    "rester": "Watch the goal-line save"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "Playoff final madness",
+      "grand": "He saved his defender"
+    },
+    "instagram": {
+      "petit": "When you panic",
+      "grand": "Your keeper saves you"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Sam's defender fired straight at his empty net.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.35,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "tir",
+          "maillot": "#1d4ed8",
+          "short": "#111827",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "sam",
+          "x": 0.75,
+          "prof": 0.3,
+          "vers": 0.2,
+          "action": "court",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": "but",
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Ninety-second minute. Promotion on the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "brun",
+          "maillot": "#22c55e",
+          "barbe": false
+        },
+        "expression": "choc"
+      }
+    },
+    {
+      "texte": "Sam was already walking off his line.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.7,
+          "prof": 0.4,
+          "vers": 0.9,
+          "action": "court",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.65,
+          0.45
+        ],
+        "a": "but",
+        "t": 0.6,
+        "lob": false
+      }
+    },
+    {
+      "texte": "He sprinted back and dove headfirst.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.84,
+          "prof": 0.2,
+          "vers": 0.8,
+          "action": "tombe",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.8,
+          0.3
+        ],
+        "a": "but",
+        "t": 0.9,
+        "lob": false
+      }
+    },
+    {
+      "texte": "His forehead smashed the ball off the line.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.85,
+          "prof": 0.1,
+          "vers": 0.5,
+          "action": "tombe",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.85,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.85,
+          0.15
+        ],
+        "a": [
+          0.7,
+          0.4
+        ],
+        "t": 0.2,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Whistle blew. Promotion was theirs.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "saute",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        },
+        {
+          "id": "defender",
+          "x": 0.35,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d4ed8",
+          "short": "#111827",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ]
+    },
+    {
+      "texte": "His defender hugged him in tears.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "defender",
+          "x": 0.48,
+          "prof": 0.7,
+          "vers": 0.52,
+          "action": "triste",
+          "maillot": "#1d4ed8",
+          "short": "#111827",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        },
+        {
+          "id": "sam",
+          "x": 0.52,
+          "prof": 0.7,
+          "vers": 0.48,
+          "action": "debout",
+          "maillot": "#22c55e",
+          "short": "#111827",
+          "peau": "mate",
+          "cheveux": "brun",
+          "numero": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Blocked His Own Defender",
+    "description": "In the 92nd minute of a promotion playoff, a defender panicked and blasted the ball toward his own net. Sam risked everything on the goal line to keep their dream alive.",
+    "hashtags": [
+      "#Goalkeeper",
+      "#FootballStory",
+      "#CrazySave"
+    ]
+  },
+  "tiktok": {
+    "description": "Defender panicked in minute 92. Would you head that away? 🧤⚽",
+    "hashtags": [
+      "#football",
+      "#goalkeeper",
+      "#cleancesheet"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that center-back who almost ruins your clean sheet every weekend.",
+    "hashtags": [
+      "#goalkeepersaves",
+      "#footballfiction",
+      "#sundayleague"
+    ]
+  }
+}

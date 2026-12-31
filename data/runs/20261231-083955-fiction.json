@@ -1,0 +1,302 @@
+{
+  "id": "20261231-083955-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2026-12-31T08:39:55+00:00",
+  "status": "done",
+  "step": "script (tour 4)",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 7,
+  "gh_run_id": "52932939797",
+  "foot": true,
+  "sujet": null,
+  "auto": true,
+  "heure": null,
+  "concept": {
+    "titre": "The Keeper Who Blocked His Own Defender's Shot",
+    "histoire": "In the ninety-second minute of a promotion playoff, an exhausted center-back panics and boots a hard back-pass toward his own empty net. Sam dives headfirst onto the goal line to stop his own teammate's ball from ending their season.",
+    "premiere_phrase": "Sam dove across the goal line to stop a shot from his own defender.",
+    "recherche_wikipedia": [
+      "Goalkeeper (association football)",
+      "Own goal"
+    ],
+    "potentiel_viral": 9,
+    "clarte": 10,
+    "connu": 8,
+    "inattendu": 9,
+    "fingerprint": "ad3f61331387"
+  },
+  "facts": {},
+  "script": {
+    "accroches_testees": [
+      "Sam dove to save his own goal.",
+      "A defender almost eliminated his own team.",
+      "The keeper stopped a teammate's shot.",
+      "Why did the goalkeeper block his teammate?",
+      "Ninety minutes gone, then the disaster started."
+    ],
+    "type_accroche": "paradoxe",
+    "titre": "The Keeper Who Blocked His Own Defender",
+    "accroche": {
+      "petit": "90th minute",
+      "grand": "Deadly backpass",
+      "rester": "Total disaster"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Own goal incoming",
+        "grand": "Saved by his own keeper"
+      },
+      "instagram": {
+        "petit": "Worst teammate",
+        "grand": "Keeper saves the day"
+      }
+    },
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "sam",
+            "x": 0.5,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "tombe",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          },
+          {
+            "id": "mark",
+            "x": 0.4,
+            "prof": 0.5,
+            "vers": 0.8,
+            "action": "court",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.4,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": true
+        },
+        "effet": "impact",
+        "texte": "Sam dove across the goal line to stop a shot from his own defender."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "mark",
+            "x": 0.3,
+            "prof": 0.6,
+            "vers": 0.2,
+            "action": "tombe",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.3,
+            0.6
+          ],
+          "a": [
+            0.5,
+            0.2
+          ],
+          "t": 0.4,
+          "lob": true
+        },
+        "effet": "zoom",
+        "texte": "Mark panicked under pressure and blasted it backward."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "sam",
+            "x": 0.5,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "saute",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "impact",
+        "texte": "The empty net meant certain elimination."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "sam",
+            "x": 0.45,
+            "prof": 0.2,
+            "vers": 0.5,
+            "action": "tombe",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.45,
+            0.3
+          ],
+          "a": [
+            0.1,
+            0.5
+          ],
+          "t": 0.3,
+          "lob": false
+        },
+        "effet": "zoom",
+        "texte": "His header cleared the danger by inches."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "sam",
+            "x": 0.5,
+            "prof": 0.4,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true
+          },
+          {
+            "id": "mark",
+            "x": 0.6,
+            "prof": 0.4,
+            "vers": 0.5,
+            "action": "celebre",
+            "maillot": "#1d2a6b",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": false
+          }
+        ],
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.5,
+            0.5
+          ],
+          "a": [
+            0.5,
+            0.8
+          ],
+          "t": 0.2,
+          "lob": false
+        },
+        "effet": "zoom",
+        "texte": "The season survived one crazy moment."
+      }
+    ],
+    "youtube": {
+      "titre": "The Keeper Who Blocked His Own Teammate",
+      "description": "A frantic last-minute playoff moment saved by an impossible header.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#soccer",
+        "#fiction"
+      ]
+    },
+    "tiktok": {
+      "description": "When your own defender tries to knock you out of the playoffs.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "instagram": {
+      "description": "Every defender needs a goalkeeper who cleans up their mess.",
+      "hashtags": [
+        "#goalkeeper",
+        "#football",
+        "#soccer"
+      ]
+    },
+    "narration": "Sam dove across the goal line to stop a shot from his own defender. Mark panicked under pressure and blasted it backward. The empty net meant certain elimination. His header cleared the danger by inches. The season survived one crazy moment.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel"
+  },
+  "essai": {
+    "ed": {
+      "accroche": 12,
+      "scenario": 15,
+      "originalite": 3,
+      "affirmations_non_sourcees": [],
+      "atteinte_personne_reelle": false,
+      "orthographe_ok": true,
+      "contenu_interdit": false,
+      "critique": "L'accroche visuelle montre Sam qui tombe mais nécessite un contexte pour comprendre le sauvetage sur son propre coéquipier. La narration est percutante et suit bien les plans, mais le texte introductif reste un peu classique pour retenir un utilisateur qui fait défiler son fil sans le son."
+    },
+    "note": 85,
+    "sain": true
+  },
+  "refus": "85/100 au mieux"
+}

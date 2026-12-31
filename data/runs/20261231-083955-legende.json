@@ -1,0 +1,341 @@
+{
+  "id": "20261231-083955-legende",
+  "keyword": "LEGENDE",
+  "test": false,
+  "created": "2026-12-31T08:39:55+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "52932939797",
+  "foot": true,
+  "auto": true,
+  "heure": "2026-12-31T22:00:00+01:00",
+  "serie": "True Story",
+  "episode": "vrai-tunnel",
+  "script": {
+    "titre": "What Roy Keane Said in the Tunnel",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "rk",
+            "x": 0.32,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "pv",
+            "x": 0.7,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#8e1a2e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "England's most famous argument happened before kick-off."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "gn",
+            "x": 0.25,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "pv",
+            "x": 0.6,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#8e1a2e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "February 2005. Arsenal against Manchester United. The tunnel."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "maillot": "#8e1a2e",
+            "barbe": false
+          },
+          "expression": "colere"
+        },
+        "effet": "impact",
+        "texte": "Vieira has a problem with Gary Neville. He tells him."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "gn",
+            "x": 0.16,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "rk",
+            "x": 0.3,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.5
+          },
+          {
+            "id": "pv",
+            "x": 0.78,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#8e1a2e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Then Roy Keane arrives. Neville's captain."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "rk",
+            "x": 0.26,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "ref",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#111111",
+            "short": "#111111",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "pv",
+            "x": 0.74,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#8e1a2e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "The referee has to stand between them."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "noir",
+            "maillot": "#c4202e",
+            "barbe": true
+          },
+          "expression": "colere"
+        },
+        "effet": "impact",
+        "texte": "\"I'll see you out there.\""
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "pv",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#8e1a2e",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "chauve",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Vieira scores first."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "rk",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "gn",
+            "x": 0.62,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Final score. Arsenal, two. United, four."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "Highbury, 2005",
+      "grand": "Before kick-off",
+      "rester": "Then Keane arrives"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Two captains",
+        "grand": "One tunnel"
+      },
+      "instagram": {
+        "petit": "Your captain",
+        "grand": "When someone pushes you"
+      }
+    },
+    "youtube": {
+      "titre": "What Roy Keane Said in the Tunnel",
+      "description": "Arsenal vs Manchester United, 1 February 2005.\n\nKeane or Vieira? 👇",
+      "hashtags": [
+        "#roykeane",
+        "#vieira",
+        "#premierleague",
+        "#footballhistory"
+      ]
+    },
+    "tiktok": {
+      "titre": "What Roy Keane Said in the Tunnel",
+      "description": "What Roy Keane Said in the Tunnel\nKeane or Vieira? 👇",
+      "hashtags": [
+        "#roykeane",
+        "#vieira",
+        "#premierleague",
+        "#footballhistory"
+      ]
+    },
+    "instagram": {
+      "titre": "What Roy Keane Said in the Tunnel",
+      "description": "What Roy Keane Said in the Tunnel\nArsenal vs Manchester United, 1 February 2005.\n\nKeane or Vieira? 👇",
+      "hashtags": [
+        "#roykeane",
+        "#vieira",
+        "#premierleague",
+        "#footballhistory"
+      ]
+    },
+    "narration": "England's most famous argument happened before kick-off. February 2005. Arsenal against Manchester United. The tunnel. Vieira has a problem with Gary Neville. He tells him. Then Roy Keane arrives. Neville's captain. The referee has to stand between them. \"I'll see you out there.\" Vieira scores first. Final score. Arsenal, two. United, four.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "True Story",
+    "question": "Keane or Vieira?",
+    "type_accroche": "serie_histoire_vraie"
+  },
+  "concept": {
+    "titre": "What Roy Keane Said in the Tunnel",
+    "histoire": "Before Arsenal v Manchester United on 1 February 2005 Patrick Vieira confronted Gary Neville in the Highbury tunnel Roy Keane stepped in and pointed at the pitch: \"I'll see you out there\" Referee Graham Poll stood between them Vieira scored first, Manchester United won 4-2",
+    "fingerprint": "59c1cf40c451"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Before Arsenal v Manchester United on 1 February 2005 Patrick Vieira confronted Gary Neville in the Highbury tunnel",
+      "Roy Keane stepped in and pointed at the pitch: \"I'll see you out there\"",
+      "Referee Graham Poll stood between them",
+      "Vieira scored first, Manchester United won 4-2"
+    ],
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/detail/looking-back-at-the-keane-v-vieira-rivalry-on-anniversary-of-highbury-tunnel-game"
+      },
+      {
+        "url": "https://www.skysports.com/football/news/11670/11823404/manchester-united-vs-arsenal-how-the-battle-of-minds-boiled-over"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

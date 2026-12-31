@@ -1,0 +1,256 @@
+{
+  "accroches_testees": [
+    "Sam dove across the goal line to stop a shot from his own defender.",
+    "Every keeper fears the opponent's strike. Sam feared his own center-back.",
+    "The ninety-second minute needed a hero, not a teammate's panic.",
+    "Can you save a season from your own defense?",
+    "When your defender passes to your empty net, you dive."
+  ],
+  "type_accroche": "paradoxe",
+  "titre": "The Keeper Who Blocked His Own Defender's Shot",
+  "accroche": {
+    "petit": "90th minute",
+    "grand": "Own goal panic",
+    "rester": "He saved the season"
+  },
+  "variantes": {
+    "tiktok": {
+      "petit": "90th minute",
+      "grand": "Your own defender shoots"
+    },
+    "instagram": {
+      "petit": "That teammate",
+      "grand": "Passing to your own net"
+    }
+  },
+  "plans": [
+    {
+      "texte": "Sam dove across the goal line to stop a shot from his own defender.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.4,
+          "prof": 0.5,
+          "vers": 0.8,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": "but",
+        "t": 0.3,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The promotion was one minute away when the nightmare started.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.7,
+          "prof": 0.7,
+          "vers": 0.3,
+          "action": "debout",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        },
+        {
+          "id": "def",
+          "x": 0.3,
+          "prof": 0.6,
+          "vers": 0.8,
+          "action": "tir",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "claire",
+          "cheveux": "blond",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.3,
+          0.6
+        ],
+        "a": [
+          0.5,
+          0.4
+        ],
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    },
+    {
+      "texte": "Exhaustion made Leo boot a blind back-pass toward the empty net.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "leo",
+          "x": 0.5,
+          "prof": 0.5,
+          "vers": 0.2,
+          "action": "court",
+          "maillot": "#e6603c",
+          "short": "#1b1f2a",
+          "peau": "foncee",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.7
+        ],
+        "a": "but",
+        "t": 0.5,
+        "lob": true
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "Sam didn't hesitate.",
+      "type": "pixel",
+      "decor": "stade",
+      "gros_plan": {
+        "perso": {
+          "peau": "mate",
+          "cheveux": "noir",
+          "maillot": "#1d2a6b",
+          "barbe": false
+        },
+        "expression": "determine"
+      }
+    },
+    {
+      "texte": "He threw his body right into the path of his own teammate's ball.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.45,
+          "prof": 0.4,
+          "vers": 0.9,
+          "action": "tombe",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.4,
+          0.5
+        ],
+        "a": [
+          0.5,
+          0.2
+        ],
+        "t": 0.3,
+        "lob": false
+      },
+      "effet": "impact"
+    },
+    {
+      "texte": "The season survived.",
+      "type": "pixel",
+      "decor": "stade",
+      "personnages": [
+        {
+          "id": "sam",
+          "x": 0.5,
+          "prof": 0.6,
+          "vers": 0.5,
+          "action": "celebre",
+          "maillot": "#1d2a6b",
+          "short": "#1b1f2a",
+          "peau": "mate",
+          "cheveux": "noir",
+          "numero": true
+        }
+      ],
+      "but": {
+        "x": 0.5,
+        "taille": 1.2
+      },
+      "ballon": {
+        "de": [
+          0.5,
+          0.2
+        ],
+        "a": [
+          0.5,
+          0.8
+        ],
+        "t": 0.4,
+        "lob": false
+      },
+      "effet": "zoom"
+    }
+  ],
+  "youtube": {
+    "titre": "The Keeper Who Blocked His Own Defender",
+    "description": "When your own teammate tries to score against you in the final minute.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer",
+      "#fictional"
+    ]
+  },
+  "tiktok": {
+    "description": "When your defender panics at the worst possible second.",
+    "hashtags": [
+      "#goalkeeper",
+      "#soccer",
+      "#fail",
+      "#clutch"
+    ]
+  },
+  "instagram": {
+    "description": "Tag that one friend who always passes backward under pressure.",
+    "hashtags": [
+      "#goalkeeper",
+      "#football",
+      "#soccer",
+      "#funny"
+    ]
+  }
+}
