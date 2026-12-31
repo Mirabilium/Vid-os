@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-30T06:33:57+00:00",
+  "maj": "2026-12-31T06:36:32+00:00",
   "reglages": {
     "tiktok/tempo": {
       "options": {
@@ -8,12 +8,12 @@
           "note": 0.08
         },
         "1.15": {
-          "n": 0,
-          "note": null
+          "n": 1,
+          "note": -1.24
         },
         "1.22": {
-          "n": 0,
-          "note": null
+          "n": 1,
+          "note": -1.07
         }
       },
       "parts": {
@@ -26,46 +26,80 @@
     "toutes/compteur": {
       "options": {
         "non": {
-          "n": 81,
-          "note": -0.06
+          "n": 91,
+          "note": -0.07
         },
         "oui": {
-          "n": 9,
-          "note": 0.01
+          "n": 14,
+          "note": 0.07
         }
       },
       "parts": {
-        "non": 0.425,
-        "oui": 0.575
+        "non": 0.344,
+        "oui": 0.656
       },
-      "avis": "pas de différence nette"
+      "avis": "« oui » devant, pas encore sûr"
     },
     "toutes/triple": {
       "options": {
         "non": {
-          "n": 84,
-          "note": -0.07
+          "n": 96,
+          "note": -0.06
         },
         "oui": {
-          "n": 6,
-          "note": 0.18
+          "n": 9,
+          "note": 0.04
         }
       },
       "parts": {
-        "non": 0.323,
-        "oui": 0.677
+        "non": 0.403,
+        "oui": 0.597
       },
-      "avis": "« oui » devant, pas encore sûr"
+      "avis": "pas de différence nette"
+    },
+    "youtube/bandeau": {
+      "options": {
+        "question": {
+          "n": 3,
+          "note": -0.42
+        },
+        "sans": {
+          "n": 2,
+          "note": -0.51
+        }
+      },
+      "parts": {
+        "question": 0.5,
+        "sans": 0.5
+      },
+      "avis": "pas assez de vidéos"
+    },
+    "youtube/lumiere": {
+      "options": {
+        "projecteur": {
+          "n": 2,
+          "note": -0.03
+        },
+        "plate": {
+          "n": 3,
+          "note": -0.73
+        }
+      },
+      "parts": {
+        "projecteur": 0.5,
+        "plate": 0.5
+      },
+      "avis": "pas assez de vidéos"
     },
     "youtube/ouverture": {
       "options": {
         "rafale": {
-          "n": 0,
-          "note": null
+          "n": 3,
+          "note": -0.42
         },
         "visage": {
-          "n": 1,
-          "note": 1.09
+          "n": 2,
+          "note": 0.38
         }
       },
       "parts": {
