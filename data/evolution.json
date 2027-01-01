@@ -1,6 +1,40 @@
 {
-  "maj": "2026-12-31T06:36:32+00:00",
+  "maj": "2027-01-01T06:36:00+00:00",
   "reglages": {
+    "instagram/musique": {
+      "options": {
+        "maison": {
+          "n": 2,
+          "note": 0.86
+        },
+        "moment": {
+          "n": 0,
+          "note": null
+        }
+      },
+      "parts": {
+        "maison": 0.5,
+        "moment": 0.5
+      },
+      "avis": "pas assez de vidéos"
+    },
+    "instagram/ouverture": {
+      "options": {
+        "scène": {
+          "n": 1,
+          "note": 0.57
+        },
+        "visage": {
+          "n": 1,
+          "note": 1.15
+        }
+      },
+      "parts": {
+        "scène": 0.5,
+        "visage": 0.5
+      },
+      "avis": "pas assez de vidéos"
+    },
     "tiktok/tempo": {
       "options": {
         "1.08": {
@@ -8,12 +42,12 @@
           "note": 0.08
         },
         "1.15": {
-          "n": 1,
-          "note": -1.24
+          "n": 2,
+          "note": -0.47
         },
         "1.22": {
-          "n": 1,
-          "note": -1.07
+          "n": 3,
+          "note": -0.76
         }
       },
       "parts": {
@@ -26,80 +60,97 @@
     "toutes/compteur": {
       "options": {
         "non": {
-          "n": 91,
-          "note": -0.07
+          "n": 101,
+          "note": -0.08
         },
         "oui": {
-          "n": 14,
-          "note": 0.07
+          "n": 19,
+          "note": 0.23
         }
       },
       "parts": {
-        "non": 0.344,
-        "oui": 0.656
+        "non": 0.166,
+        "oui": 0.834
       },
       "avis": "« oui » devant, pas encore sûr"
+    },
+    "toutes/serie": {
+      "options": {
+        "True Story": {
+          "n": 7,
+          "note": 0.29
+        },
+        "What do you do?": {
+          "n": 5,
+          "note": -0.31
+        }
+      },
+      "parts": {
+        "True Story": 0.795,
+        "What do you do?": 0.205
+      },
+      "avis": "« True Story » devant, pas encore sûr"
     },
     "toutes/triple": {
       "options": {
         "non": {
-          "n": 96,
-          "note": -0.06
+          "n": 107,
+          "note": -0.07
         },
         "oui": {
-          "n": 9,
-          "note": 0.04
+          "n": 13,
+          "note": 0.22
         }
       },
       "parts": {
-        "non": 0.403,
-        "oui": 0.597
+        "non": 0.214,
+        "oui": 0.786
       },
-      "avis": "pas de différence nette"
+      "avis": "« oui » devant, pas encore sûr"
     },
     "youtube/bandeau": {
       "options": {
         "question": {
-          "n": 3,
-          "note": -0.42
+          "n": 5,
+          "note": -0.08
         },
         "sans": {
-          "n": 2,
-          "note": -0.51
+          "n": 5,
+          "note": -0.06
         }
       },
       "parts": {
-        "question": 0.5,
-        "sans": 0.5
+        "question": 0.485,
+        "sans": 0.515
       },
-      "avis": "pas assez de vidéos"
+      "avis": "pas de différence nette"
     },
     "youtube/lumiere": {
       "options": {
         "projecteur": {
-          "n": 2,
-          "note": -0.03
+          "n": 5,
+          "note": 0.13
         },
         "plate": {
-          "n": 3,
-          "note": -0.73
+          "n": 5,
+          "note": -0.27
         }
       },
       "parts": {
-        "projecteur": 0.5,
-        "plate": 0.5
+        "projecteur": 0.752,
+        "plate": 0.248
       },
-      "avis": "pas assez de vidéos"
+      "avis": "« projecteur » devant, pas encore sûr"
     },
     "youtube/ouverture": {
       "options": {
         "rafale": {
-          "n": 3,
-          "note": -0.42
+          "n": 4,
+          "note": 0.01
         },
         "visage": {
-          "n": 2,
-          "note": 0.38
+          "n": 4,
+          "note": 0.15
         }
       },
       "parts": {
