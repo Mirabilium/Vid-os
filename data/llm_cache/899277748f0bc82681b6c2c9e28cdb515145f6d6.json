@@ -1,0 +1,349 @@
+{
+  "compteur": {
+    "nom": "DAY",
+    "valeurs": [
+      [
+        0,
+        700
+      ],
+      [
+        5,
+        1
+      ]
+    ]
+  },
+  "musique": [
+    [
+      0,
+      "tension"
+    ],
+    [
+      1,
+      "silence"
+    ],
+    [
+      3,
+      "com"
+    ],
+    [
+      4,
+      "espoir"
+    ],
+    [
+      5,
+      "piano"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "surpris",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "centre",
+          "texte": null,
+          "taille": 1,
+          "haut": 1.4,
+          "anim": "tombe"
+        }
+      ],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": "tremble",
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": null,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "blase",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": true
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "centre",
+          "texte": null,
+          "taille": 1,
+          "haut": 1.0,
+          "anim": "flotte"
+        },
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "texte": null,
+          "taille": 1,
+          "haut": 1.5,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": "7 MINUTES",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "soir",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "doute",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "droite",
+          "texte": null,
+          "taille": 1,
+          "haut": 0.8,
+          "anim": "flotte"
+        }
+      ],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": 2.0,
+      "decor": "couloir",
+      "lumiere": "soir",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "triste",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [],
+      "pluie": "goutte",
+      "pluie_sur": "you",
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": "sombre",
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "montre",
+          "e": "surpris",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": true
+        },
+        {
+          "n": "you",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "neutre",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": {
+        "n": "mum",
+        "t": "C..."
+      },
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": 2.2,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "peur",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": true
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 4,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "fier",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": "DAY 700",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": "rayons",
+      "heure": null
+    },
+    {
+      "ligne": 5,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "aie",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "centre",
+          "texte": null,
+          "taille": 1,
+          "haut": 0.2,
+          "anim": "tombe"
+        }
+      ],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 5,
+      "apres": 2.0,
+      "decor": "cantine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "triste",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "pluie_sur": null,
+      "mot": "DAY ONE",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    }
+  ]
+}

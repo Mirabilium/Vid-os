@@ -1,0 +1,597 @@
+{
+  "compteur": {
+    "nom": "MINUTES",
+    "valeurs": [
+      [
+        2,
+        7
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        17,
+        2
+      ]
+    ]
+  },
+  "musique": [
+    [
+      0,
+      "tension"
+    ],
+    [
+      8,
+      "drive"
+    ],
+    [
+      12,
+      "silence"
+    ],
+    [
+      16,
+      "piano"
+    ],
+    [
+      18,
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "blase",
+          "anim": "traverse"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "taille": 1.2,
+          "haut": 1.5
+        }
+      ],
+      "mot": "1000x FASTER",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 1,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "croise",
+          "e": "blase"
+        },
+        {
+          "n": "mum",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "content",
+          "fige": true
+        }
+      ]
+    },
+    {
+      "ligne": 1,
+      "apres": 2.0,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "doute"
+        }
+      ]
+    },
+    {
+      "ligne": 2,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "droite",
+          "haut": 1.2,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "ligne": 2,
+      "apres": 2.2,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "doute"
+        }
+      ]
+    },
+    {
+      "ligne": 3,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "montre",
+          "e": "surpris"
+        }
+      ]
+    },
+    {
+      "ligne": 4,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "peur",
+          "taille": 0.8
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaise",
+          "ou": "centre",
+          "anim": "tombe"
+        }
+      ]
+    },
+    {
+      "ligne": 4,
+      "apres": 2.0,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaise",
+          "ou": "droite",
+          "anim": "tombe"
+        }
+      ]
+    },
+    {
+      "ligne": 5,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 6,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "recroqueville",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 7,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "content",
+          "fige": true
+        },
+        {
+          "n": "dad",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "neutre",
+          "fige": true
+        }
+      ]
+    },
+    {
+      "ligne": 7,
+      "apres": 2.2,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "content",
+          "fige": true
+        }
+      ],
+      "bulle": {
+        "n": "mum",
+        "t": "C..."
+      }
+    },
+    {
+      "ligne": 8,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "court",
+          "e": "colere",
+          "anim": "arrive"
+        }
+      ]
+    },
+    {
+      "ligne": 8,
+      "apres": 1.8,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "aie"
+        }
+      ]
+    },
+    {
+      "ligne": 9,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "triste"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "haut": 1.5
+        }
+      ]
+    },
+    {
+      "ligne": 9,
+      "apres": 2.3,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "peur"
+        }
+      ]
+    },
+    {
+      "ligne": 10,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "doute"
+        }
+      ]
+    },
+    {
+      "ligne": 10,
+      "apres": 2.0,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "aie"
+        }
+      ]
+    },
+    {
+      "ligne": 11,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "colere"
+        }
+      ],
+      "mot": "ONE FOOT",
+      "mot_couleur": "rouge"
+    },
+    {
+      "ligne": 12,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "neutre",
+          "fige": true
+        }
+      ]
+    },
+    {
+      "ligne": 12,
+      "apres": 2.0,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ]
+    },
+    {
+      "ligne": 13,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "doute"
+        }
+      ]
+    },
+    {
+      "ligne": 14,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "court",
+          "e": "peur"
+        },
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "saute",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 14,
+      "apres": 2.3,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "triste"
+        }
+      ],
+      "mot": "MISS",
+      "mot_couleur": "rouge"
+    },
+    {
+      "ligne": 15,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "peur"
+        },
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "recroqueville",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ],
+      "objets": [
+        {
+          "n": "chaise",
+          "ou": "centre",
+          "anim": "tombe"
+        }
+      ]
+    },
+    {
+      "ligne": 16,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "malin"
+        }
+      ]
+    },
+    {
+      "ligne": 16,
+      "apres": 2.2,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "surpris",
+          "fige": true,
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 17,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "haut": 1.2
+        }
+      ]
+    },
+    {
+      "ligne": 18,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "surpris"
+        },
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "saute",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 19,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "fier",
+          "anim": "arrive"
+        },
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "recroqueville",
+          "e": "peur",
+          "fige": true,
+          "taille": 0.8
+        }
+      ],
+      "mot": "THE CUSHION",
+      "mot_couleur": "jaune"
+    }
+  ]
+}

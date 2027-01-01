@@ -1,0 +1,214 @@
+{
+  "plans": [
+    {
+      "n": 13,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 29,
+      "note": 4,
+      "defaut": "Le texte de la bulle est coupé sur le bord gauche de l'image.",
+      "plan": {
+        "n": 29,
+        "phrase": "How are you doing that? says Leo. Leo's your best friend. He's been hit four times while asking.",
+        "decor": "gymnase",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "theo",
+            "ou": "centre",
+            "pose": "tremble",
+            "e": "aie"
+          },
+          {
+            "n": "you",
+            "ou": "droite",
+            "pose": "debout",
+            "e": "content"
+          }
+        ],
+        "bulle": {
+          "n": "theo",
+          "t": "How are you doing that?"
+        }
+      }
+    },
+    {
+      "n": 30,
+      "note": 2,
+      "defaut": "Le personnage est presque entièrement hors champ en bas de l'image.",
+      "plan": {
+        "n": 30,
+        "phrase": "How are you doing that? says Leo. Leo's your best friend. He's been hit four times while asking.",
+        "decor": "gymnase",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "theo",
+            "ou": "centre",
+            "pose": "recroqueville",
+            "e": "aie"
+          }
+        ]
+      }
+    },
+    {
+      "n": 65,
+      "note": 3,
+      "defaut": "Le bas du visage est coupé, masquant la bouche et l'expression du personnage.",
+      "plan": {
+        "n": 65,
+        "phrase": "It's a good joke. You laugh. But by the time your face has laughed, you've thought about it for so long that it's sad.",
+        "decor": "cuisine",
+        "lumiere": "soir",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "you",
+            "ou": "centre",
+            "pose": "assis",
+            "e": "triste"
+          }
+        ]
+      }
+    },
+    {
+      "n": 72,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 80,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 87,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 98,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 104,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 106,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 112,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 115,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 130,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 131,
+      "note": 4,
+      "defaut": "Le verre qui tombe est presque entièrement coupé en bas du cadre.",
+      "plan": {
+        "n": 131,
+        "phrase": "The glass lands first. It opens like a flower. It's actually quite beautiful.",
+        "decor": "cuisine",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "you",
+            "ou": "gauche",
+            "pose": "genoux",
+            "e": "surpris"
+          }
+        ],
+        "objets": [
+          {
+            "n": "verre",
+            "ou": "centre",
+            "anim": "tombe"
+          }
+        ]
+      }
+    },
+    {
+      "n": 134,
+      "note": 6,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 135,
+      "note": 6,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 142,
+      "note": 7,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 166,
+      "note": 4,
+      "defaut": "La porte flotte dans le vide loin de Mia qui est censée la porter.",
+      "plan": {
+        "n": 166,
+        "phrase": "She's holding the front door.",
+        "decor": "entree",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "p3",
+            "ou": "gauche",
+            "pose": "porte_haut",
+            "e": "fier",
+            "taille": 0.8
+          },
+          {
+            "n": "you",
+            "ou": "droite",
+            "pose": "mains_bouche",
+            "e": "peur"
+          }
+        ],
+        "objets": [
+          {
+            "n": "porte",
+            "ou": "gauche",
+            "haut": 0.8
+          }
+        ],
+        "effet": "tremble"
+      }
+    }
+  ]
+}

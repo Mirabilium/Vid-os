@@ -1,0 +1,438 @@
+{
+  "compteur": null,
+  "musique": [
+    [
+      0,
+      "tension"
+    ],
+    [
+      3,
+      "piano"
+    ],
+    [
+      6,
+      "espoir"
+    ],
+    [
+      10,
+      "groove"
+    ],
+    [
+      14,
+      "chaud"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste",
+          "tient": "tel"
+        }
+      ]
+    },
+    {
+      "ligne": 0,
+      "apres": 2.0,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "doute",
+          "tient": "tel"
+        }
+      ],
+      "mot": "HOLD",
+      "mot_couleur": "rouge"
+    },
+    {
+      "ligne": 1,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "peur",
+          "tient": "tel"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "taille": 1.5,
+          "haut": 1.2
+        }
+      ],
+      "effet": "sombre"
+    },
+    {
+      "ligne": 2,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur",
+          "tient": "tel"
+        }
+      ],
+      "bulle": {
+        "n": "driver",
+        "t": "Are you sure?"
+      }
+    },
+    {
+      "ligne": 3,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste",
+          "tient": "tel"
+        },
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "tendre",
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 3,
+      "apres": 2.2,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "tendre"
+        },
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "tendre",
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 4,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "tendre"
+        },
+        {
+          "n": "p3",
+          "ou": "loin_gauche",
+          "pose": "assis",
+          "e": "tendre",
+          "taille": 0.8
+        }
+      ],
+      "mot": "3 HOURS",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 5,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "surpris",
+          "anim": "sursaut"
+        }
+      ],
+      "effet": "boum"
+    },
+    {
+      "ligne": 6,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "content"
+        },
+        {
+          "n": "mum",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "loin_droite",
+          "anim": "court"
+        }
+      ],
+      "effet": "confettis"
+    },
+    {
+      "ligne": 6,
+      "apres": 2.2,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ],
+      "pluie": "goutte"
+    },
+    {
+      "ligne": 7,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire",
+          "taille": 0.8
+        }
+      ],
+      "bulle": {
+        "n": "p3",
+        "t": "LALALA!"
+      }
+    },
+    {
+      "ligne": 7,
+      "apres": 2.0,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "rire"
+        }
+      ]
+    },
+    {
+      "ligne": 8,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "surpris",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "anim": "tombe",
+          "haut": 0.5
+        }
+      ]
+    },
+    {
+      "ligne": 9,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "rire"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "taille": 1.2,
+          "haut": 1.5
+        }
+      ]
+    },
+    {
+      "ligne": 10,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "malin",
+          "tient": "tel",
+          "taille": 0.8
+        }
+      ]
+    },
+    {
+      "ligne": 11,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "fier",
+          "taille": 0.8
+        }
+      ],
+      "bulle": {
+        "n": "p3",
+        "t": "I typed stronger."
+      }
+    },
+    {
+      "ligne": 12,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "montre",
+          "e": "surpris"
+        }
+      ]
+    },
+    {
+      "ligne": 13,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "porte_haut",
+          "e": "fier",
+          "taille": 0.8
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "mains_bouche",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "porte",
+          "ou": "gauche",
+          "haut": 0.8
+        }
+      ],
+      "effet": "tremble"
+    },
+    {
+      "ligne": 14,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "doute",
+          "e": "surpris"
+        }
+      ]
+    },
+    {
+      "ligne": 14,
+      "apres": 2.0,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "doute"
+        }
+      ],
+      "objets": [
+        {
+          "n": "carton",
+          "ou": "droite",
+          "taille": 1.2
+        }
+      ],
+      "mot": "1% BETTER?",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 15,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "chut",
+          "e": "malin"
+        }
+      ]
+    }
+  ]
+}

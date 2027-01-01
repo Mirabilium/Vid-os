@@ -1,0 +1,502 @@
+{
+  "compteur": {
+    "nom": "SPEED",
+    "valeurs": [
+      [
+        0,
+        "38x"
+      ]
+    ]
+  },
+  "musique": [
+    [
+      0,
+      "silence"
+    ],
+    [
+      2,
+      "sombre"
+    ],
+    [
+      3,
+      "tension"
+    ],
+    [
+      6,
+      "piano"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "neutre",
+          "anim": null,
+          "tient": "tasse",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "droite",
+          "texte": null,
+          "taille": 1,
+          "haut": 2,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "mot": "DAY 365",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 0,
+      "apres": 2.0,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "blase",
+          "anim": null,
+          "tient": "tasse",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "38X FASTER",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "gauche",
+          "pose": "fete",
+          "e": "content",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        },
+        {
+          "n": "dad",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "content",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        },
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "blase",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "texte": null,
+          "taille": 1.2,
+          "haut": 0.8,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "soir",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "neutre",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        },
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "surpris",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "sombre",
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": 2.2,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "sombre",
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "gauche",
+          "pose": "fete",
+          "e": "rire",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": true
+        },
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "rire",
+          "anim": null,
+          "tient": null,
+          "taille": 0.8,
+          "dos": false,
+          "fige": true
+        },
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "triste",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "gateau",
+          "ou": "centre",
+          "texte": null,
+          "taille": 1,
+          "haut": 0.8,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": 2.5,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false,
+          "fige": true
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": {
+        "n": "mum",
+        "t": "Haaaa..."
+      },
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 4,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire",
+          "anim": null,
+          "tient": null,
+          "taille": 0.8,
+          "dos": false,
+          "fige": true
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 4,
+      "apres": 2.0,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "rire",
+          "anim": null,
+          "tient": null,
+          "taille": 0.8,
+          "dos": false,
+          "fige": true
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "tremble",
+      "heure": null
+    },
+    {
+      "ligne": 5,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "tendre",
+          "anim": null,
+          "tient": null,
+          "taille": 0.8,
+          "dos": false,
+          "fige": true
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 6,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "neutre",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 6,
+      "apres": 1.8,
+      "decor": "salle",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "content",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "TRYING",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 7,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "blase",
+          "anim": null,
+          "tient": null,
+          "taille": 0.8,
+          "dos": true,
+          "fige": true
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "content",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 7,
+      "apres": 2.0,
+      "decor": "cuisine",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "triste",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "TOO LATE",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    }
+  ]
+}

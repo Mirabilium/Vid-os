@@ -1,0 +1,348 @@
+{
+  "compteur": {
+    "nom": "Day",
+    "valeurs": [
+      [
+        6,
+        1
+      ]
+    ]
+  },
+  "musique": [
+    [
+      0,
+      "groove"
+    ],
+    [
+      3,
+      "sombre"
+    ],
+    [
+      5,
+      "com"
+    ],
+    [
+      6,
+      "drive"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "peur",
+          "anim": "sursaut",
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "centre",
+          "taille": 1,
+          "haut": 1.5,
+          "anim": "tombe"
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 0,
+      "apres": 2.5,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "37X BETTER",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": null,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "content",
+          "anim": null,
+          "tient": "tasse",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "panneau",
+          "ou": "droite",
+          "texte": "1% BETTER EVERY DAY",
+          "taille": 1.2,
+          "haut": 0,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": 2.2,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "doute",
+          "anim": null,
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": null,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "doute",
+          "anim": null,
+          "tient": "tasse",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": {
+        "n": "you",
+        "t": "Better at what?"
+      },
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "dodo",
+          "anim": null,
+          "tient": "tel",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "gauche",
+          "taille": 1,
+          "haut": 1.2,
+          "anim": null
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "sombre",
+      "heure": "02:00"
+    },
+    {
+      "ligne": 3,
+      "apres": 2.5,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "surpris",
+          "anim": null,
+          "tient": "tel",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "FREE APP",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": null,
+      "heure": "02:00"
+    },
+    {
+      "ligne": 4,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "doute",
+          "anim": null,
+          "tient": "tel",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": {
+        "n": "you",
+        "t": "Improve what?"
+      },
+      "effet": null,
+      "heure": "02:01"
+    },
+    {
+      "ligne": 5,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "aie",
+          "anim": "sursaut",
+          "tient": null,
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "boum",
+      "heure": "02:02"
+    },
+    {
+      "ligne": 5,
+      "apres": 2.0,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "malin",
+          "anim": null,
+          "tient": "tel",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "REFLEXES",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": "02:02"
+    },
+    {
+      "ligne": 6,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "nuit",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "fete",
+          "e": "content",
+          "anim": null,
+          "tient": "tel",
+          "taille": 1,
+          "dos": false
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": null,
+      "bulle": null,
+      "effet": "confettis",
+      "heure": "02:03"
+    }
+  ]
+}

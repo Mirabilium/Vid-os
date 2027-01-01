@@ -1,0 +1,543 @@
+{
+  "compteur": null,
+  "musique": [
+    [
+      0,
+      "tension"
+    ],
+    [
+      3,
+      "com"
+    ],
+    [
+      6,
+      "piano"
+    ],
+    [
+      10,
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "apres": null,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "40 CM",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "peur",
+          "anim": "traverse"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 1,
+      "apres": 2.0,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "doute"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": null,
+      "decor": "accueil",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "genoux",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "centre",
+          "taille": 1,
+          "haut": 0.5,
+          "anim": "tombe"
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 2,
+      "apres": 2.0,
+      "decor": "infirmerie",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": [
+        {
+          "n": "fleur",
+          "ou": "droite",
+          "taille": 1.2,
+          "haut": 0.2
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "aie"
+        },
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "rire",
+          "anim": "tombe"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "17 KG!",
+      "mot_couleur": "rouge",
+      "bulle": null,
+      "effet": "boum",
+      "heure": null
+    },
+    {
+      "ligne": 3,
+      "apres": 2.0,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": "tremble",
+      "heure": null
+    },
+    {
+      "ligne": 4,
+      "apres": null,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "recroqueville",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 4,
+      "apres": 2.2,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "fier"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": "rayons",
+      "heure": null
+    },
+    {
+      "ligne": 5,
+      "apres": null,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "surpris"
+        },
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "recroqueville",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 5,
+      "apres": 1.8,
+      "decor": "accueil",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "neutre"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 6,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        },
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "centre",
+          "taille": 1.5,
+          "haut": 1.8
+        }
+      ],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 6,
+      "apres": 2.5,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "SLOW MOTION",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 7,
+      "apres": null,
+      "decor": "infirmerie",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "malin"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 8,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "gauche",
+          "pose": "assis",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 8,
+      "apres": 2.5,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 9,
+      "apres": null,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "neutre"
+        },
+        {
+          "n": "theo",
+          "ou": "loin_gauche",
+          "pose": "debout",
+          "e": "content"
+        },
+        {
+          "n": "dad",
+          "ou": "loin_droite",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": "700 DAYS",
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 9,
+      "apres": 2.2,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "doute"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 10,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p3",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": {
+        "n": "p3",
+        "t": "Thank you!"
+      },
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 11,
+      "apres": null,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        }
+      ],
+      "objets": [],
+      "pluie": "coeur",
+      "pluie_sur": "you",
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    },
+    {
+      "ligne": 12,
+      "apres": null,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "pluie": null,
+      "mot": null,
+      "mot_couleur": "jaune",
+      "bulle": null,
+      "effet": null,
+      "heure": null
+    }
+  ]
+}

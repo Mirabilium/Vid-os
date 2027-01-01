@@ -1,0 +1,51 @@
+{
+  "plans": [
+    {
+      "n": 65,
+      "note": 6,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 131,
+      "note": 6,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 166,
+      "note": 5,
+      "defaut": "personnage important caché",
+      "plan": {
+        "n": 166,
+        "phrase": "She's holding the front door.",
+        "decor": "entree",
+        "lumiere": "jour",
+        "cadre": "large",
+        "qui": [
+          {
+            "n": "p3",
+            "ou": "gauche",
+            "pose": "porte_haut",
+            "e": "fier",
+            "taille": 0.8
+          },
+          {
+            "n": "you",
+            "ou": "droite",
+            "pose": "mains_bouche",
+            "e": "peur"
+          }
+        ],
+        "objets": [
+          {
+            "n": "porte",
+            "ou": "gauche",
+            "haut": 0.8
+          }
+        ],
+        "effet": "tremble"
+      }
+    }
+  ]
+}
