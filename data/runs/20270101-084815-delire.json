@@ -1,0 +1,309 @@
+{
+  "id": "20270101-084815-delire",
+  "keyword": "DELIRE",
+  "test": false,
+  "created": "2027-01-01T08:48:15+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "53115098153",
+  "foot": true,
+  "auto": true,
+  "heure": "2027-01-01T14:00:00+01:00",
+  "serie": "Fans",
+  "episode": "fan-poubelles",
+  "script": {
+    "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.4,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "moi",
+            "x": 0.72,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "mate",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "I asked a Barcelona fan to take the bins out."
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#7a2a55",
+            "barbe": false
+          },
+          "expression": "determine"
+        },
+        "effet": "impact",
+        "texte": "The door's three metres away. He says: too direct."
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.3,
+            "prof": 0.55,
+            "action": "tir",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "soeur",
+            "x": 0.7,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "So he passes the bag to his sister.",
+        "ballon": {
+          "de": [
+            0.34,
+            0.6
+          ],
+          "a": [
+            0.66,
+            0.6
+          ],
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.3,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "soeur",
+            "x": 0.7,
+            "prof": 0.55,
+            "action": "tir",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "She passes it back. Nobody was even near her.",
+        "ballon": {
+          "de": [
+            0.66,
+            0.6
+          ],
+          "a": [
+            0.34,
+            0.6
+          ],
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.22,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "nan",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "soeur",
+            "x": 0.78,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "roux",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "His nan drops deep to help."
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*91%*",
+          "POSSESSION"
+        ],
+        "texte": "Forty minutes. Ninety-one percent possession."
+      },
+      {
+        "type": "pixel",
+        "decor": "chambre",
+        "personnages": [
+          {
+            "id": "fan",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#7a2a55",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "The bag's still in the kitchen."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#7a2a55",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "impact",
+        "texte": "The bin lorry's gone. He says: we controlled it."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "Barcelona fan",
+      "grand": "Three metres to go",
+      "rester": "Did the bin get out?"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "One bin bag",
+        "grand": "Forty passes"
+      },
+      "instagram": {
+        "petit": "Your Barça friend",
+        "grand": "At home"
+      }
+    },
+    "youtube": {
+      "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+      "description": "Beautiful football. Terrible housework. Send this to a Barcelona fan.\n\nWho plays like this at home? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "tiktok": {
+      "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+      "description": "Never Ask a Barcelona Fan to Take the Bins Out\nWho plays like this at home? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "instagram": {
+      "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+      "description": "Never Ask a Barcelona Fan to Take the Bins Out\nBeautiful football. Terrible housework. Send this to a Barcelona fan.\n\nWho plays like this at home? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballfunny"
+      ]
+    },
+    "narration": "I asked a Barcelona fan to take the bins out. The door's three metres away. He says: too direct. So he passes the bag to his sister. She passes it back. Nobody was even near her. His nan drops deep to help. Forty minutes. Ninety-one percent possession. The bag's still in the kitchen. The bin lorry's gone. He says: we controlled it.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "Fans",
+    "question": "Who plays like this at home?",
+    "type_accroche": "serie_fans"
+  },
+  "concept": {
+    "titre": "Never Ask a Barcelona Fan to Take the Bins Out",
+    "histoire": "Beautiful football. Terrible housework. Send this to a Barcelona fan.",
+    "fingerprint": "91f9e1112e34"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

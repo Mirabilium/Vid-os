@@ -1,0 +1,445 @@
+{
+  "id": "20270101-084815-moment",
+  "keyword": "MOMENT",
+  "test": false,
+  "created": "2027-01-01T08:48:15+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "53115098153",
+  "foot": true,
+  "auto": true,
+  "heure": "2027-01-01T18:00:00+01:00",
+  "serie": "What do you do?",
+  "episode": "cavani",
+  "script": {
+    "titre": "Neymar wants your penalty. Do you give him the ball?",
+    "plans": [
+      {
+        "texte": "Neymar wants your penalty. But you're the penalty taker.",
+        "type": "terrain",
+        "pions": [
+          {
+            "id": "cav",
+            "equipe": "A",
+            "n": 9,
+            "x": 34.0,
+            "y": 15.0,
+            "nom": "Cavani"
+          },
+          {
+            "id": "ney",
+            "equipe": "A",
+            "n": 10,
+            "x": 38.0,
+            "y": 17.0,
+            "nom": "Neymar"
+          },
+          {
+            "id": "lop",
+            "equipe": "B",
+            "n": 1,
+            "x": 34.0,
+            "y": 1.0,
+            "nom": "Lopes"
+          },
+          {
+            "id": "a3",
+            "equipe": "A",
+            "n": 29,
+            "x": 45.0,
+            "y": 22.0
+          },
+          {
+            "id": "b1",
+            "equipe": "B",
+            "n": 5,
+            "x": 26.0,
+            "y": 21.0
+          },
+          {
+            "id": "b2",
+            "equipe": "B",
+            "n": 20,
+            "x": 42.0,
+            "y": 20.0
+          },
+          {
+            "id": "gk_a_auto",
+            "equipe": "A",
+            "n": 1,
+            "x": 34,
+            "y": 100
+          }
+        ],
+        "ballon": [
+          34.0,
+          11.0
+        ],
+        "etiquettes": [
+          {
+            "texte": "you",
+            "sur": "cav"
+          }
+        ],
+        "focus": "cav",
+        "camera": {
+          "x": 34,
+          "y": 13,
+          "zoom": 1.7
+        },
+        "mouvements": [],
+        "fleches": [],
+        "zones": []
+      },
+      {
+        "texte": "Give him the ball, and everyone sees you back down.",
+        "type": "terrain",
+        "ballon": [
+          36.5,
+          13.0
+        ],
+        "mouvements": [
+          {
+            "id": "ney",
+            "a": [
+              37.0,
+              14.5
+            ]
+          },
+          {
+            "id": "cav",
+            "a": [
+              31.0,
+              17.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              34,
+              13
+            ],
+            "a": [
+              36.5,
+              13
+            ],
+            "style": "passe"
+          }
+        ],
+        "focus": "ney",
+        "camera": {
+          "x": 35,
+          "y": 13,
+          "zoom": 2.0
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Keep it, and you'd better score.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          11.0
+        ],
+        "mouvements": [
+          {
+            "id": "cav",
+            "a": [
+              34.0,
+              14.0
+            ]
+          },
+          {
+            "id": "ney",
+            "a": [
+              40.0,
+              18.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "cav",
+            "a": [
+              31,
+              0.5
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "cav",
+        "camera": {
+          "x": 34,
+          "y": 9,
+          "zoom": 2.0
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "September twenty seventeen. Neymar asks. Edinson Cavani says no.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          11.0
+        ],
+        "mouvements": [
+          {
+            "id": "ney",
+            "a": [
+              36.5,
+              14.5
+            ]
+          },
+          {
+            "id": "cav",
+            "a": [
+              33.5,
+              13.5
+            ]
+          }
+        ],
+        "focus": "cav",
+        "camera": {
+          "x": 35,
+          "y": 13,
+          "zoom": 2.1
+        },
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "He shoots. And the keeper tips it onto the bar.",
+        "type": "terrain",
+        "ballon": [
+          31.5,
+          0.6
+        ],
+        "mouvements": [
+          {
+            "id": "lop",
+            "a": [
+              31.8,
+              1.0
+            ]
+          },
+          {
+            "id": "ney",
+            "a": [
+              41.0,
+              18.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": [
+              34,
+              11
+            ],
+            "a": [
+              31.5,
+              0.6
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "lop",
+        "camera": {
+          "x": 34,
+          "y": 7,
+          "zoom": 2.1
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "Paris still won. With two own goals.",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          0.6
+        ],
+        "mouvements": [
+          {
+            "id": "b1",
+            "a": [
+              33.0,
+              6.0
+            ]
+          },
+          {
+            "id": "lop",
+            "a": [
+              36.0,
+              1.5
+            ]
+          },
+          {
+            "id": "cav",
+            "a": [
+              38.0,
+              12.0
+            ]
+          }
+        ],
+        "fleches": [
+          {
+            "de": "b1",
+            "a": [
+              34,
+              0.6
+            ],
+            "style": "tir"
+          }
+        ],
+        "focus": "b1",
+        "camera": {
+          "x": 34,
+          "y": 9,
+          "zoom": 1.8
+        },
+        "pions": [],
+        "zones": [],
+        "etiquettes": []
+      },
+      {
+        "texte": "So, would you have given him the ball?",
+        "type": "terrain",
+        "ballon": [
+          34.0,
+          11.0
+        ],
+        "mouvements": [
+          {
+            "id": "cav",
+            "a": [
+              33.5,
+              14.0
+            ]
+          },
+          {
+            "id": "ney",
+            "a": [
+              37.0,
+              14.5
+            ]
+          },
+          {
+            "id": "lop",
+            "a": [
+              34.0,
+              1.0
+            ]
+          },
+          {
+            "id": "b1",
+            "a": [
+              26.0,
+              21.0
+            ]
+          }
+        ],
+        "focus": "cav",
+        "camera": {
+          "x": 35,
+          "y": 13,
+          "zoom": 1.9
+        },
+        "pions": [],
+        "fleches": [],
+        "zones": [],
+        "etiquettes": []
+      }
+    ],
+    "equipes": {
+      "A": {
+        "nom": "Paris",
+        "couleur": "#14264f"
+      },
+      "B": {
+        "nom": "Lyon",
+        "couleur": "#f2f2f2"
+      }
+    },
+    "accroche": {
+      "petit": "Neymar wants it",
+      "grand": "What do you do?",
+      "rester": "Look what happens next"
+    },
+    "variantes": {},
+    "youtube": {
+      "titre": "Neymar wants your penalty. Do you give him the ball?",
+      "description": "Paris v Lyon, September 2017. The penalty two teammates both wanted.\n\nGive him the ball? Yes or no 👇",
+      "hashtags": [
+        "#Neymar",
+        "#Cavani",
+        "#football"
+      ]
+    },
+    "tiktok": {
+      "titre": "Neymar wants your penalty. Do you give him the ball?",
+      "description": "Neymar wants your penalty. Do you give him the ball?\nGive him the ball? Yes or no 👇",
+      "hashtags": [
+        "#Neymar",
+        "#Cavani",
+        "#football"
+      ]
+    },
+    "instagram": {
+      "titre": "Neymar wants your penalty. Do you give him the ball?",
+      "description": "Neymar wants your penalty. Do you give him the ball?\nParis v Lyon, September 2017. The penalty two teammates both wanted.\n\nGive him the ball? Yes or no 👇",
+      "hashtags": [
+        "#Neymar",
+        "#Cavani",
+        "#football"
+      ]
+    },
+    "narration": "Neymar wants your penalty. But you're the penalty taker. Give him the ball, and everyone sees you back down. Keep it, and you'd better score. September twenty seventeen. Neymar asks. Edinson Cavani says no. He shoots. And the keeper tips it onto the bar. Paris still won. With two own goals. So, would you have given him the ball?",
+    "compteur": 0,
+    "triple": false,
+    "look": "tableau",
+    "sigle": "What do you do?",
+    "question": "Give him the ball? Yes or no",
+    "type_accroche": "serie_que_fais_tu"
+  },
+  "concept": {
+    "titre": "Neymar wants your penalty. Do you give him the ball?",
+    "histoire": "PSG-Lyon 2-0, 17/09/2017, deux buts contre son camp (Marcelo, Morel) Cavani garde le penalty réclamé par Neymar, Lopes le détourne sur la barre",
+    "fingerprint": "a4e3266e4bd1"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "PSG-Lyon 2-0, 17/09/2017, deux buts contre son camp (Marcelo, Morel)",
+      "Cavani garde le penalty réclamé par Neymar, Lopes le détourne sur la barre"
+    ],
+    "sources": [
+      {
+        "url": "https://www.si.com/soccer/2017/09/17/psg-neymar-cavani-scores-results"
+      },
+      {
+        "url": "https://english.ahram.org.eg/News/277424.aspx"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

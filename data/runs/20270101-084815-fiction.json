@@ -1,0 +1,209 @@
+{
+  "id": "20270101-084815-fiction",
+  "keyword": "FICTION",
+  "test": false,
+  "created": "2027-01-01T08:48:15+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "53115098153",
+  "foot": true,
+  "auto": true,
+  "heure": "2027-01-01T20:00:00+01:00",
+  "serie": "One Choice",
+  "episode": "choice-sub",
+  "script": {
+    "titre": "38 Games. 0 Minutes.",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "kid",
+            "x": 0.2,
+            "prof": 0.55,
+            "action": "triste",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Thirty-eight games. Zero minutes."
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "personnages": [
+          {
+            "id": "kid",
+            "x": 0.08,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.85
+          }
+        ],
+        "effet": "zoom",
+        "texte": "He warmed up every single week. Same sprint. Same touchline."
+      },
+      {
+        "type": "cartes",
+        "cartes": [
+          {
+            "haut": "Week 12",
+            "grand": "0 MIN",
+            "coin": "bench"
+          },
+          {
+            "haut": "Week 25",
+            "grand": "0 MIN",
+            "coin": "bench"
+          },
+          {
+            "haut": "Week 38",
+            "grand": "0 MIN",
+            "coin": "bench"
+          }
+        ],
+        "texte": "Another name on the board. Never his."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "kid",
+            "x": 0.15,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#c4202e",
+            "short": "#ffffff",
+            "peau": "mate",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.5
+          }
+        ],
+        "effet": "impact",
+        "texte": "Final day. The stadium empties. He walks on alone.",
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        }
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "dad",
+            "x": 0.5,
+            "prof": 0.2,
+            "action": "celebre",
+            "maillot": "#6a7391",
+            "short": "#26345f",
+            "peau": "mate",
+            "cheveux": "gris",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "In the top row, one old man is still clapping."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "gros_plan": {
+          "perso": {
+            "peau": "mate",
+            "cheveux": "brun",
+            "maillot": "#c4202e",
+            "barbe": false
+          },
+          "expression": "pleure"
+        },
+        "effet": "impact",
+        "texte": "He'd come to all thirty-eight."
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "38 games",
+      "grand": "0 minutes",
+      "rester": "Someone saw everything"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "One man",
+        "grand": "Still clapping"
+      },
+      "instagram": {
+        "petit": "The person",
+        "grand": "Who never missed a game"
+      }
+    },
+    "youtube": {
+      "titre": "38 Games. 0 Minutes.",
+      "description": "Somebody always came. Send this to the person who never missed your games.\n\nWho would you play for? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "tiktok": {
+      "titre": "38 Games. 0 Minutes.",
+      "description": "38 Games. 0 Minutes.\nWho would you play for? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "instagram": {
+      "titre": "38 Games. 0 Minutes.",
+      "description": "38 Games. 0 Minutes.\nSomebody always came. Send this to the person who never missed your games.\n\nWho would you play for? 👇",
+      "hashtags": [
+        "#football",
+        "#soccer",
+        "#footballstory"
+      ]
+    },
+    "narration": "Thirty-eight games. Zero minutes. He warmed up every single week. Same sprint. Same touchline. Another name on the board. Never his. Final day. The stadium empties. He walks on alone. In the top row, one old man is still clapping. He'd come to all thirty-eight.",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "One Choice",
+    "question": "Who would you play for?",
+    "type_accroche": "serie_one_choice"
+  },
+  "concept": {
+    "titre": "38 Games. 0 Minutes.",
+    "histoire": "Somebody always came. Send this to the person who never missed your games.",
+    "fingerprint": "64f7540ab3d5"
+  },
+  "facts": {},
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}

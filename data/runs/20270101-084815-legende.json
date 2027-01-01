@@ -1,0 +1,294 @@
+{
+  "id": "20270101-084815-legende",
+  "keyword": "LEGENDE",
+  "test": false,
+  "created": "2027-01-01T08:48:15+00:00",
+  "status": "stock",
+  "step": "start",
+  "videos": {},
+  "errors": [],
+  "llm_calls": 0,
+  "gh_run_id": "53115098153",
+  "foot": true,
+  "auto": true,
+  "heure": "2027-01-01T22:00:00+01:00",
+  "serie": "True Story",
+  "episode": "vrai-vardy",
+  "script": {
+    "titre": "£30 a Week to Premier League Champion",
+    "plans": [
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "jv",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "Jamie Vardy earned thirty pounds a week. Six years later, he was champion of England."
+      },
+      {
+        "type": "pixel",
+        "decor": "pluie",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#5b6472",
+            "barbe": false
+          },
+          "expression": "triste"
+        },
+        "effet": "impact",
+        "texte": "At sixteen, his club lets him go."
+      },
+      {
+        "type": "pixel",
+        "decor": "quartier",
+        "personnages": [
+          {
+            "id": "jv",
+            "x": 0.3,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#5b6472",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2,
+            "vers": 0.7
+          }
+        ],
+        "effet": "zoom",
+        "texte": "So he works in a factory. And plays in the eighth division."
+      },
+      {
+        "type": "pixel",
+        "decor": "vestiaire",
+        "personnages": [
+          {
+            "id": "jv",
+            "x": 0.36,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "co",
+            "x": 0.68,
+            "prof": 0.55,
+            "action": "debout",
+            "maillot": "#1b1f2a",
+            "short": "#1b1f2a",
+            "peau": "claire",
+            "cheveux": "gris",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "zoom",
+        "texte": "Leicester pay one million pounds for him. He is twenty-five."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "personnages": [
+          {
+            "id": "jv",
+            "x": 0.5,
+            "prof": 0.8,
+            "action": "tir",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "2015. He scores. The next match, he scores.",
+        "but": {
+          "x": 0.5,
+          "taille": 1.2
+        },
+        "ballon": {
+          "de": [
+            0.52,
+            0.8
+          ],
+          "a": "but",
+          "t": 0.3,
+          "lob": false
+        }
+      },
+      {
+        "type": "texte",
+        "lignes": [
+          "*11*",
+          "IN A ROW."
+        ],
+        "texte": "Eleven matches in a row."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade_nuit",
+        "personnages": [
+          {
+            "id": "jv",
+            "x": 0.5,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "brun",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "a",
+            "x": 0.25,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "foncee",
+            "cheveux": "noir",
+            "numero": true,
+            "taille": 2
+          },
+          {
+            "id": "b",
+            "x": 0.75,
+            "prof": 0.55,
+            "action": "celebre",
+            "maillot": "#2a56b0",
+            "short": "#ffffff",
+            "peau": "claire",
+            "cheveux": "blond",
+            "numero": true,
+            "taille": 2
+          }
+        ],
+        "effet": "impact",
+        "texte": "A Premier League record. And Leicester win the league."
+      },
+      {
+        "type": "pixel",
+        "decor": "stade",
+        "gros_plan": {
+          "perso": {
+            "peau": "claire",
+            "cheveux": "brun",
+            "maillot": "#2a56b0",
+            "barbe": false
+          },
+          "expression": "sourire"
+        },
+        "effet": "zoom",
+        "texte": "Still think it is too late for you?"
+      }
+    ],
+    "equipes": null,
+    "accroche": {
+      "petit": "£30 a week",
+      "grand": "Then champion",
+      "rester": "How did he do it?"
+    },
+    "variantes": {
+      "tiktok": {
+        "petit": "Factory by day",
+        "grand": "Breaks the record"
+      },
+      "instagram": {
+        "petit": "For everyone told",
+        "grand": "Too small, too late"
+      }
+    },
+    "youtube": {
+      "titre": "£30 a Week to Premier League Champion",
+      "description": "Jamie Vardy. Released at 16. Champion of England at 29.\n\nBest rise in football? 👇",
+      "hashtags": [
+        "#vardy",
+        "#leicester",
+        "#premierleague",
+        "#footballstories"
+      ]
+    },
+    "tiktok": {
+      "titre": "£30 a Week to Premier League Champion",
+      "description": "£30 a Week to Premier League Champion\nBest rise in football? 👇",
+      "hashtags": [
+        "#vardy",
+        "#leicester",
+        "#premierleague",
+        "#footballstories"
+      ]
+    },
+    "instagram": {
+      "titre": "£30 a Week to Premier League Champion",
+      "description": "£30 a Week to Premier League Champion\nJamie Vardy. Released at 16. Champion of England at 29.\n\nBest rise in football? 👇",
+      "hashtags": [
+        "#vardy",
+        "#leicester",
+        "#premierleague",
+        "#footballstories"
+      ]
+    },
+    "narration": "Jamie Vardy earned thirty pounds a week. Six years later, he was champion of England. At sixteen, his club lets him go. So he works in a factory. And plays in the eighth division. Leicester pay one million pounds for him. He is twenty-five. 2015. He scores. The next match, he scores. Eleven matches in a row. A Premier League record. And Leicester win the league. Still think it is too late for you?",
+    "compteur": 0,
+    "triple": false,
+    "look": "pixel",
+    "sigle": "True Story",
+    "question": "Best rise in football?",
+    "type_accroche": "serie_histoire_vraie"
+  },
+  "concept": {
+    "titre": "£30 a Week to Premier League Champion",
+    "histoire": "Vardy was released by Sheffield Wednesday at 16 He earned about £30 a week at Stocksbridge and worked in a factory making medical splints Leicester paid Fleetwood £1 million in 2012 He scored in 11 consecutive Premier League matches in 2015 and won the title in 2016",
+    "fingerprint": "51f932cada21"
+  },
+  "facts": {
+    "verdict": "vrai",
+    "faits_verifies": [
+      "Vardy was released by Sheffield Wednesday at 16",
+      "He earned about £30 a week at Stocksbridge and worked in a factory making medical splints",
+      "Leicester paid Fleetwood £1 million in 2012",
+      "He scored in 11 consecutive Premier League matches in 2015 and won the title in 2016"
+    ],
+    "sources": [
+      {
+        "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d816f9afcee-549adcca5392-1000--the-rise-of-leicester-and-england-s-jamie-vardy"
+      },
+      {
+        "url": "https://www.guinnessworldrecords.com/news/2025/4/jamie-vardys-rags-to-riches-record-breaking-football-career-as-he-quits-leicester-city"
+      }
+    ]
+  },
+  "pret": {
+    "ed": {
+      "accroche": 18,
+      "scenario": 18,
+      "originalite": 4,
+      "critique": ""
+    },
+    "note": 95
+  }
+}
