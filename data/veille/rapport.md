@@ -1,40 +1,39 @@
-# Veille YouTube du 2026-12-31
+# Veille YouTube du 2027-01-01
 
-Source : API YouTube officielle, relevé du 2026-12-31. 6060 unités utilisées, 57 vidéos remesurées. Taux de clic, rétention et revenus des autres chaînes : privés, donc absents.
+Source : API YouTube officielle, relevé du 2027-01-01. 6026 unités utilisées, 165 vidéos remesurées. Taux de clic, rétention et revenus des autres chaînes : privés, donc absents.
 
 ## Vidéos qui dépassent leur chaîne
-1. [A GIANT CAT Just Joined the 4 Giants... Who Do I Choose?! 😭🐾](https://www.youtube.com/watch?v=Y7UdUiffQig) : 3,0 M vues en 6 j, 15 000 abonnés, 459.2 fois sa chaîne, score 90.6, à confirmer
-2. [Dans cette VILLE, tout le monde lit le MOT dans ton DOS… sauf TOI 🤫 #shorts](https://www.youtube.com/watch?v=7LTyIPbsErY) : 1,3 M vues en 2 j, 32 000 abonnés, 16.3 fois sa chaîne, score 89.3, à confirmer
-3. [In This Town, You Have to Race a Giant](https://www.youtube.com/watch?v=Atsf9FzHAV4) : 8,2 M vues en 4 j, 8120 abonnés, 281.5 fois sa chaîne, score 89.2, à confirmer
-4. [In This Town, the Barber Cuts Off Whatever You Hate ✂️ #shorts #roblox #robloxanimation #robloxstory](https://www.youtube.com/watch?v=8O9hDcBKYAc) : 3,6 M vues en 6 j, 57 000 abonnés, 34.4 fois sa chaîne, score 89.1, à confirmer
-5. [If you could see how long your mum had left… would you finally make time? ⏳💔](https://www.youtube.com/watch?v=79Ca79CSUBM) : 3,6 M vues en 10 j, 17 000 abonnés, 839.3 fois sa chaîne, score 89.1, à confirmer
-6. [the cop looks familiar 👀 #illit #cortis #roblox](https://www.youtube.com/watch?v=I6957CGc5uo) : 3,1 M vues en 6 j, 11 000 abonnés, 13.2 fois sa chaîne, score 89.0, à confirmer
-7. [I Deleted Ronaldo's Right Foot And Messi's Left Foot #shorts](https://www.youtube.com/watch?v=5BeYPZJQ_xA) : 922 000 vues en 4 j, 32 000 abonnés, 23.2 fois sa chaîne, score 88.8, à confirmer
-8. [What If the Grinner Was Scared of YOU? 😱 #gilla #vr #gtag #metaquest #inthistown](https://www.youtube.com/watch?v=3eiwD08srhc) : 7,2 M vues en 9 j, 143 000 abonnés, 32.4 fois sa chaîne, score 88.6, à confirmer
-9. [In This Town, Your Parents Draw Your Face](https://www.youtube.com/watch?v=MdOMvlEdGa8) : 4,3 M vues en 5 j, 2760 abonnés, dépassement inconnu, score 88.5, à confirmer
-10. [What If You Stopped Saving a World That Hated You?](https://www.youtube.com/watch?v=E-D-pwp3_-I) : 2,5 M vues en 2 j, 39 000 abonnés, 13.3 fois sa chaîne, score 88.4, à confirmer
+1. [My Grandfather Put Death On Hold](https://www.youtube.com/watch?v=QTzspguvkoY) : 9,4 M vues en 10 j, 332 000 abonnés, 44.9 fois sa chaîne, score 92.1, à confirmer
+2. [In This Town, Everyone Has a Number Over Their Head 👀](https://www.youtube.com/watch?v=Xyl4ZvQqy_c) : 4,3 M vues en 7 j, 1150 abonnés, 1518.6 fois sa chaîne, score 91.6, à confirmer
+3. [Last Meal... 🍇 #shorts #roblox #](https://www.youtube.com/watch?v=3-LTrvOMe_k) : 18,4 M vues en 8 j, 414 000 abonnés, 17.4 fois sa chaîne, score 91.2, à confirmer
+4. [A GIANT CAT Just Joined the 4 Giants... Who Do I Choose?! 😭🐾](https://www.youtube.com/watch?v=Y7UdUiffQig) : 3,1 M vues en 7 j, 17 000 abonnés, 474.0 fois sa chaîne, score 89.9, à confirmer
+5. [RONALDO NEVER FORGETS WHO DISRESPECTS HIM 🐐😂](https://www.youtube.com/watch?v=gKhTQNWxrgs) : 2,0 M vues en 3 j, 219 000 abonnés, 8.9 fois sa chaîne, score 89.7, à confirmer
+6. [In This Town, You Have to Race a Giant](https://www.youtube.com/watch?v=Atsf9FzHAV4) : 9,1 M vues en 5 j, 9580 abonnés, 314.5 fois sa chaîne, score 89.3, à confirmer
+7. [The Colosseum 🏛️](https://www.youtube.com/watch?v=09J0tF_q_i8) : 5,9 M vues en 4 j, 95 000 abonnés, 22.4 fois sa chaîne, score 89.3, à confirmer
+8. [Mbappé Picks ONE Thing To Take From Ronaldo 🥶 #shorts #football](https://www.youtube.com/watch?v=NL4XVYhpVhA) : 759 000 vues en 3 j, 1730 abonnés, 42.3 fois sa chaîne, score 89.2, à confirmer
+9. [I Deleted Ronaldo's Right Foot And Messi's Left Foot #shorts](https://www.youtube.com/watch?v=5BeYPZJQ_xA) : 1,1 M vues en 5 j, 33 000 abonnés, 26.4 fois sa chaîne, score 88.9, à confirmer
+10. [What If You Stopped Saving a World That Hated You?](https://www.youtube.com/watch?v=E-D-pwp3_-I) : 3,1 M vues en 3 j, 45 000 abonnés, 16.8 fois sa chaîne, score 88.6, à confirmer
 
 ## Explose en ce moment
 100 chaînes relues toutes les 6 h. Vidéo de moins de 48 h qui a déjà 2 fois les vues habituelles de sa chaîne.
+- [चाची का ढाबा ₹50 बैठने के ₹100 उठने के 🍲 #animation #business #kahani #hindishorts](https://www.youtube.com/watch?v=1YvOD8tMtMQ) (Money tails, 12 000 abonnés) : 4,9 M vues en 40 h, 113.3 fois sa chaîne
 - [Et Si Tu battais TOUS les Champions du Monde avec ta seule FORCE ?](https://www.youtube.com/watch?v=stRyaSz3KFA) (Kuno, 645 abonnés) : 56 000 vues en 44 h, 57.2 fois sa chaîne
+- [What If You Were a Chess GENIUS Pretending to Be a Beginner?](https://www.youtube.com/watch?v=rK3itucxGUA) (Suddenly You, 28 000 abonnés) : 1,1 M vues en 46 h, 57.0 fois sa chaîne
+- [What If You Were Born as a Rook?](https://www.youtube.com/watch?v=ZFSTfaBGTeE) (Suddenly You, 28 000 abonnés) : 1,2 M vues en 17 h, 45.9 fois sa chaîne
+- [What If Your MOM Secretly Hid 1,000-POUND WEIGHTS in Your HAIR for 10 YEARS?](https://www.youtube.com/watch?v=YaQ-4r9PpYk) (Juno Lovett, 10 000 abonnés) : 818 000 vues en 42 h, 45.4 fois sa chaîne
 - [What If You Woke Up Married to Your Crush?](https://www.youtube.com/watch?v=K-4yOHTnMWA) (Sky Pie, 1860 abonnés) : 455 000 vues en 47 h, 44.7 fois sa chaîne
-- [Et Si Tu Pouvais ARRÊTER le TEMPS en claquant des DOIGTS ?](https://www.youtube.com/watch?v=mC0pLC0hqxs) (Kuno, 645 abonnés) : 24 000 vues en 40 h, 16.8 fois sa chaîne
-- [What If You Were Born as a Pawn?](https://www.youtube.com/watch?v=o303KKBQHQ8) (Hypo Room, 112 000 abonnés) : 3,5 M vues en 22 h, 14.4 fois sa chaîne
-- [What If You Were RAISED by a HURRICANE and GRANDMA Came to Visit? Part 2](https://www.youtube.com/watch?v=bB_arE2q1qY) (KAFI, 4620 abonnés) : 215 000 vues en 15 h, 13.2 fois sa chaîne
-- [What If You Secretly Trained at the CENTER OF THE EARTH for 10 Years?](https://www.youtube.com/watch?v=vZrPPTWAopE) (KAFI, 4620 abonnés) : 133 000 vues en 44 h, 11.4 fois sa chaîne
-- [What If You Stopped Saving a World That Hated You?](https://www.youtube.com/watch?v=E-D-pwp3_-I) (Kokishin, 24 000 abonnés) : 2,4 M vues en 36 h, 10.1 fois sa chaîne
-- [What If You Were a Mafia Boss Pretending to Be a Teacher at a Bully School?](https://www.youtube.com/watch?v=-1x6ZS2HooE) (What If Hours, 8550 abonnés) : 1,1 M vues en 43 h, 7.7 fois sa chaîne
-- [What If Your WHOLE TOWN Secretly Trained You for 10 YEARS?](https://www.youtube.com/watch?v=fNSlEXNC-ms) (KAFI, 4620 abonnés) : 85 000 vues en 40 h, 5.3 fois sa chaîne
-- [Et Si Tu Étais INVISIBLE et que Tu Pouvais Entrer PARTOUT ?](https://www.youtube.com/watch?v=iCw8nIitUfs) (Kuno, 645 abonnés) : 7148 vues en 17 h, 5.0 fois sa chaîne
-- [Et Si Ta Mère Te Faisait Honte ?](https://www.youtube.com/watch?v=2m6eIC8EP0Y) (KÉZO, 2050 abonnés) : 48 000 vues en 47 h, 4.5 fois sa chaîne
-- [What If You Were Secretly a Mafia Boss and Your Son Got Bullied at School?](https://www.youtube.com/watch?v=B_4_dtsLm38) (What If Hours, 8550 abonnés) : 913 000 vues en 34 h, 4.5 fois sa chaîne
+- [À 18 ans, j’ai dû affronter mon monstre. 💔#histoireanimée #humour #shorts #histoire #animation #etsi](https://www.youtube.com/watch?v=ti8AfJoO1Ko) (Nylko, 3370 abonnés) : 991 000 vues en 44 h, 38.6 fois sa chaîne
+- [What If You Were 1,000 YEARS OLD but PRETENDED to Be a NORMAL STUDENT?](https://www.youtube.com/watch?v=HQgRvWQhcbQ) (Kinda Dramatic, 8840 abonnés) : 2,1 M vues en 34 h, 32.8 fois sa chaîne
+- [Mei Mei Called Her 3 GIANT Friends... Now It's 4 VS 4 😱🐾 (Part 4)](https://www.youtube.com/watch?v=fcSv23m5Rz8) (Blocky Tales, 15 000 abonnés) : 335 000 vues en 20 h, 20.6 fois sa chaîne
+- [What If Every SCP Was Scared of Your GRANDMA?](https://www.youtube.com/watch?v=ABcj7TC2xz4) (Suddenly You, 28 000 abonnés) : 541 000 vues en 41 h, 20.2 fois sa chaîne
+- [Every Major Scottish Derby Explained (And Why They Hate Each Other)](https://www.youtube.com/watch?v=OZaq7mlaUdU) (Goal Line Talkies, 297 abonnés) : 7431 vues en 48 h, 19.4 fois sa chaîne
+- [Dans cette VILLE, tout le monde lit le MOT dans ton DOS… sauf TOI 🤫 #shorts](https://www.youtube.com/watch?v=7LTyIPbsErY) (Vidivido, 32 000 abonnés) : 1,4 M vues en 47 h, 17.2 fois sa chaîne
 
 ## Ce que le public réclame
 Regroupé par l'IA depuis les commentaires les plus aimés, preuves recomptées.
-- Pancake Problems : Scénario où le même type devient un méchant (1 personnes, 442 j'aime)
-- Pancake Problems : Faire une suite (partie 2) (4 personnes, 5 j'aime)
-- C'est le Pompon : Demande d'une partie 2 (4 personnes, 19 j'aime)
-- C'est le Pompon, Shorts : Réclame une partie 2 (2 personnes, 3 j'aime)
+- Pancake Problems : Scénario où le protagoniste devient le méchant après un rejet. (1 personnes, 592 j'aime)
+- Pancake Problems : Produire une suite ou une série basée sur la vidéo actuelle. (9 personnes, 37 j'aime)
+- C'est le Pompon : Produire une suite à la vidéo. (3 personnes, 15 j'aime)
 
 ## Marche dans une autre langue
 - [Nesta Cidade, tem um Gigante Dormindo #animação #animação](https://www.youtube.com/watch?v=2PvIDdACUWo) [pt, Short] : 6,0 M vues, 13 000 abonnés
@@ -42,96 +41,82 @@ Regroupé par l'IA depuis les commentaires les plus aimés, preuves recomptées.
 - [Nesta cidade, eu sou o único monstro.. 😈☠️  #roblox #historiaderoblox #shorts](https://www.youtube.com/watch?v=afvHxHbQeMY) [pt, Short] : 4,7 M vues, 187 000 abonnés
 - [Nessa cidade só chove quando eu choro🌧️ - animação roblox](https://www.youtube.com/watch?v=iLVsaEVH4kc) [pt, Short] : 4,6 M vues, 22 000 abonnés
 - [Nesta Cidade, Cachorro Abandonado Vira PEDRA… 🐶💔](https://www.youtube.com/watch?v=O2quRLBNr0s) [pt, Short] : 4,4 M vues, 23 000 abonnés
+- [EN ESTA CIUDAD PROHIBIERON LA LETRA O 😱🚫 #shorts](https://www.youtube.com/watch?v=ZMYWGg874Cg) [es, Short] : 4,2 M vues, 36 000 abonnés
 - [Nessa cidade a gente mora nas COLINAS DE UM GIGANTE 😱 e é proibido fazer cócegas #shorts](https://www.youtube.com/watch?v=J8MzCOm5xFI) [pt, Short] : 4,0 M vues, 38 000 abonnés
 - [A Ponte de Mãos Dadas](https://www.youtube.com/watch?v=EVi1dt_CKZ8) [pt, Short] : 3,4 M vues, 7010 abonnés
 - [Nessa cidade, quem dança mal derrete… e o ventilador apontou pra mim 🥵](https://www.youtube.com/watch?v=0C9yyrdS17w) [pt, Short] : 3,4 M vues, 29 000 abonnés
+- [En esta ciudad prohibieron la letra A 😱🚫 #shorts](https://www.youtube.com/watch?v=LB96hL5gaDs) [es, Short] : 3,2 M vues, 36 000 abonnés
+- [E SE Você Fosse o CHEFE DA MÁFIA Fingindo Ser um ALUNO NORMAL?](https://www.youtube.com/watch?v=LPkm4nhtmII) [pt] : 3,0 M vues, 63 000 abonnés
 - [¿Y si cambiaras de cuerpo con un papá violento?](https://www.youtube.com/watch?v=i2xsQGBs4h0) [es] : 2,5 M vues, 11 000 abonnés
-- [What If You Swapped Bodies With An Abusive Father?](https://www.youtube.com/watch?v=8yOYDvUPW60) [es] : 2,5 M vues, 82 000 abonnés
-- [¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana?](https://www.youtube.com/watch?v=doxKI8yjYNE) [es] : 2,2 M vues, 36 000 abonnés
-- [¿Y si el Silbón fuera tu papá? | Ya no me silbes](https://www.youtube.com/watch?v=zjeuEjffIvg) [es] : 1,9 M vues, 6370 abonnés
 
 ## Ce qui intrigue les gens (Wikipédia)
-- en : National Payments Corporation of India (324 000 lectures, 8.6 fois) ; King (2026 film) (310 000 lectures, 6.8 fois) ; Werwulf (205 000 lectures, 4.8 fois) ; Harry Potter (TV series) (205 000 lectures, 6.9 fois) ; Cuba (177 000 lectures, 20.0 fois) ; Clint Eastwood (164 000 lectures, 14.9 fois) ; 2026 United States attack on Cuba (159 000 lectures, nouveau) ; Irandu Vaanam (157 000 lectures, nouveau) ; Jarman Impey (156 000 lectures, nouveau) ; Fidel Castro (147 000 lectures, nouveau) ; Aakasamlo Oka Tara (118 000 lectures, nouveau) ; The Further Mis-Adventures of Cliff Booth (116 000 lectures, 7.5 fois)
-- fr : Joseph Menconi (33 000 lectures, nouveau) ; Cuba (29 000 lectures, 30.9 fois) ; Clint Eastwood (25 000 lectures, 16.6 fois) ; Fidel Castro (23 000 lectures, nouveau) ; Harry Potter (série télévisée) (22 000 lectures, 7.2 fois) ; Les Éternels (film, 2021) (19 000 lectures, nouveau) ; Che Guevara (19 000 lectures, 19.4 fois) ; Raúl Castro (18 000 lectures, nouveau) ; Sur la route de Madison (17 000 lectures, nouveau) ; Miguel Díaz-Canel (15 000 lectures, nouveau) ; Flow (film, 2024) (14 000 lectures, nouveau) ; Elizabeth Holmes (13 000 lectures, 3.8 fois)
+- en : King (2026 film) (270 000 lectures, 4.3 fois) ; National Payments Corporation of India (236 000 lectures, 4.8 fois) ; Diógenes (footballer, born 2001) (156 000 lectures, nouveau) ; Harry Potter (TV series) (155 000 lectures, 5.2 fois) ; Irandu Vaanam (146 000 lectures, nouveau) ; Alexandr Wang (109 000 lectures, nouveau) ; Fidel Castro (96 000 lectures, nouveau) ; Aakasamlo Oka Tara (90 000 lectures, nouveau) ; Cuba (86 000 lectures, 10.2 fois) ; 2026 United States attack on Cuba (75 000 lectures, nouveau) ; Michael A. Hess (63 000 lectures, nouveau) ; Philomena Lee (63 000 lectures, nouveau)
+- fr : Alain Jérôme (70 000 lectures, nouveau) ; Élisabeth Ire (reine d'Angleterre) (67 000 lectures, nouveau) ; Elizabeth (film) (38 000 lectures, nouveau) ; Joseph Menconi (30 000 lectures, nouveau) ; Elizabeth Holmes (29 000 lectures, 7.9 fois) ; Harry Potter (série télévisée) (17 000 lectures, 4.3 fois) ; Paula Jacques (15 000 lectures, nouveau) ; Marie Ire (reine d'Angleterre) (13 000 lectures, nouveau) ; Tour Eiffel (12 000 lectures, 10.4 fois) ; Che Guevara (11 000 lectures, 11.8 fois) ; Cuba (11 000 lectures, 12.0 fois) ; You Can See Everything (11 000 lectures, 6.2 fois)
 
 ## Recherches inventées par la veille
-- « chef de la mafia » (C'est le Pompon) : 11 vidéo(s) neuve(s) en 1 essai(s), gardée
-- « secretly trained » (Pancake Problems) : 10 vidéo(s) neuve(s) en 1 essai(s), gardée
+- « cristiano ronaldo » (Mirabilium, Shorts) : 18 vidéo(s) neuve(s) en 1 essai(s), gardée
+- « dans cette ville tout » (C'est le Pompon, Shorts) : 14 vidéo(s) neuve(s) en 1 essai(s), gardée
+- « giant part » (Pancake Problems, Shorts) : 12 vidéo(s) neuve(s) en 1 essai(s), gardée
+- « secretly trained » (Pancake Problems) : 20 vidéo(s) neuve(s) en 2 essai(s), gardée
+- « chef de la mafia » (C'est le Pompon) : 16 vidéo(s) neuve(s) en 2 essai(s), gardée
 
 ## Pancake Problems
-- **L'héritage absurde et secret** : Un grand-parent a préparé le protagoniste à un délire extrême. Émotion : Étonnement et amusement. (9,5 M vues, 3 chaînes, copies : saturé, confiance moyenne)
-- **L'imposture du puissant discret** : Un être surpuissant subit l'humiliation en cachette. Émotion : Frustration puis jubilation. (4,8 M vues, 4 chaînes, copies : beaucoup, confiance bonne)
-- **Le paria sauvé par l'ennemi** : Le monde entier rejette le héros sauf la pire crapule. Émotion : Empathie et revirement dramatique. (2,4 M vues, 2 chaînes, copies : peu, confiance faible)
+- **L'héritage absurde et secret** : Un entraînement ou un lien familial complètement déjanté révèle des compétences hors normes. Émotion : Amusement, incrédulité et fascination. (9,7 M vues, 4 chaînes, copies : beaucoup, confiance bonne)
+- **Le paria sauvé par l'ennemi** : Le rejet total par les proches contraste avec l'acceptation inattendue par la source du danger. Émotion : Empathie, tension dramatique et revirement inattendu. (5,7 M vues, 2 chaînes, copies : peu, confiance faible)
+- **L'imposture du puissant discret** : Découvrir qu'un personnage banal cache une puissance absolue ou un statut immense. Émotion : Sentiment de revanche, jubilation et surprise. (5,4 M vues, 3 chaînes, copies : beaucoup, confiance moyenne)
 
-### 78/100 : What If Your Shadow Had a Better Social Life Than You?
-Ton ombre refuse de te suivre en cours et préfère aller traîner avec les élèves populaires derrière les gradins.
-
-- Public : adolescents et adultes nostalgiques des galères de lycée
-- Pourquoi on clique : l'humiliation suprême d'être rejeté par sa propre silhouette
-- Notre différence : l'ombre est plus stylée, plus drôle et gagne tous les concours de danse
-- Pourquoi on reste : voir comment le héros récupère l'attention de sa propre personne
-- Première phrase : Mon ombre vient de refuser de faire de la balançoire avec moi pour aller faire du skate avec le capitaine de l'équipe.
-- Fin : Ton ombre s'associe à ton grand-père pour danser le tango sur le mur de la cuisine pendant que tu manges en silence.
-- Miniature : le héros triste regardant son ombre faire un dab avec les élèves cool
-- Réplique : Rentre à la maison.
-- Difficulté : animer l'ombre avec une personnalité distincte du héros
-- Risque : effet visuel trop sombre
-- Défaut vu par le juge : L'ombre populaire est une excellente idée visuelle, juste un poil de répétition sur la conclusion du grand-père.
-- Escalade : Elle rentre tard le soir en faisant du bruit sur le mur de ta chambre. → Elle signe un autographe à ta crush alors que tu es juste à côté. → Elle exige un contrat d'exclusivité pour ne plus suivre les profs ennuyeux. → Elle te demande de porter sa pile de pancakes pour aller à une fête où tu n'es pas invité.
-- Autres vidéos : My Shadow Quit My Life ; The Coolest Reflection in Town
-- Déjà fait ? 0 vidéo(s) proche(s), la plus vue : 0
-
-### 75/100 : When Your Mom Becomes Your 7-Year-Old Classmate
-Pour une raison obscure, ta mère se retrouve assise au bureau juste à côté du tien en CM2 avec un cartable Hello Kitty.
-
-- Public : ceux qui adorent les dynamiques familiales inversées
-- Pourquoi on clique : voir sa mère lever la main pour aller aux toilettes
-- Notre différence : elle triche à tous les contrôles de géographie avec l'expérience d'un adulte
-- Pourquoi on reste : la honte permanente du héros face à ses copains de classe
-- Première phrase : Ma mère vient d'oublier son goûter, et c'est moi qui dois lui signer son mot d'excuse.
-- Fin : Elle faisait ça pour terminer le devoir de mathématiques que ton arrière-grand-père avait commencé en 1984.
-- Miniature : la mère en tablier d'écolière qui tire la langue au héros
-- Réplique : Range ta chambre.
-- Difficulté : animer un adulte dans un corps d'enfant sans que ce soit effrayant
-- Risque : déjà vu si mal exécuté
-- Défaut vu par le juge : Le coup de la mère à l'école est très efficace, même si l'escalade sportive est convenue.
-- Escalade : Elle humilie le prof de sport en faisant un double salto arrière au saut en hauteur. → Elle confisque ton téléphone portable pendant le cours de dessin. → Tu te fais engueuler le soir parce qu'elle a eu une meilleure note que toi en dictée. → Elle devient déléguée de classe et impose les pancakes obligatoires à la cantine.
-- Autres vidéos : My Dad Is the New Bully in the Playground ; Grandma Joins the Track Team
-- Déjà fait ? 0 vidéo(s) proche(s), la plus vue : 0
-
-Idées écartées : 6.
+Idées écartées : 8.
 
 ## C'est le Pompon
-- **Le contraste identitaire** : Une position de pouvoir extrême cachée dans une vie banale Émotion : Curiosité et sentiment de supériorité (32,9 M vues, 3 chaînes, copies : beaucoup, confiance moyenne)
-- **Le défi de l'exceptionnalité** : Posséder un attribut unique dans un monde ordinaire Émotion : Sentiment d'exclusion ou de puissance (10,2 M vues, 3 chaînes, copies : peu, confiance moyenne)
-- **L'immersion dans l'adversité** : Survivre ou dominer dans un environnement hostile Émotion : Adrénaline et résilience (1,8 M vues, 3 chaînes, copies : beaucoup, confiance moyenne)
-- **L'origine surnaturelle familiale** : Découvrir que ses parents ne sont pas humains ou normaux Émotion : Inquiétude et fascination (756 000 vues, 4 chaînes, copies : beaucoup, confiance bonne)
+- **Le contraste identitaire** : Un secret puissant caché sous une apparence insignifiante. Émotion : Amusement et attente de la confrontation. (36,4 M vues, 4 chaînes, copies : beaucoup, confiance bonne)
+- **L'immersion dans l'adversité** : Se retrouver au bas de l'échelle ou dans un environnement hostile sans moyens évidents. Émotion : Empathie et sentiment de revanche. (19,6 M vues, 4 chaînes, copies : beaucoup, confiance bonne)
+- **Le défi de l'exceptionnalité** : Une contrainte physique absurde ou un niveau démesuré face à la norme. Émotion : Stupéfaction et curiosité morbide. (14,7 M vues, 3 chaînes, copies : beaucoup, confiance moyenne)
+- **L'origine surnaturelle familiale** : Un héritage ou une éducation hors du commun transmis par des figures inattendues. Émotion : Surprise et comique de situation. (754 000 vues, 4 chaînes, copies : peu, confiance bonne)
 
 Idées écartées : 8.
 
 ## Mirabilium
-- **La biographie formative** : Raconter comment une épreuve a forgé un destin Émotion : L'empathie et l'admiration (500 000 vues, 3 chaînes, copies : beaucoup, confiance moyenne)
-- **Le mystère psychologique** : Expliquer l'inexplicable chez une personnalité complexe Émotion : La fascination (116 000 vues, 2 chaînes, copies : beaucoup, confiance faible)
+- **Le contre-pied contrefactuel** : Démolir les idées reçues en imaginant un scénario alternatif ou inattendu Émotion : Surprise et remise en question (539 000 vues, 2 chaînes, copies : beaucoup, confiance faible)
+- **La biographie formative** : Révéler l'événement ou la personne déterminante qui a façonné un destin Émotion : Empathie et inspiration (487 000 vues, 2 chaînes, copies : beaucoup, confiance faible)
+- **Le mystère psychologique** : Expliquer un comportement ou un phénomène que personne ne parvient à rationnaliser Émotion : Intrigue et fascination (123 000 vues, 2 chaînes, copies : peu, confiance faible)
 
-### 80/100 : 30 Seconds Left: 3 Legends
-Comparaison de 3 situations : Comment Ronaldo, Messi et Neymar gèrent le temps mort.
+### 85/100 : Can You Win A Match Without Ever Crossing The Halfway Line
+Ajouter une contrainte spatiale absurde à un attaquant hyperactif.
 
-- Public : Fans de débats GOAT
-- Pourquoi on clique : Le contraste entre les méthodes des légendes.
-- Notre différence : Rythme ultra rapide, montage comparatif.
-- Pourquoi on reste : La tension de la fin de match à chaque séquence.
-- Première phrase : 30 seconds left, one title, three different ways to break the game.
-- Fin : Tous les trois marquent, mais seul celui qui attend le dernier battement de cœur gagne vraiment.
-- Miniature : Les trois visages côte à côte, une horloge en feu.
-- Réplique : Clock is ticking.
-- Difficulté : Synchroniser les trois arcs narratifs.
-- Risque : Que les fans d'un joueur ne se sentent pas respectés.
-- Défaut vu par le juge : La comparaison des trois légendes fonctionne bien mais manque d'un twist final tranchant.
-- Escalade : Ronaldo choisit la force brute. → Messi cherche la faille dans le chaos. → Neymar joue avec l'ego de l'adversaire. → Les trois convergent vers le même résultat.
-- Autres vidéos : 3 Goalkeepers, 3 Fates ; 3 Coaches, 3 Lies
+- Public : Fans de tactique et de défis impossibles sur YouTube
+- Pourquoi on clique : Le défi ultime de la fainéantise transformé en génie tactique
+- Notre différence : Le héros refuse totalement de courir mais gagne quand même
+- Pourquoi on reste : Le spectateur veut voir comment il va marquer de l'autre bout du terrain
+- Première phrase : Haaland stayed in his own half. The entire ninety minutes.
+- Fin : Il a gagné aux tirs au but sans bouger de sa chaise longue.
+- Miniature : Haaland bronzant sur un transat pendant que les autres courent partout
+- Réplique : Too far away.
+- Difficulté : Garder du rythme visuel alors que le personnage ne bouge pas
+- Risque : Un sentiment d'ennui si le gag visuel ne se renouvelle pas
+- Défaut vu par le juge : Le visuel du transat fait tout, la chute est bien amenée.
+- Escalade : Il s'installe un transat dans le rond central → Il essaie de marquer de la tête depuis ses 30 mètres → Le gardien adverse s'endort en le regardant faire
+- Autres vidéos : Can You Win A Match Wearing A Blindfold ; Can You Score With Your Back To The Goal
 - Déjà fait ? 0 vidéo(s) proche(s), la plus vue : 0
 
-Idées écartées : 7.
+### 78/100 : What If The VAR Screen Showed The Future Instead
+Imaginer un outil technologique qui montre ce qui va rater dans dix secondes.
+
+- Public : Geeks, supporters et fans de science-fiction légère
+- Pourquoi on clique : Le paradoxe temporel appliqué à une décision d'arbitrage stupide
+- Notre différence : La technologie sert à empirer la situation au lieu de l'arranger
+- Pourquoi on reste : Le public veut voir si le joueur va réussir à éviter sa propre gaffe
+- Première phrase : The VAR monitor didn't show the replay. It showed tomorrow.
+- Fin : L'écran s'éteint et affiche le score final du match d'hier.
+- Miniature : Un arbitre terrifié devant un écran qui montre une explosion de buts
+- Réplique : Don't look!
+- Difficulté : Rendre la logique temporelle compréhensible en moins de 50 secondes
+- Risque : Complexifier l'histoire et perdre l'attention dès la première seconde
+- Défaut vu par le juge : La promesse du futur est bonne mais la fin déroute un peu trop.
+- Escalade : L'arbitre voit qu'il va donner un penalty imaginaire dans trois minutes → Il essaie de fuir le terrain pour modifier le destin → Le moniteur affiche un chaton à la place de l'action
+- Autres vidéos : What If The Ball Had A GPS That Lied ; What If The Whistle Stopped Time
+- Déjà fait ? 0 vidéo(s) proche(s), la plus vue : 0
+
+Idées écartées : 6.
 
 ## Niches à surveiller
 Production et argent sont nos estimations ; le reste est mesuré.
@@ -143,125 +128,209 @@ Production et argent sont nos estimations ; le reste est mesuré.
 | chaque X expliqué | 84 | 84 | ? | bonne | première mesure | vidéos les plus vues : 465 923 vues (médiane) ; 17 chaînes de moins de 100 000 abonnés à 500 000 vues ; 36 % des petites chaînes passent 100 000 vues ; 34 % des vidéos sous 1 000 vues | rien de mesuré |
 | what if (histoire) | 82 | 82 | ? | moyenne | première mesure | vidéos les plus vues : 921 218 vues (médiane) ; 21 chaînes de moins de 100 000 abonnés à 500 000 vues ; 61 % des petites chaînes passent 100 000 vues ; 18 % des vidéos sous 1 000 vues | rien de mesuré |
 | horreur animée | 77 | 82 | ? | faible | première mesure | vidéos les plus vues : 1 737 853 vues (médiane) ; 15 chaînes de moins de 100 000 abonnés à 500 000 vues ; 80 % des petites chaînes passent 100 000 vues ; 0 % des vidéos sous 1 000 vues | seulement 10 vidéos de petites chaînes mesurées |
+| avions et accidents | 77 | 77 | ? | bonne | première mesure | vidéos les plus vues : 82 362 vues (médiane) ; 9 chaînes de moins de 100 000 abonnés à 500 000 vues ; 49 % des petites chaînes passent 100 000 vues ; 22 % des vidéos sous 1 000 vues | rien de mesuré |
 | survivre à | 71 | 71 | ? | bonne | première mesure | vidéos les plus vues : 347 649 vues (médiane) ; 6 chaînes de moins de 100 000 abonnés à 500 000 vues ; 24 % des petites chaînes passent 100 000 vues ; 35 % des vidéos sous 1 000 vues | rien de mesuré |
-| avions et accidents | 68 | 68 | ? | moyenne | première mesure | vidéos les plus vues : 82 362 vues (médiane) ; 9 chaînes de moins de 100 000 abonnés à 500 000 vues ; 49 % des petites chaînes passent 100 000 vues ; 22 % des vidéos sous 1 000 vues | rien de mesuré |
 | comparaison de tailles | 62 | 62 | 28 | moyenne | première mesure | vidéos les plus vues : 161 159 vues (médiane) ; 6 chaînes de moins de 100 000 abonnés à 500 000 vues ; 16 % des petites chaînes passent 100 000 vues ; 4 % des vidéos sous 1 000 vues | rien de mesuré |
 | pays en personnages | 56 | 56 | 18 | moyenne | première mesure | vidéos les plus vues : 101 371 vues (médiane) ; 1 chaînes de moins de 100 000 abonnés à 500 000 vues ; 30 % des petites chaînes passent 100 000 vues ; 8 % des vidéos sous 1 000 vues | rien de mesuré |
-| simulation | 39 | 39 | 34 | moyenne | première mesure | vidéos les plus vues : 2 486 vues (médiane) ; 0 chaînes de moins de 100 000 abonnés à 500 000 vues ; 21 % des petites chaînes passent 100 000 vues ; 32 % des vidéos sous 1 000 vues | rien de mesuré |
-| batailles animées | 26 | 36 | 56 | moyenne | première mesure | vidéos les plus vues : 6 371 vues (médiane) ; 4 chaînes de moins de 100 000 abonnés à 500 000 vues ; 12 % des petites chaînes passent 100 000 vues ; 76 % des vidéos sous 1 000 vues | 76 % des vidéos restent sous 1 000 vues ; long à fabriquer pour nous (notre estimation) |
-| sièges et stratégie | 11 | 21 | 71 | moyenne | première mesure | vidéos les plus vues : 82 vues (médiane) ; 1 chaînes de moins de 100 000 abonnés à 500 000 vues ; 0 % des petites chaînes passent 100 000 vues ; 94 % des vidéos sous 1 000 vues | 94 % des vidéos restent sous 1 000 vues ; aucune des 34 vidéos de chaînes de moins d'un an n'atteint 100 000 vues |
+| entreprises | 52 | 57 | 40 | moyenne | première mesure | vidéos les plus vues : 180 477 vues (médiane) ; 6 chaînes de moins de 100 000 abonnés à 500 000 vues ; 22 % des petites chaînes passent 100 000 vues ; 53 % des vidéos sous 1 000 vues | 53 % des vidéos restent sous 1 000 vues |
+| corps humain | 41 | 46 | 63 | moyenne | première mesure | vidéos les plus vues : 278 704 vues (médiane) ; 7 chaînes de moins de 100 000 abonnés à 500 000 vues ; 4 % des petites chaînes passent 100 000 vues ; 82 % des vidéos sous 1 000 vues | 82 % des vidéos restent sous 1 000 vues |
+| récits bibliques | 39 | 49 | 42 | faible | première mesure | vidéos les plus vues : 79 727 vues (médiane) ; 3 chaînes de moins de 100 000 abonnés à 500 000 vues ; 18 % des petites chaînes passent 100 000 vues ; 35 % des vidéos sous 1 000 vues | une seule chaîne fait 30 % des vidéos les plus vues : c'est peut-être elle qui plaît, pas le sujet ; seulement 11 vidéos de petites chaînes mesurées |
 
 ## Saturé ou sans chance pour une petite chaîne
+- corps humain : vidéos les plus vues : 278 704 vues (médiane) ; 7 chaînes de moins de 100 000 abonnés à 500 000 vues ; 4 % des petites chaînes passent 100 000 vues ; 82 % des vidéos sous 1 000 vues
 - batailles animées : vidéos les plus vues : 6 371 vues (médiane) ; 4 chaînes de moins de 100 000 abonnés à 500 000 vues ; 12 % des petites chaînes passent 100 000 vues ; 76 % des vidéos sous 1 000 vues
+- mystères vrais : vidéos les plus vues : 47 053 vues (médiane) ; 5 chaînes de moins de 100 000 abonnés à 500 000 vues ; 4 % des petites chaînes passent 100 000 vues ; 90 % des vidéos sous 1 000 vues
 - sièges et stratégie : vidéos les plus vues : 82 vues (médiane) ; 1 chaînes de moins de 100 000 abonnés à 500 000 vues ; 0 % des petites chaînes passent 100 000 vues ; 94 % des vidéos sous 1 000 vues
 
 ## Ce qui dure (plus de 6 mois et toujours des vues)
-- ALL OF PHYSICS explained in 14 Minutes (chaque X expliqué, 1048 j) : 9020 vues par jour en ce moment
-- Every Chess Tip Explained In 10 Minutes (chaque X expliqué, 914 j) : 6452 vues par jour en ce moment
-- Every Government Form Explained in 12 Minutes (chaque X expliqué, 1037 j) : 4610 vues par jour en ce moment
-- SCP Classes Explained in 8 Minutes (chaque X expliqué, 542 j) : 4068 vues par jour en ce moment
-- Every Part of an Engine Explained (in 15 minutes) (chaque X expliqué, 881 j) : 3591 vues par jour en ce moment
-- GENERAL CHEMISTRY explained in 19 Minutes (chaque X expliqué, 1026 j) : 3574 vues par jour en ce moment
-- Tuna Tuni New Song | Tuan Tuin Bhai Bhauni Story | Odia Cartoon Song | Chakuli Kala Chen Chan (what if (histoire), 262 j) : 3491 vues par jour en ce moment
-- Life Of Luxury Entities You CANNOT Survive (survivre à, 404 j) : 2254 vues par jour en ce moment
-- Doctor Nowhere Monsters Explained In 10 Minutes (chaque X expliqué, 577 j) : 2070 vues par jour en ce moment
-- Every Heretical "Christian" CULT explained in 8 minutes (chaque X expliqué, 627 j) : 1876 vues par jour en ce moment
+- Midway From The Japanese Perspective (batailles animées, 1029 j) : 21 000 vues par jour en ce moment
+- How a Nighthawk Was Shot Down (avions et accidents, 793 j) : 17 000 vues par jour en ce moment
+- Jurassic World: Another Final Battle (Animation) (batailles animées, 461 j) : 15 000 vues par jour en ce moment
+- ALL OF PHYSICS explained in 14 Minutes (chaque X expliqué, 1049 j) : 8337 vues par jour en ce moment
+- Eric Cartman vs Charlie Brown - Rap Battle! (ANIMATION VS ANYTHING: CH. III) (batailles animées, 909 j) : 8291 vues par jour en ce moment
+- Dr. Doofenshmirtz vs Doctor Doom - Rap Battle! (ANIMATION VS ANYTHING: CH. III) (batailles animées, 840 j) : 6834 vues par jour en ce moment
+- Every Chess Tip Explained In 10 Minutes (chaque X expliqué, 915 j) : 6605 vues par jour en ce moment
+- Warden vs Iron Golem and Villagers Army FIGHT MINECRAFT ANIMATION LIFE (batailles animées, 651 j) : 5579 vues par jour en ce moment
+- Battle of Poitiers 1356 - The English Masterpiece! (batailles animées, 286 j) : 4488 vues par jour en ce moment
+- Every Government Form Explained in 12 Minutes (chaque X expliqué, 1038 j) : 4115 vues par jour en ce moment
 
 ## Petites chaînes étudiées
-- Vidivido : 32 000 abonnés, médiane 7848 vues, 1.7 films par semaine de 10.2 min, 0 % des films dépassent son nombre d'abonnés
+- Morok Studio : 17 000 abonnés, médiane 919 vues, 1.2 films par semaine de 3.9 min, 0 % des films dépassent son nombre d'abonnés
 
 ## Nos dernières vidéos
-- Every Man United Fan in August (youtube) : 77 vues
-- Chaque fan de Manchester United en août (tiktok) : 74 vues
-- Thierry Henry When He Walked Away (youtube) : 514 vues
-- Pelé Was Paid to Tie His Shoes (youtube) : 130 vues
-- The Captain Gave His Penalty Away (youtube) : 240 vues
-- Le capitaine donne son penalty (tiktok) : 0 vues
+- 3-0 Down at Half-Time. In the Champions League Final. (youtube) : 90 vues
+- 3-0 à la mi-temps. En finale de Ligue des champions. (tiktok) : 79 vues
+- You're Boateng. Messi is running at you. (youtube) : 121 vues
+- Messi arrive sur toi. Tu fais quoi ? (tiktok) : 0 vues
+- Big Dave's 2027 Resolutions (youtube) : 75 vues
+- What Roy Keane Said in the Tunnel (youtube) : 100 vues
 
 ## Percer ou rater : la différence dans une même chaîne
 Rang de chaque Short dans sa propre chaîne. Lien observé, pas une cause.
-877 Shorts de 30 chaînes, comparés seulement à leur propre chaîne. 119 ont fait 5 fois la médiane, 36 ont fait 20 fois. La meilleure vidéo d'une chaîne fait à elle seule 27 % de ses vues : il faut plusieurs essais très différents.
+1674 Shorts de 58 chaînes, comparés seulement à leur propre chaîne. 258 ont fait 5 fois la médiane, 84 ont fait 20 fois. La meilleure vidéo d'une chaîne fait à elle seule 28 % de ses vues : il faut plusieurs essais très différents.
 - amour ou crush : +26 places sur 100 dans sa chaîne (4 chaînes sur 4, 28 vidéos) [sûr]
+- superstar dans le titre : +14 places sur 100 dans sa chaîne (7 chaînes sur 10, 113 vidéos) [sûr]
 - prénom : +31 places sur 100 dans sa chaîne (2 chaînes sur 3, 11 vidéos) [piste]
-- geste du corps ou jeu d'enfant : +14 places sur 100 dans sa chaîne (9 chaînes sur 14, 53 vidéos) [piste]
-- parle à « tu » : +8 places sur 100 dans sa chaîne (15 chaînes sur 24, 207 vidéos) [piste]
-- question : +10 places sur 100 dans sa chaîne (9 chaînes sur 14, 84 vidéos) [piste]
+- geste du corps ou jeu d'enfant : +11 places sur 100 dans sa chaîne (11 chaînes sur 21, 70 vidéos) [piste]
+- géant ou énorme quantité : +8 places sur 100 dans sa chaîne (14 chaînes sur 22, 114 vidéos) [piste]
+- parle à « tu » : +5 places sur 100 dans sa chaîne (21 chaînes sur 38, 333 vidéos) [piste]
+- suite (partie 2 et plus) : -9 places sur 100 dans sa chaîne (7 chaînes sur 11, 57 vidéos) [piste]
 
 ## Nos moules : est-ce que la tendance s'épuise ?
 Vidéos du moule comparées aux autres vidéos du même âge dans les mêmes chaînes. 1 = pareil que le reste.
-- « In this town… » : **pas assez de vidéos** (10)
 - « Imagine » / « POV » : **pas assez de vidéos** (8)
+- « In this town… » : **tient**, 3.16 fois la normale ces deux dernières semaines, 2.39 avant (57 et 30 vidéos, 8 chaînes)
 - « Ce club peut-il… ? » : **pas assez de vidéos** (13)
-- « Never do this » / « What to do if » : **pas assez de vidéos** (20)
-- « Si tu fais ça, il t'arrive ça » : **pas assez de vidéos** (16)
-- « Et si tu… » : **pas assez de vidéos** (40)
-- « What if you… » : **pas assez de vidéos** (15)
-- « Dans cette ville… » : **tient**, 0.9 fois la normale ces deux dernières semaines, 1.06 avant (68 et 97 vidéos, 11 chaînes)
-- « Et si tu étais né… » / « Pourquoi c'est horrible d'être… » : **pas assez de vidéos** (12)
-- la vie des supporters : **pas assez de vidéos** (10)
-- le secret d'un proche : **pas assez de vidéos** (5)
+- « Si tu fais ça, il t'arrive ça » : **pas assez de vidéos** (17)
+- « Dans cette ville… » : **tient**, 1.16 fois la normale ces deux dernières semaines, 1.06 avant (145 et 101 vidéos, 18 chaînes)
+- « Et si tu… » : **monte**, 1.11 fois la normale ces deux dernières semaines, 0.62 avant (16 et 41 vidéos, 5 chaînes)
+- « Never do this » / « What to do if » : **tient**, 1.07 fois la normale ces deux dernières semaines, 0.88 avant (31 et 12 vidéos, 8 chaînes)
+- « Et si tu étais né… » / « Pourquoi c'est horrible d'être… » : **pas assez de vidéos** (27)
+- « What if you… » : **tient**, 0.99 fois la normale ces deux dernières semaines, 1.0 avant (20 et 16 vidéos, 10 chaînes)
+- le secret d'un proche : **pas assez de vidéos** (7)
+- la vie des supporters : **pas assez de vidéos** (15)
 - Chez nous : pompon écrit en ce moment avec « Dans cette ville… ».
 - Chez nous : pancake écrit en ce moment avec « In this town… ».
 
 ## La recette de ce qui marche
 Vidéos regardées en entier par Gemini. Une règle demande 4 gagnantes de 3 chaînes ; « différence nette » veut dire que les ratées le font nettement moins.
 
-### Pancake Problems (2 gagnantes, 0 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### Pancake Problems (4 gagnantes, 0 ratées étudiées)
+- Ouverture : une question (75 % des gagnantes) [piste]
+- Qui parle : tu (75 % des gagnantes) [piste]
+- Ce qui fait avancer : un secret à découvrir (75 % des gagnantes) [piste]
+- Humour : pince-sans-rire (75 % des gagnantes) [piste]
+- Ce qui touche : famille (75 % des gagnantes) [piste]
+- Repère à l'écran : jours ou étapes affichés (50 % des gagnantes) [piste]
+- Fin : victoire (75 % des gagnantes) [piste]
+- Enjeu compris à (s) : 2.0
+- Une surprise toutes les (s) : 25.0
+- Durée d'un plan (s) : 3.0
+- Mots par minute : 160.0
+- Durée (s) : 953.5
+- Mécanique vue : Instaurer des règles d'élimination progressives basées sur des détails du quotidien.
 - Mécanique vue : Créer une progression géométrique de l'enjeu et du temps où chaque palier transforme la relation entre les personnages.
 - Mécanique vue : Créer un mystère quotidien inexplicable qui se résout par une révélation finale touchante.
+- Mécanique vue : L'accumulation progressive de règles absurdes qui se révèlent toutes liées à un même personnage central.
 
-### C'est le Pompon (2 gagnantes, 1 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### C'est le Pompon (4 gagnantes, 2 ratées étudiées)
+- Ouverture : une question (50 % des gagnantes, 50 % des ratées) [piste]
+- Qui parle : il ou elle (75 % des gagnantes, 0 % des ratées) [piste]
+- Ce qui fait avancer : un secret à découvrir (50 % des gagnantes, 50 % des ratées) [piste]
+- Humour : peu ou pas (50 % des gagnantes, 50 % des ratées) [piste]
+- Ce qui touche : famille (50 % des gagnantes, 0 % des ratées) [piste]
+- Repère à l'écran : jours ou étapes affichés (100 % des gagnantes, 50 % des ratées) [piste]
+- Fin : retour à la première scène (50 % des gagnantes, 100 % des ratées) [piste]
+- Enjeu compris à (s) : 27.0
+- Une surprise toutes les (s) : 11.0
+- Durée d'un plan (s) : 3.0
+- Mots par minute : 155.0
+- Durée (s) : 980.5
 - Mécanique vue : La confrontation par le dialogue de personnages qui détiennent chacun une partie de la vérité crée un suspense psychologique constant.
 - Mécanique vue : L'accumulation de révélations sur un passé caché qui bouleverse les certitudes des personnages.
+- Mécanique vue : L'évolution d'une relation à travers des situations qui se répètent à chaque étape de la vie.
+- Mécanique vue : le cumul d'interdictions absurdes et de règles familiales qu'on doit briser une par une
 
-### Mirabilium (2 gagnantes, 1 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### Mirabilium (4 gagnantes, 1 ratées étudiées)
+- Ouverture : une question (50 % des gagnantes, 100 % des ratées) [piste]
+- Qui parle : je (75 % des gagnantes, 100 % des ratées) [piste]
+- Ce qui fait avancer : un secret à découvrir (75 % des gagnantes, 100 % des ratées) [piste]
+- Humour : peu ou pas (100 % des gagnantes, 100 % des ratées) [piste]
+- Ce qui touche : exploit (75 % des gagnantes, 100 % des ratées) [piste]
+- Repère à l'écran : aucun (75 % des gagnantes, 100 % des ratées) [piste]
+- Fin : retour à la première scène (50 % des gagnantes, 0 % des ratées) [piste]
+- Enjeu compris à (s) : 20.0
+- Une surprise toutes les (s) : 8.5
+- Durée d'un plan (s) : 4.0
+- Mots par minute : 145.0
+- Durée (s) : 683.0
 - Mécanique vue : Explorer une géographie locale à travers des mini-récits rythmés par des hauts et des bas historiques.
 - Mécanique vue : Créer un fil conducteur basé sur une métaphore énigmatique maintient le spectateur en haleine à travers plusieurs chapitres.
+- Mécanique vue : recompenser l'attente en classant des légendes de la pire à la meilleure
+- Mécanique vue : Alterner entre archives personnelles et moments clés du parcours donne vie à une ascension irrésistible.
 
-### Mirabilium, Shorts (2 gagnantes, 1 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### Mirabilium, Shorts (4 gagnantes, 1 ratées étudiées)
+- Ouverture : une règle bizarre annoncée (50 % des gagnantes, 0 % des ratées) [piste]
+- Qui parle : je (75 % des gagnantes, 0 % des ratées) [piste]
+- Ce qui fait avancer : un compte à rebours (50 % des gagnantes, 0 % des ratées) [piste]
+- Humour : peu ou pas (50 % des gagnantes, 0 % des ratées) [piste]
+- Ce qui touche : exploit (50 % des gagnantes, 100 % des ratées) [piste]
+- Repère à l'écran : aucun (75 % des gagnantes, 100 % des ratées) [piste]
+- Enjeu compris à (s) : 2.0
+- Une surprise toutes les (s) : 5.0
+- Durée d'un plan (s) : 2.0
+- Durée (s) : 37.5
+- Mécanique vue : La mise en concurrence directe de plusieurs zones interactives qui évoluent en temps réel sous les yeux du spectateur.
+- Mécanique vue : La réalisation tardive d'une méprise sur la nature de l'objet ou de l'animal acquis.
 - Mécanique vue : L'accélération progressive du processus créatif combinée aux réactions théâtrales du narrateur.
 - Mécanique vue : L'inversion des rôles parentaux crée un décalage émotionnel fort qui retient l'attention jusqu'au bout.
 
-### C'est le Pompon, Shorts (2 gagnantes, 0 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### C'est le Pompon, Shorts (4 gagnantes, 0 ratées étudiées)
+- Qui parle : je (50 % des gagnantes) [piste]
+- Ce qui fait avancer : un secret à découvrir (50 % des gagnantes) [piste]
+- Humour : peu ou pas (75 % des gagnantes) [piste]
+- Ce qui touche : danger (100 % des gagnantes) [piste]
+- Repère à l'écran : aucun (50 % des gagnantes) [piste]
+- Fin : victoire (50 % des gagnantes) [piste]
+- Enjeu compris à (s) : 17.0
+- Une surprise toutes les (s) : 5.0
+- Durée d'un plan (s) : 2.0
+- Mots par minute : 172.0
+- Durée (s) : 95.0
 - Mécanique vue : Créer de la tension avec la peur d'être découvert puis résoudre par un acte courageux.
 - Mécanique vue : Créer de la curiosité autour d'un compte à rebours personnel maintient le spectateur jusqu'au bout.
+- Mécanique vue : L'utilisation d'un flash-back temporel pour bâtir la tension menant au dénouement.
+- Mécanique vue : Révéler progressivement qu'un décor familier obéit à une règle absurde.
 
-### Pancake Problems, Shorts (2 gagnantes, 0 ratées étudiées)
-Pas encore assez de vidéos pour une règle.
+### Pancake Problems, Shorts (4 gagnantes, 0 ratées étudiées)
+- Ouverture : une règle bizarre annoncée (50 % des gagnantes) [piste]
+- Qui parle : je (50 % des gagnantes) [piste]
+- Ce qui fait avancer : ça grossit étape par étape (50 % des gagnantes) [piste]
+- Humour : peu ou pas (50 % des gagnantes) [piste]
+- Repère à l'écran : aucun (50 % des gagnantes) [piste]
+- Fin : ouverte (50 % des gagnantes) [piste]
+- Enjeu compris à (s) : 16.5
+- Une surprise toutes les (s) : 4.5
+- Durée d'un plan (s) : 2.5
+- Durée (s) : 82.5
+- Mécanique vue : L'évolution constante des scores des personnages suite à chaque péripétie, créant une attente permanente.
 - Mécanique vue : Un compte à rebours décroissant associé à une relation proche intensifie chaque interaction.
+- Mécanique vue : faire grandir progressivement l'ampleur d'un mystère visuel pour créer un sentiment d'urgence et de curiosité
 - Mécanique vue : Ajouter un élément inattendu à chaque étape pour relancer l'attention.
+
+### Notre film « mirabilium-beckham-bonnet » devant la recette : 7/100
+- Déjà bien : La première phrase pose une chose connue et une seule bizarrerie immédiatement compréhensible sans explication.
+- Déjà bien : La structure respecte l'économie de mots et le rythme avec un personnage mondialement connu (Beckham et Ferguson).
+- Début de la phrase 2 : Introduit trop vite des faits et explications en cascade (« A mohawk. And his boss can't find out. ») au lieu de créer un désir immédiat, un secret caché ou un prix à payer avec limite de temps. Proposition : He has 60 minutes before kickoff to hide it from Ferguson.
+- Fin de la phrase : La boucle finale (« Guess who's wearing a hat. ») est un peu faible et manque du retournement de sens strict exigé par la recette. Proposition : Next season, Ferguson wears one too.
 
 ## Signaux faibles
 Un mot repris par plusieurs chaînes sur plusieurs jours.
-- dan : 13 chaînes dont 12 petites, à confirmer (moins de 14 jours d'historique)
-- short : 12 chaînes dont 12 petites, à confirmer (moins de 14 jours d'historique)
-- town : 9 chaînes dont 9 petites, à confirmer (moins de 14 jours d'historique)
-- ronaldo : 9 chaînes dont 9 petites, à confirmer (moins de 14 jours d'historique)
-- mafia : 8 chaînes dont 7 petites, à confirmer (moins de 14 jours d'historique)
-- born : 5 chaînes dont 3 petites, à confirmer (moins de 14 jours d'historique)
-- normal : 4 chaînes dont 3 petites, à confirmer (moins de 14 jours d'historique)
-- train : 4 chaînes dont 3 petites, à confirmer (moins de 14 jours d'historique)
+- dan : 21 chaînes dont 20 petites, à confirmer (moins de 14 jours d'historique)
+- short : 15 chaînes dont 15 petites, à confirmer (moins de 14 jours d'historique)
+- ronaldo : 13 chaînes dont 10 petites, à confirmer (moins de 14 jours d'historique)
+- mafia : 11 chaînes dont 9 petites, à confirmer (moins de 14 jours d'historique)
+- town : 10 chaînes dont 10 petites, à confirmer (moins de 14 jours d'historique)
+- giant : 7 chaînes dont 7 petites, à confirmer (moins de 14 jours d'historique)
+- year : 6 chaînes dont 5 petites, à confirmer (moins de 14 jours d'historique)
+- part : 6 chaînes dont 5 petites, à confirmer (moins de 14 jours d'historique)
 
 ## Titres
 Lien observé, pas une cause.
-- un nombre : 15.2 fois la chaîne avec, 10.8 sans (19 et 98 vidéos)
-- famille dans le titre : 13.7 fois la chaîne avec, 11.1 sans (11 et 106 vidéos)
-- moins de 55 signes : 12.0 fois la chaîne avec, 11.1 sans (42 et 75 vidéos)
-- points de suspension : 10.9 fois la chaîne avec, 11.1 sans (19 et 98 vidéos)
-- mots en MAJUSCULES : 9.3 fois la chaîne avec, 11.6 sans (29 et 88 vidéos)
-- commence par What If / Et si : 7.1 fois la chaîne avec, 12.8 sans (41 et 76 vidéos)
+- un nombre : 15.8 fois la chaîne avec, 11.4 sans (38 et 132 vidéos)
+- moins de 55 signes : 14.4 fois la chaîne avec, 10.9 sans (70 et 100 vidéos)
+- famille dans le titre : 10.8 fois la chaîne avec, 12.5 sans (16 et 154 vidéos)
+- secret : 10.7 fois la chaîne avec, 12.5 sans (11 et 159 vidéos)
+- mots en MAJUSCULES : 9.9 fois la chaîne avec, 13.2 sans (41 et 129 vidéos)
+- points de suspension : 7.5 fois la chaîne avec, 12.9 sans (28 et 142 vidéos)
+- commence par What If / Et si : 7.7 fois la chaîne avec, 14.9 sans (49 et 121 vidéos)
 
 ## Miniatures
-Pas encore 8 vidéos de chaque côté.
+- visage : calme : 12.9 fois la chaîne avec, 1.5 sans (8 et 9 vidéos)
 
 ## Dates à préparer
-- 2027-01-01 (dans 1 j) : Nouvel An : résolutions, recommencer sa vie [toutes]
-- 2027-02-14 (dans 45 j) : Saint-Valentin [pompon, pancake]
+- 2027-01-01 (dans 0 j) : Nouvel An : résolutions, recommencer sa vie [toutes]
+- 2027-02-14 (dans 44 j) : Saint-Valentin [pompon, pancake]
 
 ## Prédictions jugées
 Réglage actuel : hypothèse de départ.
@@ -272,8 +341,7 @@ Aucune vidéo jugée pour l'instant.
 
 ## Nos essais
 Comparaisons entre nos vidéos, pas des tests contrôlés.
-- youtube, moins de 25 s : 302 vues avec, 538 sans (21 et 19), semble gêner
-- youtube, titre court (40 signes) : 272 vues avec, 694 sans (30 et 10), semble gêner
+- youtube, titre court (40 signes) : 245 vues avec, 652 sans (33 et 12), semble gêner
 
 ## Méthodes de notation
 Comparaison possible à 80 vidéos suivies, 0 pour l'instant.
