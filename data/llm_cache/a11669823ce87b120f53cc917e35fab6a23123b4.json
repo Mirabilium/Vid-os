@@ -1,0 +1,610 @@
+{
+  "compteur": null,
+  "musique": [
+    [
+      0,
+      "com"
+    ],
+    [
+      7,
+      "tension"
+    ],
+    [
+      11,
+      "drive"
+    ],
+    [
+      18,
+      "groove"
+    ],
+    [
+      21,
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "ligne": 0,
+      "apres": null,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "ballon",
+          "ou": "droite",
+          "haut": 1.5,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "ligne": 0,
+      "apres": 2.0,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "vieux",
+          "ou": "gauche",
+          "pose": "recroqueville",
+          "e": "blase"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "gauche",
+          "haut": 2.0,
+          "anim": "vole"
+        }
+      ]
+    },
+    {
+      "ligne": 1,
+      "apres": null,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase"
+        }
+      ],
+      "mot": "PFFFF !",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 1,
+      "apres": 1.8,
+      "decor": "montagne",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "centre",
+          "haut": 2.2,
+          "anim": "vole"
+        }
+      ]
+    },
+    {
+      "ligne": 2,
+      "apres": null,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "papa",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "triste",
+          "tient": "papier"
+        }
+      ]
+    },
+    {
+      "ligne": 3,
+      "apres": null,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "papa",
+          "ou": "gauche",
+          "pose": "montre_haut",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "verre",
+          "ou": "droite",
+          "haut": 2.0,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "ligne": 3,
+      "apres": 2.0,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [],
+      "objets": [
+        {
+          "n": "horloge",
+          "ou": "centre",
+          "haut": 1.5
+        }
+      ]
+    },
+    {
+      "ligne": 4,
+      "apres": null,
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "triste"
+        }
+      ]
+    },
+    {
+      "ligne": 4,
+      "apres": 2.2,
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "aie"
+        }
+      ]
+    },
+    {
+      "ligne": 5,
+      "apres": null,
+      "decor": "cour",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "gauche",
+          "pose": "montre_haut",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "chien",
+          "ou": "centre",
+          "haut": 2.1,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "ligne": 6,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "tient",
+          "e": "doute",
+          "tient": "cle"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "neutre"
+        }
+      ]
+    },
+    {
+      "ligne": 6,
+      "apres": 2.0,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur",
+          "tient": "cle"
+        }
+      ]
+    },
+    {
+      "ligne": 7,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "malin",
+          "tient": "papier"
+        }
+      ],
+      "mot": "CONTROLE !",
+      "mot_couleur": "rouge"
+    },
+    {
+      "ligne": 7,
+      "apres": 2.0,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "saute",
+          "e": "peur",
+          "anim": "sursaut"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        }
+      ]
+    },
+    {
+      "ligne": 8,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "tremble",
+          "e": "peur"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "recroqueville",
+          "e": "peur"
+        }
+      ],
+      "effet": "tremble"
+    },
+    {
+      "ligne": 9,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "peur",
+          "tient": "cle"
+        }
+      ]
+    },
+    {
+      "ligne": 10,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "gauche",
+          "pose": "debout",
+          "e": "neutre",
+          "tient": "papier"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "assis",
+          "e": "triste"
+        }
+      ]
+    },
+    {
+      "ligne": 11,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "pousse",
+          "e": "blase"
+        }
+      ],
+      "mot": "OOUUPS !",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 12,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "centre",
+          "haut": 2.4,
+          "anim": "vole"
+        }
+      ]
+    },
+    {
+      "ligne": 13,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "centre",
+          "pose": "montre_haut",
+          "e": "surpris"
+        }
+      ]
+    },
+    {
+      "ligne": 14,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "centre",
+          "pose": "montre_haut",
+          "e": "doute"
+        }
+      ],
+      "bulle": {
+        "n": "prof",
+        "t": "À qui ce trousseau ?"
+      }
+    },
+    {
+      "ligne": 15,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "triste"
+        }
+      ]
+    },
+    {
+      "ligne": 16,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "centre",
+          "pose": "assis",
+          "e": "blase"
+        }
+      ]
+    },
+    {
+      "ligne": 16,
+      "apres": 2.0,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "centre",
+          "pose": "pousse",
+          "e": "colere"
+        }
+      ]
+    },
+    {
+      "ligne": 17,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "gauche",
+          "pose": "montre_haut",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "carton",
+          "ou": "droite",
+          "haut": 2.2,
+          "anim": "vole"
+        }
+      ]
+    },
+    {
+      "ligne": 18,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "pousse",
+          "e": "rire"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "pousse",
+          "e": "rire"
+        }
+      ],
+      "mot": "ENVOLEE !",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 19,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "surpris"
+        }
+      ],
+      "pluie": "livre"
+    },
+    {
+      "ligne": 20,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "bras_ouverts",
+          "e": "content"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "croise",
+          "e": "content"
+        }
+      ]
+    },
+    {
+      "ligne": 21,
+      "apres": null,
+      "decor": "classe",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "prof",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "malin"
+        }
+      ],
+      "bulle": {
+        "n": "prof",
+        "t": "Cours d'étoiles aujourd'hui !"
+      },
+      "mot": "ETOILE !",
+      "mot_couleur": "jaune"
+    },
+    {
+      "ligne": 22,
+      "apres": null,
+      "decor": "cour",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "montre_haut",
+          "e": "doute"
+        }
+      ]
+    },
+    {
+      "ligne": 23,
+      "apres": null,
+      "decor": "cour",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "fete",
+          "e": "rire"
+        },
+        {
+          "n": "basile",
+          "ou": "droite",
+          "pose": "fete",
+          "e": "rire"
+        }
+      ]
+    }
+  ]
+}
