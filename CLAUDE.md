@@ -119,6 +119,7 @@ Mise à jour automatique : ne pas écrire à la main entre les deux repères. Ne
 - 2027-01-01 · DELIRE · **Never Ask a Barcelona Fan to Take the Bins Out** : Beautiful football. Terrible housework. Send this to a Barcelona fan. (youtube, tiktok, instagram)
 - 2027-01-01 · LEGENDE · **149-0. They Scored Every Goal Against Themselves.** : 31 October 2002, Toamasina: AS Adema 149-0 SO l'Emyrne SOE were the reigning champions; a draw in their previous play-off match cost them the title, and they blamed the referee All 149 goals were own goals, kicked in straight after each kick-off The Adema play (youtube, tiktok, instagram)
 - 2027-01-02 · DELIRE · **Ronaldo Is Not Allowed to Shoot** : One rule. Ninety minutes. One very difficult evening. (youtube, tiktok, instagram)
+- 2027-01-02 · LEGENDE · **A Bus Ticket Cost Them Ronaldo** : As a boy Ronaldo Nazário had a trial with Flamengo but could not afford the bus fares and the club did not help He joined São Cristóvão instead He won the World Cup in 1994 and 2002 (youtube, tiktok, instagram)
 <!-- videos-postees:fin -->
 
 ## Outils de contrôle et réglages automatiques (28/12/2026)
