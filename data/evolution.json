@@ -1,10 +1,10 @@
 {
-  "maj": "2027-01-01T06:36:00+00:00",
+  "maj": "2027-01-02T06:19:34+00:00",
   "reglages": {
     "instagram/musique": {
       "options": {
         "maison": {
-          "n": 2,
+          "n": 7,
           "note": 0.86
         },
         "moment": {
@@ -21,12 +21,12 @@
     "instagram/ouverture": {
       "options": {
         "scène": {
-          "n": 1,
-          "note": 0.57
+          "n": 4,
+          "note": 0.6
         },
         "visage": {
-          "n": 1,
-          "note": 1.15
+          "n": 3,
+          "note": 1.21
         }
       },
       "parts": {
@@ -38,16 +38,16 @@
     "tiktok/tempo": {
       "options": {
         "1.08": {
-          "n": 1,
-          "note": 0.08
+          "n": 2,
+          "note": 0.14
         },
         "1.15": {
-          "n": 2,
-          "note": -0.47
+          "n": 3,
+          "note": -0.63
         },
         "1.22": {
-          "n": 3,
-          "note": -0.76
+          "n": 4,
+          "note": -0.54
         }
       },
       "parts": {
@@ -60,104 +60,114 @@
     "toutes/compteur": {
       "options": {
         "non": {
-          "n": 101,
+          "n": 114,
           "note": -0.08
         },
         "oui": {
-          "n": 19,
-          "note": 0.23
+          "n": 26,
+          "note": 0.29
         }
       },
       "parts": {
-        "non": 0.166,
-        "oui": 0.834
+        "non": 0.13,
+        "oui": 0.87
       },
-      "avis": "« oui » devant, pas encore sûr"
+      "avis": "« oui » gagne"
     },
     "toutes/serie": {
       "options": {
+        "One Match": {
+          "n": 5,
+          "note": -0.03
+        },
         "True Story": {
-          "n": 7,
+          "n": 9,
+          "note": 0.24
+        },
+        "What If": {
+          "n": 5,
           "note": 0.29
         },
         "What do you do?": {
-          "n": 5,
-          "note": -0.31
+          "n": 8,
+          "note": -0.25
         }
       },
       "parts": {
-        "True Story": 0.795,
-        "What do you do?": 0.205
+        "One Match": 0.197,
+        "True Story": 0.327,
+        "What If": 0.35,
+        "What do you do?": 0.125
       },
-      "avis": "« True Story » devant, pas encore sûr"
+      "avis": "pas de différence nette"
     },
     "toutes/triple": {
       "options": {
         "non": {
-          "n": 107,
-          "note": -0.07
+          "n": 120,
+          "note": -0.06
         },
         "oui": {
-          "n": 13,
-          "note": 0.22
+          "n": 20,
+          "note": 0.31
         }
       },
       "parts": {
-        "non": 0.214,
-        "oui": 0.786
+        "non": 0.145,
+        "oui": 0.855
       },
-      "avis": "« oui » devant, pas encore sûr"
+      "avis": "« oui » gagne"
     },
     "youtube/bandeau": {
       "options": {
         "question": {
-          "n": 5,
-          "note": -0.08
+          "n": 7,
+          "note": -0.1
         },
         "sans": {
-          "n": 5,
-          "note": -0.06
+          "n": 8,
+          "note": -0.14
         }
       },
       "parts": {
-        "question": 0.485,
-        "sans": 0.515
+        "question": 0.538,
+        "sans": 0.462
       },
       "avis": "pas de différence nette"
     },
     "youtube/lumiere": {
       "options": {
         "projecteur": {
-          "n": 5,
-          "note": 0.13
+          "n": 8,
+          "note": 0.01
         },
         "plate": {
-          "n": 5,
-          "note": -0.27
+          "n": 7,
+          "note": -0.26
         }
       },
       "parts": {
-        "projecteur": 0.752,
-        "plate": 0.248
+        "projecteur": 0.702,
+        "plate": 0.298
       },
       "avis": "« projecteur » devant, pas encore sûr"
     },
     "youtube/ouverture": {
       "options": {
         "rafale": {
-          "n": 4,
-          "note": 0.01
+          "n": 6,
+          "note": -0.0
         },
         "visage": {
-          "n": 4,
-          "note": 0.15
+          "n": 6,
+          "note": 0.01
         }
       },
       "parts": {
-        "rafale": 0.5,
-        "visage": 0.5
+        "rafale": 0.485,
+        "visage": 0.515
       },
-      "avis": "pas assez de vidéos"
+      "avis": "pas de différence nette"
     }
   },
   "juge_ia": null

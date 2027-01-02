@@ -1,94 +1,92 @@
 {
   "ce_qui_marche": [
-    "Les récits centrés sur des superstars mondiales avec un angle mystère ou insolite dominent largement YouTube et Instagram (« Why Ronaldo Had THAT Haircut » à 2 058 vues, « Neymar Outran His Own Ball » à 2 190 vues, « Mbappé Asked Zidane a Strange Question » à 1 155 vues).",
-    "Le format de titre « The Keeper Who… » (un rôle + un acte impossible) surperforme massivement sur YouTube avec 789 vues médianes contre 275 pour le format « A vs B » (« The Goalkeeper Who Refused to Dive » à 1 460 vues, « The Keeper's Contract » à 1 700 vues).",
-    "Le thème FICTION est le leader absolu en médiane de vues sur YouTube (738 vues), captant une rétention élevée grâce aux contraintes narratives insolites.",
-    "Le style visuel 3D et Pixel domine le haut du panier tant sur YouTube que sur Instagram, offrant un contraste visuel immédiat dans le flux.",
-    "Les accroches de type paradoxe et intrigue personnelle surpassent les leçons de morale génériques (« Max never let a ball past his gloves, but his team never scored a goal in open play » vs les flops moralisateurs comme « Wall vs Story » à 31 vues).",
-    "La durée optimale sur YouTube Shorts se situe entre 18 et 32 secondes (médiane de 618 vues pour 18-25s et 613 vues pour 26-32s), évitant le décrochage des vidéos trop longues (>32s : 307 vues) et le manque de consistance des ultra-courtes (<18s : 116 vues)."
+    "Le thème 3D performe très bien sur Instagram (moyenne de 1443 vues) et YouTube (1083 vues), avec des vidéos comme 'Mbappé Asked Zidane a Strange Question' (2228 vues sur Instagram) et 'Neymar Outran His Own Ball' (2235 vues sur YouTube).",
+    "Les formats longs sur Instagram tirent massivement leur épingle du jeu : les vidéos de plus de 32 secondes affichent une médiane impressionnante de 1372 vues, illustré par 'Mbappé Asked Zidane a Strange Question' (45 s, 2228 vues).",
+    "Sur YouTube, la durée idéale se situe entre 26 et 32 secondes (médiane de 613 vues) ou 18 à 25 secondes (544 vues), tandis que les formats trop courts (<18 s) s'effondrent à 114 vues.",
+    "Les titres sous format 'A vs B' ou basés sur des personnages iconiques et des anecdotes insolites convertissent nettement mieux que les sujets abstraits, comme le prouve '11 Messis vs 11 Ronaldos' (1816 vues sur Instagram)."
   ],
-  "accroche": "L'accroche paradoxale ou l'énigme historique immédiate sur une icône (ex: « Football's most famous bad haircut was a trick. » ou « Every keeper dives to guess. Leo never moved. »).",
-  "look": "pixel et 3d",
-  "rythme": "Sur YouTube Shorts, calibrer entre 18 et 30 secondes avec un hook visuel dès la première seconde. Sur Instagram, privilégier des formats percutants sous les 18 secondes.",
-  "duree_plan_s": 2.5,
+  "accroche": "Le format d'accroche par question directe ou paradoxe fonctionne le mieux, par exemple : 'Mbappé Asked Zidane a Strange Question' et 'Why Ronaldo Had THAT Haircut'.",
+  "look": "3d",
+  "rythme": "Un rythme soutenu sans temps morts, privilégiant les formats de 26 à 32 secondes sur YouTube et plus de 32 secondes sur Instagram.",
+  "duree_plan_s": 3.5,
   "duree_s": [
-    18,
-    25
+    26,
+    32
   ],
   "sujets": [
-    "Histoires et secrets méconnus de superstars (Ronaldo R9, Messi, Zidane, Neymar)",
-    "Fictions et mythes de gardiens de but aux règles impossibles (The Keeper Who...)",
-    "Mécanismes d'élite décryptés par une habitude invisible (méthode Kanté, vision de Rodri)"
+    "Anecdotes secrètes de stars du football (Mbappé, Zidane, Ronaldo, Salah)",
+    "Comparaisons de légendes ou duels tactiques insolites (11 joueurs identiques)",
+    "Histoires extraordinaires et revers de situations (buts sur commande, objets volés retrouvés)",
+    "Choix décisifs et dilemmes de joueurs en plein match"
   ],
   "a_eviter": [
-    "Les titres et formats « A vs B » (médiane basse à 275 vues sur YouTube)",
-    "Les thèmes REMISE et BMOTIVATION axés sur le reproche ou la leçon de morale (« Saka vs The Complaining Winger », « The Benchwarmer vs The Ready Mindset »)",
-    "Les vidéos YouTube de moins de 18 secondes qui s'effondrent à 116 vues médianes",
-    "Les vidéos TikTok sans optimisation de distribution (0 vue systématique sur la semaine)"
+    "Les formats ultra-courts de moins de 18 secondes sur YouTube (médiane à 114 vues)",
+    "Les sujets de fiction ou de motivation abstraite sans ancrage historique fort sur TikTok et YouTube",
+    "Les titres génériques qui n'utilisent pas la structure 'A vs B' ou de personnage fort reconnu"
   ],
   "idees": [
     {
-      "theme": "FICTION",
-      "sujet": "The Keeper Who Memorized Every Penalty Taker's Eyes",
-      "pourquoi": "Exploite le format gagnant « The Keeper Who... » (789 vues médianes) et le thème FICTION, numéro 1 sur la chaîne."
+      "theme": "3D",
+      "sujet": "When Ronaldinho Got a Standing Ovation at the Bernabéu",
+      "pourquoi": "Reprend la recette gagnante des sujets 3D axés sur les icônes du football et les moments de légende respectés par tous les supporters."
     },
     {
-      "theme": "MOMENT",
-      "sujet": "Why Ronaldinho Wore His Watch During the 2002 World Cup Quarterfinal",
-      "pourquoi": "Combine une superstar mondiale, un mystère visuel intriguant et un moment historique précis."
-    },
-    {
-      "theme": "MOTIVATION",
-      "sujet": "The Iniesta Head Check: Why He Never Looked at the Ball",
-      "pourquoi": "S'inscrit dans la lignée des cartons Kanté et Rodri : une compétence technique invisible décortiquée de façon fascinante."
-    },
-    {
-      "theme": "FICTION",
-      "sujet": "The Keeper Who Never Left the Goal Line for 90 Minutes",
-      "pourquoi": "Reprend la formule exacte « The Keeper Who... » avec un paradoxe tactique puissant."
+      "theme": "LEGENDE",
+      "sujet": "The Night Buffon Played with a Broken Rib",
+      "pourquoi": "Combine le format légende avec un acte héroïque et impossible, ce qui stimule l'engagement et la durée de visionnage."
     },
     {
       "theme": "DELIRE",
-      "sujet": "The Striker Who Only Scored With His Shins",
-      "pourquoi": "Surfe sur les très bons scores du thème DELIRE (359 vues YT, 270 vues IG) avec un concept absurde mais visuel."
-    },
-    {
-      "theme": "TACTIQUE",
-      "sujet": "Why Busquets Took Two Steps Backward Before Every Pass",
-      "pourquoi": "Angle analytique axé sur un détail méconnu d'une légende du jeu, sans tomber dans le sermon moralisateur."
+      "sujet": "11 Haalands vs 11 Mbappés",
+      "pourquoi": "S'inscrit dans la continuité directe du succès '11 Messis vs 11 Ronaldos' qui a atteint 1816 vues sur Instagram."
     },
     {
       "theme": "MOMENT",
-      "sujet": "The Secret Signal Zidane Gave Henry Before the 2006 Free Kick",
-      "pourquoi": "Récit captivant centré sur deux superstars planétaires et une énigme tactique résolue en 25 secondes."
+      "sujet": "You're the Goalkeeper Facing Sergio Ramos' Panenka",
+      "pourquoi": "Utilise l'angle immersif 'You are...' qui place le spectateur au cœur de l'action avec une confrontation psychologique forte."
     },
     {
-      "theme": "BDEBAT",
-      "sujet": "The Guard Who Never Shot a Three-Pointer But Led the League in Scoring",
-      "pourquoi": "Applique la formule du paradoxe individuel au basket en évitant le piège du duel « A vs B »."
+      "theme": "REMISE",
+      "sujet": "The 90th-Minute Tactical Foul That Saved the Treble",
+      "pourquoi": "Met en valeur un choix tactique crucial et pragmatique qui captive l'audience passionnée de football."
+    },
+    {
+      "theme": "MOTIVATION",
+      "sujet": "Why Modrić Never Walks Off the Pitch Early",
+      "pourquoi": "S'appuie sur l'éthique de travail d'un Ballon d'Or pour inspirer le spectateur avec des exemples concrets et vérifiables."
+    },
+    {
+      "theme": "3D",
+      "sujet": "Zlatan's Impossible Heel Volley from Twenty Yards",
+      "pourquoi": "Mélange le look 3D plébiscité par l'algorithme et le caractère fantasque d'un joueur légendaire."
+    },
+    {
+      "theme": "FICTION",
+      "sujet": "The Match Where Both Teams Refused to Attack",
+      "pourquoi": "Exploite une situation absurde et historique du football mondial qui intrigue immédiatement le spectateur."
     }
   ],
-  "resume": "Tes spectateurs récompensent massivement les mystères autour des grandes légendes et les fictions de gardiens de but titrées « The Keeper Who... ». Abandonne les comparaisons moralisatrices « A vs B » qui sous-performent lourdement.",
-  "signature": "67-2026-12-30",
-  "date": "2027-01-01T06:36:54+00:00",
-  "nb": 67,
+  "resume": "Capitalise sur les thèmes 3D et les formats de plus de 32 secondes sur Instagram, tout en maintenant les formats de 26 à 32 secondes sur YouTube. Privilégie les anecdotes percutantes sur les stars du football mondial pour maximiser la portée.",
+  "signature": "75-2026-12-31",
+  "date": "2027-01-02T06:23:05+00:00",
+  "nb": 75,
   "faits": [
-    "youtube, titre : « The Keeper Who… » (un rôle + l'acte impossible) = 789 vues (9 vidéos) ; autre titre = 333 vues (31 vidéos) ; « A vs B » = 275 vues (16 vidéos)",
-    "youtube, durée : 18 à 25 s = 618 vues (19 vidéos) ; 26 à 32 s = 613 vues (15 vidéos) ; plus de 32 s = 307 vues (14 vidéos) ; moins de 18 s = 116 vues (8 vidéos)",
-    "youtube, thème : FICTION = 738 vues (6 vidéos) ; DELIRE = 359 vues (9 vidéos) ; MOMENT = 333 vues (5 vidéos) ; MOTIVATION = 328 vues (7 vidéos) ; REMISE = 304 vues (11 vidéos) ; LEGENDE = 176 vues (5 vidéos) ; BMOTIVATION = 111 vues (4 vidéos)",
-    "instagram, titre : « The Keeper Who… » (un rôle + l'acte impossible) = 225 vues (7 vidéos) ; autre titre = 195 vues (16 vidéos) ; « A vs B » = 164 vues (16 vidéos)",
-    "instagram, durée : moins de 18 s = 324 vues (7 vidéos) ; 26 à 32 s = 207 vues (13 vidéos) ; plus de 32 s = 179 vues (5 vidéos) ; 18 à 25 s = 158 vues (14 vidéos)",
-    "instagram, thème : DELIRE = 270 vues (5 vidéos) ; FICTION = 225 vues (5 vidéos) ; REMISE = 163 vues (9 vidéos) ; MOTIVATION = 163 vues (6 vidéos) ; BMOTIVATION = 138 vues (4 vidéos)",
-    "tiktok, titre : autre titre = 70 vues (17 vidéos) ; « A vs B » = 67 vues (6 vidéos)",
-    "tiktok, durée : 18 à 25 s = 72 vues (11 vidéos) ; plus de 32 s = 65 vues (8 vidéos)",
-    "tiktok, thème : DELIRE = 74 vues (5 vidéos) ; 3D = 73 vues (4 vidéos) ; REMISE = 32 vues (4 vidéos)"
+    "youtube, titre : « The Keeper Who… » (un rôle + l'acte impossible) = 789 vues (9 vidéos) ; « A vs B » = 304 vues (17 vidéos) ; autre titre = 303 vues (36 vidéos)",
+    "youtube, durée : 26 à 32 s = 613 vues (15 vidéos) ; 18 à 25 s = 544 vues (22 vidéos) ; plus de 32 s = 315 vues (16 vidéos) ; moins de 18 s = 114 vues (9 vidéos)",
+    "youtube, thème : 3D = 1083 vues (4 vidéos) ; FICTION = 738 vues (6 vidéos) ; DELIRE = 334 vues (11 vidéos) ; MOTIVATION = 328 vues (7 vidéos) ; REMISE = 304 vues (11 vidéos) ; MOMENT = 284 vues (6 vidéos) ; LEGENDE = 147 vues (7 vidéos) ; BMOTIVATION = 111 vues (4 vidéos)",
+    "instagram, titre : autre titre = 323 vues (24 vidéos) ; « The Keeper Who… » (un rôle + l'acte impossible) = 225 vues (7 vidéos) ; « A vs B » = 164 vues (17 vidéos)",
+    "instagram, durée : plus de 32 s = 1372 vues (10 vidéos) ; moins de 18 s = 338 vues (8 vidéos) ; 26 à 32 s = 216 vues (14 vidéos) ; 18 à 25 s = 168 vues (16 vidéos)",
+    "instagram, thème : 3D = 1443 vues (5 vidéos) ; MOMENT = 754 vues (4 vidéos) ; DELIRE = 394 vues (7 vidéos) ; FICTION = 225 vues (5 vidéos) ; REMISE = 163 vues (9 vidéos) ; MOTIVATION = 163 vues (6 vidéos) ; BMOTIVATION = 138 vues (4 vidéos)",
+    "tiktok, titre : autre titre = 72 vues (22 vidéos) ; « A vs B » = 67 vues (6 vidéos)",
+    "tiktok, durée : 18 à 25 s = 73 vues (13 vidéos) ; plus de 32 s = 70 vues (11 vidéos)",
+    "tiktok, thème : LEGENDE = 78 vues (4 vidéos) ; DELIRE = 76 vues (6 vidéos) ; 3D = 73 vues (6 vidéos) ; REMISE = 32 vues (4 vidéos) ; MOMENT = 0 vues (4 vidéos)"
   ],
   "gagnantes": [
-    "How Messi Made Barça, Then Broke It",
+    "Mbappé Asked Zidane a Strange Question",
+    "Salah Took Five Buses to Training. Every Day.",
+    "They Scored an Own Goal on Purpose. To Win.",
     "Why Ronaldo Had THAT Haircut",
-    "The Keeper's Contract",
-    "The Shot Clock Hero vs The Builder",
-    "The N'Golo Kanté Tracking Rule Explained",
-    "The Goalkeeper Who Refused to Dive"
+    "11 Messis vs 11 Ronaldos",
+    "The Shot Clock Hero vs The Builder"
   ]
 }
