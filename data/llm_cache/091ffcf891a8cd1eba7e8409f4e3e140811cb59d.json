@@ -1,0 +1,318 @@
+{
+  "plans": [
+    {
+      "n": 0,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 1,
+      "note": 4,
+      "defaut": "personnage coupé en haut, gros plan raté",
+      "plan": {
+        "n": 1,
+        "phrase": "Dans cette ville, ta maman entend tout ce que tu penses.",
+        "decor": "cuisine",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "maman",
+            "ou": "centre",
+            "pose": "montre_haut",
+            "e": "malin"
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 3,
+      "note": 5,
+      "defaut": "personnage minuscule au centre d'un grand décor vide",
+      "plan": {
+        "n": 3,
+        "phrase": "Tout. Même en classe. Même à l'autre bout de la ville.",
+        "decor": "montagne",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "cherche",
+            "e": "peur"
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 5,
+      "note": 4,
+      "defaut": "personnage coupé en haut et mauvaise pose",
+      "plan": {
+        "n": 5,
+        "phrase": "Tu penses : j'ai pas mis mon manteau. MON MANTEAU !",
+        "decor": "rue",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "court",
+            "e": "surpris"
+          }
+        ],
+        "pluie": "flocon"
+      }
+    },
+    {
+      "n": 6,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 7,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 8,
+      "note": 4,
+      "defaut": "texte et objet qui se superposent bizarrement",
+      "plan": {
+        "n": 8,
+        "phrase": "Sa mère a la même chanson dans la tête depuis mardi. Elle craque.",
+        "decor": "salon",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "dame",
+            "ou": "centre",
+            "pose": "tremble",
+            "e": "aie"
+          }
+        ],
+        "objets": [
+          {
+            "n": "horloge",
+            "ou": "droite"
+          }
+        ],
+        "mot": "MARDI",
+        "mot_couleur": "rouge"
+      }
+    },
+    {
+      "n": 9,
+      "note": 4,
+      "defaut": "tête coupée en haut",
+      "plan": {
+        "n": 9,
+        "phrase": "Alors toi, tu t'entraînes. À penser à rien.",
+        "decor": "chambre",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "assis",
+            "e": "dodo"
+          }
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "note": 4,
+      "defaut": "tête coupée en haut",
+      "plan": {
+        "n": 10,
+        "phrase": "Le mur. Le mur. Le mur. Pourquoi tu penses à un mur ?",
+        "decor": "chambre",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "debout",
+            "e": "blase"
+          }
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 12,
+      "note": 4,
+      "defaut": "cadrage trop serré, personnage déformé",
+      "plan": {
+        "n": 12,
+        "phrase": "Raté.",
+        "decor": "chambre",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "recroqueville",
+            "e": "aie"
+          }
+        ],
+        "mot": "RATÉ",
+        "mot_couleur": "rouge"
+      }
+    },
+    {
+      "n": 13,
+      "note": 4,
+      "defaut": "tête coupée en haut",
+      "plan": {
+        "n": 13,
+        "phrase": "Et un soir, tu penses un truc méchant. Un vrai.",
+        "decor": "chambre",
+        "lumiere": "nuit",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "croise",
+            "e": "colere"
+          }
+        ],
+        "effet": "sombre"
+      }
+    },
+    {
+      "n": 14,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 15,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 16,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 17,
+      "note": 4,
+      "defaut": "tête coupée en haut",
+      "plan": {
+        "n": 17,
+        "phrase": "Alors tu penses très fort : pardon, maman.",
+        "decor": "cuisine",
+        "lumiere": "nuit",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "debout",
+            "e": "pleure"
+          }
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 19,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 20,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 21,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 22,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 23,
+      "note": 4,
+      "defaut": "tête coupée en haut",
+      "plan": {
+        "n": 23,
+        "phrase": "Depuis que tu penses que je chante faux.",
+        "decor": "cuisine",
+        "lumiere": "soir",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "hanches",
+            "e": "malin"
+          }
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 25,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 26,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    }
+  ]
+}

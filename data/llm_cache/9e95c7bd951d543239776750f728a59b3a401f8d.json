@@ -1,0 +1,68 @@
+{
+  "plans": [
+    {
+      "n": 1,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 3,
+      "note": 3,
+      "defaut": "Le bonnet cache l'œil du personnage.",
+      "plan": {
+        "n": 3,
+        "phrase": "Tout. Même en classe. Même à l'autre bout de la ville.",
+        "decor": "montagne",
+        "lumiere": "jour",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "debout",
+            "e": "peur"
+          }
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 13,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 17,
+      "note": 8,
+      "defaut": "",
+      "plan": null
+    },
+    {
+      "n": 23,
+      "note": 3,
+      "defaut": "Un cactus traverse le haut de la tête du personnage.",
+      "plan": {
+        "n": 23,
+        "phrase": "Depuis que tu penses que je chante faux.",
+        "decor": "cuisine",
+        "lumiere": "soir",
+        "cadre": "moyen",
+        "qui": [
+          {
+            "n": "toi",
+            "ou": "centre",
+            "pose": "hanches",
+            "e": "malin"
+          }
+        ]
+      }
+    }
+  ]
+}
