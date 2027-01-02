@@ -1,0 +1,605 @@
+{
+  "langue": "en",
+  "voix": {
+    "T": "you",
+    "B": "theo",
+    "P": "dad",
+    "M": "mum",
+    "D": "nurse",
+    "V": "man",
+    "O": "p1",
+    "K": "driver",
+    "N": "baker"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.6",
+      "tension"
+    ],
+    [
+      "0.12",
+      "drive"
+    ],
+    [
+      "0.16",
+      "groove"
+    ],
+    [
+      "0.18",
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "droite"
+        }
+      ]
+    },
+    {
+      "l": "0.0",
+      "apres": 2.0,
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": [],
+      "mot": "TELEPORT!",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.1",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "aie",
+          "tient": "tasse"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.1",
+      "apres": 1.8,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "surpris",
+          "tient": "tasse"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.2",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "aie"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "droite"
+        }
+      ]
+    },
+    {
+      "l": "0.3",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "dad",
+          "ou": "centre",
+          "pose": "gratte",
+          "e": "doute"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "droite"
+        },
+        {
+          "n": "chaussure",
+          "ou": "droite",
+          "taille": 0.8,
+          "haut": 0.5,
+          "anim": "flotte"
+        }
+      ]
+    },
+    {
+      "l": "0.3",
+      "apres": 2.2,
+      "decor": "salle",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "blase",
+          "tient": "tasse"
+        }
+      ],
+      "objets": [],
+      "mot": "SOUP & SHOE",
+      "mot_couleur": "rouge",
+      "fondu": true
+    },
+    {
+      "l": "0.4",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "marche",
+          "e": "content",
+          "tient": "papier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.4",
+      "apres": 2.0,
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.5",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "doute",
+          "tient": "papier"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.6",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "driver",
+          "ou": "centre",
+          "pose": "dort",
+          "e": "colere"
+        }
+      ],
+      "objets": [],
+      "effet": "tremble"
+    },
+    {
+      "l": "0.7",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "peur",
+          "tient": "papier"
+        }
+      ],
+      "objets": [],
+      "effet": "boum"
+    },
+    {
+      "l": "0.8",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "mot": "POOF!",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.9",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "neutre"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "droite"
+        }
+      ]
+    },
+    {
+      "l": "0.9",
+      "apres": 2.0,
+      "decor": "accueil",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "surpris",
+          "tient": "papier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.10",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "doute",
+          "tient": "papier"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.10",
+      "apres": 1.8,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "surpris",
+          "tient": "papier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.11",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "peur"
+        }
+      ],
+      "objets": [],
+      "mot": "SECRET!",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.11",
+      "apres": 1.8,
+      "decor": "chambre",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "aie"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.12",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "court",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.13",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "centre",
+          "taille": 2.0
+        }
+      ]
+    },
+    {
+      "l": "0.13",
+      "apres": 2.0,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "mum",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.14",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "you",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "fier"
+        }
+      ],
+      "objets": [
+        {
+          "n": "parapluie",
+          "ou": "centre",
+          "taille": 2.0
+        }
+      ]
+    },
+    {
+      "l": "0.15",
+      "decor": "entree",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "droite",
+          "pose": "recroqueville",
+          "e": "peur"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "gauche"
+        },
+        {
+          "n": "parapluie",
+          "ou": "gauche",
+          "taille": 2.5,
+          "haut": 0.5,
+          "anim": "tourne"
+        }
+      ]
+    },
+    {
+      "l": "0.15",
+      "apres": 2.2,
+      "decor": "attente",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "aie",
+          "anim": "sursaut"
+        }
+      ],
+      "objets": [],
+      "effet": "boum",
+      "fondu": true
+    },
+    {
+      "l": "0.16",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "man",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": [
+        {
+          "n": "boite",
+          "ou": "gauche"
+        }
+      ],
+      "pluie": "lettre",
+      "mot": "BOOM!",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.17",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "montre_haut",
+          "e": "content"
+        }
+      ],
+      "objets": [
+        {
+          "n": "lettre",
+          "ou": "centre",
+          "haut": 1.5,
+          "anim": "tombe"
+        }
+      ]
+    },
+    {
+      "l": "0.17",
+      "apres": 2.0,
+      "decor": "champ",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "tient",
+          "e": "rire",
+          "tient": "papier"
+        }
+      ],
+      "objets": [],
+      "fondu": true
+    },
+    {
+      "l": "0.18",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "gauche",
+          "pose": "tient",
+          "e": "tendre",
+          "tient": "papier"
+        },
+        {
+          "n": "you",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "content"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.19",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "p1",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "rire"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "p1",
+        "t": "I like pancakes too."
+      }
+    }
+  ]
+}
