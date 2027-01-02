@@ -113,13 +113,18 @@ def ecrire(ch: str) -> dict:
     T, F = troupe(ch), faits()
     c = chaines.toutes()[ch]
     deja = [f"{f['titre']} {f['regle']}" for f in F] + [x["titre"] for L in read_json(garde.FILMS, {}).values() for x in L]
+    from . import labo
     from .veille import antennes, formules
+    n_ch = sum(f.get("chaine") == ch for f in F)
+    essai = labo.recette(ch) if labo.coule(ch) or n_ch % 2 == 0 else None      # un Short sur deux ; tous, si la chaîne coule
     d = _ask(f"""Tu écris des Shorts en dessin animé 3D pour « {c['nom']} ». Identité : {c['identite']}
 Langue du texte et du titre : {'français de France, tutoiement, parlé' if T['langue'] == 'fr' else 'spoken American English'}. Tout le reste de ta réponse en français.
 FORMAT : {T['format']}. Le héros, c'est « {'tu' if T['langue'] == 'fr' else 'you'} ».
 Personnages disponibles : {({k: v[1] for k, v in T['qui'].items()})}
 {formules.pour_redacteur(ch + '_shorts')}
 {antennes.pour_redacteur(ch + '_shorts')}
+{labo.consigne(essai) + ' Les 3 textes sont 3 réponses différentes à cet essai.' if essai else ''}
+{labo.BOUCLE}
 
 Invente 6 règles très différentes, puis écris un texte complet pour les 3 meilleures.
 Une bonne règle : se comprend en une seconde ; se VOIT (quelqu'un s'envole, une maison s'en va, les gens rétrécissent) ; part d'une chose que tout le monde a vécue (un jeu de cour de récré, son prénom, son crush, sa mère, sa chaise, un câlin) et y ajoute UNE seule bizarrerie ; a un prix cruel mais doux. S'il faut expliquer une deuxième règle, l'idée est mauvaise.
@@ -156,6 +161,7 @@ JSON : {{"notes":[{{"n":0,"note":0,"defaut":"une phrase"}}]}}""", 0.2)
     m = max(bons, key=lambda x: x["note"])
     if m["note"] < NOTE:
         raise ValueError(f"meilleur texte à {m['note']}/100, il en faut {NOTE} : {m['critique']}")
+    m["essai"] = essai
     return m
 
 
@@ -270,7 +276,10 @@ def deposer(ch: str, x: dict, p: dict) -> str:
     V = read_json(DATA / "voix.json", {})
     write_json(DATA / "voix.json", {**V, nom: {"statut": "a_lancer"}})
     e = read_json(ETAT, {})
-    write_json(ETAT, {**e, "faits": e.get("faits", []) + [{"chaine": ch, "nom": nom, "titre": x["titre"], "regle": x["regle"], "note": x["note"], "jour": dt.date.today().isoformat()}]})
+    write_json(ETAT, {**e, "faits": e.get("faits", []) + [{"chaine": ch, "nom": nom, "titre": x["titre"], "regle": x["regle"], "note": x["note"], "jour": dt.date.today().isoformat(), **({"essai": x["essai"]["id"]} if x.get("essai") else {})}]})
+    if x.get("essai"):
+        from . import labo
+        labo.noter(ch, x["essai"], x["titre"])
     return nom
 
 

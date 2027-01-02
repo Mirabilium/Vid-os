@@ -50,6 +50,9 @@ def tourner() -> str:
     d["niches"] = etape("opportunités", lambda: agents.opportunites(b), [])
     d["percer"] = etape("percer ou rater", lambda: percer.mesurer(b), 0)
     d["moules"] = etape("moules", lambda: moules.relever(d["explosions"], _prevenir), {})
+    from .. import labo
+    etape("nos vues", lambda: labo.mesurer(b), 0)
+    etape("labo", lambda: labo.juger(_prevenir), [])
     d["chaines"] = {}
     from ..quotas import chaine
     with chaine("veille"):                                # avant la création : les idées du jour profitent de la recette

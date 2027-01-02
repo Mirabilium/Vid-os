@@ -27,6 +27,7 @@ def a_lancer() -> str | None:
     voix, e = read_json(DATA / "voix.json", {}), read_json(ETAT, {})
     import datetime as dt
     demain = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=20)).isoformat()
+    t0 = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     def rang(d: Path) -> tuple:                           # le plus pressé d'abord ; un Short sans date sort dès demain, un film long passe après les Shorts datés du jour
         f = read_json(d / "film.json", {}) if d.is_dir() else {}
         q = f.get("quand")
@@ -35,28 +36,58 @@ def a_lancer() -> str | None:
     for d in sorted(FILMS.iterdir(), key=rang) if FILMS.exists() else []:
         f = read_json(d / "film.json", {}) if d.is_dir() else {}
         x = e.get(d.name, {})
-        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and (not x.get("statut") or (x["statut"] == "raté" and f.get("format") == "short" and not x.get("repris"))):      # un Short raté est refait UNE fois, un film long jamais
-            write_json(ETAT, {**e, d.name: {"statut": "lancé", **({"repris": True} if x else {})}})
+        if NOM.fullmatch(d.name) and f.get("titre") and voix.get(f.get("voix"), {}).get("statut") == "fini" and (not x.get("statut") or (x["statut"] == "raté" and not x.get("repris") and "timed out" not in x.get("erreur", ""))):      # raté = refait UNE fois, sauf un calcul trop long
+            write_json(ETAT, {**e, d.name: {"statut": "lancé", "t": t0, **({"repris": True} if x else {})}})
             return d.name
     if n := a_reprendre(e, voix):
-        write_json(ETAT, {**e, n: {"statut": "lancé", "reprises": e[n].get("reprises", 0) + 1}})
+        write_json(ETAT, {**e, n: {"statut": "lancé", "t": t0, "reprises": e[n].get("reprises", 0) + 1}})
         return n
     return None
 
 
+PERDU_H, REPRISES = 7, 4                                 # un run dure 6 h au plus sur GitHub : au-delà, « lancé » veut dire « perdu »
+
+
+def _perdu(x: dict, now) -> bool:
+    import datetime as dt
+    return x.get("statut") == "lancé" and (not x.get("t") or now - dt.datetime.fromisoformat(x["t"]) > dt.timedelta(hours=PERDU_H))
+
+
 def a_reprendre(e: dict, voix: dict) -> str | None:
-    """Un Short resté « à la main » (chaîne pas encore reliée) dont l'heure n'est pas passée : refait et programmé dès que la chaîne est reliée à YouTube.
-    Pas de doublon : youtube_direct relit les titres de la chaîne avant d'envoyer. Un seul à la fois, 2 reprises au plus."""
+    """Une vidéo jamais partie (chaîne mal reliée, ou run dont l'état s'est perdu) : refaite et programmée dès que la chaîne répond vraiment.
+    Heure passée = prochaine place libre. Jamais une vidéo déjà sur la chaîne, même mise à la main avec un titre un peu changé."""
     import datetime as dt
     from . import youtube_direct
-    P, now = {x["nom"]: x["quand"] for x in read_json(DATA / "planning_shorts.json", [])}, dt.datetime.now(dt.timezone.utc)
-    L = []
+    main = read_json(DATA / "deja_en_ligne.json", {})      # mises à la main sous un tout autre titre
+    P, now, L = {x["nom"]: x["quand"] for x in read_json(DATA / "planning_shorts.json", [])}, dt.datetime.now(dt.timezone.utc), []
     for n, x in e.items():
-        f = read_json(FILMS / n / "film.json", {}) if isinstance(x, dict) and x.get("manuel") and x.get("reprises", 0) < 2 else {}
+        f = read_json(FILMS / n / "film.json", {}) if isinstance(x, dict) and x.get("statut") else {}
+        if n in main or not f.get("titre") or f.get("chaine") not in youtube_direct.autres() or x.get("reprises", 0) >= REPRISES:
+            continue
+        long = f.get("format") != "short"
+        if not (_perdu(x, now) or x.get("manuel") or (long and x["statut"] == "prêt" and "directement sur YouTube" not in x.get("dit", ""))):
+            continue
+        y = youtube_direct.etat(f["chaine"])
+        if not y["ok"] or youtube_direct.deja(f["titre"], not long, y["titres"]):
+            continue
         q = f.get("quand") or P.get(n)
-        if q and dt.datetime.fromisoformat(q) > now + dt.timedelta(hours=3) and youtube_direct.pret(f.get("chaine", "")):
-            L.append((dt.datetime.fromisoformat(q), n))
-    return min(L)[1] if L else None
+        t = dt.datetime.fromisoformat(q) if q else None
+        L.append((long, not (t and t > now + dt.timedelta(hours=3)), -t.timestamp() if t and t <= now else t.timestamp() if t else 0, n))
+    return min(L)[3] if L else None                       # Shorts d'abord, puis ceux dont l'heure n'est pas passée
+
+
+def _noter(nom: str, x: dict) -> None:
+    """Le run a démarré AVANT que le poller enregistre « lancé », et d'autres runs finissent pendant ce temps : on repart de l'état en ligne."""
+    en_ligne = None
+    if os.environ.get("GITHUB_ACTIONS"):
+        try:
+            _sh(["git", "fetch", "-q", "origin", "main"], ROOT)
+            en_ligne = json.loads(_sh(["git", "show", "origin/main:data/films3d.json"], ROOT))
+        except Exception as err:                          # noqa: BLE001
+            log.warning("état en ligne illisible : %s", str(err)[:120])
+    e = en_ligne if isinstance(en_ligne, dict) else read_json(ETAT, {})
+    garde = {k: v for k, v in (e.get(nom) or {}).items() if k in ("reprises", "repris")}
+    write_json(ETAT, {**e, nom: {**garde, **x}})
 
 
 def _sh(cmd: list, cwd: Path, timeout: int = 1800, env: dict | None = None) -> str:
@@ -109,17 +140,18 @@ def controler(sortie: str, total: float) -> list[str]:
 def fabriquer(nom: str) -> str:
     if not NOM.fullmatch(nom) or not (FILMS / nom / "film.json").exists():
         return f"❌ Film « {nom} » inconnu."
-    e = read_json(ETAT, {})
     try:
         txt = _fabriquer(nom)
-        e.setdefault(nom, {}).update(statut="prêt", dit=re.sub(r"\s+", " ", txt)[-600:])          # ce que Buffer a répondu, relisible sans Telegram
-        if (FILMS / nom / "film.json").exists() and read_json(FILMS / nom / "film.json", {}).get("format") == "short" and "à mettre en ligne" in txt and "déjà sur la chaîne" not in txt:
-            e[nom]["manuel"] = True                       # la chaîne n'est pas reliée : refait et programmé tout seul dès qu'elle l'est (a_reprendre)
-    except Exception as x:                                # noqa: BLE001
+        x = {"statut": "prêt", "dit": re.sub(r"\s+", " ", txt)[-600:]}          # ce que YouTube a répondu, relisible sans Telegram
+        if read_json(FILMS / nom / "film.json", {}).get("format") == "short" and "à mettre en ligne" in txt and "déjà sur la chaîne" not in txt:
+            x["manuel"] = True                            # pas partie : refaite et programmée toute seule dès que la chaîne répond (a_reprendre)
+    except Exception as err:                              # noqa: BLE001
         log.exception("film %s", nom)
-        e[nom] = {**({"repris": True} if e.get(nom, {}).get("repris") else {}), "statut": "raté", "erreur": str(x)[-400:]}
-        txt = f"❌ Film « {nom} » : {str(x)[:300]}"
-    write_json(ETAT, {**read_json(ETAT, {}), nom: e[nom]})
+        x = {"statut": "raté", "erreur": str(err)[-400:]}
+        txt = f"❌ Film « {nom} » : {str(err)[:300]}"
+    if os.environ.get("GITHUB_ACTIONS"):                  # la critique corrige plans.json sur place : un fichier suivi et modifié bloquait « git pull », et l'état du film se perdait
+        subprocess.run(["git", "checkout", "-q", "--", f"films3d/{nom}"], cwd=ROOT, capture_output=True)
+    _noter(nom, x)
     return txt
 
 
@@ -204,7 +236,7 @@ def _fabriquer(nom: str) -> str:
     if ch.get("validation") == "aucune" and youtube_direct.pret(f["chaine"]):
         try:
             quand = reserver(nom, f["chaine"])
-            r = youtube_direct.poster(f["chaine"], film, f["titre"], f["description"], quand, f.get("tags"), mini)
+            r = youtube_direct.poster(f["chaine"], film, f["titre"], f["description"], quand, f.get("tags"), mini, court=False)
             return f"🎬 {ch['nom']} : « {f['titre']} » est programmé {dire(quand)}, directement sur YouTube.\n{r['url']}" + ("\n🖼 Miniature refusée : ajoute-la dans Studio (chaîne à vérifier sur youtube.com/verify)." if r["miniature"] is False else "")
         except Exception as x:                            # noqa: BLE001
             return f"⚠️ {ch['nom']} : « {f['titre']} » n'est pas parti sur YouTube ({str(x)[:200]}).\nLa vidéo : « video-longue » en bas de {lien}"

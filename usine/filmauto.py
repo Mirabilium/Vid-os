@@ -9,7 +9,7 @@ import json
 import re
 from zoneinfo import ZoneInfo
 
-from . import chaines, ville
+from . import chaines, ville, labo
 from .core import CFG, DATA, ROOT, log, read_json, slug, write_json
 from .veille import api, garde
 from .veille.formules import _texte, pour_redacteur
@@ -73,8 +73,10 @@ def ecrire(ch: str, i: dict) -> tuple[str, list[dict], int]:
     regles = f"""Langue du film : {lang}. Le héros est « {'tu' if fr else 'you'} ». Un conteur raconte ; une réplique s'écrit {{X|texte}} avec le code du personnage : {({k: v[1] for k, v in T['qui'].items()})}.
 Une phrase par ligne, dite d'un souffle (3 à 22 mots). Chaque phrase donne une image qu'on peut dessiner. Aucun chiffre écrit en chiffres. Humour pince-sans-rire, jamais méchant. Aucune morale expliquée, aucune vraie personne ni marque.
 {pour_redacteur(ch)}
+{labo.BOUCLE}
 {garde.pour_redacteur(ch)}"""
     plan = ville._ask(f"""Tu es scénariste pour « {c['nom']} » : {c['identite']}
+{labo.film_depuis_short(ch)}
 IDÉE : {i['titre']} — {i['concept']}
 Ouverture proposée : {i.get('ouverture')}. Escalade : {i.get('escalade')}. Fin proposée : {i.get('fin')}. Défaut relevé : {i.get('defaut')}
 Construis le plan d'un film de 9 à 10 minutes en {NB} chapitres : 0 = 25 secondes au pire moment de l'histoire, puis retour au début ; 1 = la vie normale et la règle ; 2 à 4 = on en profite, ça grossit, c'est drôle ; 5 = quelqu'un qu'on aime en paie le prix ; 6 = la vraie raison, qui était visible depuis le début ; 7 = le geste concret qui répare, avec un effort ; 8 = nouvelle vie, un détail du début qui revient, dernière image.

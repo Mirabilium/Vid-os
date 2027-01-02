@@ -134,6 +134,7 @@ foot:
   # 5 vidéos auto par jour (heure de Paris), lancées par le poller Telegram (toutes les ~10 min), sans rien envoyer.
   # Une idée envoyée au bot (FORMAT sujet / IDEE sujet) est EN PLUS : 6 ce jour-là.
   creneaux: ["14:00", "16:00", "18:00", "20:00", "22:00"]   # heure de MISE EN LIGNE (Paris). Minuit remplacé par 16 h le 28/12/2026 : médiane YouTube 125 vues à minuit contre 450 à 600 entre 14 h et 18 h (7 vidéos)
+  labo_heure: "16:00"           # 02/01/2027 : ce créneau essaie chaque jour une recette qui explose ailleurs (usine/labo.py). « One Match », la série de 16 h, était la moins vue (122 de médiane). Effacer pour arrêter
   avance_min: 300               # fabrication lancée jusqu'à 5 h avant (GitHub ne réveille le poller que toutes les 45-140 min), mise en ligne programmée pile à l'heure
   tours: 4                      # réécritures maximum d'un script
   reserve_scripts: 10           # scripts d'avance à garder (2 jours), complétés chaque matin

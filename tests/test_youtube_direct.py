@@ -9,7 +9,7 @@ from usine import chaines, youtube_direct as Y
 
 @pytest.fixture
 def faux(monkeypatch):
-    E = {"url": "@PancakeProblems", "recu": b"", "creations": 0, "coupe": False, "fiche": None, "deja": []}
+    E = {"url": "@WeirdTuesday-i4k", "recu": b"", "creations": 0, "coupe": False, "fiche": None, "deja": []}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -21,6 +21,7 @@ def faux(monkeypatch):
         def do_GET(self):
             if "playlistItems" in self.path:
                 return self.rep(404) if E["deja"] is None else self.rep(200, {"items": [{"snippet": {"title": t, "resourceId": {"videoId": "vieux"}}} for t in E["deja"]]})
+            if "/videos" in self.path: return self.rep(200, {"items": [{"id": "vieux", "contentDetails": {"duration": E.get("duree", "PT50S")}}]})
             self.rep(200, {"items": [{"id": "UC1", "snippet": {"customUrl": E["url"]}, "contentDetails": {"relatedPlaylists": {"uploads": "UU1"}}}]})
         def do_POST(self):
             b = self.lire()
@@ -71,3 +72,10 @@ def test_mauvaise_chaine(faux, tmp_path):
 
 def test_pas_reliee(faux):
     assert Y.pret("pancake") and not Y.pret("pompon") and not Y.pret("mirabilium")
+
+
+def test_deja_titre_change():
+    L = [{"id": "a", "titre": "What If Your Reflexes Got 1% Faster Every Day? #animation", "court": True}, {"id": "b", "titre": "What if high-fives swapped your lives #funny", "court": True}]
+    assert Y.deja("What If Your Reflexes Got 1% Faster Every Day?", False, L) is None          # l'extrait n'empêche pas le film
+    assert Y.deja("What If Your Reflexes Got 1% Faster Every Day?", True, L) == "a" and Y.deja("In This Town, High Fives Swapped Your Lives", True, L) == "b"
+    assert Y.deja("Dans cette ville, ne dis JAMAIS au revoir", True, L) is None

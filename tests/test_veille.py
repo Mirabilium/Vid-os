@@ -27,7 +27,7 @@ def fausse(route, **p):
     if route == "commentThreads":
         return [{"snippet": {"topLevelComment": {"snippet": {"textDisplay": f"please do one about the grandma {i} @quelquun", "likeCount": 40}}}} for i in range(9)]
     if route == "channels":
-        return [{"id": i, "snippet": {"title": i, "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"subscriberCount": "3000", "videoCount": "30"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU" + i[1:]}}} for i in p["id"].split(",")]
+        return [{"id": i, "snippet": {"title": i, "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"subscriberCount": "3000", "videoCount": "30"}, "contentDetails": {"relatedPlaylists": {"uploads": "UU" + i[1:]}}} for i in (p.get("id") or "c3").split(",")]
     out = []
     for i in p["id"].split(","):
         k = int(i[1:])
@@ -60,6 +60,8 @@ def bac(tmp_path, monkeypatch):
             v = getattr(m, x)
             monkeypatch.setattr(m, x, tmp_path if x == "DOSSIER" else tmp_path / v.name)
     monkeypatch.setattr(niche, "_get", fausse)
+    from usine import labo
+    monkeypatch.setattr(labo, "FICHIER", tmp_path / "labo.json")
     monkeypatch.setattr(llm, "ask", ia)
     monkeypatch.setattr(requests, "get", lambda *a, **k: type("R", (), {"ok": True, "content": b"x", "raise_for_status": lambda s: None, "json": lambda s: {"items": [{"articles": [{"article": "Main_Page", "views": 9}, {"article": f"Page_{a[0][-2:]}", "views": 900}, {"article": "Stable", "views": 300}]}]}})())
     monkeypatch.setattr(memoire, "all_runs", list)
@@ -374,7 +376,7 @@ def test_buffer_youtube_bonne_chaine(monkeypatch):
     monkeypatch.setattr(by, "secret", lambda n: "x")
     monkeypatch.setattr(by, "gql", lambda q, v=None: {"channels": [{**base, **c} for c in comptes]} if v else {"account": {"organizations": [{"id": "o"}]}})
     assert by.canal("pompon") == ("o", "p") and by.canal("pancake") == ("o", "k") and by.canal("mirabilium") is None
-    comptes.append({"id": "p2", "service": "youtube", "name": "cestlepomponfr"})
+    comptes.append({"id": "p2", "service": "youtube", "name": "CestlePompon-d6k"})
     assert by.canal("pompon") is None                              # deux comptes possibles : rien ne part
 
 

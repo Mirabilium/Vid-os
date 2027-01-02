@@ -44,6 +44,11 @@ Pas branchés : Google Trends (pas d'accès officiel ouvert à tous), Reddit (cl
 `films3d/<nom>/` : texte.py, son.py, film.json (chaîne, titre, description, chapitres). La voix arrive (VOIX), le film se fabrique tout seul, Telegram reçoit la planche et le lien.
 Mirabilium : publié seulement après `FICHIER <nom>`. Autres chaînes : fichier à télécharger.
 
+## Labo : les recettes essayées chez nous (02/01/2027, `usine/labo.py`)
+Chaque jour la veille relève les vues de Pompon et Pancake, même des vidéos mises à la main. Une recette qui explose ailleurs est essayée : un Short sur deux chez Pompon et Pancake (tous si la chaîne coule : médiane sous 200 vues après 4 Shorts), et le créneau de 16 h de Mirabilium (`foot.labo_heure`). Verdict 48 h après, contre la médiane de la chaîne : 1,5 fois ou plus = refaite avec une autre histoire (3 fois au plus), 0,6 ou moins = abandonnée.
+Commandes Telegram : `LABO` (où en sont les essais), `YOUTUBE` (les codes de Pompon et Pancake marchent-ils vraiment). État : `data/labo.json`, `data/youtube_direct.json`.
+Films longs : le rédacteur reçoit les 3 Shorts les plus vus de la chaîne et doit rester dans ce monde.
+
 ## Films et Shorts écrits par l'usine (29/12/2026)
 | Commande | Fichier | Rôle |
 |---|---|---|

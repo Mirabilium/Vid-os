@@ -107,6 +107,9 @@ def reglage(ch: str) -> dict:
     YouTube refuse la monétisation aux vidéos « répétitives » (docs/PERCER.md), et ça essaie le format suivant avant que celui-ci s'use."""
     from .. import ville
     E, k = ECRITS[ch], actif(ch)
+    from .. import labo
+    if m := labo.moule(ch):                               # nos propres vues passent avant la tendance générale
+        return E[m]
     T = [str(f.get("titre")) for f in ville.faits() if f.get("chaine") == ch]
     dans = lambda m, t: bool(re.match(E[m]["debut"], t, re.I))                 # noqa: E731
     if len(T) < 3 or not all(dans(k, t) for t in T[-3:]):

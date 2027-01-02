@@ -174,6 +174,12 @@ def handle(text: str, from_poller: bool = False) -> str | None:
         from usine.longfoot import run_analyse
         run_analyse(None if c == "AUTOLONG" else reste or None, test, heure=reste if c == "AUTOLONG" and reste else None)
         return None
+    if c == "YOUTUBE":                                      # les codes de Pompon et Pancake marchent-ils vraiment ?
+        from usine import youtube_direct
+        return youtube_direct.bilan()
+    if c == "LABO":                                         # recettes essayées sur nos chaînes, et ce qu'elles ont donné
+        from usine import labo
+        return labo.dire()
     if c in ("STATUS",):
         return cmd_status()
     if c == "SCRIPTS":                                      # écrit les scripts du jour (lancé tout seul après 9 h)
@@ -472,6 +478,11 @@ def poll():
             print("étude de marché : workflow non lancé")
     except Exception as e:
         print(f"marché : {e}")
+    try:                                                  # Pompon et Pancake : le code YouTube marche-t-il ?
+        from usine import youtube_direct
+        youtube_direct.surveiller(notify.send)
+    except Exception as e:
+        print(f"codes YouTube : {e.__class__.__name__}")
     try:                                                  # films 3D dont la voix vient d'arriver
         from usine import film3d
         if (nom := film3d.a_lancer()) and not dispatch_github(f"FILMLONG {nom}", False, raw=True):
@@ -637,6 +648,8 @@ def main(argv):
         argv = " ".join(argv).split()
         if argv[0].upper() not in ("STATUS", "STATS", "BUDGET", "STOP", "START"):
             _watchdog(argv)
+            if os.environ.get("GITHUB_ACTIONS"):          # un fichier modifié hors de data/ ne doit plus jamais empêcher d'enregistrer l'état
+                subprocess.run(["git", "config", "rebase.autoStash", "true"], cwd=DATA.parent)
             try:                                          # signaux forts remesurés à chaque passage, au plus toutes les 5 h (1 unité YouTube)
                 if os.environ.get("GITHUB_ACTIONS") and os.environ.get("YOUTUBE_API_KEY"):
                     from usine import notify

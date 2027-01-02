@@ -85,8 +85,13 @@ def test_reprise(monkeypatch, tmp_path):
     import datetime as dt
     h = lambda n: (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=n)).isoformat()
     for n, q in (("a", h(30)), ("b", h(8)), ("c", h(1)), ("d", h(5))):
-        (tmp_path / n).mkdir(); (tmp_path / n / "film.json").write_text(json.dumps({"chaine": "pancake", "quand": q}))
+        (tmp_path / n).mkdir(); (tmp_path / n / "film.json").write_text(json.dumps({"chaine": "pancake", "format": "short", "titre": "In This Town " + {"a": "apple rain", "b": "banana slides", "c": "cold cows", "d": "dust"}[n], "quand": q}))
     monkeypatch.setattr(F3, "FILMS", tmp_path); monkeypatch.setattr(F3, "DATA", tmp_path)
-    e = {"a": {"manuel": True}, "b": {"manuel": True}, "c": {"manuel": True}, "d": {"manuel": True, "reprises": 2}, "_buffer": {"t": 1}}
-    monkeypatch.setattr(Y, "pret", lambda c: True); assert F3.a_reprendre(e, {}) == "b"
-    monkeypatch.setattr(Y, "pret", lambda c: False); assert F3.a_reprendre(e, {}) is None
+    X = {"statut": "prêt", "manuel": True}
+    e = {"a": X, "b": X, "c": X, "d": {**X, "reprises": 4}, "_buffer": {"t": 1}}
+    dit = lambda ok, *t: monkeypatch.setattr(Y, "etat", lambda c: {"ok": ok, "titres": [{"id": "i", "titre": k, "court": True} for k in t]})
+    dit(True); assert F3.a_reprendre(e, {}) == "b"                              # la plus pressée des heures à venir
+    dit(True, "In This Town banana slides #fun", "In This Town apple rain"); assert F3.a_reprendre(e, {}) == "c"      # heure passée : elle sort quand même
+    dit(False); assert F3.a_reprendre(e, {}) is None                            # code refusé : on ne fabrique rien pour rien
+    dit(True); vieux, neuf = h(-9), h(-1)
+    assert F3.a_reprendre({"a": {"statut": "lancé", "t": neuf}}, {}) is None and F3.a_reprendre({"a": {"statut": "lancé", "t": vieux}}, {}) == "a" and F3.a_reprendre({"a": {"statut": "lancé"}}, {}) == "a"

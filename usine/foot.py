@@ -30,7 +30,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, radar, scriptlint, soin, sources, statsniche, studio, terrain, writer
+from . import labo, accroche, croissance, demarrage, equilibre, evolue, francais, lang, niche, notify, radar, scriptlint, soin, sources, statsniche, studio, terrain, writer
 from .core import CFG, THEMES, Run, Stopped, all_runs, fingerprint, log, recent_titles, used_topics
 from .llm import LLMError, ask
 from .qa import black_seconds, loudness, probe
@@ -453,6 +453,7 @@ et reconnaissable. Format du jour : {keyword}.
 {SANS_MAGIE if look != "tableau" else ""}
 {famille(keyword) if not sujet else ""}
 {writer.recipe_guide()}
+{labo.BOUCLE if look != "tableau" else ""}
 {prolonger(keyword) if not sujet else ""}
 {signaux(sp) if not sujet else ""}
 {niche.pour_redacteur() if not sujet and sp != "basket" else ""}
@@ -1441,6 +1442,18 @@ def series_du_creneau(heure: str | None) -> list[str]:
     return L
 
 
+def essai_labo(heure: str | None, ecrire: bool = False) -> Run | None:
+    """Créneau du labo : la recette qui explose ailleurs, essayée chez nous avec une histoire inventée (usine/labo.py). None = rien à essayer."""
+    from . import labo
+    r = labo.recette("mirabilium") if labo.heure_foot(heure) else None
+    if not r:
+        return None
+    run = run_foot("DELIRE", False, sujet=labo.consigne(r), auto=True, heure=heure, ecrire=ecrire)
+    if run.d["status"] == "stock" or any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values()):
+        labo.noter("mirabilium", r, run.d["concept"]["titre"])
+    return run
+
+
 def serie_run(heure: str | None) -> Run | None:
     """Le prochain épisode, prêt à fabriquer, pour un créneau de série. Aucun appel à l'IA pour l'écrire."""
     noms = series_du_creneau(heure)
@@ -1484,7 +1497,10 @@ def ecrire_stock() -> None:
     a_faire = creneaux_a_ecrire()
     total = len(a_faire)
     for h in list(a_faire):
-        if serie_run(h):
+        if (e := essai_labo(h, True)) and e.d["status"] == "stock":
+            a_faire.remove(h)
+            ok += 1
+        elif serie_run(h):
             a_faire.remove(h)
             ok += 1
     while a_faire and essais < total * 3 and time.time() - debut < 75 * 60:
@@ -1600,7 +1616,11 @@ def run_slot(heure: str | None) -> Run | None:
     debut, run, essais = time.time(), None, int(FC.get("essais_creneau", 3))
     bons = set(CFG["llm"]["modeles"][:2])
     for n in range(1, essais + 1):
-        stock = _en_stock(heure) or (serie_run(heure) if n == 1 else None)
+        stock = _en_stock(heure)
+        if not stock and n == 1 and (run := essai_labo(heure)):
+            if any(v.get("statut") or v.get("post_id") for v in run.d["videos"].values()) or run.d["status"] == "stopped" or run.d.get("step") == "publication":
+                return run
+        stock = stock or (serie_run(heure) if n == 1 else None)
         if not stock and bons <= set(llm._epuises()) and reserve():
             log.info("Bons modèles épuisés : réserve directement")
             break

@@ -44,11 +44,25 @@ def _raison(r: requests.Response) -> str:
         return str(r.status_code)
 
 
+def _indice(chaine: str, motif: str) -> str:
+    """Pourquoi Google refuse, d'après la FORME du code. Le code lui-même n'est jamais écrit nulle part."""
+    k, t = _cle(chaine), secret(_cle(chaine)) or ""
+    if "unauthorized_client" in motif or "invalid_client" in motif:
+        return f"{k} n'a pas été créé avec le même YT_CLIENT_ID et YT_CLIENT_SECRET (case « Use your own OAuth credentials » de l'OAuth Playground)"
+    if t.startswith("4/") or t.startswith("4%2F"):
+        return f"{k} contient l'« Authorization code » (il commence par 4/). Il faut le « Refresh token », qui commence par 1//"
+    if t.startswith("ya29"):
+        return f"{k} contient l'« Access token » (ya29…). Il faut le « Refresh token », qui commence par 1//"
+    if not t.startswith("1//"):
+        return f"{k} n'est pas un « Refresh token » complet : il doit commencer par 1//"
+    return f"{k} a la bonne forme mais Google l'a annulé : refais l'autorisation et remplace-le"
+
+
 def _jeton(chaine: str) -> str:
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={"client_id": secret("YT_CLIENT_ID"), "client_secret": secret("YT_CLIENT_SECRET"), "refresh_token": secret(_cle(chaine)), "grant_type": "refresh_token"})
     if r.status_code != 200:
         m = _raison(r)
-        raise YoutubeError(f"autorisation refusée ({m})" + (f" : refais l'autorisation et remplace {_cle(chaine)}" if "invalid_grant" in m else ""))
+        raise YoutubeError(f"autorisation refusée ({m}) : {_indice(chaine, m)}")
     return r.json()["access_token"]
 
 
@@ -64,14 +78,74 @@ def _verifier(chaine: str, h: dict) -> tuple[str, str]:
     return L[0]["id"], ((L[0].get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads", "")
 
 
-def _deja(envois: str, titre: str, h: dict) -> str | None:
-    """L'identifiant d'une vidéo déjà sur la chaîne avec ce titre (mise à la main ou par un essai précédent). Lecture impossible = on n'envoie pas."""
+def titres(envois: str, h: dict) -> list[dict]:
+    """Les 50 dernières vidéos de la chaîne, programmées comprises : {"id", "titre", "court"}. court = None si la durée est inconnue."""
     r = requests.get(f"{API}/playlistItems", params={"part": "snippet", "playlistId": envois, "maxResults": 50}, headers=h, timeout=30)
     if r.status_code == 404:                                # chaîne encore vide : la liste n'existe pas
-        return None
+        return []
     if r.status_code != 200:
         raise YoutubeError(f"liste des vidéos illisible ({_raison(r)})")
-    return next((x["snippet"]["resourceId"]["videoId"] for x in r.json().get("items") or [] if chaines._net(x["snippet"].get("title")) == chaines._net(titre[:100])), None)
+    L = [{"id": x["snippet"]["resourceId"]["videoId"], "titre": x["snippet"]["title"], "court": None} for x in r.json().get("items") or []]
+    if L:
+        from .niche import duree
+        r = requests.get(f"{API}/videos", params={"part": "contentDetails", "id": ",".join(x["id"] for x in L)}, headers=h, timeout=30)
+        D = {x["id"]: duree(x.get("contentDetails", {}).get("duration", "")) for x in (r.json().get("items") or [] if r.status_code == 200 else []) if x.get("id")}
+        for x in L:
+            x["court"] = D[x["id"]] <= 180 if D.get(x["id"]) else None
+    return L
+
+
+def deja(titre: str, court: bool, L: list[dict]) -> str | None:
+    """Déjà sur la chaîne ? Le propriétaire ajoute des #mots et change un peu les titres. Un film et son extrait peuvent porter le même titre : on compare court avec court."""
+    from .veille.api import proche
+    net = lambda t: re.sub(r"#\S+", " ", t)
+    return next((x["id"] for x in L if x["court"] in (None, court) and (chaines._net(net(x["titre"])) == chaines._net(net(titre[:100])) or proche(net(x["titre"]), net(titre)) >= .6)), None)
+
+
+_vu: dict = {}
+
+
+def etat(chaine: str) -> dict:
+    """{"ok", "dit", "titres"} : la chaîne répond-elle VRAIMENT ? Un secret présent ne prouve rien (31/12/2026 : code refusé, 9 Shorts refabriqués pour rien)."""
+    if chaine not in _vu:
+        try:
+            if not pret(chaine):
+                raise YoutubeError("il manque " + ", ".join(k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", _cle(chaine)) if not secret(k)))
+            h = {"Authorization": f"Bearer {_jeton(chaine)}"}
+            _, envois = _verifier(chaine, h)
+            _vu[chaine] = {"ok": True, "dit": "reliée, elle publie toute seule", "titres": titres(envois, h)}
+        except requests.RequestException as e:
+            _vu[chaine] = {"ok": False, "dit": f"Google ne répond pas ({e.__class__.__name__})", "titres": [], "panne": True}
+        except (YoutubeError, chaines.MauvaiseChaine) as e:
+            _vu[chaine] = {"ok": False, "dit": str(e)[:300], "titres": []}
+    return _vu[chaine]
+
+
+def autres() -> list[str]:
+    return [c for c, x in chaines.toutes().items() if c != chaines.ICI and (x.get("comptes") or {}).get("youtube")]
+
+
+def bilan() -> str:
+    """Commande Telegram YOUTUBE."""
+    return "📺 Publication automatique\n" + "\n".join(f"{'✅' if (e := etat(c))['ok'] else '❌'} {chaines.toutes()[c]['nom']} : {e['dit']}" for c in autres())
+
+
+def surveiller(prevenir) -> None:
+    """Poller : un message quand une chaîne se relie ou se coupe, puis un rappel par jour au plus tant qu'elle est coupée."""
+    import datetime as dt
+    from .core import DATA, read_json, write_json
+    f, j = DATA / "youtube_direct.json", dt.date.today().isoformat()
+    d = read_json(f, {})
+    for c in autres():
+        e, a = etat(c), d.get(c, {})
+        if e.get("panne"):
+            continue
+        if e["ok"] and not a.get("ok"):
+            prevenir(f"✅ {chaines.toutes()[c]['nom']} est reliée : les vidéos en attente partent toutes seules, une par jour.")
+        elif not e["ok"] and a.get("jour") != j:
+            prevenir(f"❌ {chaines.toutes()[c]['nom']} ne publie pas seule : {e['dit']}.\nQuand c'est changé, envoie YOUTUBE pour vérifier tout de suite.")
+        d[c] = {"ok": e["ok"], "jour": j}
+    write_json(f, d)
 
 
 def _envoyer(url: str, video: Path, h: dict) -> dict:
@@ -102,14 +176,14 @@ def _envoyer(url: str, video: Path, h: dict) -> dict:
     raise YoutubeIncertain("envoi interrompu : regarde dans YouTube Studio avant de la remettre")
 
 
-def poster(chaine: str, video: Path, titre: str, texte: str, quand: str, tags: list | None = None, miniature: Path | None = None) -> dict:
+def poster(chaine: str, video: Path, titre: str, texte: str, quand: str, tags: list | None = None, miniature: Path | None = None, court: bool = True) -> dict:
     """Envoie en privé avec une heure de sortie : YouTube la rend publique tout seul à « quand » (ISO avec fuseau)."""
     from .buffer_api import en_utc
     if not pret(chaine):
         raise YoutubeError(f"« {chaine} » n'est pas reliée à YouTube")
     h = {"Authorization": f"Bearer {_jeton(chaine)}"}
     (uc, envois), video = _verifier(chaine, h), Path(video)
-    if v := _deja(envois, titre, h):
+    if v := deja(titre, court, titres(envois, h)):
         raise YoutubeError(f"déjà sur la chaîne, pas renvoyée : https://www.youtube.com/watch?v={v}")
     langue = chaines.toutes()[chaine]["langue"]
     corps = {"snippet": {"title": titre[:100], "description": texte[:4900], "tags": list(tags or []), "categoryId": CATEGORIE, "defaultLanguage": langue, "defaultAudioLanguage": langue},
