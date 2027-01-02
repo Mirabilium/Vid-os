@@ -1,0 +1,550 @@
+{
+  "langue": "fr",
+  "voix": {
+    "T": "toi",
+    "B": "basile",
+    "A": "achille",
+    "P": "papa",
+    "M": "maman",
+    "G": "mamie",
+    "R": "prof",
+    "D": "dame",
+    "V": "vieux",
+    "O": "ado",
+    "K": "maire",
+    "N": "boulangere"
+  },
+  "musique": [
+    [
+      "0.0",
+      "com"
+    ],
+    [
+      "0.4",
+      "tension"
+    ],
+    [
+      "0.12",
+      "piano"
+    ],
+    [
+      "0.17",
+      "espoir"
+    ]
+  ],
+  "plans": [
+    {
+      "l": "0.0",
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "salue",
+          "e": "content"
+        },
+        {
+          "n": "dame",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "surpris"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.0",
+      "apres": 2.0,
+      "decor": "rue",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "peur",
+          "anim": "sursaut"
+        }
+      ],
+      "objets": [],
+      "mot": "VOIX MINI",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.1",
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.1",
+      "apres": 2.0,
+      "decor": "bus",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "ado",
+          "ou": "centre",
+          "pose": "chut",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "effet": "sombre"
+    },
+    {
+      "l": "0.2",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "neutre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.2",
+      "apres": 2.5,
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "centre",
+          "pose": "recroqueville",
+          "e": "blase"
+        }
+      ],
+      "objets": [],
+      "mot": "SOUFFLE",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.3",
+      "decor": "couloir",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "basile",
+          "ou": "centre",
+          "pose": "chut",
+          "e": "content"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "basile",
+        "t": "Pfff... pfff..."
+      }
+    },
+    {
+      "l": "0.4",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "saute",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.5",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "large",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "gauche",
+          "pose": "court",
+          "e": "rire"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.6",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "content",
+          "tient": "crayon"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.6",
+      "apres": 2.0,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "fier"
+        }
+      ],
+      "objets": [],
+      "mot": "BÊTISE !",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.7",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "centre",
+          "pose": "hanches",
+          "e": "colere"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "maman",
+        "t": "Qui a fait ça ?"
+      }
+    },
+    {
+      "l": "0.8",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "neutre"
+        },
+        {
+          "n": "achille",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "peur"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.9",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.10",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "bras_ouverts",
+          "e": "fier"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.11",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.12",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "genoux",
+          "e": "tendre"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "Je t'aime, A."
+      }
+    },
+    {
+      "l": "0.13",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "surpris",
+          "anim": "sursaut"
+        }
+      ],
+      "objets": [],
+      "effet": "boum",
+      "mot": "POUF !",
+      "mot_couleur": "rouge"
+    },
+    {
+      "l": "0.14",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "mains_bouche",
+          "e": "peur"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.14",
+      "apres": 2.0,
+      "decor": "cuisine",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "tremble",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.15",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "doute"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "maman",
+        "t": "C'est toi ?"
+      }
+    },
+    {
+      "l": "0.16",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "chut",
+          "e": "triste"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "cherche",
+          "e": "malin"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.17",
+      "apres": 2.0,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "malin",
+          "tient": "crayon"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.18",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "fier",
+          "tient": "crayon"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.18",
+      "apres": 2.0,
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "ecrit",
+          "e": "fier",
+          "tient": "crayon"
+        }
+      ],
+      "objets": [],
+      "mot": "C'EST MOI",
+      "mot_couleur": "jaune"
+    },
+    {
+      "l": "0.19",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "toi",
+          "ou": "centre",
+          "pose": "montre",
+          "e": "fier"
+        }
+      ],
+      "objets": [],
+      "bulle": {
+        "n": "toi",
+        "t": "C'est moi."
+      }
+    },
+    {
+      "l": "0.20",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "maman",
+          "ou": "centre",
+          "pose": "croise",
+          "e": "blase"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.21",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "gros",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "centre",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    },
+    {
+      "l": "0.22",
+      "decor": "salon",
+      "lumiere": "jour",
+      "cadre": "moyen",
+      "qui": [
+        {
+          "n": "achille",
+          "ou": "gauche",
+          "pose": "marche",
+          "e": "content"
+        },
+        {
+          "n": "toi",
+          "ou": "droite",
+          "pose": "debout",
+          "e": "tendre"
+        }
+      ],
+      "objets": []
+    }
+  ]
+}
